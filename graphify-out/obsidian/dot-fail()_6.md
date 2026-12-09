@@ -30,6 +30,6 @@ tags:
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
 - [[dot-stand()]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 15
 ---
 
 # Community 230
 
-**Members:** 6 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Block]] - code - tests/eval_test.cpp
-- [[block_2]] - code - tests/eval_test.cpp
-- [[block_with_hole()]] - code - tests/eval_test.cpp
-- [[g_3]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_10]] - code - tests/eval_test.cpp
+- [[dot-Parser()]] - code - src/core/json_value.cpp
+- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
+- [[JsonError]] - code - include/fieldgeom/core/json_value.h
+- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValueget()]] - code - src/core/json_value.cpp
+- [[column]] - code - include/fieldgeom/core/json_value.h
+- [[line_3]] - code - include/fieldgeom/core/json_value.h
+- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
+- [[max_depth]] - code - include/fieldgeom/core/json_value.h
+- [[message]] - code - include/fieldgeom/core/json_value.h
+- [[parse_json()]] - code - src/core/json_value.cpp
+- [[size_t_21]] - code
+- [[string_39]] - code
+- [[string_view_15]] - code
+- [[uint32_t_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()]] - degree 3, connects to 2 communities
+- [[parse_json()]] - degree 10, connects to 5 communities
+- [[JsonError]] - degree 9, connects to 2 communities
+- [[JsonLimits]] - degree 8, connects to 2 communities
+- [[JsonValueget()]] - degree 3, connects to 2 communities
+- [[string_view_15]] - degree 5, connects to 1 community

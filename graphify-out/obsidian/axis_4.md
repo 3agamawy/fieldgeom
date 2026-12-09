@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 242"
-location: "L1218"
+community: "Community 276"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_276
 ---
 
 # axis
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1218](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1218)
+in [[view.h]] · [apps/fg/view.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:42)
 
 ```cpp
-  Vec3 base;      // the centre of the base
-  Vec3 axis;      // unit, from the base to the top
+  char axis = 'x';                    // the model axis the plane is at right angles to
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frustum]] - `defines` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_242
+#graphify/code #graphify/EXTRACTED #community/Community_276

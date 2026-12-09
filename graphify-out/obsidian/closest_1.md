@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 118"
-location: "L96"
+community: "Community 264"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_264
 ---
 
 # closest
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:96)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:63)
 
 ```cpp
   IVec3 closest;
@@ -22,6 +22,6 @@ in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:96](vscode://file/C:/U
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[FaceSetSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_264

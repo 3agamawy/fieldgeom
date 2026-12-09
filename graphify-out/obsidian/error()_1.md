@@ -34,9 +34,9 @@ Diagnostic error(std::string_view code, std::uint64_t id, std::string_view type,
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_89]] - `references` [EXTRACTED]
+- [[string_86]] - `references` [EXTRACTED]
 - [[string_view_28]] - `references` [EXTRACTED]
-- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
 - [[validate()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

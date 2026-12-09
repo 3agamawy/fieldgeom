@@ -22,13 +22,13 @@ Where its members come from:
 - [[dot-r0()]] - code - tests/face_set_test.cpp
 - [[dot-r1()]] - code - tests/face_set_test.cpp
 - [[Frustum]] - code - tests/face_set_test.cpp
-- [[angle_1]] - code - tests/face_set_test.cpp
+- [[angle_2]] - code - tests/face_set_test.cpp
 - [[apex_1]] - code - tests/face_set_test.cpp
-- [[axis_4]] - code - tests/face_set_test.cpp
+- [[axis_3]] - code - tests/face_set_test.cpp
 - [[base]] - code - tests/face_set_test.cpp
 - [[halves_1]] - code - tests/face_set_test.cpp
 - [[height_1]] - code - tests/face_set_test.cpp
-- [[name_21]] - code - tests/face_set_test.cpp
+- [[name_18]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes

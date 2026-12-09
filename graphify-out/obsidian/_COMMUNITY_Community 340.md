@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 340
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Spot]] - code - bench/freeform_trial.cu
-- [[at_26]] - code - bench/freeform_trial.cu
-- [[u_5]] - code - bench/freeform_trial.cu
-- [[uu_2]] - code - bench/freeform_trial.cu
-- [[uv_3]] - code - bench/freeform_trial.cu
-- [[v_11]] - code - bench/freeform_trial.cu
-- [[vv_2]] - code - bench/freeform_trial.cu
+- [[FileSourceread_at()]] - code - src/io/source.cpp
+- [[MemorySourceread_at()]] - code - src/io/source.cpp
+- [[size_t_38]] - code
+- [[span_24]] - code
+- [[uint64_t_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 286]]
+- 2 edges to [[_COMMUNITY_Community 215]]
+- 2 edges to [[_COMMUNITY_Community 356]]
+- 1 edge to [[_COMMUNITY_Community 266]]
 
 ## Top bridge nodes
-- [[Spot]] - degree 8, connects to 1 community
+- [[FileSourceread_at()]] - degree 5, connects to 2 communities
+- [[MemorySourceread_at()]] - degree 5, connects to 2 communities
+- [[uint64_t_25]] - degree 3, connects to 1 community

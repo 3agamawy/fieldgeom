@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 12"
-location: "L89"
+community: "Community 247"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_247
 ---
 
 # exact
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:89)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:54)
 
 ```cpp
-  bool exact = false;  // evaluated. Otherwise only the box counts
+  std::size_t exact = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_247

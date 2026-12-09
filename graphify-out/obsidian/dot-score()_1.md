@@ -122,8 +122,8 @@ tags:
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
 - [[vector_17]] - `references` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 177
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,14 +24,15 @@ Where its members come from:
 - [[drawn_out()]] - code - tests/shell_test.cpp
 - [[from_1]] - code - tests/shell_test.cpp
 - [[in_plane()_1]] - code - tests/shell_test.cpp
-- [[inside_1]] - code - tests/shell_test.cpp
-- [[left_1]] - code - tests/shell_test.cpp
+- [[inside]] - code - tests/shell_test.cpp
+- [[left]] - code - tests/shell_test.cpp
 - [[radius_3]] - code - tests/shell_test.cpp
 - [[regions]] - code - tests/shell_test.cpp
 - [[sides]] - code - tests/shell_test.cpp
 - [[sweep_of()]] - code - tests/shell_test.cpp
 - [[to_1]] - code - tests/shell_test.cpp
-- [[uint32_t_26]] - code
+- [[uint32_t_28]] - code
+- [[vector_34]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,13 +42,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 196]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 196]]
 - 4 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 240]]
 
 ## Top bridge nodes
-- [[Profile]] - degree 16, connects to 3 communities
+- [[Profile]] - degree 16, connects to 4 communities
 - [[drawn_out()]] - degree 5, connects to 3 communities
 - [[Side_3]] - degree 11, connects to 2 communities
 - [[arc_frame()]] - degree 8, connects to 2 communities

@@ -128,7 +128,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 - [[build_tree()]] - `calls` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[chunks()]] - `calls` [EXTRACTED]
-- [[foot()_1]] - `calls` [INFERRED]
+- [[foot()]] - `calls` [INFERRED]
 - [[held()]] - `calls` [INFERRED]
 - [[larger()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]

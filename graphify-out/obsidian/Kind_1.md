@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/trim.cpp"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 315"
-location: "L22"
+community: "Community 338"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_338
 ---
 
 # Kind
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:22)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:29)
 
 ```cpp
-  // Arc: on a sphere. Tube and Rim: arcs on a torus, about the tube and about the axis.
-  enum class Kind : std::uint8_t { Ray, Ruling, Arc, Tube, Rim };
+  enum Kind { kPlane, kCylinder, kCone, kBall, kRing } kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Arc_1]] - `case_of` [EXTRACTED]
-- [[Path]] - `defines` [EXTRACTED]
-- [[Ray_1]] - `case_of` [EXTRACTED]
-- [[Rim]] - `case_of` [EXTRACTED]
-- [[Ruling]] - `case_of` [EXTRACTED]
-- [[Tube_2]] - `case_of` [EXTRACTED]
+- [[Surface_2]] - `defines` [EXTRACTED]
+- [[kBall]] - `case_of` [EXTRACTED]
+- [[kCone_1]] - `case_of` [EXTRACTED]
+- [[kCylinder_1]] - `case_of` [EXTRACTED]
+- [[kPlane_1]] - `case_of` [EXTRACTED]
+- [[kRing]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_338

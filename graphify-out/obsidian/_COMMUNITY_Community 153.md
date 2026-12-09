@@ -47,21 +47,21 @@ Where its members come from:
 - [[kMostParts]] - code - src/brep/patch.cpp
 - [[lo_2]] - code - include/fieldgeom/brep/patch.h
 - [[lo_3]] - code - src/brep/patch.cpp
-- [[normal_1]] - code - include/fieldgeom/brep/patch.h
-- [[normal_2]] - code - src/brep/patch.cpp
-- [[p__2]] - code - src/brep/patch.cpp
+- [[normal]] - code - include/fieldgeom/brep/patch.h
+- [[normal_1]] - code - src/brep/patch.cpp
+- [[p__1]] - code - src/brep/patch.cpp
 - [[side_7]] - code - include/fieldgeom/brep/patch.h
 - [[side_8]] - code - src/brep/patch.cpp
 - [[size__1]] - code - src/brep/patch.cpp
 - [[trimmed_]] - code - src/brep/patch.cpp
-- [[u_2]] - code - include/fieldgeom/brep/patch.h
-- [[u_3]] - code - src/brep/patch.cpp
+- [[u_3]] - code - include/fieldgeom/brep/patch.h
+- [[u_4]] - code - src/brep/patch.cpp
 - [[u0]] - code - src/brep/patch.cpp
 - [[u1]] - code - src/brep/patch.cpp
-- [[v_4]] - code - include/fieldgeom/brep/patch.h
-- [[v_5]] - code - src/brep/patch.cpp
-- [[v0_2]] - code - src/brep/patch.cpp
-- [[v1_2]] - code - src/brep/patch.cpp
+- [[v_5]] - code - include/fieldgeom/brep/patch.h
+- [[v_6]] - code - src/brep/patch.cpp
+- [[v0_1]] - code - src/brep/patch.cpp
+- [[v1_1]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
 

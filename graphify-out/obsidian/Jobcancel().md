@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 83"
-location: "L225"
+location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::cancel` · in [[engine.cpp]] · [src/api/engine.cpp:225](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:225)
+`fg::api::Job::cancel` · in [[engine.cpp]] · [src/api/engine.cpp:234](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:234)
 
 ```cpp
 void Job::cancel() { core_->cancel.store(true, std::memory_order_relaxed); }

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 12"
-location: "L110"
+community: "Community 187"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_187
 ---
 
 # box
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:110)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:39)
 
 ```cpp
   Box3 box;
@@ -22,6 +22,6 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:110](vscode://file/C:/Users/
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Place]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_187

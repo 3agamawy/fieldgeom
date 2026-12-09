@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 48"
-location: "L345"
+community: "Community 52"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_52
 ---
 
 # placed
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:345](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:345)
+in [[reader_impl.h]] · [src/step/reader_impl.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:110)
 
 ```cpp
-  std::vector<std::shared_ptr<const Bricks>> bricks;  // one for each file
-  std::vector<brick::Placed> placed;
+    bool placed = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Standing]] - `defines` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
-- [[stand()]] - `calls` [EXTRACTED]
+- [[Usage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_52

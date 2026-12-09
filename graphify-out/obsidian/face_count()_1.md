@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 265"
+community: "Community 334"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_334
 ---
 
 # face_count()
@@ -32,14 +32,14 @@ std::uint32_t face_count(const compile::Program& program, const compile::Leaf& l
 
 ## Connections
 - [[dot-face()_2]] - `calls` [EXTRACTED]
-- [[Leaf_14]] - `references` [EXTRACTED]
+- [[Leaf_16]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[face_count()_1]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[is_primitive()]] - `calls` [EXTRACTED]
+- [[is_primitive()_1]] - `calls` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]
-- [[shape_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[shape_of()_2]] - `calls` [EXTRACTED]
+- [[uint32_t_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_334

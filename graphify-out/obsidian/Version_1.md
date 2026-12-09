@@ -32,9 +32,9 @@ struct Version {
 - [[formula_9]] - `defines` [EXTRACTED]
 - [[make_version()]] - `references` [EXTRACTED]
 - [[program_5]] - `defines` [EXTRACTED]
-- [[shared_ptr_21]] - `references` [EXTRACTED]
+- [[shared_ptr_23]] - `references` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
-- [[why_4]] - `defines` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
+- [[why_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_296

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 328
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Surface_17]] - code
-- [[mt19937_64_8]] - code
-- [[random_case()]] - code - tests/kernel_test.cpp
-- [[random_direction()_1]] - code - tests/kernel_test.cpp
-- [[random_frame()_1]] - code - tests/kernel_test.cpp
-- [[random_surface()]] - code - tests/kernel_test.cpp
+- [[dot-Parser()_1]] - code - src/step/part21.cpp
+- [[dot-operator()()_4]] - code - src/step/part21.cpp
+- [[NameEq]] - code - src/step/part21.cpp
+- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
+- [[max_nesting]] - code - include/fieldgeom/step/part21.h
+- [[parse_exchange_file()]] - code - src/step/part21.cpp
+- [[string_view_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,17 +30,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 232]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 141]]
+- 4 edges to [[_COMMUNITY_Community 150]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 296]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[random_case()]] - degree 8, connects to 4 communities
-- [[random_frame()_1]] - degree 8, connects to 4 communities
-- [[random_surface()]] - degree 7, connects to 4 communities
-- [[random_direction()_1]] - degree 6, connects to 4 communities
-- [[Surface_17]] - degree 2, connects to 1 community
+- [[parse_exchange_file()]] - degree 8, connects to 6 communities
+- [[dot-Parser()_1]] - degree 6, connects to 4 communities
+- [[string_view_24]] - degree 10, connects to 3 communities
+- [[ParseLimits]] - degree 6, connects to 3 communities
+- [[NameEq]] - degree 3, connects to 2 communities

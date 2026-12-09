@@ -30,7 +30,7 @@ struct Answer {
 
 ## Connections
 - [[close_look()]] - `references` [EXTRACTED]
-- [[face_26]] - `defines` [EXTRACTED]
+- [[face_22]] - `defines` [EXTRACTED]
 - [[gx]] - `defines` [EXTRACTED]
 - [[gy]] - `defines` [EXTRACTED]
 - [[gz]] - `defines` [EXTRACTED]
@@ -38,7 +38,7 @@ struct Answer {
 - [[lo_15]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `references` [EXTRACTED]
-- [[state_7]] - `defines` [EXTRACTED]
+- [[state_6]] - `defines` [EXTRACTED]
 - [[step_5]] - `defines` [EXTRACTED]
 - [[uint32_t_38]] - `references` [EXTRACTED]
 

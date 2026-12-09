@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 126"
-location: "L85"
+community: "Community 193"
+location: "L1053"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_193
 ---
 
 # curves
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:85)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1053](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1053)
 
 ```cpp
-  std::vector<XGeo> curves, surfaces;
+  std::vector<CurveT<double>> curves;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XPart]] - `defines` [EXTRACTED]
+- [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_193

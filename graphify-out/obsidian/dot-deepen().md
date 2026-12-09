@@ -71,6 +71,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:259](vscode://file/C:/Users/3agam
 - [[dot-turned()]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

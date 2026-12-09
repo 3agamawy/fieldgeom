@@ -294,7 +294,7 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[is_conic()]] - `contains` [EXTRACTED]
-- [[is_exact()_1]] - `contains` [EXTRACTED]
+- [[is_exact()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]

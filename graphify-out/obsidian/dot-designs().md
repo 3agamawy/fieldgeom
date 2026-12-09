@@ -28,7 +28,7 @@ tags:
 - [[dot-load()_1]] - `calls` [INFERRED]
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[check()_4]] - `calls` [INFERRED]
-- [[load()_3]] - `calls` [INFERRED]
+- [[load()_2]] - `calls` [INFERRED]
 - [[versions()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_69

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 108"
-location: "L408"
+community: "Community 11"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_11
 ---
 
 # foot()
@@ -14,103 +14,82 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:408)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:194](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:194)
 
 ```cpp
-Foot foot(const SurfaceGeom& g, const Vec3& p) {
-  const IVec3 l = local(g.frame, IVec3(p));
-  const Interval r(g.r);
-  Foot out;
-  IVec3 q;           // the point, in the frame
-  IVec3 n;           // the normal there, in the frame
-  Interval formula;  // the distance to the whole surface, in closed form
-  switch (g.kind) {
-    case SurfaceKind::Plane:
-      q = {l.x, l.y, 0.0};
-      n = IVec3(Vec3{0.0, 0.0, 1.0});
-      out.side = l.z;
-      formula = abs(l.z);
-      break;
-    case SurfaceKind::Sphere: {
-      const IVec3 u = aim(l.x, l.y, l.z);
-      q = r * u;
-      n = u;
-      out.side = norm(l) - r;
-      formula = abs(out.side);
-      break;
-    }
-    case SurfaceKind::Cylinder: {
-      const IVec3 u = aim_radial(l);
-      q = {r * u.x, r * u.y, l.z};
-      n = u;
-      out.side = sqrt(sqr(l.x) + sqr(l.y)) - r;
-      formula = abs(out.side);
-      break;
-    }
-    case SurfaceKind::Cone: {
-      // In the half plane through the axis and p the cone is a straight line from its apex.
-      const Interval k(g.k);
-      const Interval c1 = Interval(1.0) / sqrt(Interval(1.0) + sqr(k));  // cosine of the half angle
-      const Interval s1 = k * c1;
-      const Interval apex = -r / k;
-      const Interval up = l.z - apex;
-      const Interval rho = sqrt(sqr(l.x) + sqr(l.y));
-      const Interval along = rho * s1 + up * c1;   // along that line, from the apex
-      const Interval across = rho * c1 - up * s1;  // off it, away from the axis
-      const IVec3 u = aim_radial(l);
-      if (along.lo() > 0.0) {
-        q = {along * s1 * u.x, along * s1 * u.y, apex + along * c1};
-        n = {c1 * u.x, c1 * u.y, -s1};
-        out.side = across;
-        formula = abs(across);
-      } else {
-        // Behind the apex, or too close to that to tell: the apex itself.
-        const Interval tip = sqrt(sqr(rho) + sqr(up));
-        q = {0.0, 0.0, apex};
-        n = IVec3(Vec3{0.0, 0.0, -1.0});
-        out.apex = true;
-        out.side = along.hi() < 0.0 ? tip : hull(across, tip);
-        formula = along.hi() < 0.0 ? tip : hull(abs(across), tip);
-      }
-      break;
-    }
-    default: {  // Torus
-      const IVec3 u = aim_radial(l);
-      const Interval m1 = sqrt(sqr(l.x) + sqr(l.y)) - Interval(g.big);
-      // From the tube's centre circle towards p: (away from the axis, along the axis).
-      const IVec3 w = aim(m1, l.z, Interval(0.0));
-      const Interval ring = Interval(g.big) + r * w.x;
-      q = {ring * u.x, ring * u.y, r * w.y};
-      n = {w.x * u.x, w.x * u.y, w.y};
-      out.side = sqrt(sqr(m1) + sqr(l.z)) - r;
-      formula = abs(out.side);
-      break;
-    }
+template <class R>
+FG_HD FootT<R> foot(const FaceT<R>& f, const P<R>& p) {
+  FootT<R> o;
+  o.ok = true;
+  o.rho = R(0);
+  o.stretch = R(0);
+  if (f.kind == kPlane) {
+    const R up = dot(p - f.o, f.z);
+    o.q = p - times(up, f.z);
+    o.dist = away(up);
+    return o;
   }
-  out.point = from_frame(g.frame, q);
-  out.normal = turned(g.frame, n);
-  // The closed form is the distance. The upper end also covers the point that is returned,
-  // which matters where a stand-in direction was used.
-  out.distance = Interval(formula.lo(), std::max(formula.hi(), norm(l - q).hi()));
-  return out;
+  Axial<R> a;
+  if (f.kind == kSphere) {
+    a.up = R(0);
+    a.flat = p - f.o;
+    a.rho = norm(a.flat);
+  } else {
+    a = axial(f.o, f.z, p);
+  }
+  o.rho = a.rho;
+  if (!(a.rho > R(0))) {
+    o.ok = false;
+    a.flat = across(f.z);
+  }
+  const P<R> u = o.ok ? times(R(1) / a.rho, a.flat) : a.flat;
+  const R by = o.ok ? R(1) / a.rho : R(kHuge);
+  if (f.kind == kCone) {
+    const R off = (a.rho - f.r) * f.c1 - a.up * f.s1;
+    const R along = a.rho * f.s1 + a.up * f.c1 + f.tip;
+    o.stretch = R(1) + away(off) * by;
+    if (!(along > R(0))) {  // the tip is the nearest point. It has an entry of its own
+      o.ok = false;
+      o.dist = length(off, along);
+      o.q = f.o - times(f.tip / f.c1, f.z);
+      return o;
+    }
+    o.dist = away(off);
+    o.q = p - times(off, times(f.c1, u) - times(f.s1, f.z));
+    return o;
+  }
+  if (f.kind == kTorus) {
+    const R m = a.rho - f.big;
+    const R t = length(m, a.up);
+    o.ok = o.ok && t > R(0);
+    const P<R> n = t > R(0) ? times(m / t, u) + times(a.up / t, f.z) : u;
+    o.dist = away(t - f.r);
+    o.q = p - times(t - f.r, n);
+    o.stretch = (f.big + f.r) * by + (t > R(0) ? f.r / t : R(kHuge));
+    return o;
+  }
+  o.dist = away(a.rho - f.r);
+  o.q = p - times(a.rho - f.r, u);
+  o.stretch = f.r * by;
+  return o;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[aim()]] - `calls` [EXTRACTED]
-- [[aim_radial()]] - `calls` [EXTRACTED]
-- [[cusp_side()]] - `calls` [INFERRED]
-- [[from_frame()]] - `calls` [EXTRACTED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[local()]] - `calls` [EXTRACTED]
-- [[prepare_torus_rings()]] - `calls` [INFERRED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
-- [[turned()]] - `calls` [EXTRACTED]
+- [[dot-operator()()_6]] - `calls` [INFERRED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[FaceT]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[across()]] - `calls` [EXTRACTED]
+- [[away()]] - `calls` [EXTRACTED]
+- [[axial()]] - `calls` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
+- [[face()]] - `calls` [EXTRACTED]
+- [[grow()_3]] - `calls` [INFERRED]
+- [[length()]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
+- [[times()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_11

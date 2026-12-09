@@ -49,7 +49,7 @@ struct Score {
 - [[bound_4]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[clearance]] - `defines` [EXTRACTED]
-- [[face_37]] - `defines` [EXTRACTED]
+- [[face_34]] - `defines` [EXTRACTED]
 - [[gouging_1]] - `defines` [EXTRACTED]
 - [[gx_2]] - `defines` [EXTRACTED]
 - [[gy_2]] - `defines` [EXTRACTED]
@@ -63,7 +63,7 @@ struct Score {
 - [[post()_2]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[solid_14]] - `defines` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 - [[unsure_2]] - `defines` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
 

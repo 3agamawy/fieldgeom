@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 303"
-location: "L51"
+community: "Community 335"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_303
+  - community/Community_335
 ---
 
 # count
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:51)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:134](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:134)
 
-```cpp
-  float band;              // the widest of the sides below it
-  std::uint32_t child[2];  // kNoTrim: a leaf
-  std::uint32_t first, count;
+```text
+  int count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TrimNode]] - `defines` [EXTRACTED]
+- [[State]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_303
+#graphify/code #graphify/EXTRACTED #community/Community_335

@@ -35,7 +35,7 @@ bool intersect(Interval& a, const Interval& b) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
-- [[point_at()]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

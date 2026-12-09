@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 290"
+community: "Community 232"
 location: "L151"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_290
+  - community/Community_232
 ---
 
 # F7: an import becomes one field (api::Scene): a FaceSet node per solid, unions for parts and components, a Transform per use
@@ -43,4 +43,4 @@ Open in VS Code: [docs/DECISIONS.md:152](vscode://file/C:/Users/3agamawy/fieldge
 - [[As built in step 2 an import becomes one field, apiScene]] - `references` [INFERRED]
 - [[Scene]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_290
+#graphify/rationale #graphify/INFERRED #community/Community_232

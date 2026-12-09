@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Diagnostics Counts"
-location: "L68"
+community: "Community 44"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_44
 ---
 
 # solid
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:68)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:144)
 
 ```cpp
-  std::shared_ptr<const Program> solid;
+  bool known = false;       // false: the patch does not belong to a solid of this scene
+  std::uint32_t part = 0;   // index into ImportResult::parts
+  std::uint32_t solid = 0;  // index into the part's Model::solids
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Pair]] - `defines` [EXTRACTED]
+- [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_44

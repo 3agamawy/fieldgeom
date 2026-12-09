@@ -42,12 +42,12 @@ def frustum_solid(name, c0, r0, r1, h):
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

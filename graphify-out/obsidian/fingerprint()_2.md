@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 212"
+community: "Community 41"
 location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_41
 ---
 
 # fingerprint()
@@ -47,16 +47,16 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_11]] - `references` [EXTRACTED]
+- [[Model_22]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[code_of()]] - `calls` [EXTRACTED]
+- [[code_of()_1]] - `calls` [EXTRACTED]
 - [[equation_text()]] - `calls` [INFERRED]
 - [[in_frame()]] - `calls` [EXTRACTED]
-- [[is_exact()]] - `calls` [INFERRED]
+- [[is_exact()_1]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
 - [[pointers_of()]] - `calls` [EXTRACTED]
 - [[seams_of()]] - `calls` [EXTRACTED]
 - [[seen_from()]] - `calls` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 50"
+community: "Community 84"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_84
 ---
 
 # .total()
@@ -26,10 +26,10 @@ tags:
 - [[dot-has_errors()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_5]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[write_summary()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_84

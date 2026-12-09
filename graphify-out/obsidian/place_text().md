@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 178"
+community: "Community 24"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_24
 ---
 
 # place_text()
@@ -36,7 +36,7 @@ std::string place_text(const Frame3& f) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[fingerprint()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[number()_3]] - `calls` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
+- [[number()_4]] - `calls` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_24

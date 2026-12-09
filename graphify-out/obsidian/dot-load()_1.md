@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 344"
+community: "Community 69"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_69
 ---
 
 # .load()
@@ -47,6 +47,6 @@ bool FormulaEvaluator::load(std::string& why) const {
 - [[dot-view()_1]] - `calls` [INFERRED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
+- [[string_95]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_69

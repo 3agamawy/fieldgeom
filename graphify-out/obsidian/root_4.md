@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 261"
-location: "L147"
+community: "Community 271"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_271
 ---
 
 # root
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:147)
+in [[scene_support.h]] · [tests/scene_support.h:332](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:332)
 
 ```cpp
-  std::uint32_t root = kNoComponent;  // the root component the patch is under, when there is one
+  NodeId root;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[Scene_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_271

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 61"
-location: "L41"
+community: "Community 94"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_94
 ---
 
 # closed
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:41)
+in [[curves.h]] · [src/boundary/curves.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:54)
 
 ```cpp
-  std::uint32_t misoriented_edges = 0;  // used twice in the same direction
-  std::uint32_t incomplete_faces = 0;   // faces whose boundary could not be read in full
-  bool closed = false;                  // none of the defects above
+  bool closed = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_94

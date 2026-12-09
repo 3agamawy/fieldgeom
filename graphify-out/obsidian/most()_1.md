@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 178"
+community: "Community 24"
 location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_24
 ---
 
 # most()
@@ -34,7 +34,7 @@ std::string most(const std::vector<std::string>& of, bool exact) {
 ## Connections
 - [[dot-leaf()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 108"
-location: "L40"
+community: "Community 12"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_12
 ---
 
 # a
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:40)
+in [[trim.cpp]] · [src/brep/trim.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:24)
 
 ```cpp
-  CurveKind kind = CurveKind::Line;  // Line, Circle or Ellipse
-  Frame3 frame;                      // line: origin + t * x
-  double a = 0.0;                    // circle: the radius. Ellipse: the half axis along x
+  IVec3 a;           // a point of the plane the path lies in
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stretch]] - `defines` [EXTRACTED]
+- [[Path]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_12

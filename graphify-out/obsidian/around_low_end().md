@@ -34,7 +34,7 @@ FG_HOT float around_low_end(const Step& l, float o, V q) {
 - [[beside()]] - `calls` [EXTRACTED]
 - [[beyond()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
-- [[foot()_2]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]

@@ -28,7 +28,7 @@ double box(const Vec3& p, const Vec3& lo, const Vec3& hi) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[known()]] - `calls` [EXTRACTED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]

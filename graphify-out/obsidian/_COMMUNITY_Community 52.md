@@ -19,7 +19,7 @@ Where its members come from:
 - [[RepInfo]] - code - src/step/reader_impl.h
 - [[Usage]] - code - src/step/reader_impl.h
 - [[built_]] - code - src/step/reader_impl.h
-- [[child_8]] - code - src/step/reader_impl.h
+- [[child_7]] - code - src/step/reader_impl.h
 - [[child_group]] - code - src/step/reader_impl.h
 - [[component_3]] - code - src/step/reader_impl.h
 - [[done]] - code - src/step/reader_impl.h
@@ -34,16 +34,16 @@ Where its members come from:
 - [[parent_3]] - code - src/step/reader_impl.h
 - [[parent_group]] - code - src/step/reader_impl.h
 - [[part_17]] - code - src/step/reader_impl.h
-- [[placed_9]] - code - src/step/reader_impl.h
+- [[placed_8]] - code - src/step/reader_impl.h
 - [[products]] - code - src/step/reader_impl.h
 - [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
-- [[solids_9]] - code - src/step/reader_impl.h
-- [[uint32_t_69]] - code
+- [[solids_10]] - code - src/step/reader_impl.h
+- [[uint32_t_66]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid_1]] - code - src/step/reader_impl.h
-- [[vector_99]] - code
+- [[vector_97]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,13 +54,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 108]]
 - 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[RepInfo]] - degree 11, connects to 4 communities
 - [[Mapped]] - degree 12, connects to 3 communities
+- [[RepInfo]] - degree 11, connects to 3 communities
 - [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_69]] - degree 7, connects to 2 communities
+- [[uint32_t_66]] - degree 7, connects to 2 communities
 - [[built_]] - degree 3, connects to 2 communities

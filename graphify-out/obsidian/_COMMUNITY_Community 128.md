@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 128
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,13 +22,16 @@ Where its members come from:
 - [[Reader_2]] - code
 - [[Surface_6]] - code
 - [[SweptSurfacesAreReadWithTheirCurveAndWay]] - code
-- [[TEST()_1]] - code - tests/reader_test.cpp
+- [[TEST()]] - code - tests/reader_test.cpp
+- [[TestParamInfo]] - code
 - [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
 - [[UnitVariantsAreTheSamePart]] - code
+- [[file_label()]] - code - tests/reader_test.cpp
 - [[import()]] - code - tests/reader_test.cpp
 - [[read_file()]] - code - tests/reader_test.cpp
+- [[size_t_6]] - code
 - [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_9]] - code
+- [[string_5]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -39,14 +42,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 102]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 102]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[TEST()_1]] - degree 16, connects to 2 communities
-- [[import()]] - degree 6, connects to 2 communities
-- [[string_9]] - degree 6, connects to 2 communities
+- [[TEST()]] - degree 16, connects to 3 communities
+- [[import()]] - degree 6, connects to 3 communities
+- [[file_label()]] - degree 5, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
-- [[read_file()]] - degree 5, connects to 1 community
+- [[string_5]] - degree 6, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 31
 ---
 
 # Community 98
 
-**Members:** 30 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -40,6 +40,7 @@ Where its members come from:
 - [[dot-setSlice()]] - code - apps/web/src/viewport.ts
 - [[dot-setSolid()]] - code - apps/web/src/viewport.ts
 - [[dot-show()]] - code - apps/web/src/viewport.ts
+- [[Cut]] - code - apps/web/src/viewport.ts
 - [[Unpacked_1]] - code - apps/web/src/data.ts
 - [[Vec]] - code - apps/web/src/data.ts
 - [[Viewport]] - code - apps/web/src/viewport.ts

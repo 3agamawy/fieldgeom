@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 193"
-location: "L1053"
+community: "Community 91"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_91
 ---
 
 # curves
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1053](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1053)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:161](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:161)
 
 ```cpp
-  std::vector<CurveT<double>> curves;
+  std::vector<PieceCurve> curves;       // the edges that are no line, circle or ellipse
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_91

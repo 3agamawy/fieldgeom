@@ -96,7 +96,7 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:673](vscode://file
 - [[curve()]] - `calls` [EXTRACTED]
 - [[distance_error()]] - `calls` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]
-- [[foot()_1]] - `calls` [EXTRACTED]
+- [[foot()]] - `calls` [EXTRACTED]
 - [[most()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]

@@ -1,24 +1,22 @@
 ---
 type: community
-members: 45
+members: 33
 ---
 
 # Diagnostic Severity
 
-**Members:** 45 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 33
-- [[api_test.cpp|tests/api_test.cpp]]: 12
+- names from outside the repository: 29
+- [[api_test.cpp|tests/api_test.cpp]]: 4
 <!-- context:end -->
 
 ## Members
-- [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[dot-info()_2]] - code - tests/api_test.cpp
 - [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - code
 - [[ADamagedFileIsReadAndSaysSo]] - code
 - [[ADamagedFileLoadsAsASceneWithoutAField]] - code
@@ -26,6 +24,7 @@ Where its members come from:
 - [[ADesignedPartRunsOnTheGraphicsCard]] - code
 - [[AFileThatIsNotThereFailsWithAMessage]] - code
 - [[AJobReportsProgressAndCanBeCancelled]] - code
+- [[AJobWithoutTheGraphicsCardSaysWhy]] - code
 - [[ALoadThatFailsOrIsCancelledPublishesNothing]] - code
 - [[AShapeFileLoadsAsTheFieldOfItsGraph]] - code
 - [[AToolIsCoveredByItsBalls]] - code
@@ -38,30 +37,19 @@ Where its members come from:
 - [[HasAVersionAndReadsStep]] - code
 - [[JobsRunSideBySide]] - code
 - [[LoadingGivesTheFieldOfTheFile]] - code
-- [[Query_1]] - code
 - [[ReadsFromMemoryAsFromAFile]] - code
-- [[Seen_1]] - code - tests/api_test.cpp
 - [[SimulationsKeepTheFixtureAndTryManyVersions]] - code
 - [[StatesHaveNames]] - code
 - [[TEST()_26]] - code - tests/api_test.cpp
-- [[TestImporter]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
 - [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - code
 - [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - code
-- [[atomic_1]] - code
-- [[cancelled_3]] - code - tests/api_test.cpp
 - [[data()_2]] - code - tests/api_test.cpp
-- [[finished]] - code - tests/api_test.cpp
-- [[ioImporter]] - code
-- [[promise]] - code
 - [[report_of()]] - code - tests/api_test.cpp
-- [[seen__1]] - code - tests/api_test.cpp
-- [[shared_ptr_33]] - code
 - [[some_points()]] - code - tests/api_test.cpp
-- [[started]] - code - tests/api_test.cpp
-- [[string_97]] - code
-- [[uint64_t_35]] - code
-- [[vector_107]] - code
+- [[string_93]] - code
+- [[uint64_t_34]] - code
+- [[vector_106]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,16 +59,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 266]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 274]]
+- 1 edge to [[_COMMUNITY_Community 296]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 3 communities
-- [[TEST()_26]] - degree 32, connects to 2 communities
+- [[TEST()_26]] - degree 33, connects to 4 communities
 - [[some_points()]] - degree 5, connects to 2 communities
 - [[report_of()]] - degree 4, connects to 2 communities
-- [[Seen_1]] - degree 8, connects to 1 community
+- [[uint64_t_34]] - degree 3, connects to 2 communities
+- [[data()_2]] - degree 3, connects to 1 community

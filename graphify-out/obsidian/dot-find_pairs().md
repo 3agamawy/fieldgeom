@@ -58,7 +58,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:181](vscode://file/C:
 - [[Active]] - `references` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_59]] - `references` [EXTRACTED]
-- [[vector_77]] - `references` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[vector_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

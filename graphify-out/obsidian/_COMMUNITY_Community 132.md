@@ -72,9 +72,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 131]]
-- 10 edges to [[_COMMUNITY_Community 318]]
-- 3 edges to [[_COMMUNITY_Community 82]]
+- 26 edges to [[_COMMUNITY_Community 131]]
+- 7 edges to [[_COMMUNITY_Community 82]]
 - 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 29]]
@@ -87,6 +86,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 269]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 93, connects to 13 communities
+- [[Engine]] - degree 93, connects to 12 communities
 - [[dot-Engine()]] - degree 2, connects to 1 community
 - [[dot-~Engine()]] - degree 2, connects to 1 community

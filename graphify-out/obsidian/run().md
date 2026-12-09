@@ -28,6 +28,7 @@ const run = async (code) => {
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
 - [[choose()]] - `calls` [EXTRACTED]
+- [[gpuShares()]] - `calls` [EXTRACTED]
 - [[press()]] - `calls` [EXTRACTED]
 - [[readout()]] - `calls` [EXTRACTED]
 - [[send()]] - `calls` [EXTRACTED]

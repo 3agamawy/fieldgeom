@@ -41,10 +41,10 @@ tags:
 - [[evaluate_with()]] - `calls` [INFERRED]
 - [[expect_bricks()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
-- [[frame_of()_1]] - `calls` [INFERRED]
+- [[frame_of()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[roots()]] - `calls` [INFERRED]
-- [[shape_of()_1]] - `calls` [INFERRED]
+- [[shape_of()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_22

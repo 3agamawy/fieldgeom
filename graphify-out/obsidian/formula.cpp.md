@@ -581,7 +581,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compileformula.h]] - `imports` [EXTRACTED]
 - [[make_formula()]] - `contains` [EXTRACTED]
-- [[shape_of()_1]] - `contains` [EXTRACTED]
+- [[shape_of()]] - `contains` [EXTRACTED]
 - [[step_of()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 

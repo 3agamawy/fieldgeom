@@ -25,9 +25,9 @@ std::string text_of(const fg::feature::Status& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Status_4]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[Status_5]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

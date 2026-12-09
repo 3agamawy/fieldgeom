@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 338"
+community: "Fixture Part Writers"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_338
+  - community/Fixture_Part_Writers
 ---
 
 # DependsOn
@@ -24,4 +24,4 @@ enum class RelationKind : std::uint8_t { Owns, DependsOn, AdjacentTo, PatternOf 
 ## Connections
 - [[RelationKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_338
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

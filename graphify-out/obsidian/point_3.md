@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 12"
-location: "L45"
+community: "Community 180"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_180
 ---
 
 # point
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:45)
+in [[query.h]] · [include/fieldgeom/query/query.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:47)
 
 ```cpp
+  bool started_inside = false;  // the ray starts in the material: the hit is its start
+  double t = 0.0;               // how far along the ray, mm
   Vec3 point;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PVertex]] - `defines` [EXTRACTED]
+- [[RayHit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_180

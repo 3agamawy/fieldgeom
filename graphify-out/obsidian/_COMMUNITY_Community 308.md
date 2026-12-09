@@ -18,15 +18,15 @@ Where its members come from:
 - [[dot-room()]] - code - bench/freeform_trial.cu
 - [[dot-~Memory()]] - code - bench/freeform_trial.cu
 - [[Memory_2]] - code - bench/freeform_trial.cu
-- [[Part_15]] - code
+- [[Part_13]] - code
 - [[all_2]] - code - bench/freeform_trial.cu
 - [[bad]] - code - bench/freeform_trial.cu
 - [[search()]] - code - bench/freeform_trial.cu
 - [[since()_3]] - code - bench/freeform_trial.cu
 - [[size_t_37]] - code
-- [[string_67]] - code
+- [[string_64]] - code
 - [[time_point_3]] - code
-- [[vector_82]] - code
+- [[vector_76]] - code
 
 ## Live Query (requires Dataview plugin)
 

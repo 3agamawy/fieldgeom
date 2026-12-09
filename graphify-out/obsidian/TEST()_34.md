@@ -47,6 +47,6 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[model_names()]] - `calls` [EXTRACTED]
 - [[read_model()]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()]] - `calls` [EXTRACTED]
+- [[walk()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

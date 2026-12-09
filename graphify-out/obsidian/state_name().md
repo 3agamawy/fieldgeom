@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 216"
+community: "Community 334"
 location: "L414"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_334
 ---
 
 # state_name()
@@ -38,8 +38,8 @@ std::string_view state_name(State s) {
 <!-- context:end -->
 
 ## Connections
-- [[State_6]] - `references` [EXTRACTED]
+- [[State_8]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_334

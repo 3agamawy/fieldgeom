@@ -22,7 +22,7 @@ Where its members come from:
 - [[open_5]] - code - bench/freeform_trial.h
 - [[side_16]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
-- [[uint8_t_4]] - code
+- [[uint8_t_3]] - code
 
 ## Live Query (requires Dataview plugin)
 

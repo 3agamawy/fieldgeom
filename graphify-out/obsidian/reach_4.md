@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 24"
-location: "L152"
+community: "Community 315"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_315
 ---
 
 # reach
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:152)
+in [[ray_test.cpp]] · [tests/ray_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:32)
 
 ```cpp
-  double reach = 1.0;
+  double reach;  // a ball of this radius around the centre holds the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Counter_1]] - `defines` [EXTRACTED]
+- [[Known]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_315

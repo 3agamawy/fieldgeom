@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 202"
+community: "Community 230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_230
 ---
 
 # string
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[BrickEnginebuild()]] - `references` [EXTRACTED]
-- [[BrickEnginecreate()]] - `references` [EXTRACTED]
-- [[BrickEngineempty()]] - `references` [EXTRACTED]
-- [[BrickEnginejoin()]] - `references` [EXTRACTED]
+- [[JsonError]] - `references` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_230

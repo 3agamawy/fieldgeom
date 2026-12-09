@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 12"
-location: "L169"
+community: "Community 137"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_137
 ---
 
 # slack
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:169](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:169)
+in [[simulator.h]] · [src/api/simulator.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:35)
 
 ```cpp
-  double flip = 1.0;   // -1: the solid is written inside out
-  double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
+    std::vector<std::shared_ptr<gpu::BrickEngine>> cards;  // or on every card
+    double slack = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[Solid_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_137

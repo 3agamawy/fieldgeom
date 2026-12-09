@@ -30,6 +30,6 @@ Frame3 inside(const Frame3& outer, double scale, const Frame3& f) {
 - [[fingerprint()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[to_world()_1]] - `calls` [INFERRED]
-- [[turned()_2]] - `calls` [EXTRACTED]
+- [[turned()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

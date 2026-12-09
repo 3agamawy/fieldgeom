@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.cpp"
+source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 251"
-location: "L93"
+community: "Community 182"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_182
 ---
 
 # error
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.cpp]] · [bench/harness.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:93)
+in [[brick_fine.h]] · [include/fieldgeom/brep/brick_fine.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h:27)
 
 ```cpp
-  std::string error;
+  P<double> mid;  // everything in `parts` is relative to this
+  double error;   // how far a piece may be off: rounding and the gaps of the file
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ParseOutcome]] - `defines` [EXTRACTED]
+- [[Fine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_182

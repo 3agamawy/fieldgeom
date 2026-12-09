@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 54"
-location: "L306"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:306](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:306)
+`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:317)
 
 ```cpp
 // ------------------------------------------------------------------------------ surface
@@ -50,7 +50,7 @@ struct SurfaceJob::Impl final : Job::Core {
            formula.plates.empty();
   }
   void draw(Way way, const compile::Program& program) {
-    const Chosen chosen(keeper.get(), scene, way, threads, use);
+    const Chosen chosen(keeper.get(), kNoCard, scene, way, threads, use);
     surface = mesh::extract(program, *chosen.evaluator, options, *this);
     chosen.report(use);
   }
@@ -70,17 +70,17 @@ struct SurfaceJob::Impl final : Job::Core {
 - [[dot-simple()]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
-- [[GpuUse]] - `references` [EXTRACTED]
+- [[GpuUse_2]] - `references` [EXTRACTED]
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[Surface_3]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[keeper_1]] - `defines` [EXTRACTED]
 - [[options_3]] - `defines` [EXTRACTED]
-- [[scene_25]] - `defines` [EXTRACTED]
+- [[scene_26]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
-- [[surface_21]] - `defines` [EXTRACTED]
-- [[threads_6]] - `defines` [EXTRACTED]
+- [[surface_19]] - `defines` [EXTRACTED]
+- [[threads_5]] - `defines` [EXTRACTED]
 - [[use_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

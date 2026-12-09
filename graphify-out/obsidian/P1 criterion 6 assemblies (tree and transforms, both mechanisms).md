@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 200"
+community: "Community 87"
 location: "L166"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_87
 ---
 
 # P1 criterion 6: assemblies (tree and transforms, both mechanisms)
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:166](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_200
+#graphify/concept #graphify/EXTRACTED #community/Community_87

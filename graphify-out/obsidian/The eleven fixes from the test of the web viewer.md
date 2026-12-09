@@ -34,6 +34,7 @@ tags:
 > | Start | | 1.90 s, 100%, 0% | 3.20 s, 99.888%, 0.112% |
 > | 1 | Box of the six frustum test solids beyond the true box: up to 31.5 mm → at most 7.5e-13 mm (mark 1e-9 mm plus the slack). One of the owner's parts: its drawing tolerance became about 12 times finer. Freeform part's box 20.020 x 41.070 x 19.800 → 20.020 x 40.393 x 19.800 mm | 1.85 s, 100%, 0% | 3.11 s, 99.902%, 0.098% |
 > | 2 | "Outline after" of a tab that comes back, in the browser test (outline first shown after 0.03 s, tab left for 5 s): 5.2 s → 0.03 s. A file opened 5 s after another: 0.03 s before and 0.04 s after (that part was right already) | page only, engine as after item 1 | page only, engine as after item 1 |
+> | 3 | What the page says about the GPU, in the browser test: nothing → "Solid — GPU: 100% of the points, processor: 0%" and the same line for a cut (bracket); started with `--no-gpu`: nothing → "Processor only: the engine was started without the graphics card", for the solid and the cut. Before, a job without the GPU gave no reason at all; exact answers now say "exact answers were asked for, which …
 
 Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:1)
 <!-- context:end -->

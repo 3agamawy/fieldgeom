@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[Arc]] - code - include/fieldgeom/brep/tessellate.h
-- [[a_6]] - code - include/fieldgeom/brep/tessellate.h
-- [[b_6]] - code - include/fieldgeom/brep/tessellate.h
+- [[a_5]] - code - include/fieldgeom/brep/tessellate.h
+- [[b_5]] - code - include/fieldgeom/brep/tessellate.h
 - [[frame_7]] - code - include/fieldgeom/brep/tessellate.h
 - [[t0_7]] - code - include/fieldgeom/brep/tessellate.h
 - [[t1_6]] - code - include/fieldgeom/brep/tessellate.h

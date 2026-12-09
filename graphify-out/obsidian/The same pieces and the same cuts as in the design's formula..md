@@ -24,6 +24,6 @@ From [[race.py|tools/race.py]] · [tools/race.py:64-66](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[walk()_2]] - `rationale_for` [EXTRACTED]
+- [[walk()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_68

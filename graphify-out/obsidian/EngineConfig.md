@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 109"
+community: "Community 88"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_88
 ---
 
 # EngineConfig
@@ -33,7 +33,7 @@ struct EngineConfig {
 - [[EngineEngine()]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[gpu]] - `defines` [EXTRACTED]
-- [[threads]] - `defines` [EXTRACTED]
+- [[gpu_1]] - `defines` [EXTRACTED]
+- [[threads_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_88

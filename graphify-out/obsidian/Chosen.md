@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 109"
-location: "L110"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,18 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:110)
+in [[engine.cpp]] · [src/api/engine.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:115)
 
 ```cpp
 // The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
+// Without a keeper, `without` says why.
 struct Chosen {
   std::shared_ptr<eval::Evaluator> evaluator;
   std::shared_ptr<CardEvaluator> card;
   GpuUse before;
 
-  Chosen(GpuKeeper* keeper, const std::shared_ptr<const Scene>& scene, Way way, unsigned threads,
-         GpuUse& use) {
-    if (keeper != nullptr) card = keeper->get(scene, way, threads, use.why);
+  Chosen(GpuKeeper* keeper, const char* without, const std::shared_ptr<const Scene>& scene, Way way,
+         unsigned threads, GpuUse& use) {
+    if (keeper != nullptr) {
+      card = keeper->get(scene, way, threads, use.why);
+    } else {
+      use.why = without;
+    }
     if (card != nullptr) {
       before = card->use();
       evaluator = card;
@@ -53,7 +58,7 @@ struct Chosen {
 - [[dot-report()_1]] - `method` [EXTRACTED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
-- [[GpuUse]] - `references` [EXTRACTED]
+- [[GpuUse_2]] - `references` [EXTRACTED]
 - [[before]] - `defines` [EXTRACTED]
 - [[card]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]

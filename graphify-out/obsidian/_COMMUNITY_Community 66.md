@@ -35,15 +35,15 @@ Where its members come from:
 - [[mid_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[most_cells]] - code - include/fieldgeom/brep/brick_tree.h
 - [[most_error_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[nodes_8]] - code - include/fieldgeom/brep/brick_tree.h
+- [[nodes_7]] - code - include/fieldgeom/brep/brick_tree.h
 - [[open_8]] - code - include/fieldgeom/brep/brick_tree.h
 - [[places_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[same_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[sides()_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[slack_7]] - code - include/fieldgeom/brep/brick_tree.h
+- [[slack_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tolerance_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[word_count]] - code - include/fieldgeom/brep/brick_tree.h
-- [[words_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[words_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[worth_1]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)

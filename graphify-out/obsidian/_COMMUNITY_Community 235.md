@@ -16,19 +16,16 @@ Where its members come from:
 ## Members
 - [[dot-__init__()_4]] - code - python/fieldgeom/__init__.py
 - [[dot-__init__()_5]] - code - python/fieldgeom/__init__.py
-- [[dot-clear()]] - code - python/fieldgeom/__init__.py
-- [[dot-distances()]] - code - python/fieldgeom/__init__.py
 - [[A ball-nosed tool, `length` from the tip to the holder. The nose is exact, the…]] - rationale - python/fieldgeom/__init__.py
 - [[A place (3 numbers), or an origin with x, y and z axes (4 by 3).]] - rationale - python/fieldgeom/__init__.py
 - [[A tool as balls x, y, z and radius, with the tip at 0 and the axis along z.…]] - rationale - python/fieldgeom/__init__.py
 - [[CDLL]] - code
 - [[Error]] - code - python/fieldgeom/__init__.py
+- [[Run by ctest python test_fieldgeom.py testsdata. The same module an AI…]] - rationale - python/test_fieldgeom.py
 - [[RuntimeError]] - code
-- [[The distances at points (n, 3), how far off each can be, and which are exact.…]] - rationale - python/fieldgeom/__init__.py
 - [[The engine says why it cannot do something.]] - rationale - python/fieldgeom/__init__.py
 - [[The quaternions that turn the tool's axis from +z to these directions.]] - rationale - python/fieldgeom/__init__.py
 - [[Tool]] - code - python/fieldgeom/__init__.py
-- [[True where the tool is certainly more than `margin` away at every step.]] - rationale - python/fieldgeom/__init__.py
 - [[__init__.py]] - code - python/fieldgeom/__init__.py
 - [[_doubles()]] - code - python/fieldgeom/__init__.py
 - [[_find()]] - code - python/fieldgeom/__init__.py
@@ -38,6 +35,9 @@ Where its members come from:
 - [[fieldgeom from Python load parts, ask distances, and simulate very many tool…]] - rationale - python/fieldgeom/__init__.py
 - [[ndarray]] - code
 - [[numpy]] - concept
+- [[pathlib]] - concept
+- [[sys]] - concept
+- [[test_fieldgeom.py]] - code - python/test_fieldgeom.py
 - [[turns_to()]] - code - python/fieldgeom/__init__.py
 
 ## Live Query (requires Dataview plugin)
@@ -48,14 +48,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 258]]
+- 10 edges to [[_COMMUNITY_Community 258]]
 - 4 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 326]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 326]]
+- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[__init__.py]] - degree 20, connects to 4 communities
-- [[numpy]] - degree 6, connects to 1 community
-- [[dot-distances()]] - degree 5, connects to 1 community
+- [[sys]] - degree 9, connects to 5 communities
+- [[__init__.py]] - degree 20, connects to 3 communities
+- [[test_fieldgeom.py]] - degree 6, connects to 1 community
+- [[_doubles()]] - degree 5, connects to 1 community
 - [[_frame()]] - degree 5, connects to 1 community
-- [[dot-__init__()_4]] - degree 5, connects to 1 community

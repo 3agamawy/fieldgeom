@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 252
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,15 +17,18 @@ Where its members come from:
 - [[Branch]] - code - apps/web/src/look.ts
 - [[Choice]] - code - apps/web/src/panels.tsx
 - [[Faces()]] - code - apps/web/src/panels.tsx
+- [[Fingerprint_2]] - code - apps/web/src/data.ts
 - [[Fold()]] - code - apps/web/src/panels.tsx
+- [[Issue]] - code - apps/web/src/data.ts
 - [[Issues()]] - code - apps/web/src/panels.tsx
+- [[Patch_1]] - code - apps/web/src/data.ts
 - [[Places()]] - code - apps/web/src/panels.tsx
 - [[Print()]] - code - apps/web/src/panels.tsx
 - [[Report()]] - code - apps/web/src/panels.tsx
-- [[Tree()_1]] - code - apps/web/src/panels.tsx
+- [[Tree()]] - code - apps/web/src/panels.tsx
+- [[View_3]] - code - apps/web/src/data.ts
 - [[panels.tsx]] - code - apps/web/src/panels.tsx
 - [[plural()]] - code - apps/web/src/panels.tsx
-- [[tree()]] - code - apps/web/src/look.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 4]]
+- 11 edges to [[_COMMUNITY_Community 4]]
 - 5 edges to [[_COMMUNITY_Community 107]]
 - 2 edges to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 93]]
@@ -43,6 +46,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[panels.tsx]] - degree 20, connects to 3 communities
 - [[Report()]] - degree 8, connects to 2 communities
-- [[Tree()_1]] - degree 6, connects to 2 communities
-- [[tree()]] - degree 4, connects to 1 community
-- [[Branch]] - degree 2, connects to 1 community
+- [[Tree()]] - degree 6, connects to 2 communities
+- [[View_3]] - degree 3, connects to 2 communities
+- [[Patch_1]] - degree 3, connects to 2 communities

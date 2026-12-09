@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 150"
+community: "Community 37"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_37
 ---
 
 # spline_point()
@@ -47,11 +47,11 @@ def spline_point(data, t):
 
 ## Connections
 - [[De Boor's scheme. A parameter beyond the range continues from the curve's other…]] - `rationale_for` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[sphere_bands_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_37

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 212"
+community: "Community 41"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_41
 ---
 
 # has_data()
@@ -25,11 +25,11 @@ bool has_data(const Model& m, const Curve& c) {
 
 ## Connections
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
-- [[Curve_11]] - `references` [EXTRACTED]
-- [[Model_11]] - `references` [EXTRACTED]
+- [[Curve_18]] - `references` [EXTRACTED]
+- [[Model_22]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[edge_text()]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[pointers_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_41

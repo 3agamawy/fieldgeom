@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 239"
-location: "L36"
+community: "Community 54"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_54
 ---
 
 # threads
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:36)
+in [[engine.cpp]] · [src/api/engine.cpp:320](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:320)
 
 ```cpp
-  std::string web;       // folder with the page. Empty: none
-  int port = 0;          // 0: any free one
-  unsigned threads = 1;  // for the engine's jobs
+  unsigned threads = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Config]] - `defines` [EXTRACTED]
+- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_54

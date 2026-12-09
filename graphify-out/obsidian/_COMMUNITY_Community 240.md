@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 13
 ---
 
 # Community 240
 
-**Members:** 16 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Feature]] - code - include/fieldgeom/graph/feature.h
-- [[FeatureId]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind()]] - code - src/graph/feature.cpp
-- [[Relation]] - code - include/fieldgeom/graph/feature.h
-- [[faces_9]] - code - include/fieldgeom/graph/feature.h
-- [[id_10]] - code - include/fieldgeom/graph/feature.h
-- [[inputs_1]] - code - include/fieldgeom/graph/feature.h
-- [[kind_13]] - code - include/fieldgeom/graph/feature.h
-- [[kind_14]] - code - include/fieldgeom/graph/feature.h
-- [[makers]] - code - include/fieldgeom/graph/feature.h
-- [[name_20]] - code - include/fieldgeom/graph/feature.h
-- [[note_3]] - code - include/fieldgeom/graph/feature.h
-- [[relations]] - code - include/fieldgeom/graph/feature.h
-- [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
-- [[to_4]] - code - include/fieldgeom/graph/feature.h
-- [[v_7]] - code - include/fieldgeom/graph/feature.h
+- [[FaceSet_10]] - code
+- [[FaceSet_11]] - code
+- [[FreeformTwin]] - code - tests/patch_test.cpp
+- [[GivesTheDistancesOfTheExactSolid]] - code
+- [[TEST_P()_1]] - code - tests/patch_test.cpp
+- [[TestWithParamconst char]] - code
+- [[expect_bricks()]] - code - tests/patch_test.cpp
+- [[expect_distance()]] - code - tests/shell_test.cpp
+- [[full_tier()]] - code - tests/brep_support.h
+- [[function_4]] - code
+- [[mt19937_64_6]] - code
+- [[shared_ptr_18]] - code
+- [[string_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,21 +36,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 338]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 5 edges to [[_COMMUNITY_Community 216]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 207]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 243]]
 
 ## Top bridge nodes
-- [[Feature]] - degree 24, connects to 8 communities
-- [[FeatureId]] - degree 11, connects to 6 communities
-- [[Relation]] - degree 6, connects to 2 communities
-- [[Featuresfind()]] - degree 4, connects to 2 communities
+- [[full_tier()]] - degree 13, connects to 9 communities
+- [[expect_bricks()]] - degree 11, connects to 6 communities
+- [[TEST_P()_1]] - degree 9, connects to 4 communities
+- [[expect_distance()]] - degree 9, connects to 4 communities
+- [[FreeformTwin]] - degree 3, connects to 1 community

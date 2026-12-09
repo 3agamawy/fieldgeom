@@ -512,7 +512,7 @@ Opening comment:
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [INFERRED]
 - [[TEST()_24]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
-- [[bits()]] - `contains` [EXTRACTED]
+- [[bits()_1]] - `contains` [EXTRACTED]
 - [[block_with_hole()_2]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]

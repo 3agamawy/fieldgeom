@@ -30,6 +30,6 @@ void open_browser(const std::string& url) {
 ## Connections
 - [[main()_7]] - `calls` [EXTRACTED]
 - [[servicemain.cpp]] - `contains` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
+- [[string_68]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_327

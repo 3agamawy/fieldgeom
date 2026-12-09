@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 17
 ---
 
 # Community 278
 
-**Members:** 21 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-corner()]] - code - src/boundary/table.cpp
 - [[dot-find()_7]] - code - src/boundary/table.cpp
-- [[dot-meeting()]] - code - src/boundary/table.cpp
 - [[dot-next()]] - code - src/boundary/table.cpp
-- [[dot-stretches()]] - code - src/boundary/table.cpp
-- [[Curve_15]] - code
 - [[Kept]] - code - src/boundary/table.cpp
 - [[MemoryImpl]] - code - src/boundary/table.cpp
 - [[Split]] - code - src/boundary/curves.h
-- [[add()_2]] - code - src/boundary/table.cpp
+- [[add()_1]] - code - src/boundary/table.cpp
 - [[before_3]] - code - src/boundary/table.cpp
 - [[cuts_1]] - code - src/boundary/table.cpp
 - [[key_of()]] - code - src/boundary/table.cpp
 - [[meets]] - code - src/boundary/table.cpp
 - [[mutex_4]] - code
-- [[mutex_11]] - code - src/boundary/table.cpp
+- [[mutex_10]] - code - src/boundary/table.cpp
 - [[now]] - code - src/boundary/table.cpp
 - [[slope]] - code - src/boundary/curves.h
-- [[string_60]] - code
+- [[string_56]] - code
 - [[t_4]] - code - src/boundary/curves.h
 - [[unordered_map_4]] - code
 
@@ -44,16 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 20]]
-- 10 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 320]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[add()_2]] - degree 10, connects to 4 communities
-- [[dot-stretches()]] - degree 12, connects to 2 communities
+- [[add()_1]] - degree 10, connects to 5 communities
 - [[MemoryImpl]] - degree 11, connects to 2 communities
-- [[dot-meeting()]] - degree 8, connects to 2 communities
 - [[Split]] - degree 5, connects to 2 communities
+- [[key_of()]] - degree 5, connects to 2 communities
+- [[dot-find()_7]] - degree 3, connects to 1 community

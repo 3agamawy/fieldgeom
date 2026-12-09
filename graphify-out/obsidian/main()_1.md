@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/main.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 225"
-location: "L13"
+community: "Community 222"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_222
 ---
 
 # main()
@@ -14,27 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgmain.cpp]] · [apps/fg/main.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/main.cpp:13)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:584](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:584)
 
 ```cpp
 int main(int argc, char** argv) {
-#ifdef _WIN32
-  // Reports are the same bytes on every platform: no translation of line ends.
-  _setmode(_fileno(stdout), _O_BINARY);
-#endif
-  std::vector<std::string> args;
-  for (int i = 1; i < argc; ++i) args.emplace_back(argv[i]);
-  std::string out;
-  std::string err;
-  const int code = fg::cli::run(args, out, err);
-  std::fwrite(out.data(), 1, out.size(), stdout);
-  std::fwrite(err.data(), 1, err.size(), stderr);
-  return code;
+  Settings settings;
+  bool good = true;
+  for (int i = 1; i < argc; ++i) {
+    const std::string arg = argv[i];
+    if (arg == "--points" && i + 1 < argc) {
+      settings.points = std::strtoull(argv[++i], nullptr, 10);
+    } else if (arg == "--check" && i + 1 < argc) {
+      settings.check = std::strtoull(argv[++i], nullptr, 10);
+    } else {
+      good = run(arg, settings) && good;
+    }
+  }
+  return good ? 0 : 1;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[fgmain.cpp]] - `contains` [EXTRACTED]
+- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
+- [[run()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_222

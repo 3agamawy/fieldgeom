@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 168"
+community: "Community 78"
 location: "L669"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_78
 ---
 
 # What each status promises: certified, bound-only, unknown
@@ -31,4 +31,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `references` [EXTRACTED]
 - [[Pei 2026 Witnessed Boolean Contracts (preprint)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_168
+#graphify/concept #graphify/EXTRACTED #community/Community_78

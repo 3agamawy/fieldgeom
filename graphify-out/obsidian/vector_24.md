@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 149"
+community: "Community 151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_151
 ---
 
 # vector
@@ -17,7 +17,17 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `references` [EXTRACTED]
-- [[Header]] - `references` [EXTRACTED]
+- [[dot-corners()_3]] - `references` [EXTRACTED]
+- [[dot-first()]] - `references` [EXTRACTED]
+- [[dot-freeform()_1]] - `references` [EXTRACTED]
+- [[dot-inner_uses()]] - `references` [EXTRACTED]
+- [[dot-read_loops()]] - `references` [EXTRACTED]
+- [[Builder_2]] - `references` [EXTRACTED]
+- [[CrossingSearch]] - `references` [EXTRACTED]
+- [[Dump]] - `references` [EXTRACTED]
+- [[NearEdges]] - `references` [EXTRACTED]
+- [[apex_side()]] - `references` [EXTRACTED]
+- [[face_box()]] - `references` [EXTRACTED]
+- [[grow()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_151

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 35"
-location: "L65"
+community: "Community 34"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_34
 ---
 
 # TEST()
@@ -14,42 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:180](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Eval.TheTapeAgreesWithAPlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
-- [`Eval.WhatAResultPromisesHoldsOnRandomBooleanScenes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:85): P2 criterion 3. A result may be vague, but it may not be wrong: the surface is never nearer than a result says, a certified distance is the distance, and the sign is the sign.
-- [`Eval.DeclaredClassesAreTrue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:155): P2 criterion 4. A side that the graph declares exact is exact with no help from the witness check, and a side declared a lower bound is at least that.
-- [`Eval.ACreaseIsNotClaimedExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:195): The known case where min/max is not the distance: outside the corner of an intersection.
-- [`Eval.TheBlockWithAHole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:224): P2 criterion 5, by hand.
-- [`Eval.UnionOfTwoSpheres`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:273)
-- [`Eval.OffsetsScaleAndComplement`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:309)
-- [`Eval.TouchingPartsReportABoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:355): P2 criterion 6: parts that touch tie, and a tie is never certified.
-- [`Eval.ABatchEqualsOnePointAtATimeForAnyNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:382)
-- [`Eval.RangesContainTheFieldOverABox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:410)
+- [`CurveEdges.EveryFaceWithSuchEdgesIsEvaluated`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180): ------------------------------------------------------------------------- preparation
+- [`CurveEdges.InTrimAgreesWithTheSlowTestOrCannotTell`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:204): ----------------------------------------------------------------------------- criterion 31
+- [`CurveEdges.SideAndDistanceAgreeWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:305): ----------------------------------------------------------------------------- criterion 32
+- [`CurveEdges.AJointOnAPathsPlaneIsCountedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:466): The planes through the middle of a model, along its axes, pass through the joints between the pieces of its curves: the cross hole's fitted curves have joints at y = 3 and y = -3 on the plane z = 0, and an arc written as a B-spline curve has one every quarter turn. A path in such a plane meets a curve exactly at a joint, and both pieces that meet there report it. Found after part 2d (A9): the answer was then certain but up to 2.5 mm wide.
+- [`CurveEdges.ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:507)
+- [`CurveEdges.QueryTimeWithSuchEdgesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:625): --------------------------------------------------------------- reported, without a gate What a query costs on a model whose edges are B-spline curves, against the same model with its lines and circles.
 <!-- context:end -->
 
 ## Connections
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - `references` [EXTRACTED]
-- [[ACreaseIsNotClaimedExact]] - `references` [EXTRACTED]
-- [[DeclaredClassesAreTrue]] - `references` [EXTRACTED]
-- [[Eval_1]] - `references` [EXTRACTED]
-- [[OffsetsScaleAndComplement]] - `references` [EXTRACTED]
-- [[RangesContainTheFieldOverABox]] - `references` [EXTRACTED]
-- [[TheBlockWithAHole]] - `references` [EXTRACTED]
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
-- [[TouchingPartsReportABoundOnly]] - `references` [EXTRACTED]
-- [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
+- [[ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy]] - `references` [EXTRACTED]
+- [[AJointOnAPathsPlaneIsCountedOnce]] - `references` [EXTRACTED]
+- [[CurveEdges]] - `references` [EXTRACTED]
+- [[EveryFaceWithSuchEdgesIsEvaluated]] - `references` [EXTRACTED]
+- [[InTrimAgreesWithTheSlowTestOrCannotTell]] - `references` [EXTRACTED]
+- [[QueryTimeWithSuchEdgesIsReported]] - `references` [EXTRACTED]
+- [[SideAndDistanceAgreeWithTheTwin]] - `references` [EXTRACTED]
+- [[as_splines()]] - `calls` [EXTRACTED]
+- [[ask_refused()]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
-- [[build()_1]] - `calls` [EXTRACTED]
-- [[changes_sign_near()]] - `calls` [INFERRED]
-- [[eval_test.cpp]] - `contains` [EXTRACTED]
+- [[cases()_1]] - `calls` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
+- [[face_loops()]] - `calls` [INFERRED]
+- [[faces_of()]] - `calls` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[half_width()]] - `calls` [EXTRACTED]
+- [[has()_2]] - `calls` [EXTRACTED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[nearest_face()]] - `calls` [INFERRED]
+- [[on_twin_surface()]] - `calls` [INFERRED]
 - [[plain_field()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[random_scene()]] - `calls` [INFERRED]
-- [[surface_cloud()]] - `calls` [INFERRED]
+- [[solid_points()]] - `calls` [INFERRED]
+- [[surface_point()]] - `calls` [INFERRED]
+- [[to_boundary()]] - `calls` [INFERRED]
+- [[twin_of()]] - `calls` [INFERRED]
+- [[winding()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_34

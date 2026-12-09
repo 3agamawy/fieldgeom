@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 91"
-location: "L35"
+community: "Community 46"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_46
 ---
 
 # Clock
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:35)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:22)
 
 ```cpp
 using Clock = std::chrono::steady_clock;
@@ -22,6 +22,6 @@ using Clock = std::chrono::steady_clock;
 <!-- context:end -->
 
 ## Connections
-- [[speed_check.cpp]] - `contains` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_46

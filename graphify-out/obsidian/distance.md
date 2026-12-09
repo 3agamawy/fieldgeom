@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 118"
-location: "L92"
+community: "Community 207"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_207
 ---
 
 # distance
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:92)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:264)
 
 ```cpp
-  Interval field;  // contains the value of the min/max expression at the point
-  Interval
-      distance;  // contains the true signed distance; an end is infinite where nothing is known
+  double distance = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[Brute_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_207

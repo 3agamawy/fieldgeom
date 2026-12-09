@@ -36,14 +36,14 @@ FG_HOT void read(Slot& out, const Step& l, std::uint32_t step, const Point& p) {
 - [[active_in()]] - `calls` [EXTRACTED]
 - [[beside()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
-- [[foot()_2]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
 - [[into()]] - `calls` [EXTRACTED]
 - [[longest()]] - `calls` [EXTRACTED]
 - [[near_of()_1]] - `calls` [EXTRACTED]
 - [[off_at()]] - `calls` [EXTRACTED]
 - [[out_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_214

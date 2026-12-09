@@ -487,7 +487,7 @@ Recent commits:
 - [[low()]] - `contains` [EXTRACTED]
 - [[merge()]] - `contains` [EXTRACTED]
 - [[parameter_of()_1]] - `contains` [EXTRACTED]
-- [[point_at()_2]] - `contains` [EXTRACTED]
+- [[point_at()_1]] - `contains` [EXTRACTED]
 - [[point_on()]] - `contains` [EXTRACTED]
 - [[reach_of()_1]] - `contains` [EXTRACTED]
 - [[spline_polyline()]] - `contains` [EXTRACTED]

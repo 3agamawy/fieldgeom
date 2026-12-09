@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 315"
-location: "L32"
+community: "Community 91"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_91
 ---
 
 # reach
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:32)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:170](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:170)
 
 ```cpp
-  double reach;  // a ball of this radius around the centre holds the part
+  double flip = 1.0;   // -1: the solid is written inside out
+  double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
+  double reach = 0.0;  // the largest coordinate of the solid, for that rounding
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Known]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_91

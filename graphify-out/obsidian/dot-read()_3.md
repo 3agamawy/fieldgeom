@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 266"
-location: "L189"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::Core::read` · in [[engine.cpp]] · [src/api/engine.cpp:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:189)
+`fg::api::Job::Core::read` · in [[engine.cpp]] · [src/api/engine.cpp:198](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:198)
 
 ```cpp
   // Reads `from` with the importer that knows it. Only a finished import is handed out.

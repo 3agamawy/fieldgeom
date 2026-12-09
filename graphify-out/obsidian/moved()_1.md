@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 190"
-location: "L51"
+community: "Community 163"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_163
 ---
 
 # moved()
@@ -14,19 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:51)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:165)
 
 ```cpp
-Control moved(const Control& c, const Vec3& by) {
-  return {c.x + c.w * by.x, c.y + c.w * by.y, c.z + c.w * by.z, c.w};
+FG_HOT Point moved(const Point& p, V d) {
+  Point q;
+  float rest = 0.0F;
+  q.hi.x = exact_sum(p.hi.x, d.x, rest);
+  q.lo.x = p.lo.x + rest;
+  q.hi.y = exact_sum(p.hi.y, d.y, rest);
+  q.lo.y = p.lo.y + rest;
+  q.hi.z = exact_sum(p.hi.z, d.z, rest);
+  q.lo.z = p.lo.z + rest;
+  return q;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Control]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[from_extrusion()]] - `calls` [EXTRACTED]
-- [[patch.cpp]] - `contains` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
+- [[Point]] - `references` [EXTRACTED]
+- [[V]] - `references` [EXTRACTED]
+- [[close_look()]] - `calls` [EXTRACTED]
+- [[exact_sum()]] - `calls` [EXTRACTED]
+- [[finish()]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[rim_look()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_163

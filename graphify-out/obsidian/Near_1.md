@@ -30,7 +30,7 @@ struct Near {
 ## Connections
 - [[V]] - `references` [EXTRACTED]
 - [[e_2]] - `defines` [EXTRACTED]
-- [[face_17]] - `defines` [EXTRACTED]
+- [[face_12]] - `defines` [EXTRACTED]
 - [[hair]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[to_3]] - `defines` [EXTRACTED]

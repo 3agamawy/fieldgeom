@@ -30,8 +30,8 @@ struct Foot {
 ## Connections
 - [[V]] - `references` [EXTRACTED]
 - [[at_16]] - `defines` [EXTRACTED]
-- [[face_16]] - `defines` [EXTRACTED]
-- [[out_6]] - `defines` [EXTRACTED]
+- [[face_11]] - `defines` [EXTRACTED]
+- [[out_4]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[uint32_t_38]] - `references` [EXTRACTED]
 

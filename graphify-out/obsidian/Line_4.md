@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 18"
-location: "L28"
+community: "Community 237"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_237
 ---
 
 # line
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:28)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:98)
 
 ```cpp
-  std::vector<JsonValue> items;  // Array
-  std::vector<std::pair<std::string, JsonValue>> members;  // Object, in the order of the text
-  std::uint32_t line = 0;                                  // where the value starts, from 1
+  std::uint64_t id;    // 0: any instance
+  std::uint32_t line;  // 0: any line
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonValue]] - `defines` [EXTRACTED]
+- [[XDiag]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_237

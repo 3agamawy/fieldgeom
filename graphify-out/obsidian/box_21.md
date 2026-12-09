@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 74"
-location: "L58"
+community: "Community 91"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_91
 ---
 
 # box
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:58)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:63)
 
 ```cpp
-  Box3 box;
+  std::uint8_t uses = 0;  // more than 2: the surface touches itself along the edge. 255: or more
+  bool seam = false;      // used twice by one face: it lies inside that face and bounds nothing
+  Box3 box;               // contains the stretch and the two vertex points
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_91

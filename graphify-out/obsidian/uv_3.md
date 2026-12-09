@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 340"
+community: "Community 286"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_340
+  - community/Community_286
 ---
 
 # uv
@@ -24,4 +24,4 @@ in [[freeform_trial.cu]] · [bench/freeform_trial.cu:42](vscode://file/C:/Users/
 ## Connections
 - [[Spot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_340
+#graphify/code #graphify/EXTRACTED #community/Community_286

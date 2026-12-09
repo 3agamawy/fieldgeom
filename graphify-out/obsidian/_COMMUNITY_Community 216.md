@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 17
 ---
 
 # Community 216
 
-**Members:** 12 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-face()_2]] - code - src/feature/check.cpp
-- [[dot-of()_1]] - code - src/feature/check.cpp
-- [[State_6]] - code
-- [[Status_7]] - code
-- [[check()_2]] - code - src/feature/check.cpp
-- [[face_text()]] - code - src/feature/check.cpp
-- [[node_text()]] - code - src/feature/check.cpp
-- [[note()]] - code - src/feature/check.cpp
-- [[rank()]] - code - src/feature/check.cpp
-- [[state_name()]] - code - src/feature/check.cpp
-- [[string_43]] - code
-- [[string_view_17]] - code
+- [[As]] - code - tests/patch_test.cpp
+- [[Face_13]] - code
+- [[Model_9]] - code
+- [[Splines_1]] - code - tests/patch_test.cpp
+- [[Swept]] - code - tests/patch_test.cpp
+- [[basis()_1]] - code - tests/patch_test.cpp
+- [[draw()]] - code - tests/patch_test.cpp
+- [[expect_body()]] - code - tests/patch_test.cpp
+- [[mt19937_64_5]] - code
+- [[rewrite()]] - code - tests/patch_test.cpp
+- [[sheet()]] - code - tests/patch_test.cpp
+- [[size_t_17]] - code
+- [[some_knots()]] - code - tests/patch_test.cpp
+- [[to_points()]] - code - tests/patch_test.cpp
+- [[uint32_t_39]] - code
+- [[vector_47]] - code
+- [[wavy_block()]] - code - tests/patch_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,19 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 238]]
-- 4 edges to [[_COMMUNITY_Community 265]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 175]]
+- 5 edges to [[_COMMUNITY_Community 240]]
+- 2 edges to [[_COMMUNITY_Community 339]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[dot-face()_2]] - degree 11, connects to 4 communities
-- [[check()_2]] - degree 7, connects to 4 communities
-- [[dot-of()_1]] - degree 10, connects to 3 communities
-- [[node_text()]] - degree 6, connects to 2 communities
-- [[face_text()]] - degree 5, connects to 2 communities
+- [[expect_body()]] - degree 8, connects to 4 communities
+- [[draw()]] - degree 9, connects to 3 communities
+- [[rewrite()]] - degree 8, connects to 3 communities
+- [[vector_47]] - degree 6, connects to 3 communities
+- [[sheet()]] - degree 8, connects to 2 communities

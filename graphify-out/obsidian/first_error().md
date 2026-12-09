@@ -29,9 +29,9 @@ std::string first_error(std::initializer_list<std::string> errors) {
 <!-- context:end -->
 
 ## Connections
-- [[check()_3]] - `calls` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
 - [[initializer_list_1]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

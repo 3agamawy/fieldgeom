@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 35"
-location: "L332"
+community: "Community 57"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_57
 ---
 
 # root
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:332](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:332)
+in [[history.h]] · [include/fieldgeom/graph/history.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:45)
 
 ```cpp
+struct SetRoot {  // "graph.set_root"
   NodeId root;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene_1]] - `defines` [EXTRACTED]
+- [[SetRoot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_57

@@ -69,8 +69,8 @@ class DesignFaces {
 - [[mutex_5]] - `references` [EXTRACTED]
 - [[mutex__5]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
-- [[string_85]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
+- [[string_81]] - `references` [EXTRACTED]
 - [[tried__1]] - `defines` [EXTRACTED]
 - [[why__1]] - `defines` [EXTRACTED]
 

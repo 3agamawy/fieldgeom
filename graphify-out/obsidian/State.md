@@ -58,7 +58,7 @@ struct State {
 ## Connections
 - [[dot-add()_4]] - `method` [EXTRACTED]
 - [[best]] - `defines` [EXTRACTED]
-- [[count_13]] - `defines` [EXTRACTED]
+- [[count_12]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[hi_17]] - `defines` [EXTRACTED]
 - [[lo_18]] - `defines` [EXTRACTED]

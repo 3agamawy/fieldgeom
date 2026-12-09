@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 218"
+community: "Community 176"
 location: "L924"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_176
 ---
 
 # A number as the exchange format writes a REAL: digits, a full stop, optional…
@@ -31,4 +31,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[real()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_218
+#graphify/rationale #graphify/EXTRACTED #community/Community_176

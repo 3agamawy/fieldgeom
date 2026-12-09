@@ -31,14 +31,14 @@ Where its members come from:
 - [[axial()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[beaten()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[brick_parts.h]] - code - include/fieldgeom/brep/brick_parts.h
-- [[cross()_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[cross()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[curve()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[distance_error()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[entry()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[face()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[feet_of()]] - code - include/fieldgeom/brep/brick_parts.h
-- [[foot()_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[foot()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[held()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[least()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[length()]] - code - include/fieldgeom/brep/brick_parts.h
@@ -51,9 +51,9 @@ Where its members come from:
 - [[spread()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[times()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[upper]] - code - include/fieldgeom/brep/brick_parts.h
-- [[x_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[y_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[z_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x]] - code - include/fieldgeom/brep/brick_parts.h
+- [[y]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_1]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,13 +65,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 18 edges to [[_COMMUNITY_Community 106]]
 - 17 edges to [[_COMMUNITY_Community 95]]
-- 6 edges to [[_COMMUNITY_Community 182]]
 - 6 edges to [[_COMMUNITY_Community 269]]
+- 4 edges to [[_COMMUNITY_Community 182]]
 - 4 edges to [[_COMMUNITY_Community 120]]
 - 3 edges to [[_COMMUNITY_Community 195]]
 - 2 edges to [[_COMMUNITY_Community 198]]
 - 2 edges to [[_COMMUNITY_Community 201]]
 - 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 39]]
@@ -85,4 +86,4 @@ SORT file.name ASC
 - [[brick_parts.h]] - degree 40, connects to 12 communities
 - [[dot-beats()]] - degree 16, connects to 3 communities
 - [[near_to()]] - degree 16, connects to 2 communities
-- [[foot()_1]] - degree 14, connects to 2 communities
+- [[foot()]] - degree 14, connects to 2 communities

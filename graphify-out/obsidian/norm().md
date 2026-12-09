@@ -34,7 +34,7 @@ FG_HD R norm(const P<R>& a) {
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
-- [[foot()_1]] - `calls` [EXTRACTED]
+- [[foot()]] - `calls` [EXTRACTED]
 - [[near_to()]] - `calls` [EXTRACTED]
 - [[root()]] - `calls` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]

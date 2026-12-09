@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 280"
-location: "L446"
+community: "Community 38"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_38
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:446](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:446)
+in [[curves.cpp]] · [src/boundary/curves.cpp:245](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:245)
 
 ```cpp
-  std::size_t points = 200000;
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings_1]] - `defines` [EXTRACTED]
+- [[Walk]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_280
+#graphify/code #graphify/EXTRACTED #community/Community_38

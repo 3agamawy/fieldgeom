@@ -35,10 +35,10 @@ struct FormulaCard {
 - [[engine_9]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[loaded_2]] - `defines` [EXTRACTED]
-- [[mutex_10]] - `defines` [EXTRACTED]
+- [[mutex_9]] - `defines` [EXTRACTED]
 - [[mutex_3]] - `references` [EXTRACTED]
 - [[next_1]] - `defines` [EXTRACTED]
-- [[shared_ptr_6]] - `references` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[uint64_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_248

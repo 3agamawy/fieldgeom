@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[TrimNode]] - code - include/fieldgeom/brep/brick_patch.h
-- [[band_3]] - code - include/fieldgeom/brep/brick_patch.h
+- [[band_4]] - code - include/fieldgeom/brep/brick_patch.h
 - [[child_6]] - code - include/fieldgeom/brep/brick_patch.h
-- [[count_12]] - code - include/fieldgeom/brep/brick_patch.h
+- [[count_11]] - code - include/fieldgeom/brep/brick_patch.h
 - [[first_10]] - code - include/fieldgeom/brep/brick_patch.h
 - [[hi_15]] - code - include/fieldgeom/brep/brick_patch.h
 - [[lo_16]] - code - include/fieldgeom/brep/brick_patch.h

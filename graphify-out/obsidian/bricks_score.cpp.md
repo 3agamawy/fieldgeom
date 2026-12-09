@@ -250,6 +250,6 @@ Opening comment:
 - [[on_threads()]] - `contains` [EXTRACTED]
 - [[score()]] - `contains` [EXTRACTED]
 - [[settle()_1]] - `contains` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 189"
 location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_189
 ---
 
 # .has_ends()
@@ -29,4 +29,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:353](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_189

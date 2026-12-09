@@ -27,7 +27,7 @@ FG_HOT float max_of(float a, float b) { return a < b ? b : a; }
 - [[around_low_end()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
-- [[foot()_2]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
 - [[foot_on()]] - `calls` [INFERRED]
 - [[from_afar()]] - `calls` [INFERRED]
 - [[greatest()]] - `calls` [EXTRACTED]

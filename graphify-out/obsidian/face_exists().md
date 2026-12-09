@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 265"
+community: "Community 334"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_334
 ---
 
 # face_exists()
@@ -30,9 +30,9 @@ bool face_exists(const compile::Leaf& leaf, std::uint32_t face) {
 
 ## Connections
 - [[dot-face()_2]] - `calls` [EXTRACTED]
-- [[Leaf_14]] - `references` [EXTRACTED]
+- [[Leaf_16]] - `references` [EXTRACTED]
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[uint32_t_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_334

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 325"
-location: "L38"
+community: "Community 54"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_54
 ---
 
 # mutex
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:38)
+in [[engine.cpp]] · [src/api/engine.cpp:215](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:215)
 
 ```cpp
-  std::vector<std::uint32_t> leaf;  // of each place
-  double slack = 0.0;               // what the gaps of the files add to every bound
   mutable std::mutex mutex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[JobCore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_325
+#graphify/code #graphify/EXTRACTED #community/Community_54

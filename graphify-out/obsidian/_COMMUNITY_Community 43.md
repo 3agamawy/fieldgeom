@@ -33,7 +33,7 @@ Where its members come from:
 - [[TheMapFindsAStepOfATenthOfAMillimetre]] - code
 - [[Unpacked]] - code - tests/service_test.cpp
 - [[WhatWasNotReadIsSaid]] - code
-- [[bits()_1]] - code - tests/service_test.cpp
+- [[bits()]] - code - tests/service_test.cpp
 - [[data_3]] - code - tests/service_test.cpp
 - [[header_3]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
@@ -41,14 +41,14 @@ Where its members come from:
 - [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
 - [[slurp()]] - code - tests/service_test.cpp
-- [[step()_1]] - code - tests/service_test.cpp
+- [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_84]] - code
+- [[string_80]] - code
 - [[testingTest]] - code
-- [[uint64_t_30]] - code
-- [[unique_ptr_16]] - code
+- [[uint64_t_27]] - code
+- [[unique_ptr_15]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_95]] - code
+- [[vector_90]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,8 +58,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 97]]
 - 3 edges to [[_COMMUNITY_Community 262]]
 - 1 edge to [[_COMMUNITY_Community 74]]
 

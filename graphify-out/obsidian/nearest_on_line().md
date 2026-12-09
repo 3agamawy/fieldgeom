@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 108"
+community: "Community 322"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_322
 ---
 
 # nearest_on_line()
@@ -44,14 +44,14 @@ Nearest nearest_on_line(const Stretch& st, const IVec3& p) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Nearest_2]] - `references` [EXTRACTED]
+- [[Nearest_5]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [EXTRACTED]
 - [[nearest_on()]] - `calls` [EXTRACTED]
-- [[point_at()]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_322

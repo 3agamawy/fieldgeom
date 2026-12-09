@@ -35,14 +35,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 235]]
 - 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 235]]
 
 ## Top bridge nodes
+- [[time]] - degree 9, connects to 3 communities
 - [[Json]] - degree 4, connects to 3 communities
-- [[time]] - degree 9, connects to 2 communities
 - [[samples_census.py]] - degree 8, connects to 2 communities
 - [[worker()]] - degree 6, connects to 2 communities
 - [[ask()_4]] - degree 4, connects to 1 community

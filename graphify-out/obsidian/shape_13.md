@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L78"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:78)
+in [[formula.cpp]] · [src/compile/formula.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:88)
 
 ```cpp
-  Shape shape;
+    Shape shape;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group_1]] - `defines` [EXTRACTED]
+- [[Plate]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

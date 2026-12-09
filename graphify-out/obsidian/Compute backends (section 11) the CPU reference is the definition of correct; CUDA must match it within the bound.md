@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 168"
+community: "Community 204"
 location: "L980"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_204
 ---
 
 # Compute backends (section 11): the CPU reference is the definition of correct; CUDA must match it within the bound
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1122](vscode://file/C:/Users/3agamawy/fie
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_168
+#graphify/rationale #graphify/EXTRACTED #community/Community_204

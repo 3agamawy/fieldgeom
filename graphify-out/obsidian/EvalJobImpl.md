@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 109"
-location: "L259"
+location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:259](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:259)
+`fg::api::EvalJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:268)
 
 ```cpp
 // ----------------------------------------------------------------------------- evaluate
@@ -38,7 +38,9 @@ struct EvalJob::Impl final : Job::Core {
     }
     // Without a certificate the caller asks for what min and max give by themselves.
     const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
-    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene, way, threads, use);
+    const bool quick = options.within_mm > 0.0;
+    const Chosen chosen(quick ? keeper.get() : nullptr, quick ? kNoCard : kExact, scene, way,
+                        threads, use);
     const eval::Evaluator* evaluator = chosen.evaluator.get();
     // In pieces, so that the job can be cancelled and can say how far it is.
     const std::size_t piece =
@@ -64,19 +66,19 @@ struct EvalJob::Impl final : Job::Core {
 - [[Core]] - `inherits` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
-- [[GpuUse]] - `references` [EXTRACTED]
-- [[Sample_18]] - `references` [EXTRACTED]
+- [[GpuUse_2]] - `references` [EXTRACTED]
+- [[Sample_4]] - `references` [EXTRACTED]
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[keeper]] - `defines` [EXTRACTED]
 - [[options_1]] - `defines` [EXTRACTED]
 - [[points_2]] - `defines` [EXTRACTED]
-- [[samples_1]] - `defines` [EXTRACTED]
+- [[samples_2]] - `defines` [EXTRACTED]
 - [[scene_4]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
-- [[threads_1]] - `defines` [EXTRACTED]
+- [[threads]] - `defines` [EXTRACTED]
 - [[use_1]] - `defines` [EXTRACTED]
-- [[vector_6]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

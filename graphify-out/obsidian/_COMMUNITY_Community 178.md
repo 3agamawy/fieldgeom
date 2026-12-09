@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 178
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-comment()]] - code - src/graph/fingerprint.cpp
-- [[dot-is_sum()]] - code - src/graph/fingerprint.cpp
-- [[dot-leaf()_1]] - code - src/graph/fingerprint.cpp
-- [[dot-write()_1]] - code - src/graph/fingerprint.cpp
-- [[Builder_3]] - code - src/graph/fingerprint.cpp
-- [[Writer]] - code - src/graph/fingerprint.cpp
-- [[along()_1]] - code - src/graph/fingerprint.cpp
-- [[from_axis()]] - code - src/graph/fingerprint.cpp
-- [[graphfingerprint.cpp]] - code - src/graph/fingerprint.cpp
-- [[most()_1]] - code - src/graph/fingerprint.cpp
-- [[no_cone]] - code - src/graph/fingerprint.cpp
-- [[number()_3]] - code - src/graph/fingerprint.cpp
-- [[out_4]] - code - src/graph/fingerprint.cpp
-- [[pieces_3]] - code - src/graph/fingerprint.cpp
-- [[place_text()]] - code - src/graph/fingerprint.cpp
-- [[plus()]] - code - src/graph/fingerprint.cpp
-- [[size_t_18]] - code
-- [[solids_4]] - code - src/graph/fingerprint.cpp
-- [[squared()]] - code - src/graph/fingerprint.cpp
-- [[string_30]] - code
-- [[too_many]] - code - src/graph/fingerprint.cpp
+- [[dot-range_of()]] - code - tools/gen_step_fixtures.py
+- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
+- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
+- [[Where edge number ei runs on its curve.]] - rationale - tools/gen_step_fixtures.py
+- [[Writes a B-spline curve. The keywords replace what the curve really has, for…]] - rationale - tools/gen_step_fixtures.py
+- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
+- [[edge_range()]] - code - tools/gen_step_fixtures.py
+- [[emit_solid()]] - code - tools/gen_step_fixtures.py
+- [[find()]] - code - tools/gen_step_fixtures.py
+- [[flag()]] - code - tools/gen_step_fixtures.py
+- [[grow()_1]] - code - tools/gen_step_fixtures.py
+- [[lengths()]] - code - tools/gen_step_fixtures.py
+- [[open_shell()]] - code - tools/gen_step_fixtures.py
+- [[pcurve()]] - code - tools/gen_step_fixtures.py
+- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
+- [[scaled()]] - code - tools/gen_step_fixtures.py
+- [[shell_stats()]] - code - tools/gen_step_fixtures.py
+- [[write_spline()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,19 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 187]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 8 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 218]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 176]]
 
 ## Top bridge nodes
-- [[graphfingerprint.cpp]] - degree 28, connects to 7 communities
-- [[Builder_3]] - degree 7, connects to 2 communities
-- [[place_text()]] - degree 5, connects to 2 communities
-- [[string_30]] - degree 12, connects to 1 community
-- [[dot-leaf()_1]] - degree 10, connects to 1 community
+- [[emit_solid()]] - degree 20, connects to 5 communities
+- [[write_spline()]] - degree 5, connects to 3 communities
+- [[scaled()]] - degree 6, connects to 2 communities
+- [[shell_stats()]] - degree 5, connects to 2 communities
+- [[edge_range()]] - degree 4, connects to 2 communities

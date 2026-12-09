@@ -32,22 +32,22 @@ struct Named {
 <!-- context:end -->
 
 ## Connections
-- [[Face_21]] - `references` [EXTRACTED]
+- [[Face_18]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
 - [[Node_8]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
-- [[Part_11]] - `references` [EXTRACTED]
+- [[Part_10]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[face_22]] - `defines` [EXTRACTED]
+- [[face_19]] - `defines` [EXTRACTED]
 - [[feature_1]] - `defines` [EXTRACTED]
-- [[info_1]] - `defines` [EXTRACTED]
+- [[info]] - `defines` [EXTRACTED]
 - [[name()]] - `references` [EXTRACTED]
 - [[node_9]] - `defines` [EXTRACTED]
 - [[occurrence_1]] - `defines` [EXTRACTED]
 - [[owner_2]] - `defines` [EXTRACTED]
-- [[part_12]] - `defines` [EXTRACTED]
+- [[part_11]] - `defines` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 - [[surface_12]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_256

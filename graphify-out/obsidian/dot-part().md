@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 222"
+community: "Community 140"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_140
 ---
 
 # .part()
@@ -39,10 +39,10 @@ tags:
 ## Connections
 - [[dot-add()_12]] - `calls` [EXTRACTED]
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
-- [[Part_9]] - `references` [EXTRACTED]
+- [[Part_8]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_140

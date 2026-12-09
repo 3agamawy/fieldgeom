@@ -42,6 +42,6 @@ bool Service::start() {
 - [[dot-SetUp()]] - `calls` [INFERRED]
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[thread_3]] - `calls` [EXTRACTED]
+- [[thread_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_262

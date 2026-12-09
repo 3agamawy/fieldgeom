@@ -28,7 +28,7 @@ struct Part {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[everything()]] - `references` [EXTRACTED]
-- [[graph_1]] - `defines` [EXTRACTED]
+- [[graph_2]] - `defines` [EXTRACTED]
 - [[part_of()]] - `references` [EXTRACTED]
 - [[parts()]] - `references` [EXTRACTED]
 - [[root_3]] - `defines` [EXTRACTED]

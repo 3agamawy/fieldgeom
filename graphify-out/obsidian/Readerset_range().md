@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 7"
+community: "Community 108"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_108
 ---
 
 # Reader::set_range()
@@ -104,9 +104,9 @@ void Reader::set_range(brep::Edge& e, Inst inst) {
 ## Connections
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
-- [[Edge_19]] - `references` [EXTRACTED]
+- [[Edge_4]] - `references` [EXTRACTED]
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_108

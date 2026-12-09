@@ -87,13 +87,13 @@ void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSet_20]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
-- [[Model_29]] - `references` [EXTRACTED]
+- [[Model_28]] - `references` [EXTRACTED]
 - [[TEST()_30]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
 - [[magnitude()]] - `calls` [EXTRACTED]
 - [[solid_points()]] - `calls` [INFERRED]
-- [[uint64_t_37]] - `references` [EXTRACTED]
+- [[uint64_t_34]] - `references` [EXTRACTED]
 - [[vector_110]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

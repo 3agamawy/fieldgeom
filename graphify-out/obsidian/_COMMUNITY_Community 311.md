@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 311
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Full]] - code - include/fieldgeom/brep/kernel.h
-- [[Half_1]] - code - include/fieldgeom/brep/kernel.h
-- [[Major]] - code - include/fieldgeom/brep/kernel.h
-- [[Minor]] - code - include/fieldgeom/brep/kernel.h
-- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
+- [[Engine_10]] - code
+- [[Model_18]] - code
+- [[edited()]] - code - apps/fg/model.cpp
+- [[load_model()]] - code - apps/fg/model.cpp
+- [[string_66]] - code
+- [[text_of()_2]] - code - apps/fg/model.cpp
+- [[vector_77]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[Sweep]] - degree 6, connects to 2 communities
+- [[load_model()]] - degree 12, connects to 7 communities
+- [[edited()]] - degree 7, connects to 3 communities
+- [[text_of()_2]] - degree 3, connects to 1 community

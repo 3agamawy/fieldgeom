@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[Sample]] - code - include/fieldgeom/prim/primitive.h
-- [[closest_4]] - code - include/fieldgeom/prim/primitive.h
-- [[face_29]] - code - include/fieldgeom/prim/primitive.h
-- [[gradient_4]] - code - include/fieldgeom/prim/primitive.h
-- [[uint32_t_63]] - code
-- [[value_7]] - code - include/fieldgeom/prim/primitive.h
+- [[closest_2]] - code - include/fieldgeom/prim/primitive.h
+- [[face_24]] - code - include/fieldgeom/prim/primitive.h
+- [[gradient_2]] - code - include/fieldgeom/prim/primitive.h
+- [[uint32_t_58]] - code
+- [[value_5]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 

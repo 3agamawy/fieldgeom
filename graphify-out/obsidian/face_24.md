@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 264"
-location: "L67"
+community: "Community 314"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_314
 ---
 
 # face
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:67)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:32)
 
 ```cpp
-      0.0;        // no surface is nearer than this, and neither is a face that is not evaluated
-  Vec3 gradient;  // unit vector: the direction in which the distance grows
-  std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
+  IVec3 closest;           // contains a point that is exactly on the surface: a nearest one
+  Vec3 gradient;           // unit vector, the direction in which the distance grows fastest
+  std::uint32_t face = 0;  // the face of the primitive that `closest` is on
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_314

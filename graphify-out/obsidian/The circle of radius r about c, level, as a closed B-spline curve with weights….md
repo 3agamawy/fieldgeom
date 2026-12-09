@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 150"
+community: "Community 37"
 location: "L789"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_37
 ---
 
 # The circle of radius r about c, level, as a closed B-spline curve with weights…
@@ -47,4 +47,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[circle_as_spline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_150
+#graphify/rationale #graphify/EXTRACTED #community/Community_37

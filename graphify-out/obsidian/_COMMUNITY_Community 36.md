@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 36
 ---
 
 # Community 36
 
-**Members:** 37 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -37,7 +37,6 @@ Where its members come from:
 - [[T6 Python bindings with nanobind]] - rationale - docs/DECISIONS.md
 - [[T7 clang-format 16 with a committed .clang-format]] - rationale - docs/DECISIONS.md
 - [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - rationale - docs/DECISIONS.md
-- [[Test layering which module may include which]] - concept - tests/CMakeLists.txt
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - concept - docs/specs/TEST_PLAN.md
 - [[Third-party components in use and planned, with their licences]] - concept - docs/DECISIONS.md
 - [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - concept - docs/ENVIRONMENT.md
@@ -60,26 +59,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 3]]
 - 4 edges to [[_COMMUNITY_Community 168]]
 - 4 edges to [[_COMMUNITY_Community 200]]
-- 4 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 251]]
-- 3 edges to [[_COMMUNITY_Community 293]]
+- 3 edges to [[_COMMUNITY_Community 204]]
+- 3 edges to [[_COMMUNITY_Community 280]]
+- 3 edges to [[_COMMUNITY_Community 47]]
 - 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 204]]
-- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 2]]
 - 2 edges to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[docsDECISIONS]] - degree 8, connects to 6 communities
-- [[testsCMakeLists.txt]] - degree 7, connects to 4 communities
+- [[testsCMakeLists.txt]] - degree 7, connects to 5 communities
 - [[Tooling decisions (T1 to T12)]] - degree 13, connects to 3 communities
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - degree 12, connects to 2 communities
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - degree 7, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 280
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-data()_1]] - code - include/fieldgeom/brep/face_set.h
-- [[Settings_1]] - code - bench/freeform_trial.cpp
-- [[check_1]] - code - bench/freeform_trial.cpp
-- [[main()_5]] - code - bench/freeform_trial.cpp
-- [[points_11]] - code - bench/freeform_trial.cpp
-- [[run()_6]] - code - bench/freeform_trial.cpp
-- [[size_t_33]] - code
-- [[string_62]] - code
-- [[timed()_1]] - code - bench/freeform_trial.cpp
+- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
+- [[CMakeLists.txt]] - document - CMakeLists.txt
+- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
+- [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
+- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
+- [[The benchmark harness is a library so that it can be unit tested]] - rationale - bench/CMakeLists.txt
+- [[The harness records the compiler and the build type with every run]] - concept - bench/CMakeLists.txt
+- [[benchCMakeLists.txt]] - document - bench/CMakeLists.txt
+- [[version()]] - code - src/version.cpp
+- [[version.cpp]] - code - src/version.cpp
+- [[version_string()]] - code - src/version.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,16 +34,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 222]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 234]]
+- 3 edges to [[_COMMUNITY_Community 270]]
+- 3 edges to [[_COMMUNITY_Community 289]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 251]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[run()_6]] - degree 9, connects to 4 communities
-- [[dot-data()_1]] - degree 4, connects to 3 communities
-- [[Settings_1]] - degree 6, connects to 2 communities
-- [[timed()_1]] - degree 4, connects to 2 communities
-- [[size_t_33]] - degree 3, connects to 1 community
+- [[CMakeLists.txt]] - degree 7, connects to 3 communities
+- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
+- [[The benchmark harness is a library so that it can be unit tested]] - degree 6, connects to 2 communities
+- [[version.cpp]] - degree 5, connects to 2 communities
+- [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities

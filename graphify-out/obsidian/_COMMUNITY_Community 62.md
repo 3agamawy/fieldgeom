@@ -23,16 +23,16 @@ Where its members come from:
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
 - [[Unknown_5]] - code - include/fieldgeom/io/importer.h
 - [[Unsupported_2]] - code - include/fieldgeom/io/importer.h
-- [[count_15]] - code - include/fieldgeom/io/importer.h
+- [[count_14]] - code - include/fieldgeom/io/importer.h
 - [[ignored_2]] - code - include/fieldgeom/io/importer.h
 - [[ignored_3]] - code - include/fieldgeom/io/importer.h
 - [[instances_3]] - code - include/fieldgeom/io/importer.h
-- [[kind_28]] - code - include/fieldgeom/io/importer.h
+- [[kind_27]] - code - include/fieldgeom/io/importer.h
 - [[reported_1]] - code - include/fieldgeom/io/importer.h
 - [[reported_2]] - code - include/fieldgeom/io/importer.h
 - [[treatment_1]] - code - include/fieldgeom/io/importer.h
 - [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_34]] - code
+- [[uint64_t_33]] - code
 - [[used_3]] - code - include/fieldgeom/io/importer.h
 - [[used_4]] - code - include/fieldgeom/io/importer.h
 
@@ -45,16 +45,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 284]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 67]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 266]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
 - [[CensusEntry]] - degree 14, connects to 4 communities
 - [[Accounting]] - degree 9, connects to 3 communities
 - [[Treatment]] - degree 8, connects to 2 communities
-- [[uint64_t_34]] - degree 4, connects to 2 communities
+- [[uint64_t_33]] - degree 4, connects to 2 communities
 - [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities

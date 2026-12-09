@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - src/boundary/curves.h
-- [[a_5]] - code - src/boundary/curves.h
-- [[b_5]] - code - src/boundary/curves.h
-- [[bezier_1]] - code - src/boundary/curves.h
-- [[closed_3]] - code - src/boundary/curves.h
-- [[f_2]] - code - src/boundary/curves.h
-- [[hi_13]] - code - src/boundary/curves.h
-- [[kind_20]] - code - src/boundary/curves.h
-- [[lo_14]] - code - src/boundary/curves.h
-- [[on_1]] - code - src/boundary/curves.h
-- [[uint32_t_57]] - code
-- [[vector_75]] - code
+- [[Ran]] - code - tests/cli_test.cpp
+- [[code_4]] - code - tests/cli_test.cpp
+- [[count()]] - code - tests/cli_test.cpp
+- [[err_4]] - code - tests/cli_test.cpp
+- [[next_text()]] - code - tests/cli_test.cpp
+- [[number_at()]] - code - tests/cli_test.cpp
+- [[out_7]] - code - tests/cli_test.cpp
+- [[run()_6]] - code - tests/cli_test.cpp
+- [[size_t_30]] - code
+- [[string_view_18]] - code
+- [[unbase64()]] - code - tests/cli_test.cpp
+- [[vector_67]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[Curve]] - degree 19, connects to 5 communities
+- [[count()]] - degree 5, connects to 3 communities
+- [[run()_6]] - degree 5, connects to 3 communities
+- [[Ran]] - degree 6, connects to 2 communities
+- [[next_text()]] - degree 4, connects to 2 communities
+- [[number_at()]] - degree 4, connects to 2 communities

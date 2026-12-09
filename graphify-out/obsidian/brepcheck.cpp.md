@@ -681,7 +681,7 @@ Recent commits:
 - [[parameter_of()]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[planar_area()]] - `contains` [EXTRACTED]
-- [[point_at()_1]] - `contains` [EXTRACTED]
+- [[point_at()]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]

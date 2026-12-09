@@ -34,7 +34,7 @@ inline bool has_kind(const Graph& g, NodeId id, Kind kind) {
 
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
-- [[Kind_25]] - `references` [EXTRACTED]
+- [[Kind_23]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[has_kind()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]

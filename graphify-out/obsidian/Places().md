@@ -40,7 +40,7 @@ function Places({ branch, ...rest }: { branch: Branch; view: View; chosen: Choic
 - [[Faces()]] - `calls` [EXTRACTED]
 - [[Fold()]] - `calls` [EXTRACTED]
 - [[Places()]] - `calls` [EXTRACTED]
-- [[Tree()_1]] - `calls` [EXTRACTED]
+- [[Tree()]] - `calls` [EXTRACTED]
 - [[panels.tsx]] - `contains` [EXTRACTED]
 - [[plural()]] - `calls` [EXTRACTED]
 

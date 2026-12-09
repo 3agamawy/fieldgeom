@@ -181,14 +181,14 @@ Opening comment:
 - [[Places()]] - `contains` [EXTRACTED]
 - [[Print()]] - `contains` [EXTRACTED]
 - [[Report()]] - `contains` [EXTRACTED]
-- [[Tree()_1]] - `contains` [EXTRACTED]
+- [[Tree()]] - `contains` [EXTRACTED]
 - [[View_3]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[plural()]] - `contains` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
-- [[tree()]] - `imports` [EXTRACTED]
+- [[tree()_1]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

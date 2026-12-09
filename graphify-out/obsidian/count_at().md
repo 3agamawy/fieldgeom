@@ -32,7 +32,7 @@ std::uint64_t count_at(const fg::io::ImportResult& r, const std::string& code, s
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[TEST()_28]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_144

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 28
 ---
 
 # Community 13
 
-**Members:** 21 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,19 +22,26 @@ Where its members come from:
 - [[FeatureLayer]] - code
 - [[Features_1]] - code
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
-- [[Sample_9]] - code
+- [[Sample_7]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
-- [[Status_4]] - code
-- [[TEST()_2]] - code - tests/feature_test.cpp
+- [[Shape_5]] - code
+- [[Status_5]] - code
+- [[TEST()_1]] - code - tests/feature_test.cpp
 - [[TheCatalogueHasEveryStandardKindOnce]] - code
 - [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
 - [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - code
+- [[block_with_hole()]] - code - tests/feature_test.cpp
+- [[compiled()]] - code - tests/feature_test.cpp
 - [[data()]] - code - tests/feature_test.cpp
+- [[must()]] - code - tests/feature_test.cpp
+- [[plate_with_two_holes()]] - code - tests/feature_test.cpp
 - [[same_bits()]] - code - tests/feature_test.cpp
+- [[shared_ptr_5]] - code
 - [[status_of()]] - code - tests/feature_test.cpp
 - [[stored()]] - code - tests/feature_test.cpp
-- [[string_10]] - code
+- [[string_6]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
+- [[vector_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,16 +51,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 284]]
-- 4 edges to [[_COMMUNITY_Community 310]]
+- 10 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 275]]
 - 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[TEST()_2]] - degree 26, connects to 6 communities
-- [[text_of()]] - degree 4, connects to 1 community
-- [[data()]] - degree 3, connects to 1 community
-- [[same_bits()]] - degree 3, connects to 1 community
-- [[status_of()]] - degree 3, connects to 1 community
+- [[TEST()_1]] - degree 26, connects to 5 communities
+- [[must()]] - degree 8, connects to 3 communities
+- [[block_with_hole()]] - degree 7, connects to 2 communities
+- [[compiled()]] - degree 5, connects to 2 communities
+- [[plate_with_two_holes()]] - degree 5, connects to 1 community

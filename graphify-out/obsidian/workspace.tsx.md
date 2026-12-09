@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 403 lines
+File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 411 lines
 
 Recent commits:
 
+- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
 - 2026-12-08 · `e046cb527` · web: a drawing goes on while another file is shown
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
@@ -28,7 +29,7 @@ Opening comment:
 // One model on the screen: the picture, its controls, and what the engine says about a spot.
 ```
 
-> [!abstract]- Full source (403 lines)
+> [!abstract]- Full source (411 lines)
 > ```text
 > // One model on the screen: the picture, its controls, and what the engine says about a spot.
 > import { useEffect, useMemo, useRef, useState } from 'react';
@@ -37,6 +38,8 @@ Opening comment:
 > import { api, finished } from './data.ts';
 > import type { Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
 > import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, mm, niceStep, plane, point, readPoint } from './look.ts';
+> import { gpuLine } from './gpu.ts';
+> import type { GpuUse } from './gpu.ts';
 > import { Report, Tree } from './panels.tsx';
 > import { Timings } from './timing.ts';
 > import { Viewport } from './viewport.ts';
@@ -225,10 +228,13 @@ Opening comment:
 >   const [depth, setDepth] = useState(0);
 >   const reach = depth || 1;
 >   const step = niceStep(reach / 5);
+>   // What the graphics card did for the cut on screen.
+>   const [cutGpu, setCutGpu] = useState<GpuUse | undefined>();
 >
 >   useEffect(() => {
 >     if (axis === null || !box || layer === 'none' || !view?.field.solid) {
 >       port.current?.setSlice(null, null);
+>       setCutGpu(undefined);
 >       return;
 >     }
 >     // A coarse picture first, then a fine one. A newer cut stops both.
@@ -245,6 +251,7 @@ Opening comment:
 >         }
 >         setDepth((d) => Math.max(d, deepest));
 >         port.current?.setSlice(s, r);
+>         setCutGpu(r.meta.gpu as GpuUse | undefined);
 >       }
 >       await learn();
 >       setCutting(false);
@@ -339,7 +346,7 @@ Opening comment:
 >   useEffect(() => { if (port.current) port.current.onClick = (ray, onMap) => void click(ray, onMap); });
 >
 >   const goTo = readPoint(typed);
->   const meta = solid?.meta as { note: string; tolerance: number; farthest: number; open: number; suspect: number; limited: boolean; no_bound: number } | undefined;
+>   const meta = solid?.meta as { note: string; tolerance: number; farthest: number; open: number; suspect: number; limited: boolean; no_bound: number; gpu?: GpuUse } | undefined;
 >   const mapMeta = map?.meta as { name: string; worst?: number; worst_bound?: number; worst_at?: Vec; unknown: number } | undefined;
 >   const seconds = (ms: number) => (ms / 1000).toFixed(ms < 10000 ? 2 : 0) + ' s';
 >
@@ -412,6 +419,8 @@ Opening comment:
 >                 {[...new Set([0.001, 0.01, 0.1, 1, 10, range])].sort((a, b) => a - b).map((r) => <option key={r} value={r}>{mm(r)}</option>)}
 >               </select> mm <button onClick={dropMap}>Close the map</button></div>
 >             </div>}
+>             {meta && <div className="dim" id="gpu-solid">Solid — {gpuLine(meta.gpu)}</div>}
+>             {cutGpu && axis !== null && layer !== 'none' && <div className="dim" id="gpu-cut">Cut — {gpuLine(cutGpu)}</div>}
 >             <div className="dim" id="times">
 >               {times.outline !== undefined && `Outline after ${seconds(times.outline)}`}
 >               {times.solid !== undefined && `, solid after ${seconds(times.solid)}`}
@@ -441,7 +450,8 @@ Opening comment:
 - [[BOUND_2]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
-- [[INSIDE_2]] - `imports` [EXTRACTED]
+- [[GpuUse_1]] - `imports` [EXTRACTED]
+- [[INSIDE_1]] - `imports` [EXTRACTED]
 - [[LAYER_NAMES]] - `contains` [EXTRACTED]
 - [[LESS_1]] - `imports` [EXTRACTED]
 - [[Layer]] - `imports` [EXTRACTED]
@@ -459,7 +469,7 @@ Opening comment:
 - [[Spot_1]] - `contains` [EXTRACTED]
 - [[Swatch()]] - `contains` [EXTRACTED]
 - [[Timings]] - `imports` [EXTRACTED]
-- [[Tree()_1]] - `imports` [EXTRACTED]
+- [[Tree()]] - `imports` [EXTRACTED]
 - [[Unpacked_1]] - `imports` [EXTRACTED]
 - [[Vec]] - `imports` [EXTRACTED]
 - [[View_3]] - `imports` [EXTRACTED]
@@ -474,6 +484,8 @@ Opening comment:
 - [[drawings]] - `contains` [EXTRACTED]
 - [[finished()]] - `imports` [EXTRACTED]
 - [[forget()]] - `contains` [EXTRACTED]
+- [[gpu.ts]] - `imports_from` [EXTRACTED]
+- [[gpuLine()]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `imports` [EXTRACTED]

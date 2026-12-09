@@ -29,7 +29,7 @@ FG_HD R length(R a, R b) {
 - [[dot-beats_ring()]] - `calls` [EXTRACTED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[foot()_1]] - `calls` [EXTRACTED]
+- [[foot()]] - `calls` [EXTRACTED]
 - [[near_to()]] - `calls` [EXTRACTED]
 - [[root()]] - `calls` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 12"
-location: "L69"
+community: "Community 188"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_188
 ---
 
 # child
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:69)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:163](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:163)
 
 ```cpp
-  std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
+    double band = 0.0;  // the widest of the sides below it
+    std::uint32_t child[2] = {kNoIndex, kNoIndex};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_1]] - `defines` [EXTRACTED]
+- [[Node2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_188

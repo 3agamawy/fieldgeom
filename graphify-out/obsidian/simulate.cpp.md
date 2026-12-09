@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/simulate.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_40
 ---
 
 # simulate.cpp
@@ -406,7 +406,7 @@ Recent commits:
 - [[simulate()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[text_of()_4]] - `contains` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/main.cpp"
 type: "code"
-community: "Community 251"
+community: "Community 304"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_304
 ---
 
 # probe_model()
@@ -81,8 +81,8 @@ void probe_model(fg::bench::Context& ctx, const char* file) {
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[dot-metric()]] - `calls` [INFERRED]
 - [[dot-no_accuracy()]] - `calls` [INFERRED]
-- [[Context_3]] - `references` [EXTRACTED]
+- [[Context_6]] - `references` [EXTRACTED]
 - [[benchmain.cpp]] - `contains` [EXTRACTED]
 - [[main()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_304

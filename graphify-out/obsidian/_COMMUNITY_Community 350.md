@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 350
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Refused]] - code - src/boundary/curves.h
-- [[string_78]] - code
-- [[why_5]] - code - src/boundary/curves.h
+- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
+- [[Exact_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[None_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 263]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[Refused]] - degree 3, connects to 1 community
+- [[Certify]] - degree 6, connects to 3 communities

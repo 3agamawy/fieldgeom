@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 66"
-location: "L110"
+community: "Community 48"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_48
 ---
 
 # words
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:110)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:53)
 
 ```cpp
-  Array<float> words;
+  std::vector<float> words;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tree]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_48

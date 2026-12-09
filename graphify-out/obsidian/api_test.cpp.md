@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 825 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 854 lines
 
 Recent commits:
 
+- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
+- and 1 earlier
 
 Opening comment:
 
@@ -36,7 +37,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (825 lines)
+> [!abstract]- Full source (854 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -429,6 +430,35 @@ Opening comment:
 >   const auto empty = engine->evaluate(load->scene(), {});
 >   EXPECT_EQ(empty->wait(), JobState::Succeeded);
 >   EXPECT_TRUE(empty->samples().empty());
+> }
+>
+> // A job that the graphics card did not answer says why, so that the page can say it
+> // (plans/VIEWER_FIXES.md, item 3).
+> TEST(Engine, AJobWithoutTheGraphicsCardSaysWhy) {
+>   const auto plain = fg::api::Engine::create();
+>   fg::api::EngineConfig with;
+>   with.gpu = true;
+>   const auto card = fg::api::Engine::create(with);
+>   const auto load = plain->load_file(data("bracket.stp"));
+>   ASSERT_EQ(load->wait(), JobState::Succeeded);
+>   const auto scene = load->scene();
+>   const std::vector<fg::Vec3> points{{0.0, 0.0, 0.0}, {1.0, 2.0, 3.0}};
+>   fg::eval::EvalOptions quick;
+>   quick.within_mm = 1e-3;
+>   const auto off = plain->evaluate(scene, points, quick);
+>   ASSERT_EQ(off->wait(), JobState::Succeeded);
+>   EXPECT_FALSE(off->gpu().used);
+>   EXPECT_NE(off->gpu().why.find("without the graphics card"), std::string::npos) << off->gpu().why;
+>   const auto drawn = plain->surface(scene);
+>   ASSERT_EQ(drawn->wait(), JobState::Succeeded);
+>   EXPECT_FALSE(drawn->gpu().used);
+>   EXPECT_NE(drawn->gpu().why.find("without the graphics card"), std::string::npos)
+>       << drawn->gpu().why;
+>   // Exact answers only come from the processor, with a card or without.
+>   const auto exact = card->evaluate(scene, points);
+>   ASSERT_EQ(exact->wait(), JobState::Succeeded);
+>   EXPECT_FALSE(exact->gpu().used);
+>   EXPECT_NE(exact->gpu().why.find("exact"), std::string::npos) << exact->gpu().why;
 > }
 >
 > // With a graphics card the answers are the reference's within the bound that was allowed, and name
@@ -895,10 +925,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_33]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

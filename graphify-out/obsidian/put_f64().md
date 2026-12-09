@@ -26,8 +26,8 @@ void put_f64(std::vector<unsigned char>& out, double v) {
 <!-- context:end -->
 
 ## Connections
-- [[put()]] - `calls` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[put()_1]] - `calls` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

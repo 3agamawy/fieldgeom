@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 102"
+community: "Community 128"
 location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_128
 ---
 
 # file_label()
@@ -32,7 +32,7 @@ std::string file_label(const ::testing::TestParamInfo<std::size_t>& info) {
 - [[TestParamInfo]] - `references` [EXTRACTED]
 - [[expected_files()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_1]] - `references` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_128

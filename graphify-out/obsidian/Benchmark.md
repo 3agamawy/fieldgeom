@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 251"
+community: "Community 270"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_270
 ---
 
 # Benchmark
@@ -28,10 +28,10 @@ struct Benchmark {
 - [[dot-all()_2]] - `references` [EXTRACTED]
 - [[Registry]] - `references` [EXTRACTED]
 - [[body_3]] - `defines` [EXTRACTED]
-- [[function_7]] - `references` [EXTRACTED]
+- [[function_5]] - `references` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `references` [EXTRACTED]
-- [[name_22]] - `defines` [EXTRACTED]
-- [[string_54]] - `references` [EXTRACTED]
+- [[name_23]] - `defines` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_270

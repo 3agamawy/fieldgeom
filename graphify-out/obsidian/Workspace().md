@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 259"
-location: "L96"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:96](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:96)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:98](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:98)
 
 ```text
 export function Workspace({ model, addMap, fail }: {
@@ -98,7 +98,7 @@ export function Workspace({ model, addMap, fail }: {
     return () => {
       gone = true;
 ```
-*… 228 more lines: [apps/web/src/workspace.tsx:96-403](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:96)*
+*… 234 more lines: [apps/web/src/workspace.tsx:98-411](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:98)*
 <!-- context:end -->
 
 ## Connections
@@ -109,7 +109,7 @@ export function Workspace({ model, addMap, fail }: {
 - [[Report()]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Swatch()]] - `calls` [EXTRACTED]
-- [[Tree()_1]] - `calls` [EXTRACTED]
+- [[Tree()]] - `calls` [EXTRACTED]
 - [[Viewport]] - `calls` [EXTRACTED]
 - [[app.tsx]] - `imports` [EXTRACTED]
 - [[click()_1]] - `contains` [EXTRACTED]
@@ -117,6 +117,7 @@ export function Workspace({ model, addMap, fail }: {
 - [[draw()_1]] - `contains` [EXTRACTED]
 - [[dropMap()]] - `contains` [EXTRACTED]
 - [[finished()]] - `calls` [EXTRACTED]
+- [[gpuLine()]] - `calls` [EXTRACTED]
 - [[learn()]] - `contains` [EXTRACTED]
 - [[mm()_1]] - `calls` [EXTRACTED]
 - [[niceStep()]] - `calls` [EXTRACTED]

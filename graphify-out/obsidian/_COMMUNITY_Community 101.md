@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 19
 ---
 
 # Community 101
 
-**Members:** 34 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
 - [[Box_3]] - code - include/fieldgeom/graph/graph.h
 - [[Capsule]] - code - include/fieldgeom/graph/graph.h
 - [[Complement]] - code - include/fieldgeom/graph/graph.h
@@ -24,11 +23,9 @@ Where its members come from:
 - [[FaceSet_2]] - code - include/fieldgeom/graph/graph.h
 - [[Intersection]] - code - include/fieldgeom/graph/graph.h
 - [[Kind_3]] - code - include/fieldgeom/graph/graph.h
-- [[Node]] - code - include/fieldgeom/graph/graph.h
 - [[Offset]] - code - include/fieldgeom/graph/graph.h
 - [[Plane]] - code - include/fieldgeom/graph/graph.h
 - [[Profile2D]] - code - include/fieldgeom/graph/graph.h
-- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
 - [[Revolve]] - code - include/fieldgeom/graph/graph.h
 - [[Scale]] - code - include/fieldgeom/graph/graph.h
 - [[Sphere]] - code - include/fieldgeom/graph/graph.h
@@ -36,18 +33,6 @@ Where its members come from:
 - [[Torus]] - code - include/fieldgeom/graph/graph.h
 - [[Transform]] - code - include/fieldgeom/graph/graph.h
 - [[Union]] - code - include/fieldgeom/graph/graph.h
-- [[args]] - code - include/fieldgeom/graph/graph.h
-- [[array_3]] - code
-- [[hash_1]] - code - include/fieldgeom/graph/graph.h
-- [[id]] - code - include/fieldgeom/graph/graph.h
-- [[inputs]] - code - include/fieldgeom/graph/graph.h
-- [[kind_5]] - code - include/fieldgeom/graph/graph.h
-- [[name_3]] - code - include/fieldgeom/graph/graph.h
-- [[resources]] - code - include/fieldgeom/graph/graph.h
-- [[span_1]] - code
-- [[suppressed]] - code - include/fieldgeom/graph/graph.h
-- [[uint8_t]] - code
-- [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,15 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 284]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[ResourceId]] - degree 9, connects to 4 communities
-- [[Node]] - degree 16, connects to 2 communities
-- [[Kind_3]] - degree 20, connects to 1 community
-- [[dot-nodes()]] - degree 4, connects to 1 community
-- [[span_1]] - degree 2, connects to 1 community
+- [[Kind_3]] - degree 20, connects to 2 communities

@@ -486,11 +486,11 @@ Opening comment:
 - [[compileformula.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fill()]] - `contains` [EXTRACTED]
-- [[frame_of()_1]] - `contains` [EXTRACTED]
+- [[frame_of()]] - `contains` [EXTRACTED]
 - [[make_version()]] - `contains` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[since()_1]] - `contains` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[since()_2]] - `contains` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

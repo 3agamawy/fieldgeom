@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 67"
+community: "Community 136"
 location: "L993"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_136
 ---
 
 # A link can open the page on one slice, one layer and one probed sample
@@ -26,4 +26,4 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:993-
 ## Connections
 - [[A link can open the page on one colouring and one picked edge]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_67
+#graphify/concept #graphify/EXTRACTED #community/Community_136

@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Turn]] - code - tests/bezier_test.cpp
-- [[angle_2]] - code - tests/bezier_test.cpp
-- [[st_2]] - code - tests/bezier_test.cpp
-- [[u0_3]] - code - tests/bezier_test.cpp
+- [[BuildInfo]] - code - bench/harness.h
+- [[build_type]] - code - bench/harness.h
+- [[compiler]] - code - bench/harness.h
+- [[library_version]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 251]]
+- 1 edge to [[_COMMUNITY_Community 295]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Turn]] - degree 6, connects to 2 communities
+- [[BuildInfo]] - degree 6, connects to 3 communities

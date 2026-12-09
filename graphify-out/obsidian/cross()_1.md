@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 11"
-location: "L43"
+community: "Community 22"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_22
 ---
 
 # cross()
@@ -14,21 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:43)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:65)
 
 ```cpp
-template <class R>
-FG_HD P<R> cross(const P<R>& a, const P<R>& b) {
+inline IVec3 cross(const IVec3& a, const IVec3& b) {
   return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
-- [[P]] - `references` [EXTRACTED]
-- [[across()]] - `calls` [EXTRACTED]
-- [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[feet_of()]] - `calls` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[ivec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_22

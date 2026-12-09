@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 239"
-location: "L692"
+community: "Community 212"
+location: "L546"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_212
 ---
 
 # engine
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:692](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:692)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:546](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:546)
 
 ```cpp
-  std::unique_ptr<api::Engine> engine;  // outlives its jobs
+  std::unique_ptr<fg::api::Engine> engine;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl_]] - `defines` [EXTRACTED]
+- [[Loaded_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_212

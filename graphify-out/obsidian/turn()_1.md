@@ -27,7 +27,7 @@ void turn(Loop& loop) {
 <!-- context:end -->
 
 ## Connections
-- [[Loop_4]] - `references` [EXTRACTED]
+- [[Loop_3]] - `references` [EXTRACTED]
 - [[TEST()_7]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 189"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_189
 ---
 
 # bricks_build.cpp
@@ -953,19 +953,19 @@ Opening comment:
 - [[condition_variable_1]] - `imports` [EXTRACTED]
 - [[corners_of()]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `contains` [EXTRACTED]
-- [[evaluate()_2]] - `contains` [EXTRACTED]
+- [[evaluate()_3]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[flat()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[grows_at()]] - `contains` [EXTRACTED]
 - [[left_of()]] - `contains` [EXTRACTED]
-- [[mutex_16]] - `imports` [EXTRACTED]
+- [[mutex_15]] - `imports` [EXTRACTED]
 - [[patch_pieces.h]] - `imports` [EXTRACTED]
 - [[patches_of()_1]] - `contains` [EXTRACTED]
 - [[plain()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
 - [[unordered_map_6]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_189

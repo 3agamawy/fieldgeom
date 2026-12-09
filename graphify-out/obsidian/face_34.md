@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 45"
-location: "L40"
+community: "Community 82"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_82
 ---
 
 # face
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:40)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:95)
 
 ```cpp
   std::uint32_t face = 0;
@@ -22,6 +22,6 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:40](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[FaceOrigin]] - `defines` [EXTRACTED]
+- [[Score]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_82

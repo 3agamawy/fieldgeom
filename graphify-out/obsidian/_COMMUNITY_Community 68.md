@@ -51,7 +51,7 @@ Where its members come from:
 - [[race.py]] - code - tools/race.py
 - [[run()_8]] - code - tools/race.py
 - [[struct]] - concept
-- [[walk()_2]] - code - tools/race.py
+- [[walk()_1]] - code - tools/race.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,8 +63,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 326]]
 - 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 235]]
 
 ## Top bridge nodes
 - [[race.py]] - degree 42, connects to 4 communities

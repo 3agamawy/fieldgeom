@@ -30,7 +30,7 @@ FG_HOT float beyond(const Step& l, float x, float k, std::uint32_t face) {
 - [[around_low_end()]] - `calls` [EXTRACTED]
 - [[beside()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
-- [[foot()_2]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
 - [[foot_on()]] - `calls` [INFERRED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[uint32_t_38]] - `references` [EXTRACTED]

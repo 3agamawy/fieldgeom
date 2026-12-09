@@ -61,6 +61,6 @@ def prep(folder, count):
 - [[race.py]] - `contains` [EXTRACTED]
 - [[random]] - `calls` [EXTRACTED]
 - [[struct]] - `calls` [EXTRACTED]
-- [[walk()_2]] - `calls` [EXTRACTED]
+- [[walk()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

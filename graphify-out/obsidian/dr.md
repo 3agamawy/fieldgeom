@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 320"
+community: "Community 28"
 location: "L610"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_28
 ---
 
 # dr
@@ -25,4 +25,4 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:610](vscode://file/C:
 ## Connections
 - [[Trace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_28

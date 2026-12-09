@@ -36,8 +36,8 @@ struct Path {
 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Kind_1]] - `defines` [EXTRACTED]
-- [[a_1]] - `defines` [EXTRACTED]
+- [[Kind]] - `defines` [EXTRACTED]
+- [[a]] - `defines` [EXTRACTED]
 - [[big]] - `defines` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
@@ -53,6 +53,6 @@ struct Path {
 - [[s]] - `defines` [EXTRACTED]
 - [[settle()]] - `references` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
-- [[u_1]] - `defines` [EXTRACTED]
+- [[u_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

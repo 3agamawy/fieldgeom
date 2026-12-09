@@ -41,12 +41,12 @@ struct Pieces {
 - [[TrimSide]] - `references` [EXTRACTED]
 - [[all_1]] - `defines` [EXTRACTED]
 - [[cut_into_pieces()]] - `references` [EXTRACTED]
-- [[nodes_5]] - `defines` [EXTRACTED]
+- [[nodes_3]] - `defines` [EXTRACTED]
 - [[parts_4]] - `defines` [EXTRACTED]
 - [[patch_pieces.h]] - `contains` [EXTRACTED]
 - [[rest_3]] - `defines` [EXTRACTED]
 - [[sides_2]] - `defines` [EXTRACTED]
 - [[tree_2]] - `defines` [EXTRACTED]
-- [[vector_70]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_260

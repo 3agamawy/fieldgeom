@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 122"
+location: "L693"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_122
 ---
 
 # mutex
@@ -13,10 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::mutex` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[service.cpp]] · [apps/service/service.cpp:693](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:693)
+
+```cpp
+  std::unique_ptr<api::Engine> engine;  // outlives its jobs
+  std::mutex mutex;                     // for the two lists
+```
 <!-- context:end -->
 
 ## Connections
-- [[OnThreads]] - `references` [EXTRACTED]
+- [[impl_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_122

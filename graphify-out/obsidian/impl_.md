@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 239"
+community: "Community 122"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_122
 ---
 
 # impl_
@@ -128,28 +128,28 @@ struct Service::Impl {
 - [[dot-surface()_6]] - `method` [EXTRACTED]
 - [[dot-view()_2]] - `method` [EXTRACTED]
 - [[Config]] - `references` [EXTRACTED]
-- [[Engine_7]] - `references` [EXTRACTED]
+- [[Engine_4]] - `references` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Server_1]] - `references` [EXTRACTED]
 - [[Service]] - `defines` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[config_1]] - `defines` [EXTRACTED]
-- [[engine_8]] - `defines` [EXTRACTED]
-- [[key_1]] - `defines` [EXTRACTED]
-- [[map_7]] - `references` [EXTRACTED]
+- [[engine_5]] - `defines` [EXTRACTED]
+- [[key]] - `defines` [EXTRACTED]
+- [[map_1]] - `references` [EXTRACTED]
 - [[models]] - `defines` [EXTRACTED]
-- [[mutex_9]] - `defines` [EXTRACTED]
+- [[mutex_8]] - `defines` [EXTRACTED]
 - [[mutex_6]] - `references` [EXTRACTED]
 - [[next]] - `defines` [EXTRACTED]
-- [[port_1]] - `defines` [EXTRACTED]
+- [[port]] - `defines` [EXTRACTED]
 - [[server]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[thread_3]] - `defines` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
+- [[thread_2]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[uint64_t_5]] - `references` [EXTRACTED]
 - [[unique_ptr_12]] - `references` [EXTRACTED]
 - [[works]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_122

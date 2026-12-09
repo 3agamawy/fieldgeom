@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 85
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,7 +21,6 @@ Where its members come from:
 - [[Text]] - code - python/native.cpp
 - [[at_30]] - code - python/native.cpp
 - [[ended_well()]] - code - python/native.cpp
-- [[exception]] - concept
 - [[fg_abi()]] - code - python/native.cpp
 - [[fg_changed()]] - code - python/native.cpp
 - [[fg_distances()]] - code - python/native.cpp
@@ -42,12 +41,12 @@ Where its members come from:
 - [[lines()]] - code - python/native.cpp
 - [[native.cpp]] - code - python/native.cpp
 - [[room]] - code - python/native.cpp
-- [[string_104]] - code
+- [[string_103]] - code
 - [[string_view_36]] - code
-- [[uint32_t_80]] - code
-- [[uint64_t_44]] - code
-- [[uint8_t_9]] - code
-- [[vector_117]] - code
+- [[uint32_t_78]] - code
+- [[uint64_t_41]] - code
+- [[uint8_t_8]] - code
+- [[vector_116]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,16 +56,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 284]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[native.cpp]] - degree 35, connects to 4 communities
+- [[native.cpp]] - degree 35, connects to 5 communities
 - [[ended_well()]] - degree 6, connects to 1 community
 - [[fg_scene_about()]] - degree 4, connects to 1 community
-- [[exception]] - degree 2, connects to 1 community

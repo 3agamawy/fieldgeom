@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 258
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,6 +21,8 @@ Where its members come from:
 - [[dot-__init__()_8]] - code - python/fieldgeom/__init__.py
 - [[dot-__init__()_9]] - code - python/fieldgeom/__init__.py
 - [[dot-changed()]] - code - python/fieldgeom/__init__.py
+- [[dot-clear()]] - code - python/fieldgeom/__init__.py
+- [[dot-distances()]] - code - python/fieldgeom/__init__.py
 - [[dot-load()_4]] - code - python/fieldgeom/__init__.py
 - [[dot-load_bytes()]] - code - python/fieldgeom/__init__.py
 - [[dot-simulate()_2]] - code - python/fieldgeom/__init__.py
@@ -34,7 +36,9 @@ Where its members come from:
 - [[Scores every motion against every version of the part. around (scene, place)…]] - rationale - python/fieldgeom/__init__.py
 - [[Scores of simulated motions. Every array is (versions, motions). clearance the…]] - rationale - python/fieldgeom/__init__.py
 - [[Stays loaded, with what it has prepared, for as long as it is kept.]] - rationale - python/fieldgeom/__init__.py
+- [[The distances at points (n, 3), how far off each can be, and which are exact.…]] - rationale - python/fieldgeom/__init__.py
 - [[The same design with other sizes.]] - rationale - python/fieldgeom/__init__.py
+- [[True where the tool is certainly more than `margin` away at every step.]] - rationale - python/fieldgeom/__init__.py
 - [[_said()]] - code - python/fieldgeom/__init__.py
 
 ## Live Query (requires Dataview plugin)
@@ -45,7 +49,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 235]]
+- 10 edges to [[_COMMUNITY_Community 235]]
 
 ## Top bridge nodes
 - [[Scene_2]] - degree 9, connects to 1 community

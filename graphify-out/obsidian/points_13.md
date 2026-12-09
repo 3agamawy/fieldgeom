@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 38"
-location: "L245"
+community: "Community 48"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_48
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:245](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:245)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:348)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::vector<Vec3> points;  // near the solids, and near where they meet
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Walk]] - `defines` [EXTRACTED]
+- [[Standing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_48

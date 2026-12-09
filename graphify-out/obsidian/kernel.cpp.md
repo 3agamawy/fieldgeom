@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 108"
+community: "Community 322"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_322
 ---
 
 # kernel.cpp
@@ -805,7 +805,7 @@ Opening comment:
 - [[end_of()]] - `contains` [EXTRACTED]
 - [[ends_of()]] - `contains` [EXTRACTED]
 - [[extent()]] - `contains` [EXTRACTED]
-- [[foot()]] - `contains` [EXTRACTED]
+- [[foot()_3]] - `contains` [EXTRACTED]
 - [[from_frame()]] - `contains` [EXTRACTED]
 - [[horner()]] - `contains` [EXTRACTED]
 - [[horner_slope()]] - `contains` [EXTRACTED]
@@ -820,7 +820,7 @@ Opening comment:
 - [[normal_at()]] - `contains` [EXTRACTED]
 - [[offer_ends()]] - `contains` [EXTRACTED]
 - [[on_stretch()]] - `contains` [EXTRACTED]
-- [[point_at()]] - `contains` [EXTRACTED]
+- [[point_at()_3]] - `contains` [EXTRACTED]
 - [[prepare()]] - `contains` [EXTRACTED]
 - [[quadratic()]] - `contains` [EXTRACTED]
 - [[ray_hits()]] - `contains` [EXTRACTED]
@@ -828,6 +828,6 @@ Opening comment:
 - [[roots()]] - `contains` [EXTRACTED]
 - [[start_of()]] - `contains` [EXTRACTED]
 - [[stretch_box()]] - `contains` [EXTRACTED]
-- [[turned()]] - `contains` [EXTRACTED]
+- [[turned()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_322

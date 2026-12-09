@@ -31,7 +31,7 @@ std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& jo
 - [[Engineload()]] - `calls` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Scene_27]] - `references` [EXTRACTED]
+- [[Scene_22]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_30]] - `references` [EXTRACTED]
 

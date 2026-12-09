@@ -33,10 +33,10 @@ struct Owner {
 - [[Named]] - `references` [EXTRACTED]
 - [[feature_3]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[number_4]] - `defines` [EXTRACTED]
+- [[number_3]] - `defines` [EXTRACTED]
 - [[owner_of()]] - `references` [EXTRACTED]
-- [[role_6]] - `defines` [EXTRACTED]
-- [[string_87]] - `references` [EXTRACTED]
-- [[uint32_t_67]] - `references` [EXTRACTED]
+- [[role_7]] - `defines` [EXTRACTED]
+- [[string_83]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

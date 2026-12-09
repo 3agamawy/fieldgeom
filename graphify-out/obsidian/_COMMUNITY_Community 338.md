@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 338
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
-- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
-- [[Owns]] - code - include/fieldgeom/graph/feature.h
-- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
-- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
+- [[Kind_1]] - code - src/compile/formula_edges.cpp
+- [[kBall]] - code - src/compile/formula_edges.cpp
+- [[kCone_1]] - code - src/compile/formula_edges.cpp
+- [[kCylinder_1]] - code - src/compile/formula_edges.cpp
+- [[kPlane_1]] - code - src/compile/formula_edges.cpp
+- [[kRing]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[RelationKind]] - degree 7, connects to 3 communities
+- [[Kind_1]] - degree 6, connects to 1 community

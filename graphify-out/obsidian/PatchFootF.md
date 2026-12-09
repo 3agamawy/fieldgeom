@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 345"
+community: "Community 324"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_324
 ---
 
 # PatchFootF
@@ -36,4 +36,4 @@ struct PatchFootF {
 - [[told_2]] - `defines` [EXTRACTED]
 - [[y_16]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_324

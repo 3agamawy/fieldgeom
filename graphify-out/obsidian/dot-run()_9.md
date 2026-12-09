@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 54"
-location: "L268"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:268)
+`fg::api::EvalJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:277](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:277)
 
 ```cpp
   JobState run() {
@@ -28,7 +28,9 @@ tags:
     }
     // Without a certificate the caller asks for what min and max give by themselves.
     const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
-    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene, way, threads, use);
+    const bool quick = options.within_mm > 0.0;
+    const Chosen chosen(quick ? keeper.get() : nullptr, quick ? kNoCard : kExact, scene, way,
+                        threads, use);
     const eval::Evaluator* evaluator = chosen.evaluator.get();
     // In pieces, so that the job can be cancelled and can say how far it is.
     const std::size_t piece =

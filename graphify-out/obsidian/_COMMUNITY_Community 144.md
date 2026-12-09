@@ -19,9 +19,9 @@ Where its members come from:
 - [[dot-with()]] - code - tests/spline_test.cpp
 - [[Box]] - code - tests/spline_test.cpp
 - [[Ring]] - code - tests/spline_test.cpp
-- [[a_2]] - code - tests/spline_test.cpp
+- [[a_1]] - code - tests/spline_test.cpp
 - [[all_diagnostics()]] - code - tests/spline_test.cpp
-- [[b_2]] - code - tests/spline_test.cpp
+- [[b]] - code - tests/spline_test.cpp
 - [[circle()]] - code - tests/spline_test.cpp
 - [[count_at()]] - code - tests/spline_test.cpp
 - [[curve_4]] - code - tests/spline_test.cpp
@@ -30,10 +30,10 @@ Where its members come from:
 - [[import_text()]] - code - tests/spline_test.cpp
 - [[read_file()_1]] - code - tests/spline_test.cpp
 - [[replace_all()]] - code - tests/spline_test.cpp
-- [[string_19]] - code
+- [[string_13]] - code
 - [[text_1]] - code - tests/spline_test.cpp
 - [[text_2]] - code - tests/spline_test.cpp
-- [[uint64_t_6]] - code
+- [[uint64_t_8]] - code
 - [[vertex_2]] - code - tests/spline_test.cpp
 - [[was]] - code - tests/spline_test.cpp
 

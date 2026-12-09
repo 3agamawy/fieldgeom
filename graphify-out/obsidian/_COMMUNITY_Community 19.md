@@ -58,12 +58,12 @@ Where its members come from:
 - [[levels_]] - code - include/fieldgeom/core/json.h
 - [[one_line]] - code - include/fieldgeom/core/json.h
 - [[out__1]] - code - include/fieldgeom/core/json.h
-- [[size_t_19]] - code
-- [[string_33]] - code
-- [[string_34]] - code
-- [[string_view_15]] - code
+- [[size_t_12]] - code
+- [[string_25]] - code
+- [[string_26]] - code
+- [[string_view_11]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_46]] - code
+- [[vector_38]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,21 +75,20 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 50]]
 - 8 edges to [[_COMMUNITY_Community 171]]
-- 5 edges to [[_COMMUNITY_Community 122]]
+- 7 edges to [[_COMMUNITY_Community 122]]
 - 3 edges to [[_COMMUNITY_Community 130]]
 - 3 edges to [[_COMMUNITY_Community 199]]
-- 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 85]]
 - 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[JsonWriter]] - degree 81, connects to 13 communities
+- [[JsonWriter]] - degree 81, connects to 12 communities
 - [[json.cpp]] - degree 24, connects to 3 communities
 - [[json_string()]] - degree 5, connects to 1 community

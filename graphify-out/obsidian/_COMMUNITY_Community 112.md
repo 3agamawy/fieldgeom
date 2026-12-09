@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 112
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,6 +21,7 @@ Where its members come from:
 - [[complaints]] - code - apps/web/test/browser.mjs
 - [[cutDone()]] - code - apps/web/test/browser.mjs
 - [[data]] - code - apps/web/test/browser.mjs
+- [[gpuShares()]] - code - apps/web/test/browser.mjs
 - [[has()]] - code - apps/web/test/browser.mjs
 - [[mouse()]] - code - apps/web/test/browser.mjs
 - [[open()]] - code - apps/web/test/browser.mjs
@@ -54,4 +55,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[browser.mjs]] - degree 28, connects to 2 communities
+- [[browser.mjs]] - degree 29, connects to 2 communities

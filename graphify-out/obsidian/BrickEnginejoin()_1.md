@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 318"
+community: "Community 131"
 location: "L906"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_131
 ---
 
 # BrickEngine::join()
@@ -35,12 +35,12 @@ std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<Brick
 - [[dot-stand()]] - `calls` [EXTRACTED]
 - [[dot-why()]] - `calls` [EXTRACTED]
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[Place_8]] - `references` [EXTRACTED]
+- [[Place_6]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
-- [[unique_ptr_11]] - `references` [EXTRACTED]
+- [[shared_ptr_6]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
+- [[unique_ptr]] - `references` [EXTRACTED]
 - [[vector_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_318
+#graphify/code #graphify/EXTRACTED #community/Community_131

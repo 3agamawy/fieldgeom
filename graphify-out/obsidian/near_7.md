@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 246"
-location: "L151"
+community: "Community 316"
+location: "L451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_316
 ---
 
 # near
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:151](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:151)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:451](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:451)
 
 ```cpp
-  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
-  std::uint32_t child = kNone;                  // the first of eight
-  std::uint32_t near = 0, near_count = 0;       // the elements that may reach into it
+  std::vector<Nearest> near;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cell_1]] - `defines` [EXTRACTED]
+- [[NearEdges]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_316

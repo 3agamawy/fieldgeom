@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 188"
-location: "L157"
+community: "Community 211"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_211
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:157](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:157)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:90)
 
 ```cpp
-    std::uint32_t count = 0;
+  std::uint32_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_3]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_211

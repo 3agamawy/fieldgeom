@@ -1,0 +1,61 @@
+---
+source_file: "apps/web/test/gpu.test.ts"
+type: "code"
+community: "Community 277"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_277
+---
+
+# gpu.test.ts
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [apps/web/test/gpu.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/gpu.test.ts) · 26 lines
+
+Recent commits:
+
+- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
+
+> [!abstract]- Full source (26 lines)
+> ```text
+> import assert from 'node:assert/strict';
+> import { test } from 'node:test';
+>
+> import { gpuLine } from '../src/gpu.ts';
+>
+> const shares = (line: string) => /^GPU: ([0-9.]+)% of the points, processor: ([0-9.]+)%$/.exec(line)!.slice(1).map(Number);
+>
+> test('the line gives both shares, and they add up to 100%', () => {
+>   assert.equal(gpuLine({ used: true, why: '', points: 1000, left: 13 }), 'GPU: 98.7% of the points, processor: 1.3%');
+>   assert.equal(gpuLine({ used: true, why: '', points: 500, left: 0 }), 'GPU: 100% of the points, processor: 0%');
+>   for (const [points, left] of [[878297, 987], [3, 1], [7, 6], [1e6, 1], [1e6, 999999], [12345, 6789]]) {
+>     const [card, processor] = shares(gpuLine({ used: true, why: '', points: points!, left: left! }));
+>     assert.ok(Math.abs(card! + processor! - 100) < 1e-9, `${points} and ${left}: ${card} + ${processor}`);
+>     // Neither share that is something shows as nothing.
+>     assert.ok(card! > 0 && processor! > 0, `${points} and ${left}`);
+>   }
+> });
+>
+> test('without the graphics card the line says why', () => {
+>   assert.equal(gpuLine({ used: false, why: 'the engine was started without the graphics card', points: 0, left: 0 }),
+>     'Processor only: the engine was started without the graphics card');
+>   assert.equal(gpuLine({ used: true, why: 'out of memory', points: 40, left: 40 }), 'Processor only: out of memory');
+>   // A reason is always given, even when the service had none.
+>   assert.match(gpuLine({ used: false, why: '', points: 0, left: 0 }), /^Processor only: \S/);
+>   assert.equal(gpuLine(undefined), '');
+> });
+> ```
+<!-- context:end -->
+
+## Connections
+- [[gpu.ts]] - `imports_from` [EXTRACTED]
+- [[gpuLine()]] - `imports` [EXTRACTED]
+- [[ref_node_assert]] - `imports_from` [EXTRACTED]
+- [[ref_node_test]] - `imports_from` [EXTRACTED]
+- [[shares()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_277

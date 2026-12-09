@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_fuzz_test.cpp"
+source_file: "tests/stl_test.cpp"
 type: "code"
-community: "Community 330"
-location: "L72"
+community: "Community 309"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_330
+  - community/Community_309
 ---
 
 # TEST()
@@ -14,19 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+in [[stl_test.cpp]] · [tests/stl_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ReaderFuzz.TenThousandCorruptedCopiesNeitherCrashNorHang`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+- [`Stl.ReadsTextAndBinaryTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
+- [`Stl.RefusesWhatItIsNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:70)
+- [`Stl.CuttingTrianglesKeepsTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:91)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ReaderFuzz]] - `references` [EXTRACTED]
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
-- [[corrupt()]] - `calls` [EXTRACTED]
-- [[read_file()_4]] - `calls` [EXTRACTED]
-- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
+- [[CuttingTrianglesKeepsTheSurface]] - `references` [EXTRACTED]
+- [[ReadsTextAndBinaryTheSame]] - `references` [EXTRACTED]
+- [[RefusesWhatItIsNot]] - `references` [EXTRACTED]
+- [[Stl]] - `references` [EXTRACTED]
+- [[area()]] - `calls` [EXTRACTED]
+- [[binary()]] - `calls` [EXTRACTED]
+- [[stl_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_330
+#graphify/code #graphify/EXTRACTED #community/Community_309

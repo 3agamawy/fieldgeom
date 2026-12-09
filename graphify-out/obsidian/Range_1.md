@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 354"
 location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_354
 ---
 
 # Range
@@ -30,8 +30,8 @@ struct Range {
 
 ## Connections
 - [[dot-add()_6]] - `method` [EXTRACTED]
-- [[hi_6]] - `defines` [EXTRACTED]
-- [[lo_6]] - `defines` [EXTRACTED]
+- [[hi_18]] - `defines` [EXTRACTED]
+- [[lo_19]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_354

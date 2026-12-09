@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 289
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[IsWhatInspectPrints]] - code
-- [[TEST_P()_2]] - code - tests/report_test.cpp
-- [[model_names()]] - code - tests/report_test.cpp
-- [[path_9]] - code
-- [[read_file()_3]] - code - tests/report_test.cpp
-- [[read_model()]] - code - tests/report_test.cpp
-- [[string_64]] - code
-- [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_78]] - code
+- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
+- [[Smoke]] - code
+- [[TEST()_16]] - code - tests/smoke_test.cpp
+- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
+- [[Version]] - code - include/fieldgeom/version.h
+- [[VersionMatchesBuild]] - code
+- [[major_version]] - code - include/fieldgeom/version.h
+- [[minor_version]] - code - include/fieldgeom/version.h
+- [[patch_version]] - code - include/fieldgeom/version.h
+- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
+- [[version.h]] - code - include/fieldgeom/version.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +34,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 330]]
+- 3 edges to [[_COMMUNITY_Community 280]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[TEST_P()_2]] - degree 7, connects to 3 communities
-- [[read_model()]] - degree 6, connects to 3 communities
-- [[model_names()]] - degree 4, connects to 2 communities
-- [[read_file()_3]] - degree 5, connects to 1 community
-- [[update_wanted()_1]] - degree 2, connects to 1 community
+- [[smoke_test.cpp]] - degree 6, connects to 3 communities
+- [[version.h]] - degree 6, connects to 3 communities
+- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - degree 4, connects to 2 communities
+- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - degree 3, connects to 2 communities

@@ -18,7 +18,7 @@ Where its members come from:
 - [[dot-use()_1]] - code - src/api/formula_evaluator.h
 - [[Formula_3]] - code
 - [[FormulaEvaluator]] - code - src/api/formula_evaluator.h
-- [[Scene_9]] - code
+- [[Scene_10]] - code
 - [[card_]] - code - src/api/formula_evaluator.h
 - [[exact_]] - code - src/api/formula_evaluator.h
 - [[faces__1]] - code - src/api/formula_evaluator.h
@@ -28,10 +28,10 @@ Where its members come from:
 - [[mutex__2]] - code - src/api/formula_evaluator.h
 - [[reference_]] - code - src/api/formula_evaluator.h
 - [[scene__1]] - code - src/api/formula_evaluator.h
-- [[shared_ptr_7]] - code
-- [[size_t_12]] - code
+- [[shared_ptr_9]] - code
+- [[size_t_8]] - code
 - [[threads__2]] - code - src/api/formula_evaluator.h
-- [[uint64_t_7]] - code
+- [[uint64_t_9]] - code
 - [[unique_ptr_4]] - code
 - [[waited_]] - code - src/api/formula_evaluator.h
 
@@ -44,14 +44,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 353]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 248]]
 - 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 337]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 353]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
 - [[FormulaEvaluator]] - degree 30, connects to 9 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 88
+members: 35
 ---
 
 # Community 0
 
-**Members:** 88 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,93 +14,40 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()_1]] - code - src/step/part21.cpp
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-intern()]] - code - src/step/part21.cpp
 - [[dot-interpret_header()]] - code - src/step/part21.cpp
-- [[dot-lenient()]] - code - src/step/part21.cpp
 - [[dot-link()]] - code - src/step/part21.cpp
 - [[dot-list_param()]] - code - src/step/part21.cpp
 - [[dot-looking_at()]] - code - src/step/part21.cpp
 - [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
 - [[dot-operator()()_3]] - code - src/step/part21.cpp
-- [[dot-operator()()_4]] - code - src/step/part21.cpp
-- [[dot-parse_binary()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_enum()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_param()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-parse_string()]] - code - src/step/part21.cpp
 - [[dot-peek()]] - code - src/step/part21.cpp
-- [[dot-push()]] - code - src/step/part21.cpp
-- [[dot-read_keyword()]] - code - src/step/part21.cpp
-- [[dot-read_uint()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
 - [[dot-rollback()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
 - [[dot-settle()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
 - [[dot-string_param()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
 - [[Header_1]] - code - src/step/part21.cpp
 - [[Mode]] - code - src/step/part21.cpp
-- [[NameEq]] - code - src/step/part21.cpp
 - [[NameHash]] - code - src/step/part21.cpp
-- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
 - [[Parser_1]] - code - src/step/part21.cpp
-- [[append_real()]] - code - src/step/part21.cpp
-- [[append_utf8()]] - code - src/step/part21.cpp
 - [[begin_]] - code - src/step/part21.cpp
 - [[end_]] - code - src/step/part21.cpp
 - [[eof_]] - code - src/step/part21.cpp
 - [[error_]] - code - src/step/part21.cpp
 - [[error_line_]] - code - src/step/part21.cpp
 - [[failed_]] - code - src/step/part21.cpp
-- [[hex_value()]] - code - src/step/part21.cpp
-- [[int64_t]] - code
-- [[is_digit()]] - code - src/step/part21.cpp
 - [[is_ignored()]] - code - src/step/part21.cpp
-- [[is_letter()]] - code - src/step/part21.cpp
-- [[is_lower()]] - code - src/step/part21.cpp
-- [[is_upper()]] - code - src/step/part21.cpp
 - [[limits_]] - code - src/step/part21.cpp
 - [[line_]] - code - src/step/part21.cpp
 - [[line_start_]] - code - src/step/part21.cpp
-- [[max_nesting]] - code - include/fieldgeom/step/part21.h
 - [[name_index_]] - code - src/step/part21.cpp
 - [[p_]] - code - src/step/part21.cpp
-- [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[part21.cpp]] - code - src/step/part21.cpp
 - [[pending_line_]] - code - src/step/part21.cpp
 - [[pending_word_]] - code - src/step/part21.cpp
 - [[prev_line_]] - code - src/step/part21.cpp
 - [[size_t]] - code
 - [[stack_]] - code - src/step/part21.cpp
-- [[string]] - code
-- [[string_view]] - code
-- [[to_upper()]] - code - src/step/part21.cpp
 - [[token_]] - code - src/step/part21.cpp
 - [[truncation_reported_]] - code - src/step/part21.cpp
-- [[uint32_t]] - code
-- [[uint64_t]] - code
 - [[unordered_map]] - code
-- [[utf8_sequence()]] - code - src/step/part21.cpp
 - [[vector]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -111,22 +58,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 14]]
+- 32 edges to [[_COMMUNITY_Community 150]]
+- 24 edges to [[_COMMUNITY_Community 141]]
 - 7 edges to [[_COMMUNITY_Community 149]]
-- 3 edges to [[_COMMUNITY_Community 137]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 200]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 284]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 328]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 296]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
-- [[Parser_1]] - degree 74, connects to 6 communities
-- [[part21.cpp]] - degree 52, connects to 6 communities
-- [[parse_exchange_file()]] - degree 8, connects to 4 communities
-- [[dot-Parser()_1]] - degree 6, connects to 3 communities
-- [[ParseLimits]] - degree 6, connects to 2 communities
+- [[Parser_1]] - degree 74, connects to 8 communities
+- [[dot-looking_at()]] - degree 6, connects to 3 communities
+- [[dot-list_param()]] - degree 7, connects to 2 communities
+- [[dot-string_param()]] - degree 6, connects to 2 communities
+- [[dot-looks_like_instance_start()]] - degree 5, connects to 2 communities

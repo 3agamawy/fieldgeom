@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
+- [[BrickEnginecreate()_1]] - `references` [EXTRACTED]
+- [[BrickEngineempty()_1]] - `references` [EXTRACTED]
+- [[BrickEnginejoin()_1]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `references` [EXTRACTED]
 - [[Engineevaluate()]] - `references` [EXTRACTED]
 - [[Engineimport()]] - `references` [EXTRACTED]

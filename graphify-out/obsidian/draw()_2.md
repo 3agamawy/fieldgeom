@@ -37,8 +37,8 @@ Drawn draw(const std::string& path, unsigned threads = std::thread::hardware_con
 - [[Drawn]] - `references` [EXTRACTED]
 - [[TEST()_22]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[scene_23]] - `calls` [EXTRACTED]
-- [[string_88]] - `references` [EXTRACTED]
-- [[surface_20]] - `calls` [EXTRACTED]
+- [[scene_24]] - `calls` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
+- [[surface_18]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

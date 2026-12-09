@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "tools/race.py"
 type: "code"
-community: "Community 315"
-location: "L73"
+community: "Community 68"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_68
 ---
 
 # walk()
@@ -14,34 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:73](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:73)
+in [[race.py]] · [tools/race.py:63](vscode://file/C:/Users/3agamawy/fieldgeom/tools/race.py:63)
 
-```cpp
-// The first place along the ray where the formula is negative, or -1.
-double walk(const Formula& f, const Vec3& o, const Vec3& d, double far, double& least) {
-  constexpr double kStep = 0.002;
-  least = f(o);
-  for (double t = kStep; t <= far; t += kStep) {
-    const double v = f(o + t * d);
-    least = std::min(least, v);
-    if (v >= 0.0) continue;
-    double lo = t - kStep;
-    double hi = t;
-    for (int k = 0; k < 60; ++k) {
-      const double mid = 0.5 * (lo + hi);
-      (f(o + mid * d) < 0.0 ? hi : lo) = mid;
-    }
-    return hi;
-  }
-  return -1.0;
-}
+```python
+def walk(doc, make, join):
+    """The same pieces and the same cuts as in the design's formula."""
+    params = {p["id"]: p["value"] for p in doc.get("params", [])}
+    nodes = {n["id"]: n for n in doc["nodes"]}
+
+    def build(i):
+        n = nodes[i]
+        a = [params[x["param"]] if isinstance(x, dict) else x for x in n.get("args", [])]
+        shapes = [build(j) for j in n.get("inputs", [])]
+        if n["kind"] in ("union", "difference", "intersection"):
+            return join(n["kind"], shapes)
+        return make(n["kind"], a, shapes)
+    return build(doc["root"])
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula_10]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[ray_test.cpp]] - `contains` [EXTRACTED]
+- [[The same pieces and the same cuts as in the design's formula.]] - `rationale_for` [EXTRACTED]
+- [[build()_2]] - `contains` [EXTRACTED]
+- [[prep()]] - `calls` [EXTRACTED]
+- [[race.py]] - `contains` [EXTRACTED]
+- [[run()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_68

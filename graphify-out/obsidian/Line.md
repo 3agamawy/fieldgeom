@@ -112,6 +112,6 @@ class Line {
 - [[read_face()]] - `references` [EXTRACTED]
 - [[read_spline()]] - `references` [EXTRACTED]
 - [[s_]] - `defines` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[string_view_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

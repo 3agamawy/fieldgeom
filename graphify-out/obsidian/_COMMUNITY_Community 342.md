@@ -17,7 +17,7 @@ Where its members come from:
 - [[Fault]] - code - tests/spline_test.cpp
 - [[at_28]] - code - tests/spline_test.cpp
 - [[code_5]] - code - tests/spline_test.cpp
-- [[name_33]] - code - tests/spline_test.cpp
+- [[name_32]] - code - tests/spline_test.cpp
 - [[written_1]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)

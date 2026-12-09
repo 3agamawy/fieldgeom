@@ -86,8 +86,8 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:50](vscode://file/C:/U
 - [[Frame3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
-- [[frame_of()]] - `calls` [EXTRACTED]
+- [[frame_of()_1]] - `calls` [EXTRACTED]
 - [[inside()_2]] - `calls` [EXTRACTED]
-- [[turned()_2]] - `calls` [EXTRACTED]
+- [[turned()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

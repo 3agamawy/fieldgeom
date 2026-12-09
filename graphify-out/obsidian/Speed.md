@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 115"
+community: "Community 297"
 location: "L107"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_297
 ---
 
 # Speed
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FREEFORM|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
+> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
 > **Speed**
 >
 > 20,000 points on one of those 89 files took 2.5 s in the middle, loading included, and 86 s at most
@@ -29,4 +29,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:107](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_115
+#graphify/document #graphify/EXTRACTED #community/Community_297

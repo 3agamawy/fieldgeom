@@ -17,22 +17,22 @@ Where its members come from:
 - [[Fine_5]] - code
 - [[Piece_6]] - code
 - [[Tables]] - code - include/fieldgeom/brep/brick_tree.h
-- [[curves_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[curves_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[curves32]] - code - include/fieldgeom/brep/brick_tree.h
 - [[ends_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[entries]] - code - include/fieldgeom/brep/brick_tree.h
+- [[entries_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face_at_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[faces_7]] - code - include/fieldgeom/brep/brick_tree.h
+- [[faces_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[faces32]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fine_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[piece_tree]] - code - include/fieldgeom/brep/brick_tree.h
-- [[pieces_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[pieces_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[trim_nodes]] - code - include/fieldgeom/brep/brick_tree.h
 - [[trim_sides]] - code - include/fieldgeom/brep/brick_tree.h
-- [[uses_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[uses_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vector_48]] - code
+- [[vector_40]] - code
 - [[view_8]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)

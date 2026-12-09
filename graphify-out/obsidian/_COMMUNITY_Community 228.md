@@ -22,9 +22,9 @@ Where its members come from:
 - [[once()]] - code - bench/engine_race.cpp
 - [[processor()]] - code - bench/engine_race.cpp
 - [[read_points()_1]] - code - bench/engine_race.cpp
-- [[size_t_24]] - code
-- [[string_47]] - code
-- [[vector_60]] - code
+- [[size_t_20]] - code
+- [[string_38]] - code
+- [[vector_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,18 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 290]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[engine_race.cpp]] - degree 19, connects to 6 communities
+- [[engine_race.cpp]] - degree 19, connects to 4 communities
 - [[make_points()_1]] - degree 7, connects to 2 communities
 - [[main()_2]] - degree 7, connects to 1 community
 - [[read_points()_1]] - degree 5, connects to 1 community

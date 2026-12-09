@@ -128,6 +128,6 @@ class PatchTracer {
 - [[samples_]] - `defines` [EXTRACTED]
 - [[sense_]] - `defines` [EXTRACTED]
 - [[size_t_44]] - `references` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 267
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally_2]] - code - tests/bricks_test.cpp
-- [[compare()]] - code - tests/bricks_test.cpp
-- [[in_gaps]] - code - tests/bricks_test.cpp
-- [[points_10]] - code - tests/bricks_test.cpp
-- [[redone]] - code - tests/bricks_test.cpp
-- [[report()_1]] - code - tests/bricks_test.cpp
-- [[string_55]] - code
-- [[unknown_3]] - code - tests/bricks_test.cpp
-- [[used_2]] - code - tests/bricks_test.cpp
-- [[worst_bound]] - code - tests/bricks_test.cpp
-- [[worst_error]] - code - tests/bricks_test.cpp
-- [[wrong_2]] - code - tests/bricks_test.cpp
+- [[Case_3]] - code - tests/oracle_test.cpp
+- [[OutsideCheck]] - code
+- [[TEST()_14]] - code - tests/oracle_test.cpp
+- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
+- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
+- [[file_of()]] - code - tests/oracle_test.cpp
+- [[hi_12]] - code - tests/oracle_test.cpp
+- [[id_10]] - code - tests/oracle_test.cpp
+- [[lo_13]] - code - tests/oracle_test.cpp
+- [[path_1]] - code
+- [[read_file()_3]] - code - tests/oracle_test.cpp
+- [[string_51]] - code
+- [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 4 edges to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[compare()]] - degree 7, connects to 4 communities
-- [[report()_1]] - degree 5, connects to 3 communities
-- [[Tally_2]] - degree 12, connects to 2 communities
+- [[Case_3]] - degree 6, connects to 1 community
+- [[TEST()_14]] - degree 6, connects to 1 community
+- [[file_of()]] - degree 4, connects to 1 community
+- [[read_file()_3]] - degree 4, connects to 1 community

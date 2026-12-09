@@ -24,7 +24,7 @@ Where its members come from:
 - [[dot-wait()_1]] - code - apps/service/service.h
 - [[Impl_2]] - code
 - [[Service]] - code - apps/service/service.h
-- [[thread_3]] - code - apps/service/service.cpp
+- [[thread_2]] - code - apps/service/service.cpp
 - [[unique_ptr_8]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -35,13 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 239]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 122]]
 - 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 239]]
 
 ## Top bridge nodes
-- [[Service]] - degree 13, connects to 3 communities
+- [[Service]] - degree 13, connects to 4 communities
 - [[dot-key()_1]] - degree 5, connects to 3 communities
 - [[dot-url()]] - degree 3, connects to 2 communities
 - [[dot-start()]] - degree 4, connects to 1 community

@@ -20,7 +20,7 @@ Where its members come from:
 - [[p_3]] - code - src/boundary/curves.cpp
 - [[r]] - code - src/boundary/curves.cpp
 - [[round_1]] - code - src/boundary/curves.cpp
-- [[z_12]] - code - src/boundary/curves.cpp
+- [[z_13]] - code - src/boundary/curves.cpp
 
 ## Live Query (requires Dataview plugin)
 

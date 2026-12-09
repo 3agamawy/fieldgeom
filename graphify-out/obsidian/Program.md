@@ -72,7 +72,7 @@ struct Program {
 - [[bounds]] - `defines` [EXTRACTED]
 - [[build()_1]] - `references` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
-- [[check()_2]] - `references` [EXTRACTED]
+- [[check()_3]] - `references` [EXTRACTED]
 - [[closest_point()]] - `references` [EXTRACTED]
 - [[compiled()]] - `references` [EXTRACTED]
 - [[coverage()]] - `references` [EXTRACTED]
@@ -102,7 +102,7 @@ struct Program {
 - [[shared_ptr_1]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[tape]] - `defines` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

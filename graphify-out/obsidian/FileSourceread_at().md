@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/source.cpp"
 type: "code"
-community: "Community 215"
+community: "Community 340"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_340
 ---
 
 # FileSource::read_at()
@@ -32,9 +32,9 @@ std::size_t FileSource::read_at(std::uint64_t offset, std::span<char> out) {
 
 ## Connections
 - [[FileSource]] - `method` [EXTRACTED]
-- [[size_t_23]] - `references` [EXTRACTED]
+- [[size_t_38]] - `references` [EXTRACTED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[span_14]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/Community_340

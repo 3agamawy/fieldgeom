@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 267"
+community: "Community 48"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/Community_48
 ---
 
 # worst_error
@@ -26,4 +26,4 @@ in [[bricks_test.cpp]] · [tests/bricks_test.cpp:42](vscode://file/C:/Users/3aga
 ## Connections
 - [[Tally_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_267
+#graphify/code #graphify/EXTRACTED #community/Community_48

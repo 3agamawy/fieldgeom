@@ -106,6 +106,6 @@ void look(const std::string& file, std::size_t count) {
 - [[formula_gaps.cpp]] - `contains` [EXTRACTED]
 - [[main()_8]] - `calls` [EXTRACTED]
 - [[size_t_39]] - `references` [EXTRACTED]
-- [[string_80]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

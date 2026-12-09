@@ -55,6 +55,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:320](vscode://file/C:/Users/3agam
 - [[Slot_1]] - `references` [EXTRACTED]
 - [[describe()_1]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]
-- [[shape_of()_2]] - `calls` [EXTRACTED]
+- [[shape_of()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

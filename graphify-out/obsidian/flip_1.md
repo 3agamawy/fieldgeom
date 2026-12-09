@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 214"
-location: "L72"
+community: "Community 91"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_91
 ---
 
 # flip
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:72)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:168)
 
 ```cpp
-  std::uint16_t flip;  // the metal is outside of it
+  double flip = 1.0;   // -1: the solid is written inside out
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_91

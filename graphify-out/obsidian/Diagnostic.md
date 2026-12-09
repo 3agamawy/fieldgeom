@@ -48,12 +48,12 @@ struct Diagnostic {
 - [[error()_1]] - `references` [EXTRACTED]
 - [[error()]] - `references` [EXTRACTED]
 - [[first()]] - `references` [EXTRACTED]
-- [[line_7]] - `defines` [EXTRACTED]
+- [[line_6]] - `defines` [EXTRACTED]
 - [[message_1]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_103]] - `references` [EXTRACTED]
-- [[uint32_t_79]] - `references` [EXTRACTED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
+- [[string_101]] - `references` [EXTRACTED]
+- [[uint32_t_76]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_84

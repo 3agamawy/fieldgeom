@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 270
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ADamagedTextDoesNoHarm]] - code
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - code
-- [[AMovedOrTurnedPartKeepsIt_1]] - code
-- [[APartThatIsAThousandthLongerHasAnotherOne]] - code
-- [[APartThatIsNotAllThereSaysSo]] - code
-- [[DifferentPartsHaveDifferentOnes]] - code
-- [[EveryNumberOfThePartCounts]] - code
-- [[Fingerprint_6]] - code
-- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - code
-- [[Model_13]] - code
-- [[TEST()_14]] - code - tests/fingerprint_test.cpp
-- [[TheEquationGivesTheDistancesOfTheEngine]] - code
-- [[TheWayOfWritingDoesNotMatter_1]] - code
-- [[code_of()_1]] - code - tests/fingerprint_test.cpp
-- [[mirrored()]] - code - tests/fingerprint_test.cpp
-- [[model_of()]] - code - tests/fingerprint_test.cpp
-- [[stretched()]] - code - tests/fingerprint_test.cpp
-- [[string_58]] - code
+- [[dot-all()_2]] - code - bench/harness.h
+- [[dot-metrics()]] - code - bench/harness.h
+- [[Benchmark]] - code - bench/harness.h
+- [[Registry]] - code - bench/harness.h
+- [[benchmarks_]] - code - bench/harness.h
+- [[body_3]] - code - bench/harness.h
+- [[function_5]] - code
+- [[is_selected()]] - code - bench/harness.cpp
+- [[name_23]] - code - bench/harness.h
+- [[run()_5]] - code - bench/harness.cpp
+- [[run_benchmarks()]] - code - bench/harness.cpp
+- [[vector_65]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,17 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 243]]
+- 7 edges to [[_COMMUNITY_Community 251]]
+- 4 edges to [[_COMMUNITY_Community 295]]
+- 3 edges to [[_COMMUNITY_Community 292]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 280]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 304]]
 
 ## Top bridge nodes
-- [[TEST()_14]] - degree 21, connects to 6 communities
-- [[model_of()]] - degree 6, connects to 2 communities
-- [[code_of()_1]] - degree 5, connects to 2 communities
-- [[stretched()]] - degree 4, connects to 2 communities
-- [[mirrored()]] - degree 3, connects to 1 community
+- [[run_benchmarks()]] - degree 13, connects to 5 communities
+- [[run()_5]] - degree 8, connects to 4 communities
+- [[Registry]] - degree 8, connects to 2 communities
+- [[Benchmark]] - degree 8, connects to 2 communities
+- [[is_selected()]] - degree 4, connects to 2 communities

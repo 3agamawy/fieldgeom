@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 150"
+community: "Community 37"
 location: "L788"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_37
 ---
 
 # circle_as_spline()
@@ -47,7 +47,7 @@ def circle_as_spline(c, r, elevate=0):
 
 ## Connections
 - [[The circle of radius r about c, level, as a closed B-spline curve with weights…]] - `rationale_for` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
@@ -55,4 +55,4 @@ def circle_as_spline(c, r, elevate=0):
 - [[sphere_bands_solid()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_37

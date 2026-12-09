@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 297
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_1]] - code - tests/report_test.cpp
-- [[Transform_4]] - code
-- [[max_1]] - code - tests/report_test.cpp
-- [[min_1]] - code - tests/report_test.cpp
-- [[placed_6]] - code - tests/report_test.cpp
-- [[uint32_t_62]] - code
-- [[uint64_t_26]] - code
-- [[walk()]] - code - tests/report_test.cpp
+- [[FREEFORM_1]] - document - docs/reports/FREEFORM.md
+- [[Freeform faces (item 3, P5)]] - document - docs/reports/FREEFORM.md
+- [[Later the same day]] - document - docs/reports/FREEFORM.md
+- [[Speed]] - document - docs/reports/FREEFORM.md
+- [[Springs that run through themselves]] - document - docs/reports/FREEFORM.md
+- [[The checks]] - document - docs/reports/FREEFORM.md
+- [[The three marks]] - document - docs/reports/FREEFORM.md
+- [[The top of a dome]] - document - docs/reports/FREEFORM.md
+- [[What is refused, with a reason]] - document - docs/reports/FREEFORM.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[walk()]] - degree 8, connects to 3 communities
-- [[Box_1]] - degree 7, connects to 2 communities
+- [[FREEFORM_1]] - degree 2, connects to 1 community

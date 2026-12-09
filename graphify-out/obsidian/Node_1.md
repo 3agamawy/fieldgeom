@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 12"
+community: "Community 91"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_91
 ---
 
 # Node
@@ -31,11 +31,11 @@ struct Node {
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
-- [[box_4]] - `defines` [EXTRACTED]
-- [[child]] - `defines` [EXTRACTED]
-- [[count_1]] - `defines` [EXTRACTED]
+- [[box_20]] - `defines` [EXTRACTED]
+- [[child_9]] - `defines` [EXTRACTED]
+- [[count_18]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[first]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[first_11]] - `defines` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_91

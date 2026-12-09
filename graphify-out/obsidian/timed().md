@@ -40,10 +40,10 @@ double timed(unsigned threads, std::size_t n, const Work& work) {
 
 ## Connections
 - [[make_runs()]] - `calls` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [EXTRACTED]
-- [[since()_2]] - `calls` [EXTRACTED]
-- [[size_t_16]] - `references` [EXTRACTED]
+- [[since()_1]] - `calls` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

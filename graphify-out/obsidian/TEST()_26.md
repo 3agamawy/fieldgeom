@@ -34,14 +34,15 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:288): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
 - [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:344): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
 - [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:360)
-- [`Engine.TheGraphicsCardAnswersWithinTheBoundThatWasAllowed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:396): With a graphics card the answers are the reference's within the bound that was allowed, and name the same faces. Without `within_mm` they are the reference's, bit for bit.
-- [`Engine.ADesignedPartRunsOnTheGraphicsCard`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:487): A part that was designed here runs on the GPU as a solid from a file does, and gives the distances of the STEP version of the same part. A pocket with a rounded floor has no such version: there the processor is asked.
-- [`Engine.TwoDesignsAtOnceKeepTheirOwnFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:544): The card holds the formula of one design at a time. Jobs on two designs that run at once must not get each other's.
-- [`Engine.AToolIsCoveredByItsBalls`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:581): The balls of a tool cover it as well as they say, and stick out of it no more than they say.
-- [`Engine.SimulationsKeepTheFixtureAndTryManyVersions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:628): A fixture beside a part with many versions, on the GPU and on the processor. The versions in one call score as each of them does alone, from a fresh start. The fixture is prepared once.
-- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:766)
-- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:786): ----------------------------------------------------------------------------- queries
-- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:817)
+- [`Engine.AJobWithoutTheGraphicsCardSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:396): A job that the graphics card did not answer says why, so that the page can say it (plans/VIEWER_FIXES.md, item 3).
+- [`Engine.TheGraphicsCardAnswersWithinTheBoundThatWasAllowed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:425): With a graphics card the answers are the reference's within the bound that was allowed, and name the same faces. Without `within_mm` they are the reference's, bit for bit.
+- [`Engine.ADesignedPartRunsOnTheGraphicsCard`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:516): A part that was designed here runs on the GPU as a solid from a file does, and gives the distances of the STEP version of the same part. A pocket with a rounded floor has no such version: there the processor is asked.
+- [`Engine.TwoDesignsAtOnceKeepTheirOwnFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:573): The card holds the formula of one design at a time. Jobs on two designs that run at once must not get each other's.
+- [`Engine.AToolIsCoveredByItsBalls`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:610): The balls of a tool cover it as well as they say, and stick out of it no more than they say.
+- [`Engine.SimulationsKeepTheFixtureAndTryManyVersions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:657): A fixture beside a part with many versions, on the GPU and on the processor. The versions in one call score as each of them does alone, from a fresh start. The fixture is prepared once.
+- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:795)
+- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:815): ----------------------------------------------------------------------------- queries
+- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:846)
 <!-- context:end -->
 
 ## Connections
@@ -54,6 +55,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[ADesignedPartRunsOnTheGraphicsCard]] - `references` [EXTRACTED]
 - [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
 - [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
+- [[AJobWithoutTheGraphicsCardSaysWhy]] - `references` [EXTRACTED]
 - [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
 - [[AShapeFileLoadsAsTheFieldOfItsGraph]] - `references` [EXTRACTED]
 - [[AToolIsCoveredByItsBalls]] - `references` [EXTRACTED]
@@ -66,7 +68,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
 - [[JobsRunSideBySide]] - `references` [EXTRACTED]
 - [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
-- [[Query_1]] - `references` [EXTRACTED]
+- [[Query]] - `references` [EXTRACTED]
 - [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
 - [[SimulationsKeepTheFixtureAndTryManyVersions]] - `references` [EXTRACTED]
 - [[StatesHaveNames]] - `references` [EXTRACTED]

@@ -34,6 +34,6 @@ in [[history.cpp]] · [src/graph/history.cpp:115](vscode://file/C:/Users/3agamaw
 - [[SetRoot]] - `references` [EXTRACTED]
 - [[SetSuppressed]] - `references` [EXTRACTED]
 - [[TypeOf]] - `method` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

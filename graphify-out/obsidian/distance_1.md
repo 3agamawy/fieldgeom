@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 130"
+community: "Community 293"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_293
 ---
 
 # distance
@@ -26,4 +26,4 @@ in [[query.h]] · [include/fieldgeom/query/query.h:32](vscode://file/C:/Users/3a
 ## Connections
 - [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_293

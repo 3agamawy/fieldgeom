@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 274"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_274
 ---
 
 # .info()
@@ -26,4 +26,4 @@ in [[api_test.cpp]] · [tests/api_test.cpp:56](vscode://file/C:/Users/3agamawy/f
 - [[TEST()_26]] - `calls` [EXTRACTED]
 - [[TestImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_274

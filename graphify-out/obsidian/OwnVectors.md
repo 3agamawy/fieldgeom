@@ -35,10 +35,10 @@ struct OwnVectors {
 - [[own_frame.h]] - `contains` [EXTRACTED]
 - [[pointers]] - `defines` [EXTRACTED]
 - [[pointers_of()]] - `references` [EXTRACTED]
-- [[reach_2]] - `defines` [EXTRACTED]
+- [[reach_1]] - `defines` [EXTRACTED]
 - [[set_origin()]] - `references` [EXTRACTED]
 - [[smallest_group()]] - `references` [EXTRACTED]
 - [[spare]] - `defines` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

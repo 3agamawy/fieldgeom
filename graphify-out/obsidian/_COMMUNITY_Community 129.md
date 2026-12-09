@@ -28,9 +28,9 @@ Where its members come from:
 - [[use0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[y_4]] - code - include/fieldgeom/brep/brick_tree.h
-- [[z_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[y_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[z_4]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -34,7 +34,7 @@ struct FootF {
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[n_1]] - `defines` [EXTRACTED]
 - [[off_3]] - `defines` [EXTRACTED]
-- [[s_2]] - `defines` [EXTRACTED]
+- [[s_1]] - `defines` [EXTRACTED]
 - [[sense_1]] - `defines` [EXTRACTED]
 - [[stretch_2]] - `defines` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]

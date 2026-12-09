@@ -36,9 +36,9 @@ Where its members come from:
 - [[device_1]] - code - include/fieldgeom/api/engine.h
 - [[left_3]] - code - include/fieldgeom/api/engine.h
 - [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
-- [[points_20]] - code - include/fieldgeom/api/engine.h
+- [[points_19]] - code - include/fieldgeom/api/engine.h
 - [[preparing_1]] - code - include/fieldgeom/api/engine.h
-- [[uint64_t_36]] - code
+- [[uint64_t_35]] - code
 - [[used_5]] - code - include/fieldgeom/api/engine.h
 - [[why_6]] - code - include/fieldgeom/api/engine.h
 
@@ -50,20 +50,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 109]]
 - 4 edges to [[_COMMUNITY_Community 171]]
-- 2 edges to [[_COMMUNITY_Community 54]]
 - 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 259]]
 
 ## Top bridge nodes
-- [[GpuUse]] - degree 26, connects to 8 communities
+- [[GpuUse]] - degree 19, connects to 6 communities
 - [[FormulaEvaluatoruse()]] - degree 3, connects to 2 communities
 - [[The items]] - degree 12, connects to 1 community
 - [[3 (A). The page says what the GPU did]] - degree 3, connects to 1 community

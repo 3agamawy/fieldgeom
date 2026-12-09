@@ -30,8 +30,8 @@ const fg::feature::Status& status_of(const std::vector<fg::feature::Status>& all
 <!-- context:end -->
 
 ## Connections
-- [[Status_4]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[Status_5]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 309
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fingerprint]] - code - include/fieldgeom/brep/fingerprint.h
-- [[code_4]] - code - include/fieldgeom/brep/fingerprint.h
-- [[complete_4]] - code - include/fieldgeom/brep/fingerprint.h
-- [[equation]] - code - include/fieldgeom/brep/fingerprint.h
-- [[frame_6]] - code - include/fieldgeom/brep/fingerprint.h
-- [[missing_1]] - code - include/fieldgeom/brep/fingerprint.h
-- [[string_68]] - code
+- [[CuttingTrianglesKeepsTheSurface]] - code
+- [[ReadsTextAndBinaryTheSame]] - code
+- [[RefusesWhatItIsNot]] - code
+- [[Stl]] - code
+- [[TEST()_18]] - code - tests/stl_test.cpp
+- [[area()]] - code - tests/stl_test.cpp
+- [[binary()]] - code - tests/stl_test.cpp
+- [[string_65]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[Fingerprint]] - degree 8, connects to 2 communities
+- [[area()]] - degree 4, connects to 3 communities
+- [[binary()]] - degree 4, connects to 2 communities
+- [[TEST()_18]] - degree 7, connects to 1 community

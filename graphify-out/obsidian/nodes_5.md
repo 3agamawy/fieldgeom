@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 260"
-location: "L26"
+community: "Community 48"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_48
 ---
 
 # nodes
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.h]] · [src/brep/patch_pieces.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.h:26)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:51)
 
 ```cpp
-  std::vector<brick::TrimNode> nodes;
+  std::vector<std::uint32_t> nodes;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Pieces]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_48

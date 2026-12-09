@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/boundary/table.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 282"
-location: "L27"
+community: "Community 291"
+location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_291
 ---
 
 # model
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.h]] · [include/fieldgeom/boundary/table.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:27)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:485](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:485)
 
 ```cpp
-  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
-  std::shared_ptr<const brep::Model> model;         // its faces, edges and corners
+  const fg::brep::Model* model = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Table]] - `defines` [EXTRACTED]
+- [[Found_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_282
+#graphify/code #graphify/EXTRACTED #community/Community_291

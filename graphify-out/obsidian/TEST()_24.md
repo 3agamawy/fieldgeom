@@ -46,7 +46,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
 - [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
 - [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
-- [[bits()]] - `calls` [EXTRACTED]
+- [[bits()_1]] - `calls` [EXTRACTED]
 - [[block_with_hole()_2]] - `calls` [EXTRACTED]
 - [[edited()_1]] - `calls` [EXTRACTED]
 - [[one_of_everything()]] - `calls` [EXTRACTED]

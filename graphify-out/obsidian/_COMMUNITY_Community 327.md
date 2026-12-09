@@ -18,7 +18,7 @@ Where its members come from:
 - [[open_browser()]] - code - apps/service/main.cpp
 - [[servicemain.cpp]] - code - apps/service/main.cpp
 - [[shellapi]] - concept
-- [[string_71]] - code
+- [[string_68]] - code
 - [[windows]] - concept
 
 ## Live Query (requires Dataview plugin)
@@ -29,12 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[servicemain.cpp]] - degree 11, connects to 4 communities
+- [[servicemain.cpp]] - degree 11, connects to 3 communities
 - [[windows]] - degree 2, connects to 1 community

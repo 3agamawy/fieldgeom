@@ -41,13 +41,13 @@ struct Hint {
 - [[grown()_2]] - `references` [EXTRACTED]
 - [[has]] - `defines` [EXTRACTED]
 - [[least()_1]] - `references` [EXTRACTED]
-- [[line_6]] - `defines` [EXTRACTED]
+- [[line_5]] - `defines` [EXTRACTED]
 - [[lo_10]] - `defines` [EXTRACTED]
 - [[main]] - `defines` [EXTRACTED]
-- [[other_3]] - `defines` [EXTRACTED]
+- [[other_2]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_1]] - `references` [EXTRACTED]
-- [[slack_4]] - `defines` [EXTRACTED]
-- [[to_5]] - `defines` [EXTRACTED]
+- [[slack_2]] - `defines` [EXTRACTED]
+- [[to_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_253

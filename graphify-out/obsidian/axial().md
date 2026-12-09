@@ -38,7 +38,7 @@ FG_HD Axial<R> axial(const P<R>& o, const P<R>& z, const P<R>& p) {
 - [[dot()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[feet_of()]] - `calls` [EXTRACTED]
-- [[foot()_1]] - `calls` [EXTRACTED]
+- [[foot()]] - `calls` [EXTRACTED]
 - [[near_to()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]

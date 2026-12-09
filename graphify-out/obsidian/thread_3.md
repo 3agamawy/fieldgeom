@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 262"
-location: "L698"
+community: "Community 54"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_54
 ---
 
 # thread
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:698](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:698)
+in [[engine.cpp]] · [src/api/engine.cpp:219](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:219)
 
 ```cpp
   std::thread thread;
@@ -22,7 +22,7 @@ in [[service.cpp]] · [apps/service/service.cpp:698](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[dot-start()]] - `calls` [EXTRACTED]
-- [[impl_]] - `defines` [EXTRACTED]
+- [[dot-start()_1]] - `calls` [EXTRACTED]
+- [[JobCore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_54

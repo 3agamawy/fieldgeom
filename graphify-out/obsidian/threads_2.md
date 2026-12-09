@@ -1,8 +1,8 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 162"
-location: "L349"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:349)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:37)
 
 ```cpp
-  std::size_t reference = 200'000;  // points that time the reference
-  unsigned threads = std::max(1U, std::thread::hardware_concurrency());
+  int deepest = 12;           // how often the cube may be halved, at most brick::kLevels
+  std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
+  unsigned threads = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[BrickOptions]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

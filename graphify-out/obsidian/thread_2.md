@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 262"
+location: "L698"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_262
 ---
 
 # thread
@@ -13,10 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::thread` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[service.cpp]] · [apps/service/service.cpp:698](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:698)
+
+```cpp
+  std::thread thread;
+```
 <!-- context:end -->
 
 ## Connections
-- [[OnThreads]] - `references` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[impl_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_262

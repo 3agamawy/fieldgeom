@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 19
 ---
 
 # Community 169
 
-**Members:** 33 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,39 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_9]] - code
-- [[FaceCloud]] - code - tests/brep_support.h
-- [[FacePoint]] - code - tests/brep_support.h
-- [[Loop_3]] - code
-- [[LoopPoints]] - code - tests/brep_support.h
-- [[Model_6]] - code
-- [[NearestFace]] - code - tests/brep_support.h
+- [[dot-centre()]] - code - src/mesh/surface.cpp
+- [[dot-check_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-find_crossings()]] - code - src/mesh/surface.cpp
+- [[dot-grow()_1]] - code - src/mesh/surface.cpp
+- [[dot-locate()_1]] - code - src/mesh/surface.cpp
+- [[dot-look()_1]] - code - src/mesh/surface.cpp
+- [[dot-make_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-place()_1]] - code - src/mesh/surface.cpp
+- [[dot-place_corners()]] - code - src/mesh/surface.cpp
+- [[dot-run()_5]] - code - src/mesh/surface.cpp
+- [[dot-split()]] - code - src/mesh/surface.cpp
+- [[dot-step()]] - code - src/mesh/surface.cpp
+- [[dot-write()_2]] - code - src/mesh/surface.cpp
 - [[Surface_7]] - code
-- [[Twin]] - code - tests/brep_support.h
-- [[chart()]] - code - tests/brep_support.h
-- [[cover]] - code - tests/brep_support.h
-- [[distance_3]] - code - tests/brep_support.h
-- [[face_8]] - code - tests/brep_support.h
-- [[face_10]] - code - tests/brep_support.h
-- [[face_cloud()]] - code - tests/brep_support.h
-- [[face_loops()]] - code - tests/brep_support.h
-- [[g_2]] - code - tests/brep_support.h
-- [[loop_points()]] - code - tests/brep_support.h
-- [[mt19937_64]] - code
-- [[nearest_face()]] - code - tests/brep_support.h
-- [[normal_4]] - code - tests/brep_support.h
-- [[on_edge]] - code - tests/brep_support.h
-- [[on_twin_surface()]] - code - tests/brep_support.h
-- [[other_2]] - code - tests/brep_support.h
-- [[point_6]] - code - tests/brep_support.h
-- [[points_6]] - code - tests/brep_support.h
-- [[root_1]] - code - tests/brep_support.h
-- [[solid_points()]] - code - tests/brep_support.h
-- [[surface_point()]] - code - tests/brep_support.h
-- [[to_boundary()]] - code - tests/brep_support.h
-- [[uint32_t_23]] - code
-- [[vector_36]] - code
-- [[winding()]] - code - tests/brep_support.h
+- [[int64_t_3]] - code
+- [[meet()]] - code - src/mesh/surface.cpp
+- [[size_2]] - code - src/mesh/surface.cpp
+- [[uint32_t_26]] - code
+- [[unit()]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,21 +42,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 87]]
-- 11 edges to [[_COMMUNITY_Community 34]]
-- 11 edges to [[_COMMUNITY_Community 74]]
-- 8 edges to [[_COMMUNITY_Community 320]]
-- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 315]]
+- 15 edges to [[_COMMUNITY_Community 179]]
+- 6 edges to [[_COMMUNITY_Community 263]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 298]]
+- 2 edges to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[solid_points()]] - degree 14, connects to 8 communities
-- [[face_cloud()]] - degree 14, connects to 5 communities
-- [[Twin]] - degree 11, connects to 5 communities
-- [[on_twin_surface()]] - degree 7, connects to 5 communities
-- [[winding()]] - degree 13, connects to 4 communities
+- [[uint32_t_26]] - degree 12, connects to 5 communities
+- [[meet()]] - degree 5, connects to 4 communities
+- [[dot-grow()_1]] - degree 8, connects to 2 communities
+- [[dot-place_corners()]] - degree 7, connects to 2 communities
+- [[dot-split()]] - degree 6, connects to 2 communities

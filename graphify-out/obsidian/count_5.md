@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 18"
-location: "L24"
+community: "Community 188"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_188
 ---
 
 # count
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:24)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:165)
 
 ```cpp
-  double number = 0.0;           // Number
-  bool is_count = false;         // Number: written as plain digits that fit 64 bits, as an id is
-  std::uint64_t count = 0;       // the digits, when is_count
+    std::uint32_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonValue]] - `defines` [EXTRACTED]
+- [[Node2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_188

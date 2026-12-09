@@ -30,7 +30,7 @@ Where its members come from:
 - [[places_]] - code - src/mesh/elements.h
 - [[rounded]] - code - src/mesh/elements.h
 - [[side_5]] - code - src/mesh/elements.h
-- [[size_t_2]] - code
+- [[size_t_1]] - code
 - [[stretch_1]] - code - src/mesh/elements.h
 - [[uint32_t_1]] - code
 - [[v_1]] - code - src/mesh/elements.h
@@ -44,7 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 46]]
 - 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 317]]

@@ -35,7 +35,7 @@ FG_HD R dot(const P<R>& a, const P<R>& b) {
 - [[curve()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[feet_of()]] - `calls` [EXTRACTED]
-- [[foot()_1]] - `calls` [EXTRACTED]
+- [[foot()]] - `calls` [EXTRACTED]
 - [[near_to()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
 - [[span()]] - `calls` [EXTRACTED]

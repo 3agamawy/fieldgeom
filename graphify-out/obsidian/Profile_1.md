@@ -33,8 +33,8 @@ struct Profile {
 - [[ellipse()]] - `references` [EXTRACTED]
 - [[keep_one_stretch()]] - `references` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
+- [[points_8]] - `defines` [EXTRACTED]
 - [[profile_of()]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

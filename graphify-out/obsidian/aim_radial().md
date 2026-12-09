@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 108"
+community: "Community 322"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_322
 ---
 
 # aim_radial()
@@ -25,8 +25,8 @@ IVec3 aim_radial(const IVec3& l) { return aim(l.x, l.y, Interval(0.0)); }
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[aim()]] - `calls` [EXTRACTED]
-- [[foot()]] - `calls` [EXTRACTED]
+- [[foot()_3]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_322

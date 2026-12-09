@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 19
 ---
 
 # Community 176
 
-**Members:** 26 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
-- [[dot-curve()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-f64()]] - code - src/brep/face_set_build.cpp
-- [[dot-first()]] - code - src/brep/face_set_build.cpp
-- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
-- [[dot-flush()]] - code - src/brep/face_set_build.cpp
-- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-known()]] - code - src/brep/face_set_build.cpp
-- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-surface()_3]] - code - src/brep/face_set_build.cpp
-- [[dot-u32()]] - code - src/brep/face_set_build.cpp
-- [[dot-u8()]] - code - src/brep/face_set_build.cpp
-- [[dot-vec()]] - code - src/brep/face_set_build.cpp
-- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
-- [[Curve_8]] - code
-- [[Dump]] - code - src/brep/face_set_build.cpp
-- [[Solid_4]] - code
-- [[bytes_]] - code - src/brep/face_set_build.cpp
-- [[clear]] - code - src/brep/face_set_build.cpp
-- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
-- [[hash_]] - code - src/brep/face_set_build.cpp
-- [[next_edge_]] - code - src/brep/face_set_build.cpp
-- [[next_vertex_]] - code - src/brep/face_set_build.cpp
-- [[uint8_t_3]] - code
-- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
+- [[dot-__init__()]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_18]] - code - tools/gen_step_fixtures.py
+- [[dot-context()]] - code - tools/gen_step_fixtures.py
+- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
+- [[dot-direction()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
+- [[dot-placement()]] - code - tools/gen_step_fixtures.py
+- [[dot-point()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-product()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
+- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
+- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
+- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
+- [[Writer_1]] - code - tools/gen_step_fixtures.py
+- [[extrusion()]] - code - tools/gen_step_fixtures.py
+- [[rational_curve()]] - code - tools/gen_step_fixtures.py
+- [[real()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,15 +42,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 151]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 316]]
+- 6 edges to [[_COMMUNITY_Community 218]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[Dump]] - degree 28, connects to 2 communities
-- [[dot-surface()_3]] - degree 12, connects to 2 communities
-- [[dot-solid()_1]] - degree 9, connects to 1 community
-- [[dot-edge()_1]] - degree 9, connects to 1 community
-- [[dot-u32()]] - degree 7, connects to 1 community
+- [[Writer_1]] - degree 17, connects to 2 communities
+- [[real()]] - degree 9, connects to 2 communities
+- [[dot-text()_2]] - degree 5, connects to 2 communities
+- [[dot-point()_2]] - degree 5, connects to 1 community
+- [[extrusion()]] - degree 2, connects to 1 community

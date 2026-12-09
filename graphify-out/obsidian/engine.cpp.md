@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 518 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 529 lines
 
 Recent commits:
 
+- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (518 lines)
+> [!abstract]- Full source (529 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -137,15 +138,24 @@ Recent commits:
 > // A picture asks every shape of a design about every box.
 > constexpr std::size_t kMostSimple = 32;
 >
+> // Why a job has no keeper.
+> constexpr const char* kNoCard = "the engine was started without the graphics card";
+> constexpr const char* kExact = "exact answers were asked for, which only the processor gives";
+>
 > // The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
+> // Without a keeper, `without` says why.
 > struct Chosen {
 >   std::shared_ptr<eval::Evaluator> evaluator;
 >   std::shared_ptr<CardEvaluator> card;
 >   GpuUse before;
 >
->   Chosen(GpuKeeper* keeper, const std::shared_ptr<const Scene>& scene, Way way, unsigned threads,
->          GpuUse& use) {
->     if (keeper != nullptr) card = keeper->get(scene, way, threads, use.why);
+>   Chosen(GpuKeeper* keeper, const char* without, const std::shared_ptr<const Scene>& scene, Way way,
+>          unsigned threads, GpuUse& use) {
+>     if (keeper != nullptr) {
+>       card = keeper->get(scene, way, threads, use.why);
+>     } else {
+>       use.why = without;
+>     }
 >     if (card != nullptr) {
 >       before = card->use();
 >       evaluator = card;
@@ -307,7 +317,9 @@ Recent commits:
 >     }
 >     // Without a certificate the caller asks for what min and max give by themselves.
 >     const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
->     const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene, way, threads, use);
+>     const bool quick = options.within_mm > 0.0;
+>     const Chosen chosen(quick ? keeper.get() : nullptr, quick ? kNoCard : kExact, scene, way,
+>                         threads, use);
 >     const eval::Evaluator* evaluator = chosen.evaluator.get();
 >     // In pieces, so that the job can be cancelled and can say how far it is.
 >     const std::size_t piece =
@@ -366,7 +378,7 @@ Recent commits:
 >            formula.plates.empty();
 >   }
 >   void draw(Way way, const compile::Program& program) {
->     const Chosen chosen(keeper.get(), scene, way, threads, use);
+>     const Chosen chosen(keeper.get(), kNoCard, scene, way, threads, use);
 >     surface = mesh::extract(program, *chosen.evaluator, options, *this);
 >     chosen.report(use);
 >   }
@@ -593,17 +605,17 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
-- [[compileformula.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[exception]] - `imports` [EXTRACTED]
+- [[formula_17]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[mutex_16]] - `imports` [EXTRACTED]
+- [[mutex_15]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
-- [[to_string()_3]] - `contains` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
+- [[to_string()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

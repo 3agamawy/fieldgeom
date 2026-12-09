@@ -1,12 +1,12 @@
 ---
-source_file: "tests/report_test.cpp"
+source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 297"
-location: "L240"
+community: "Community 315"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_315
 ---
 
 # walk()
@@ -14,40 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report_test.cpp]] · [tests/report_test.cpp:240](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:240)
+in [[ray_test.cpp]] · [tests/ray_test.cpp:73](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:73)
 
 ```cpp
-void walk(const fg::io::ImportResult& r, std::uint32_t component, const fg::Transform& to_root,
-          Box& box) {
-  const fg::io::Component& c = r.assembly.components[component];
-  if (c.part >= 0) {
-    ++box.placed;
-    const fg::brep::Model& m = r.parts[static_cast<std::size_t>(c.part)].model;
-    std::vector<fg::Vec3> points;
-    for (const fg::brep::Edge& e : m.edges) {
-      ASSERT_TRUE(fg::brep::edge_polyline(m, e, 1e-5, points));
+// The first place along the ray where the formula is negative, or -1.
+double walk(const Formula& f, const Vec3& o, const Vec3& d, double far, double& least) {
+  constexpr double kStep = 0.002;
+  least = f(o);
+  for (double t = kStep; t <= far; t += kStep) {
+    const double v = f(o + t * d);
+    least = std::min(least, v);
+    if (v >= 0.0) continue;
+    double lo = t - kStep;
+    double hi = t;
+    for (int k = 0; k < 60; ++k) {
+      const double mid = 0.5 * (lo + hi);
+      (f(o + mid * d) < 0.0 ? hi : lo) = mid;
     }
-    for (const fg::brep::Vertex& v : m.vertices) points.push_back(v.point);
-    for (const fg::Vec3& local : points) {
-      const fg::Vec3 p = fg::to_world(to_root, local);
-      box.min = {std::min(box.min.x, p.x), std::min(box.min.y, p.y), std::min(box.min.z, p.z)};
-      box.max = {std::max(box.max.x, p.x), std::max(box.max.y, p.y), std::max(box.max.z, p.z)};
-    }
+    return hi;
   }
-  for (const fg::io::Occurrence& o : c.children) {
-    walk(r, o.component, fg::compose(to_root, o.to_parent), box);
-  }
+  return -1.0;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box_1]] - `references` [EXTRACTED]
-- [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_34]] - `calls` [EXTRACTED]
-- [[Transform_4]] - `references` [EXTRACTED]
-- [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
-- [[walk()]] - `calls` [EXTRACTED]
+- [[Formula_10]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[ray_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_297
+#graphify/code #graphify/EXTRACTED #community/Community_315

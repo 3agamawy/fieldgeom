@@ -1,12 +1,12 @@
 ---
 source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # curve_edges_test.cpp
@@ -709,7 +709,7 @@ Opening comment:
 - [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - `references` [INFERRED]
 - [[Criterion 32 passes 20 models at 100,000 points each; the cross hole's bound is 6.16e-5 mm for a measured gap of 1.54e-5 mm, the cut cone's 1.87e-12 mm]] - `references` [INFERRED]
 - [[Refused_1]] - `contains` [EXTRACTED]
-- [[TEST()_19]] - `contains` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[as_splines()]] - `contains` [EXTRACTED]
 - [[ask_refused()]] - `contains` [EXTRACTED]
@@ -734,4 +734,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

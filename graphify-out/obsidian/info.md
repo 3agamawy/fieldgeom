@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 12"
-location: "L158"
+community: "Community 256"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_256
 ---
 
 # info
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:158](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:158)
+in [[probe.cpp]] · [apps/fg/probe.cpp:100](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:100)
 
 ```cpp
-  FaceSetInfo info;
+  api::PatchInfo info;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_256

@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[gpu.test.ts]] - `imports_from` [EXTRACTED]
 - [[look.test.ts]] - `imports_from` [EXTRACTED]
 - [[timing.test.ts]] - `imports_from` [EXTRACTED]
 

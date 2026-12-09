@@ -23,7 +23,7 @@ Where its members come from:
 - [[beside()]] - code - include/fieldgeom/prim/formula.h
 - [[beyond()]] - code - include/fieldgeom/prim/formula.h
 - [[distance()]] - code - include/fieldgeom/prim/formula.h
-- [[foot()_2]] - code - include/fieldgeom/prim/formula.h
+- [[foot()_1]] - code - include/fieldgeom/prim/formula.h
 - [[foot_on()]] - code - include/fieldgeom/prim/formula_edges.h
 - [[in_space()]] - code - include/fieldgeom/prim/formula.h
 - [[length()_1]] - code - include/fieldgeom/prim/formula.h
@@ -34,9 +34,9 @@ Where its members come from:
 - [[stduint32_t first_bit()]] - code - include/fieldgeom/prim/formula.h
 - [[sum()]] - code - include/fieldgeom/prim/formula.h
 - [[within()]] - code - include/fieldgeom/prim/formula.h
-- [[x_8]] - code - include/fieldgeom/prim/formula.h
-- [[y_7]] - code - include/fieldgeom/prim/formula.h
-- [[z_8]] - code - include/fieldgeom/prim/formula.h
+- [[x_7]] - code - include/fieldgeom/prim/formula.h
+- [[y_6]] - code - include/fieldgeom/prim/formula.h
+- [[z_7]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 

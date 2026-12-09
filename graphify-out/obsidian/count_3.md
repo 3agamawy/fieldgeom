@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 149"
-location: "L64"
+community: "Community 17"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_17
 ---
 
 # count
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:64)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:42)
 
 ```cpp
   std::uint32_t count = 0;
@@ -22,6 +22,6 @@ in [[part21.h]] · [include/fieldgeom/step/part21.h:64](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[Record]] - `defines` [EXTRACTED]
+- [[Hit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_17

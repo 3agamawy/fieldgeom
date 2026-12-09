@@ -36,41 +36,41 @@ Where its members come from:
 - [[dot-plate()]] - code - src/compile/formula_edges.cpp
 - [[dot-point()]] - code - src/compile/formula_edges.cpp
 - [[dot-run()_7]] - code - src/compile/formula_edges.cpp
-- [[dot-set()]] - code - src/compile/formula_edges.cpp
 - [[dot-walk()_1]] - code - src/compile/formula_edges.cpp
 - [[Active]] - code - include/fieldgeom/prim/formula.h
-- [[Edge_14]] - code
+- [[Edge_15]] - code
 - [[Finder]] - code - src/compile/formula_edges.cpp
-- [[Kind]] - code - src/compile/formula_edges.cpp
 - [[Piece_4]] - code - src/compile/formula_edges.cpp
-- [[Shape_17]] - code
+- [[Shape_16]] - code
 - [[Surface_2]] - code - src/compile/formula_edges.cpp
-- [[View_14]] - code
+- [[Trace]] - code - src/compile/formula_edges.cpp
+- [[View_13]] - code
 - [[all_]] - code - src/compile/formula_edges.cpp
 - [[box__1]] - code - src/compile/formula_edges.cpp
-- [[c_6]] - code - src/compile/formula_edges.cpp
-- [[face_25]] - code - src/compile/formula_edges.cpp
+- [[c_5]] - code - src/compile/formula_edges.cpp
+- [[dr]] - code - src/compile/formula_edges.cpp
+- [[dz_1]] - code - src/compile/formula_edges.cpp
+- [[face_21]] - code - src/compile/formula_edges.cpp
 - [[from_3]] - code - src/compile/formula_edges.cpp
-- [[kBall]] - code - src/compile/formula_edges.cpp
-- [[kCone_1]] - code - src/compile/formula_edges.cpp
-- [[kCylinder_1]] - code - src/compile/formula_edges.cpp
-- [[kPlane_1]] - code - src/compile/formula_edges.cpp
-- [[kRing]] - code - src/compile/formula_edges.cpp
 - [[load]] - code - include/fieldgeom/prim/formula.h
 - [[middle_]] - code - src/compile/formula_edges.cpp
 - [[n_3]] - code - src/compile/formula_edges.cpp
 - [[near__2]] - code - src/compile/formula_edges.cpp
 - [[r_2]] - code - src/compile/formula_edges.cpp
+- [[r_3]] - code - src/compile/formula_edges.cpp
+- [[radius_5]] - code - src/compile/formula_edges.cpp
+- [[round_3]] - code - src/compile/formula_edges.cpp
 - [[run_1]] - code - include/fieldgeom/prim/formula.h
 - [[size__4]] - code - src/compile/formula_edges.cpp
 - [[step_4]] - code - src/compile/formula_edges.cpp
 - [[surfaces_]] - code - src/compile/formula_edges.cpp
-- [[to_6]] - code - src/compile/formula_edges.cpp
+- [[to_5]] - code - src/compile/formula_edges.cpp
 - [[tube_1]] - code - src/compile/formula_edges.cpp
-- [[uint32_t_59]] - code
-- [[uint64_t_25]] - code
-- [[vector_77]] - code
+- [[uint32_t_55]] - code
+- [[uint64_t_20]] - code
+- [[vector_69]] - code
 - [[view__1]] - code - src/compile/formula_edges.cpp
+- [[z_15]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,7 +80,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 320]]
+- 19 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 163]]
 - 2 edges to [[_COMMUNITY_Community 114]]
 - 2 edges to [[_COMMUNITY_Community 40]]
@@ -90,7 +90,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 253]]
-- 1 edge to [[_COMMUNITY_Community 318]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 338]]
 - 1 edge to [[_COMMUNITY_Community 159]]
 - 1 edge to [[_COMMUNITY_Community 250]]
 - 1 edge to [[_COMMUNITY_Community 147]]
@@ -98,6 +99,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Active]] - degree 16, connects to 6 communities
 - [[Finder]] - degree 42, connects to 4 communities
+- [[Surface_2]] - degree 25, connects to 3 communities
 - [[dot-plate()]] - degree 7, connects to 3 communities
-- [[Surface_2]] - degree 25, connects to 2 communities
 - [[dot-blank()]] - degree 9, connects to 2 communities

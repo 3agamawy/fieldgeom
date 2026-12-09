@@ -54,12 +54,12 @@ struct Tree {
 - [[grid_level_1]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[lay_out()]] - `references` [EXTRACTED]
-- [[nodes_8]] - `defines` [EXTRACTED]
+- [[nodes_7]] - `defines` [EXTRACTED]
 - [[open_8]] - `defines` [EXTRACTED]
 - [[places_1]] - `defines` [EXTRACTED]
 - [[sides()_1]] - `references` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[word_count]] - `defines` [EXTRACTED]
-- [[words_2]] - `defines` [EXTRACTED]
+- [[words_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

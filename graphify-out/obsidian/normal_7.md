@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 320"
-location: "L41"
+community: "Community 91"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_91
 ---
 
 # normal
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:41)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:49)
 
 ```cpp
-  Vec3 point;             // the nearest point of the element
-  Vec3 toward;            // unit vector from the seeing point to it
-  Vec3 normal;            // unit vector out of the material there
+  // The sum of the outward normals of the faces around the vertex, each weighted by the angle
+  // the face takes up there. A point whose nearest surface point is this vertex is outside
+  // exactly when it lies on the side this vector points to.
+  IVec3 normal;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen]] - `defines` [EXTRACTED]
+- [[PVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_91
