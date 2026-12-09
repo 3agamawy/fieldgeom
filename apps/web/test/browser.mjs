@@ -214,8 +214,31 @@ try {
     await until(has('Made by', '#readout'));
     await picture('11_design');
 
-    // Closed means gone, and a reload finds what is still open.
+    // The times of a file count from the start of its own load, and a tab that comes back keeps them.
     const count = () => run(`fetch('/api/v1/state').then((r) => r.json()).then((s) => s.models.length)`);
+    const outlineAfter = async () => Number(/Outline after ([0-9.]+) s/.exec(await times())?.[1]);
+    // Each solid is finished before its tab is left or closed: a file closed while it is drawn
+    // drops a job that went with it, which the browser lists as a failed request.
+    await open(resolve(data, 'step/cylinder_seam.stp'));
+    await until(`${has('cylinder_seam.stp', 'aside h1')} && ${has('Outline after')}`, 'the first of two');
+    const first = await outlineAfter();
+    await pause(5000);
+    await until(has('solid after'), 'the first solid of two');
+    await open(resolve(data, 'step/torus.stp'));
+    await until(`${has('torus.stp', 'aside h1')} && ${has('Outline after')}`, 'the second of two');
+    const second = await outlineAfter();
+    console.log('outline after', first, 's, and', second, 's for a file opened 5 s later');
+    assert.ok(second < 5, `the second file counts from its own start: ${second} s`);
+    await until(has('solid after'), 'the second solid of two');
+    await press('cylinder_seam.stp', 'nav');
+    await until(`${has('cylinder_seam.stp', 'aside h1')} && ${has('solid after')}`, 'the first again');
+    assert.equal(await outlineAfter(), first, 'a tab that comes back keeps its times');
+    for (const name of ['cylinder_seam.stp', 'torus.stp']) {
+      await run(`document.querySelector('[aria-label="Close ${name}"]').click()`);
+    }
+    for (let i = 0; i < 40 && (await count()) !== 5; ++i) await pause(50);
+
+    // Closed means gone, and a reload finds what is still open.
     assert.equal(await count(), 5);
     await run(`document.querySelector('[aria-label="Close milled_part.shape.json"]').click()`);
     for (let i = 0; i < 40 && (await count()) !== 4; ++i) await pause(50);
@@ -227,7 +250,9 @@ try {
   }
 } finally {
   if (complaints.length) console.log('the browser complains:', complaints.slice(0, 5));
-  await send('Browser.close').catch(() => undefined);
+  // A browser that closes may not answer first: then the test would wait for ever and never say why
+  // it failed.
+  await Promise.race([send('Browser.close').catch(() => undefined), pause(5000)]);
   server.removeAllListeners('exit');
   server.kill();
   await pause(800);
