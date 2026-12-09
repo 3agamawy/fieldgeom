@@ -7,6 +7,7 @@
 // next to it is turned round.
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 #include <vector>
 
@@ -50,6 +51,17 @@ struct ShellCheck {
   std::int32_t genus = -1;
 };
 
+// An edge where the file's curves and surfaces miss each other, and by how much.
+struct Seam {
+  std::uint32_t edge = kNoIndex;  // index into Model::edges
+  // The faces that use it, as indices into Model::faces. The second is kNoIndex when one does.
+  std::uint32_t faces[2] = {kNoIndex, kNoIndex};
+  double gap = 0.0;  // in mm: ModelCheck::edge_gap of the edge
+};
+inline constexpr std::size_t kLoosestSeams = 10;
+// A gap below this is what rounding the file's numbers leaves, and no seam is listed for it.
+inline constexpr double kSeamFloor = 1e-9;
+
 struct SolidCheck {
   std::vector<ShellCheck> shells;  // in the order of Solid::shells
   // The largest gap found, in millimetres: between a vertex and the end of an edge's curve, and
@@ -62,10 +74,21 @@ struct SolidCheck {
   std::uint32_t unmeasured = 0;
   std::uint32_t faces_by_kind[kSurfaceKindCount] = {};
   std::uint32_t edges_by_kind[kCurveKindCount] = {};
+  // The edges of the solid with the largest gaps, largest first, at most kLoosestSeams. Edges
+  // with a gap below kSeamFloor, or that could not be measured, are not listed.
+  std::vector<Seam> loosest;
 };
 
 struct ModelCheck {
   std::vector<SolidCheck> solids;  // in the order of Model::solids
+  // Per Model::edges: the largest gap measured along the edge, between its curve and the surfaces
+  // of the faces that use it, and between the ends of its curve and its vertices. Infinite when a
+  // use of it could not be measured. 0 for an edge no checked solid uses.
+  std::vector<double> edge_gap;
+  // Per Model::vertices: the largest gap between the vertex and the ends of the curves of its
+  // edges, or the surface of a face it is alone on. Infinite when one of them could not be
+  // measured.
+  std::vector<double> vertex_gap;
   double measured_tolerance = 0.0;
   bool has_extent = false;  // false: the model has no vertex
   Vec3 extent_min;          // the box of the vertices. Curved faces can reach beyond it

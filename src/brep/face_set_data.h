@@ -168,6 +168,14 @@ struct FaceSet::Data {
   double flip = 1.0;   // -1: the solid is written inside out
   double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
   double reach = 0.0;  // the largest coordinate of the solid, for that rounding
+  // The faces with a gap, largest first (docs/specs/P2.md, section 14). Decisions still use
+  // `slack`; a stated bound adds only the gaps of the faces that could be the nearest.
+  struct Loose {
+    double gap;          // in mm, at most info.tolerance
+    Box3 box;            // holds the face, or everything when it has no box
+    std::uint32_t face;  // index into `faces`
+  };
+  std::vector<Loose> loose;
 };
 
 // The point of an edge nearest to p, whatever the edge's curve.

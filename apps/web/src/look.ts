@@ -1,5 +1,5 @@
 // Colours, numbers and the tree: everything that can be tested without a screen.
-import type { Instance, Vec } from './data.ts';
+import type { Instance, Seam, Vec } from './data.ts';
 
 export type Rgb = [number, number, number];  // each from 0 to 1
 
@@ -62,6 +62,15 @@ export function bound(v: number | null | undefined): string {
   return (n < 1e-4 ? n.toExponential(1) : String(n)) + ' mm';
 }
 export const point = (p: Vec, digits = 6) => p.map((x) => mm(Math.abs(x) < 5e-13 ? 0 : x, digits)).join(',  ');
+
+// A seam of the file (plans/VIEWER_FIXES.md, item 5): its edge, its faces and its gap, in mm to the
+// nanometre, a smaller gap as a power of ten.
+export function seamLine(s: Seam, part?: string): string {
+  const [a, b] = s.faces;
+  const faces = b !== undefined ? ` between faces #${a} and #${b}` : a !== undefined ? ` of face #${a}` : '';
+  const gap = s.gap < 5e-10 ? s.gap.toExponential(1) : s.gap.toFixed(9).replace(/\.?0+$/, '');
+  return `${part ? part + ': ' : ''}edge #${s.edge}${faces}: ${gap} mm`;
+}
 
 // Three numbers typed by a person, or null.
 export function readPoint(text: string): Vec | null {

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { unpack } from '../src/data.ts';
-import { bound, hue, mm, niceStep, plane, point, readPoint, tree } from '../src/look.ts';
+import { bound, hue, mm, niceStep, plane, point, readPoint, seamLine, tree } from '../src/look.ts';
 
 test('a pack comes apart as apps/service/pack.h puts it together', () => {
   let header = JSON.stringify({
@@ -69,4 +69,10 @@ test('neighbouring faces get colours that are far apart', () => {
     assert.ok(Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) > 0.2);
     assert.ok(a.every((x) => x >= 0 && x <= 1));
   }
+});
+
+test('a seam says its edge, its faces and its gap, never rounded to nothing', () => {
+  assert.equal(seamLine({ part: 0, edge: 12, faces: [3, 4], gap: 0.01 }), 'edge #12 between faces #3 and #4: 0.01 mm');
+  assert.equal(seamLine({ part: 0, edge: 7, faces: [9], gap: 2.5e-7 }), 'edge #7 of face #9: 0.00000025 mm');
+  assert.equal(seamLine({ part: 1, edge: 7, faces: [], gap: 3e-12 }, 'pin'), 'pin: edge #7: 3.0e-12 mm');
 });

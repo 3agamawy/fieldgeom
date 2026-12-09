@@ -3,8 +3,10 @@
 #include <algorithm>
 #include <charconv>
 #include <cmath>
+#include <limits>
 #include <numeric>
 #include <string>
+#include <utility>
 
 #include "fieldgeom/brep/patch.h"
 #include "fieldgeom/brep/tessellate.h"
@@ -534,12 +536,20 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
   scratch.vertex_seen.assign(model.vertices.size(), 0);
   std::vector<std::uint32_t> edge_stamp(model.edges.size(), 0);
   std::uint32_t stamp = 0;
+  // The gap of each edge and each vertex. What could not be measured is infinite, and stays so.
+  out.edge_gap.assign(model.edges.size(), 0.0);
+  out.vertex_gap.assign(model.vertices.size(), 0.0);
+  constexpr double kUnmeasured = std::numeric_limits<double>::infinity();
+  const auto keep = [](double& at, double g) {
+    if (std::isfinite(g)) at = std::max(at, g);
+  };
 
   for (Solid& solid : model.solids) {
     SolidCheck sc;
     ++stamp;
     // Where the largest gap of this solid was measured, for the message.
     std::string worst;
+    std::vector<std::pair<std::uint32_t, std::uint32_t>> uses;  // (edge, face) of this solid
     for (Shell& shell : solid.shells) {
       const std::uint32_t turned = turn_loops(model, shell, area_noise, scratch, diags);
       sc.shells.push_back(check_shell(model, shell, scratch, diags));
@@ -573,9 +583,15 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
                   std::string("between ") + first + " " + ref(a) + " and " + second + " " + ref(b);
             }
           };
-          if (loop.coedges.empty() && loop.vertex < model.vertices.size() && exact_surface) {
+          if (loop.coedges.empty() && loop.vertex < model.vertices.size()) {
             const Vertex& alone = model.vertices[loop.vertex];
-            gap(off(alone.point), "vertex", alone.source, "the surface of face", face.source);
+            if (exact_surface) {
+              const double g = off(alone.point);
+              gap(g, "vertex", alone.source, "the surface of face", face.source);
+              keep(out.vertex_gap[loop.vertex], g);
+            } else {
+              out.vertex_gap[loop.vertex] = kUnmeasured;
+            }
           }
           for (const CoEdge& ce : loop.coedges) {
             if (!valid(model, ce)) continue;
@@ -583,26 +599,40 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
             const bool has_curve = e.curve < model.curves.size();
             const CurveKind ck = has_curve ? model.curves[e.curve].kind : CurveKind::Unsupported;
             const int steps = steps_along(model, e);
+            uses.emplace_back(ce.edge, fi);
             if (edge_stamp[ce.edge] != stamp) {
               edge_stamp[ce.edge] = stamp;
               ++sc.edges_by_kind[static_cast<int>(ck)];
               Vec3 start, end;
-              if (steps != 0 && e.v0 < model.vertices.size() && e.v1 < model.vertices.size() &&
-                  point_on(model, e, e.t0, start) && point_on(model, e, e.t1, end)) {
-                gap(norm(start - model.vertices[e.v0].point), "the curve of edge", e.source,
-                    "its first vertex", model.vertices[e.v0].source);
-                gap(norm(end - model.vertices[e.v1].point), "the curve of edge", e.source,
-                    "its second vertex", model.vertices[e.v1].source);
+              const bool ends = e.v0 < model.vertices.size() && e.v1 < model.vertices.size();
+              if (steps != 0 && ends && point_on(model, e, e.t0, start) &&
+                  point_on(model, e, e.t1, end)) {
+                const double g0 = norm(start - model.vertices[e.v0].point);
+                const double g1 = norm(end - model.vertices[e.v1].point);
+                gap(g0, "the curve of edge", e.source, "its first vertex",
+                    model.vertices[e.v0].source);
+                gap(g1, "the curve of edge", e.source, "its second vertex",
+                    model.vertices[e.v1].source);
+                keep(out.edge_gap[ce.edge], std::max(g0, g1));
+                keep(out.vertex_gap[e.v0], g0);
+                keep(out.vertex_gap[e.v1], g1);
+              } else {
+                out.edge_gap[ce.edge] = kUnmeasured;
+                if (e.v0 < model.vertices.size()) out.vertex_gap[e.v0] = kUnmeasured;
+                if (e.v1 < model.vertices.size()) out.vertex_gap[e.v1] = kUnmeasured;
               }
             }
             if (steps == 0 || !exact_surface) {
               ++sc.unmeasured;
+              out.edge_gap[ce.edge] = kUnmeasured;
               continue;
             }
             for (int k = 0; k <= steps; ++k) {
               Vec3 p;
               if (point_on(model, e, e.t0 + (e.t1 - e.t0) * k / steps, p)) {
-                gap(off(p), "the curve of edge", e.source, "the surface of face", face.source);
+                const double g = off(p);
+                gap(g, "the curve of edge", e.source, "the surface of face", face.source);
+                keep(out.edge_gap[ce.edge], g);
               }
             }
           }
@@ -618,6 +648,25 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
         }
       }
     }
+    // The loosest edges of the solid, with the faces that use them.
+    std::sort(uses.begin(), uses.end());
+    uses.erase(std::unique(uses.begin(), uses.end()), uses.end());
+    for (std::size_t i = 0; i < uses.size();) {
+      Seam seam;
+      seam.edge = uses[i].first;
+      seam.gap = out.edge_gap[seam.edge];
+      for (int k = 0; i < uses.size() && uses[i].first == seam.edge; ++i) {
+        if (k < 2) seam.faces[k++] = uses[i].second;
+      }
+      if (seam.gap > kSeamFloor && std::isfinite(seam.gap)) sc.loosest.push_back(seam);
+    }
+    const auto looser = [](const Seam& a, const Seam& b) {
+      return a.gap != b.gap ? a.gap > b.gap : a.edge < b.edge;
+    };
+    const std::size_t listed = std::min(sc.loosest.size(), kLoosestSeams);
+    std::partial_sort(sc.loosest.begin(), sc.loosest.begin() + static_cast<std::ptrdiff_t>(listed),
+                      sc.loosest.end(), looser);
+    sc.loosest.resize(listed);
     if (stated_tolerance >= 0.0 && sc.measured_tolerance > stated_tolerance) {
       diags.add(Severity::Warning, "brep.gap", solid.source, 0,
                 "the largest gap in solid " + ref(solid.source) + " is " +

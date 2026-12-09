@@ -10,7 +10,10 @@
 
 #include <cstdint>
 #include <memory>
+#include <utility>
+#include <vector>
 
+#include "fieldgeom/brep/check.h"
 #include "fieldgeom/brep/kernel.h"
 #include "fieldgeom/brep/model.h"
 #include "fieldgeom/core/diagnostic.h"
@@ -66,6 +69,9 @@ struct FaceSetSample {
   Vec3 gradient;  // unit vector: the direction in which the distance grows
   std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
   SignBy sign_by = SignBy::None;
+  // What the file's gaps add to both ends of `value` here, in mm: twice the largest gap of the
+  // faces that could be the nearest, and the rounding of frames (docs/specs/P2.md, section 14).
+  double gaps = 0.0;
 };
 
 struct FaceSetQuery {
@@ -73,6 +79,9 @@ struct FaceSetQuery {
   bool rays_only =
       false;         // true: take the sign from rays alone, for checking the other rule against
   bool walk = true;  // false: do not walk to another point for the sign
+  // false: widen `value` by the gaps of the whole solid, as every decision inside does, rather
+  // than by those that can matter at the point.
+  bool gaps_here = true;
 };
 
 class FaceSet {
@@ -89,6 +98,13 @@ class FaceSet {
   // Never returns null.
   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
                                               double tolerance, Diagnostics& diagnostics);
+  // The same, with the gap of each edge and vertex the reader measured, so that a bound holds
+  // only the gaps that can matter where it is asked (docs/specs/P2.md, section 14). `check` is
+  // what brep::check gave for this model. A face gets the largest gap of its edges and vertices,
+  // and the solid's largest gap where one of them could not be measured. With the other form
+  // every face has `tolerance`.
+  static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
+                                              const ModelCheck& check, Diagnostics& diagnostics);
   ~FaceSet();
   FaceSet(const FaceSet&) = delete;
   FaceSet& operator=(const FaceSet&) = delete;
@@ -97,6 +113,12 @@ class FaceSet {
   FaceSetSample eval(const Vec3& p, const FaceSetQuery& query = {}) const;
   // No face that is not evaluated is nearer to p than this. Infinite when there is none.
   double unevaluated(const Vec3& p) const;
+  // What the file's gaps add to both ends of a distance at p whose upper end, gaps left out, is
+  // `upper`: twice the largest gap of the faces that could be the nearest there, and the rounding
+  // of frames. Never more than what they add anywhere on the solid. A sample's `gaps`.
+  double gaps_near(const Vec3& p, double upper) const;
+  // The faces with a gap, as (Model::faces index, gap in mm), largest first.
+  std::vector<std::pair<std::uint32_t, double>> face_gaps() const;
 
   // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
@@ -111,6 +133,10 @@ class FaceSet {
 
  private:
   FaceSet();
+  // `check`: null for one gap on every face.
+  static std::shared_ptr<const FaceSet> build_with(const Model& model, std::uint32_t solid,
+                                                   double tolerance, const ModelCheck* check,
+                                                   Diagnostics& diagnostics);
   void on_crossing_surface(const Vec3& p, double off, const FaceSetQuery& query,
                            FaceSetSample& out) const;
   std::unique_ptr<Data> data_;

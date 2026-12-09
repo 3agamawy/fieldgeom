@@ -15,6 +15,8 @@
 #include <vector>
 
 #include "brep_support.h"
+#include "fieldgeom/brep/brick_kernel.h"
+#include "fieldgeom/brep/bricks.h"
 #include "fieldgeom/brep/check.h"
 #include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/compile/program.h"
@@ -574,6 +576,160 @@ TEST(FaceSet, AFileWithGapsGetsAWiderBoundThatHolds) {
     std::cout << "[   info   ] " << file << ": curves moved " << delta << " mm, measured gap "
               << measured << " mm, widest bound " << widest << " mm\n";
   }
+}
+
+// plans/VIEWER_FIXES.md, item 5 (E1 to E3): the curve of one edge of the box is moved 3 microns
+// off its place. That seam is loose and every other one is tight. A bound adds the gap only where
+// the faces at that seam could be the nearest (docs/specs/P2.md, section 14).
+TEST(FaceSet, ALooseSeamWidensTheBoundOnlyNearIt) {
+  const double delta = 0.003;
+  const Vec3 shift = delta * Vec3{0.6, 0.0, 0.8};
+  const int count = full_tier() ? 100000 : 3000;
+  const char* file = "box.stp";
+  fg::brep::Model m = *loaded(file).model;
+  constexpr std::uint32_t kLoose = 0;
+  for (std::uint32_t e = 1; e < m.edges.size(); ++e) {
+    ASSERT_NE(m.edges[e].curve, m.edges[kLoose].curve) << "the curve is not the edge's own";
+  }
+  fg::brep::Curve& curve = m.curves.at(m.edges[kLoose].curve);
+  curve.frame.origin = curve.frame.origin + shift;
+  refit_edges(m);
+  fg::Diagnostics found;
+  const fg::brep::ModelCheck check = fg::brep::check(m, -1.0, found);
+  const double measured = check.solids.at(0).measured_tolerance;
+  ASSERT_GT(measured, 0.5 * delta);
+  EXPECT_DOUBLE_EQ(check.edge_gap.at(kLoose), measured);
+  // E4 starts here: the loosest seam is that edge, with its two faces.
+  ASSERT_FALSE(check.solids[0].loosest.empty());
+  EXPECT_EQ(check.solids[0].loosest[0].edge, kLoose);
+  EXPECT_DOUBLE_EQ(check.solids[0].loosest[0].gap, measured);
+  EXPECT_NE(check.solids[0].loosest[0].faces[1], fg::brep::kNoIndex);
+
+  fg::Diagnostics diagnostics;
+  const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, check, diagnostics);
+  const std::shared_ptr<const FaceSet> whole = FaceSet::build(m, 0, measured, diagnostics);
+  EXPECT_EQ(set->info().exact, set->info().faces);
+  EXPECT_DOUBLE_EQ(set->info().tolerance, measured);  // the worst on the part is kept
+  // The faces at the loose edge's two corners have the gap. The two others have none, or what
+  // the rounding of the file's numbers leaves.
+  std::vector<bool> loose_face(m.faces.size(), false);
+  int loose_faces = 0;
+  for (const auto& [face, gap] : set->face_gaps()) {
+    if (gap > 1e-9) {
+      loose_face.at(face) = true;
+      ++loose_faces;
+      EXPECT_DOUBLE_EQ(gap, measured);
+    }
+  }
+  EXPECT_EQ(loose_faces, 4);
+
+  const Twin twin = twin_of(file);
+  const FaceCloud cloud = face_cloud(m, 0, twin, 36);
+  const auto away_from_loose = [&](const Vec3& q, double reach) {
+    for (const FacePoint& fp : cloud.points) {
+      if (loose_face[fp.face] && norm(q - fp.point) <= reach) return false;
+    }
+    return true;
+  };
+  int failures = 0;
+  const auto fail = [&](const std::string& what, const Vec3& p, const FaceSetSample& s) {
+    if (++failures <= 5) {
+      ADD_FAILURE() << what << " at (" << p.x << ", " << p.y << ", " << p.z << "): value ["
+                    << s.value.lo() << ", " << s.value.hi() << "]";
+    }
+  };
+
+  // E1: on a tight face away from the loose seam the bound is under 0.000001 mm.
+  int away = 0;
+  double widest_away = 0.0;
+  for (const FacePoint& fp : cloud.points) {
+    if (fp.on_edge || loose_face[fp.face]) continue;
+    for (const double t : {-0.5, -0.05, 0.05, 0.5}) {
+      const Vec3 q = fp.point + t * fp.normal;
+      if (!away_from_loose(q, std::fabs(t) + 4.0 * measured + cloud.cover + 0.01)) continue;
+      const FaceSetSample s = set->eval(q);
+      ++away;
+      widest_away = std::max(widest_away, half_width(s.value));
+      if (!(half_width(s.value) < 1e-6)) fail("a wide bound away from the seam", q, s);
+    }
+  }
+  EXPECT_GE(away, 100);
+
+  // E2: next to the loose seam the bound is never smaller than its gap.
+  std::mt19937_64 rng(kSeed + 51);
+  std::uniform_real_distribution<double> unit(-1.0, 1.0);
+  const Vec3 v0 = m.vertices.at(m.edges[kLoose].v0).point;
+  const Vec3 v1 = m.vertices.at(m.edges[kLoose].v1).point;
+  double narrowest_near = 1e300;
+  for (int i = 0; i < 1000; ++i) {
+    const Vec3 q =
+        v0 + (0.5 + 0.5 * unit(rng)) * (v1 - v0) + 0.2 * Vec3{unit(rng), unit(rng), unit(rng)};
+    const FaceSetSample s = set->eval(q);
+    narrowest_near = std::min(narrowest_near, half_width(s.value));
+    if (half_width(s.value) < measured) fail("a bound below the gap beside the seam", q, s);
+  }
+
+  // E3: no answer outside its bound, against a brute-force search of the same model. No decision
+  // differs from the one the gaps of the whole solid give, but one: a point that is off the
+  // surface by more than the gaps of its place gets its side, and the twin agrees with it (the
+  // surfaces did not move).
+  const std::vector<Vec3> points = solid_points(m, cloud, set->info().bounds, rng, count);
+  double narrower = 0.0;
+  int sided = 0;
+  for (const Vec3& p : points) {
+    const FaceSetSample s = set->eval(p);
+    const FaceSetSample w = whole->eval(p);
+    if (!s.value.is_valid() || !s.lower_ok || !s.upper_ok) {
+      fail("no full answer", p, s);
+      continue;
+    }
+    if (w.sign_by == SignBy::Surface && s.sign_by != SignBy::Surface) {
+      ++sided;
+      const double was = plain_field(twin.g, twin.root, p);
+      if ((s.value.lo() > 0.0) != (was > 0.0)) fail("a side the twin does not have", p, s);
+    } else if (s.sign_by != w.sign_by) {
+      fail("another way to the side than with the gaps of the whole solid", p, s);
+    }
+    if (s.face != w.face || s.lower_ok != w.lower_ok || s.upper_ok != w.upper_ok) {
+      fail("another decision than with the gaps of the whole solid", p, s);
+    }
+    if (half_width(s.value) > half_width(w.value)) fail("wider than the whole solid's", p, s);
+    narrower = std::max(narrower, half_width(w.value) - half_width(s.value));
+    const NearestFace brute = nearest_face(cloud, p);
+    const Interval size = magnitude(s.value);
+    if (size.lo() > brute.distance + 1e-9 || size.hi() < brute.distance - cloud.cover - 1e-9) {
+      fail("not the brute-force distance " + std::to_string(brute.distance), p, s);
+    }
+  }
+  // E3 on the bricks, whose bits the card gives too (E5): an answer's own bound and the gaps that
+  // can matter where it is, as the engine states them.
+  const std::shared_ptr<const fg::brep::Bricks> bricks = fg::brep::build_bricks(set);
+  ASSERT_NE(bricks, nullptr);
+  std::vector<fg::brep::brick::Answer> answers(points.size());
+  fg::brep::evaluate(*bricks, points, answers, 1);
+  std::size_t certified = 0;
+  for (std::size_t i = 0; i < points.size(); ++i) {
+    const fg::brep::brick::Answer& a = answers[i];
+    if (a.state != fg::brep::brick::kCertified) continue;
+    ++certified;
+    const double size = std::fabs(static_cast<double>(a.value));
+    const double bound = a.bound + set->gaps_near(points[i], size + a.bound);
+    const NearestFace brute = nearest_face(cloud, points[i]);
+    if (size - bound > brute.distance + 1e-9 ||
+        size + bound < brute.distance - cloud.cover - 1e-9) {
+      FaceSetSample shown;
+      shown.value = Interval(size - bound, size + bound);
+      fail("bricks: not the brute-force distance " + std::to_string(brute.distance), points[i],
+           shown);
+    }
+  }
+  EXPECT_GT(certified, points.size() / 2);
+  EXPECT_EQ(failures, 0);
+  std::cout << "[   info   ] gap " << measured << " mm on one seam: " << away
+            << " points away from it, widest bound there " << widest_away
+            << " mm; beside it the narrowest bound " << narrowest_near
+            << " mm; most a bound got narrower " << narrower << " mm; " << sided
+            << " points got their side\n";
 }
 
 // Every plane of the box is moved 0.3 mm along its own normal. The edges and the vertices stay,
