@@ -69,3 +69,7 @@ docs/refs/format/
 /graphify-out/manifest.json
 /graphify-out/cost.json
 /graphify-out/obsidian/.obsidian/workspace*.json
+
+# The viewer's page: packages and what is built from them
+/apps/web/node_modules/
+/apps/web/dist/

@@ -1,0 +1,374 @@
+// One model on the screen: the picture, its controls, and what the engine says about a spot.
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { ReactNode, RefObject } from 'react';
+
+import { api, finished } from './data.ts';
+import type { Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
+import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, mm, niceStep, plane, point, readPoint } from './look.ts';
+import { Report, Tree } from './panels.tsx';
+import { Viewport } from './viewport.ts';
+import type { Chosen, Layer } from './viewport.ts';
+
+// What stays when another file is shown and this one comes back.
+const solids = new Map<number, Unpacked>();
+const openedAt = new Map<number, number>();
+export const opened = (model: number, at: number) => { openedAt.set(model, at); };
+export const forget = (model: number) => { solids.delete(model); openedAt.delete(model); };
+
+const AXES = ['x', 'y', 'z'] as const;
+const LAYER_NAMES: Record<Layer, string> = {
+  distance: 'distance', bound: 'error bound', face: 'nearest face', status: 'status',
+};
+
+function Scale({ colours, ticks, title }: { colours: string[]; ticks: string[]; title: string }) {
+  const box = useRef<HTMLDivElement>(null);
+  const ramp = colours.join(', ');
+  useEffect(() => { box.current!.style.background = `linear-gradient(to right, ${ramp})`; }, [ramp]);
+  return <div className="scale"><div>{title}</div><div ref={box} className="ramp" /><div className="ticks">{ticks.map((t, i) => <span key={i}>{t}</span>)}</div></div>;
+}
+function Swatch({ colour, children }: { colour: string; children: ReactNode }) {
+  const box = useRef<HTMLSpanElement>(null);
+  useEffect(() => { box.current!.style.background = colour; }, [colour]);
+  return <span className="swatch"><span ref={box} />{children}</span>;
+}
+
+// The engine's answer about one place.
+interface Spot { sample: Sample; what: string; from?: Vec; certain: boolean; within?: number }
+
+function Readout({ spot }: { spot: Spot }) {
+  const s = spot.sample;
+  const step = spot.from && (s.point.map((x, i) => x - spot.from![i]!) as Vec);
+  return (
+    <table id="readout"><tbody>
+      <tr><th colSpan={2}>{spot.what}</th></tr>
+      <tr><th>Place, mm</th><td className="mono">{point(s.point)}</td></tr>
+      <tr><th>Distance to the surface</th>
+        {spot.what === 'On the surface' && spot.within !== undefined
+          ? <td><span className="mono">0</span>, to within <span className="mono">{bound(spot.within)}</span></td>
+          : <td><span className="mono">{s.value === null ? 'not known' : mm(s.value, 9) + ' mm'}</span> {s.side}</td>}</tr>
+      <tr><th>Error bound</th><td className="mono">{bound(s.error_bound)}</td></tr>
+      <tr><th>Status</th><td className={s.status === 'certified' ? 'good' : 'warn'}>{s.status}</td></tr>
+      {!spot.certain && <tr><th /><td className="warn">On the way here the ray passed a region where nothing is certain.</td></tr>}
+      {s.face && <tr><th>{spot.what === 'On the surface' ? 'Face' : 'Nearest face'}</th>
+        <td>#{s.face.entity} {s.face.surface}{s.face.name && ` “${s.face.name}”`}</td></tr>}
+      {s.part && <tr><th>Part</th><td>{s.part}{s.occurrence && <span className="dim"> at {s.occurrence}</span>}</td></tr>}
+      {s.node && <tr><th>Made by</th><td>{s.node.name || s.node.kind} <span className="dim">({s.node.kind}, node {s.node.id})</span></td></tr>}
+      {s.feature && <tr><th>Feature</th><td>{s.feature.name || s.feature.kind} {s.feature.role}</td></tr>}
+      {s.closest && <tr><th>Nearest surface point</th><td className="mono">{point(s.closest)}</td></tr>}
+      {step && <tr><th>From the spot before</th>
+        <td className="mono">{mm(Math.hypot(...step))} mm<div className="dim">{point(step)}</div></td></tr>}
+    </tbody></table>
+  );
+}
+
+export function Workspace({ model, addMap, fail }: {
+  model: number; addMap: RefObject<((file: File) => void) | null>; fail: (why: string) => void;
+}) {
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const cross = useRef<HTMLDivElement>(null);
+  const port = useRef<Viewport>(null);
+  const [view, setView] = useState<View | null>(null);
+  const [patches, setPatches] = useState<(Patch | null)[]>([null]);  // by number. 0 is none
+  const [solid, setSolid] = useState<Unpacked | null>(null);
+  const [drawing, setDrawing] = useState<Progress | null>(null);
+  const [times, setTimes] = useState<{ outline?: number; solid?: number }>({});
+  const [chosen, setChosen] = useState<Omit<Chosen, 'patches'> & { patch?: number; node?: number }>({});
+  const [spot, setSpot] = useState<Spot | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [byFace, setByFace] = useState(true);
+  const [showSolid, setShowSolid] = useState(true);
+  const [showEdges, setShowEdges] = useState(true);
+  const [axis, setAxis] = useState<number | null>(null);
+  const [share, setShare] = useState(0.5);  // where the cut is, from 0 to 1 along its axis
+  const [flip, setFlip] = useState(1);
+  const [layer, setLayer] = useState<Layer | 'none'>('distance');
+  const [outside, setOutside] = useState(false);
+  const [cutting, setCutting] = useState(false);
+  const [map, setMap] = useState<Unpacked | null>(null);
+  const [mapping, setMapping] = useState<Progress | null>(null);
+  const [range, setRange] = useState(0.1);
+  const [typed, setTyped] = useState('');
+  const stopSolid = useRef<AbortController>(null);
+  const stopMap = useRef<AbortController>(null);
+  const known = useRef(1);  // faces asked for so far, and one
+
+  const box = view?.field.box ?? (view?.report.summary.box_mm ? [view.report.summary.box_mm.min, view.report.summary.box_mm.max] as [Vec, Vec] : null);
+
+  // Names for the faces that a new result numbers.
+  const learn = async (): Promise<void> => {
+    const from = known.current;
+    const more = await api.patches(model, from);
+    if (from !== known.current) return learn();  // another result was quicker
+    known.current += more.length;
+    if (more.length) setPatches((list) => [...list, ...more]);
+  };
+  const wrong = (e: unknown) => fail((e as Error).message);
+
+  const draw = async () => {
+    stopSolid.current?.abort();
+    const stop = (stopSolid.current = new AbortController());
+    setDrawing({ state: 'running', stage: 'starting', fraction: 0, failure: '' });
+    try {
+      const r = solids.get(model) ?? (await finished(api.surface(model), stop.signal, setDrawing));
+      if (r && !stop.signal.aborted) {
+        solids.set(model, r);
+        port.current?.setSolid(r);
+        setSolid(r);
+        const at = openedAt.get(model);
+        if (at !== undefined) requestAnimationFrame(() => setTimes((t) => (t.solid ? t : { ...t, solid: performance.now() - at })));
+        await learn();
+      }
+    } catch (e) {
+      if (!stop.signal.aborted) wrong(e);
+    } finally {
+      if (stopSolid.current === stop) setDrawing(null);
+    }
+  };
+
+  useEffect(() => {
+    let gone = false;
+    try {
+      port.current = new Viewport(canvas.current!, cross.current!);
+    } catch (e) {
+      fail('This browser cannot draw in 3D (WebGL 2): ' + (e as Error).message);
+      return;
+    }
+    api.view(model).then((v) => {
+      if (gone) return;
+      const b = v.field.box ?? (v.report.summary.box_mm ? [v.report.summary.box_mm.min, v.report.summary.box_mm.max] as [Vec, Vec] : null);
+      if (b) port.current!.setBox(b);
+      port.current!.setOutline(v.outline.parts, v.outline.instances);
+      setView(v);
+      const at = openedAt.get(model);
+      if (at !== undefined) requestAnimationFrame(() => setTimes((t) => ({ ...t, outline: performance.now() - at })));
+      if (v.field.solid) void draw();
+    }, wrong);
+    return () => {
+      gone = true;
+      stopSolid.current?.abort();
+      stopMap.current?.abort();
+      port.current?.dispose();
+      port.current = null;
+    };
+  }, [model]);
+
+  // ----------------------------------------------------------------------------- the cut
+  const at = axis !== null && box ? box[0][axis]! + share * (box[1][axis]! - box[0][axis]!) : 0;
+  const cut = useMemo(() => {
+    if (axis === null || !box) return null;
+    const along = (value: number) => [0, 1, 2].map((i) => (i === axis ? value : 0)) as Vec;
+    return { point: along(at), normal: along(flip) };
+  }, [axis, at, flip, view]);
+  useEffect(() => port.current?.setCut(cut), [cut]);
+  // The colours reach as deep as the deepest place seen so far, so they stay while the cut moves.
+  const [depth, setDepth] = useState(0);
+  const reach = depth || 1;
+  const step = niceStep(reach / 5);
+
+  useEffect(() => {
+    if (axis === null || !box || layer === 'none' || !view?.field.solid) {
+      port.current?.setSlice(null, null);
+      return;
+    }
+    // A coarse picture first, then a fine one. A newer cut stops both.
+    const stop = new AbortController();
+    const run = async () => {
+      setCutting(true);
+      for (const points of [120, 480]) {
+        const s = plane(axis, at, box, points);
+        const r = await finished(api.slice(model, s), stop.signal);
+        if (!r || stop.signal.aborted) return;
+        let deepest = 0;
+        for (let i = 0; i < r.arrays.value!.length; ++i) {
+          if (r.arrays.status![i] === 0) deepest = Math.max(deepest, -r.arrays.value![i]!);
+        }
+        setDepth((d) => Math.max(d, deepest));
+        port.current?.setSlice(s, r);
+      }
+      await learn();
+      setCutting(false);
+    };
+    run().catch((e) => { if (!stop.signal.aborted) { setCutting(false); wrong(e); } });
+    return () => stop.abort();
+  }, [axis, at, layer === 'none', view]);
+  useEffect(() => { if (layer !== 'none') port.current?.setLook({ layer, outside, reach, step }); }, [layer, outside, reach, step]);
+
+  const turnCut = (a: number | null) => {
+    // Take away the half that faces the viewer.
+    if (a !== null && port.current) setFlip(port.current.direction()[a]! < 0 ? -1 : 1);
+    setAxis(a);
+  };
+
+  // ----------------------------------------------------------------------------- the map
+  useEffect(() => {
+    addMap.current = async (file: File) => {
+      stopMap.current?.abort();
+      const stop = (stopMap.current = new AbortController());
+      setMapping({ state: 'running', stage: 'reading ' + file.name, fraction: 0, failure: '' });
+      try {
+        const r = await finished(api.deviation(model, file), stop.signal, setMapping);
+        if (r && !stop.signal.aborted) {
+          const worst = Math.abs((r.meta.worst as number | undefined) ?? 0);
+          const nice = niceStep(worst);
+          setRange(Math.max(0.001, nice < worst * 0.999 ? niceStep(1.6 * worst) : nice));
+          port.current?.setMap(r);
+          setMap(r);
+        }
+      } catch (e) {
+        if (!stop.signal.aborted) fail(`${file.name}: ${(e as Error).message}`);
+      } finally {
+        if (stopMap.current === stop) setMapping(null);
+      }
+    };
+    return () => { addMap.current = null; };
+  }, [model]);
+  useEffect(() => port.current?.setRange(range), [range]);
+  const dropMap = () => { port.current?.setMap(null); setMap(null); };
+
+  // ----------------------------------------------------------------------------- choosing
+  const picked = useMemo(() => {
+    const out = new Set<number>();
+    const path = chosen.instance === undefined ? null : view!.outline.instances[chosen.instance]!.path.split(' / ').join('/');
+    const alone = chosen.part !== undefined && view!.outline.instances.filter((i) => i.part === chosen.part).length === 1;
+    patches.forEach((p, i) => {
+      if (!p) return;
+      if (chosen.patch === i) out.add(i);
+      if (chosen.node !== undefined && p.node === chosen.node) out.add(i);
+      if (chosen.part === undefined || chosen.patch !== undefined || p.part_index !== chosen.part) return;
+      if (path !== null && !alone && p.path !== path) return;
+      if (chosen.face === undefined || p.face === chosen.face) out.add(i);
+    });
+    return out;
+  }, [chosen, patches]);
+  useEffect(() => port.current?.choose({ ...chosen, patches: picked }), [picked, chosen, solid]);
+  useEffect(() => port.current?.show({ solid: showSolid, edges: showEdges }), [showSolid, showEdges, solid, map]);
+  useEffect(() => port.current?.setColours(byFace), [byFace, solid]);
+
+  const say = (s: Omit<Spot, 'from'>) => {
+    setSpot((before) => ({ ...s, from: before?.sample.point }));
+    port.current?.setMark(s.sample.point);
+  };
+  const click = async (ray: { origin: Vec; direction: Vec }, onMap: Vec | null) => {
+    if (!view?.field.solid) return;
+    setBusy(true);
+    try {
+      if (onMap) {
+        say({ sample: await api.probe(model, onMap), what: 'On the STL', certain: true });
+        return;
+      }
+      if (map) return;
+      const p: Pick = await api.pick(model, cut ? { ...ray, keep: cut } : ray);
+      if (!p.hit) {
+        setSpot(null);
+        setChosen({});
+        port.current?.setMark(null);
+        if (!p.certain) fail('Nothing certain is known along this line.');
+        return;
+      }
+      await learn();
+      const s = p.sample!;
+      setChosen({ part: s.part_index, face: s.face?.index, patch: p.patch });
+      say({ sample: s, what: p.cut ? 'On the cut, inside the material' : 'On the surface', certain: p.certain, within: p.within });
+    } catch (e) {
+      wrong(e);
+    } finally {
+      setBusy(false);
+    }
+  };
+  useEffect(() => { if (port.current) port.current.onClick = (ray, onMap) => void click(ray, onMap); });
+
+  const goTo = readPoint(typed);
+  const meta = solid?.meta as { note: string; tolerance: number; farthest: number; open: number; suspect: number; limited: boolean; no_bound: number } | undefined;
+  const mapMeta = map?.meta as { name: string; worst?: number; worst_bound?: number; worst_at?: Vec; unknown: number } | undefined;
+  const seconds = (ms: number) => (ms / 1000).toFixed(ms < 10000 ? 2 : 0) + ' s';
+
+  return (
+    <div className="workspace">
+      <aside>
+        {view && <Report view={view} />}
+        {view && <Tree view={view} patches={patches} chosen={chosen} choose={setChosen} />}
+      </aside>
+      <main>
+        <div className="stage"><canvas ref={canvas} /><div ref={cross} className="cross" hidden /></div>
+        <div className="bar">
+          <fieldset><legend>Show</legend>
+            <label><input type="checkbox" checked={showSolid} onChange={(e) => setShowSolid(e.target.checked)} />solid</label>
+            <label><input type="checkbox" checked={showEdges} onChange={(e) => setShowEdges(e.target.checked)} />edges</label>
+            <label><input type="checkbox" checked={byFace} onChange={(e) => setByFace(e.target.checked)} />a colour per face</label>
+          </fieldset>
+          <fieldset><legend>Look</legend>
+            <span className="group">
+              <button onClick={() => port.current?.look([1, -1.4, 0.9])}>corner</button>
+              <button onClick={() => port.current?.look([1, 0, 0])}>x</button>
+              <button onClick={() => port.current?.look([0, -1, 0])}>y</button>
+              <button onClick={() => port.current?.look([0, -1e-4, 1])}>z</button>
+              <button onClick={() => port.current?.look(null)}>fit</button>
+            </span>
+          </fieldset>
+          <fieldset><legend>Cut</legend>
+            <span className="group">
+              <button aria-pressed={axis === null} onClick={() => turnCut(null)}>off</button>
+              {AXES.map((name, a) => <button key={name} aria-pressed={axis === a} disabled={!box} onClick={() => turnCut(a)}>{name}</button>)}
+            </span>
+              <input type="range" disabled={axis === null} min={0} max={1} step={0.001} value={share} aria-label="Where the cut is"
+                     onChange={(e) => setShare(Number(e.target.value))} />
+              <span className="mono at">{axis === null ? '' : `${AXES[axis]} = ${mm(at, 3)}`}</span>
+              <button disabled={axis === null} onClick={() => setFlip(-flip)}>other side</button>
+              <select disabled={axis === null} value={layer} aria-label="What the cut shows" onChange={(e) => setLayer(e.target.value as Layer)}>
+                {Object.entries(LAYER_NAMES).map(([k, name]) => <option key={k} value={k}>{name}</option>)}
+                <option value="none">no field</option>
+              </select>
+              <label><input type="checkbox" disabled={axis === null} checked={outside} onChange={(e) => setOutside(e.target.checked)} />outside too</label>
+          </fieldset>
+        </div>
+        <div className="foot">
+          <div className="card">
+            {drawing && <div className="work"><span>Drawing the solid: {drawing.stage}</span><progress value={drawing.fraction} max={1} />
+              <button onClick={() => { stopSolid.current?.abort(); setDrawing(null); }}>Cancel</button></div>}
+            {!drawing && view?.field.solid && !solid && <div className="work">The solid is not drawn. <button onClick={() => void draw()}>Draw it</button></div>}
+            {mapping && <div className="work"><span>Comparing: {mapping.stage}</span><progress value={mapping.fraction} max={1} />
+              <button onClick={() => { stopMap.current?.abort(); setMapping(null); }}>Cancel</button></div>}
+            {cutting && axis !== null && layer !== 'none' && <div className="dim">computing the cut…</div>}
+            {meta && meta.note && <div className="warn">{meta.note}</div>}
+            {meta && meta.limited && <div className="warn">The drawing reached its limit: small details can be missing.</div>}
+            {meta && meta.open + meta.suspect + meta.no_bound > 0 &&
+              <div className="warn">The drawing is not sure everywhere: {meta.open} places left out, {meta.suspect} triangles unproven. Clicks still ask the field.</div>}
+            {axis !== null && layer === 'distance' && <Scale title={`Distance to the surface, mm. A line every ${mm(step)}`}
+              colours={outside ? [css(INSIDE[1]), css(INSIDE[0]), css(OUTSIDE[0]), css(OUTSIDE[1])] : [css(INSIDE[1]), css(INSIDE[0])]}
+              ticks={outside ? ['−' + mm(reach, 3) + ' inside', '0', mm(reach, 3) + ' outside'] : ['−' + mm(reach, 3) + ' inside', '0']} />}
+            {axis !== null && layer === 'bound' && <Scale title="Error bound, mm" colours={[css(BOUND[0]), css(BOUND[1])]} ticks={['1e-15', '1e-9', '1e-3 and more']} />}
+            {axis !== null && layer === 'status' && <div><Swatch colour={css(STATUS[0]!)}>certified</Swatch><Swatch colour={css(STATUS[1]!)}>bound only</Swatch><Swatch colour={css(STATUS[2]!)}>unknown</Swatch></div>}
+            {axis !== null && layer === 'face' && <div>Each spot has the colour of its nearest face.</div>}
+            {mapMeta && <div id="map">
+              <Scale title={`${mapMeta.name} against the part, mm (the STL read as mm)`} colours={[css(LESS), css(RIGHT), css(MORE)]}
+                     ticks={['−' + mm(range) + ' too little', '0', mm(range) + ' too much']} />
+              <div>Largest difference: <b className="mono">{mapMeta.worst === undefined ? 'not known' : `${mm(mapMeta.worst)} mm`}</b>
+                {mapMeta.worst_at && <> at <button className="link mono" onClick={() => {
+                  api.probe(model, mapMeta.worst_at!).then((sample) => say({ sample, what: 'Where the STL differs most', certain: true }), wrong);
+                }}>{point(mapMeta.worst_at, 3)}</button></>}</div>
+              {mapMeta.unknown > 0 && <div className="warn">At {mapMeta.unknown} points the distance is not known: chequered.</div>}
+              <div>Full colour at <select value={range} aria-label="Full colour at" onChange={(e) => setRange(Number(e.target.value))}>
+                {[...new Set([0.001, 0.01, 0.1, 1, 10, range])].sort((a, b) => a - b).map((r) => <option key={r} value={r}>{mm(r)}</option>)}
+              </select> mm <button onClick={dropMap}>Close the map</button></div>
+            </div>}
+            <div className="dim" id="times">
+              {times.outline !== undefined && `Outline after ${seconds(times.outline)}`}
+              {times.solid !== undefined && `, solid after ${seconds(times.solid)}`}
+              {meta && !meta.note && `. Drawn within ${mm(meta.tolerance, 4)} mm, for looking only`}
+            </div>
+          </div>
+          <div className="card spot">
+            {spot ? <Readout spot={spot} /> : <div className="dim">{busy ? 'asking the engine…' : 'Click the part: the engine says what is there. Drag turns, the wheel zooms, the right button moves.'}</div>}
+            <form onSubmit={(e) => {
+              e.preventDefault();
+              if (goTo) api.probe(model, goTo).then((sample) => say({ sample, what: 'At the place you typed', certain: true }), wrong);
+            }}>
+              <input value={typed} placeholder="x y z, mm" aria-label="A place to ask about" onChange={(e) => setTyped(e.target.value)} />
+              <button disabled={!goTo || !view?.field.solid}>Probe</button>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  );
+}
