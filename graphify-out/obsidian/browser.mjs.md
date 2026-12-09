@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 256 lines
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 262 lines
 
 Recent commits:
 
+- 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
 - 2026-12-08 · `e046cb527` · web: a drawing goes on while another file is shown
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
@@ -30,7 +31,7 @@ Opening comment:
 //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
 ```
 
-> [!abstract]- Full source (256 lines)
+> [!abstract]- Full source (262 lines)
 > ```text
 > // The viewer as a person uses it: starts the service, opens the page in a real browser without a
 > // window, does everything the page offers and checks what it says. Pictures go to the output folder.
@@ -251,17 +252,21 @@ Opening comment:
 >     // The times of a file count from the start of its own load, and a tab that comes back keeps them.
 >     const count = () => run(`fetch('/api/v1/state').then((r) => r.json()).then((s) => s.models.length)`);
 >     const outlineAfter = async () => Number(/Outline after ([0-9.]+) s/.exec(await times())?.[1]);
+>     // Each solid is finished before its tab is left or closed: a file closed while it is drawn
+>     // drops a job that went with it, which the browser lists as a failed request.
 >     await open(resolve(data, 'step/cylinder_seam.stp'));
 >     await until(`${has('cylinder_seam.stp', 'aside h1')} && ${has('Outline after')}`, 'the first of two');
 >     const first = await outlineAfter();
 >     await pause(5000);
+>     await until(has('solid after'), 'the first solid of two');
 >     await open(resolve(data, 'step/torus.stp'));
 >     await until(`${has('torus.stp', 'aside h1')} && ${has('Outline after')}`, 'the second of two');
 >     const second = await outlineAfter();
 >     console.log('outline after', first, 's, and', second, 's for a file opened 5 s later');
 >     assert.ok(second < 5, `the second file counts from its own start: ${second} s`);
+>     await until(has('solid after'), 'the second solid of two');
 >     await press('cylinder_seam.stp', 'nav');
->     await until(`${has('cylinder_seam.stp', 'aside h1')} && ${has('Outline after')}`, 'the first again');
+>     await until(`${has('cylinder_seam.stp', 'aside h1')} && ${has('solid after')}`, 'the first again');
 >     assert.equal(await outlineAfter(), first, 'a tab that comes back keeps its times');
 >     for (const name of ['cylinder_seam.stp', 'torus.stp']) {
 >       await run(`document.querySelector('[aria-label="Close ${name}"]').click()`);
@@ -280,7 +285,9 @@ Opening comment:
 >   }
 > } finally {
 >   if (complaints.length) console.log('the browser complains:', complaints.slice(0, 5));
->   await send('Browser.close').catch(() => undefined);
+>   // A browser that closes may not answer first: then the test would wait for ever and never say why
+>   // it failed.
+>   await Promise.race([send('Browser.close').catch(() => undefined), pause(5000)]);
 >   server.removeAllListeners('exit');
 >   server.kill();
 >   await pause(800);

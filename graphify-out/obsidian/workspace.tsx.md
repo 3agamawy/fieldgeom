@@ -18,6 +18,7 @@ File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps
 
 Recent commits:
 
+- 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
 - 2026-12-08 · `e046cb527` · web: a drawing goes on while another file is shown
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 

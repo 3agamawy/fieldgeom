@@ -14,7 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`apps/web/src/timing.ts` is not tracked by git, so nothing is copied from it.
+in [[timing.ts]] · [apps/web/src/timing.ts:10](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/timing.ts:10)
+
+```text
+  opened(model: number, at: number): void {
+    this.starts.set(model, at);
+    this.times.set(model, {});
+  }
+```
 <!-- context:end -->
 
 ## Connections

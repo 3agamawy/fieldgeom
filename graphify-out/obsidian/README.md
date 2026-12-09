@@ -67,7 +67,7 @@ GPU with ours, run the [[speedtestREADME|speed test]]. It needs only Windows and
 On an RTX 5070 the GPU's part of a simulation ran 4.7 times as fast as on the GTX 1080 this is
 developed on, with the same answers. The whole job ran 4.1 times as fast, with that computer's
 processor slowed to about the speed of ours
-(both runs (`docs/reports/FORMULA.md`)).
+([[FORMULA_13|both runs]]).
 
 ##### Why fields, and why on the GPU
 
@@ -284,7 +284,7 @@ at each step, it is being built in this order (details in
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
 | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[DESIGNS\|designed parts exact]], [[SIMULATE\|simulations]], [[FREEFORM\|freeform faces]]) |
+| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_13\|formula]], [[DESIGNS\|designed parts exact]], [[SIMULATE\|simulations]], [[FREEFORM\|freeform faces]]) |
 | **P4. The web viewer** | Open a STEP file in the browser, see it as a solid, probe it with a click, cut it open, compare an STL scan with it | built, being tested on real files ([[P4\|what it must do]], [[RUNBOOK\|how to start it]]) |
 | **Freeform faces on the GPU** | Near a freeform face the GPU gives the whole answer itself (distance, nearest face, side) and no longer asks the processor | trial passed, engine work in progress ([[FREEFORM_GPU\|plan and trial result]]) |
 
