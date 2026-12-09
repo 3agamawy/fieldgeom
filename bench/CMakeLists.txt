@@ -18,6 +18,11 @@ add_executable(fg_speed_check speed_check.cpp)
 target_link_libraries(fg_speed_check PRIVATE fieldgeom::fieldgeom)
 fg_set_compiler_flags(fg_speed_check)
 
+# A drawing as the viewer makes it: where its points were answered, and its time (plans/P6.md).
+add_executable(fg_draw_check draw_check.cpp)
+target_link_libraries(fg_draw_check PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_draw_check)
+
 # Our half of the comparison with Open CASCADE (tools/race.py).
 add_executable(fg_engine_race engine_race.cpp)
 target_link_libraries(fg_engine_race PRIVATE fieldgeom::fieldgeom)
