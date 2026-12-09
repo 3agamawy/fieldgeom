@@ -13,6 +13,7 @@
 #pragma once
 
 #include <cstdint>
+#include <functional>
 #include <string>
 #include <vector>
 
@@ -23,12 +24,33 @@
 
 namespace fg::mesh {
 
+struct Surface;
+
 struct SurfaceOptions {
   // How far the drawn surface may be from the true one, mm. 0: a four-thousandth of the diagonal
   // of the shape's box, as for the curved edges that `fg view` draws.
   double tolerance = 0.0;
   // The octree stops growing at this many cells. The surface then says so.
   std::uint32_t max_cells = 2'000'000;
+  // Given, it receives a picture after a round of a drawing that takes long enough to need one:
+  // the first after `first_picture` seconds or more, the next ones at least `picture_every` apart.
+  // The last round gives none: the finished surface follows. It does not depend on the pictures.
+  std::function<void(Surface)> on_round;
+  double first_picture = 1.0;
+  double picture_every = 3.0;
+};
+
+// Where the time of a drawing went, in seconds of the clock. Waiting for the field's answers is
+// counted in the step that asked, and once more on its own in `field`.
+struct SurfaceTimes {
+  double grow = 0.0;       // refining the octree until no cell can hide anything
+  double crossings = 0.0;  // where the surface crosses the edges of the cells
+  double corners = 0.0;    // a corner in each cell
+  double triangles = 0.0;  // making the triangles
+  double check = 0.0;      // probing them
+  double write = 0.0;      // writing them out and cutting them where faces meet
+  double field = 0.0;      // of all the above, waiting for the field
+  int rounds = 0;          // of checking and splitting
 };
 
 struct Surface {
@@ -53,6 +75,7 @@ struct Surface {
   std::uint64_t open = 0;  // places left out because the side of a point is not known
   bool limited = false;    // the octree reached max_cells
   std::string note;        // when there are no triangles: why
+  SurfaceTimes times;
 };
 
 // Cancelled through `job`, it returns what has no triangles.

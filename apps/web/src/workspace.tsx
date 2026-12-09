@@ -2,8 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode, RefObject } from 'react';
 
-import { api, finished } from './data.ts';
-import type { Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
+import { CLOSED, api, finished } from './data.ts';
+import type { JobStatus, Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
 import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, mm, niceStep, plane, point, readPoint } from './look.ts';
 import { gpuLine } from './gpu.ts';
 import type { GpuUse } from './gpu.ts';
@@ -19,6 +19,9 @@ interface Drawing {
   progress: Progress;
   done?: number;  // when
   watch?: (p: Progress) => void;
+  pictures: number;  // that the service has shown so far, while it draws
+  picture?: Unpacked;  // the latest
+  show?: (r: Unpacked) => void;
 }
 const drawings = new Map<number, Drawing>();
 // And what the tab looked like: the camera, the cut and the colours.
@@ -28,9 +31,13 @@ interface Kept {
 }
 const kept = new Map<number, Kept>();
 const timings = new Timings();
+// Models being closed: their jobs go with them.
+const closed = new Set<number>();
+const reason = (model: number) => (closed.has(model) ? CLOSED : undefined);
 export const opened = (model: number, at: number) => { timings.opened(model, at); };
 export const forget = (model: number) => {
-  drawings.get(model)?.stop.abort();
+  closed.add(model);
+  drawings.get(model)?.stop.abort(CLOSED);
   drawings.delete(model);
   kept.delete(model);
   timings.forget(model);
@@ -45,10 +52,21 @@ function drawingOf(model: number): Drawing {
     (await api.state()).jobs.find((j) => j.model === model && j.kind === 'surface' && j.state !== 'failed' && j.state !== 'cancelled')
     ?? api.surface(model);
   const stop = new AbortController();
+  // A picture that cannot be had is not needed: the solid follows.
+  const picture = (id: number) => api.picture(id).then((r) => {
+    if (d.done === undefined && !stop.signal.aborted) { d.picture = r; d.show?.(r); }
+  }, () => undefined);
   const d: Drawing = {
-    stop, progress: { state: 'running', stage: 'starting', fraction: 0, failure: '' },
-    solid: finished(job(), stop.signal, (p) => { d.progress = p; d.watch?.(p); }, true).then(
-      (r) => { d.done = performance.now(); return r; }),
+    stop, pictures: 0, progress: { state: 'running', stage: 'starting', fraction: 0, failure: '' },
+    solid: finished(job(), stop.signal, (p) => {
+      d.progress = p;
+      d.watch?.(p);
+      const j = p as JobStatus;
+      if ((j.pictures ?? 0) > d.pictures) {
+        d.pictures = j.pictures!;
+        void picture(j.id);
+      }
+    }, true).then((r) => { d.done = performance.now(); d.picture = undefined; return r; }),
   };
   drawings.set(model, d);
   // One that was cancelled or failed starts anew when it is asked for again.
@@ -151,6 +169,14 @@ export function Workspace({ model, addMap, fail }: {
   const draw = async () => {
     const d = drawingOf(model);
     d.watch = setDrawing;
+    // The triangles so far, while the drawing goes on.
+    d.show = (r) => {
+      if (!port.current) return;
+      port.current.setSolid(r);
+      setTimes(timings.mark(model, 'picture', performance.now()));
+      void learn();
+    };
+    if (d.picture && d.done === undefined) d.show(d.picture);
     if (!d.done) setDrawing(d.progress);
     try {
       const r = await d.solid;
@@ -190,10 +216,10 @@ export function Workspace({ model, addMap, fail }: {
     return () => {
       gone = true;
       const d = drawings.get(model);
-      if (d) d.watch = undefined;
+      if (d) d.watch = d.show = undefined;
       // The camera only once it looked at the part.
       if (now.current) kept.set(model, { ...now.current, camera: framed ? port.current?.getCamera() : was?.camera });
-      stopMap.current?.abort();
+      stopMap.current?.abort(reason(model));
       port.current?.dispose();
       port.current = null;
     };
@@ -240,7 +266,7 @@ export function Workspace({ model, addMap, fail }: {
       setCutting(false);
     };
     run().catch((e) => { if (!stop.signal.aborted) { setCutting(false); wrong(e); } });
-    return () => stop.abort();
+    return () => stop.abort(reason(model));
   }, [axis, at, layer === 'none', view]);
   useEffect(() => { if (layer !== 'none') port.current?.setLook({ layer, outside, reach, step }); }, [layer, outside, reach, step]);
 
@@ -406,6 +432,7 @@ export function Workspace({ model, addMap, fail }: {
             {cutGpu && axis !== null && layer !== 'none' && <div className="dim" id="gpu-cut">Cut — {gpuLine(cutGpu)}</div>}
             <div className="dim" id="times">
               {times.outline !== undefined && `Outline after ${seconds(times.outline)}`}
+              {times.picture !== undefined && `, first picture after ${seconds(times.picture)}`}
               {times.solid !== undefined && `, solid after ${seconds(times.solid)}`}
               {meta && !meta.note && `. Drawn within ${mm(meta.tolerance, 4)} mm, for looking only`}
             </div>

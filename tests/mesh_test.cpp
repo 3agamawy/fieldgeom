@@ -303,4 +303,55 @@ TEST(Mesh, AShapeWithoutAnEndHasNoSurfaceAndSaysWhy) {
   EXPECT_NE(s.note.find("no end"), std::string::npos) << s.note;
 }
 
+// plans/VIEWER_FIXES.md, item 8. The bar of a drawing never goes back and names its round; a
+// picture after every round (asked for at once here) leaves the finished surface as it is; and
+// the time of each step is counted.
+struct Watched final : fg::JobContext {
+  std::vector<std::pair<std::string, double>> said;
+  void report(std::string_view stage, double fraction) override {
+    said.emplace_back(std::string(stage), fraction);
+  }
+  bool cancelled() const override { return false; }
+};
+
+TEST(Mesh, TheBarNeverGoesBackAndPicturesChangeNothing) {
+  // A part that takes six rounds (a torus, a rounded cylinder and a banded sphere take one).
+  const auto engine = fg::api::Engine::create();
+  const auto load = engine->load_file(std::string(FG_TEST_DATA_DIR) + "/step/milled_part.stp");
+  ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded) << load->failure();
+  const auto program = load->scene()->field();
+  const auto evaluator = fg::eval::make_reference_evaluator(program, 4);
+  const Surface plain = fg::mesh::extract(*program, *evaluator, {}, fg::null_job_context());
+  fg::mesh::SurfaceOptions options;
+  std::vector<Surface> pictures;
+  options.on_round = [&](Surface s) { pictures.push_back(std::move(s)); };
+  options.first_picture = 0.0;
+  options.picture_every = 0.0;
+  Watched bar;
+  const Surface s = fg::mesh::extract(*program, *evaluator, options, bar);
+  EXPECT_EQ(s.points, plain.points);
+  EXPECT_EQ(s.normals, plain.normals);
+  EXPECT_EQ(s.triangles, plain.triangles);
+  ASSERT_GE(s.times.rounds, 2);
+  // None after the last round; one after a round that found nothing to split further.
+  EXPECT_GE(pictures.size(), static_cast<std::size_t>(s.times.rounds - 1));
+  EXPECT_LE(pictures.size(), static_cast<std::size_t>(s.times.rounds));
+  for (const Surface& p : pictures) EXPECT_FALSE(p.triangles.empty());
+  ASSERT_FALSE(bar.said.empty());
+  double before = 0.0;
+  bool named = false;
+  for (const auto& [stage, fraction] : bar.said) {
+    EXPECT_GE(fraction, before) << stage;
+    EXPECT_LE(fraction, 1.0) << stage;
+    before = fraction;
+    named = named || stage.starts_with("round 2: ");
+  }
+  EXPECT_TRUE(named);
+  const fg::mesh::SurfaceTimes& t = s.times;
+  EXPECT_GT(t.crossings + t.corners + t.triangles + t.check, 0.0);
+  EXPECT_LE(t.field, t.grow + t.crossings + t.corners + t.triangles + t.check + t.write);
+  std::cout << "[ measured ] " << s.times.rounds << " rounds, " << pictures.size() << " pictures, "
+            << bar.said.size() << " reports of the bar\n";
+}
+
 }  // namespace

@@ -125,7 +125,7 @@ try {
       await pause(200);
       solid = await run(has('solid after'));
     }
-    console.log(/Outline after [0-9.]+ s(, solid after [0-9.]+ s)?/.exec(await run('document.body.innerText'))?.[0] ?? 'no outline',
+    console.log(/Outline after [0-9.]+ s(, first picture after [0-9.]+ s)?(, solid after [0-9.]+ s)?/.exec(await run('document.body.innerText'))?.[0] ?? 'no outline',
                 solid ? '' : '(no solid within 120 s)');
   } else {
     await until(has('Drop a STEP file here'));
@@ -244,9 +244,10 @@ try {
     assert.match(seams[0], /: 0\.01 mm$/, 'the loosest first');
     for (const line of seams) assert.match(line, /^edge #\d+ between faces #\d+ and #\d+: 0\.0\d+ mm$/);
     await picture('9_seams');
-    // Its solid is drawn first (a fine one: the corner is far off the tolerance of the drawing).
-    await pause(2000);
-    await until(`${has('solid after')} || ${has('The solid is not drawn')}`, 'the loose box drawn');
+    // Its drawing is a long one (the corner is far off the tolerance of the drawing), and it fills
+    // more memory than this test may have: a first picture comes early, then the tab is closed and
+    // the drawing stops (plans/VIEWER_FIXES.md, item 8).
+    await until(has('first picture after'), 'a picture of the loose box');
     console.log('loose box:', await times());
     await run(`document.querySelector('[aria-label="Close box_displaced_vertex.stp"]').click()`);
     await until(`!${has('box_displaced_vertex.stp', 'nav')}`, 'the loose box closed');

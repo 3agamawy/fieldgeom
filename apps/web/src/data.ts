@@ -9,7 +9,8 @@ export interface Progress {
   failure: string;
 }
 export interface ModelState extends Progress { id: number; name: string; bytes: number }
-export interface JobStatus extends Progress { id: number; model: number; kind: string }
+// `pictures`: of a drawing, how many it has shown so far while it goes on.
+export interface JobStatus extends Progress { id: number; model: number; kind: string; pictures?: number }
 export interface State { models: ModelState[]; jobs: JobStatus[] }
 
 export interface Issue {
@@ -143,6 +144,8 @@ export const api = {
   deviation: (model: number, file: File) =>
     post<{ id: number }>(`models/${model}/deviation?name=${encodeURIComponent(file.name)}`, file),
   drop: (job: number) => ask('jobs/' + job, { method: 'DELETE' }),
+  // The latest picture of a drawing that goes on.
+  picture: async (job: number) => unpack(await (await ask(`jobs/${job}/picture`)).arrayBuffer()),
 };
 
 export interface SliceRequest {
@@ -163,6 +166,10 @@ export async function loaded(model: number, report: (p: Progress) => void): Prom
   }
 }
 
+// The reason to stop a job whose model is being closed: the service forgets the job with the model,
+// and asking it to forget the job again would only be refused.
+export const CLOSED = 'its file was closed';
+
 // Follows a job, takes its result, and has the service forget it. Null: it was cancelled, here by
 // `signal` or with its model. With `keep` a finished job stays with the service until its model is
 // closed, so that a reload of the page finds its result.
@@ -170,9 +177,11 @@ export async function finished(started: Promise<{ id: number }>, signal: AbortSi
                                report?: (p: Progress) => void, keep = false): Promise<Unpacked | null> {
   const { id } = await started;
   let done = false;
+  let gone = false;
   try {
     for (let wait = 15; !signal.aborted; wait = Math.min(150, wait * 1.5)) {
       const job = (await api.state()).jobs.find((x) => x.id === id);
+      gone = !job;
       if (!job || job.state === 'cancelled') return null;
       if (job.state === 'failed') throw new Error(job.failure);
       if (job.state === 'succeeded') {
@@ -185,6 +194,8 @@ export async function finished(started: Promise<{ id: number }>, signal: AbortSi
     }
     return null;
   } finally {
-    if (!(keep && done)) api.drop(id).catch(() => undefined);  // gone already, with its model
+    gone ||= signal.aborted && signal.reason === CLOSED;
+    // It may still be gone already, with its model closed in another tab.
+    if (!(keep && done) && !gone) api.drop(id).catch(() => undefined);
   }
 }

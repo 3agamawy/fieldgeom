@@ -208,6 +208,17 @@ std::string surface_pack(const mesh::Surface& s, const api::GpuUse& use, Model& 
   w.key("suspect").count(s.suspect);
   w.key("limited").flag(s.limited);
   gpu_json(w, use);
+  // Where the drawing's time went, seconds.
+  const mesh::SurfaceTimes& t = s.times;
+  w.key("times").begin_object(true);
+  w.key("rounds").count(static_cast<std::uint64_t>(t.rounds));
+  for (const auto& [name, v] :
+       {std::pair{"grow", t.grow}, std::pair{"crossings", t.crossings},
+        std::pair{"corners", t.corners}, std::pair{"triangles", t.triangles},
+        std::pair{"check", t.check}, std::pair{"write", t.write}, std::pair{"field", t.field}}) {
+    w.key(name).number(v);
+  }
+  w.end_object();
   w.end_object();
   return pack.take(w.take());
 }
@@ -413,6 +424,11 @@ struct Service::Impl {
       w.key("id").count(id);
       w.key("model").count(work->model->id);
       w.key("kind").text(work->kind);
+      if (work->surface != nullptr) {  // pictures shown while it draws
+        std::uint64_t pictures = 0;
+        work->surface->picture(&pictures);
+        w.key("pictures").count(pictures);
+      }
       progress(work->job());
     }
     w.end_array();
@@ -633,6 +649,15 @@ struct Service::Impl {
     return slice_pack(work.eval->samples(), work.eval->gpu(), *work.model);
   }
 
+  // The latest picture of a drawing that goes on.
+  static std::string picture(Work& work) {
+    if (work.surface == nullptr) throw Refused(409, "only a drawing has pictures");
+    const std::shared_ptr<const mesh::Surface> shown = work.surface->picture();
+    if (shown == nullptr)
+      throw Refused(409, "there is no picture: none yet, or the drawing is over");
+    return surface_pack(*shown, api::GpuUse{}, *work.model);
+  }
+
   std::string drop(const std::shared_ptr<Work>& work) {
     work->job().cancel();
     const std::lock_guard<std::mutex> lock(mutex);
@@ -703,6 +728,9 @@ struct Service::Impl {
                 json([this](const Request& q) { return deviation(find(models, q), q); }));
     server.Get(job + "/result", [this](const Request& q, Response& r) {
       r.set_content(result(*find(works, q)), "application/octet-stream");
+    });
+    server.Get(job + "/picture", [this](const Request& q, Response& r) {
+      r.set_content(picture(*find(works, q)), "application/octet-stream");
     });
     server.Delete(job, json([this](const Request& q) { return drop(find(works, q)); }));
     if (!config.web.empty()) server.set_mount_point("/", config.web);

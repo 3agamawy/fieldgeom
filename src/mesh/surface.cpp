@@ -3,11 +3,14 @@
 
 #include <algorithm>
 #include <array>
+#include <chrono>
 #include <cmath>
 #include <cstring>
+#include <functional>
 #include <limits>
 #include <map>
 #include <span>
+#include <string>
 #include <tuple>
 #include <unordered_map>
 #include <unordered_set>
@@ -22,6 +25,11 @@ namespace {
 constexpr double kInf = std::numeric_limits<double>::infinity();
 constexpr std::uint32_t kNone = 0xffffffffU;
 
+using Clock = std::chrono::steady_clock;
+double since(Clock::time_point t) {
+  return std::chrono::duration<double>(Clock::now() - t).count();
+}
+
 // ------------------------------------------------------------------------------ asking the engine
 // The evaluator with a memory: the surface is built in rounds, and most points of a round were
 // asked in the one before.
@@ -30,6 +38,9 @@ class Field {
   Field(const eval::Evaluator& evaluator, JobContext& job) : evaluator_(evaluator), job_(job) {}
   // How far off a certified value may be. The bound says it, and it counts.
   void within(double mm) { within_ = mm; }
+  double waited() const { return waited_; }  // for the field's answers, seconds
+  // After each piece of a question: how many of its new points have their answers.
+  std::function<void(std::size_t done, std::size_t of)> on_piece;
 
   // One sample per point. After a cancel the samples are empty ones.
   std::vector<eval::Sample> ask(std::span<const Vec3> points, eval::Certify certify) {
@@ -48,11 +59,22 @@ class Field {
     options.certify = certify;
     options.within_mm = within_;
     const std::size_t kPiece = evaluator_.batch();
-    for (std::size_t from = 0; from < fresh.size() && !job_.cancelled(); from += kPiece) {
-      const std::size_t n = std::min(kPiece, fresh.size() - from);
+    const Clock::time_point start = Clock::now();
+    if (on_piece && !fresh.empty()) on_piece(0, fresh.size());
+    // Pieces of about half a second, so that the bar moves and a cancel is heard, and never
+    // larger than the evaluator's own. An answer does not depend on the piece it was asked in.
+    for (std::size_t from = 0, n = 0; from < fresh.size() && !job_.cancelled(); from += n) {
+      n = std::min(std::min(piece_, kPiece), fresh.size() - from);
+      const Clock::time_point asked = Clock::now();
       evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
                       std::span<eval::Sample>(m.samples).subspan(base + from, n));
+      const double took = since(asked);
+      const double fits = took > 0.0 ? 0.5 * static_cast<double>(n) / took : 4.0 * n;
+      piece_ = std::clamp<std::size_t>(static_cast<std::size_t>(std::min(fits, 4.0 * n)), 256,
+                                       std::max<std::size_t>(kPiece, 256));
+      if (on_piece) on_piece(from + n, fresh.size());
     }
+    waited_ += since(start);
     std::vector<eval::Sample> out(points.size());
     for (std::size_t i = 0; i < points.size(); ++i) out[i] = m.samples[at[i]];
     return out;
@@ -140,6 +162,9 @@ class Field {
   const eval::Evaluator& evaluator_;
   JobContext& job_;
   double within_ = 0.0;
+  double waited_ = 0.0;
+  // Points to ask at once: it grows or shrinks with the evaluator's speed.
+  std::size_t piece_ = 1024;
   Memory plain_;
   Memory certified_;
 };
@@ -249,6 +274,7 @@ class Builder {
     out_.smallest_cell = unit_;
     const Vec3 centre = 0.5 * (program.bounds.lo + program.bounds.hi);
     origin_ = centre - Vec3{0.5 * side, 0.5 * side, 0.5 * side} + unit_ * Vec3{0.382, 0.414, 0.446};
+    field_.on_piece = [this](std::size_t done, std::size_t of) { say(done, of); };
   }
 
   Surface run() {
@@ -257,27 +283,58 @@ class Builder {
     root.near_count = static_cast<std::uint32_t>(elements_.size());
     for (std::uint32_t e = 0; e < elements_.size(); ++e) near_.push_back(e);
     cells_.push_back(root);
-    job_.report("looking for the surface", 0.0);
+    started_ = Clock::now();
+    begin(0, "");
+    SurfaceTimes& t = out_.times;
+    Clock::time_point at = Clock::now();
     grow({0});
+    t.grow += since(at);
     constexpr int kRounds = 10;
     for (int round = 0; round < kRounds && !job_.cancelled(); ++round) {
-      job_.report("drawing the surface", static_cast<double>(round) / kRounds);
+      round_ = round + 1;
+      t.rounds = round + 1;
+      at = Clock::now();
+      begin(0, "where the surface crosses the cells");
       find_crossings();
+      t.crossings += since(at);
+      at = Clock::now();
+      begin(1, "corners");
       place_corners();
+      t.corners += since(at);
+      at = Clock::now();
+      begin(2, "triangles");
       make_triangles();
+      t.triangles += since(at);
+      at = Clock::now();
+      begin(3, "checking the triangles");
       const std::vector<std::uint32_t> again = check_triangles();
+      t.check += since(at);
       if (again.empty() || round + 1 == kRounds) break;
+      if (options_.on_round && !job_.cancelled() &&
+          since(pictured_ ? last_picture_ : started_) >=
+              (pictured_ ? options_.picture_every : options_.first_picture)) {
+        at = Clock::now();
+        picture();
+        t.write += since(at);
+      }
+      at = Clock::now();
+      begin(4, "finer cells");
       std::vector<std::uint32_t> fresh;
       for (const std::uint32_t c : again) split(c, fresh);
       if (fresh.empty()) break;
       grow(std::move(fresh));
+      t.grow += since(at);
     }
     if (job_.cancelled()) {
       Surface none;
       none.note = "cancelled";
       return none;
     }
-    write();
+    at = Clock::now();
+    job_.report("writing the triangles", last_);
+    write(out_, triangles_);
+    t.write += since(at);
+    t.field = field_.waited();
     return std::move(out_);
   }
 
@@ -759,42 +816,86 @@ class Builder {
     return again;
   }
 
-  // The result: a corner for every surface that meets at it, with that surface's normal there.
-  void write() {
-    std::stable_partition(triangles_.begin(), triangles_.end(),
-                          [](const Triangle& t) { return !t.suspect; });
-    using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
-    std::map<Key, std::uint32_t> patches;
-    std::map<std::pair<std::uint32_t, std::uint32_t>, std::uint32_t> written;
-    for (const Triangle& t : triangles_) {
-      const eval::PatchId& id = crossings_[t.crossing].patch;
-      const auto [patch, fresh] = patches.try_emplace(
-          Key{id.node, id.face, id.instance}, static_cast<std::uint32_t>(out_.patches.size()));
-      if (fresh) out_.patches.push_back(id);
-      for (const std::uint32_t c : t.c) {
-        const auto [at, added] =
-            written.try_emplace({c, patch->second}, static_cast<std::uint32_t>(out_.points.size()));
-        if (added) {
-          Vec3 n = crossings_[t.crossing].n;
-          for (const Sheet& s : sheets_[c]) {
-            if (s.patch == id) n = s.n;
-          }
-          out_.points.push_back(corners_[c]);
-          out_.normals.push_back(n);
-          out_.patch.push_back(patch->second);
-        }
-        out_.triangles.push_back(at->second);
-      }
-      out_.suspect += t.suspect ? 1 : 0;
-    }
-    if (out_.triangles.empty()) out_.note = "no surface was found in the field";
-  }
-
   struct Triangle {
     std::array<std::uint32_t, 3> c;  // corners
     std::uint32_t crossing;
     bool suspect = false;
   };
+
+  // The bar never goes back. The search for the surface takes its first tenth, and each round
+  // half of what is left: the steps of the round one after the other, each by how many of the
+  // points it asked have their answers.
+  static constexpr int kSteps = 5;
+  void begin(int step, const char* name) {
+    step_ = step;
+    name_ = name;
+    sub_ = 0.0;
+    asks_ = 0;
+    say(0, 0);
+  }
+  // A step asks the field one or more times: the first question takes half of the step, the
+  // next half of what is left, and so on.
+  void say(std::size_t done, std::size_t of) {
+    if (of > 0) {
+      asks_ += done == 0 ? 1 : 0;
+      const double width = std::ldexp(1.0, -std::max(asks_, 1));
+      const double share = std::min(1.0, static_cast<double>(done) / static_cast<double>(of));
+      sub_ = std::max(sub_, 1.0 - 2.0 * width + width * share);
+    }
+    std::string text = "looking for the surface";
+    double at = 0.1 * sub_;
+    if (round_ > 0) {
+      const double width = 0.9 * std::ldexp(1.0, -round_);
+      at = 1.0 - 2.0 * width + width * (step_ + sub_) / kSteps;
+      text = "round " + std::to_string(round_) + ": " + name_;
+    }
+    if (of > 0) text += ", " + std::to_string(done) + " of " + std::to_string(of) + " points";
+    last_ = std::max(last_, at);
+    job_.report(text, last_);
+  }
+
+  // The triangles so far, to be shown while the drawing goes on.
+  void picture() {
+    Surface p;
+    p.tolerance = out_.tolerance;
+    p.smallest_cell = out_.smallest_cell;
+    std::vector<Triangle> copy = triangles_;
+    write(p, copy);
+    options_.on_round(std::move(p));
+    pictured_ = true;
+    last_picture_ = Clock::now();
+  }
+
+  // The result: a corner for every surface that meets at it, with that surface's normal there.
+  void write(Surface& out, std::vector<Triangle>& triangles) const {
+    std::stable_partition(triangles.begin(), triangles.end(),
+                          [](const Triangle& t) { return !t.suspect; });
+    using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
+    std::map<Key, std::uint32_t> patches;
+    std::map<std::pair<std::uint32_t, std::uint32_t>, std::uint32_t> written;
+    for (const Triangle& t : triangles) {
+      const eval::PatchId& id = crossings_[t.crossing].patch;
+      const auto [patch, fresh] = patches.try_emplace(
+          Key{id.node, id.face, id.instance}, static_cast<std::uint32_t>(out.patches.size()));
+      if (fresh) out.patches.push_back(id);
+      for (const std::uint32_t c : t.c) {
+        const auto [at, added] =
+            written.try_emplace({c, patch->second}, static_cast<std::uint32_t>(out.points.size()));
+        if (added) {
+          Vec3 n = crossings_[t.crossing].n;
+          for (const Sheet& s : sheets_[c]) {
+            if (s.patch == id) n = s.n;
+          }
+          out.points.push_back(corners_[c]);
+          out.normals.push_back(n);
+          out.patch.push_back(patch->second);
+        }
+        out.triangles.push_back(at->second);
+      }
+      out.suspect += t.suspect ? 1 : 0;
+    }
+    if (out.triangles.empty()) out.note = "no surface was found in the field";
+  }
 
   Elements elements_;
   Field field_;
@@ -814,6 +915,16 @@ class Builder {
   std::vector<Vec3> corners_;
   std::vector<std::vector<Sheet>> sheets_;  // by corner: the surfaces that pass through its cell
   std::vector<Triangle> triangles_;
+  // The bar and the pictures.
+  int round_ = 0;
+  int step_ = 0;
+  int asks_ = 0;  // questions to the field in this step
+  const char* name_ = "";
+  double sub_ = 0.0;
+  double last_ = 0.0;
+  Clock::time_point started_;
+  Clock::time_point last_picture_;
+  bool pictured_ = false;
 };
 
 }  // namespace
@@ -827,7 +938,9 @@ Surface extract(const compile::Program& program, const eval::Evaluator& evaluato
     return none;
   }
   Surface out = Builder(program, evaluator, options, job).run();
+  const Clock::time_point at = Clock::now();
   cut_at_faces(out, evaluator, job);
+  out.times.write += since(at);
   return out;
 }
 

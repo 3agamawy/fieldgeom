@@ -225,9 +225,11 @@ TEST_F(ServiceTest, AClickFindsTheFaceAndRespectsTheCut) {
 
 TEST_F(ServiceTest, ACutAndTheSolidComeAsPacks) {
   const std::string id = load("box.stp");
-  const Unpacked cut = result(id_of(post("/models/" + id + "/slice",
+  const std::string cut_job = id_of(post("/models/" + id + "/slice",
                                          R"({"origin":[20,15,5],"u":[1,0,0],"v":[0,1,0],
-                                             "width":60,"height":40,"nx":61,"ny":41})")));
+                                             "width":60,"height":40,"nx":61,"ny":41})"));
+  const Unpacked cut = result(cut_job);
+  get("/jobs/" + cut_job + "/picture", 409);  // only a drawing has pictures
   const std::vector<double> value = cut.array<double>("value");
   const std::vector<float> bound = cut.array<float>("bound");
   ASSERT_EQ(value.size(), 61u * 41u);
@@ -237,7 +239,10 @@ TEST_F(ServiceTest, ACutAndTheSolidComeAsPacks) {
   EXPECT_NEAR(value[20 * 61 + 0], 10.0, 1e-9);       // 10 mm beside it
   for (const float b : bound) ASSERT_LE(b, 0.001F);  // what a cut may be off by
 
-  const Unpacked solid = result(id_of(post("/models/" + id + "/surface", "{}")));
+  const std::string solid_job = id_of(post("/models/" + id + "/surface", "{}"));
+  const Unpacked solid = result(solid_job);
+  get("/jobs/" + solid_job + "/picture", 409);  // the drawing is over: the solid is there
+  EXPECT_GE(solid.meta("times").get("rounds")->count, 1u);
   const std::vector<float> points = solid.array<float>("points");
   const std::vector<std::uint32_t> triangles = solid.array<std::uint32_t>("triangles");
   EXPECT_GE(triangles.size(), 36u);
