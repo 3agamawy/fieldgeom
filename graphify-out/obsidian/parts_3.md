@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/cli.cpp"
+source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 262"
-location: "L104"
+community: "Community 182"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_182
 ---
 
 # parts
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:104)
+in [[brick_fine.h]] · [include/fieldgeom/brep/brick_fine.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h:23)
 
 ```cpp
-  std::string note;    // what was left out, or why it failed
-  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
+  PartsT<double> parts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `defines` [EXTRACTED]
+- [[Fine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_182

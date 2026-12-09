@@ -27,7 +27,7 @@ std::string at(const Loaded& l, Vec3 p) {
 
 ## Connections
 - [[Loaded]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[string_5]] - `references` [EXTRACTED]

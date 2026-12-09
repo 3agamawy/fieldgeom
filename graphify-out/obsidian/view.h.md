@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 87"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_225
 ---
 
 # view.h
@@ -121,7 +121,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[PatchTable]] - `contains` [EXTRACTED]
 - [[Slice]] - `contains` [EXTRACTED]
 - [[Slices]] - `contains` [EXTRACTED]
@@ -145,4 +145,4 @@ Opening comment:
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_225

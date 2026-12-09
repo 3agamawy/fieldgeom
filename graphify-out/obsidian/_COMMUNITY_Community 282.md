@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 282
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_12]] - code
-- [[Model_18]] - code
-- [[Table]] - code - include/fieldgeom/boundary/table.h
-- [[model_19]] - code - include/fieldgeom/boundary/table.h
-- [[program_4]] - code - include/fieldgeom/boundary/table.h
-- [[seconds]] - code - include/fieldgeom/boundary/table.h
-- [[shared_ptr_21]] - code
-- [[solid_5]] - code - include/fieldgeom/boundary/table.h
-- [[string_64]] - code
-- [[why_3]] - code - include/fieldgeom/boundary/table.h
+- [[SideNode]] - code - bench/freeform_trial.h
+- [[band_3]] - code - bench/freeform_trial.h
+- [[child_5]] - code - bench/freeform_trial.h
+- [[count_9]] - code - bench/freeform_trial.h
+- [[first_8]] - code - bench/freeform_trial.h
+- [[hi_16]] - code - bench/freeform_trial.h
+- [[lo_17]] - code - bench/freeform_trial.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,13 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 288]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 286]]
+- 1 edge to [[_COMMUNITY_Community 276]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Table]] - degree 18, connects to 7 communities
+- [[SideNode]] - degree 10, connects to 4 communities

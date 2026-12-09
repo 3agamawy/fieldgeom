@@ -29,7 +29,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
 - [[Fault]] - degree 6, connects to 2 communities

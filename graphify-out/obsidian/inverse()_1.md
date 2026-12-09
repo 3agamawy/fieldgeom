@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 7"
-location: "L58"
+community: "Community 37"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_37
 ---
 
 # inverse()
@@ -14,23 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:58)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:90](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:90)
 
-```cpp
-constexpr Frame3 inverse(const Frame3& f) {
-  return {{-dot(f.origin, f.x), -dot(f.origin, f.y), -dot(f.origin, f.z)},
-          {f.x.x, f.y.x, f.z.x},
-          {f.x.y, f.y.y, f.z.y},
-          {f.x.z, f.y.z, f.z.z}};
-}
+```python
+def inverse(f):
+    o, x, y, z = f
+    return ((-dot(o, x), -dot(o, y), -dot(o, z)), (x[0], y[0], z[0]), (x[1], y[1], z[1]),
+            (x[2], y[2], z[2]))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Readerplacement_from_mapped_item()]] - `calls` [INFERRED]
-- [[Readerplacement_from_relationship()]] - `calls` [INFERRED]
-- [[dot()_6]] - `calls` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[dot()_5]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_37

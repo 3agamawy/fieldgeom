@@ -21,7 +21,8 @@ tags:
   bool guard(const Request& q, Response& r) const {
     const std::string at = ":" + std::to_string(port);
     const std::string host = q.get_header_value("Host");
-    if (host != "127.0.0.1" + at && host != "localhost" + at) return refuse(r);
+    const bool there = !config.listen.empty() && host == config.listen + at;  // --listen
+    if (host != "127.0.0.1" + at && host != "localhost" + at && !there) return refuse(r);
     if (q.has_header("Origin") && q.get_header_value("Origin") != "http://" + host) {
       return refuse(r);
     }

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/reports/VIEWER_FIXES.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md) · 70 lines
+File [docs/reports/VIEWER_FIXES.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md) · 71 lines
 
 Recent commits:
 
+- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
 - 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
-- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
+- and 1 earlier
 
 ### Full text
 
@@ -58,6 +59,7 @@ owner's own files were measured too; their rows stay on this computer.
 | 8 | Bar, pictures, processors. With the card: the bar stood still up to 0.68 s and went 10% a round → it moves by the points answered in each round, named ("round N: step, n of m points"), stood still at most 0.59 s, never went back. First picture: none before the end → 1.38 s (exact) and 1.80 s (freeform) after the request; on screen in the browser the freeform part shows its first picture 3.02 s after its load starts (mark 5 s), solid at 3.86 s. Same triangles: digests of points and triangles equal before and after, on the card and without it. Without the card (8 processors allowed): exact 6.352 → 5.518 s, freeform 70.22 → 63.902 s, the bar stood still 35.66 s (text) and 44.06 s (number) → 0.71 s, first picture of the freeform part at 38.2 s. Not met: a private part drawn without the card still stands still up to 7.7 s inside one step (rows in the private notes) | 2.199 s → 1.968 s (other run 1.918 s), 100%, 0% | 3.202 s → 3.135 s (other runs 3.181 s, 3.217 s), 99.902%, 0.098% |
 | 9 | Points left to the processor, by reason: not counted → counted (section below). Public freeform drawing: 832 of 848,343, 823 "no side" and 9 "a box is near"; the processor took 0.122 s for them. The largest reason is not one the plan fixes on the GPU, and the points already go to the processor in one batch per question over the 8 allowed threads. F1 to F5 and F7 of `specs/FREEFORM_GPU.md` pass on the 11 trial families; F6 not measured | 2.170 s, 100%, 0% (counting only; the drawing is unchanged) | 3.201 s, 99.902%, 0.098% |
 | 10 | What a click says about a face: its entity and kind → its numbers in the model's frame (new request `GET models/:id/face?patch=N`, shown under "The face" in the panel). On the generated test models, against `tools/gen_step_fixtures.py`: cylinder radius 7.5 and diameter 15 mm, axis through (5, -3, 2) along (0, 0, 1), both circles 7.5 mm, the seam 22 mm, 2 plane neighbours; frustum end radii 6 and 11 mm; torus radii 20 and 6 mm; sphere 12.5 mm about (1, 2, 3); the box's top through z = 12.7 facing (0, 0, 1), 4 edges, 4 neighbours: all bit for bit. The cone's half angle (atan(5/15)) and the circles' length (15 pi) agree within 4 units in the last place, the apex (0, 0, -18) within 1e-12 mm. In the browser a click on the cylinder shows "Cylinder, radius 7.5 mm, diameter 15 mm" | page and service only, drawing unchanged | page and service only, drawing unchanged |
+| 11 | Sharing on the network: a separate bridge program → `--listen ADDRESS`. Unit tests with 127.0.0.2 standing for the network address: with the key 200 (key, cookie, start link 303); without the key, with another Host (3 kinds) or from another Origin (3 kinds) 403; nothing answers at 127.0.0.1 on that port. Without the option: the link still names 127.0.0.1, Host 127.0.0.2 is refused, nothing answers at 127.0.0.2, mark 46 passes as before. 0.0.0.0, ::, [::] and IPv6 addresses are refused, by the program with a reason. The program printed the link and the line "Everyone with the link sees every open file."; `start_viewer.bat --listen 0.0.0.0` reached the program. Not tried: a second computer and the firewall rule (needs an administrator) | service only, drawing unchanged | service only, drawing unchanged |
 
 ##### Where a drawing's time goes (item 8)
 

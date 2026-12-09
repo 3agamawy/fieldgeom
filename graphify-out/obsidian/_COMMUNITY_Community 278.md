@@ -18,7 +18,7 @@ Where its members come from:
 - [[Kept]] - code - src/boundary/table.cpp
 - [[MemoryImpl]] - code - src/boundary/table.cpp
 - [[Split]] - code - src/boundary/curves.h
-- [[before_2]] - code - src/boundary/table.cpp
+- [[before_3]] - code - src/boundary/table.cpp
 - [[cuts_1]] - code - src/boundary/table.cpp
 - [[meets]] - code - src/boundary/table.cpp
 - [[mutex_5]] - code
@@ -36,12 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[MemoryImpl]] - degree 11, connects to 3 communities
-- [[Kept]] - degree 7, connects to 2 communities
+- [[MemoryImpl]] - degree 11, connects to 2 communities
 - [[Split]] - degree 5, connects to 2 communities
+- [[Kept]] - degree 7, connects to 1 community

@@ -30,7 +30,7 @@ std::uint64_t count_at(const fg::io::ImportResult& r, const std::string& code, s
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_30]] - `calls` [EXTRACTED]
+- [[TEST()_31]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[string_17]] - `references` [EXTRACTED]
 - [[uint64_t_9]] - `references` [EXTRACTED]

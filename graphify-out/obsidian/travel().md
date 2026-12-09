@@ -40,7 +40,7 @@ Vec3 travel(const FaceSet::Data& d, const PEdge& e, bool at_end, bool along) {
 
 ## Connections
 - [[dot-corners()_3]] - `calls` [EXTRACTED]
-- [[Data_2]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]

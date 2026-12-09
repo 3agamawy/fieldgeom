@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 151"
+community: "Community 136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_136
 ---
 
 # Model
@@ -17,15 +17,15 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-Dump()]] - `references` [EXTRACTED]
-- [[Builder_2]] - `references` [EXTRACTED]
-- [[Dump]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `references` [EXTRACTED]
-- [[FaceSetbuild_with()]] - `references` [EXTRACTED]
-- [[apex_side()]] - `references` [EXTRACTED]
-- [[edge_box()]] - `references` [EXTRACTED]
-- [[face_box()]] - `references` [EXTRACTED]
-- [[face_gap()]] - `references` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[edge_text()]] - `references` [EXTRACTED]
+- [[equation_text()]] - `references` [EXTRACTED]
+- [[read_bspline()]] - `references` [EXTRACTED]
+- [[read_edge()]] - `references` [EXTRACTED]
+- [[read_equation()]] - `references` [EXTRACTED]
+- [[read_face()]] - `references` [EXTRACTED]
+- [[read_spline()]] - `references` [EXTRACTED]
+- [[read_swept()]] - `references` [EXTRACTED]
+- [[surface_text()]] - `references` [EXTRACTED]
+- [[swept_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_136

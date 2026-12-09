@@ -56,10 +56,10 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
-- [[Scene_22]] - `references` [EXTRACTED]
+- [[Scene_24]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_26]] - `references` [EXTRACTED]
-- [[string_78]] - `references` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

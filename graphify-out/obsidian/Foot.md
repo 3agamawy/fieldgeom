@@ -30,8 +30,8 @@ struct Foot {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[apex_1]] - `defines` [EXTRACTED]
-- [[distance_5]] - `defines` [EXTRACTED]
+- [[apex_2]] - `defines` [EXTRACTED]
+- [[distance_6]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[normal_4]] - `defines` [EXTRACTED]
 - [[point_9]] - `defines` [EXTRACTED]

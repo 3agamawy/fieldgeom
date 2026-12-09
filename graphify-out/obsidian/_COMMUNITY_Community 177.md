@@ -26,13 +26,13 @@ Where its members come from:
 - [[Model_13]] - code
 - [[Profile]] - code - tests/shell_test.cpp
 - [[Side_3]] - code - tests/shell_test.cpp
-- [[TEST()_8]] - code - tests/shell_test.cpp
+- [[TEST()_9]] - code - tests/shell_test.cpp
 - [[Touching]] - code - tests/shell_test.cpp
 - [[along()]] - code - tests/shell_test.cpp
 - [[arc_frame()]] - code - tests/shell_test.cpp
-- [[at_13]] - code - tests/shell_test.cpp
-- [[centre_1]] - code - tests/shell_test.cpp
-- [[corners_2]] - code - tests/shell_test.cpp
+- [[at_12]] - code - tests/shell_test.cpp
+- [[centre]] - code - tests/shell_test.cpp
+- [[corners_3]] - code - tests/shell_test.cpp
 - [[draw_out()]] - code - tests/shell_test.cpp
 - [[drawn_out()]] - code - tests/shell_test.cpp
 - [[expect_distance()]] - code - tests/shell_test.cpp
@@ -42,7 +42,7 @@ Where its members come from:
 - [[in_disc()]] - code - tests/shell_test.cpp
 - [[in_plane()_1]] - code - tests/shell_test.cpp
 - [[inside]] - code - tests/shell_test.cpp
-- [[left]] - code - tests/shell_test.cpp
+- [[left_1]] - code - tests/shell_test.cpp
 - [[mt19937_64_1]] - code
 - [[name_18]] - code - tests/shell_test.cpp
 - [[profile_3]] - code - tests/shell_test.cpp
@@ -66,20 +66,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
 - 6 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[shell_test.cpp]] - degree 29, connects to 4 communities
+- [[shell_test.cpp]] - degree 29, connects to 5 communities
 - [[expect_distance()]] - degree 9, connects to 3 communities
-- [[TEST()_8]] - degree 18, connects to 2 communities
+- [[TEST()_9]] - degree 18, connects to 2 communities
 - [[Profile]] - degree 16, connects to 1 community
 - [[Side_3]] - degree 11, connects to 1 community

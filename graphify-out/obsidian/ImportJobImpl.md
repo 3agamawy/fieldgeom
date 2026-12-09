@@ -30,8 +30,8 @@ struct ImportJob::Impl final : Job::Core {
 - [[Core]] - `inherits` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[result_4]] - `defines` [EXTRACTED]
+- [[result_3]] - `defines` [EXTRACTED]
 - [[source_10]] - `defines` [EXTRACTED]
-- [[unique_ptr_10]] - `references` [EXTRACTED]
+- [[unique_ptr_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

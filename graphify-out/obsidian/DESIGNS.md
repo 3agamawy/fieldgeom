@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/DESIGNS.md"
 type: "document"
-community: "Community 275"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_58
 ---
 
 # DESIGNS.md
@@ -80,4 +80,4 @@ is part of the normal tests.
 ## Connections
 - [[Parts designed here exact distances, on the GPU]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_275
+#graphify/document #graphify/EXTRACTED #community/Community_58

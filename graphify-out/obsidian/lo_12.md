@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 245"
-location: "L51"
+community: "Community 225"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_225
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:51)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:58)
 
 ```cpp
-  float lo[2], hi[2];
+  double lo = 0.0;  // lo <= f(x) <= hi for every x in the box
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SideNode]] - `defines` [EXTRACTED]
+- [[Range]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_225

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 270
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[IsWhatInspectPrints]] - code
-- [[TEST_P()_1]] - code - tests/report_test.cpp
-- [[model_names()]] - code - tests/report_test.cpp
-- [[path_8]] - code
-- [[read_file()_4]] - code - tests/report_test.cpp
-- [[read_model()]] - code - tests/report_test.cpp
-- [[string_62]] - code
-- [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_69]] - code
+- [[FaceSet_13]] - code
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child_4]] - code - include/fieldgeom/api/scene.h
+- [[node_8]] - code - include/fieldgeom/api/scene.h
+- [[node_9]] - code - include/fieldgeom/api/scene.h
+- [[parent_1]] - code - include/fieldgeom/api/scene.h
+- [[part_12]] - code - include/fieldgeom/api/scene.h
+- [[set_5]] - code - include/fieldgeom/api/scene.h
+- [[solid_8]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 259]]
+- 3 edges to [[_COMMUNITY_Community 329]]
+- 2 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[TEST_P()_1]] - degree 7, connects to 3 communities
-- [[read_model()]] - degree 6, connects to 3 communities
-- [[model_names()]] - degree 4, connects to 2 communities
-- [[read_file()_4]] - degree 5, connects to 1 community
-- [[update_wanted()_1]] - degree 2, connects to 1 community
+- [[SceneSolid]] - degree 10, connects to 3 communities
+- [[SceneOccurrence]] - degree 7, connects to 3 communities
+- [[uint32_t_55]] - degree 3, connects to 1 community

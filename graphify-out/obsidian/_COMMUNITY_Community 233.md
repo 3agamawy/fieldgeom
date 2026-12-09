@@ -20,7 +20,7 @@ Where its members come from:
 - [[formula_6]] - code - include/fieldgeom/graph/fingerprint.h
 - [[missing]] - code - include/fieldgeom/graph/fingerprint.h
 - [[place_8]] - code - include/fieldgeom/graph/fingerprint.h
-- [[string_50]] - code
+- [[string_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[Fingerprint_1]] - degree 7, connects to 1 community

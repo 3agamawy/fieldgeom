@@ -30,7 +30,7 @@ struct Ran {
 - [[code_3]] - `defines` [EXTRACTED]
 - [[err_2]] - `defines` [EXTRACTED]
 - [[out_7]] - `defines` [EXTRACTED]
-- [[run()_6]] - `references` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[run()_5]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_261

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/shape.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 35"
-location: "L62"
+community: "Community 329"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_329
 ---
 
 # features
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.h]] · [include/fieldgeom/graph/shape.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h:62)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:87)
 
 ```cpp
-  Features features;  // what the pieces of the graph are (fieldgeom/graph/feature.h)
+  // What the graph's nodes are called as a design: features, their face names and datums. Only
+  // a shape file holds any. An import starts with none, and every face of it is unrecognised.
+  graph::Features features;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_329

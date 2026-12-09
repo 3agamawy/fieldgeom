@@ -25,8 +25,8 @@ std::span<const eval::Sample> EvalJob::samples() const {
 
 ## Connections
 - [[EvalJob]] - `method` [EXTRACTED]
-- [[Sample_15]] - `references` [EXTRACTED]
+- [[Sample_16]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[span_14]] - `references` [EXTRACTED]
+- [[span_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_221

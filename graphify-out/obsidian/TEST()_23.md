@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L160"
+community: "Community 354"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_354
 ---
 
 # TEST()
@@ -14,47 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
-- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:204): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
-- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:268): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
-- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:283): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
-- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:330): One solid used twice is one resource, two leaves and two placements.
-- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:357): ------------------------------------------------------------------- what is refused
-- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:383): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
-- [`SolidLeaf.AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:440): The witness check completes a result only on the side the point is known to be on (ARCHITECTURE 6.2). Next to a face that is not evaluated the side is not known, and a surface point found elsewhere then says only how far the surface is at most. Calling that certified gave answers like "0, give or take 39.5 mm, certified" on a public propeller file (found after part 2d).
-- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:488): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
+- [`Patch.ASurfaceInPatchesIsTheSurfaceOfTheDefinition`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
+- [`Patch.TheNearestPointOfASheetAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:208)
+- [`Patch.ASmallFaceGetsFewPiecesHoweverItsParameterRuns`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:269): A face whose parameter crawls at one end and races at the other, as on a blend, wants many pieces before their second derivatives change little. When it is small against its solid it gets about as many as its share, and those still make up all of it.
+- [`Patch.ASolidWithAWavyTopAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:433)
+- [`Patch.TheCrossingsOfARayAreCountedAndCertain`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:507): The crossings of a ray with a wavy surface, against the places where the ray passes through its height, looked for in many small steps.
+- [`Patch.TheTopOfADomeDoesNotGuessASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:589): A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small tip. The surface shrinks to a point there and has no normal of its own. From inside, the bottom of the dimple is the nearest place for everything near the axis.
+- [`Patch.ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:763): The block's wavy top dips through its bottom. Below the bottom the surface is inside out.
+- [`Patch.PiecesThatOverlapAreOneBody`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:824): Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
+- [`FreeformTwin.GivesTheDistancesOfTheExactSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1113): A solid is written again with freeform surfaces, all of them or half of them, and must give the same distances as with its exact ones.
 <!-- context:end -->
 
 ## Connections
-- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
-- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
-- [[AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown]] - `references` [EXTRACTED]
-- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
-- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
-- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
-- [[SolidLeaf]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[both()_1]] - `calls` [EXTRACTED]
-- [[code_of()_1]] - `calls` [INFERRED]
-- [[compare()_1]] - `calls` [EXTRACTED]
-- [[cylinder_at()]] - `calls` [INFERRED]
+- [[dot-total()]] - `calls` [INFERRED]
+- [[ASmallFaceGetsFewPiecesHoweverItsParameterRuns]] - `references` [EXTRACTED]
+- [[ASolidWithAWavyTopAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - `references` [EXTRACTED]
+- [[ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide]] - `references` [EXTRACTED]
+- [[Patch_9]] - `references` [EXTRACTED]
+- [[PiecesThatOverlapAreOneBody]] - `references` [EXTRACTED]
+- [[TheCrossingsOfARayAreCountedAndCertain]] - `references` [EXTRACTED]
+- [[TheNearestPointOfASheetAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[TheTopOfADomeDoesNotGuessASide]] - `references` [EXTRACTED]
+- [[above()]] - `calls` [INFERRED]
+- [[alone()]] - `calls` [EXTRACTED]
+- [[area()]] - `calls` [INFERRED]
+- [[brute()]] - `calls` [EXTRACTED]
+- [[by_definition()_1]] - `calls` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
+- [[expect_body()]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[load()]] - `calls` [EXTRACTED]
-- [[moved()_2]] - `calls` [INFERRED]
-- [[only()]] - `calls` [EXTRACTED]
-- [[place()_4]] - `calls` [EXTRACTED]
-- [[placed()_2]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[with_unevaluated_splines()]] - `calls` [INFERRED]
+- [[height_1]] - `calls` [INFERRED]
+- [[patch_test.cpp]] - `contains` [EXTRACTED]
+- [[sheet()]] - `calls` [EXTRACTED]
+- [[wavy_block()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_354

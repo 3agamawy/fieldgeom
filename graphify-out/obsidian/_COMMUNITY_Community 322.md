@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 52
 ---
 
 # Community 322
 
-**Members:** 49 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,13 +16,18 @@ Where its members come from:
 ## Members
 - [[Dir2]] - code - include/fieldgeom/brep/kernel.h
 - [[Ends]] - code - src/brep/kernel.cpp
+- [[Full]] - code - include/fieldgeom/brep/kernel.h
+- [[Half_1]] - code - include/fieldgeom/brep/kernel.h
+- [[Major]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor]] - code - include/fieldgeom/brep/kernel.h
 - [[Nearest_6]] - code
 - [[Root]] - code - include/fieldgeom/brep/kernel.h
 - [[Stretch]] - code - include/fieldgeom/brep/kernel.h
-- [[a_6]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
+- [[a_7]] - code - include/fieldgeom/brep/kernel.h
 - [[aim()]] - code - src/brep/kernel.cpp
 - [[aim_radial()]] - code - src/brep/kernel.cpp
-- [[b_5]] - code - include/fieldgeom/brep/kernel.h
+- [[b_6]] - code - include/fieldgeom/brep/kernel.h
 - [[box_of()]] - code - src/brep/kernel.cpp
 - [[c_6]] - code - include/fieldgeom/brep/kernel.h
 - [[d0]] - code - include/fieldgeom/brep/kernel.h
@@ -39,7 +44,7 @@ Where its members come from:
 - [[horner_slope()]] - code - src/brep/kernel.cpp
 - [[intersect()]] - code - src/brep/kernel.cpp
 - [[kernel.cpp]] - code - src/brep/kernel.cpp
-- [[kind_18]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_21]] - code - include/fieldgeom/brep/kernel.h
 - [[local()]] - code - src/brep/kernel.cpp
 - [[nearest_on()_1]] - code - src/brep/kernel.cpp
 - [[nearest_on_circle()]] - code - src/brep/kernel.cpp
@@ -51,7 +56,6 @@ Where its members come from:
 - [[p0_1]] - code - src/brep/kernel.cpp
 - [[p1_1]] - code - src/brep/kernel.cpp
 - [[point_at()_3]] - code - src/brep/kernel.cpp
-- [[ray_hits()]] - code - src/brep/kernel.cpp
 - [[roots()]] - code - src/brep/kernel.cpp
 - [[s_2]] - code - include/fieldgeom/brep/kernel.h
 - [[simple]] - code - include/fieldgeom/brep/kernel.h
@@ -61,7 +65,6 @@ Where its members come from:
 - [[t0_7]] - code - include/fieldgeom/brep/kernel.h
 - [[t1_6]] - code - include/fieldgeom/brep/kernel.h
 - [[turned()_2]] - code - src/brep/kernel.cpp
-- [[vector_81]] - code
 - [[x_17]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
@@ -72,35 +75,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 52 edges to [[_COMMUNITY_Community 141]]
-- 23 edges to [[_COMMUNITY_Community 12]]
-- 14 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 87]]
+- 34 edges to [[_COMMUNITY_Community 6]]
+- 19 edges to [[_COMMUNITY_Community 22]]
+- 18 edges to [[_COMMUNITY_Community 141]]
+- 12 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 320]]
 - 4 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 22]]
 - 4 edges to [[_COMMUNITY_Community 155]]
-- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 157]]
 - 3 edges to [[_COMMUNITY_Community 171]]
-- 2 edges to [[_COMMUNITY_Community 318]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 349]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 296]]
 - 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 286]]
+- 1 edge to [[_COMMUNITY_Community 240]]
 - 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Stretch]] - degree 37, connects to 13 communities
+- [[Stretch]] - degree 37, connects to 10 communities
+- [[point_at()_3]] - degree 21, connects to 7 communities
 - [[normal_at()]] - degree 11, connects to 6 communities
 - [[kernel.cpp]] - degree 33, connects to 5 communities
-- [[point_at()_3]] - degree 21, connects to 5 communities
 - [[stretch_box()]] - degree 15, connects to 5 communities

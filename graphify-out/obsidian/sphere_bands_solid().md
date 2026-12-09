@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
+community: "Community 37"
 location: "L891"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_37
 ---
 
 # sphere_bands_solid()
@@ -58,7 +58,7 @@ def sphere_bands_solid(name, c, r, z0, z1, elevate=0, split=False):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A ball in three faces of one sphere below a level circle, between two, and…]] - `rationale_for` [EXTRACTED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
@@ -66,4 +66,4 @@ def sphere_bands_solid(name, c, r, z0, z1, elevate=0, split=False):
 - [[spline_point()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_37

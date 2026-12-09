@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 218
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Maker()]] - code - src/compile/formula.cpp
-- [[dot-add()_9]] - code - src/compile/formula.cpp
-- [[dot-join()_1]] - code - src/compile/formula.cpp
-- [[dot-leaf()_2]] - code - src/compile/formula.cpp
-- [[dot-open_cone()]] - code - src/compile/formula.cpp
-- [[dot-open_faces()]] - code - src/compile/formula.cpp
-- [[dot-put()]] - code - src/compile/formula.cpp
-- [[Formula_4]] - code
-- [[Leaf_9]] - code
-- [[Maker]] - code - src/compile/formula.cpp
-- [[Op_5]] - code
-- [[bounded_]] - code - src/compile/formula.cpp
-- [[make_formula()]] - code - src/compile/formula.cpp
-- [[shape_of()]] - code - src/compile/formula.cpp
-- [[string_45]] - code
-- [[uint32_t_38]] - code
+- [[PlacedScene]] - code - include/fieldgeom/api/simulate.h
+- [[Scene_17]] - code
+- [[Simulation]] - code - include/fieldgeom/api/simulate.h
+- [[around_1]] - code - include/fieldgeom/api/simulate.h
+- [[at_16]] - code - include/fieldgeom/api/simulate.h
+- [[by_faces]] - code - include/fieldgeom/api/simulate.h
+- [[motions_4]] - code - include/fieldgeom/api/simulate.h
+- [[part_10]] - code - include/fieldgeom/api/simulate.h
+- [[scene_18]] - code - include/fieldgeom/api/simulate.h
+- [[shared_ptr_22]] - code
+- [[sizes]] - code - include/fieldgeom/api/simulate.h
+- [[string_47]] - code
+- [[tolerance_3]] - code - include/fieldgeom/api/simulate.h
+- [[values_1]] - code - include/fieldgeom/api/simulate.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,16 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Community 214]]
+- 3 edges to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 287]]
+- 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[shape_of()]] - degree 6, connects to 3 communities
-- [[Maker]] - degree 12, connects to 2 communities
-- [[uint32_t_38]] - degree 10, connects to 2 communities
-- [[make_formula()]] - degree 5, connects to 2 communities
-- [[dot-add()_9]] - degree 10, connects to 1 community
+- [[Simulation]] - degree 19, connects to 6 communities
+- [[PlacedScene]] - degree 7, connects to 2 communities
+- [[string_47]] - degree 2, connects to 1 community

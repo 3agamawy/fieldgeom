@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
 community: "Community 194"
-location: "L25"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:25)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:62)
 
 ```cpp
-  std::vector<brep::brick::Ball> body;   // the tool with its holder
-  std::vector<brep::brick::Pose> poses;  // Pose::run is the motion, Pose::design is 0
-  std::uint32_t runs = 0;                // how many motions
+  std::uint32_t runs = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Motions]] - `defines` [EXTRACTED]
+- [[SimulationResult]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_194

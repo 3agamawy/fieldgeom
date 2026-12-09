@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 254"
-location: "L191"
+community: "Community 219"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_219
 ---
 
 # TEST()
@@ -14,32 +14,41 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
+in [[graph_test.cpp]] · [tests/graph_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ShapeFingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
-- [`ShapeFingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:215)
-- [`ShapeFingerprint.EveryNumberCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:233): Every number of every piece, 0.001 mm larger and smaller.
-- [`ShapeFingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:258)
-- [`ShapeFingerprint.TheFormulaHasTheSurfaceOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:273): The text alone against the engine: which side a point is on, also 0.001 mm from the surface, and never a longer distance than the true one.
-- [`ShapeFingerprint.WhatHasNoFormulaSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:308)
+- [`Graph.IdsGoUpAndAreNeverReused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
+- [`Graph.AnEditGivesANewGraphAndLeavesTheOldOneAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:68)
+- [`Graph.PrimitivesAndExactImportedSolidsAreExactOnBothSides`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:93)
+- [`Graph.ClassesFollowTheTable`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:109)
+- [`Graph.AnOffsetOfASideThatIsOnlyABoundIsRejected`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:152)
+- [`Graph.AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:175)
+- [`Graph.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:191)
+- [`Graph.ValidateNamesWhatCannotBeBuilt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:221)
+- [`Graph.ACycleIsFoundAndNotFollowedForever`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:255)
+- [`Graph.ASharedInputIsCheckedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:267)
 <!-- context:end -->
 
 ## Connections
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - `references` [EXTRACTED]
-- [[AMovedOrTurnedPartKeepsIt_1]] - `references` [EXTRACTED]
-- [[EveryNumberCounts]] - `references` [EXTRACTED]
+- [[ACycleIsFoundAndNotFollowedForever]] - `references` [EXTRACTED]
+- [[ASharedInputIsCheckedOnce]] - `references` [EXTRACTED]
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - `references` [EXTRACTED]
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - `references` [EXTRACTED]
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - `references` [EXTRACTED]
+- [[ClassesFollowTheTable]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[IdsGoUpAndAreNeverReused]] - `references` [EXTRACTED]
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - `references` [EXTRACTED]
 - [[Scalar]] - `calls` [INFERRED]
-- [[ShapeFingerprint]] - `references` [EXTRACTED]
-- [[TheFormulaHasTheSurfaceOfTheEngine]] - `references` [EXTRACTED]
-- [[TheWayOfWritingDoesNotMatter_1]] - `references` [EXTRACTED]
-- [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
-- [[any_place()_2]] - `calls` [EXTRACTED]
-- [[everything()]] - `calls` [EXTRACTED]
-- [[part_of()_1]] - `calls` [EXTRACTED]
-- [[parts()]] - `calls` [EXTRACTED]
-- [[placed()]] - `calls` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - `references` [EXTRACTED]
+- [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
+- [[box()]] - `calls` [EXTRACTED]
+- [[codes()_1]] - `calls` [EXTRACTED]
+- [[graph_test.cpp]] - `contains` [EXTRACTED]
+- [[has()_1]] - `calls` [EXTRACTED]
+- [[kinds()]] - `calls` [EXTRACTED]
+- [[sides()]] - `calls` [EXTRACTED]
+- [[sphere()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_219

@@ -28,7 +28,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1582](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `indirect_call` [INFERRED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 25"
-location: "L89"
+community: "Community 21"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_21
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:89)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:177](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:177)
 
 ```cpp
-    std::vector<Formula::From> faces;
+  std::vector<std::uint32_t> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plate]] - `defines` [EXTRACTED]
+- [[Shell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_21

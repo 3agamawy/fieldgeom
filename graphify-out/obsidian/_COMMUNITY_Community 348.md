@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Item 9 why points go to the processor]] - document - docs/reports/VIEWER_FIXES.md
 - [[The eleven fixes from the test of the web viewer]] - document - docs/reports/VIEWER_FIXES.md
-- [[The table after each item_1]] - document - docs/reports/VIEWER_FIXES.md
+- [[The table after each item]] - document - docs/reports/VIEWER_FIXES.md
 - [[Where a drawing's time goes (item 8)]] - document - docs/reports/VIEWER_FIXES.md
 - [[reportsVIEWER_FIXES]] - document - docs/reports/VIEWER_FIXES.md
 

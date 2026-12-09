@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 243"
+community: "Community 136"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_136
 ---
 
 # read_conic()
@@ -40,10 +40,10 @@ void read_conic(Line& line, Curve& c, bool circle_x) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_12]] - `references` [EXTRACTED]
+- [[Curve_4]] - `references` [EXTRACTED]
 - [[Line]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]
 - [[read_swept()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/Community_136

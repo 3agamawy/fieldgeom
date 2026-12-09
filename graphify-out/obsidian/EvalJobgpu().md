@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 249"
+community: "Community 83"
 location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_83
 ---
 
 # EvalJob::gpu()
@@ -26,4 +26,4 @@ const GpuUse& EvalJob::gpu() const { return static_cast<const Impl&>(*core_).use
 - [[GpuUse_5]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_83

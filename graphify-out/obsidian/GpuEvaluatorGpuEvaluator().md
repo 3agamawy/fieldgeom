@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 337"
+community: "Community 225"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/Community_225
 ---
 
 # GpuEvaluator::GpuEvaluator()
@@ -24,4 +24,4 @@ GpuEvaluator::GpuEvaluator() : impl_(std::make_unique<Impl>()) {}
 ## Connections
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_337
+#graphify/code #graphify/EXTRACTED #community/Community_225

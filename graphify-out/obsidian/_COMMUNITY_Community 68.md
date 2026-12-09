@@ -29,7 +29,7 @@ Where its members come from:
 - [[document()]] - code - tools/race.py
 - [[draw()_3]] - code - tools/race.py
 - [[glob]] - concept
-- [[main()_10]] - code - tools/samples_census.py
+- [[main()_8]] - code - tools/samples_census.py
 - [[middle()]] - code - tools/race.py
 - [[multiprocessing]] - concept
 - [[occt_ask()]] - code - tools/race.py
@@ -57,12 +57,12 @@ Where its members come from:
 - [[parts_of()]] - code - tools/race.py
 - [[prep()]] - code - tools/race.py
 - [[race.py]] - code - tools/race.py
-- [[run()_8]] - code - tools/race.py
+- [[run()_7]] - code - tools/race.py
 - [[samples_census.py]] - code - tools/samples_census.py
 - [[struct]] - concept
 - [[subprocess]] - concept
 - [[time]] - concept
-- [[walk()_2]] - code - tools/race.py
+- [[walk()_1]] - code - tools/race.py
 - [[worker()]] - code - tools/race.py
 
 ## Live Query (requires Dataview plugin)
@@ -73,9 +73,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 64]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 81]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 37]]
@@ -83,6 +83,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[os]] - degree 7, connects to 3 communities
 - [[race.py]] - degree 42, connects to 2 communities
+- [[time]] - degree 9, connects to 2 communities
 - [[Json]] - degree 4, connects to 2 communities
 - [[prep()]] - degree 12, connects to 1 community
-- [[time]] - degree 9, connects to 1 community

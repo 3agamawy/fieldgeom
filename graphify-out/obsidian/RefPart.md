@@ -32,13 +32,13 @@ struct RefPart {
 - [[assembly_points()]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[box_of()_2]] - `references` [EXTRACTED]
-- [[part_17]] - `defines` [EXTRACTED]
+- [[part_18]] - `defines` [EXTRACTED]
 - [[path_9]] - `defines` [EXTRACTED]
 - [[program_9]] - `defines` [EXTRACTED]
 - [[reference()]] - `references` [EXTRACTED]
 - [[shared_ptr_35]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
 - [[uint32_t_78]] - `references` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[vector_112]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

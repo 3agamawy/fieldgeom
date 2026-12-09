@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 345"
+community: "Community 44"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_44
 ---
 
 # .see()
@@ -114,7 +114,7 @@ Seen Elements::see(std::uint32_t index, const Vec3& from) const {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at()_4]] - `calls` [EXTRACTED]
 - [[elements.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[unit()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_44

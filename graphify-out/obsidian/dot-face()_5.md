@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L514"
+location: "L515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::face` · in [[service.cpp]] · [apps/service/service.cpp:514](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:514)
+`fg::service::Service::Impl::face` · in [[service.cpp]] · [apps/service/service.cpp:515](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:515)
 
 ```cpp
   // The numbers of a face that results name, by its number there (plans/VIEWER_FIXES.md, item 10).

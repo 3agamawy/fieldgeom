@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 200"
-location: "L46"
+community: "Community 283"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_283
 ---
 
 # rational
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:46)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:28)
 
 ```cpp
   bool rational = false;  // false: every weight is exactly 1
@@ -22,6 +22,6 @@ in [[patch.h]] · [include/fieldgeom/brep/patch.h:46](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[PatchSurface]] - `defines` [EXTRACTED]
+- [[Piece]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_283

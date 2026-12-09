@@ -28,7 +28,7 @@ enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancell
 - [[dot-run()_9]] - `references` [EXTRACTED]
 - [[dot-run()_10]] - `references` [EXTRACTED]
 - [[dot-run()_11]] - `references` [EXTRACTED]
-- [[Cancelled_2]] - `case_of` [EXTRACTED]
+- [[Cancelled_3]] - `case_of` [EXTRACTED]
 - [[Failed_1]] - `case_of` [EXTRACTED]
 - [[Jobwait()]] - `references` [EXTRACTED]
 - [[JobProgress]] - `references` [EXTRACTED]

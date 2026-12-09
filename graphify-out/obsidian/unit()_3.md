@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 349"
-location: "L65"
+community: "Community 37"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/Community_37
 ---
 
 # unit()
@@ -14,27 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:65)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:58](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:58)
 
-```cpp
-Vec3 unit(const Vec3& v) {
-  const double len = norm(v);
-  return len > 0.0 ? v / len : Vec3{};
-}
+```python
+def unit(a):
+    return div(a, norm(a))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_3]] - `calls` [EXTRACTED]
-- [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[dot-normal_of()]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[chain_of()]] - `calls` [EXTRACTED]
-- [[corners_of()]] - `calls` [EXTRACTED]
-- [[grows_at()]] - `calls` [EXTRACTED]
-- [[left_of()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_9]] - `calls` [EXTRACTED]
+- [[dot-seg()]] - `calls` [EXTRACTED]
+- [[bracket_solid()]] - `calls` [EXTRACTED]
+- [[check_solid()]] - `calls` [EXTRACTED]
+- [[curve_tangent()]] - `calls` [EXTRACTED]
+- [[div()]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[norm()_2]] - `calls` [EXTRACTED]
+- [[surf_project()]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/Community_37

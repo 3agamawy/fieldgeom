@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[make_importer()]] - `references` [EXTRACTED]
+- [[ImporterRegistry]] - `references` [EXTRACTED]
+- [[Job]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

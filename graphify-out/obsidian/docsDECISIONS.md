@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 78"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_36
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 305 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 306 lines
 
 Recent commits:
 
+- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
-- 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
-- and 27 earlier
+- and 28 earlier
 
 ### Full text
 
@@ -336,6 +336,7 @@ commercial licence.
 |---|---|---|---|
 | G49 | **A solid whose bricks do not fit on the card goes there in parts of space, one after the other, the part already there first. The bricks are built once on the processor; each part is a copy of the whole tree below its own grid cells** (`split_bricks`, `GpuEvaluator::by_parts`, item 4) | The part gives every point the same brick and list as the whole, so the bits are the same, and only the few points that walk into another part go back to the whole. A card with a quarter of the memory answered all 20,000 points of the bracket. Building each part on the card would need the tree cut by the builder | Cheap: the whole goes to the card when it fits |
 | G50 | **A stated bound adds twice the largest gap of the faces that could be the nearest there, not of the whole solid. Every decision keeps the gaps of the whole solid, except whether a band holds the surface** (`FaceSet::gaps_near`, docs/specs/P2.md section 14, item 5) | One loose seam made every answer of a part look too coarse to mill by. Keeping the decisions leaves the bricks and every side as they were, so nothing on the card changes. A face whose edges the reader could not measure keeps the part-wide gap | Cheap: `FaceSetQuery::gaps_here` gives the old bound |
+| G51 | **`--listen ADDRESS` lets the others on the local network in: the service binds that one address, accepts it as Host and Origin besides 127.0.0.1 and localhost, and still demands the key. Without the option it binds 127.0.0.1 as before. It never binds every address at once: 0.0.0.0, :: and IPv6 addresses are refused** (`Config::listen`, `listen_problem`, item 11) | Sharing needed a separate bridge program. Every address at once would also answer on networks nobody meant to share with, and the Host check (the guard against a web page that renames itself to this computer) needs the one name the others type. Plain http: the key and the parts can be read off the network, so the runbook says to share only on a trusted network | Cheap: leave the option out |
 <!-- context:end -->
 
 ## Connections
@@ -348,4 +349,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_78
+#graphify/document #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 28"
+community: "Community 255"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_255
 ---
 
 # load
@@ -24,4 +24,4 @@ in [[primformula.h]] · [include/fieldgeom/prim/formula.h:84](vscode://file/C:/U
 ## Connections
 - [[Active]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_255

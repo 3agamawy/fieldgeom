@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_225
 ---
 
 # service.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 821 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 847 lines
 
 Recent commits:
 
+- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
 - 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
@@ -25,7 +26,7 @@ Recent commits:
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
-> [!abstract]- Full source (821 lines)
+> [!abstract]- Full source (847 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -401,7 +402,8 @@ Recent commits:
 >   bool guard(const Request& q, Response& r) const {
 >     const std::string at = ":" + std::to_string(port);
 >     const std::string host = q.get_header_value("Host");
->     if (host != "127.0.0.1" + at && host != "localhost" + at) return refuse(r);
+>     const bool there = !config.listen.empty() && host == config.listen + at;  // --listen
+>     if (host != "127.0.0.1" + at && host != "localhost" + at && !there) return refuse(r);
 >     if (q.has_header("Origin") && q.get_header_value("Origin") != "http://" + host) {
 >       return refuse(r);
 >     }
@@ -810,6 +812,9 @@ Recent commits:
 >     models.clear();
 >   }
 >
+>   // Where it listens: 127.0.0.1, this computer only, unless it was given an address (--listen).
+>   std::string address() const { return config.listen.empty() ? "127.0.0.1" : config.listen; }
+>
 >   Config config;
 >   std::string key;
 >   int port = 0;
@@ -827,9 +832,10 @@ Recent commits:
 >
 > bool Service::start() {
 >   Impl& s = *impl_;
+>   if (!listen_problem(s.config.listen).empty()) return false;  // never every address at once
 >   if (s.config.port == 0) {
->     s.port = s.server.bind_to_any_port("127.0.0.1");
->   } else if (s.server.bind_to_port("127.0.0.1", s.config.port)) {
+>     s.port = s.server.bind_to_any_port(s.address());
+>   } else if (s.server.bind_to_port(s.address(), s.config.port)) {
 >     s.port = s.config.port;
 >   }
 >   if (s.port <= 0) return false;
@@ -844,7 +850,28 @@ Recent commits:
 > int Service::port() const { return impl_->port; }
 > const std::string& Service::key() const { return impl_->key; }
 > std::string Service::url() const {
->   return "http://127.0.0.1:" + std::to_string(impl_->port) + "/?key=" + impl_->key;
+>   return "http://" + impl_->address() + ":" + std::to_string(impl_->port) + "/?key=" + impl_->key;
+> }
+> std::string Service::banner() const {
+>   std::string out = "The viewer runs at\n  " + url() + "\n";
+>   if (!impl_->config.listen.empty()) {
+>     out +=
+>         "Send this link to the others on the network. Everyone with the link sees every open "
+>         "file.\n";
+>   }
+>   return out + "Close this window to end it.\n";
+> }
+>
+> std::string listen_problem(const std::string& address) {
+>   if (address == "0.0.0.0" || address == "::" || address == "[::]") {
+>     return address +
+>            " would answer on every network of this computer: give the address the others "
+>            "type, such as 192.168.1.20";
+>   }
+>   if (address.find(':') != std::string::npos) {
+>     return "give an IPv4 address or the name of this computer, such as 192.168.1.20";
+>   }
+>   return "";
 > }
 >
 > }  // namespace fg::service
@@ -852,13 +879,14 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
+- [[dot-banner()]] - `contains` [EXTRACTED]
 - [[dot-key()_1]] - `contains` [EXTRACTED]
 - [[dot-port()]] - `contains` [EXTRACTED]
 - [[dot-start()]] - `contains` [EXTRACTED]
 - [[dot-stop()]] - `contains` [EXTRACTED]
 - [[dot-url()]] - `contains` [EXTRACTED]
 - [[dot-wait()_1]] - `contains` [EXTRACTED]
-- [[Fingerprint_6]] - `imports` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Model_2]] - `contains` [EXTRACTED]
 - [[Refused_2]] - `contains` [EXTRACTED]
 - [[ServiceService()]] - `contains` [EXTRACTED]
@@ -878,6 +906,7 @@ Recent commits:
 - [[impl_]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
+- [[listen_problem()]] - `contains` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[map_pack()]] - `contains` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
@@ -905,4 +934,4 @@ Recent commits:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_225

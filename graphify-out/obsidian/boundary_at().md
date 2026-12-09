@@ -39,7 +39,7 @@ bool boundary_at(const FaceSet::Data& d, Scratch& s, const Vec3& p, const Vec3& 
 <!-- context:end -->
 
 ## Connections
-- [[Data_2]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

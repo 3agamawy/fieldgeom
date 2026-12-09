@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 199"
+community: "Community 190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_190
 ---
 
 # vector
@@ -17,10 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[base64()]] - `references` [EXTRACTED]
-- [[put()_1]] - `references` [EXTRACTED]
-- [[put_f32()]] - `references` [EXTRACTED]
-- [[put_f32_up()]] - `references` [EXTRACTED]
-- [[put_f64()]] - `references` [EXTRACTED]
+- [[Found]] - `references` [EXTRACTED]
+- [[Profile_1]] - `references` [EXTRACTED]
+- [[boundary_corners()]] - `references` [EXTRACTED]
+- [[boundary_points()]] - `references` [EXTRACTED]
+- [[cuts_of()]] - `references` [EXTRACTED]
+- [[sound()]] - `references` [EXTRACTED]
+- [[to_pieces()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_190

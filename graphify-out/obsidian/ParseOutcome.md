@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 251"
+community: "Community 267"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_267
 ---
 
 # ParseOutcome
@@ -27,11 +27,11 @@ struct ParseOutcome {
 
 ## Connections
 - [[Options]] - `references` [EXTRACTED]
-- [[error_5]] - `defines` [EXTRACTED]
+- [[error_4]] - `defines` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[help]] - `defines` [EXTRACTED]
 - [[options_3]] - `defines` [EXTRACTED]
 - [[parse_arguments()]] - `references` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_267

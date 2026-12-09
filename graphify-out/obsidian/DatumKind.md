@@ -31,7 +31,7 @@ enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
 - [[Axis_5]] - `case_of` [EXTRACTED]
 - [[Datum]] - `references` [EXTRACTED]
 - [[Frame_9]] - `case_of` [EXTRACTED]
-- [[Plane_5]] - `case_of` [EXTRACTED]
+- [[Plane_4]] - `case_of` [EXTRACTED]
 - [[Point_11]] - `case_of` [EXTRACTED]
 - [[datum_arg_count()]] - `references` [EXTRACTED]
 - [[datum_name()]] - `references` [EXTRACTED]

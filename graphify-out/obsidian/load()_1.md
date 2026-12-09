@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 187"
-location: "L560"
+community: "Community 315"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_315
 ---
 
 # load()
@@ -14,21 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:560](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:560)
+in [[ray_test.cpp]] · [tests/ray_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:65)
 
 ```cpp
-Loaded load(const std::string& file, unsigned threads = 3) {
-  return load_path(data(file), threads);
+std::shared_ptr<const fg::api::Scene> load(const std::string& file) {
+  const auto engine = fg::api::Engine::create();
+  const auto job = engine->load_file(std::string(FG_TEST_DATA_DIR) + "/step/" + file);
+  EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded);
+  return job->scene();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded_1]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [EXTRACTED]
-- [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[data()_1]] - `calls` [EXTRACTED]
-- [[load_path()]] - `calls` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[Scene_23]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[ray_test.cpp]] - `contains` [EXTRACTED]
+- [[shared_ptr_27]] - `references` [EXTRACTED]
+- [[string_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_315

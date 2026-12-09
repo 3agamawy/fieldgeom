@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 52"
-location: "L91"
+community: "Community 45"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_45
 ---
 
 # part
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:91)
+in [[probe.cpp]] · [apps/fg/probe.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:101)
 
 ```cpp
-    std::vector<std::uint32_t> reps;  // indices into reps_, in file order
-    std::vector<Inst> products;       // the product definitions whose shape this is
-    std::int32_t part = -1;
+  const io::Part* part = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_45

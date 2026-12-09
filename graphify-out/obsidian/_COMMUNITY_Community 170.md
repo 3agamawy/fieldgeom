@@ -25,18 +25,18 @@ Where its members come from:
 - [[first_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[grid]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[grid_level]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[nodes]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[nodes_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[patches_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[scale_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[side_10]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[slack_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[words]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[x_10]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[x_11]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_12]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_7]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[y_8]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_9]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[z_8]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[z_9]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_10]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -47,7 +47,7 @@ struct GpuKeeper {
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[Kept_1]] - `defines` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[array_5]] - `references` [EXTRACTED]
+- [[array_6]] - `references` [EXTRACTED]
 - [[bricks_]] - `defines` [EXTRACTED]
 - [[card_]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]

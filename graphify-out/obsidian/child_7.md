@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 56"
-location: "L155"
+community: "Community 52"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_52
 ---
 
 # child
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:155](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:155)
+in [[reader_impl.h]] · [src/step/reader_impl.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:108)
 
 ```cpp
-    std::uint32_t child[2] = {kNoIndex, kNoIndex};
+    std::uint32_t parent = 0;  // components
+    std::uint32_t child = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_3]] - `defines` [EXTRACTED]
+- [[Usage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_52

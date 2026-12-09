@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 230
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Impl()_1]] - code - apps/service/service.cpp
 - [[dot-Service()]] - code - apps/service/service.h
 - [[dot-SetUp()]] - code - tests/service_test.cpp
+- [[dot-address()]] - code - apps/service/service.cpp
+- [[dot-banner()]] - code - apps/service/service.h
 - [[dot-key()_1]] - code - apps/service/service.h
 - [[dot-operator=()_6]] - code - apps/service/service.h
 - [[dot-port()]] - code - apps/service/service.h
 - [[dot-start()]] - code - apps/service/service.h
-- [[dot-stop()]] - code - apps/service/service.h
-- [[dot-stop()_1]] - code - apps/service/service.cpp
 - [[dot-url()]] - code - apps/service/service.h
 - [[dot-wait()_1]] - code - apps/service/service.h
-- [[Config]] - code - apps/service/service.h
-- [[Impl_1]] - code
+- [[Impl_2]] - code
 - [[Service]] - code - apps/service/service.h
-- [[ServiceService()]] - code - apps/service/service.cpp
-- [[gpu]] - code - apps/service/service.h
-- [[most_bytes]] - code - apps/service/service.h
-- [[port_1]] - code - apps/service/service.h
-- [[size_t_26]] - code
-- [[string_49]] - code
+- [[listen_problem()]] - code - apps/service/service.cpp
 - [[thread_3]] - code - apps/service/service.cpp
-- [[threads_2]] - code - apps/service/service.h
-- [[unique_ptr_9]] - code
-- [[web_1]] - code - apps/service/service.h
+- [[unique_ptr_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,13 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 87]]
 - 8 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 43]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 236]]
 
 ## Top bridge nodes
-- [[Service]] - degree 13, connects to 3 communities
-- [[dot-key()_1]] - degree 5, connects to 3 communities
-- [[Config]] - degree 11, connects to 2 communities
-- [[dot-url()]] - degree 3, connects to 2 communities
-- [[dot-start()]] - degree 4, connects to 1 community
+- [[Service]] - degree 14, connects to 4 communities
+- [[dot-url()]] - degree 5, connects to 2 communities
+- [[dot-banner()]] - degree 4, connects to 2 communities
+- [[dot-key()_1]] - degree 4, connects to 2 communities
+- [[listen_problem()]] - degree 3, connects to 2 communities

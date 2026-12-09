@@ -110,7 +110,7 @@ int simulate(const std::vector<std::string>& args, std::string& out, std::string
 - [[number_or()]] - `calls` [EXTRACTED]
 - [[numbers()]] - `calls` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
-- [[run()_4]] - `calls` [INFERRED]
+- [[run()_8]] - `calls` [INFERRED]
 - [[simulate()_1]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]
 - [[string_111]] - `references` [EXTRACTED]

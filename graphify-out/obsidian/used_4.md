@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 72"
-location: "L52"
+community: "Community 62"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_62
 ---
 
 # used
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:52)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:110)
 
 ```cpp
-  bool used = false;
+  std::uint64_t used = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse]] - `defines` [EXTRACTED]
+- [[Accounting]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_62

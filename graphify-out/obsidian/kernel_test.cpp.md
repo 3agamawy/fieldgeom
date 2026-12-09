@@ -714,7 +714,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[random_case()]] - `contains` [EXTRACTED]
 - [[random_direction()_1]] - `contains` [EXTRACTED]
-- [[random_frame()_2]] - `contains` [EXTRACTED]
+- [[random_frame()_1]] - `contains` [EXTRACTED]
 - [[random_surface()]] - `contains` [EXTRACTED]
 - [[sweep_of()_1]] - `contains` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_scene.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 223"
+community: "Community 25"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_25
 ---
 
 # turn
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h:25)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:25)
 
 ```cpp
-  double turn[9];  // from the world to the solid's own frame: turn * p + move
+    double turn[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placed_2]] - `defines` [EXTRACTED]
+- [[Shape_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_25

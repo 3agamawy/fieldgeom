@@ -46,7 +46,7 @@ Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Data_2]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]

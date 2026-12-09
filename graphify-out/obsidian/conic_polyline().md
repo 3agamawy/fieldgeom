@@ -41,7 +41,7 @@ bool conic_polyline(const Curve& c, const Edge& e, double tol, std::vector<Vec3>
 <!-- context:end -->
 
 ## Connections
-- [[Curve_7]] - `references` [EXTRACTED]
+- [[Curve_9]] - `references` [EXTRACTED]
 - [[Edge_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cut()]] - `calls` [EXTRACTED]

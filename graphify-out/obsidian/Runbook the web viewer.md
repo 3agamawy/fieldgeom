@@ -23,7 +23,39 @@ tags:
 > page. Closing the black window ends the viewer and forgets every file.
 >
 > The link in the black window holds a key that is made new at each start. The page works on this
-> computer only. Nothing is sent anywhere and nothing is written to disk.
+> computer only, unless you share it (below). Nothing is sent anywhere and nothing is written to disk.
+>
+> **Share it on the local network**
+>
+> Others on the same network can open the viewer in their browser. Everyone with the link sees every
+> file that is open, and the link travels unencrypted (plain http): share it only on a network you
+> trust.
+>
+> 1. Find this computer's address on the network: run `ipconfig` and read the `IPv4 Address` of the
+>    adapter in use, such as `192.168.1.20`.
+> 2. Once, an administrator lets the others in through the firewall. In PowerShell, run as
+>    administrator, with that address and a port of your choice:
+>
+>    ```powershell
+>    New-NetFirewallRule -DisplayName "fieldgeom viewer" -Direction Inbound -Action Allow `
+>      -Protocol TCP -LocalAddress 192.168.1.20 -LocalPort 8765 -RemoteAddress LocalSubnet -Profile Private
+>    ```
+>
+>    The network must be set to Private in Windows. To take the rule away again:
+>    `Remove-NetFirewallRule -DisplayName "fieldgeom viewer"`.
+> 3. Start the viewer with that address and port:
+>
+>    ```powershell
+>    .\start_viewer.bat --listen 192.168.1.20 --port 8765
+>    ```
+>
+>    The black window prints the link to send, and says that everyone with the link sees every open
+>    file. Send the whole link: the key is in it, and without the key the viewer refuses.
+> 4. Closing the black window ends the viewer for everyone. The next start makes a new key, so the
+>    old link stops working.
+>
+> Without `--listen` the viewer answers on this computer only (`127.0.0.1`). It never listens on every
+> address at once: `--listen 0.0.0.0` is refused.
 >
 > **What to try**
 >
@@ -43,37 +75,8 @@ tags:
 > Dragging turns the part, the wheel zooms, the right mouse button moves it.
 >
 > Parts with freeform (B-spline) faces work, and their solid and cuts are slow: the processor computes
-> them. Everything that runs long has a Cancel button. Clicks work without the solid.
 >
-> **Build it**
->
-> Needs the toolchain of `ENVIRONMENT.md` and Node.js (here: `D:\node-v26.14.0`).
->
-> ```powershell
-> pwsh tools/gentle.ps1 pwsh -NoProfile -File tools/build.ps1     # the engine, the service, the tests
->
-> $env:Path = "D:\node-v26.14.0;" + $env:Path                     # the page
-> cd apps/web
-> npm ci --ignore-scripts
-> npm test
-> npm run build
-> ```
->
-> Everything the page offers, done and checked in a real browser without a window:
->
-> ```powershell
-> node apps/web/test/browser.mjs build/default/apps/fg_service.exe "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" out/web
-> ```
->
-> **When something is wrong**
->
-> | What you see | What to do |
-> |---|---|
-> | "The viewer is not built yet" | Build it, above |
-> | "Only … GB of memory is free: not started" | Close something large and start again |
-> | "The viewer's program does not answer" | The black window was closed: start it again |
-> | "open the viewer with its start link" | Use the link from the black window |
-> | A load or a job fails with "bad allocation" | The part needs more memory than the limit allows. Close other programs and start again, or set `FG_GENTLE_GB` |
+> *… 33 more lines in the source.*
 
 Open in VS Code: [docs/RUNBOOK.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md:1)
 <!-- context:end -->
@@ -81,6 +84,7 @@ Open in VS Code: [docs/RUNBOOK.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/d
 ## Connections
 - [[Build it]] - `contains` [EXTRACTED]
 - [[RUNBOOK]] - `contains` [EXTRACTED]
+- [[Share it on the local network]] - `contains` [EXTRACTED]
 - [[Start it]] - `contains` [EXTRACTED]
 - [[What to try]] - `contains` [EXTRACTED]
 - [[When something is wrong]] - `contains` [EXTRACTED]

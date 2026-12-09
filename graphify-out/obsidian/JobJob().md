@@ -24,6 +24,6 @@ Job::Job(std::unique_ptr<Core> core) : core_(std::move(core)) {}
 ## Connections
 - [[cancel]] - `calls` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_10]] - `references` [EXTRACTED]
+- [[unique_ptr_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

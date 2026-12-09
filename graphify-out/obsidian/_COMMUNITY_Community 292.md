@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Grow_1]] - code - src/graph/fingerprint.cpp
-- [[Leaf_12]] - code - src/graph/fingerprint.cpp
-- [[Max_1]] - code - src/graph/fingerprint.cpp
-- [[Min_1]] - code - src/graph/fingerprint.cpp
+- [[Leaf_14]] - code - src/graph/fingerprint.cpp
+- [[Max]] - code - src/graph/fingerprint.cpp
+- [[Min]] - code - src/graph/fingerprint.cpp
 - [[Negate]] - code - src/graph/fingerprint.cpp
 - [[Op]] - code - src/graph/fingerprint.cpp
 
@@ -29,7 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[Op]] - degree 7, connects to 1 community
+- [[Op]] - degree 7, connects to 2 communities

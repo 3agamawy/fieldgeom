@@ -22,7 +22,7 @@ Where its members come from:
 - [[The formula of a design on the GPU]] - document - docs/reports/FORMULA.md
 - [[The last 1%, 2026-12-08]] - document - docs/reports/FORMULA.md
 - [[The same test on an RTX 5070]] - document - docs/reports/FORMULA.md
-- [[What it does not do_3]] - document - docs/reports/FORMULA.md
+- [[What it does not do_1]] - document - docs/reports/FORMULA.md
 
 ## Live Query (requires Dataview plugin)
 

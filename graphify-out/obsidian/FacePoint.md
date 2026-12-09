@@ -31,7 +31,7 @@ struct FacePoint {
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[face_11]] - `defines` [EXTRACTED]
+- [[face_8]] - `defines` [EXTRACTED]
 - [[normal_5]] - `defines` [EXTRACTED]
 - [[on_edge]] - `defines` [EXTRACTED]
 - [[point_4]] - `defines` [EXTRACTED]

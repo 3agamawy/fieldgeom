@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 255"
-location: "L93"
+community: "Community 258"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_258
 ---
 
 # centre
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:93)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:98)
 
 ```cpp
-  double centre[3] = {0.0, 0.0, 0.0};
+  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
+  double radius = 0.0;  // 0: a segment
+  Vec3 centre;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_1]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_258

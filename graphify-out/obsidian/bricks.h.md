@@ -138,7 +138,7 @@ Opening comment:
 ## Connections
 - [[BrickOptions]] - `contains` [EXTRACTED]
 - [[Bricks]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Tables_1]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]

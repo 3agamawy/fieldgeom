@@ -29,9 +29,9 @@ Where its members come from:
 - [[max_of()]] - code - include/fieldgeom/prim/formula.h
 - [[outline()]] - code - include/fieldgeom/prim/formula.h
 - [[within()]] - code - include/fieldgeom/prim/formula.h
-- [[x_8]] - code - include/fieldgeom/prim/formula.h
-- [[y_7]] - code - include/fieldgeom/prim/formula.h
-- [[z_8]] - code - include/fieldgeom/prim/formula.h
+- [[x_7]] - code - include/fieldgeom/prim/formula.h
+- [[y_6]] - code - include/fieldgeom/prim/formula.h
+- [[z_7]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,15 +41,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 163]]
+- 45 edges to [[_COMMUNITY_Community 163]]
 - 22 edges to [[_COMMUNITY_Community 159]]
 - 16 edges to [[_COMMUNITY_Community 214]]
-- 6 edges to [[_COMMUNITY_Community 211]]
+- 7 edges to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 295]]
 - 1 edge to [[_COMMUNITY_Community 253]]
 
 ## Top bridge nodes
-- [[V]] - degree 29, connects to 5 communities
+- [[V]] - degree 29, connects to 6 communities
+- [[abs_of()]] - degree 15, connects to 4 communities
 - [[length()_1]] - degree 20, connects to 3 communities
-- [[abs_of()]] - degree 15, connects to 3 communities
 - [[distance()]] - degree 15, connects to 3 communities
-- [[beside()]] - degree 11, connects to 3 communities
+- [[max_of()]] - degree 15, connects to 3 communities

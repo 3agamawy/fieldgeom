@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 243"
+community: "Community 136"
 location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_136
 ---
 
 # read_bspline()
@@ -54,11 +54,11 @@ void read_bspline(Line& line, Model& m, Surface& s) {
 
 ## Connections
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_17]] - `references` [EXTRACTED]
-- [[Surface_14]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
+- [[Surface_8]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[knots_ok()]] - `calls` [EXTRACTED]
 - [[read_face()]] - `calls` [EXTRACTED]
 - [[weights_ok()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/graph.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 33"
-location: "L39"
+community: "Community 27"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_27
 ---
 
 # describe()
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:39)
+in [[compile.cpp]] · [src/compile/compile.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:35)
 
 ```cpp
 std::string describe(const Node& n) {
-  std::string s = std::string(kind_name(n.kind)) + " #" + std::to_string(n.id.v);
+  std::string s = std::string(graph::kind_name(n.kind)) + " #" + std::to_string(n.id.v);
   if (!n.name.empty()) {
     s += " \"" + n.name + "\"";
   }
@@ -28,11 +28,12 @@ std::string describe(const Node& n) {
 <!-- context:end -->
 
 ## Connections
-- [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_14]] - `references` [EXTRACTED]
-- [[check_node()]] - `calls` [EXTRACTED]
-- [[graph.cpp]] - `contains` [EXTRACTED]
-- [[kind_name()]] - `calls` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[dot-face_set()]] - `calls` [EXTRACTED]
+- [[dot-primitive()]] - `calls` [EXTRACTED]
+- [[dot-sizes()]] - `calls` [EXTRACTED]
+- [[dot-transform_of()]] - `calls` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_27

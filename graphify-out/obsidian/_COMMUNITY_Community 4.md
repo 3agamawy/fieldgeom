@@ -29,7 +29,7 @@ Where its members come from:
 - [[RIGHT]] - code - apps/web/src/look.ts
 - [[Readout()_1]] - code - apps/web/src/workspace.tsx
 - [[Rgb]] - code - apps/web/src/look.ts
-- [[STATUS_10]] - code - apps/web/src/look.ts
+- [[STATUS_8]] - code - apps/web/src/look.ts
 - [[bound()]] - code - apps/web/src/look.ts
 - [[f()]] - code - apps/web/src/look.ts
 - [[faceLines()]] - code - apps/web/src/look.ts
@@ -43,7 +43,7 @@ Where its members come from:
 - [[plane()]] - code - apps/web/src/look.ts
 - [[point()_2]] - code - apps/web/src/look.ts
 - [[readPoint()]] - code - apps/web/src/look.ts
-- [[unit()_6]] - code - apps/web/src/look.ts
+- [[unit()_5]] - code - apps/web/src/look.ts
 - [[viewport.ts]] - code - apps/web/src/viewport.ts
 
 ## Live Query (requires Dataview plugin)

@@ -21,7 +21,7 @@ tags:
 > page. Closing the black window ends the viewer and forgets every file.
 >
 > The link in the black window holds a key that is made new at each start. The page works on this
-> computer only. Nothing is sent anywhere and nothing is written to disk.
+> computer only, unless you share it (below). Nothing is sent anywhere and nothing is written to disk.
 >
 
 Open in VS Code: [docs/RUNBOOK.md:3](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md:3)

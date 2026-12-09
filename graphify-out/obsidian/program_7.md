@@ -1,8 +1,8 @@
 ---
-source_file: "src/api/simulator.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 329"
-location: "L33"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.cpp]] · [src/api/simulator.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:33)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:92)
 
 ```cpp
+  // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
   std::shared_ptr<const compile::Program> program;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Version_1]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_329

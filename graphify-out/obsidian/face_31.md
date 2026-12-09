@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 45"
-location: "L80"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:80)
+in [[probe.cpp]] · [apps/fg/probe.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:102)
 
 ```cpp
-    graph::FaceOrigin face;
+  const brep::Face* face = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face_2]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

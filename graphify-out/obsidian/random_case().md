@@ -39,6 +39,6 @@ Case random_case(std::mt19937_64& rng, CurveKind kind) {
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[make_stretch()_1]] - `calls` [EXTRACTED]
 - [[mt19937_64_7]] - `references` [EXTRACTED]
-- [[random_frame()_2]] - `calls` [EXTRACTED]
+- [[random_frame()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

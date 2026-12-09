@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 286"
+community: "Community 240"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_240
 ---
 
 # cross()
@@ -27,7 +27,7 @@ __device__ float3 cross(float3 a, float3 b) {
 - [[dot-place()_2]] - `calls` [INFERRED]
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
 - [[make_runs()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_240

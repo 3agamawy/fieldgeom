@@ -791,7 +791,7 @@ Opening comment:
 - [[hit_face()]] - `contains` [EXTRACTED]
 - [[near_of()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
-- [[sign_of()_1]] - `contains` [EXTRACTED]
+- [[sign_of()]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]

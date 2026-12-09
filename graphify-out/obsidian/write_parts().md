@@ -103,7 +103,7 @@ def write_parts(out):
 
 ## Connections
 - [[Units_1]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[box_void_solid()]] - `calls` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [EXTRACTED]
@@ -123,7 +123,7 @@ def write_parts(out):
 - [[extrusion()]] - `indirect_call` [INFERRED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_12]] - `calls` [EXTRACTED]
+- [[main()_11]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[no_part()]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `indirect_call` [INFERRED]
@@ -144,7 +144,7 @@ def write_parts(out):
 - [[truncate()]] - `indirect_call` [INFERRED]
 - [[unbalance()]] - `contains` [EXTRACTED]
 - [[unbalanced_diags()]] - `contains` [EXTRACTED]
-- [[unit()_4]] - `calls` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 - [[unknown()]] - `indirect_call` [INFERRED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 - [[write_spline()]] - `calls` [EXTRACTED]

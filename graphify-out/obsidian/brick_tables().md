@@ -60,13 +60,13 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
 - [[dot-Filler()]] - `calls` [EXTRACTED]
 - [[dot-data()_1]] - `calls` [INFERRED]
 - [[BrickOptions]] - `references` [EXTRACTED]
-- [[FaceSet_11]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [INFERRED]
-- [[Tables_5]] - `references` [EXTRACTED]
+- [[FaceSet_12]] - `references` [EXTRACTED]
+- [[TEST()_26]] - `calls` [INFERRED]
+- [[Tables_3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[run()_1]] - `calls` [INFERRED]
-- [[shared_ptr_18]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

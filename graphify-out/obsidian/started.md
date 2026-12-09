@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 262"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_262
 ---
 
 # started
@@ -24,4 +24,4 @@ in [[api_test.cpp]] · [tests/api_test.cpp:46](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Seen_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_262

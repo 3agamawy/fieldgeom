@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 246"
-location: "L176"
+community: "Community 268"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_268
 ---
 
 # near
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:176)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:350](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:350)
 
 ```cpp
-  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
-  std::uint32_t child = kNone;                  // the first of eight
-  std::uint32_t near = 0, near_count = 0;       // the elements that may reach into it
+  bool near = false;  // also points near the faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cell_1]] - `defines` [EXTRACTED]
+- [[Settings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_268

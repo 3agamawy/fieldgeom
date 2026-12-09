@@ -589,7 +589,7 @@ Opening comment:
 - [[mm()]] - `contains` [EXTRACTED]
 - [[number()_5]] - `contains` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
-- [[plain()]] - `contains` [EXTRACTED]
+- [[plain()_1]] - `contains` [EXTRACTED]
 - [[points_text()]] - `contains` [EXTRACTED]
 - [[read_bspline()]] - `contains` [EXTRACTED]
 - [[read_conic()]] - `contains` [EXTRACTED]

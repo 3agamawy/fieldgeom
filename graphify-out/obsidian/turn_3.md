@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 150"
-location: "L25"
+community: "Community 214"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_214
 ---
 
 # turn
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:25)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:77)
 
 ```cpp
-    double turn[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
+  float turn[12];  // world to own axes, by rows of four. Only where it is not upright
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_214

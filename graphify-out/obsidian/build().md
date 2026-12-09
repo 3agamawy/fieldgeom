@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 288"
+community: "Community 189"
 location: "L1002"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Community_189
 ---
 
 # build()
@@ -42,9 +42,9 @@ Table build(const compile::Program& design, unsigned threads, Memory* memory) {
 ## Connections
 - [[dot-Builder()]] - `calls` [EXTRACTED]
 - [[dot-impl()]] - `calls` [INFERRED]
-- [[Memory_5]] - `references` [EXTRACTED]
+- [[Memory_4]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_288
+#graphify/code #graphify/EXTRACTED #community/Community_189

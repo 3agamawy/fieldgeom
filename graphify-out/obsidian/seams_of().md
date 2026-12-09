@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 178"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_178
 ---
 
 # seams_of()
@@ -36,9 +36,9 @@ std::vector<char> seams_of(const Model& m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_11]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[vector_88]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_178

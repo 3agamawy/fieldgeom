@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 214"
-location: "L76"
+community: "Community 289"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_289
 ---
 
 # open
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:76)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:96)
 
 ```cpp
-  // Faces of a cut that are beyond the whole part, a bit for each: there the cut goes on without
-  // end.
-  std::uint32_t open;
+  std::size_t open = 0;   // poses with a ball that only the reference can answer
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[ScoreReport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_289

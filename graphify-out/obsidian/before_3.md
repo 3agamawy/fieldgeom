@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 56"
-location: "L150"
+community: "Community 278"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_278
 ---
 
 # before
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:150)
+in [[table.cpp]] · [src/boundary/table.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:39)
 
 ```cpp
-    double band = 0.0;  // the true boundary is within this of it
-    std::uint32_t before = kNoIndex;
+    std::unordered_map<std::string, T> before;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side_1]] - `defines` [EXTRACTED]
+- [[Kept]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_278

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/main.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_84
 ---
 
 # service/main.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp) · 83 lines
+File [apps/service/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp) · 101 lines
 
 Recent commits:
 
+- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // `fg_service`: the web viewer on this computer. Starts the service and opens the browser.
 ```
 
-> [!abstract]- Full source (83 lines)
+> [!abstract]- Full source (101 lines)
 > ```cpp
 > // `fg_service`: the web viewer on this computer. Starts the service and opens the browser.
 > #include <algorithm>
@@ -53,8 +54,10 @@ Opening comment:
 > namespace {
 >
 > constexpr const char* kUsage =
->     "fg_service [--port N] [--threads N] [--web DIR] [--no-gpu] [--no-open]\n"
->     "  Starts the web viewer on this computer and opens the browser. Ctrl+C ends it.\n";
+>     "fg_service [--port N] [--listen ADDRESS] [--threads N] [--web DIR] [--no-gpu] [--no-open]\n"
+>     "  Starts the web viewer on this computer and opens the browser. Ctrl+C ends it.\n"
+>     "  --listen ADDRESS: also for the others on the network, at this computer's address there\n"
+>     "  (such as 192.168.1.20). They need the link with its key (docs/RUNBOOK.md).\n";
 >
 > void open_browser(const std::string& url) {
 > #ifdef _WIN32
@@ -78,6 +81,8 @@ Opening comment:
 >     const bool more = i + 1 < argc;
 >     if (arg == "--port" && more) {
 >       config.port = std::atoi(argv[++i]);
+>     } else if (arg == "--listen" && more) {
+>       config.listen = argv[++i];
 >     } else if (arg == "--threads" && more) {
 >       config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
 >     } else if (arg == "--web" && more) {
@@ -100,12 +105,26 @@ Opening comment:
 >                  config.web.c_str());
 >     return 1;
 >   }
+>   if (!config.listen.empty()) {
+>     const std::string problem = fg::service::listen_problem(config.listen);
+>     if (!problem.empty()) {
+>       std::fprintf(stderr, "fg_service: --listen %s: %s\n", config.listen.c_str(), problem.c_str());
+>       return 1;
+>     }
+>   }
 >   fg::service::Service service(config);
 >   if (!service.start()) {
->     std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
+>     if (config.listen.empty()) {
+>       std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
+>     } else {
+>       std::fprintf(stderr,
+>                    "fg_service: cannot listen at %s port %d: the port is taken, or the address is "
+>                    "not one of this computer's\n",
+>                    config.listen.c_str(), config.port);
+>     }
 >     return 1;
 >   }
->   std::printf("The viewer runs at\n  %s\nClose this window to end it.\n", service.url().c_str());
+>   std::fputs(service.banner().c_str(), stdout);
 >   std::fflush(stdout);
 >   if (open) open_browser(service.url());
 >   service.wait();
@@ -119,7 +138,7 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[main()_12]] - `contains` [EXTRACTED]
 - [[open_browser()]] - `contains` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
 - [[shellapi]] - `imports` [EXTRACTED]
@@ -127,4 +146,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_84

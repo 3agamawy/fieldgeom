@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 245"
-location: "L47"
+community: "Community 188"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_188
 ---
 
 # band
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:47)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:162](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:162)
 
 ```cpp
-  float band;
+    double band = 0.0;  // the widest of the sides below it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side]] - `defines` [EXTRACTED]
+- [[Node2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_188

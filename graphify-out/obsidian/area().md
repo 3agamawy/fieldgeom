@@ -30,7 +30,7 @@ double area(const TriangleMesh& m) {
 
 ## Connections
 - [[TEST()]] - `calls` [EXTRACTED]
-- [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_23]] - `calls` [INFERRED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
 - [[stl_test.cpp]] - `contains` [EXTRACTED]
 

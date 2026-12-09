@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 242"
-location: "L1376"
+community: "Community 12"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_12
 ---
 
 # apex
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1376](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1376)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:108)
 
 ```cpp
-  Vec3 axis;      // unit, from the base to the top
-  double angle;   // half angle, radians
-  double apex;    // from the apex to the base, mm
+  // Cone: whether the apex belongs to the face, decided once from how often the boundary goes
+  // around the axis, and how near the boundary comes to the apex. A point of the surface nearer
+  // to the apex than `apex_clear` is on the apex's side.
+  Tri apex = Tri::Maybe;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frustum]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_242
+#graphify/code #graphify/EXTRACTED #community/Community_12

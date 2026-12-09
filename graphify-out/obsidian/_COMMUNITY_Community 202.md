@@ -19,19 +19,19 @@ Where its members come from:
 - [[BrickEngineempty()]] - code - src/gpu/brick_engine_none.cpp
 - [[BrickEnginejoin()]] - code - src/gpu/brick_engine_none.cpp
 - [[Place_7]] - code
-- [[Tables_3]] - code
+- [[Tables_4]] - code
 - [[brick_engine_none.cpp]] - code - src/gpu/brick_engine_none.cpp
-- [[devices()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[free_memory()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[pinned()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[shared_ptr_16]] - code
-- [[short_of_memory()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[size_t_20]] - code
+- [[devices()]] - code - src/gpu/brick_engine_none.cpp
+- [[free_memory()]] - code - src/gpu/brick_engine_none.cpp
+- [[pinned()]] - code - src/gpu/brick_engine_none.cpp
+- [[shared_ptr_20]] - code
+- [[short_of_memory()]] - code - src/gpu/brick_engine_none.cpp
+- [[size_t_21]] - code
 - [[span_12]] - code
-- [[string_39]] - code
-- [[unique_ptr_8]] - code
+- [[string_41]] - code
+- [[unique_ptr_9]] - code
 - [[unpin()]] - code - src/gpu/brick_engine_none.cpp
-- [[vector_46]] - code
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 

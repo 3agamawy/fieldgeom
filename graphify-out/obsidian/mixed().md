@@ -25,9 +25,9 @@ std::uint64_t mixed(std::uint64_t h, std::uint64_t v) {
 <!-- context:end -->
 
 ## Connections
-- [[fingerprint()_2]] - `calls` [INFERRED]
+- [[fingerprint()]] - `calls` [INFERRED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[seen_from()]] - `calls` [INFERRED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

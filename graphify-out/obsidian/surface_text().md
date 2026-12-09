@@ -58,17 +58,17 @@ std::string surface_text(const Model& m, const Face& f) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_21]] - `references` [EXTRACTED]
-- [[Model_17]] - `references` [EXTRACTED]
+- [[Face_17]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
 - [[equation_text()]] - `calls` [EXTRACTED]
 - [[fine()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[is_freeform()]] - `calls` [INFERRED]
 - [[mm()]] - `calls` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
-- [[plain()]] - `calls` [EXTRACTED]
+- [[plain()_1]] - `calls` [EXTRACTED]
 - [[points_text()]] - `calls` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
 - [[swept_text()]] - `calls` [EXTRACTED]
 - [[to_string()_5]] - `calls` [INFERRED]
 - [[way()]] - `calls` [EXTRACTED]

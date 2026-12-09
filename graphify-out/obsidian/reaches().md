@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 45"
+community: "Fixture Part Writers"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Fixture_Part_Writers
 ---
 
 # reaches()
@@ -45,4 +45,4 @@ bool reaches(const Graph& graph, NodeId from, NodeId want) {
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[owner_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

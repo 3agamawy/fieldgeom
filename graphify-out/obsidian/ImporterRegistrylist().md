@@ -29,6 +29,6 @@ std::vector<io::ImporterInfo> ImporterRegistry::list() const {
 - [[ImporterInfo]] - `references` [EXTRACTED]
 - [[ImporterRegistry]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/main.cpp"
 type: "code"
-community: "Community 169"
-location: "L29"
+community: "Community 84"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_84
 ---
 
 # open_browser()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[servicemain.cpp]] · [apps/service/main.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp:29)
+in [[servicemain.cpp]] · [apps/service/main.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp:31)
 
 ```cpp
 void open_browser(const std::string& url) {
@@ -28,8 +28,8 @@ void open_browser(const std::string& url) {
 <!-- context:end -->
 
 ## Connections
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[main()_12]] - `calls` [EXTRACTED]
 - [[servicemain.cpp]] - `contains` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
+- [[string_103]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_84

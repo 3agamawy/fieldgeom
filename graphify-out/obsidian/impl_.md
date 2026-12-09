@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 122"
-location: "L58"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:58)
+in [[service.h]] · [apps/service/service.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:62)
 
 ```cpp
   std::unique_ptr<Impl> impl_;
@@ -43,7 +43,8 @@ struct Service::Impl {
   bool guard(const Request& q, Response& r) const {
     const std::string at = ":" + std::to_string(port);
     const std::string host = q.get_header_value("Host");
-    if (host != "127.0.0.1" + at && host != "localhost" + at) return refuse(r);
+    const bool there = !config.listen.empty() && host == config.listen + at;  // --listen
+    if (host != "127.0.0.1" + at && host != "localhost" + at && !there) return refuse(r);
     if (q.has_header("Origin") && q.get_header_value("Origin") != "http://" + host) {
       return refuse(r);
     }
@@ -102,13 +103,13 @@ struct Service::Impl {
       w.key("bytes").count(m->bytes);
       progress(*m->load);
     }
-    w.end_array();
 ```
 <!-- context:end -->
 
 ## Connections
 - [[dot-Impl()_1]] - `method` [EXTRACTED]
 - [[dot-add()_17]] - `method` [EXTRACTED]
+- [[dot-address()]] - `method` [EXTRACTED]
 - [[dot-close()_1]] - `method` [EXTRACTED]
 - [[dot-deviation()]] - `method` [EXTRACTED]
 - [[dot-drop()_1]] - `method` [EXTRACTED]
@@ -146,7 +147,7 @@ struct Service::Impl {
 - [[port]] - `defines` [EXTRACTED]
 - [[server]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
 - [[string_8]] - `references` [EXTRACTED]
 - [[thread_3]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]

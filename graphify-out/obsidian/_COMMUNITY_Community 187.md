@@ -16,19 +16,19 @@ Where its members come from:
 ## Members
 - [[Engine_6]] - code
 - [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_11]] - code
+- [[Scene_13]] - code
 - [[data()_1]] - code - tests/cli_test.cpp
 - [[engine_7]] - code - tests/cli_test.cpp
 - [[fresh_folder()]] - code - tests/cli_test.cpp
 - [[json_number()]] - code - tests/cli_test.cpp
-- [[load()_1]] - code - tests/cli_test.cpp
+- [[load()]] - code - tests/cli_test.cpp
 - [[load_path()]] - code - tests/cli_test.cpp
 - [[path_6]] - code
 - [[read_file()_2]] - code - tests/cli_test.cpp
-- [[scene_12]] - code - tests/cli_test.cpp
+- [[scene_14]] - code - tests/cli_test.cpp
 - [[shape()_1]] - code - tests/cli_test.cpp
-- [[shared_ptr_13]] - code
-- [[string_34]] - code
+- [[shared_ptr_15]] - code
+- [[string_32]] - code
 - [[unique_ptr_7]] - code
 - [[without_a_box()]] - code - tests/cli_test.cpp
 
@@ -47,7 +47,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[json_number()]] - degree 4, connects to 3 communities
-- [[load()_1]] - degree 6, connects to 2 communities
+- [[load()]] - degree 6, connects to 2 communities
 - [[load_path()]] - degree 6, connects to 2 communities
 - [[without_a_box()]] - degree 6, connects to 2 communities
 - [[data()_1]] - degree 5, connects to 2 communities

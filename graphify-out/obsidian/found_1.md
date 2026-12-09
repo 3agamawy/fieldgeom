@@ -26,11 +26,11 @@ struct Found {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_14]] - `references` [EXTRACTED]
-- [[Edge_16]] - `references` [EXTRACTED]
+- [[Curve_16]] - `references` [EXTRACTED]
+- [[Edge_17]] - `references` [EXTRACTED]
 - [[Model_21]] - `references` [EXTRACTED]
-- [[curve_15]] - `defines` [EXTRACTED]
-- [[edge_17]] - `defines` [EXTRACTED]
+- [[curve_17]] - `defines` [EXTRACTED]
+- [[edge_18]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
 - [[model_22]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 196
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_1]] - code - include/fieldgeom/brep/model.h
-- [[Surface]] - code - include/fieldgeom/brep/model.h
-- [[array_7]] - code
-- [[box_7]] - code - include/fieldgeom/brep/model.h
-- [[boxed]] - code - include/fieldgeom/brep/model.h
-- [[curve_10]] - code - include/fieldgeom/brep/model.h
-- [[frame_1]] - code - include/fieldgeom/brep/model.h
-- [[frame_2]] - code - include/fieldgeom/brep/model.h
-- [[kind_11]] - code - include/fieldgeom/brep/model.h
-- [[kind_12]] - code - include/fieldgeom/brep/model.h
-- [[params_1]] - code - include/fieldgeom/brep/model.h
-- [[params_2]] - code - include/fieldgeom/brep/model.h
-- [[source_5]] - code - include/fieldgeom/brep/model.h
-- [[source_6]] - code - include/fieldgeom/brep/model.h
-- [[spline]] - code - include/fieldgeom/brep/model.h
-- [[spline_1]] - code - include/fieldgeom/brep/model.h
+- [[dot-cancelled()_5]] - code - src/api/engine.cpp
+- [[dot-draw()]] - code - src/api/engine.cpp
+- [[dot-end()]] - code - src/api/engine.cpp
+- [[dot-run()_11]] - code - src/api/engine.cpp
+- [[dot-simple()]] - code - src/api/engine.cpp
+- [[Exact_3]] - code - src/api/gpu_evaluator.h
+- [[Faces_4]] - code - src/api/gpu_evaluator.h
+- [[Formula_2]] - code - src/api/gpu_evaluator.h
+- [[SurfaceJobImpl]] - code - src/api/engine.cpp
+- [[Way]] - code - src/api/gpu_evaluator.h
+- [[keeper]] - code - src/api/engine.cpp
+- [[options_1]] - code - src/api/engine.cpp
+- [[picture]] - code - src/api/engine.cpp
+- [[picture_mutex]] - code - src/api/engine.cpp
+- [[pictures]] - code - src/api/engine.cpp
+- [[scene_15]] - code - src/api/engine.cpp
+- [[surface_12]] - code - src/api/engine.cpp
+- [[threads]] - code - src/api/engine.cpp
+- [[uint64_t_17]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,13 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 185]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 10 edges to [[_COMMUNITY_Community 249]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 337]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[Surface]] - degree 16, connects to 6 communities
-- [[Curve_1]] - degree 12, connects to 5 communities
+- [[SurfaceJobImpl]] - degree 23, connects to 3 communities
+- [[Way]] - degree 7, connects to 3 communities
+- [[dot-run()_11]] - degree 7, connects to 2 communities
+- [[dot-cancelled()_5]] - degree 6, connects to 2 communities
+- [[dot-draw()]] - degree 4, connects to 1 community

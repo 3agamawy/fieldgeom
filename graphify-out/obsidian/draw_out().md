@@ -104,7 +104,7 @@ std::uint32_t draw_out(Model& m, const Profile& profile, double z0, double z1) {
 ## Connections
 - [[Model_13]] - `references` [EXTRACTED]
 - [[Profile]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_9]] - `calls` [EXTRACTED]
 - [[along()]] - `calls` [EXTRACTED]
 - [[arc_frame()]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]

@@ -82,7 +82,7 @@ class DesignEvaluator final : public eval::Evaluator {
 - [[formula__1]] - `defines` [EXTRACTED]
 - [[mutex_4]] - `references` [EXTRACTED]
 - [[mutex__4]] - `defines` [EXTRACTED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
+- [[shared_ptr_25]] - `references` [EXTRACTED]
 - [[threads__4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_221

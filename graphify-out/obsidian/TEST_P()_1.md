@@ -1,12 +1,12 @@
 ---
-source_file: "tests/report_test.cpp"
+source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 270"
-location: "L149"
+community: "Community 354"
+location: "L1113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_270
+  - community/Community_354
 ---
 
 # TEST_P()
@@ -14,30 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report_test.cpp]] · [tests/report_test.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:149)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:1113](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1113)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Json.StringsAreEscaped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67): ------------------------------------------------------------------------------------ the writer
-- [`Json.NothingInAStringCanEndAScriptBlock`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:75)
-- [`Json.TextThatIsNotUtf8IsReplaced`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:83)
-- [`Json.NumbersAreShortAndReadBackExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:94)
-- [`Json.TheLayoutIsFixed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:120)
-- [`StoredReport.IsWhatInspectPrints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:149): `fg inspect --json` gives, byte for byte, the report that is stored for the file. To store the reports again after a deliberate change, run the tests once with FG_UPDATE_REPORTS=1 and read the differences before committing them.
-- [`Report.EveryModelHasAStoredReportAndNoReportIsLeftOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:193)
-- [`Report.NamesTheFileWithoutItsFolders`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:206)
-- [`Report.TheTextFormSaysTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:216)
-- [`Report.TheTotalBoxHoldsEveryPlacedPart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:262)
-- [`Report.AModelWithoutSolidsHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:287)
+- [`Patch.ASurfaceInPatchesIsTheSurfaceOfTheDefinition`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
+- [`Patch.TheNearestPointOfASheetAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:208)
+- [`Patch.ASmallFaceGetsFewPiecesHoweverItsParameterRuns`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:269): A face whose parameter crawls at one end and races at the other, as on a blend, wants many pieces before their second derivatives change little. When it is small against its solid it gets about as many as its share, and those still make up all of it.
+- [`Patch.ASolidWithAWavyTopAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:433)
+- [`Patch.TheCrossingsOfARayAreCountedAndCertain`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:507): The crossings of a ray with a wavy surface, against the places where the ray passes through its height, looked for in many small steps.
+- [`Patch.TheTopOfADomeDoesNotGuessASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:589): A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small tip. The surface shrinks to a point there and has no normal of its own. From inside, the bottom of the dimple is the nearest place for everything near the axis.
+- [`Patch.ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:763): The block's wavy top dips through its bottom. Below the bottom the surface is inside out.
+- [`Patch.PiecesThatOverlapAreOneBody`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:824): Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
+- [`FreeformTwin.GivesTheDistancesOfTheExactSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1113): A solid is written again with freeform surfaces, all of them or half of them, and must give the same distances as with its exact ones.
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[IsWhatInspectPrints]] - `references` [EXTRACTED]
-- [[StoredReport]] - `references` [EXTRACTED]
-- [[read_file()_4]] - `calls` [EXTRACTED]
-- [[read_model()]] - `calls` [EXTRACTED]
-- [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[update_wanted()_1]] - `calls` [EXTRACTED]
+- [[dot-items()]] - `calls` [INFERRED]
+- [[FreeformTwin]] - `references` [EXTRACTED]
+- [[GivesTheDistancesOfTheExactSolid]] - `references` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
+- [[expect_bricks()]] - `calls` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[patch_test.cpp]] - `contains` [EXTRACTED]
+- [[rewrite()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_270
+#graphify/code #graphify/EXTRACTED #community/Community_354

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 87"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_225
 ---
 
 # service.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h) · 61 lines
+File [apps/service/service.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h) · 68 lines
 
 Recent commits:
 
+- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
 Opening comment:
@@ -26,10 +27,12 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 //
 // The engine behind the web viewer (docs/specs/P4.md, docs/ARCHITECTURE.md section 12.6): a small
-// HTTP server around one engine, on this computer only. Models are kept in memory. Nothing is
-// written to disk and nothing is sent anywhere.
+// HTTP server around one engine, on this computer only unless it is given an address on the network
+// to listen on (Config::listen, `--listen`). Models are kept in memory. Nothing is written to disk
+// and nothing is sent anywhere.
 //
-// Who may ask: whoever holds the key made at this start, from a page this server gave out.
+// Who may ask: whoever holds the key made at this start, from a page this server gave out, sent to
+// 127.0.0.1, localhost or the address it listens on. Never every address at once (0.0.0.0).
 //
 //   GET    /?key=K                        hands the key to the browser, then shows the page
 //   GET    /api/v1/info
@@ -49,15 +52,17 @@ Opening comment:
 // A request that cannot be done gets a 4xx answer with {"error": "why"}.
 ```
 
-> [!abstract]- Full source (61 lines)
+> [!abstract]- Full source (68 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
 > // The engine behind the web viewer (docs/specs/P4.md, docs/ARCHITECTURE.md section 12.6): a small
-> // HTTP server around one engine, on this computer only. Models are kept in memory. Nothing is
-> // written to disk and nothing is sent anywhere.
+> // HTTP server around one engine, on this computer only unless it is given an address on the network
+> // to listen on (Config::listen, `--listen`). Models are kept in memory. Nothing is written to disk
+> // and nothing is sent anywhere.
 > //
-> // Who may ask: whoever holds the key made at this start, from a page this server gave out.
+> // Who may ask: whoever holds the key made at this start, from a page this server gave out, sent to
+> // 127.0.0.1, localhost or the address it listens on. Never every address at once (0.0.0.0).
 > //
 > //   GET    /?key=K                        hands the key to the browser, then shows the page
 > //   GET    /api/v1/info
@@ -85,6 +90,7 @@ Opening comment:
 >
 > struct Config {
 >   std::string web;       // folder with the page. Empty: none
+>   std::string listen;    // the address others reach this computer at. Empty: this computer only
 >   int port = 0;          // 0: any free one
 >   unsigned threads = 1;  // for the engine's jobs
 >   bool gpu = false;
@@ -105,11 +111,15 @@ Opening comment:
 >   int port() const;
 >   const std::string& key() const;  // what a request must carry, as X-FG-Key or in the cookie
 >   std::string url() const;         // for the browser, with the key
+>   std::string banner() const;      // what to print at the start: the link, and who sees what
 >
 >  private:
 >   struct Impl;
 >   std::unique_ptr<Impl> impl_;
 > };
+>
+> // Why the service cannot listen on this address; empty when it can.
+> std::string listen_problem(const std::string& address);
 >
 > }  // namespace fg::service
 > ```
@@ -117,7 +127,7 @@ Opening comment:
 
 ## Connections
 - [[Config]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Service]] - `contains` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
@@ -125,4 +135,4 @@ Opening comment:
 - [[service_test.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_225

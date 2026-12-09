@@ -48,10 +48,10 @@ Model load_model(api::Engine& engine, const std::string& file, const std::vector
 - [[edited()]] - `calls` [EXTRACTED]
 - [[features()]] - `calls` [INFERRED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[simulate()_1]] - `calls` [INFERRED]
-- [[string_91]] - `references` [EXTRACTED]
-- [[vector_103]] - `references` [EXTRACTED]
+- [[string_93]] - `references` [EXTRACTED]
+- [[vector_99]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

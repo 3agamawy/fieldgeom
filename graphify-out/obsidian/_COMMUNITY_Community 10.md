@@ -1,11 +1,11 @@
 ---
 type: community
-members: 60
+members: 52
 ---
 
 # Community 10
 
-**Members:** 60 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,16 +15,13 @@ Where its members come from:
 
 ## Members
 - [[dot-attr()]] - code - src/step/schema.h
-- [[dot-attr_name()]] - code - src/step/schema.h
 - [[dot-classify()_1]] - code - src/step/schema.h
-- [[dot-ent()]] - code - src/step/reader_impl.h
 - [[dot-find()_4]] - code - src/step/schema.h
 - [[dot-get()_5]] - code - src/step/schema.h
 - [[dot-info()_4]] - code - src/step/schema.h
 - [[dot-is_a()]] - code - src/step/schema.h
 - [[dot-offset()]] - code - src/step/schema.h
 - [[dot-principal()]] - code - src/step/reader_impl.h
-- [[Attr]] - code - src/step/schema.h
 - [[AttrsAttrs()]] - code - src/step/reader.cpp
 - [[Deferred]] - code - src/step/schema.h
 - [[Ent]] - code - src/step/schema.h
@@ -34,8 +31,6 @@ Where its members come from:
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
-- [[Readerget()]] - code - src/step/reader.cpp
-- [[Readeris()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
 - [[SchemaSchema()]] - code - src/step/schema.cpp
@@ -48,15 +43,12 @@ Where its members come from:
 - [[attrs_2]] - code - src/step/schema.cpp
 - [[by_name_]] - code - src/step/schema.h
 - [[entities_]] - code - src/step/schema.h
-- [[entity_table.inc]] - code - src/step/entity_table.inc
-- [[index]] - code - src/step/schema.h
 - [[label]] - code - src/step/schema.h
 - [[label_1]] - code - src/step/schema.cpp
 - [[layout]] - code - src/step/schema.h
 - [[matches()]] - code - src/step/schema.cpp
 - [[name]] - code - src/step/schema.h
 - [[name_1]] - code - src/step/schema.cpp
-- [[owner_1]] - code - src/step/schema.h
 - [[pair_1]] - code
 - [[pattern]] - code - src/step/schema.cpp
 - [[role_1]] - code - src/step/schema.h
@@ -83,19 +75,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 149]]
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 133]]
+- 9 edges to [[_COMMUNITY_Community 149]]
+- 7 edges to [[_COMMUNITY_Community 284]]
+- 5 edges to [[_COMMUNITY_Community 150]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[Schema]] - degree 19, connects to 3 communities
-- [[schema.cpp]] - degree 16, connects to 3 communities
-- [[Attr]] - degree 14, connects to 3 communities
-- [[Readerget()]] - degree 9, connects to 3 communities
-- [[Readeris()]] - degree 7, connects to 3 communities
+- [[Schema]] - degree 19, connects to 4 communities
+- [[schema.cpp]] - degree 16, connects to 4 communities
+- [[Ent]] - degree 14, connects to 4 communities
+- [[Role]] - degree 10, connects to 2 communities
+- [[dot-principal()]] - degree 3, connects to 2 communities

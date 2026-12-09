@@ -726,8 +726,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_3]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Runs]] - `contains` [EXTRACTED]
 - [[Settings]] - `contains` [EXTRACTED]
 - [[VoteWhy]] - `contains` [EXTRACTED]
@@ -739,7 +739,7 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[dump()]] - `contains` [EXTRACTED]
+- [[dump()_1]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[main()]] - `contains` [EXTRACTED]
 - [[make_points()]] - `contains` [EXTRACTED]
@@ -749,7 +749,7 @@ Opening comment:
 - [[run()_1]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate()]] - `contains` [EXTRACTED]
-- [[since()_2]] - `contains` [EXTRACTED]
+- [[since()_4]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]

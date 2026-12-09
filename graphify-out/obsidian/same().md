@@ -36,7 +36,7 @@ bool same(const Model& a, const Model& b) {
 
 ## Connections
 - [[Model_13]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_9]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

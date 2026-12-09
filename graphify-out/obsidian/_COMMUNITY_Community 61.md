@@ -19,16 +19,16 @@ Where its members come from:
 - [[SolidCheck]] - code - include/fieldgeom/brep/check.h
 - [[boundary_edges]] - code - include/fieldgeom/brep/check.h
 - [[closed_5]] - code - include/fieldgeom/brep/check.h
-- [[edge_20]] - code - include/fieldgeom/brep/check.h
-- [[edges_6]] - code - include/fieldgeom/brep/check.h
+- [[edge_21]] - code - include/fieldgeom/brep/check.h
+- [[edges_5]] - code - include/fieldgeom/brep/check.h
 - [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[faces_14]] - code - include/fieldgeom/brep/check.h
-- [[faces_15]] - code - include/fieldgeom/brep/check.h
+- [[faces_12]] - code - include/fieldgeom/brep/check.h
+- [[faces_13]] - code - include/fieldgeom/brep/check.h
 - [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
 - [[gap]] - code - include/fieldgeom/brep/check.h
 - [[genus_1]] - code - include/fieldgeom/brep/check.h
 - [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
-- [[int32_t_2]] - code
+- [[int32_t_3]] - code
 - [[loops_3]] - code - include/fieldgeom/brep/check.h
 - [[loosest]] - code - include/fieldgeom/brep/check.h
 - [[measured_tolerance_2]] - code - include/fieldgeom/brep/check.h
@@ -39,7 +39,7 @@ Where its members come from:
 - [[shared_edges]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
 - [[turned_loops]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_73]] - code
+- [[uint32_t_75]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
 - [[vector_108]] - code
 - [[vertices_3]] - code - include/fieldgeom/brep/check.h
@@ -54,7 +54,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 204]]
 

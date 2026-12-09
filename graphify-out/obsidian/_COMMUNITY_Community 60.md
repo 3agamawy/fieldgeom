@@ -40,7 +40,7 @@ Where its members come from:
 - [[nodes_6]] - code - include/fieldgeom/brep/brick_patch.h
 - [[patch_foot()]] - code - include/fieldgeom/brep/brick_patch.h
 - [[pieces_7]] - code - include/fieldgeom/brep/brick_patch.h
-- [[root_8]] - code - include/fieldgeom/brep/brick_patch.h
+- [[root_9]] - code - include/fieldgeom/brep/brick_patch.h
 - [[rough]] - code - include/fieldgeom/brep/brick_patch.h
 - [[sense_3]] - code - include/fieldgeom/brep/brick_patch.h
 - [[sides_4]] - code - include/fieldgeom/brep/brick_patch.h
@@ -48,7 +48,7 @@ Where its members come from:
 - [[spot_at()]] - code - include/fieldgeom/brep/brick_patch.h
 - [[stretch_5]] - code - include/fieldgeom/brep/brick_patch.h
 - [[tree_3]] - code - include/fieldgeom/brep/brick_patch.h
-- [[uint32_t_72]] - code
+- [[uint32_t_74]] - code
 - [[uv_5]] - code - include/fieldgeom/brep/brick_patch.h
 - [[vary_1]] - code - include/fieldgeom/brep/brick_patch.h
 - [[x_21]] - code - include/fieldgeom/brep/brick_patch.h
@@ -77,7 +77,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 170]]
 - 1 edge to [[_COMMUNITY_Community 341]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 346]]
 

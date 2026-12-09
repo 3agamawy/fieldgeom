@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 334"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_334
 ---
 
 # feature/check.cpp
@@ -535,7 +535,7 @@ Opening comment:
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[finite()_1]] - `contains` [EXTRACTED]
 - [[has_axis()]] - `contains` [EXTRACTED]
-- [[is_primitive()_1]] - `contains` [EXTRACTED]
+- [[is_primitive()_2]] - `contains` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[node_text()]] - `contains` [EXTRACTED]
 - [[nodes_under()]] - `contains` [EXTRACTED]
@@ -549,4 +549,4 @@ Opening comment:
 - [[state_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_334

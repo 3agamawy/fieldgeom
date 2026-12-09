@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 262"
+community: "Community 9"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_9
 ---
 
 # spline_edges
@@ -24,4 +24,4 @@ in [[cli.cpp]] · [apps/fg/cli.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_9

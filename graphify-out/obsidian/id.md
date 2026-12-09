@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 122"
-location: "L105"
+community: "Community 101"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_101
 ---
 
 # id
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:105)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:88)
 
 ```cpp
-  std::uint64_t id = 0;
+  NodeId id;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model_2]] - `defines` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_101

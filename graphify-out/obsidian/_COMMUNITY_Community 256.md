@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 256
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_17]] - code
-- [[Slice]] - code - apps/fg/view.h
-- [[SliceRequest_3]] - code
-- [[Slices]] - code - apps/fg/view.h
-- [[at_21]] - code - apps/fg/view.h
-- [[axis_3]] - code - apps/fg/view.h
-- [[list_2]] - code - apps/fg/view.h
-- [[note_1]] - code - apps/fg/view.h
-- [[request_1]] - code - apps/fg/view.h
-- [[samples_3]] - code - apps/fg/view.h
-- [[string_58]] - code
+- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
+- [[by_definition()]] - code - tests/spline_test.cpp
+- [[circle_spline()]] - code - tests/bezier_test.cpp
+- [[cubic()]] - code - tests/spline_test.cpp
+- [[degree_2]] - code - include/fieldgeom/brep/model.h
+- [[high()_1]] - code - tests/spline_test.cpp
+- [[knots_1]] - code - include/fieldgeom/brep/model.h
+- [[low()_1]] - code - tests/spline_test.cpp
+- [[points_11]] - code - include/fieldgeom/brep/model.h
+- [[quarter()]] - code - tests/spline_test.cpp
+- [[uniform()]] - code - tests/spline_test.cpp
+- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +35,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 224]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 272]]
+- 8 edges to [[_COMMUNITY_Community 173]]
+- 6 edges to [[_COMMUNITY_Community 70]]
+- 6 edges to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 207]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 291]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[Slices]] - degree 10, connects to 5 communities
-- [[Slice]] - degree 9, connects to 2 communities
+- [[BSplineCurve]] - degree 34, connects to 9 communities
+- [[by_definition()]] - degree 7, connects to 4 communities
+- [[quarter()]] - degree 4, connects to 3 communities
+- [[high()_1]] - degree 4, connects to 2 communities
+- [[low()_1]] - degree 4, connects to 2 communities

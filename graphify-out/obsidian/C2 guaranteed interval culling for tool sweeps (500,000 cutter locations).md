@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 168"
+community: "Community 2"
 location: "L69"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_2
 ---
 
 # C2: guaranteed interval culling for tool sweeps (500,000 cutter locations)
@@ -39,4 +39,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:69](vscode://file/C:/Users/3agamawy/fiel
 - [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - `references` [EXTRACTED]
 - [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_168
+#graphify/concept #graphify/EXTRACTED #community/Community_2

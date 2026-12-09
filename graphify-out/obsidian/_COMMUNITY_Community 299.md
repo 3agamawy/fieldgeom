@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 299
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-finish()_3]] - code - src/brep/face_set_build.cpp
-- [[dot-flush()]] - code - src/brep/face_set_build.cpp
-- [[ApexSide]] - code - src/brep/face_set_build.cpp
-- [[clear_1]] - code - src/brep/face_set_build.cpp
-- [[in_5]] - code - src/brep/face_set_build.cpp
+- [[BuildInfo]] - code - bench/harness.h
+- [[build_type]] - code - bench/harness.h
+- [[compiler]] - code - bench/harness.h
+- [[library_version]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 251]]
+- 1 edge to [[_COMMUNITY_Community 271]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[ApexSide]] - degree 5, connects to 3 communities
-- [[dot-finish()_3]] - degree 4, connects to 3 communities
-- [[dot-flush()]] - degree 4, connects to 1 community
+- [[BuildInfo]] - degree 6, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 318"
+community: "Community 12"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_12
 ---
 
 # apex_clear
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:109](vscode://file/C:/Users/
 ## Connections
 - [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_318
+#graphify/code #graphify/EXTRACTED #community/Community_12

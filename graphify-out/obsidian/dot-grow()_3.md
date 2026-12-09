@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 222"
+community: "Community 140"
 location: "L335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_140
 ---
 
 # .grow()
@@ -53,10 +53,10 @@ tags:
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
 - [[dot-part()]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
-- [[Part_11]] - `references` [EXTRACTED]
+- [[Part_8]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
-- [[span_15]] - `references` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_140

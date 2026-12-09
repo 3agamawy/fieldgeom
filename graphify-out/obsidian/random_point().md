@@ -24,13 +24,13 @@ inline Vec3 random_point(std::mt19937_64& rng, double reach) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_11]] - `calls` [INFERRED]
-- [[TEST()_16]] - `calls` [INFERRED]
-- [[TEST()_21]] - `calls` [INFERRED]
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[TEST()_17]] - `calls` [INFERRED]
-- [[TEST()_3]] - `calls` [INFERRED]
-- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_24]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [EXTRACTED]
 - [[expect_distance()]] - `calls` [INFERRED]
@@ -40,7 +40,7 @@ inline Vec3 random_point(std::mt19937_64& rng, double reach) {
 - [[query_points()]] - `calls` [EXTRACTED]
 - [[random_direction()]] - `calls` [INFERRED]
 - [[random_frame()]] - `calls` [INFERRED]
-- [[random_frame()_1]] - `calls` [INFERRED]
+- [[random_frame()_2]] - `calls` [INFERRED]
 - [[random_part()]] - `calls` [INFERRED]
 - [[random_spline()]] - `calls` [INFERRED]
 - [[solid_points()]] - `calls` [INFERRED]

@@ -30,10 +30,10 @@ std::string spline_numbers(const std::vector<double>& knots, const std::vector<d
 - [[Vec3]] - `references` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[plain()]] - `calls` [EXTRACTED]
+- [[plain()_1]] - `calls` [EXTRACTED]
 - [[points_text()]] - `calls` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
 - [[swept_text()]] - `calls` [EXTRACTED]
-- [[vector_56]] - `references` [EXTRACTED]
+- [[vector_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

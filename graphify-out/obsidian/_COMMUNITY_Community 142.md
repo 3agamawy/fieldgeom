@@ -21,7 +21,7 @@ Where its members come from:
 - [[GpuKeeper]] - code - src/api/gpu_evaluator.h
 - [[Kept_1]] - code - src/api/gpu_evaluator.h
 - [[Scene_6]] - code
-- [[array_5]] - code
+- [[array_6]] - code
 - [[bricks_]] - code - src/api/gpu_evaluator.h
 - [[card_]] - code - src/api/gpu_evaluator.h
 - [[engine_5]] - code - src/api/gpu_evaluator.h
@@ -54,14 +54,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 337]]
+- 4 edges to [[_COMMUNITY_Community 148]]
 - 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[DesignBricks]] - degree 19, connects to 4 communities
-- [[FormulaCard]] - degree 12, connects to 4 communities
+- [[DesignBricks]] - degree 19, connects to 3 communities
 - [[GpuKeeper]] - degree 16, connects to 3 communities
+- [[FormulaCard]] - degree 12, connects to 3 communities
 - [[Kept_1]] - degree 7, connects to 1 community

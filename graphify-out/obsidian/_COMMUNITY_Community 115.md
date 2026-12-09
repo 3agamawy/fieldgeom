@@ -42,7 +42,7 @@ Where its members come from:
 - [[tolerance]] - code - tests/face_set_test.cpp
 - [[twin_1]] - code - tests/face_set_test.cpp
 - [[uint64_t_4]] - code
-- [[vector_8]] - code
+- [[vector_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,13 +54,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 175]]
 - 6 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 242]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 

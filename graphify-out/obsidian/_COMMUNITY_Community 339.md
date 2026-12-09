@@ -20,7 +20,7 @@ Where its members come from:
 - [[ends_3]] - code - bench/freeform_trial.h
 - [[err_4]] - code - bench/freeform_trial.h
 - [[loss]] - code - bench/freeform_trial.h
-- [[root_4]] - code - bench/freeform_trial.h
+- [[root_6]] - code - bench/freeform_trial.h
 - [[uv_3]] - code - bench/freeform_trial.h
 - [[vary]] - code - bench/freeform_trial.h
 
@@ -32,8 +32,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 276]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Piece_1]] - degree 11, connects to 2 communities
+- [[Piece_1]] - degree 11, connects to 3 communities

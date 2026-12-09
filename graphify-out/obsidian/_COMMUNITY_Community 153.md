@@ -27,14 +27,14 @@ Where its members come from:
 - [[dot-run()_14]] - code - src/brep/patch.cpp
 - [[dot-settle()_1]] - code - src/brep/patch.cpp
 - [[Found]] - code - src/brep/patch.cpp
-- [[Leaf_6]] - code
+- [[Leaf_5]] - code
 - [[Part_2]] - code - src/brep/patch.cpp
 - [[PatchFacenearest()]] - code - src/brep/patch.cpp
 - [[PatchFacenearest_untrimmed()]] - code - src/brep/patch.cpp
 - [[PatchFoot]] - code - include/fieldgeom/brep/patch.h
 - [[PatchSolver]] - code - src/brep/patch.cpp
-- [[at_6]] - code - include/fieldgeom/brep/patch.h
-- [[at_7]] - code - src/brep/patch.cpp
+- [[at_5]] - code - include/fieldgeom/brep/patch.h
+- [[at_6]] - code - src/brep/patch.cpp
 - [[best__1]] - code - src/brep/patch.cpp
 - [[budget_]] - code - src/brep/patch.cpp
 - [[cut_1]] - code - src/brep/patch.cpp
@@ -71,13 +71,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 44]]
+- 9 edges to [[_COMMUNITY_Community 44]]
 - 6 edges to [[_COMMUNITY_Community 56]]
 - 5 edges to [[_COMMUNITY_Community 190]]
 - 4 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes

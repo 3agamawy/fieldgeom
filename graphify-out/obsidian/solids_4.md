@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 185"
-location: "L198"
+community: "Community 194"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_194
 ---
 
 # solids
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:198](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:198)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:72)
 
 ```cpp
-  std::vector<Solid> solids;
+  std::string why;           // and why
+  int devices = 0;           // graphics cards that shared the work
+  std::size_t solids = 0;    // in `around`, and the part if it is held by its faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[SimulationResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_194

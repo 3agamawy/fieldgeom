@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[Instr]] - code - include/fieldgeom/compile/program.h
 - [[Leaf_18]] - code - include/fieldgeom/compile/program.h
-- [[Max_3]] - code - include/fieldgeom/compile/program.h
+- [[Max_2]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_3]] - code - include/fieldgeom/compile/program.h
+- [[Min_2]] - code - include/fieldgeom/compile/program.h
 - [[MinRange]] - code - include/fieldgeom/compile/program.h
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
@@ -38,7 +38,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes

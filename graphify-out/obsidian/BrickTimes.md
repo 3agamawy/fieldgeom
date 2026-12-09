@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 193"
+community: "Community 309"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_309
 ---
 
 # BrickTimes
@@ -27,7 +27,7 @@ struct BrickTimes {
 ## Connections
 - [[dot-evaluate()_2]] - `references` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
-- [[kernel]] - `defines` [EXTRACTED]
+- [[kernel_1]] - `defines` [EXTRACTED]
 - [[total]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_309

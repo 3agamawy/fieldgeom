@@ -36,10 +36,10 @@ double basis(const std::vector<double>& k, std::size_t i, std::uint32_t p, doubl
 
 ## Connections
 - [[basis()_1]] - `calls` [EXTRACTED]
-- [[by_definition()]] - `calls` [EXTRACTED]
+- [[by_definition()_1]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_43]] - `references` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
-- [[vector_89]] - `references` [EXTRACTED]
+- [[size_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
+- [[vector_86]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

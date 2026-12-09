@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 40
 ---
 
 # Community 34
 
-**Members:** 43 nodes
+**Members:** 40 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,14 +19,13 @@ Where its members come from:
 - [[Case_1]] - code - tests/curve_edges_test.cpp
 - [[CurveEdges]] - code
 - [[EveryFaceWithSuchEdgesIsEvaluated]] - code
-- [[FaceSet_18]] - code
+- [[FaceSet_17]] - code
 - [[InTrimAgreesWithTheSlowTestOrCannotTell]] - code
 - [[Model_25]] - code
 - [[QueryTimeWithSuchEdgesIsReported]] - code
 - [[Refused_1]] - code - tests/curve_edges_test.cpp
 - [[SideAndDistanceAgreeWithTheTwin]] - code
-- [[TEST()_20]] - code - tests/curve_edges_test.cpp
-- [[Twin]] - code - tests/brep_support.h
+- [[TEST()_21]] - code - tests/curve_edges_test.cpp
 - [[as_splines()]] - code - tests/curve_edges_test.cpp
 - [[ask_refused()]] - code - tests/curve_edges_test.cpp
 - [[at()_3]] - code - tests/curve_edges_test.cpp
@@ -35,9 +34,8 @@ Where its members come from:
 - [[cases()_1]] - code - tests/curve_edges_test.cpp
 - [[certified_1]] - code - tests/curve_edges_test.cpp
 - [[cloud_2]] - code - tests/curve_edges_test.cpp
-- [[diagnostics_4]] - code - tests/curve_edges_test.cpp
+- [[diagnostics_5]] - code - tests/curve_edges_test.cpp
 - [[faces_of()]] - code - tests/curve_edges_test.cpp
-- [[g_3]] - code - tests/brep_support.h
 - [[half_width()_1]] - code - tests/curve_edges_test.cpp
 - [[has()_2]] - code - tests/curve_edges_test.cpp
 - [[make_case()]] - code - tests/curve_edges_test.cpp
@@ -45,17 +43,16 @@ Where its members come from:
 - [[name_32]] - code - tests/curve_edges_test.cpp
 - [[program_8]] - code - tests/curve_edges_test.cpp
 - [[rewritten]] - code - tests/curve_edges_test.cpp
-- [[root_5]] - code - tests/brep_support.h
 - [[said]] - code - tests/curve_edges_test.cpp
 - [[set_7]] - code - tests/curve_edges_test.cpp
-- [[shared_ptr_27]] - code
-- [[string_79]] - code
+- [[shared_ptr_30]] - code
+- [[string_78]] - code
 - [[tolerance_5]] - code - tests/curve_edges_test.cpp
 - [[twin_2]] - code - tests/curve_edges_test.cpp
-- [[uint32_t_62]] - code
+- [[uint32_t_66]] - code
 - [[unbounded_1]] - code - tests/curve_edges_test.cpp
 - [[unique_ptr_14]] - code
-- [[vector_86]] - code
+- [[vector_84]] - code
 - [[wrong_3]] - code - tests/curve_edges_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -66,22 +63,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 175]]
-- 12 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 32]]
+- 11 edges to [[_COMMUNITY_Community 175]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 44]]
 - 2 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 
 ## Top bridge nodes
-- [[TEST()_20]] - degree 27, connects to 5 communities
+- [[TEST()_21]] - degree 27, connects to 7 communities
 - [[Case_1]] - degree 23, connects to 5 communities
-- [[Twin]] - degree 11, connects to 5 communities
-- [[ask_refused()]] - degree 9, connects to 4 communities
-- [[make_case()]] - degree 9, connects to 3 communities
+- [[ask_refused()]] - degree 9, connects to 5 communities
+- [[make_case()]] - degree 9, connects to 4 communities
+- [[at()_3]] - degree 5, connects to 2 communities

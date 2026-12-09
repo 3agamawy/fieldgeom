@@ -19,6 +19,8 @@ tags:
 ## Connections
 - [[dot-Refused()]] - `references` [EXTRACTED]
 - [[dot-add()_17]] - `references` [EXTRACTED]
+- [[dot-address()]] - `references` [EXTRACTED]
+- [[dot-banner()]] - `references` [EXTRACTED]
 - [[dot-deviation()]] - `references` [EXTRACTED]
 - [[dot-drop()_1]] - `references` [EXTRACTED]
 - [[dot-face()_5]] - `references` [EXTRACTED]
@@ -38,6 +40,7 @@ tags:
 - [[Work]] - `references` [EXTRACTED]
 - [[id_json()]] - `references` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
+- [[listen_problem()]] - `references` [EXTRACTED]
 - [[map_pack()]] - `references` [EXTRACTED]
 - [[new_key()]] - `references` [EXTRACTED]
 - [[slice_pack()]] - `references` [EXTRACTED]

@@ -26,12 +26,12 @@ Triangle triangle(const Surface& s, std::size_t t) {
 
 ## Connections
 - [[Surface_23]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[TEST()_25]] - `calls` [EXTRACTED]
 - [[Triangle]] - `references` [EXTRACTED]
 - [[farthest_drawn_point()]] - `calls` [EXTRACTED]
 - [[farthest_true_point()]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_44]] - `references` [EXTRACTED]
+- [[size_t_46]] - `references` [EXTRACTED]
 - [[volume()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

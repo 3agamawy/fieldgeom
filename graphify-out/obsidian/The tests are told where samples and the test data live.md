@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 225"
+community: "Community 109"
 location: "L36"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_225
+  - community/Community_109
 ---
 
 # The tests are told where samples/ and the test data live
@@ -51,4 +51,4 @@ target_compile_definitions(
 - [[real_files_test.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_225
+#graphify/concept #graphify/INFERRED #community/Community_109

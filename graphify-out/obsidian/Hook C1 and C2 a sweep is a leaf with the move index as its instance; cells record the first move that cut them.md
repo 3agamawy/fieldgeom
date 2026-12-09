@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 16"
+community: "Community 2"
 location: "L108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_2
 ---
 
 # Hook C1 and C2: a sweep is a leaf with the move index as its instance; cells record the first move that cut them
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:108](vscode://file/C:/Users/3agamawy/f
 - [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - `references` [EXTRACTED]
 - [[Stock update and provenance (Phase 2) first_cut_move is recorded at insertion time]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_2

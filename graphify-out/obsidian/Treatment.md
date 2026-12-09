@@ -24,7 +24,7 @@ enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unkn
 ## Connections
 - [[CensusEntry]] - `references` [EXTRACTED]
 - [[Deferred_1]] - `case_of` [EXTRACTED]
-- [[Ignored_3]] - `case_of` [EXTRACTED]
+- [[Ignored_4]] - `case_of` [EXTRACTED]
 - [[Read]] - `case_of` [EXTRACTED]
 - [[Unknown_6]] - `case_of` [EXTRACTED]
 - [[Unsupported_1]] - `case_of` [EXTRACTED]

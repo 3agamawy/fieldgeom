@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 297"
+community: "Community 103"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_103
 ---
 
 # Kind
@@ -32,7 +32,7 @@ tags:
 - [[Blob]] - `case_of` [EXTRACTED]
 - [[BoxPart]] - `case_of` [EXTRACTED]
 - [[Element]] - `defines` [EXTRACTED]
-- [[Plane_3]] - `case_of` [EXTRACTED]
+- [[Plane_1]] - `case_of` [EXTRACTED]
 - [[Segment]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_297
+#graphify/code #graphify/EXTRACTED #community/Community_103

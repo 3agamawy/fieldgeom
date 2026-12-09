@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 318"
-location: "L97"
+community: "Community 197"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_197
 ---
 
 # trim
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:97)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:73)
 
 ```cpp
-  // The edges that bound the face, seams left out. Empty: the face is the whole surface.
-  std::vector<TrimUse> trim;
+    // Whether the foot lies inside its face cannot be told, and the face is near: an edge or a
+    // seam is near.
+    std::uint64_t trim = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[LeftBy]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_318
+#graphify/code #graphify/EXTRACTED #community/Community_197

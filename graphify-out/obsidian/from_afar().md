@@ -74,7 +74,7 @@ FG_HOT float from_afar(const Edge* edges, std::uint32_t i, const Point& p, bool&
 - [[Point_3]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [INFERRED]
 - [[close_look()]] - `calls` [INFERRED]
-- [[dot()_3]] - `calls` [EXTRACTED]
+- [[dot()_2]] - `calls` [EXTRACTED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[length()_1]] - `calls` [INFERRED]
 - [[max_of()]] - `calls` [INFERRED]

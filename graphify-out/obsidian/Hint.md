@@ -36,18 +36,18 @@ struct Hint {
 
 ## Connections
 - [[V]] - `references` [EXTRACTED]
-- [[e_3]] - `defines` [EXTRACTED]
+- [[e_2]] - `defines` [EXTRACTED]
 - [[greatest()]] - `references` [EXTRACTED]
 - [[grown()_1]] - `references` [EXTRACTED]
 - [[has]] - `defines` [EXTRACTED]
 - [[least()_2]] - `references` [EXTRACTED]
 - [[line_4]] - `defines` [EXTRACTED]
-- [[lo_13]] - `defines` [EXTRACTED]
+- [[lo_14]] - `defines` [EXTRACTED]
 - [[main]] - `defines` [EXTRACTED]
 - [[other_3]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_1]] - `references` [EXTRACTED]
 - [[slack_3]] - `defines` [EXTRACTED]
-- [[to_3]] - `defines` [EXTRACTED]
+- [[to_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_253

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 230"
-location: "L48"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,20 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::start` · in [[service.h]] · [apps/service/service.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:48)
+`fg::service::Service::start` · in [[service.h]] · [apps/service/service.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:51)
 
 ```cpp
   bool start();  // false: the port is taken. Answers come from threads of its own
 ```
 
-Defined at [apps/service/service.cpp:799](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:799):
+Defined at [apps/service/service.cpp:803](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:803):
 
 ```cpp
 bool Service::start() {
   Impl& s = *impl_;
+  if (!listen_problem(s.config.listen).empty()) return false;  // never every address at once
   if (s.config.port == 0) {
-    s.port = s.server.bind_to_any_port("127.0.0.1");
-  } else if (s.server.bind_to_port("127.0.0.1", s.config.port)) {
+    s.port = s.server.bind_to_any_port(s.address());
+  } else if (s.server.bind_to_port(s.address(), s.config.port)) {
     s.port = s.config.port;
   }
   if (s.port <= 0) return false;
@@ -41,6 +42,7 @@ bool Service::start() {
 ## Connections
 - [[dot-SetUp()]] - `calls` [INFERRED]
 - [[Service]] - `method` [EXTRACTED]
+- [[listen_problem()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[thread_3]] - `calls` [EXTRACTED]
 

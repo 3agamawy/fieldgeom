@@ -27,7 +27,7 @@ struct Brute {
 ## Connections
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
-- [[distance_2]] - `defines` [EXTRACTED]
+- [[distance_3]] - `defines` [EXTRACTED]
 - [[t_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 287
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Commands]] - document - docs/plans/VIEWER_FIXES.md
-- [[Plan the eleven fixes from the test of the web viewer]] - document - docs/plans/VIEWER_FIXES.md
-- [[Rules for the run]] - document - docs/plans/VIEWER_FIXES.md
-- [[The table after each item]] - document - docs/plans/VIEWER_FIXES.md
-- [[What to leave for the owner in the morning]] - document - docs/plans/VIEWER_FIXES.md
-- [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
+- [[dot-run()_10]] - code - src/api/engine.cpp
+- [[SimulateJobImpl]] - code - src/api/engine.cpp
+- [[Simulator_2]] - code
+- [[result_5]] - code - src/api/engine.cpp
+- [[simulation_1]] - code - src/api/engine.cpp
+- [[simulator_3]] - code - src/api/engine.cpp
+- [[threads_6]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 218]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[Plan the eleven fixes from the test of the web viewer]] - degree 4, connects to 1 community
+- [[SimulateJobImpl]] - degree 11, connects to 3 communities
+- [[dot-run()_10]] - degree 4, connects to 1 community

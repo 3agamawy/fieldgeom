@@ -38,6 +38,6 @@ tags:
 - [[Formula]] - `method` [EXTRACTED]
 - [[View_12]] - `references` [EXTRACTED]
 - [[check()_4]] - `calls` [INFERRED]
-- [[look()]] - `calls` [INFERRED]
+- [[look()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_247

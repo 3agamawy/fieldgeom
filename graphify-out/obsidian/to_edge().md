@@ -52,7 +52,7 @@ FG_HOT V to_edge(const Edge& e, V d, V& into) {
 - [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [INFERRED]
-- [[dot()_3]] - `calls` [EXTRACTED]
+- [[dot()_2]] - `calls` [EXTRACTED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[length()_1]] - `calls` [INFERRED]
 - [[scaled_sum()]] - `calls` [EXTRACTED]

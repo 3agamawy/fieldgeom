@@ -23,7 +23,7 @@ Where its members come from:
 - [[dump_part()]] - code - tools/gen_step_fixtures.py
 - [[frame12()]] - code - tools/gen_step_fixtures.py
 - [[hx()]] - code - tools/gen_step_fixtures.py
-- [[main()_12]] - code - tools/gen_step_fixtures.py
+- [[main()_11]] - code - tools/gen_step_fixtures.py
 - [[vec3()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
@@ -36,11 +36,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 37]]
 - 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[main()_12]] - degree 7, connects to 4 communities
+- [[main()_11]] - degree 7, connects to 4 communities
 - [[dump_part()]] - degree 6, connects to 1 community
 - [[Out]] - degree 5, connects to 1 community
 - [[hx()]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/main.cpp"
+source_file: "bench/engine_race.cpp"
 type: "code"
-community: "Community 169"
-location: "L39"
+community: "Community 228"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_228
 ---
 
 # main()
@@ -14,59 +14,100 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[servicemain.cpp]] · [apps/service/main.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp:39)
+in [[engine_race.cpp]] · [bench/engine_race.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:92)
 
 ```cpp
 int main(int argc, char** argv) {
-  fg::service::Config config;
-  // Some processors stay free for everything else.
-  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
-  config.threads = std::clamp(all > 4 ? all - 4 : 1U, 1U, 8U);
+  if (argc < 4) {
+    std::fprintf(stderr, "fg_engine_race <folder> <threads> <file> ...\n");
+    return 1;
+  }
+  const std::string folder = argv[1];
+  if (folder == "--processor") {
+    return argc < 5 ? 1
+                    : processor(static_cast<unsigned>(std::max(1, std::atoi(argv[2]))), argv[3],
+                                argv[4]);
+  }
+  const bool alone = folder == "-";
+  fg::api::EngineConfig config;
+  config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[2])));
+  const auto cpu = fg::api::Engine::create(config);
   config.gpu = true;
-  bool open = true;
-  for (int i = 1; i < argc; ++i) {
-    const std::string arg = argv[i];
-    const bool more = i + 1 < argc;
-    if (arg == "--port" && more) {
-      config.port = std::atoi(argv[++i]);
-    } else if (arg == "--threads" && more) {
-      config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
-    } else if (arg == "--web" && more) {
-      config.web = argv[++i];
-    } else if (arg == "--no-gpu") {
-      config.gpu = false;
-    } else if (arg == "--no-open") {
-      open = false;
-    } else {
-      std::fputs(kUsage, arg == "--help" ? stdout : stderr);
-      return arg == "--help" ? 0 : 1;
+  const auto gpu = fg::api::Engine::create(config);
+  bool warm = false;
+  for (int a = 3; a < argc; ++a) {
+    const std::filesystem::path file = argv[a];
+    const std::string name = file.stem().string();
+    std::shared_ptr<const fg::api::Scene> scene;
+    const auto open = [&] {
+      const auto job = cpu->load_file(file.string());
+      job->wait();
+      scene = job->scene();
+    };
+    const double opening = middle_of_three(open);
+    std::vector<fg::Vec3> points;
+    if (!alone) {
+      points = read_points(folder + "/" + name.substr(0, name.find(".shape")) + ".pts");
+    } else if (scene != nullptr && scene->program != nullptr) {
+      points = make_points(scene->program->bounds, 10000);
     }
-  }
-  if (config.web.empty()) {
-    std::error_code none;
-    config.web = (std::filesystem::absolute(argv[0], none).parent_path() / "web").string();
-  }
-  if (!std::filesystem::exists(std::filesystem::path(config.web) / "index.html")) {
-    std::fprintf(stderr, "fg_service: the page is not in \"%s\" (docs/RUNBOOK.md)\n",
-                 config.web.c_str());
-    return 1;
-  }
-  fg::service::Service service(config);
-  if (!service.start()) {
-    std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
-    return 1;
-  }
-  std::printf("The viewer runs at\n  %s\nClose this window to end it.\n", service.url().c_str());
-  std::fflush(stdout);
-  if (open) open_browser(service.url());
-  service.wait();
-  return 0;
-}
+    if (scene == nullptr || scene->program == nullptr || points.empty()) {
+      std::printf("{\"name\": \"%s\", \"ok\": false}\n", name.c_str());
+      continue;
+    }
+    fg::eval::EvalOptions quick;
+    quick.within_mm = 1e-3;
+    if (!warm) {  // starting the GPU is not part of any job
+      gpu->evaluate(scene, points, quick)->wait();
+      warm = true;
+    }
+    // A scene that is opened again is new to the GPU.
+    std::array<double, 3> preparing{};
+    bool used = true;
+    std::size_t left = 0;
+    std::size_t run = 0;
+    const double both_gpu = middle_of_three([&] {
+      open();
+      const auto job = gpu->evaluate(scene, points, quick);
+      job->wait();
+      preparing[run++] = job->gpu().preparing;
+      used = used && job->gpu().used;
+      left = job->gpu().left;
+    });
+    std::sort(preparing.begin(), preparing.end());
+    const bool table = scene->faces != nullptr && scene->faces->asked();
+    std::size_t alone_sure = 0;
+    const double alone_gpu = middle_of_three([&] {
+      open();
+      fg::eval::EvalOptions bound = quick;
+      bound.certify = fg::eval::Certify::None;
+      const auto job = gpu->evaluate(scene, points, bound);
+      job->wait();
+      alone_sure = static_cast<std::size_t>(
+          std::count_if(job->samples().begin(), job->samples().end(),
+                        [](const auto& s) { return s.status == fg::eval::Status::Certified; }));
+    });
+    const double both_cpu = middle_of_three([&] {
+      open();
+      cpu->evaluate(scene, points)->wait();
+    });
+
+    std::vector<fg::eval::Sample> slow;
+    std::vector<fg::eval::Sample> fast;
+    const auto ask = [&](const auto& engine, const fg::eval::EvalOptions& options, auto& out) {
+      const auto job = engine->evaluate(scene, points, options);
+      job->wait();
 ```
+*… 50 more lines: [bench/engine_race.cpp:92-221](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:92)*
 <!-- context:end -->
 
 ## Connections
-- [[open_browser()]] - `calls` [EXTRACTED]
-- [[servicemain.cpp]] - `contains` [EXTRACTED]
+- [[DesignFaces]] - `references` [INFERRED]
+- [[engine_race.cpp]] - `contains` [EXTRACTED]
+- [[make_points()_1]] - `calls` [EXTRACTED]
+- [[middle_of_three()]] - `calls` [EXTRACTED]
+- [[once()]] - `calls` [EXTRACTED]
+- [[processor()]] - `calls` [EXTRACTED]
+- [[read_points()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_228

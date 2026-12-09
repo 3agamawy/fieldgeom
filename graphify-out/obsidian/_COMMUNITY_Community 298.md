@@ -33,12 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 184]]
-- 2 edges to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 224]]
+- 5 edges to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[Crossing_1]] - degree 10, connects to 5 communities
-- [[Triangle_1]] - degree 7, connects to 2 communities
+- [[Crossing_1]] - degree 10, connects to 4 communities
+- [[Triangle_1]] - degree 7, connects to 1 community

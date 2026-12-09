@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 50
 ---
 
 # Community 23
 
-**Members:** 52 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -34,7 +34,6 @@ Where its members come from:
 - [[dot-spline()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-torus()]] - code - tools/gen_step_fixtures.py
 - [[dot-v()]] - code - tools/gen_step_fixtures.py
-- [[A ball in three faces of one sphere below a level circle, between two, and…]] - rationale - tools/gen_step_fixtures.py
 - [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - rationale - tools/gen_step_fixtures.py
 - [[A cone, base radius r0 at z = 0 and apex at `height`, cut by two planes. The…]] - rationale - tools/gen_step_fixtures.py
 - [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
@@ -59,7 +58,6 @@ Where its members come from:
 - [[neg()]] - code - tools/gen_step_fixtures.py
 - [[point()]] - code - tools/gen_step_fixtures.py
 - [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
 - [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
 - [[sphere_solid()]] - code - tools/gen_step_fixtures.py
 - [[spline_geo()]] - code - tools/gen_step_fixtures.py
@@ -75,13 +73,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 71 edges to [[_COMMUNITY_Community 37]]
-- 19 edges to [[_COMMUNITY_Community 176]]
+- 72 edges to [[_COMMUNITY_Community 37]]
+- 18 edges to [[_COMMUNITY_Community 176]]
 - 2 edges to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
+- [[dot-e()]] - degree 20, connects to 2 communities
 - [[cut_cone_solid()]] - degree 17, connects to 2 communities
 - [[torus_piece_solid()]] - degree 17, connects to 2 communities
 - [[cross_hole_solid()]] - degree 16, connects to 2 communities
 - [[Geo]] - degree 15, connects to 2 communities
-- [[bracket_solid()]] - degree 15, connects to 2 communities

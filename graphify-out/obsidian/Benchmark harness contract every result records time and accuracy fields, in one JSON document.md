@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "rationale"
-community: "Community 251"
+community: "Community 266"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_251
+  - community/Community_266
 ---
 
 # Benchmark harness contract: every result records time and accuracy fields, in one JSON document
@@ -40,4 +40,4 @@ Open in VS Code: [docs/specs/M0.md:37](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[run_benchmarks()]] - `implements` [INFERRED]
 - [[specsM0]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_251
+#graphify/rationale #graphify/INFERRED #community/Community_266

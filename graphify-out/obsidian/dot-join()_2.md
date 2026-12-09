@@ -80,7 +80,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:691](vscode://file/C:/Users/3agamawy
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[normal()]] - `calls` [INFERRED]
 - [[place()_3]] - `calls` [INFERRED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

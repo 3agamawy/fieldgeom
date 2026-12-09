@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 171"
-location: "L673"
+community: "Community 122"
+location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_122
 ---
 
 # .result()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::result` · in [[service.cpp]] · [apps/service/service.cpp:673](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:673)
+`fg::service::Service::Impl::result` · in [[service.cpp]] · [apps/service/service.cpp:674](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:674)
 
 ```cpp
   static std::string result(Work& work) {
@@ -42,4 +42,4 @@ tags:
 - [[string_8]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_122

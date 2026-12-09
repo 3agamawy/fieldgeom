@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 51
 ---
 
 # Community 37
 
-**Members:** 49 nodes
+**Members:** 51 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[dot-__init__()_9]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_10]] - code - tools/gen_step_fixtures.py
 - [[dot-range_of()]] - code - tools/gen_step_fixtures.py
+- [[A ball in three faces of one sphere below a level circle, between two, and…]] - rationale - tools/gen_step_fixtures.py
 - [[A closed cubic B-spline curve through n points of a closed curve, with the…]] - rationale - tools/gen_step_fixtures.py
 - [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
 - [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
@@ -31,7 +32,7 @@ Where its members come from:
 - [[Units_1]] - code - tools/gen_step_fixtures.py
 - [[Where edge number ei runs on its curve.]] - rationale - tools/gen_step_fixtures.py
 - [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
-- [[add()_1]] - code - tools/gen_step_fixtures.py
+- [[add()_2]] - code - tools/gen_step_fixtures.py
 - [[box_void_solid()]] - code - tools/gen_step_fixtures.py
 - [[bspline_surface()]] - code - tools/gen_step_fixtures.py
 - [[check_solid()]] - code - tools/gen_step_fixtures.py
@@ -47,21 +48,22 @@ Where its members come from:
 - [[expand()]] - code - tools/gen_step_fixtures.py
 - [[fitted_closed_spline()]] - code - tools/gen_step_fixtures.py
 - [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
-- [[inverse()]] - code - tools/gen_step_fixtures.py
+- [[inverse()_1]] - code - tools/gen_step_fixtures.py
 - [[make_frame()_1]] - code - tools/gen_step_fixtures.py
 - [[math]] - concept
 - [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()_3]] - code - tools/gen_step_fixtures.py
+- [[norm()_2]] - code - tools/gen_step_fixtures.py
 - [[place()_2]] - code - tools/gen_step_fixtures.py
 - [[point_line_distance()]] - code - tools/gen_step_fixtures.py
 - [[rotate()_1]] - code - tools/gen_step_fixtures.py
 - [[slope()]] - code - tools/gen_step_fixtures.py
+- [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
 - [[spline_point()]] - code - tools/gen_step_fixtures.py
 - [[sub()]] - code - tools/gen_step_fixtures.py
 - [[surf_project()]] - code - tools/gen_step_fixtures.py
 - [[to_world()_2]] - code - tools/gen_step_fixtures.py
 - [[tw()]] - code - tools/gen_step_fixtures.py
-- [[unit()_4]] - code - tools/gen_step_fixtures.py
+- [[unit()_3]] - code - tools/gen_step_fixtures.py
 - [[write_assembly()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
@@ -72,18 +74,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 71 edges to [[_COMMUNITY_Community 23]]
-- 34 edges to [[_COMMUNITY_Community 176]]
+- 72 edges to [[_COMMUNITY_Community 23]]
+- 35 edges to [[_COMMUNITY_Community 176]]
 - 9 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
 - [[gen_step_fixtures.py]] - degree 75, connects to 8 communities
 - [[write_assembly()]] - degree 14, connects to 3 communities
-- [[add()_1]] - degree 21, connects to 2 communities
+- [[add()_2]] - degree 21, connects to 2 communities
 - [[math]] - degree 19, connects to 2 communities
 - [[check_solid()]] - degree 16, connects to 2 communities

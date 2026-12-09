@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 297"
+community: "Community 103"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_103
 ---
 
 # Arc
@@ -24,4 +24,4 @@ in [[elements.h]] · [src/mesh/elements.h:24](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Kind_4]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_297
+#graphify/code #graphify/EXTRACTED #community/Community_103

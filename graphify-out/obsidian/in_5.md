@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 299"
-location: "L287"
+community: "Community 224"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_224
 ---
 
 # in
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:287)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:29)
 
 ```cpp
-  Tri in = Tri::Maybe;
+  std::vector<Term> in;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ApexSide]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_224

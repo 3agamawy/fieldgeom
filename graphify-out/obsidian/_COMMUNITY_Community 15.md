@@ -30,12 +30,12 @@ Where its members come from:
 - [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
 - [[SaysHowItIsUsed]] - code
 - [[SimulateTriesAToolInVersionsOfADesign]] - code
-- [[TEST()_4]] - code - tests/cli_test.cpp
+- [[TEST()_5]] - code - tests/cli_test.cpp
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheFingerprintOfEverySolid]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
 - [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
-- [[View_6]] - code
+- [[View_7]] - code
 - [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
 - [[ViewCutsAShapeFile]] - code
 - [[ViewDrawsTheSurfaceOfAShapeFile]] - code
@@ -54,8 +54,8 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_Community 187]]
 - 5 edges to [[_COMMUNITY_Community 261]]
 - 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 256]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 - 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[TEST()_4]] - degree 44, connects to 5 communities
+- [[TEST()_5]] - degree 44, connects to 5 communities

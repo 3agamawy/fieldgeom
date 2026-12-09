@@ -95,7 +95,7 @@ class FaceSet {
 - [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-solids()]] - `references` [INFERRED]
 - [[dot-unevaluated()]] - `method` [EXTRACTED]
-- [[Data_2]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[FaceSetbuild_with()]] - `references` [INFERRED]
 - [[FaceSeteval()]] - `method` [EXTRACTED]
 - [[FaceSetface_gaps()]] - `method` [EXTRACTED]
@@ -111,7 +111,7 @@ class FaceSet {
 - [[make_runs()]] - `references` [INFERRED]
 - [[measure()]] - `references` [INFERRED]
 - [[passes()]] - `references` [INFERRED]
-- [[points_around()_1]] - `references` [INFERRED]
+- [[points_around()]] - `references` [INFERRED]
 - [[run()_3]] - `references` [INFERRED]
 - [[unique_ptr_5]] - `references` [EXTRACTED]
 

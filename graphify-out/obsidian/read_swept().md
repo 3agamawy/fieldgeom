@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 243"
+community: "Community 136"
 location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_136
 ---
 
 # read_swept()
@@ -44,12 +44,12 @@ void read_swept(Line& line, Model& m, Surface& s, bool turned) {
 
 ## Connections
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_17]] - `references` [EXTRACTED]
-- [[Surface_14]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
+- [[Surface_8]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_conic()]] - `calls` [EXTRACTED]
 - [[read_face()]] - `calls` [EXTRACTED]
 - [[read_spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 301"
-location: "L109"
+community: "Community 212"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_212
 ---
 
 # solid
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:109)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:144)
 
 ```cpp
-  std::uint32_t solid = 0;  // whose face it is, when there are several (brick_scene.h)
+  bool known = false;       // false: the patch does not belong to a solid of this scene
+  std::uint32_t part = 0;   // index into ImportResult::parts
+  std::uint32_t solid = 0;  // index into the part's Model::solids
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `defines` [EXTRACTED]
+- [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_212

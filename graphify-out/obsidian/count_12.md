@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 56"
-location: "L165"
+community: "Community 335"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_335
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:165)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:134](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:134)
 
-```cpp
-    std::uint32_t count = 0;
+```text
+  int count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node2]] - `defines` [EXTRACTED]
+- [[State]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_335

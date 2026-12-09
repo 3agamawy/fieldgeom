@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 288"
 location: "L611"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_288
 ---
 
 # radius
@@ -26,4 +26,4 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:611](vscode://file/C:
 ## Connections
 - [[Trace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_288

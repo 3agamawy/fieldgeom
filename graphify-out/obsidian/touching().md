@@ -68,7 +68,7 @@ std::vector<Touching> touching() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_9]] - `calls` [EXTRACTED]
 - [[Touching]] - `references` [EXTRACTED]
 - [[in_box()]] - `calls` [EXTRACTED]
 - [[in_disc()]] - `calls` [EXTRACTED]

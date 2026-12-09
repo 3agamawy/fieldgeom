@@ -42,7 +42,7 @@ int read_ends(const IVec3& p0, const IVec3& p1, const Path& path, Ends& ends, IV
 <!-- context:end -->
 
 ## Connections
-- [[Data_2]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[Ends_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]

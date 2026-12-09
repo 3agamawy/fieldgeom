@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 318"
-location: "L108"
+community: "Community 312"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_312
 ---
 
 # apex
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:108)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:94)
 
 ```cpp
-  // Cone: whether the apex belongs to the face, decided once from how often the boundary goes
-  // around the axis, and how near the boundary comes to the apex. A point of the surface nearer
-  // to the apex than `apex_clear` is on the apex's side.
-  Tri apex = Tri::Maybe;
+  bool apex = false;  // the point is the apex of a cone. There the normal is minus the axis
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Foot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_318
+#graphify/code #graphify/EXTRACTED #community/Community_312

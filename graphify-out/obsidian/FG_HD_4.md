@@ -20,7 +20,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[cross()_3]] - `references` [EXTRACTED]
 - [[dot()_4]] - `references` [EXTRACTED]
 - [[larger()]] - `references` [EXTRACTED]
-- [[norm()_2]] - `references` [EXTRACTED]
+- [[norm()_1]] - `references` [EXTRACTED]
 - [[operator+()_2]] - `references` [EXTRACTED]
 - [[root()_1]] - `references` [EXTRACTED]
 - [[size()]] - `references` [EXTRACTED]

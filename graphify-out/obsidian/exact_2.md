@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 197"
-location: "L60"
+community: "Community 12"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_12
 ---
 
 # exact
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:60)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:89)
 
 ```cpp
-    std::uint64_t exact = 0;    // exact answers were asked for, which only the processor gives
+  bool exact = false;  // evaluated. Otherwise only the box counts
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeftBy]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -21,11 +21,11 @@ Where its members come from:
 - [[next_text()]] - code - tests/cli_test.cpp
 - [[number_at()]] - code - tests/cli_test.cpp
 - [[out_7]] - code - tests/cli_test.cpp
-- [[run()_6]] - code - tests/cli_test.cpp
-- [[size_t_33]] - code
-- [[string_view_19]] - code
+- [[run()_5]] - code - tests/cli_test.cpp
+- [[size_t_32]] - code
+- [[string_view_16]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_65]] - code
+- [[vector_66]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[count()]] - degree 5, connects to 3 communities
-- [[run()_6]] - degree 5, connects to 3 communities
+- [[run()_5]] - degree 5, connects to 3 communities
 - [[Ran]] - degree 6, connects to 2 communities
 - [[next_text()]] - degree 4, connects to 2 communities
 - [[number_at()]] - degree 4, connects to 2 communities

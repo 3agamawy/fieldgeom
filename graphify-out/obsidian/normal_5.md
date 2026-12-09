@@ -23,6 +23,6 @@ in [[brep_support.h]] · [tests/brep_support.h:303](vscode://file/C:/Users/3agam
 
 ## Connections
 - [[FacePoint]] - `defines` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_315

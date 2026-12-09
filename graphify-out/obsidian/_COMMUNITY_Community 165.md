@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[XEdge]] - code - tests/reader_test.cpp
-- [[curve_6]] - code - tests/reader_test.cpp
-- [[id_8]] - code - tests/reader_test.cpp
+- [[curve_8]] - code - tests/reader_test.cpp
+- [[id_9]] - code - tests/reader_test.cpp
 - [[same_1]] - code - tests/reader_test.cpp
 - [[t0_2]] - code - tests/reader_test.cpp
 - [[t1_2]] - code - tests/reader_test.cpp

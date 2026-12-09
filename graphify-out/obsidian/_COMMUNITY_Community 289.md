@@ -16,10 +16,10 @@ Where its members come from:
 ## Members
 - [[ScoreReport]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[asked_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[open_5]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[open_4]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[seconds_1]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[settling]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[size_t_36]] - code
+- [[size_t_37]] - code
 
 ## Live Query (requires Dataview plugin)
 

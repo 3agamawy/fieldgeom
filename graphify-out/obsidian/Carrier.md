@@ -34,7 +34,7 @@ struct Carrier {
 - [[Builder_1]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[add()_2]] - `references` [EXTRACTED]
+- [[add()_1]] - `references` [EXTRACTED]
 - [[big_3]] - `defines` [EXTRACTED]
 - [[common_point()]] - `references` [EXTRACTED]
 - [[crossings()]] - `references` [EXTRACTED]
@@ -55,6 +55,6 @@ struct Carrier {
 - [[same()_2]] - `references` [EXTRACTED]
 - [[settle()_2]] - `references` [EXTRACTED]
 - [[touching_point()]] - `references` [EXTRACTED]
-- [[value()_1]] - `references` [EXTRACTED]
+- [[value()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

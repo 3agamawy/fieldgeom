@@ -32,7 +32,7 @@ __global__ __launch_bounds__(256, 2) void ask_design(const Formula* designs, uns
 
 ## Connections
 - [[Answer_8]] - `references` [EXTRACTED]
-- [[Formula_3]] - `references` [EXTRACTED]
+- [[Formula_16]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

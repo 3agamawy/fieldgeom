@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 26
 ---
 
 # Community 57
 
-**Members:** 29 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -25,7 +25,6 @@ Where its members come from:
 - [[RemoveNode]] - code - include/fieldgeom/graph/history.h
 - [[SetFeature]] - code - include/fieldgeom/graph/history.h
 - [[SetNode]] - code - include/fieldgeom/graph/history.h
-- [[SetParam]] - code - include/fieldgeom/graph/history.h
 - [[SetRoot]] - code - include/fieldgeom/graph/history.h
 - [[SetSuppressed]] - code - include/fieldgeom/graph/history.h
 - [[TypeOf]] - code - src/graph/history.cpp
@@ -34,15 +33,13 @@ Where its members come from:
 - [[feature_5]] - code - include/fieldgeom/graph/history.h
 - [[id_17]] - code - include/fieldgeom/graph/history.h
 - [[id_18]] - code - include/fieldgeom/graph/history.h
-- [[id_19]] - code - include/fieldgeom/graph/history.h
 - [[node_18]] - code - include/fieldgeom/graph/history.h
 - [[node_20]] - code - include/fieldgeom/graph/history.h
 - [[node_21]] - code - include/fieldgeom/graph/history.h
 - [[node_22]] - code - include/fieldgeom/graph/history.h
-- [[root_7]] - code - include/fieldgeom/graph/history.h
-- [[string_93]] - code
+- [[root_8]] - code - include/fieldgeom/graph/history.h
+- [[string_95]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
-- [[value_10]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,15 +49,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 169]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 35]]
+- 10 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 219]]
 - 3 edges to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[SetParam]] - degree 6, connects to 2 communities
+- [[dot-operator()()]] - degree 13, connects to 2 communities
+- [[dot-operator()()_2]] - degree 13, connects to 2 communities
 - [[SetSuppressed]] - degree 6, connects to 2 communities
 - [[AddDatum]] - degree 5, connects to 2 communities
 - [[DeclareFeature]] - degree 5, connects to 2 communities
-- [[SetFeature]] - degree 5, connects to 2 communities

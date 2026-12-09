@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 51
 ---
 
 # Community 143
 
-**Members:** 47 nodes
+**Members:** 51 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -39,6 +39,7 @@ Where its members come from:
 - [[Motions_1]] - code - python/fieldgeom/__init__.py
 - [[Motions of a tool. Make them once and use them often they stay on the GPU.…]] - rationale - python/fieldgeom/__init__.py
 - [[Result_1]] - code - python/fieldgeom/__init__.py
+- [[Run by ctest python test_fieldgeom.py testsdata. The same module an AI…]] - rationale - python/test_fieldgeom.py
 - [[RuntimeError]] - code
 - [[Scene_2]] - code - python/fieldgeom/__init__.py
 - [[Scores every motion against every version of the part. around (scene, place)…]] - rationale - python/fieldgeom/__init__.py
@@ -60,6 +61,9 @@ Where its members come from:
 - [[fieldgeom from Python load parts, ask distances, and simulate very many tool…]] - rationale - python/fieldgeom/__init__.py
 - [[ndarray]] - code
 - [[numpy]] - concept
+- [[pathlib]] - concept
+- [[sys]] - concept
+- [[test_fieldgeom.py]] - code - python/test_fieldgeom.py
 - [[turns_to()]] - code - python/fieldgeom/__init__.py
 
 ## Live Query (requires Dataview plugin)
@@ -70,9 +74,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 68]]
 - 4 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[__init__.py]] - degree 20, connects to 2 communities
-- [[numpy]] - degree 6, connects to 1 community
+- [[sys]] - degree 9, connects to 5 communities
+- [[__init__.py]] - degree 20, connects to 1 community
+- [[test_fieldgeom.py]] - degree 6, connects to 1 community
+- [[pathlib]] - degree 4, connects to 1 community

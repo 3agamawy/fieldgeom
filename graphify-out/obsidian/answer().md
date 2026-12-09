@@ -93,7 +93,7 @@ __device__ Answer answer(const View& v, const double4& query) {
 - [[ask()_2]] - `calls` [EXTRACTED]
 - [[double4]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
 - [[search()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_286

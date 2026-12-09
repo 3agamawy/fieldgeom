@@ -31,11 +31,11 @@ struct Node {
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
-- [[box_22]] - `defines` [EXTRACTED]
+- [[box_21]] - `defines` [EXTRACTED]
 - [[child_9]] - `defines` [EXTRACTED]
 - [[count_18]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[first_11]] - `defines` [EXTRACTED]
-- [[uint32_t_83]] - `references` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

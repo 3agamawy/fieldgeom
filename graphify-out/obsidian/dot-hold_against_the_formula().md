@@ -84,13 +84,13 @@ in [[table.cpp]] · [src/boundary/table.cpp:931](vscode://file/C:/Users/3agamawy
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-on_face()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[FaceSet_20]] - `references` [EXTRACTED]
+- [[FaceSet_19]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[grown()_3]] - `calls` [EXTRACTED]
+- [[grown()_2]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [INFERRED]
 - [[overlap()]] - `calls` [EXTRACTED]
 - [[place()_3]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[value()_1]] - `calls` [INFERRED]
+- [[value()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

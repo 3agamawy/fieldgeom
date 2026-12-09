@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "src/brep/patch_pieces.h"
 type: "code"
-community: "Community 318"
-location: "L94"
+community: "Community 260"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_260
 ---
 
 # parts
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:94)
+in [[patch_pieces.h]] · [src/brep/patch_pieces.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.h:28)
 
 ```cpp
-  std::vector<Box3> parts;  // freeform: boxes that together hold the face
+  // Of the last face.
+  std::vector<PartOfFace> parts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Pieces]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_318
+#graphify/code #graphify/EXTRACTED #community/Community_260

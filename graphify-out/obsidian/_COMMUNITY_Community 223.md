@@ -19,23 +19,23 @@ Where its members come from:
 - [[FG_HD_2]] - code
 - [[FG_HD_3]] - code
 - [[Placed_2]] - code - include/fieldgeom/brep/brick_scene.h
-- [[View_9]] - code
+- [[View_10]] - code
 - [[answer_at()]] - code - include/fieldgeom/brep/brick_scene.h
 - [[brick_fine.h]] - code - include/fieldgeom/brep/brick_fine.h
 - [[from_box()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[hi_10]] - code - include/fieldgeom/brep/brick_scene.h
+- [[hi_11]] - code - include/fieldgeom/brep/brick_scene.h
 - [[into()_1]] - code - include/fieldgeom/brep/brick_scene.h
-- [[lo_10]] - code - include/fieldgeom/brep/brick_scene.h
+- [[lo_11]] - code - include/fieldgeom/brep/brick_scene.h
 - [[lookup()]] - code - include/fieldgeom/brep/brick_scene.h
 - [[may_look_again()]] - code - include/fieldgeom/brep/brick_fine.h
 - [[more]] - code - include/fieldgeom/brep/brick_scene.h
 - [[move]] - code - include/fieldgeom/brep/brick_scene.h
 - [[second_look()]] - code - include/fieldgeom/brep/brick_fine.h
 - [[still]] - code - include/fieldgeom/brep/brick_scene.h
-- [[turn_5]] - code - include/fieldgeom/brep/brick_scene.h
+- [[turn_4]] - code - include/fieldgeom/brep/brick_scene.h
 - [[turn_out()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[uint32_t_41]] - code
-- [[view_10]] - code - include/fieldgeom/brep/brick_scene.h
+- [[uint32_t_43]] - code
+- [[view_11]] - code - include/fieldgeom/brep/brick_scene.h
 
 ## Live Query (requires Dataview plugin)
 

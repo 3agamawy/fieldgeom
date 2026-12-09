@@ -27,8 +27,8 @@ struct NearestFace {
 
 ## Connections
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[distance_1]] - `defines` [EXTRACTED]
-- [[face_13]] - `defines` [EXTRACTED]
+- [[distance_2]] - `defines` [EXTRACTED]
+- [[face_10]] - `defines` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
 - [[other_1]] - `defines` [EXTRACTED]
 - [[uint32_t_25]] - `references` [EXTRACTED]

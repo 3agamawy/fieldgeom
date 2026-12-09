@@ -53,7 +53,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:217](vscode://file/C:/Us
 - [[dot-two_way()]] - `calls` [EXTRACTED]
 - [[dot-weights()]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Curve_18]] - `references` [EXTRACTED]
+- [[Curve_19]] - `references` [EXTRACTED]
 - [[has_data()]] - `calls` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]
 

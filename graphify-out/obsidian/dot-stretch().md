@@ -114,8 +114,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:472](vscode://file/C:/Users/3agamawy
 - [[normal()]] - `calls` [INFERRED]
 - [[place()_3]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
-- [[unit()_5]] - `calls` [INFERRED]
-- [[value()_1]] - `calls` [INFERRED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[unit()_4]] - `calls` [INFERRED]
+- [[value()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_38

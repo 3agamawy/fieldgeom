@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 3"
+community: "Community 67"
 location: "L905"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_67
 ---
 
 # Face table of an imported solid: STEP entity id, name, surface kind and geometric signature
@@ -25,4 +25,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:906](vscode://file/C:/Users/3agamawy/fiel
 - [[Hook P2 every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph]] - `semantically_similar_to` [INFERRED]
 - [[Identity and provenance (section 9) PatchId is (node, face, instance), from ids that are never reused]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_67

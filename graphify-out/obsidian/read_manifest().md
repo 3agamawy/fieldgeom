@@ -31,6 +31,6 @@ def read_manifest() -> list[tuple[str, str]]:
 
 ## Connections
 - [[fetch_refs.py]] - `contains` [EXTRACTED]
-- [[main()_9]] - `calls` [EXTRACTED]
+- [[main()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_64

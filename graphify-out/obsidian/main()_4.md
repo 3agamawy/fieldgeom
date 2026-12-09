@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "bench/main.cpp"
 type: "code"
-community: "Community 17"
-location: "L584"
+community: "Community 275"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_275
 ---
 
 # main()
@@ -14,29 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:584](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:584)
+in [[benchmain.cpp]] · [bench/main.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/main.cpp:77)
 
 ```cpp
 int main(int argc, char** argv) {
-  Settings settings;
-  bool good = true;
-  for (int i = 1; i < argc; ++i) {
-    const std::string arg = argv[i];
-    if (arg == "--points" && i + 1 < argc) {
-      settings.points = std::strtoull(argv[++i], nullptr, 10);
-    } else if (arg == "--check" && i + 1 < argc) {
-      settings.check = std::strtoull(argv[++i], nullptr, 10);
-    } else {
-      good = run(arg, settings) && good;
-    }
-  }
-  return good ? 0 : 1;
+  fg::bench::Registry registry;
+  // Benchmarks are added here, one registry.add(...) call each.
+  registry.add("p2.probe.bracket", [](fg::bench::Context& c) { probe_model(c, "bracket.stp"); });
+  registry.add("p2.probe.assembly",
+               [](fg::bench::Context& c) { probe_model(c, "assembly_nauo.stp"); });
+  return fg::bench::run(registry, argc, argv);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[dot-add()_2]] - `calls` [INFERRED]
+- [[benchmain.cpp]] - `contains` [EXTRACTED]
+- [[probe_model()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_275

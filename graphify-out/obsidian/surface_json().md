@@ -97,7 +97,7 @@ void surface_json(const brep::Model& m, const brep::Face& face, const ToModel& t
 <!-- context:end -->
 
 ## Connections
-- [[Face_24]] - `references` [EXTRACTED]
+- [[Face_22]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[Model_20]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
@@ -105,6 +105,6 @@ void surface_json(const brep::Model& m, const brep::Face& face, const ToModel& t
 - [[cone_ends()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[face_json()]] - `calls` [EXTRACTED]
-- [[put()_3]] - `calls` [EXTRACTED]
+- [[put()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_290

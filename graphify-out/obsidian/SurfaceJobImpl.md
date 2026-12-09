@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 249"
+community: "Community 196"
 location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_196
 ---
 
 # SurfaceJob::Impl
@@ -86,21 +86,21 @@ struct SurfaceJob::Impl final : Job::Core {
 - [[Core]] - `inherits` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
 - [[GpuUse_5]] - `references` [EXTRACTED]
-- [[Scene_16]] - `references` [EXTRACTED]
+- [[Scene_19]] - `references` [EXTRACTED]
 - [[Surface_15]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[keeper_1]] - `defines` [EXTRACTED]
+- [[keeper]] - `defines` [EXTRACTED]
 - [[mutex_4]] - `references` [EXTRACTED]
-- [[options_2]] - `defines` [EXTRACTED]
+- [[options_1]] - `defines` [EXTRACTED]
 - [[picture]] - `defines` [EXTRACTED]
 - [[picture_mutex]] - `defines` [EXTRACTED]
 - [[pictures]] - `defines` [EXTRACTED]
-- [[scene_19]] - `defines` [EXTRACTED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
-- [[surface_16]] - `defines` [EXTRACTED]
-- [[threads_6]] - `defines` [EXTRACTED]
-- [[uint64_t_21]] - `references` [EXTRACTED]
+- [[scene_15]] - `defines` [EXTRACTED]
+- [[shared_ptr_25]] - `references` [EXTRACTED]
+- [[surface_12]] - `defines` [EXTRACTED]
+- [[threads]] - `defines` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
 - [[use_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_196

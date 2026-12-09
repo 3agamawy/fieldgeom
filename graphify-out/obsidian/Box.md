@@ -67,7 +67,7 @@ struct Box {
 - [[dot-with()]] - `method` [EXTRACTED]
 - [[a_1]] - `defines` [EXTRACTED]
 - [[b_1]] - `defines` [EXTRACTED]
-- [[curve_4]] - `defines` [EXTRACTED]
+- [[curve_5]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[string_17]] - `references` [EXTRACTED]
 - [[text_1]] - `defines` [EXTRACTED]

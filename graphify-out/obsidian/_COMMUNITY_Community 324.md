@@ -25,7 +25,7 @@ Where its members come from:
 - [[far_1]] - code - include/fieldgeom/brep/brick_patch.h
 - [[low]] - code - include/fieldgeom/brep/brick_patch.h
 - [[n_6]] - code - include/fieldgeom/brep/brick_patch.h
-- [[norm()_2]] - code - include/fieldgeom/brep/brick_math.h
+- [[norm()_1]] - code - include/fieldgeom/brep/brick_math.h
 - [[operator+()_2]] - code - include/fieldgeom/brep/brick_math.h
 - [[root()_1]] - code - include/fieldgeom/brep/brick_math.h
 - [[size()]] - code - include/fieldgeom/brep/brick_math.h
@@ -48,16 +48,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 86]]
 - 10 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 341]]
 - 1 edge to [[_COMMUNITY_Community 321]]
 - 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
 - [[V3]] - degree 24, connects to 5 communities
-- [[brick_math.h]] - degree 15, connects to 5 communities
+- [[brick_math.h]] - degree 15, connects to 4 communities
 - [[FG_HD_4]] - degree 10, connects to 2 communities
 - [[PatchFootF]] - degree 7, connects to 1 community
 - [[Near]] - degree 6, connects to 1 community

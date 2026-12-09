@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 150"
+community: "Community 25"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_25
 ---
 
 # Formula
@@ -67,22 +67,22 @@ struct Formula {
 ## Connections
 - [[dot-source()]] - `method` [EXTRACTED]
 - [[dot-view()_1]] - `method` [EXTRACTED]
-- [[Edge_6]] - `references` [EXTRACTED]
+- [[Edge_13]] - `references` [EXTRACTED]
 - [[From]] - `defines` [EXTRACTED]
 - [[Shape_1]] - `contains` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
-- [[cell_2]] - `defines` [EXTRACTED]
-- [[centre]] - `defines` [EXTRACTED]
+- [[cell_3]] - `defines` [EXTRACTED]
+- [[centre_1]] - `defines` [EXTRACTED]
 - [[compileformula.h]] - `contains` [EXTRACTED]
-- [[edges_2]] - `defines` [EXTRACTED]
+- [[edges_3]] - `defines` [EXTRACTED]
 - [[grown]] - `defines` [EXTRACTED]
 - [[kPlateFrom]] - `defines` [EXTRACTED]
 - [[plates_1]] - `defines` [EXTRACTED]
 - [[shapes]] - `defines` [EXTRACTED]
 - [[spaces]] - `defines` [EXTRACTED]
-- [[steps]] - `defines` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
-- [[with_edges]] - `defines` [EXTRACTED]
+- [[steps_2]] - `defines` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
+- [[with_edges_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_25

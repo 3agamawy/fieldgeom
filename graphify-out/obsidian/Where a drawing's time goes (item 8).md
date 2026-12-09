@@ -2,7 +2,7 @@
 source_file: "docs/reports/VIEWER_FIXES.md"
 type: "document"
 community: "Community 348"
-location: "L29"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -37,7 +37,7 @@ tags:
 > by since the start (then every 3 s), so that a part drawn in under a second is not slowed by it.
 >
 
-Open in VS Code: [docs/reports/VIEWER_FIXES.md:29](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:29)
+Open in VS Code: [docs/reports/VIEWER_FIXES.md:30](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:30)
 <!-- context:end -->
 
 ## Connections

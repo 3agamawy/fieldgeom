@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 268
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SurfaceTimes]] - code - include/fieldgeom/mesh/surface.h
-- [[check_3]] - code - include/fieldgeom/mesh/surface.h
-- [[corners_3]] - code - include/fieldgeom/mesh/surface.h
-- [[crossings]] - code - include/fieldgeom/mesh/surface.h
-- [[field_2]] - code - include/fieldgeom/mesh/surface.h
-- [[grow]] - code - include/fieldgeom/mesh/surface.h
-- [[rounds]] - code - include/fieldgeom/mesh/surface.h
-- [[triangles_2]] - code - include/fieldgeom/mesh/surface.h
-- [[write]] - code - include/fieldgeom/mesh/surface.h
+- [[Settings]] - code - bench/speed_check.cpp
+- [[bricks_2]] - code - bench/speed_check.cpp
+- [[check_3]] - code - bench/speed_check.cpp
+- [[near_6]] - code - bench/speed_check.cpp
+- [[only_build]] - code - bench/speed_check.cpp
+- [[points_12]] - code - bench/speed_check.cpp
+- [[raster]] - code - bench/speed_check.cpp
+- [[reference_1]] - code - bench/speed_check.cpp
+- [[runs_3]] - code - bench/speed_check.cpp
+- [[show_gaps]] - code - bench/speed_check.cpp
+- [[threads_5]] - code - bench/speed_check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[SurfaceTimes]] - degree 10, connects to 2 communities
+- [[Settings]] - degree 14, connects to 3 communities

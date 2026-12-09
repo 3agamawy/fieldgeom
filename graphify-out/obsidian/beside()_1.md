@@ -25,7 +25,7 @@ double beside(const FaceSet::Data& d) {
 <!-- context:end -->
 
 ## Connections
-- [[Data_2]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[FaceSeton_crossing_surface()]] - `calls` [EXTRACTED]
 - [[boundary_at()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]

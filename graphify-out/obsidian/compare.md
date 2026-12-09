@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 248"
+community: "Community 87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_87
 ---
 
 # compare
@@ -20,4 +20,4 @@ tags:
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_248
+#graphify/concept #graphify/EXTRACTED #community/Community_87

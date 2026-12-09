@@ -18,6 +18,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[has_kind()]] - `references` [EXTRACTED]
-- [[is_primitive()_2]] - `references` [EXTRACTED]
+- [[is_primitive()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

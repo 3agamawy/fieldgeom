@@ -86,7 +86,7 @@ Opening comment:
 - [[cstring]] - `imports` [EXTRACTED]
 - [[dot()_4]] - `contains` [EXTRACTED]
 - [[larger()]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `contains` [EXTRACTED]
 - [[operator+()_2]] - `contains` [EXTRACTED]
 - [[root()_1]] - `contains` [EXTRACTED]
 - [[size()]] - `contains` [EXTRACTED]

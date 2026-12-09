@@ -116,7 +116,7 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[is_freeform()]] - `calls` [INFERRED]
 - [[join_vertices()]] - `calls` [EXTRACTED]
 - [[number()]] - `calls` [EXTRACTED]
-- [[patches_of()]] - `calls` [INFERRED]
+- [[patches_of()_1]] - `calls` [INFERRED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[ref()]] - `calls` [EXTRACTED]

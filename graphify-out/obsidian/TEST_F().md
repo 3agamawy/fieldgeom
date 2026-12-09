@@ -27,6 +27,9 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`ServiceTest.TheLoosestSeamsAreListed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:427)
 - [`ServiceTest.AClosedModelLeavesNothingBehind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:455): Mark 45.
 - [`ServiceTest.OnlyItsOwnPageMayAsk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:477): Mark 46.
+- [`ServiceTest.WithoutAnAddressOnlyThisComputerIsServed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:518): Item 11 of docs/plans/VIEWER_FIXES.md. Without --listen: this computer only, as before (mark 46). 127.0.0.2 stands for an address on the network: Windows answers on all of 127.x.x.x.
+- [`ServiceListen.AnAddressToListenOnIsServedWithTheKeyOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:535): With --listen: that address, with the key, from a page of that address; nothing else.
+- [`ServiceListen.EveryAddressAtOnceIsNotTaken`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:581): Every address at once would answer on every network, and no Host could be checked.
 <!-- context:end -->
 
 ## Connections
@@ -34,7 +37,6 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[dot-ended()]] - `calls` [EXTRACTED]
 - [[dot-get()_6]] - `calls` [EXTRACTED]
 - [[dot-id_of()]] - `calls` [EXTRACTED]
-- [[dot-key()_1]] - `calls` [INFERRED]
 - [[dot-load()_2]] - `calls` [EXTRACTED]
 - [[dot-post()]] - `calls` [EXTRACTED]
 - [[dot-result()_2]] - `calls` [EXTRACTED]
@@ -48,10 +50,12 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[TheLoosestSeamsAreListed]] - `references` [EXTRACTED]
 - [[TheMapFindsAStepOfATenthOfAMillimetre]] - `references` [EXTRACTED]
 - [[WhatWasNotReadIsSaid]] - `references` [EXTRACTED]
-- [[bits()_1]] - `calls` [EXTRACTED]
+- [[WithoutAnAddressOnlyThisComputerIsServed]] - `references` [EXTRACTED]
+- [[bits()]] - `calls` [EXTRACTED]
 - [[number()_7]] - `calls` [EXTRACTED]
 - [[parse()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
+- [[status_6]] - `calls` [INFERRED]
 - [[step()]] - `calls` [EXTRACTED]
 - [[stl()]] - `calls` [EXTRACTED]
 

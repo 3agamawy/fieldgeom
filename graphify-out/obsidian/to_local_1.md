@@ -30,6 +30,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:78](vscode://file/C:/Users/3agama
 - [[pipe_and_bend()]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
 - [[same()_2]] - `calls` [INFERRED]
-- [[value()_1]] - `calls` [INFERRED]
+- [[value()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_38

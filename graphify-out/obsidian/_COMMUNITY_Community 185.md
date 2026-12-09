@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # Community 185
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge_1]] - code - include/fieldgeom/brep/model.h
-- [[Model]] - code - include/fieldgeom/brep/model.h
-- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
-- [[Vertex]] - code - include/fieldgeom/brep/model.h
-- [[curve_8]] - code - include/fieldgeom/brep/model.h
-- [[curves_2]] - code - include/fieldgeom/brep/model.h
-- [[edges_3]] - code - include/fieldgeom/brep/model.h
-- [[faces_4]] - code - include/fieldgeom/brep/model.h
-- [[point_6]] - code - include/fieldgeom/brep/model.h
-- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
-- [[solids_4]] - code - include/fieldgeom/brep/model.h
-- [[source_3]] - code - include/fieldgeom/brep/model.h
-- [[source_4]] - code - include/fieldgeom/brep/model.h
-- [[spline_surfaces]] - code - include/fieldgeom/brep/model.h
-- [[splines]] - code - include/fieldgeom/brep/model.h
-- [[surfaces_1]] - code - include/fieldgeom/brep/model.h
-- [[t0_3]] - code - include/fieldgeom/brep/model.h
-- [[t1_3]] - code - include/fieldgeom/brep/model.h
-- [[v0_3]] - code - include/fieldgeom/brep/model.h
-- [[v1_3]] - code - include/fieldgeom/brep/model.h
-- [[vertices_2]] - code - include/fieldgeom/brep/model.h
+- [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-import()_3]] - code - src/step/reader.cpp
+- [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-name()]] - code - include/fieldgeom/io/source.h
+- [[dot-probe()]] - code - include/fieldgeom/io/importer.h
+- [[dot-probe()_1]] - code - tests/api_test.cpp
+- [[dot-probe()_2]] - code - src/step/reader.cpp
+- [[dot-read()_3]] - code - src/api/engine.cpp
+- [[dot-read_at()]] - code - include/fieldgeom/io/source.h
+- [[dot-size()]] - code - include/fieldgeom/io/source.h
+- [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
+- [[ByteSource]] - code - include/fieldgeom/io/source.h
+- [[Engineimport()]] - code - src/api/engine.cpp
+- [[Engineload()]] - code - src/api/engine.cpp
+- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
+- [[Importer]] - code - include/fieldgeom/io/importer.h
+- [[ImporterRegistryfind()]] - code - src/api/engine.cpp
+- [[StepImporter]] - code - src/step/reader.cpp
+- [[make_importer()]] - code - src/step/reader.cpp
+- [[max_bytes]] - code - include/fieldgeom/io/importer.h
+- [[read_all()]] - code - src/io/source.cpp
+- [[unique_ptr_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +46,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 196]]
+- 8 edges to [[_COMMUNITY_Community 88]]
+- 8 edges to [[_COMMUNITY_Community 249]]
+- 7 edges to [[_COMMUNITY_Community 152]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 215]]
+- 3 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 135]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 262]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 196]]
 
 ## Top bridge nodes
-- [[Model]] - degree 21, connects to 7 communities
-- [[Vertex]] - degree 6, connects to 3 communities
-- [[P1.1 core additions, B-rep data model, byte sources]] - degree 4, connects to 3 communities
-- [[Edge_1]] - degree 11, connects to 2 communities
+- [[ByteSource]] - degree 20, connects to 6 communities
+- [[Engineload()]] - degree 12, connects to 5 communities
+- [[ImportOptions]] - degree 11, connects to 5 communities
+- [[dot-read()_3]] - degree 10, connects to 5 communities
+- [[Importer]] - degree 11, connects to 4 communities

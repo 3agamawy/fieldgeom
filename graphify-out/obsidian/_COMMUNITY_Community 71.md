@@ -32,13 +32,13 @@ Where its members come from:
 - [[NullContextNeverCancels]] - code
 - [[SeverityNames]] - code
 - [[StandardExamples]] - code
-- [[TEST()_31]] - code - tests/core_test.cpp
+- [[TEST()_32]] - code - tests/core_test.cpp
 - [[bytes_of()]] - code - tests/core_test.cpp
 - [[mt19937_64_13]] - code
 - [[random_vec()]] - code - tests/core_test.cpp
 - [[span_30]] - code
 - [[string_101]] - code
-- [[uint8_t_6]] - code
+- [[uint8_t_7]] - code
 - [[uniform()_1]] - code - tests/core_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -54,13 +54,13 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[TEST()_31]] - degree 31, connects to 9 communities
+- [[TEST()_32]] - degree 31, connects to 9 communities
 - [[random_vec()]] - degree 5, connects to 2 communities
 - [[bytes_of()]] - degree 5, connects to 1 community
 - [[uniform()_1]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 25
 ---
 
 # Community 152
 
-**Members:** 23 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-CrossingSearch()]] - code - src/brep/face_set_build.cpp
-- [[dot-build_with()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-look()]] - code - src/brep/face_set_build.cpp
-- [[CrossingSearch]] - code - src/brep/face_set_build.cpp
-- [[FaceSet_5]] - code
-- [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
-- [[FaceSetbuild_with()]] - code - src/brep/face_set_build.cpp
-- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
-- [[box_]] - code - src/brep/face_set_build.cpp
-- [[edge_gap]] - code - include/fieldgeom/brep/check.h
-- [[extent_max]] - code - include/fieldgeom/brep/check.h
-- [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[face_gap()]] - code - src/brep/face_set_build.cpp
-- [[faces__2]] - code - src/brep/face_set_build.cpp
-- [[has_extent]] - code - include/fieldgeom/brep/check.h
-- [[leaves_]] - code - src/brep/face_set_build.cpp
-- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
-- [[on_faces_]] - code - src/brep/face_set_build.cpp
-- [[shared_ptr_10]] - code
-- [[size_]] - code - src/brep/face_set_build.cpp
-- [[size_t_11]] - code
-- [[solids_3]] - code - include/fieldgeom/brep/check.h
-- [[vertex_gap]] - code - include/fieldgeom/brep/check.h
+- [[dot-Builder()_1]] - code - src/api/scene.cpp
+- [[dot-Share()]] - code - src/api/engine.cpp
+- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
+- [[dot-cancelled()_2]] - code - src/api/engine.cpp
+- [[dot-cancelled()_4]] - code - src/core/job.cpp
+- [[dot-import()_2]] - code - tests/api_test.cpp
+- [[dot-report()]] - code - include/fieldgeom/core/job.h
+- [[dot-report()_5]] - code - src/core/job.cpp
+- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
+- [[DesignFacesget()]] - code - src/api/scene.cpp
+- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
+- [[JobContext]] - code - include/fieldgeom/core/job.h
+- [[NullJobContext]] - code - src/core/job.cpp
+- [[Scene_9]] - code
+- [[Share]] - code - src/api/engine.cpp
+- [[build_scene()]] - code - src/api/scene.cpp
+- [[describe()]] - code - src/api/scene.cpp
+- [[from_]] - code - src/api/engine.cpp
+- [[job.cpp]] - code - src/core/job.cpp
+- [[null_job_context()]] - code - src/core/job.cpp
+- [[shape_scene()]] - code - src/api/scene.cpp
+- [[shared_ptr_12]] - code
+- [[string_view_8]] - code
+- [[string_view_9]] - code
+- [[to_]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,27 +48,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 151]]
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 185]]
+- 7 edges to [[_COMMUNITY_Community 137]]
+- 5 edges to [[_COMMUNITY_Community 123]]
+- 5 edges to [[_COMMUNITY_Community 150]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 212]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 329]]
+- 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 263]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 262]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[FaceSetbuild_with()]] - degree 16, connects to 8 communities
-- [[CrossingSearch]] - degree 15, connects to 6 communities
-- [[ModelCheck]] - degree 16, connects to 5 communities
-- [[dot-look()]] - degree 7, connects to 5 communities
-- [[FaceSetbuild()]] - degree 8, connects to 4 communities
+- [[JobContext]] - degree 39, connects to 18 communities
+- [[dot-import()_2]] - degree 9, connects to 4 communities
+- [[shape_scene()]] - degree 10, connects to 3 communities
+- [[Scene_9]] - degree 8, connects to 3 communities
+- [[build_scene()]] - degree 6, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/determinism_test.cpp"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 267"
-location: "L105"
+community: "Community 189"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/Community_189
 ---
 
 # points_around()
@@ -14,22 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[determinism_test.cpp]] · [tests/determinism_test.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:105)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:103)
 
 ```cpp
-// Points in the box and around it, from the generator's own integers: no library decides how
-// they become numbers.
-std::vector<fg::Vec3> points_around(const fg::Box3& box, int count, std::uint64_t seed) {
-  std::mt19937_64 rng(seed);
+// Half of the points anywhere around the part, half close to its surface.
+std::vector<Vec3> points_around(const fg::boundary::Table& t, int count) {
+  std::mt19937_64 rng(0x5eed'7ab1);
   const auto unit = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
-  const fg::Vec3 size = box.hi - box.lo;
+  const fg::Box3 box = t.solid->info().bounds;
+  const Vec3 size = box.hi - box.lo;
   const double more = 0.2 * std::max({size.x, size.y, size.z});
-  std::vector<fg::Vec3> out;
+  std::vector<Vec3> out;
   for (int i = 0; i < count; ++i) {
-    const double x = box.lo.x - more + unit() * (size.x + 2.0 * more);
-    const double y = box.lo.y - more + unit() * (size.y + 2.0 * more);
-    const double z = box.lo.z - more + unit() * (size.z + 2.0 * more);
-    out.push_back({x, y, z});
+    Vec3 p = box.lo - Vec3{more, more, more} +
+             Vec3{unit() * (size.x + 2.0 * more), unit() * (size.y + 2.0 * more),
+                  unit() * (size.z + 2.0 * more)};
+    if (i % 2 == 1) {
+      const double near = more * std::pow(10.0, -5.0 * unit());
+      p = t.solid->eval(p).closest.mid() +
+          near * Vec3{2.0 * unit() - 1.0, 2.0 * unit() - 1.0, 2.0 * unit() - 1.0};
+    }
+    out.push_back(p);
   }
   return out;
 }
@@ -37,11 +42,12 @@ std::vector<fg::Vec3> points_around(const fg::Box3& box, int count, std::uint64_
 <!-- context:end -->
 
 ## Connections
-- [[Box3]] - `references` [EXTRACTED]
+- [[FaceSet_1]] - `references` [INFERRED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[Table]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[determinism_test.cpp]] - `contains` [EXTRACTED]
-- [[digest_of()]] - `calls` [EXTRACTED]
-- [[uint64_t_24]] - `references` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
+- [[boundary_test.cpp]] - `contains` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_267
+#graphify/code #graphify/EXTRACTED #community/Community_189

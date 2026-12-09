@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 193"
+community: "Community 131"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_131
 ---
 
 # .operator=()
@@ -26,6 +26,6 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:105](vscode://file/C:/Users/3
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
-- [[since()_3]] - `calls` [EXTRACTED]
+- [[since()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_131

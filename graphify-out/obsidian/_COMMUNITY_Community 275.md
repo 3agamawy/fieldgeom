@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 275
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-no_faces()]] - code - include/fieldgeom/api/scene.h
-- [[DESIGNS]] - document - docs/reports/DESIGNS.md
-- [[How a design is answered]] - document - docs/reports/DESIGNS.md
-- [[Parts designed here exact distances, on the GPU]] - document - docs/reports/DESIGNS.md
-- [[Result_6]] - document - docs/reports/DESIGNS.md
-- [[What it does not do_1]] - document - docs/reports/DESIGNS.md
-- [[one_of_everything()]] - code - tests/shape_test.cpp
+- [[dot-add()_2]] - code - bench/harness.h
+- [[dot-metric()]] - code - bench/harness.h
+- [[dot-no_accuracy()]] - code - bench/harness.h
+- [[Context_3]] - code
+- [[function_8]] - code
+- [[main()_4]] - code - bench/main.cpp
+- [[probe_model()]] - code - bench/main.cpp
+- [[string_view_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 329]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 271]]
+- 2 edges to [[_COMMUNITY_Community 251]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[one_of_everything()]] - degree 6, connects to 3 communities
-- [[dot-no_faces()]] - degree 2, connects to 1 community
+- [[dot-add()_2]] - degree 5, connects to 3 communities
+- [[probe_model()]] - degree 6, connects to 2 communities
+- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[string_view_18]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 38"
+community: "Community 44"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_44
 ---
 
 # Box3
@@ -99,16 +99,16 @@ struct Box3 {
 - [[finite()_1]] - `references` [EXTRACTED]
 - [[follow()_1]] - `references` [EXTRACTED]
 - [[followed()]] - `references` [EXTRACTED]
-- [[grown()_2]] - `references` [EXTRACTED]
 - [[grown()_3]] - `references` [EXTRACTED]
+- [[grown()_2]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
-- [[hi_20]] - `defines` [EXTRACTED]
-- [[holds()]] - `references` [EXTRACTED]
+- [[hi_21]] - `defines` [EXTRACTED]
 - [[holds()_1]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[holds()]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[lo_21]] - `defines` [EXTRACTED]
+- [[lo_22]] - `defines` [EXTRACTED]
 - [[make_points()_1]] - `references` [EXTRACTED]
 - [[make_points()]] - `references` [EXTRACTED]
 - [[meet()_1]] - `references` [EXTRACTED]
@@ -117,10 +117,10 @@ struct Box3 {
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
 - [[placed()_1]] - `references` [EXTRACTED]
 - [[plane_cylinder()]] - `references` [EXTRACTED]
-- [[points_around()]] - `references` [EXTRACTED]
+- [[points_around()_1]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
 - [[size_of()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_44

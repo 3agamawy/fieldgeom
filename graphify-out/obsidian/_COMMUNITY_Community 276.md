@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A changed design without starting over]] - document - docs/reports/SIMULATE.md
-- [[Doubtful spots]] - document - docs/reports/SIMULATE.md
-- [[SIMULATE]] - document - docs/reports/SIMULATE.md
-- [[Small changes with a fixture, and simulations an AI can call]] - document - docs/reports/SIMULATE.md
-- [[Three ways in]] - document - docs/reports/SIMULATE.md
-- [[Versions and simulations a second]] - document - docs/reports/SIMULATE.md
-- [[What it does not do_2]] - document - docs/reports/SIMULATE.md
+- [[Part_1]] - code - bench/freeform_trial.h
+- [[centre_4]] - code - bench/freeform_trial.h
+- [[nodes_4]] - code - bench/freeform_trial.h
+- [[pieces_3]] - code - bench/freeform_trial.h
+- [[side_nodes]] - code - bench/freeform_trial.h
+- [[sides_2]] - code - bench/freeform_trial.h
+- [[vector_70]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 282]]
+- 1 edge to [[_COMMUNITY_Community 339]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[SIMULATE]] - degree 2, connects to 1 community
+- [[Part_1]] - degree 11, connects to 4 communities
