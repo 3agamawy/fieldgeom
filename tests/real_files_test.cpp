@@ -12,6 +12,7 @@
 #include <map>
 #include <memory>
 #include <random>
+#include <set>
 #include <sstream>
 #include <string>
 #include <system_error>
@@ -26,6 +27,7 @@
 #include "fieldgeom/brep/bricks.h"
 #include "fieldgeom/brep/check.h"
 #include "fieldgeom/brep/face_set.h"
+#include "fieldgeom/brep/fingerprint.h"
 #include "fieldgeom/brep/tessellate.h"
 #include "fieldgeom/core/diagnostic.h"
 #include "fieldgeom/core/job.h"
@@ -490,6 +492,150 @@ TEST(RealFiles, ABoundForEachPlaceHoldsOnPublicParts) {
       static_cast<unsigned long long>(bricks_missed_whole));
   EXPECT_EQ(missed, 0U);
   EXPECT_EQ(bricks_missed, 0U);
+}
+
+// plans/VIEWER_FIXES.md, item 6, on public files. Of the solids of samples/benchcad with a freeform
+// face, every one that is closed and has all its faces evaluated gets a full code. On the first 10
+// of those with at most 300 faces, in the order of the names: 20 moves each keep the code; every
+// control point (at most 40 a solid) moved by 0.001 mm changes it; and the equation, read back,
+// gives the engine's distances within both stated bounds and 0.000001 mm more (the text gives
+// places to that) at 1,000 points. One line of totals, never a line per file.
+TEST(RealFiles, FreeformPublicPartsHaveAFullFingerprint) {
+  // Few of these files have freeform faces: all of them are read, in order, until 10 are found.
+  std::vector<fs::path> files;
+  std::error_code ec;
+  const fs::path root = fs::path(FG_SAMPLES_DIR) / "benchcad";
+  for (fs::recursive_directory_iterator it(root, ec), end; !ec && it != end; it.increment(ec)) {
+    const std::string ext = it->path().extension().string();
+    if (it->is_regular_file(ec) && (ext == ".step" || ext == ".stp")) files.push_back(it->path());
+  }
+  std::sort(files.begin(), files.end());
+  if (files.empty()) GTEST_SKIP() << "no STEP files under samples/benchcad";
+  std::size_t read_files = 0;
+  namespace brep = fg::brep;
+  constexpr double kChange = 0.001;
+  constexpr double kText = 1e-6;
+  std::mt19937_64 rng(0x5eed'f6f6);
+  const auto any = [&] { return static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0; };
+  const auto place = [&] {
+    fg::Frame3 f;
+    double skew = 0.0;
+    while (!fg::make_frame({1000.0 * any(), 1000.0 * any(), 1000.0 * any()}, {any(), any(), any()},
+                           {any(), any(), any()}, f, skew)) {
+    }
+    return f;
+  };
+  const auto engine = fg::api::Engine::create();
+  std::uint64_t freeform = 0, whole = 0, full = 0, chosen = 0, moves = 0, moved_other = 0;
+  std::uint64_t changes = 0, missed = 0, points = 0, outside = 0, same_back = 0;
+  double worst = 0.0;
+  for (const fs::path& path : files) {
+    if (chosen == 10) break;
+    ++read_files;
+    const auto job = engine->import_file(path.string());
+    ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
+    const fg::io::ImportResult& r = job->result();
+    for (const fg::io::Part& part : r.parts) {
+      const brep::Model& m = part.model;
+      for (std::uint32_t solid = 0; solid < m.solids.size(); ++solid) {
+        std::size_t faces = 0;
+        bool any_freeform = false;
+        bool all_told = true;
+        bool closed = true;
+        std::set<std::uint32_t> surfaces;
+        for (const brep::Shell& shell : m.solids[solid].shells) {
+          closed = closed && shell.closed;
+          for (const std::uint32_t f : shell.faces) {
+            ++faces;
+            const brep::Surface& s = m.surfaces[m.faces[f].surface];
+            any_freeform = any_freeform || brep::is_freeform(m, s);
+            all_told = all_told && brep::is_exact(m, m.faces[f]);
+            if (brep::is_freeform(m, s)) surfaces.insert(m.faces[f].surface);
+          }
+        }
+        if (!any_freeform) continue;
+        ++freeform;
+        const brep::Fingerprint print = brep::fingerprint(m, solid);
+        if (!closed || !all_told) continue;
+        ++whole;
+        full += print.complete && !print.code.starts_with("FG1-PART-") ? 1 : 0;
+        if (!print.complete || chosen == 10 || faces > 300) continue;
+        ++chosen;
+        for (int i = 0; i < 20; ++i, ++moves) {
+          const brep::Model there = brep::in_frame(m, solid, place());
+          moved_other += brep::fingerprint(there, 0).code != print.code ? 1 : 0;
+        }
+        // Control points of the surfaces and of the curves they sweep.
+        std::size_t here = 0;
+        for (const std::uint32_t i : surfaces) {
+          const brep::Surface& s = m.surfaces[i];
+          brep::Model c = m;
+          std::vector<fg::Vec3>* list = nullptr;
+          if (s.kind == brep::SurfaceKind::BSpline) {
+            list = &c.spline_surfaces[s.spline].points;
+          } else if (m.curves[s.curve].kind == brep::CurveKind::BSpline) {
+            list = &c.splines[m.curves[s.curve].spline].points;
+          }
+          if (list == nullptr) continue;
+          const fg::Vec3 way = fg::Vec3{any(), any(), any()};
+          for (std::size_t k = 0; k < list->size() && here < 40; k += 1 + list->size() / 8) {
+            const fg::Vec3 was = (*list)[k];
+            (*list)[k] = was + (kChange / fg::norm(way)) * way;
+            ++changes;
+            ++here;
+            missed += brep::fingerprint(c, solid).code == print.code ? 1 : 0;
+            (*list)[k] = was;
+          }
+        }
+        brep::Model read;
+        std::string why;
+        ASSERT_TRUE(brep::read_equation(print.equation, read, why)) << why;
+        fg::Diagnostics about;
+        const brep::ModelCheck check = brep::check(read, -1.0, about);
+        const auto equation =
+            brep::FaceSet::build(read, 0, check.solids[0].measured_tolerance, about);
+        fg::Diagnostics found;
+        const auto reference =
+            brep::FaceSet::build(m, solid, part.check.solids[solid].measured_tolerance, found);
+        same_back += brep::fingerprint(read, 0).code == print.code ? 1 : 0;
+        const fg::Box3 box = reference->info().bounds;
+        const fg::Vec3 size = box.hi - box.lo;
+        for (int i = 0; i < 1000; ++i) {
+          const fg::Vec3 p =
+              0.5 * (box.lo + box.hi) +
+              fg::Vec3{0.8 * size.x * any(), 0.8 * size.y * any(), 0.8 * size.z * any()};
+          const brep::FaceSetSample a = reference->eval(p);
+          const brep::FaceSetSample b = equation->eval(fg::to_local(print.frame, p));
+          if (!(a.lower_ok && a.upper_ok)) continue;
+          ++points;
+          const bool apart = !(b.lower_ok && b.upper_ok) || a.value.lo() > b.value.hi() + kText ||
+                             b.value.lo() - kText > a.value.hi();
+          outside += apart ? 1 : 0;
+          if (b.lower_ok && b.upper_ok) {
+            worst = std::max(worst, std::fabs(a.value.mid() - b.value.mid()));
+          }
+        }
+      }
+    }
+  }
+  std::printf(
+      "[ measured ] item 6 on %zu public files: %llu solids with a freeform face, %llu of them "
+      "closed with every face evaluated, %llu of those with a full code. On %llu solids: %llu "
+      "moves, %llu with another code; %llu control points moved by 0.001 mm, %llu missed; the "
+      "equation at %llu points, %llu outside the stated bounds, largest difference %.3g mm; read "
+      "back, %llu of %llu give the same code\n",
+      read_files, static_cast<unsigned long long>(freeform), static_cast<unsigned long long>(whole),
+      static_cast<unsigned long long>(full), static_cast<unsigned long long>(chosen),
+      static_cast<unsigned long long>(moves), static_cast<unsigned long long>(moved_other),
+      static_cast<unsigned long long>(changes), static_cast<unsigned long long>(missed),
+      static_cast<unsigned long long>(points), static_cast<unsigned long long>(outside), worst,
+      static_cast<unsigned long long>(same_back), static_cast<unsigned long long>(chosen));
+  EXPECT_EQ(full, whole);
+  EXPECT_EQ(chosen, 10U);
+  EXPECT_EQ(moved_other, 0U);
+  EXPECT_GT(changes, 0U);
+  EXPECT_EQ(missed, 0U);
+  EXPECT_EQ(outside, 0U);
 }
 
 }  // namespace

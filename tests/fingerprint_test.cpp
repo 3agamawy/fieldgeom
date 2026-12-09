@@ -368,9 +368,11 @@ TEST(Fingerprint, TheEquationGivesTheDistancesOfTheEngine) {
             << " points: largest difference " << worst << " mm\n";
 }
 
-// Mark 4.
+// Mark 4. A B-spline curve without its points, one with a negative weight, a face that is not
+// there.
 TEST(Fingerprint, APartThatIsNotAllThereSaysSo) {
-  for (const char* file : {"bracket_bspline.stp", "box_bspline.stp", "box_missing_face.stp"}) {
+  for (const char* file :
+       {"sphere_bands_no_points.stp", "sphere_bands_negative_weight.stp", "box_missing_face.stp"}) {
     const Model m = model_of(file);
     const Fingerprint print = fingerprint(m, 0);
     EXPECT_FALSE(print.complete) << file;
@@ -385,12 +387,173 @@ TEST(Fingerprint, APartThatIsNotAllThereSaysSo) {
   }
 }
 
+// plans/VIEWER_FIXES.md, item 6: freeform faces are in the equation and in the code. A B-spline
+// surface, the same with B-spline edges, and a surface of revolution.
+const char* const kFreeform[] = {"box_bspline.stp", "bracket_bspline.stp", "cylinder_swept.stp"};
+
+TEST(Fingerprint, APartWithFreeformFacesHasAFullOneThatMovesWithIt) {
+  std::mt19937_64 rng(kSeed + 5);
+  for (const char* file : kFreeform) {
+    const Model m = model_of(file);
+    const Fingerprint here = fingerprint(m, 0);
+    EXPECT_TRUE(here.complete) << file << ": " << here.missing;
+    EXPECT_TRUE(here.code.starts_with("FG1-") && !here.code.starts_with("FG1-PART-"))
+        << file << ": " << here.code;
+    EXPECT_NE(here.equation.find("status complete\n"), std::string::npos) << file;
+    for (int i = 0; i < 20; ++i) {
+      EXPECT_EQ(fingerprint(in_frame(m, 0, any_place(rng, 1000.0)), 0).code, here.code) << file;
+    }
+  }
+}
+
+// One control point of a freeform surface or of the curve it sweeps, 0.001 mm away.
+TEST(Fingerprint, EveryControlPointOfAFreeformFaceCounts) {
+  std::size_t changes = 0;
+  std::size_t missed = 0;
+  std::mt19937_64 rng(kSeed + 6);
+  const auto moved = [&](std::vector<Vec3>& points, std::size_t k) {
+    Vec3 way{any(rng), any(rng), any(rng)};
+    points[k] = points[k] + (kChange / norm(way)) * way;
+  };
+  for (const char* file : kFreeform) {
+    const Model m = model_of(file);
+    for (std::uint32_t solid = 0; solid < m.solids.size(); ++solid) {
+      const std::string code = fingerprint(m, solid).code;
+      const auto expect_other = [&](const Model& changed, const std::string& what) {
+        ++changes;
+        if (fingerprint(changed, solid).code != code) return;
+        if (++missed <= 10) ADD_FAILURE() << file << ": the same code after a change of " << what;
+      };
+      std::set<std::uint32_t> mine;
+      for (const brep::Shell& shell : m.solids[solid].shells) {
+        for (const std::uint32_t f : shell.faces) mine.insert(m.faces[f].surface);
+      }
+      for (const std::uint32_t i : mine) {
+        const brep::Surface& s = m.surfaces[i];
+        const std::string name = "surface " + std::to_string(i) + ", point ";
+        if (s.kind == brep::SurfaceKind::BSpline) {
+          for (std::size_t k = 0; k < m.spline_surfaces[s.spline].points.size(); ++k) {
+            Model c = m;
+            moved(c.spline_surfaces[s.spline].points, k);
+            expect_other(c, name + std::to_string(k));
+          }
+        } else if (s.kind == brep::SurfaceKind::Revolution ||
+                   s.kind == brep::SurfaceKind::Extrusion) {
+          const brep::Curve& k = m.curves[s.curve];
+          if (k.kind == brep::CurveKind::BSpline) {
+            for (std::size_t j = 0; j < m.splines[k.spline].points.size(); ++j) {
+              Model c = m;
+              moved(c.splines[k.spline].points, j);
+              expect_other(c, name + std::to_string(j) + " of its curve");
+            }
+          } else {
+            // Away from the axis of a revolution, across the way of an extrusion.
+            Vec3 way = s.kind == brep::SurfaceKind::Revolution ? k.frame.origin - s.frame.origin
+                       : k.kind == brep::CurveKind::Line       ? cross(s.frame.z, k.frame.x)
+                                                               : k.frame.x;
+            way = way - dot(way, s.frame.z) * s.frame.z;
+            if (!(norm(way) > 1e-9)) continue;
+            Model c = m;
+            c.curves[s.curve].frame.origin = k.frame.origin + (kChange / norm(way)) * way;
+            expect_other(c, "surface " + std::to_string(i) + ", the place of its curve");
+          }
+        }
+      }
+    }
+  }
+  std::cout << "[ measured ] " << changes << " control points moved by 0.001 mm, " << missed
+            << " missed\n";
+  EXPECT_GT(changes, 0U);
+}
+
+// Where round its axis the curve of a revolution lies, and where along its way the curve of an
+// extrusion lies, says nothing about the shape.
+TEST(Fingerprint, WhereASweptCurveIsWrittenDoesNotMatter) {
+  const Model m = model_of("cylinder_swept.stp");
+  std::size_t tried = 0;
+  for (std::uint32_t solid = 0; solid < m.solids.size(); ++solid) {
+    const std::string code = fingerprint(m, solid).code;
+    Model c = m;
+    for (const brep::Shell& shell : m.solids[solid].shells) {
+      for (const std::uint32_t f : shell.faces) {
+        const brep::Surface& s = m.surfaces[m.faces[f].surface];
+        brep::Curve& k = c.curves[s.curve];
+        if (s.kind == brep::SurfaceKind::Revolution) {
+          // 37 degrees round z, which is the axis here.
+          const double a = 37.0 * 3.14159265358979323846 / 180.0;
+          const auto turn = [&](Vec3 v) {
+            return Vec3{std::cos(a) * v.x - std::sin(a) * v.y,
+                        std::sin(a) * v.x + std::cos(a) * v.y, v.z};
+          };
+          ASSERT_LT(norm(cross(s.frame.z, Vec3{0, 0, 1})), 1e-12);
+          ASSERT_LT(norm(cross(s.frame.origin, Vec3{0, 0, 1})), 1e-12);
+          k.frame = Frame3{turn(k.frame.origin), turn(k.frame.x), turn(k.frame.y), turn(k.frame.z)};
+          ++tried;
+        } else if (s.kind == brep::SurfaceKind::Extrusion) {
+          k.frame.origin = k.frame.origin + 3.0 * s.frame.z;
+          ++tried;
+        }
+      }
+    }
+    EXPECT_EQ(fingerprint(c, solid).code, code) << "solid " << solid;
+  }
+  EXPECT_EQ(tried, 2U);
+}
+
+// Mark 3 for freeform faces. The text gives every place to 0.000001 mm, so the solid it describes
+// lies that close to the engine's: the two answers, each with its stated bound and that much more,
+// must overlap.
+TEST(Fingerprint, TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine) {
+  constexpr double kText = 1e-6;
+  std::size_t points = 0;
+  std::size_t same_code = 0;
+  double worst = 0.0;
+  double widest = 0.0;
+  for (const char* file : kFreeform) {
+    const fg::io::ImportResult r = import_step(file);
+    const Model& m = r.parts[0].model;
+    fg::Diagnostics found;
+    const auto engine =
+        brep::FaceSet::build(m, 0, r.parts[0].check.solids[0].measured_tolerance, found);
+    const Fingerprint print = fingerprint(m, 0);
+    Model read;
+    std::string why;
+    ASSERT_TRUE(read_equation(print.equation, read, why)) << file << ": " << why;
+    fg::Diagnostics about;
+    const brep::ModelCheck check = brep::check(read, -1.0, about);
+    EXPECT_FALSE(about.has_errors()) << file;
+    const auto equation = brep::FaceSet::build(read, 0, check.solids[0].measured_tolerance, about);
+    same_code += fingerprint(read, 0).code == print.code ? 1 : 0;
+    const fg::Box3 box = engine->info().bounds;
+    const Vec3 size = box.hi - box.lo;
+    std::mt19937_64 rng(kSeed + 7);
+    for (int i = 0; i < 1000; ++i) {
+      const Vec3 p =
+          0.5 * (box.lo + box.hi) +
+          Vec3{0.8 * size.x * any(rng), 0.8 * size.y * any(rng), 0.8 * size.z * any(rng)};
+      const brep::FaceSetSample a = engine->eval(p);
+      const brep::FaceSetSample b = equation->eval(to_local(print.frame, p));
+      ASSERT_TRUE(a.lower_ok && a.upper_ok && b.lower_ok && b.upper_ok) << file;
+      EXPECT_LE(a.value.lo(), b.value.hi() + kText) << file;
+      EXPECT_LE(b.value.lo() - kText, a.value.hi()) << file;
+      worst = std::max(worst, std::fabs(a.value.mid() - b.value.mid()));
+      widest = std::max({widest, a.value.rad(), b.value.rad()});
+      ++points;
+    }
+  }
+  std::cout << "[ measured ] freeform: the equation against the engine at " << points
+            << " points: largest difference " << worst << " mm, widest half bound " << widest
+            << " mm. Read back, " << same_code << " of " << std::size(kFreeform)
+            << " give the same code\n";
+}
+
 // A damaged text is refused or gives some other solid. It never does anything worse.
 TEST(Fingerprint, ADamagedTextDoesNoHarm) {
   std::mt19937_64 rng(kSeed + 4);
   std::size_t refused = 0;
   std::size_t tried = 0;
-  for (const char* file : {"bracket.stp", "sphere_bands.stp", "cylinder_cut.stp", "torus.stp"}) {
+  for (const char* file : {"bracket.stp", "sphere_bands.stp", "cylinder_cut.stp", "torus.stp",
+                           "box_bspline.stp", "cylinder_swept.stp"}) {
     const std::string text = fingerprint(model_of(file), 0).equation;
     for (int i = 0; i < 2000; ++i) {
       std::string bad = text;

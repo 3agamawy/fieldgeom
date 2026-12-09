@@ -30,6 +30,21 @@ const char* const kMeaning =
     "#   cone      (|(p - o) x z| - r) cos(angle) - ((p - o).z) sin(angle)\n"
     "#   sphere    |p - o| - r\n"
     "#   torus     sqrt((|(p - o) x z| - R)^2 + ((p - o).z)^2) - r\n"
+    "# A freeform face has no closed f(p): |f(p)| is the distance from p to its surface S, with "
+    "the\n"
+    "# sign of (p - S).n at the nearest point of S, n the normal of S there:\n"
+    "#   bspline     S(u, v) = sum N_i(u) M_j(v) w_ij P_ij / sum N_i(u) M_j(v) w_ij, N and M the\n"
+    "#               B-spline bases of the degrees and knots in u and in v, the points P_ij row "
+    "after\n"
+    "#               row (u from row to row, v within a row), every w_ij 1 when no weights are "
+    "given.\n"
+    "#               n = dS/du x dS/dv\n"
+    "#   revolution  its curve turned about the axis through o along z. n = (the way it turns,\n"
+    "#               counterclockwise round z) x (the way the curve runs)\n"
+    "#   extrusion   its curve moved along z. n = (the way the curve runs) x z\n"
+    "# The curve of a swept face: a line from o along x, a circle or an ellipse that starts on x, "
+    "or a\n"
+    "# spline with its points, weights and knots as above.\n"
     "# An edge runs from its first corner to its second. Circles and ellipses run "
     "counterclockwise\n"
     "# round z. After ':' come the edges of a face, one loop after the other with '|' between. "
@@ -53,6 +68,39 @@ std::string plain(const std::vector<double>& list) {
   std::string t = "(";
   for (const double v : list) t += (t.size() == 1 ? "" : ", ") + number(v, 1e12);
   return t + ")";
+}
+std::string points_text(const std::vector<Vec3>& points) {
+  std::string t = "(";
+  for (std::size_t i = 0; i < points.size(); ++i) {
+    const Vec3& p = points[i];
+    t += (i == 0 ? "" : ", ") + mm(p.x) + ", " + mm(p.y) + ", " + mm(p.z);
+  }
+  return t + ")";
+}
+// After the degree (and an edge's parameters).
+std::string spline_numbers(const std::vector<double>& knots, const std::vector<double>& weights,
+                           const std::vector<Vec3>& points) {
+  return " knots=" + plain(knots) + (weights.empty() ? "" : " weights=" + plain(weights)) +
+         " points=" + points_text(points);
+}
+
+// The curve a surface of revolution or extrusion sweeps.
+std::string swept_text(const Model& m, const Curve& c) {
+  const std::string o = " o=" + place(c.frame.origin);
+  const std::string axes = o + " x=" + way(c.frame.x) + " z=" + way(c.frame.z);
+  switch (c.kind) {
+    case CurveKind::Line:
+      return "line" + o + " x=" + way(c.frame.x / norm(c.frame.x));
+    case CurveKind::Circle:
+      return "circle" + axes + " r=" + mm(c.params[0]);
+    case CurveKind::Ellipse:
+      return "ellipse" + axes + " a=" + mm(c.params[0]) + " b=" + mm(c.params[1]);
+    default:
+      break;
+  }
+  if (c.kind != CurveKind::BSpline || !has_data(m, c)) return "?";
+  const BSplineCurve& b = m.splines[c.spline];
+  return "spline degree=" + std::to_string(b.degree) + spline_numbers(b.knots, b.weights, b.points);
 }
 
 std::string edge_text(const Model& m, const Edge& e) {
@@ -81,14 +129,8 @@ std::string edge_text(const Model& m, const Edge& e) {
       break;
   }
   const BSplineCurve& b = m.splines[c.spline];
-  std::string t = "spline degree=" + std::to_string(b.degree) + " t=" + plain({e.t0, e.t1}) +
-                  " knots=" + plain(b.knots) +
-                  (b.weights.empty() ? "" : " weights=" + plain(b.weights)) + " points=(";
-  for (std::size_t i = 0; i < b.points.size(); ++i) {
-    const Vec3& p = b.points[i];
-    t += (i == 0 ? "" : ", ") + mm(p.x) + ", " + mm(p.y) + ", " + mm(p.z);
-  }
-  return t + ")" + ends;
+  return "spline degree=" + std::to_string(b.degree) + " t=" + plain({e.t0, e.t1}) +
+         spline_numbers(b.knots, b.weights, b.points) + ends;
 }
 
 std::string surface_text(const Model& m, const Face& f) {
@@ -112,8 +154,21 @@ std::string surface_text(const Model& m, const Face& f) {
     case SurfaceKind::Torus:
       return sign + "torus" + axis + " R=" + mm(s.params[0]) + " r=" + mm(s.params[1]);
     default:
-      return std::string("? ") + to_string(s.kind);
+      break;
   }
+  if (!is_freeform(m, s)) return std::string("? ") + to_string(s.kind);
+  if (s.kind == SurfaceKind::Revolution) {
+    return sign + "revolution" + axis + " curve=" + swept_text(m, m.curves[s.curve]);
+  }
+  if (s.kind == SurfaceKind::Extrusion) {
+    return sign + "extrusion z=" + way(s.frame.z) + " curve=" + swept_text(m, m.curves[s.curve]);
+  }
+  const BSplineSurface& b = m.spline_surfaces[s.spline];
+  return sign + "bspline degrees=(" + std::to_string(b.degree_u) + ", " +
+         std::to_string(b.degree_v) + ") rows=" + std::to_string(b.rows) +
+         " knots_u=" + plain(b.knots_u) + " knots_v=" + plain(b.knots_v) +
+         (b.weights.empty() ? "" : " weights=" + plain(b.weights)) +
+         " points=" + points_text(b.points);
 }
 
 // One line of an equation, read from left to right. After the first thing that does not fit
@@ -190,10 +245,19 @@ class Line {
   bool good_ = true;
 };
 
-void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
+bool knots_ok(const std::vector<double>& k) {
+  return !k.empty() && std::is_sorted(k.begin(), k.end()) && k.front() < k.back();
+}
+bool weights_ok(const std::vector<double>& w, std::size_t n) {
+  return w.empty() ||
+         (w.size() == n && std::all_of(w.begin(), w.end(), [](double v) { return v > 0.0; }));
+}
+
+// The parameters `t` come only with an edge.
+void read_spline(Line& line, Model& m, Curve& c, Edge* e) {
   BSplineCurve b;
   const double degree = line.number("degree=");
-  const std::vector<double> t = line.list("t=");
+  const std::vector<double> t = e != nullptr ? line.list("t=") : std::vector<double>{0.0, 1.0};
   b.knots = line.list("knots=");
   if (line.take("weights=")) b.weights = line.list("");
   const std::vector<double> p = line.list("points=");
@@ -201,10 +265,8 @@ void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
   if (!line.good() || !(degree >= 1.0 && degree <= kMaxCurveDegree) ||
       degree != std::floor(degree) || t.size() != 2 || t[0] == t[1] || p.size() % 3 != 0 ||
       static_cast<double>(n) <= degree ||
-      b.knots.size() != n + static_cast<std::size_t>(degree) + 1 ||
-      (!b.weights.empty() && b.weights.size() != n) ||
-      !std::is_sorted(b.knots.begin(), b.knots.end()) || !(b.knots.front() < b.knots.back()) ||
-      std::any_of(b.weights.begin(), b.weights.end(), [](double w) { return !(w > 0.0); })) {
+      b.knots.size() != n + static_cast<std::size_t>(degree) + 1 || !weights_ok(b.weights, n) ||
+      !knots_ok(b.knots)) {
     return line.fail();
   }
   b.degree = static_cast<std::uint32_t>(degree);
@@ -212,9 +274,87 @@ void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
   c.kind = CurveKind::BSpline;
   c.spline = static_cast<std::uint32_t>(m.splines.size());
   m.splines.push_back(std::move(b));
-  e.t0 = t[0];
-  e.t1 = t[1];
-  e.same_sense = t[1] > t[0];
+  if (e != nullptr) {
+    e->t0 = t[0];
+    e->t1 = t[1];
+    e->same_sense = t[1] > t[0];
+  }
+}
+
+// A circle, an ellipse, a hyperbola or a parabola. The x of a circle comes only when `circle_x`.
+void read_conic(Line& line, Curve& c, bool circle_x) {
+  const bool circle = line.take("circle");
+  c.kind = circle                   ? CurveKind::Circle
+           : line.take("ellipse")   ? CurveKind::Ellipse
+           : line.take("hyperbola") ? CurveKind::Hyperbola
+           : line.take("parabola")  ? CurveKind::Parabola
+                                    : CurveKind::Unsupported;
+  if (c.kind == CurveKind::Unsupported) return line.fail();
+  const bool with_x = !circle || circle_x;
+  const Vec3 o = line.vector("o=");
+  const Vec3 x = with_x ? line.vector("x=") : Vec3{};
+  const Vec3 z = line.vector("z=");
+  c.frame = with_x ? line.frame(o, z, x) : line.frame(o, z);
+  const bool two = c.kind == CurveKind::Ellipse || c.kind == CurveKind::Hyperbola;
+  c.params[0] = line.number(circle ? "r=" : (two ? "a=" : "f="));
+  if (two) c.params[1] = line.number("b=");
+  if (!(c.params[0] > 0.0) || (two && !(c.params[1] > 0.0))) line.fail();
+}
+
+void read_bspline(Line& line, Model& m, Surface& s) {
+  BSplineSurface b;
+  const std::vector<double> degrees = line.list("degrees=");
+  const double rows = line.number("rows=");
+  b.knots_u = line.list("knots_u=");
+  b.knots_v = line.list("knots_v=");
+  if (line.take("weights=")) b.weights = line.list("");
+  const std::vector<double> p = line.list("points=");
+  const auto whole = [](double v, double most) {
+    return v >= 1.0 && v <= most && v == std::floor(v);
+  };
+  constexpr double kMost = kMaxSurfaceDegree;
+  if (!line.good() || degrees.size() != 2 || !whole(degrees[0], kMost) ||
+      !whole(degrees[1], kMost) || !whole(rows, 1e9) || p.size() % 3 != 0 ||
+      (p.size() / 3) % static_cast<std::size_t>(rows) != 0) {
+    return line.fail();
+  }
+  const std::size_t n = p.size() / 3;
+  b.degree_u = static_cast<std::uint32_t>(degrees[0]);
+  b.degree_v = static_cast<std::uint32_t>(degrees[1]);
+  b.rows = static_cast<std::uint32_t>(rows);
+  const std::size_t columns = n / b.rows;
+  if (b.rows <= b.degree_u || columns <= b.degree_v ||
+      b.knots_u.size() != b.rows + b.degree_u + 1 || b.knots_v.size() != columns + b.degree_v + 1 ||
+      !knots_ok(b.knots_u) || !knots_ok(b.knots_v) || !weights_ok(b.weights, n)) {
+    return line.fail();
+  }
+  for (std::size_t i = 0; i < n; ++i) b.points.push_back({p[3 * i], p[3 * i + 1], p[3 * i + 2]});
+  s.kind = SurfaceKind::BSpline;
+  s.spline = static_cast<std::uint32_t>(m.spline_surfaces.size());
+  m.spline_surfaces.push_back(std::move(b));
+}
+
+void read_swept(Line& line, Model& m, Surface& s, bool turned) {
+  s.kind = turned ? SurfaceKind::Revolution : SurfaceKind::Extrusion;
+  const Vec3 o = turned ? line.vector("o=") : Vec3{};
+  const Vec3 z = line.vector("z=");
+  s.frame = line.frame(o, z);
+  line.need("curve=");
+  Curve c;
+  if (line.take("line")) {
+    c.kind = CurveKind::Line;
+    const Vec3 from = line.vector("o=");
+    const Vec3 x = line.vector("x=");
+    if (!line.good() || !(norm(x) > 0.5)) return line.fail();
+    c.frame = line.frame(from, any_perpendicular(x / norm(x)), x / norm(x));
+  } else if (line.take("spline")) {
+    read_spline(line, m, c, nullptr);
+  } else {
+    read_conic(line, c, true);
+  }
+  if (!line.good()) return;
+  s.curve = static_cast<std::uint32_t>(m.curves.size());
+  m.curves.push_back(c);
 }
 
 void read_edge(Line& line, Model& m) {
@@ -234,28 +374,15 @@ void read_edge(Line& line, Model& m) {
     if (!(e.t1 > 0.0)) return line.fail();
     c.frame = line.frame(from, any_perpendicular(along / e.t1), along / e.t1);
   } else if (line.take("spline")) {
-    read_spline(line, m, c, e);
+    read_spline(line, m, c, &e);
     ends();
   } else {
-    const bool circle = line.take("circle");
-    c.kind = circle                   ? CurveKind::Circle
-             : line.take("ellipse")   ? CurveKind::Ellipse
-             : line.take("hyperbola") ? CurveKind::Hyperbola
-             : line.take("parabola")  ? CurveKind::Parabola
-                                      : CurveKind::Unsupported;
-    if (c.kind == CurveKind::Unsupported) return line.fail();
-    const Vec3 o = line.vector("o=");
-    const Vec3 x = circle ? Vec3{} : line.vector("x=");
-    const Vec3 z = line.vector("z=");
-    c.frame = circle ? line.frame(o, z) : line.frame(o, z, x);
-    const bool two = c.kind == CurveKind::Ellipse || c.kind == CurveKind::Hyperbola;
-    c.params[0] = line.number(circle ? "r=" : (two ? "a=" : "f="));
-    if (two) c.params[1] = line.number("b=");
+    read_conic(line, c, false);
     ends();
-    if (!line.good() || !(c.params[0] > 0.0) || (two && !(c.params[1] > 0.0))) return line.fail();
+    if (!line.good()) return;
     e.t0 = parameter_of(c, m.vertices[e.v0].point);
     e.t1 = e.v0 == e.v1 ? e.t0 : parameter_of(c, m.vertices[e.v1].point);
-    const bool turns = circle || c.kind == CurveKind::Ellipse;
+    const bool turns = c.kind == CurveKind::Circle || c.kind == CurveKind::Ellipse;
     if (turns && e.t1 <= e.t0) e.t1 += 360.0 / kDegrees;
     if (!(e.t1 > e.t0)) return line.fail();
   }
@@ -274,6 +401,12 @@ void read_face(Line& line, Model& m) {
     const Vec3 n = line.vector("n=");
     const double d = line.number("d=");
     s.frame = line.frame(d * n, n);
+  } else if (line.take("bspline")) {
+    read_bspline(line, m, s);
+  } else if (line.take("revolution")) {
+    read_swept(line, m, s, true);
+  } else if (line.take("extrusion")) {
+    read_swept(line, m, s, false);
   } else if (line.take("sphere")) {
     s.kind = SurfaceKind::Sphere;
     s.frame.origin = line.vector("o=");

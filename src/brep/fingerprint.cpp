@@ -93,10 +93,55 @@ class Counter {
   void surface(const Surface& s, double sense) {
     const Frame3& f = s.frame;
     put(static_cast<std::int64_t>(s.kind));
-    if (!is_exact(s.kind)) return;
+    if (!is_exact(s.kind) && !is_freeform(m_, s)) return;
     if (s.kind == SurfaceKind::Plane) {
       direction(sense * f.z);
       length(sense * dot(f.origin - frame_->origin, f.z));
+      return;
+    }
+    if (s.kind == SurfaceKind::BSpline) {
+      put(sense > 0.0 ? 1 : 0);
+      const BSplineSurface& b = m_.spline_surfaces[s.spline];
+      put(b.degree_u);
+      put(b.degree_v);
+      put(b.rows);
+      put(static_cast<std::int64_t>(b.points.size()));
+      for (const Vec3& p : b.points) point(p);
+      weights(b.weights, true);
+      knots(b.knots_u, true);
+      knots(b.knots_v, true);
+      return;
+    }
+    if (s.kind == SurfaceKind::Revolution || s.kind == SurfaceKind::Extrusion) {
+      // Turning z round turns the normal round, and so does the sense of the face.
+      direction(sense * f.z);
+      const Curve& c = m_.curves[s.curve];
+      const auto across = [&](Vec3 v) { return v - dot(v, f.z) * f.z; };
+      // The curve is counted in a frame that goes with it where the sweep does not see it: round
+      // the axis of a revolution, along the way of an extrusion.
+      Frame3 with = *frame_;
+      if (s.kind == SurfaceKind::Revolution) {
+        with.origin = f.origin + dot(frame_->origin - f.origin, f.z) * f.z;
+        point(with.origin);
+        std::vector<Vec3> tries = {middle_of(c, with.origin) - with.origin, c.frame.x, c.frame.y};
+        if (!is_conic(c.kind) && has_data(m_, c)) {
+          for (const Vec3& q : m_.splines[c.spline].points) tries.push_back(q - with.origin);
+        }
+        Vec3 out = any_perpendicular(f.z);
+        for (const Vec3& t : tries) {
+          if (norm(across(t)) > 1e-9 * reach_) {
+            out = across(t) / norm(across(t));
+            break;
+          }
+        }
+        with = Frame3{with.origin, out, cross(f.z, out), f.z};
+      } else {
+        with.origin = with.origin + dot(middle_of(c, with.origin) - with.origin, f.z) * f.z;
+      }
+      const Frame3* own = frame_;
+      frame_ = &with;
+      swept(c);
+      frame_ = own;
       return;
     }
     put(sense > 0.0 ? 1 : 0);
@@ -136,6 +181,40 @@ class Counter {
       point(m_.vertices[reversed ? e.v0 : e.v1].point);
     }
     if (c.kind == CurveKind::Line) return;
+    curve(c, up);
+  }
+
+  // A point that says where a curve is: on a line the one nearest to `near`, the middle of a
+  // conic, the mean of the points of a B-spline curve.
+  Vec3 middle_of(const Curve& c, Vec3 near) const {
+    if (c.kind == CurveKind::Line) {
+      const Vec3 x = c.frame.x / norm(c.frame.x);
+      return c.frame.origin + dot(near - c.frame.origin, x) * x;
+    }
+    if (is_conic(c.kind) || !has_data(m_, c) || m_.splines[c.spline].points.empty()) {
+      return c.frame.origin;
+    }
+    const std::vector<Vec3>& p = m_.splines[c.spline].points;
+    Vec3 sum{};
+    for (const Vec3& q : p) sum = sum + q;
+    return sum / static_cast<double>(p.size());
+  }
+
+  // The curve a surface of revolution or extrusion sweeps, as it runs.
+  void swept(const Curve& c) {
+    put(static_cast<std::int64_t>(c.kind));
+    if (c.kind == CurveKind::Line) {
+      // The file may name any point of the line. This is the one nearest to the part's own origin.
+      const Vec3 x = c.frame.x / norm(c.frame.x);
+      point(c.frame.origin + dot(frame_->origin - c.frame.origin, x) * x);
+      direction(x);
+      return;
+    }
+    curve(c, true);
+  }
+
+  // A conic or a B-spline curve, run upwards or downwards. A line is said by its ends.
+  void curve(const Curve& c, bool up) {
     if (is_conic(c.kind)) {
       point(c.frame.origin);
       direction((up ? 1.0 : -1.0) * c.frame.z);
@@ -152,18 +231,26 @@ class Counter {
       const std::size_t n = b.points.size();
       put(b.degree);
       for (std::size_t i = 0; i < n; ++i) point(b.points[up ? i : n - 1 - i]);
-      if (!b.weights.empty()) {
-        const double most = *std::max_element(b.weights.begin(), b.weights.end());
-        for (std::size_t i = 0; i < n; ++i) {
-          length(reach_ * b.weights[up ? i : n - 1 - i] / most);
-        }
-      }
-      const std::size_t k = b.knots.size();
-      const double lo = b.knots.front();
-      const double hi = b.knots.back();
-      for (std::size_t i = 0; i < k; ++i) {
-        length(reach_ * (up ? b.knots[i] - lo : hi - b.knots[k - 1 - i]) / (hi - lo));
-      }
+      weights(b.weights, up);
+      knots(b.knots, up);
+    }
+  }
+
+  // Weights by their share of the largest: all of them times one number give the same shape.
+  void weights(const std::vector<double>& w, bool up) {
+    if (w.empty()) return;
+    const std::size_t n = w.size();
+    const double most = *std::max_element(w.begin(), w.end());
+    for (std::size_t i = 0; i < n; ++i) length(reach_ * w[up ? i : n - 1 - i] / most);
+  }
+  // Knots by where they lie from the first to the last: the same shape in another parameter.
+  void knots(const std::vector<double>& t, bool up) {
+    const std::size_t k = t.size();
+    if (k == 0) return;
+    const double lo = t.front();
+    const double hi = t.back();
+    for (std::size_t i = 0; i < k; ++i) {
+      length(reach_ * (up ? t[i] - lo : hi - t[k - 1 - i]) / (hi - lo));
     }
   }
 
@@ -222,13 +309,35 @@ OwnVectors pointers_of(const Model& m, const std::vector<char>& seam) {
         case SurfaceKind::Sphere:
           radius = std::max(radius, s.params[0]);
           break;
+        case SurfaceKind::Revolution:
+        case SurfaceKind::Extrusion:
+          if (is_freeform(m, s)) {
+            const int tag = s.kind == SurfaceKind::Revolution ? 4 : 5;
+            o.pointers.push_back({tag, (f.same_sense ? 1.0 : -1.0) * s.frame.z});
+          }
+          break;
+        case SurfaceKind::BSpline:
+          if (is_freeform(m, s) && !m.spline_surfaces[s.spline].points.empty()) {
+            const std::vector<Vec3>& p = m.spline_surfaces[s.spline].points;
+            Vec3 sum{};
+            for (const Vec3& q : p) sum = sum + q;
+            points.push_back(sum / static_cast<double>(p.size()));
+            for (const Vec3& q : p) radius = std::max(radius, norm(q - points.back()));
+          }
+          break;
         default:
           break;
       }
       if (s.kind == SurfaceKind::Sphere || s.kind == SurfaceKind::Torus) {
         points.push_back(s.frame.origin);
       }
-      for (const Vec3 v : {s.frame.z, s.frame.x, s.frame.y}) o.spare.push_back(v);
+      // Only what moves with the shape: the frame of a B-spline surface is no part of it, and
+      // a swept surface has only its z.
+      if (s.kind == SurfaceKind::Revolution || s.kind == SurfaceKind::Extrusion) {
+        o.spare.push_back(s.frame.z);
+      } else if (s.kind != SurfaceKind::BSpline) {
+        for (const Vec3 v : {s.frame.z, s.frame.x, s.frame.y}) o.spare.push_back(v);
+      }
     }
     for (const Loop& l : f.loops) {
       for (const CoEdge& c : l.coedges) {
@@ -297,6 +406,7 @@ Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
   std::vector<std::uint32_t> edges;
   std::vector<std::uint32_t> curves;
   std::vector<std::uint32_t> splines;
+  std::vector<std::uint32_t> spline_surfaces;
   const auto vertex = [&](std::uint32_t i) {
     if (take(vertices, i, model.vertices, o.vertices)) {
       o.vertices.back().point = to_local(frame, o.vertices.back().point);
@@ -331,6 +441,14 @@ Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
         Surface t = model.surfaces[f.surface];
         t.frame = moved(t.frame);
         t.boxed = false;  // the box does not turn with the part
+        if (t.kind == SurfaceKind::BSpline) {
+          if (take(spline_surfaces, t.spline, model.spline_surfaces, o.spline_surfaces)) {
+            for (Vec3& p : o.spline_surfaces.back().points) p = to_local(frame, p);
+          }
+          t.spline = now(spline_surfaces, t.spline);
+        } else if (t.kind == SurfaceKind::Revolution || t.kind == SurfaceKind::Extrusion) {
+          t.curve = curve(t.curve);
+        }
         f.surface = static_cast<std::uint32_t>(o.surfaces.size());
         o.surfaces.push_back(t);
       }
@@ -351,8 +469,7 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
   const Model alone = in_frame(model, solid, Frame3{});
   std::size_t dark = 0;
   for (const Face& f : alone.faces) {
-    const bool told = is_exact(alone, f) && is_exact(alone.surfaces[f.surface].kind);
-    dark += told ? 0 : 1;
+    dark += is_exact(alone, f) ? 0 : 1;  // exact or freeform, with every edge
   }
   if (dark != 0) {
     out.missing = std::to_string(dark) + " of " + std::to_string(alone.faces.size()) +
