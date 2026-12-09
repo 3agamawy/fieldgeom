@@ -1,0 +1,18 @@
+# The eleven fixes from the test of the web viewer
+
+Plan: `docs/plans/VIEWER_FIXES.md`. Run unattended on the night of 2026-12-08 to 2026-12-09.
+(Summary to come at the end of the run.)
+
+## The table after each item
+
+Public parts: `tests/data/step/milled_part.stp` (exact faces only) and
+`samples/benchcad/edit-bench/steps/t2med_torsion_spring_gt.step` (freeform faces). Measured through
+the service as the page uses it (open the file, ask for the solid), one file at a time under
+`tools/gentle.ps1`, GTX 1080. "Time to the solid" runs from sending the file to the finished
+drawing. The GPU's share is of the points the drawing asked; the rest went to the processor. The
+owner's own files were measured too; their rows stay on this computer.
+
+| Item | What was measured, before → after | Exact part: time to the solid, GPU, processor | Freeform part: time to the solid, GPU, processor |
+|---|---|---|---|
+| Start | | 1.90 s, 100%, 0% | 3.20 s, 99.888%, 0.112% |
+| 1 | Box of the six frustum test solids beyond the true box: up to 31.5 mm → at most 7.5e-13 mm (mark 1e-9 mm plus the slack). One of the owner's parts: its drawing tolerance became about 12 times finer. Freeform part's box 20.020 x 41.070 x 19.800 → 20.020 x 40.393 x 19.800 mm | 1.85 s, 100%, 0% | 3.11 s, 99.902%, 0.098% |

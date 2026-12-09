@@ -102,6 +102,11 @@ struct PFace {
   // the axis, `tube` its part of the turn about the tube's centre circle.
   Stretch around;
   Stretch tube;
+  // Cone: whether the apex belongs to the face, decided once from how often the boundary goes
+  // around the axis, and how near the boundary comes to the apex. A point of the surface nearer
+  // to the apex than `apex_clear` is on the apex's side.
+  Tri apex = Tri::Maybe;
+  double apex_clear = 0.0;
   Box3 box;
   // The hierarchy over `trim`, for a face with many edges. Empty: the edges are gone through one
   // by one. nodes[0] is the root, and `order` holds positions in `trim`.

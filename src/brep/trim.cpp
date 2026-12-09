@@ -364,6 +364,13 @@ Tri in_ruled(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
   path.q = q;
   path.o = IVec3(frame.origin);
   path.a = path.o;
+  // Near the apex the side is known from when the face was prepared, if the boundary keeps clear.
+  if (cone && f.apex != Tri::Maybe) {
+    const Interval up = l.z + Interval(f.g.r) / Interval(f.g.k);
+    if (sqrt(sqr(l.x) + sqr(l.y) + sqr(up)).hi() < f.apex_clear) {
+      return f.apex;
+    }
+  }
   if (direction(l.x * IVec3(frame.x) + l.y * IVec3(frame.y), path.u)) {
     path.m = cross(z, path.u);
     for (const double way : {1.0, -1.0}) {
