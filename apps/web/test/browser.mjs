@@ -170,10 +170,36 @@ try {
     await press('outside too');
     await cutDone();
     await picture('6_cut_faces_outside');
+
+    // A tab keeps its view and its cut while another file is shown (plans/VIEWER_FIXES.md, item 7).
+    await press('x', 'fieldset:nth-child(2)');
+    const viewOf = async () => JSON.parse(await run(`JSON.stringify({
+      camera: JSON.parse(document.querySelector('canvas').dataset.camera ?? 'null'),
+      cut: [...document.querySelectorAll('fieldset:nth-child(3) button[aria-pressed="true"]')].map((b) => b.innerText),
+      at: document.querySelector('[aria-label="Where the cut is"]').value,
+      shows: document.querySelector('[aria-label="What the cut shows"]').value,
+      outside: document.querySelector('fieldset:nth-child(3) input[type=checkbox]').checked,
+      colours: [...document.querySelectorAll('fieldset:nth-child(1) input')].map((i) => i.checked) })`));
+    await pause(300);
+    const left = await viewOf();
+    assert.ok(left.camera, 'the picture says where its camera is');
+    await open(resolve(data, 'step/box.stp'));
+    await until(`${has('box.stp', 'aside h1')} && ${has('solid after')}`, 'the box');
+    await press('bracket.stp', 'nav');
+    await until(`${has('bracket.stp', 'aside h1')} && ${has('solid after')}`, 'the bracket again');
+    await cutDone();
+    await pause(300);
+    const back = await viewOf();
+    // The camera to the last digits that a turn of the controls can leave.
+    const near = (a, b) => a.every((x, i) => Math.abs(x - b[i]) <= 1e-9 * (1 + Math.abs(x)));
+    for (const k of ['position', 'target', 'up']) assert.ok(near(back.camera[k], left.camera[k]), `the camera's ${k}: ${back.camera[k]} and ${left.camera[k]}`);
+    assert.ok(near([back.camera.zoom], [left.camera.zoom]), 'the zoom');
+    assert.deepEqual({ ...back, camera: 0 }, { ...left, camera: 0 }, 'the cut and the colours as they were left');
+    await picture('6_kept');
     await press('off', 'fieldset:nth-child(3)');
 
     // Number by number: the box is 40 by 30.5 by 12.7 mm.
-    await open(resolve(data, 'step/box.stp'));
+    await press('box.stp', 'nav');
     await until(`${has('box.stp', 'aside h1')} && ${has('solid after')}`, 'the box');
     await until(has('40 × 30.5 × 12.7', 'aside'));
     await press('z', 'fieldset:nth-child(2)');
@@ -268,8 +294,14 @@ try {
     await run(`document.querySelector('[aria-label="Close milled_part.shape.json"]').click()`);
     for (let i = 0; i < 40 && (await count()) !== 4; ++i) await pause(50);
     assert.equal(await count(), 4);
+    // A finished solid stays with the service while its file is open: after a reload it is shown,
+    // not drawn again (item 7).
+    const solids = await drawing();
+    assert.ok(solids.length > 0, 'the service keeps the finished solids of open files');
     await send('Page.reload');
     await until(`document.querySelectorAll('.tab').length === 4`);
+    await until(`document.querySelector('#gpu-solid') !== null`, 'the solid after a reload');
+    assert.deepEqual((await drawing()).filter((id) => !solids.includes(id)), [], 'nothing is drawn again');
     assert.deepEqual(complaints, []);
 
     // Started without the graphics card, the page says that the processor did it all, and why.

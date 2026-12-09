@@ -10,7 +10,7 @@ import type { GpuUse } from './gpu.ts';
 import { Report, Tree } from './panels.tsx';
 import { Timings } from './timing.ts';
 import { Viewport } from './viewport.ts';
-import type { Chosen, Layer } from './viewport.ts';
+import type { Camera, Chosen, Layer } from './viewport.ts';
 
 // What stays when another file is shown and this one comes back. A drawing goes on meanwhile.
 interface Drawing {
@@ -21,25 +21,33 @@ interface Drawing {
   watch?: (p: Progress) => void;
 }
 const drawings = new Map<number, Drawing>();
+// And what the tab looked like: the camera, the cut and the colours.
+interface Kept {
+  camera?: Camera; axis: number | null; share: number; flip: number; layer: Layer | 'none'; outside: boolean;
+  byFace: boolean; showSolid: boolean; showEdges: boolean;
+}
+const kept = new Map<number, Kept>();
 const timings = new Timings();
 export const opened = (model: number, at: number) => { timings.opened(model, at); };
 export const forget = (model: number) => {
   drawings.get(model)?.stop.abort();
   drawings.delete(model);
+  kept.delete(model);
   timings.forget(model);
 };
 
 function drawingOf(model: number): Drawing {
   const there = drawings.get(model);
   if (there) return there;
-  // After a reload the service may still be at it.
+  // After a reload the service may still be at it, or have the finished solid: it keeps it while
+  // the file is open.
   const job = async () =>
     (await api.state()).jobs.find((j) => j.model === model && j.kind === 'surface' && j.state !== 'failed' && j.state !== 'cancelled')
     ?? api.surface(model);
   const stop = new AbortController();
   const d: Drawing = {
     stop, progress: { state: 'running', stage: 'starting', fraction: 0, failure: '' },
-    solid: finished(job(), stop.signal, (p) => { d.progress = p; d.watch?.(p); }).then(
+    solid: finished(job(), stop.signal, (p) => { d.progress = p; d.watch?.(p); }, true).then(
       (r) => { d.done = performance.now(); return r; }),
   };
   drawings.set(model, d);
@@ -109,14 +117,17 @@ export function Workspace({ model, addMap, fail }: {
   const [chosen, setChosen] = useState<Omit<Chosen, 'patches'> & { patch?: number; node?: number }>({});
   const [spot, setSpot] = useState<Spot | null>(null);
   const [busy, setBusy] = useState(false);
-  const [byFace, setByFace] = useState(true);
-  const [showSolid, setShowSolid] = useState(true);
-  const [showEdges, setShowEdges] = useState(true);
-  const [axis, setAxis] = useState<number | null>(null);
-  const [share, setShare] = useState(0.5);  // where the cut is, from 0 to 1 along its axis
-  const [flip, setFlip] = useState(1);
-  const [layer, setLayer] = useState<Layer | 'none'>('distance');
-  const [outside, setOutside] = useState(false);
+  const [was] = useState(() => kept.get(model));  // as the tab was left
+  const [byFace, setByFace] = useState(was?.byFace ?? true);
+  const [showSolid, setShowSolid] = useState(was?.showSolid ?? true);
+  const [showEdges, setShowEdges] = useState(was?.showEdges ?? true);
+  const [axis, setAxis] = useState<number | null>(was?.axis ?? null);
+  const [share, setShare] = useState(was?.share ?? 0.5);  // where the cut is, from 0 to 1 along its axis
+  const [flip, setFlip] = useState(was?.flip ?? 1);
+  const [layer, setLayer] = useState<Layer | 'none'>(was?.layer ?? 'distance');
+  const [outside, setOutside] = useState(was?.outside ?? false);
+  const now = useRef<Kept>(null);
+  now.current = { axis, share, flip, layer, outside, byFace, showSolid, showEdges };
   const [cutting, setCutting] = useState(false);
   const [map, setMap] = useState<Unpacked | null>(null);
   const [mapping, setMapping] = useState<Progress | null>(null);
@@ -158,6 +169,7 @@ export function Workspace({ model, addMap, fail }: {
 
   useEffect(() => {
     let gone = false;
+    let framed = false;
     try {
       port.current = new Viewport(canvas.current!, cross.current!);
     } catch (e) {
@@ -168,6 +180,8 @@ export function Workspace({ model, addMap, fail }: {
       if (gone) return;
       const b = v.field.box ?? (v.report.summary.box_mm ? [v.report.summary.box_mm.min, v.report.summary.box_mm.max] as [Vec, Vec] : null);
       if (b) port.current!.setBox(b);
+      if (was?.camera) port.current!.setCamera(was.camera);
+      framed = true;
       port.current!.setOutline(v.outline.parts, v.outline.instances);
       setView(v);
       requestAnimationFrame(() => { if (!gone) setTimes(timings.mark(model, 'outline', performance.now())); });
@@ -177,6 +191,8 @@ export function Workspace({ model, addMap, fail }: {
       gone = true;
       const d = drawings.get(model);
       if (d) d.watch = undefined;
+      // The camera only once it looked at the part.
+      if (now.current) kept.set(model, { ...now.current, camera: framed ? port.current?.getCamera() : was?.camera });
       stopMap.current?.abort();
       port.current?.dispose();
       port.current = null;

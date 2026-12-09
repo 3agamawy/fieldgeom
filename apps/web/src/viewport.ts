@@ -11,6 +11,7 @@ export type Layer = 'distance' | 'bound' | 'face' | 'status';
 export const LAYERS: Layer[] = ['distance', 'bound', 'face', 'status'];
 export interface Cut { point: Vec; normal: Vec }  // the side the normal points to is kept
 export interface Chosen { part?: number; face?: number; instance?: number; patches: Set<number> }
+export interface Camera { position: number[]; target: number[]; up: number[]; zoom: number; near: number; far: number }
 
 const CUT_GLSL = `
 uniform bool cutting;
@@ -354,6 +355,18 @@ export class Viewport {
   }
   // The way the viewer looks, from the eye to the part.
   direction(): Vec { return this.camera.getWorldDirection(new THREE.Vector3()).toArray() as Vec; }
+  // Where the camera is, to come back to it.
+  getCamera(): Camera {
+    const c = this.camera;
+    return { position: c.position.toArray(), target: this.controls.target.toArray(), up: c.up.toArray(), zoom: c.zoom, near: c.near, far: c.far };
+  }
+  setCamera(saved: Camera) {
+    this.camera.position.fromArray(saved.position);
+    this.controls.target.fromArray(saved.target);
+    this.camera.up.fromArray(saved.up);
+    Object.assign(this.camera, { zoom: saved.zoom, near: saved.near, far: saved.far });
+    this.resize();
+  }
 
   private resize() {
     const { clientWidth: w, clientHeight: h } = this.canvas.parentElement!;
@@ -372,6 +385,9 @@ export class Viewport {
     requestAnimationFrame(() => {
       this.asked = false;
       this.renderer.render(this.scene, this.camera);
+      // For the browser test, and for anyone who asks the page where it looks from.
+      const { position, target, up, zoom } = this.getCamera();
+      this.canvas.dataset.camera = JSON.stringify({ position, target, up, zoom });
       this.cross.hidden = this.mark === null;
       if (this.mark) {
         const p = new THREE.Vector3(...this.mark).project(this.camera);

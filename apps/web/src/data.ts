@@ -164,10 +164,12 @@ export async function loaded(model: number, report: (p: Progress) => void): Prom
 }
 
 // Follows a job, takes its result, and has the service forget it. Null: it was cancelled, here by
-// `signal` or with its model.
+// `signal` or with its model. With `keep` a finished job stays with the service until its model is
+// closed, so that a reload of the page finds its result.
 export async function finished(started: Promise<{ id: number }>, signal: AbortSignal,
-                               report?: (p: Progress) => void): Promise<Unpacked | null> {
+                               report?: (p: Progress) => void, keep = false): Promise<Unpacked | null> {
   const { id } = await started;
+  let done = false;
   try {
     for (let wait = 15; !signal.aborted; wait = Math.min(150, wait * 1.5)) {
       const job = (await api.state()).jobs.find((x) => x.id === id);
@@ -175,6 +177,7 @@ export async function finished(started: Promise<{ id: number }>, signal: AbortSi
       if (job.state === 'failed') throw new Error(job.failure);
       if (job.state === 'succeeded') {
         const bytes = await (await ask(`jobs/${id}/result`)).arrayBuffer();
+        done = !signal.aborted;
         return signal.aborted ? null : unpack(bytes);
       }
       report?.(job);
@@ -182,6 +185,6 @@ export async function finished(started: Promise<{ id: number }>, signal: AbortSi
     }
     return null;
   } finally {
-    api.drop(id).catch(() => undefined);  // gone already, with its model
+    if (!(keep && done)) api.drop(id).catch(() => undefined);  // gone already, with its model
   }
 }
