@@ -1,0 +1,85 @@
+fieldgeom speed test, 2026-12-08 22:32
+This computer: RTX 5070, driver 610.88, AMD Ryzen 7 9800X3D 8-Core Processor
+Compared with: GTX 1080, Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+Processor: 8 threads, clock at most 11%, then 1.07 times as fast as the i7-8700K (1 is a fair match)
+
+Simulated toolpaths a second, GPU only (longer is better)
+  GTX 1080 old  ######## 15500
+  GTX 1080 new  ######## 14615
+  RTX 5070 old  ######################################## 72949
+  RTX 5070 new  ##################################### 68152
+  -> new against old method: 0.94 times as fast on the GTX 1080, 0.93 times on the RTX 5070
+  -> RTX 5070 against GTX 1080: 4.71 times as fast with the old method, 4.66 times with the new one
+
+Simulated toolpaths a second, whole job with the processor's part (longer is better)
+  GTX 1080 old  ########## 12908
+  GTX 1080 new  ######### 12294
+  RTX 5070 old  ######################################## 53482
+  RTX 5070 new  ###################################### 50262
+  -> new against old method: 0.95 times as fast on the GTX 1080, 0.94 times on the RTX 5070
+  -> RTX 5070 against GTX 1080: 4.14 times as fast with the old method, 4.09 times with the new one
+
+New versions of a design a second, each with one toolpath (longer is better, mostly processor)
+  GTX 1080 old  # 8.6
+  GTX 1080 new  #################### 4107.9
+  RTX 5070 old  # 9.9
+  RTX 5070 new  ######################################## 8352.4
+  -> new against old method: 476 times as fast on the GTX 1080, 848 times on the RTX 5070
+  -> RTX 5070 against GTX 1080: 1.14 times as fast with the old method, 2.03 times with the new one
+
+Get a design ready, ms (shorter is better, mostly processor)
+  GTX 1080 old  ######################################## 85.0
+  GTX 1080 new  # 0.7
+  RTX 5070 old  #################################### 76.0
+  RTX 5070 new  # 0.7
+  -> new against old method: 130 times as fast on the GTX 1080, 103 times on the RTX 5070
+  -> RTX 5070 against GTX 1080: 1.12 times as fast with the old method, 0.88 times with the new one
+
+Get a design ready + 10,000 distances, all exact, ms (shorter is better, mostly processor)
+  GTX 1080 old  ######################################## 85.9
+  GTX 1080 new  ########################## 55.2
+  RTX 5070 old  #################################### 76.8
+  RTX 5070 new  ########################## 55.2
+  -> new against old method: 1.56 times as fast on the GTX 1080, 1.39 times on the RTX 5070
+  -> RTX 5070 against GTX 1080: 1.12 times as fast with the old method, 1.0 times with the new one
+
+The same, new method by the formula alone: about 99% exact, ms (shorter is better)
+  GTX 1080 old  ######################################## 85.9
+  GTX 1080 new  # 1.7
+  RTX 5070 old  #################################### 76.8
+  RTX 5070 new  # 1.5
+  -> new against old method: 51 times as fast on the GTX 1080, 53 times on the RTX 5070
+  -> RTX 5070 against GTX 1080: 1.12 times as fast with the old method, 1.16 times with the new one
+
+1,000,000 distances, ms (shorter is better)
+  GTX 1080 old  ################################## 61.7
+  GTX 1080 new  ######################################## 71.9
+  RTX 5070 old  #################### 35.2
+  RTX 5070 new  ####################### 42.2
+  -> new against old method: 0.86 times as fast on the GTX 1080, 0.83 times on the RTX 5070
+  -> RTX 5070 against GTX 1080: 1.75 times as fast with the old method, 1.7 times with the new one
+
+Make the picture, ms (shorter is better, partly processor)
+  GTX 1080 old  ######################################## 747
+  GTX 1080 new  ######################### 474
+  RTX 5070 old  ################################ 597
+  RTX 5070 new  ##################### 387
+  -> new against old method: 1.58 times as fast on the GTX 1080, 1.54 times on the RTX 5070
+  -> RTX 5070 against GTX 1080: 1.25 times as fast with the old method, 1.22 times with the new one
+
+Simulated toolpaths a second, GPU only, part by part
+                                GTX 1080 old           new  RTX 5070 old           new
+  03-box-through-hole                  17793         41715         78698        145707
+  10-rect-pattern-holes                16709         13985         74089         63196
+  11-circular-pattern-flange           17417         16179         73465         73573
+  13-combine-join                      13709         39241         69412        124253
+  18-hole-features                     17569         10383         82701         48343
+  40-box-sphere-torus                  14516         29638         70745        110678
+  block_with_hole                      20661         37371         87262        139499
+  demo_block                           17759         26555         78976        107891
+  milled_part                           9645          3599         53203         20613
+  rounded_pocket                       15494         34310         72915        129309
+
+The RTX 5070 was busy 48% (old) and 93% (new) of the time in the GPU-only part, says its driver.
+Tool places where the new method cannot tell: 0.22%
+Wrong answers: 0
