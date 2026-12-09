@@ -36,6 +36,7 @@ add_executable(
   spline_test.cpp
   api_test.cpp
   determinism_test.cpp
+  ray_test.cpp
   report_test.cpp
   shape_fingerprint_test.cpp
   shape_test.cpp

@@ -36,6 +36,25 @@ struct Closest {
 };
 Closest closest_point(const compile::Program& program, const Vec3& p);
 
+// Where a ray first meets the surface: what a click in a picture asks.
+struct RayHit {
+  bool hit = false;
+  // True: nothing of the surface was passed on the way. False: part of the way leads through a
+  // region where nothing certain is known. Without a hit, `t` says how far it was followed.
+  bool certain = true;
+  bool started_inside = false;  // the ray starts in the material: the hit is its start
+  double t = 0.0;               // how far along the ray, mm
+  Vec3 point;
+  double within = 0.0;  // the surface is no farther from `point` than this, mm
+  eval::Sample sample;  // the field there
+  std::uint32_t steps = 0;
+};
+// `way` needs no unit length. Nothing beyond t_max is looked at. Each step is as long as the field
+// says is certainly free, so a wall cannot be missed. Next to the surface it goes on in steps of a
+// hundred thousandth of a millimetre, or a quarter of what the field leaves open there.
+// A ray that skims a face less than 0.05 mm above it can count as a hit: `within` says how far off.
+RayHit ray_cast(const compile::Program& program, const Vec3& origin, const Vec3& way, double t_max);
+
 // A planar cut through the field: nx by ny points on a rectangle of width by height millimetres,
 // centred on the plane's origin, with its sides along the plane's x and y axes.
 struct SliceRequest {
