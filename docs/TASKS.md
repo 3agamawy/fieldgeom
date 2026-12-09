@@ -205,6 +205,9 @@ None of these blocks P1 or P2.
   to $45 together
 - [x] P5. Freeform faces, on the processor (`reports/FREEFORM.md`). Open: the search on the GPU itself
 - [ ] P6. Hardening on real files
+  - [ ] Memory for large parts: the bricks of a large part are built whole before they are split
+    (item 4), so their peak does not fit beside other programs; build them part by part, with finer
+    cells and buffers that grow only as needed. Agreed on 2026-12-09 to leave this for P6
 - [ ] GATE 1. Stop for your review of Phase 1
 
 ## Phase 2: cuts (only after you approve Phase 1)

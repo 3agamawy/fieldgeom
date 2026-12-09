@@ -13,7 +13,7 @@
 $ErrorActionPreference = 'Stop'
 if ($args.Count -eq 0) { throw 'Give a command to run.' }
 $processors = $env:FG_GENTLE_PROCESSORS ? [int]$env:FG_GENTLE_PROCESSORS : 8
-$gigabytes = $env:FG_GENTLE_GB ? [double]$env:FG_GENTLE_GB : 5
+$gigabytes = $env:FG_GENTLE_GB ? [double]$env:FG_GENTLE_GB : 10
 
 # Always leave 3 GB for everything else.
 $free = (Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1MB
