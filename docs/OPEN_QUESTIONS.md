@@ -207,7 +207,8 @@ to `D:\cuda-12.6.2` (`ENVIRONMENT.md`). The question as it was asked:
 - Yes: I install it when P2 is done and go straight on to P3.
 - No answer: I stop after P2 and ask again.
 
-**B2. Node.js with npm, before P4.** Needed to build and test the browser UI. Not needed to run the
+**B2. Node.js with npm, before P4. Answered on 2026-12-08: yes.** Unpacked to `D:\node-v26.14.0`.
+Needed to build and test the browser UI. Not needed to run the
 engine. Its licence has not been checked yet and will be before I ask you to approve the install.
 
 - Yes: installed when P3 is done. No answer: I stop after P3 and ask.

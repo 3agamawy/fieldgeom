@@ -1315,6 +1315,13 @@ struct ImportResult {
 
 ### 12.6 Service interface
 
+**As built in P4** (`apps/service/service.h` lists every request): models, jobs, probes and clicks as
+planned. Different from the plan below: uploads stay in memory and are never written to disk, progress
+is asked for (`GET /api/v1/state`) instead of streamed, and meshes, cuts and maps travel in one small
+container of plain arrays (`apps/service/pack.h`) instead of glTF. The service listens on 127.0.0.1
+only, makes a new key at each start, and refuses a request without the key, from another origin or
+under another host name. Projects, commands and undo come with the phases that need them.
+
 The service is a thin process around one `Engine`. Its protocol is versioned (`/api/v1/...`) and
 described by a schema file in the repository, from which client code is checked.
 
@@ -1334,6 +1341,9 @@ small JSON header.
 ## 13. The web application
 
 ### 13.1 Proposed stack and licences
+
+In use since P4, with the changes in `DECISIONS.md` (T11): esbuild instead of Vite and Vitest, no
+nlohmann/json.
 
 Every licence below was read from the project's repository through the GitHub API on 2026-12-03,
 unless marked otherwise.

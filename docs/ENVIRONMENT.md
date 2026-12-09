@@ -26,7 +26,7 @@ the command shown, unless it is marked "from vendor documentation".
 | clang-format | 16.0.5 (bundled with Build Tools, not on PATH) | `clang-format --version` inside the MSVC environment |
 | Python | 3.12.0 (python.org, default of the `py` launcher, development headers present), 3.10 (python.org), 3.11.4 (Miniconda base, first on PATH) | `py -0p`, `python --version` |
 | conda | 23.5.2 | `conda --version` |
-| Node.js and npm | **Not installed.** `node`, `npm`, `npx`, `yarn`, `pnpm`, `bun` and `deno` are not on PATH, and none of the usual install folders exist (Program Files, nvm, Volta, Scoop, Chocolatey, the conda environments) | `Get-Command`, `Test-Path` |
+| Node.js and npm | v26.14.0, unpacked to `D:\node-v26.14.0` (112 MB) on 2026-12-08, checksum verified. Not installed into Windows and not on PATH | `D:\node-v26.14.0\node.exe --version` |
 | git | 2.42.0.windows.2 | `git --version` |
 | PowerShell | 7.6.10 | `$PSVersionTable` |
 | Free disk space | C: 20.5 GB, D: 930 GB, E: 1268 GB | `Get-PSDrive` |
@@ -45,7 +45,6 @@ capability 6.1 and the installed driver supports CUDA up to 12.6.
 
 | Missing | Needed for | Size | Action |
 |---|---|---|---|
-| Node.js with npm | P4 (building and testing the browser UI). Not needed for P1 to P3, and not needed to run the engine or its service | Not checked | **Needs your approval.** Not installed until you say so. I will ask when P4 is next |
 | GCC or another non-MSVC compiler | Nothing yet. A second compiler family would catch portability problems early | Medium | Optional. clang-cl is already available as a second front end |
 | Python packages for bindings and tests (nanobind, numpy, pytest) | The Python bindings, from P2 on | Small | Will go in the project-local `.venv`, not a global Python |
 

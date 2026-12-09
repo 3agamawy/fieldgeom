@@ -96,7 +96,7 @@ are in `docs/TASKS.md`.
   code or docs. Download from open sources only, never from shadow libraries.
 - Keep the spatial structure, the swept-volume method and all GPU code behind interfaces.
 - Do not install anything without asking. CUDA 12.6.2 is approved and unpacked in `D:\cuda-12.6.2`.
-  Node.js is not installed: the user is asked about it when P4 is next.
+  Node.js 26.14.0 is approved and unpacked in `D:\node-v26.14.0` (not on PATH).
 
 ## Build and test (Windows, MSVC)
 
