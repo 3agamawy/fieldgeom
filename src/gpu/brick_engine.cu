@@ -75,12 +75,13 @@ class OnCard {
       }
       return data_;
     }
-    // Keeps what is there.
+    // Keeps what is there. The old and the new are held at once while it is copied, so it grows
+    // by an eighth more than it needs, not by half again (plans/P6.md, item 3).
     T* grow(std::size_t n) {
       if (n > room_) {
         T* old = data_;
         const std::size_t had = room_;
-        take(had == 0 ? n : std::max(n, had + had / 2), n);
+        take(had == 0 ? n : std::max(n, had + had / 8), n);
         if (old != nullptr && run_->ok()) {
           run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
         }

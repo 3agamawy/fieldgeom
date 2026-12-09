@@ -5,11 +5,14 @@
 
 #include <algorithm>
 #include <cmath>
+#include <cstdlib>
 #include <cstring>
+#include <fstream>
 #include <iostream>
 #include <iterator>
 #include <memory>
 #include <random>
+#include <sstream>
 #include <string>
 #include <thread>
 #include <vector>
@@ -19,6 +22,7 @@
 #include "fieldgeom/brep/bricks.h"
 #include "fieldgeom/brep/check.h"
 #include "fieldgeom/brep/face_set.h"
+#include "fieldgeom/core/sha256.h"
 #include "fieldgeom/gpu/brick_engine.h"
 
 namespace {
@@ -315,6 +319,43 @@ TEST(Bricks, TheGraphicsCardBuildsTheSameBricks) {
   }
   std::cout << "[ measured ] the graphics card and the processor build the same bits: " << cells
             << " cells of " << std::size(kModels) << " parts\n";
+}
+
+// The bricks of the test parts stay the same bits when the way they are built changes (plans/P6.md,
+// item 3): their digests are kept in tests/data/bricks/digests.txt. FG_UPDATE_BRICKS=1 writes
+// them anew; the diff must then be read and explained.
+TEST(Bricks, TheBricksOfTheTestPartsAreTheBitsKept) {
+  const std::string path = std::string(FG_TEST_DATA_DIR) + "/bricks/digests.txt";
+  std::ostringstream now;
+  for (const char* file : kModels) {
+    const auto b = bricks_of(file);
+    ASSERT_NE(b, nullptr) << file;
+    fg::Sha256 hash;
+    const auto add = [&hash](const auto& v) {
+      hash.update({reinterpret_cast<const std::uint8_t*>(v.data()), v.size() * sizeof(v[0])});
+    };
+    add(b->grid);
+    add(b->nodes);
+    add(b->cells);
+    add(b->words);
+    now << file << " " << fg::to_hex(hash.finish()) << "\n";
+  }
+#ifdef _MSC_VER
+#pragma warning(push)
+#pragma warning(disable : 4996)  // getenv: read here only, never written
+#endif
+  const char* update = std::getenv("FG_UPDATE_BRICKS");
+#ifdef _MSC_VER
+#pragma warning(pop)
+#endif
+  if (update != nullptr && std::string(update) == "1") {
+    std::ofstream(path, std::ios::binary) << now.str();
+    GTEST_SKIP() << "written anew: " << path;
+  }
+  std::ifstream in(path, std::ios::binary);
+  ASSERT_TRUE(in) << "no " << path << ": run once with FG_UPDATE_BRICKS=1";
+  const std::string kept{std::istreambuf_iterator<char>(in), {}};
+  EXPECT_EQ(now.str(), kept);
 }
 
 // A tool with a holder: a ball-nosed tip, a shank and a thick part above it.
