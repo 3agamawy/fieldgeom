@@ -35,6 +35,28 @@ const char* to_string(JobState s) noexcept {
 
 namespace {
 
+template <class Step>
+GpuUse::LeftBy& each(GpuUse::LeftBy& a, const GpuUse::LeftBy& b, Step step) {
+  for (auto field : {&GpuUse::LeftBy::exact, &GpuUse::LeftBy::failed, &GpuUse::LeftBy::outside,
+                     &GpuUse::LeftBy::no_list, &GpuUse::LeftBy::nothing, &GpuUse::LeftBy::dark,
+                     &GpuUse::LeftBy::unknown, &GpuUse::LeftBy::box, &GpuUse::LeftBy::trim,
+                     &GpuUse::LeftBy::side, &GpuUse::LeftBy::wide}) {
+    a.*field = step(a.*field, b.*field);
+  }
+  return a;
+}
+
+}  // namespace
+
+GpuUse::LeftBy& GpuUse::LeftBy::operator+=(const LeftBy& other) {
+  return each(*this, other, [](std::uint64_t x, std::uint64_t y) { return x + y; });
+}
+GpuUse::LeftBy& GpuUse::LeftBy::operator-=(const LeftBy& other) {
+  return each(*this, other, [](std::uint64_t x, std::uint64_t y) { return x - y; });
+}
+
+namespace {
+
 // One step of a job that has several: its progress is a share of the whole.
 class Share final : public JobContext {
  public:
@@ -140,6 +162,7 @@ struct Chosen {
     use.preparing = before.points == 0 ? use.preparing : 0.0;
     use.points -= before.points;
     use.left -= before.left;
+    use.left_by -= before.left_by;
     use.asking -= before.asking;
   }
 };

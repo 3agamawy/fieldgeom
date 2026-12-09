@@ -144,6 +144,19 @@ void gpu_json(JsonWriter& w, const api::GpuUse& use) {
   w.key("why").text(use.why);
   w.key("points").count(use.points);
   w.key("left").count(use.left);
+  w.key("asking").number(use.asking);  // seconds the processor took for them
+  // Why they were left, one reason each.
+  const api::GpuUse::LeftBy& by = use.left_by;
+  w.key("left_by").begin_object(true);
+  for (const auto& [name, v] :
+       {std::pair{"exact", by.exact}, std::pair{"failed", by.failed},
+        std::pair{"outside", by.outside}, std::pair{"no_list", by.no_list},
+        std::pair{"nothing", by.nothing}, std::pair{"dark", by.dark},
+        std::pair{"unknown", by.unknown}, std::pair{"box", by.box}, std::pair{"trim", by.trim},
+        std::pair{"side", by.side}, std::pair{"wide", by.wide}}) {
+    w.key(name).count(v);
+  }
+  w.end_object();
   w.key("groups").count(use.groups);
   w.end_object();
 }

@@ -473,6 +473,52 @@ TEST(Engine, ACardWithLittleMemoryAnswersInGroupsWithTheSameBits) {
             << "\n";
 }
 
+// Every point the card leaves to the processor is counted under one reason (plans/VIEWER_FIXES.md,
+// item 9). A bound tighter than float32 can give leaves the answers it had as "wider than allowed".
+TEST(Engine, ThePointsLeftToTheProcessorAreCountedByReason) {
+  fg::api::EngineConfig with;
+  with.threads = 4;
+  with.gpu = true;
+  const auto card = fg::api::Engine::create(with);
+  const auto sum = [](const fg::api::GpuUse::LeftBy& b) {
+    return b.exact + b.failed + b.outside + b.no_list + b.nothing + b.dark + b.unknown + b.box +
+           b.trim + b.side + b.wide;
+  };
+  for (const char* file : {"bracket.stp", "bracket_bspline.stp", "cylinder_swept.stp"}) {
+    const auto load = card->load_file(data(file));
+    ASSERT_EQ(load->wait(), JobState::Succeeded) << file;
+    const auto scene = load->scene();
+    const fg::Box3 box = scene->program->bounds;
+    std::mt19937_64 rng(0x5eed'0909);
+    const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
+    std::vector<fg::Vec3> points(5000);
+    for (fg::Vec3& p : points) {
+      const fg::Vec3 size = box.hi - box.lo;
+      p = box.lo + fg::Vec3{unit() * size.x, unit() * size.y, unit() * size.z};
+    }
+    fg::eval::EvalOptions options;
+    options.within_mm = 1e-3;
+    const auto quick = card->evaluate(scene, points, options);
+    ASSERT_EQ(quick->wait(), JobState::Succeeded) << file;
+    if (!quick->gpu().used) GTEST_SKIP() << quick->gpu().why;
+    const fg::api::GpuUse& q = quick->gpu();
+    EXPECT_EQ(sum(q.left_by), q.left) << file;
+    EXPECT_EQ(q.left_by.exact + q.left_by.failed, 0U) << file;
+    options.within_mm = 1e-12;
+    const auto tight = card->evaluate(scene, points, options);
+    ASSERT_EQ(tight->wait(), JobState::Succeeded) << file;
+    const fg::api::GpuUse& t = tight->gpu();
+    EXPECT_EQ(sum(t.left_by), t.left) << file;
+    EXPECT_GE(t.left_by.wide, q.points - q.left) << file;
+    std::cout << "[ measured ] " << file << ": left " << q.left << " of " << q.points
+              << " (outside " << q.left_by.outside << ", no list " << q.left_by.no_list
+              << ", nothing " << q.left_by.nothing << ", dark " << q.left_by.dark << ", unknown "
+              << q.left_by.unknown << ", box " << q.left_by.box << ", trim " << q.left_by.trim
+              << ", side " << q.left_by.side << ", wide " << q.left_by.wide << "); within 1e-12 mm "
+              << t.left_by.wide << " wider than allowed\n";
+  }
+}
+
 // With a graphics card the answers are the reference's within the bound that was allowed, and name
 // the same faces. Without `within_mm` they are the reference's, bit for bit.
 TEST(Engine, TheGraphicsCardAnswersWithinTheBoundThatWasAllowed) {

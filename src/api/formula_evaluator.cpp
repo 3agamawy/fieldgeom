@@ -110,15 +110,21 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
     const std::shared_ptr<GpuEvaluator> bricks =
         waited_ > kMany ? faces_->get(why) : faces_->made();
     if (bricks != nullptr) {
-      const std::size_t before = bricks->use().left;
+      const GpuUse before = bricks->use();
       bricks->eval(ask, options, said);
       for (std::size_t k = 0; k < left.size(); ++k) out[left[k]] = said[k];
-      use_.left += bricks->use().left - before;
+      const GpuUse after = bricks->use();
+      use_.left += after.left - before.left;
+      (use_.left_by += after.left_by) -= before.left_by;
       use_.asking += since(start);
       return;
     }
   }
   use_.left += left.size();
+  // The formula's interval was too wide for what was allowed, nothing was allowed, or the card
+  // failed.
+  GpuUse::LeftBy& by = use_.left_by;
+  (asked ? by.wide : (options.within_mm > 0.0 ? by.failed : by.exact)) += left.size();
   reference_->eval(ask, options, said);
   std::vector<std::size_t> open;
   ask.clear();

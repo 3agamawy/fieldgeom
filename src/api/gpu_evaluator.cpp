@@ -75,6 +75,49 @@ std::size_t table_bytes(const brep::brick::Tables& t) {
          (std::size_t{64} << 10);
 }
 
+// In an answer that asks the reference, besides the bricks' own reasons: its part of space did not
+// go to the card.
+constexpr std::uint32_t kNotThere = brep::brick::kWhys;
+
+// Why the card left an answer to the processor.
+void count_left(GpuUse::LeftBy& by, const brep::brick::Answer& a) {
+  namespace brick = brep::brick;
+  if (a.state == brick::kCertified) {
+    ++by.wide;
+    return;
+  }
+  if (a.state == brick::kUnknown) {
+    ++by.unknown;
+    return;
+  }
+  switch (a.face) {
+    case brick::kOutsideCube:
+      ++by.outside;
+      break;
+    case brick::kNoList:
+      ++by.no_list;
+      break;
+    case brick::kNothing:
+      ++by.nothing;
+      break;
+    case brick::kDarkNear:
+      ++by.dark;
+      break;
+    case brick::kBoxNear:
+      ++by.box;
+      break;
+    case brick::kTrimUnsure:
+      ++by.trim;
+      break;
+    case brick::kNoSide:
+      ++by.side;
+      break;
+    default:
+      ++by.failed;
+      break;  // kNotThere
+  }
+}
+
 }  // namespace
 
 GpuEvaluator::GpuEvaluator() : impl_(std::make_unique<Impl>()) {}
@@ -224,12 +267,14 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
   if (n == 0) return;
   std::vector<brep::brick::Answer> answers(n);
   std::string why;
+  std::uint64_t* all_left = nullptr;  // one reason for every point
   if (!(options.within_mm > 0.0)) {
-    // the reference answers them all
+    all_left = &impl_->use.left_by.exact;  // the reference answers them all
   } else if (impl_->whole != nullptr) {
     by_parts(points.first(n), answers);
   } else if (gpu::BrickTimes times; !impl_->card->evaluate(points.first(n), answers, times, why)) {
     std::fill(answers.begin(), answers.end(), brep::brick::Answer{});
+    all_left = &impl_->use.left_by.failed;
     if (!why.empty()) impl_->use.why = why;  // the reference answers them all
   }
   // What the caller allows is on top of the gaps of the file, which the reference's own bound
@@ -257,12 +302,14 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
   };
   std::vector<std::size_t> left;
   for (std::size_t i = 0; i < n; ++i) {
-    if (good(answers[i])) {
+    if (all_left == nullptr && good(answers[i])) {
       take(i, answers[i]);
     } else {
       left.push_back(i);
+      if (all_left == nullptr) count_left(impl_->use.left_by, answers[i]);
     }
   }
+  if (all_left != nullptr) *all_left += left.size();
   impl_->use.points += n;
   impl_->use.left += left.size();
   if (left.empty()) return;
@@ -304,6 +351,9 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
   }
   std::vector<Vec3> ask;
   std::vector<brep::brick::Answer> said;
+  const auto not_there = [&](std::size_t k) {
+    for (const std::size_t i : of[k]) out[i].face = kNotThere;
+  };
   for (std::size_t step = 0; step < o.parts; ++step) {
     const std::size_t k = (o.shown < o.parts ? o.shown + step : step) % o.parts;
     if (of[k].empty()) continue;
@@ -319,6 +369,7 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
     o.shown = o.card != nullptr ? k : o.parts;
     if (o.card == nullptr) {
       o.use.why = why;
+      not_there(k);
       continue;
     }
     ask.resize(of[k].size());
@@ -329,6 +380,7 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
       o.use.why = why;
       o.card = nullptr;
       o.shown = o.parts;
+      not_there(k);
       continue;
     }
     for (std::size_t j = 0; j < of[k].size(); ++j) out[of[k][j]] = said[j];
