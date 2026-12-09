@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 48"
-location: "L163"
+community: "Community 34"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_34
 ---
 
 # TEST()
@@ -14,49 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:163](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:163)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:180](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Bricks.EveryAnswerIsWithinItsBoundOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:163)
-- [`Bricks.TheSecondLookIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:178): Where float32 cannot tell whether a foot is inside its face, float64 is asked (brick_fine.h). Only those points, held against the reference.
-- [`Bricks.TheGraphicsCardGivesTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:209): The graphics card runs the same kernel and gives the same bits, answer for answer. Skipped on a computer without one, and in a build without the CUDA toolkit.
-- [`Bricks.APartOfTheCubeAnswersWithTheBitsOfTheWhole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:240): A card that cannot hold all the bricks takes them a part of the cube at a time (plans/VIEWER_FIXES.md, item 4). A part answers its points with the bits of the whole. A point whose walk to a known side leaves the part is left to the whole: never answered otherwise.
-- [`Bricks.TheGraphicsCardBuildsTheSameBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:293): The card also builds the bricks, with the same steps and the same bits.
-- [`Bricks.SeveralSolidsAreAnsweredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:457): Several solids are answered as one, with the same bits on the card and on the processor, and a certified answer is true of them all: it has their side and no surface of the whole is nearer.
-- [`Bricks.SeveralSolidsAreScoredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:522): A tool against several solids, a part and its fixture: the least clearance to any of them.
-- [`Bricks.ScoresAreThoseOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:584): The scores against the reference asked about every ball of every pose.
-- [`Bricks.OneCardOrTwoGiveTheSameScores`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:665): The card gives the scores of the processor, bit for bit, also when two engines share the work.
-- [`Bricks.OpenPosesAreSettledByTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:706): Every third pose is left out and put on the open list instead. The reference then has to bring the same scores.
-- [`Bricks.PosesThatMeanNothingAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:743)
+- [`CurveEdges.EveryFaceWithSuchEdgesIsEvaluated`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180): ------------------------------------------------------------------------- preparation
+- [`CurveEdges.InTrimAgreesWithTheSlowTestOrCannotTell`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:204): ----------------------------------------------------------------------------- criterion 31
+- [`CurveEdges.SideAndDistanceAgreeWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:305): ----------------------------------------------------------------------------- criterion 32
+- [`CurveEdges.AJointOnAPathsPlaneIsCountedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:466): The planes through the middle of a model, along its axes, pass through the joints between the pieces of its curves: the cross hole's fitted curves have joints at y = 3 and y = -3 on the plane z = 0, and an arc written as a B-spline curve has one every quarter turn. A path in such a plane meets a curve exactly at a joint, and both pieces that meet there report it. Found after part 2d (A9): the answer was then certain but up to 2.5 mm wide.
+- [`CurveEdges.ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:507)
+- [`CurveEdges.QueryTimeWithSuchEdgesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:625): --------------------------------------------------------------- reported, without a gate What a query costs on a model whose edges are B-spline curves, against the same model with its lines and circles.
 <!-- context:end -->
 
 ## Connections
-- [[APartOfTheCubeAnswersWithTheBitsOfTheWhole]] - `references` [EXTRACTED]
-- [[Bricks]] - `references` [EXTRACTED]
-- [[EveryAnswerIsWithinItsBoundOfTheReference]] - `references` [EXTRACTED]
-- [[OneCardOrTwoGiveTheSameScores]] - `references` [EXTRACTED]
-- [[OpenPosesAreSettledByTheReference]] - `references` [EXTRACTED]
-- [[PosesThatMeanNothingAreRefused]] - `references` [EXTRACTED]
-- [[ScoresAreThoseOfTheReference]] - `references` [EXTRACTED]
-- [[SeveralSolidsAreAnsweredAsOne]] - `references` [EXTRACTED]
-- [[SeveralSolidsAreScoredAsOne]] - `references` [EXTRACTED]
-- [[TheGraphicsCardBuildsTheSameBricks]] - `references` [EXTRACTED]
-- [[TheGraphicsCardGivesTheSameBits]] - `references` [EXTRACTED]
-- [[TheSecondLookIsRight]] - `references` [EXTRACTED]
-- [[add_pose()]] - `calls` [INFERRED]
-- [[brick_tables()]] - `calls` [INFERRED]
-- [[bricks_of()]] - `calls` [EXTRACTED]
-- [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[compare()]] - `calls` [EXTRACTED]
-- [[full_score()]] - `calls` [INFERRED]
+- [[ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy]] - `references` [EXTRACTED]
+- [[AJointOnAPathsPlaneIsCountedOnce]] - `references` [EXTRACTED]
+- [[CurveEdges]] - `references` [EXTRACTED]
+- [[EveryFaceWithSuchEdgesIsEvaluated]] - `references` [EXTRACTED]
+- [[InTrimAgreesWithTheSlowTestOrCannotTell]] - `references` [EXTRACTED]
+- [[QueryTimeWithSuchEdgesIsReported]] - `references` [EXTRACTED]
+- [[SideAndDistanceAgreeWithTheTwin]] - `references` [EXTRACTED]
+- [[as_splines()]] - `calls` [EXTRACTED]
+- [[ask_refused()]] - `calls` [EXTRACTED]
+- [[at()_4]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[cases()_1]] - `calls` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
+- [[face_loops()]] - `calls` [INFERRED]
+- [[faces_of()]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[groups()]] - `calls` [EXTRACTED]
-- [[may_look_again()]] - `calls` [INFERRED]
-- [[motion_of()]] - `calls` [EXTRACTED]
-- [[placed_8]] - `calls` [EXTRACTED]
-- [[points_of()_1]] - `calls` [EXTRACTED]
-- [[report()_1]] - `calls` [EXTRACTED]
-- [[stand()]] - `calls` [EXTRACTED]
+- [[half_width()_1]] - `calls` [EXTRACTED]
+- [[has()_2]] - `calls` [EXTRACTED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[nearest_face()]] - `calls` [INFERRED]
+- [[on_twin_surface()]] - `calls` [INFERRED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[solid_points()]] - `calls` [INFERRED]
+- [[surface_point()]] - `calls` [INFERRED]
+- [[to_boundary()]] - `calls` [INFERRED]
+- [[twin_of()]] - `calls` [INFERRED]
+- [[winding()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_34

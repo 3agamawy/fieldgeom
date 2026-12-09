@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/formula_evaluator.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 148"
-location: "L34"
+community: "Community 310"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_310
 ---
 
 # .use()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::FormulaEvaluator::use` · in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:34)
+`fg::api::CardEvaluator::use` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:25)
 
 ```cpp
-  GpuUse use() const override;
+  virtual GpuUse use() const = 0;  // since it was made
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FormulaEvaluator]] - `method` [EXTRACTED]
+- [[CardEvaluator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_310

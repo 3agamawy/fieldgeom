@@ -78,7 +78,7 @@ const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out) {
 ## Connections
 - [[dot-undo()]] - `calls` [INFERRED]
 - [[Edge_18]] - `references` [EXTRACTED]
-- [[Model_28]] - `references` [EXTRACTED]
+- [[Model_30]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[add_hyperbola()]] - `calls` [EXTRACTED]
 - [[add_parabola()]] - `calls` [EXTRACTED]

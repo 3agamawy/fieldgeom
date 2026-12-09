@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 67"
-location: "L111"
+community: "Community 66"
+location: "L1067"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_66
 ---
 
 # view
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:111](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:111)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1067](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1067)
 
 ```cpp
-  std::string view;
+  View view{};  // all but the four arrays and the grid's level
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model_2]] - `defines` [EXTRACTED]
+- [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_66

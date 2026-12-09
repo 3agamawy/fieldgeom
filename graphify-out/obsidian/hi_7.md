@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 222"
-location: "L129"
+community: "Community 223"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_223
 ---
 
 # hi
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:129)
+in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h:27)
 
 ```cpp
-  float lo, hi;
+  double lo[3], hi[3];  // the solid's box, in its own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_1]] - `defines` [EXTRACTED]
+- [[Placed_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_223

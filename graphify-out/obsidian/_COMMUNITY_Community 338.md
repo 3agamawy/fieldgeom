@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 4
 ---
 
 # Community 338
 
-**Members:** 9 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SurfaceTimes]] - code - include/fieldgeom/mesh/surface.h
-- [[check_3]] - code - include/fieldgeom/mesh/surface.h
-- [[corners_3]] - code - include/fieldgeom/mesh/surface.h
-- [[crossings]] - code - include/fieldgeom/mesh/surface.h
-- [[field_2]] - code - include/fieldgeom/mesh/surface.h
-- [[grow_1]] - code - include/fieldgeom/mesh/surface.h
-- [[rounds]] - code - include/fieldgeom/mesh/surface.h
-- [[triangles_2]] - code - include/fieldgeom/mesh/surface.h
-- [[write]] - code - include/fieldgeom/mesh/surface.h
+- [[look()_1]] - code - bench/formula_gaps.cpp
+- [[main()_6]] - code - bench/formula_gaps.cpp
+- [[size_t_42]] - code
+- [[string_80]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 236]]
 
 ## Top bridge nodes
-- [[SurfaceTimes]] - degree 10, connects to 2 communities
+- [[look()_1]] - degree 5, connects to 2 communities
+- [[main()_6]] - degree 2, connects to 1 community

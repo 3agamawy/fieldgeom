@@ -18,7 +18,7 @@ File [src/brep/fingerprint_text.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/s
 
 Recent commits:
 
-- 2026-12-09 · `53427179d` · The fingerprint covers freeform faces (viewer fixes, item 6)
+- 2026-12-09 · `9511bdf3d` · The fingerprint covers freeform faces (viewer fixes, item 6)
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
 Opening comment:
@@ -587,7 +587,7 @@ Opening comment:
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
 - [[knots_ok()]] - `contains` [EXTRACTED]
 - [[mm()]] - `contains` [EXTRACTED]
-- [[number()_5]] - `contains` [EXTRACTED]
+- [[number()_4]] - `contains` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
 - [[plain()]] - `contains` [EXTRACTED]
 - [[points_text()]] - `contains` [EXTRACTED]
@@ -603,7 +603,7 @@ Opening comment:
 - [[swept_text()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[way()]] - `contains` [EXTRACTED]
 - [[weights_ok()]] - `contains` [EXTRACTED]
 

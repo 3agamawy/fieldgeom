@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 199
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_8]] - code
-- [[Scene_14]] - code
-- [[Surface_10]] - code
-- [[base64()]] - code - apps/fg/view_slices.cpp
-- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
-- [[patch_json()]] - code - apps/fg/view_slices.cpp
-- [[put()]] - code - apps/fg/view_slices.cpp
-- [[put_f32()]] - code - apps/fg/view_slices.cpp
-- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
-- [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_18]] - code
-- [[string_37]] - code
-- [[vector_46]] - code
-- [[vector()_1]] - code - apps/fg/view_slices.cpp
-- [[view_slices.cpp]] - code - apps/fg/view_slices.cpp
-- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
+- [[dot-__init__()_7]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_8]] - code - tools/gen_step_fixtures.py
+- [[dot-close()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
+- [[Shape_3]] - code - tools/gen_step_fixtures.py
+- [[Units_1]] - code - tools/gen_step_fixtures.py
+- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
+- [[drop_context()]] - code - tools/gen_step_fixtures.py
+- [[end_patch()]] - code - tools/gen_step_fixtures.py
+- [[no_part()]] - code - tools/gen_step_fixtures.py
+- [[revolution()]] - code - tools/gen_step_fixtures.py
+- [[saved_views()]] - code - tools/gen_step_fixtures.py
+- [[single()]] - code - tools/gen_step_fixtures.py
+- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
+- [[truncate()]] - code - tools/gen_step_fixtures.py
+- [[unbalance()]] - code - tools/gen_step_fixtures.py
+- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
+- [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_parts()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,24 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 144]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 207]]
-- 2 edges to [[_COMMUNITY_Community 183]]
-- 2 edges to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 15 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 176]]
+- 5 edges to [[_COMMUNITY_Community 207]]
 
 ## Top bridge nodes
-- [[view_slices.cpp]] - degree 21, connects to 6 communities
-- [[view_slices_json()]] - degree 18, connects to 6 communities
-- [[evaluate_slices()]] - degree 8, connects to 3 communities
-- [[patch_json()]] - degree 6, connects to 3 communities
-- [[vector()_1]] - degree 4, connects to 2 communities
+- [[write_parts()]] - degree 46, connects to 5 communities
+- [[single()]] - degree 9, connects to 3 communities
+- [[Shape_3]] - degree 8, connects to 1 community
+- [[single_unbalanced()]] - degree 8, connects to 1 community
+- [[Units_1]] - degree 6, connects to 1 community

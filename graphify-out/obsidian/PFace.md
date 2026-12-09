@@ -101,7 +101,7 @@ struct PFace {
 - [[trim]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_118]] - `references` [EXTRACTED]
+- [[uint32_t_83]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

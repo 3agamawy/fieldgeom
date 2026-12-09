@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 258"
-location: "L97"
+community: "Community 288"
+location: "L611"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_288
 ---
 
 # radius
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:97)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:611](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:611)
 
 ```cpp
-  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
-  double radius = 0.0;  // 0: a segment
+    double r, z;    // a point of the line, or the centre
+    double dr, dz;  // the line's direction
+    double radius;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[Trace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_288

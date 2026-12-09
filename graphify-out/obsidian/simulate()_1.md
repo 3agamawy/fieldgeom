@@ -115,6 +115,6 @@ int simulate(const std::vector<std::string>& args, std::string& out, std::string
 - [[simulate.cpp]] - `contains` [EXTRACTED]
 - [[string_111]] - `references` [EXTRACTED]
 - [[text_of()_4]] - `calls` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[vector_122]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

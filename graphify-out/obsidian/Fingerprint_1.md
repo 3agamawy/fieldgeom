@@ -30,12 +30,12 @@ struct Fingerprint {
 <!-- context:end -->
 
 ## Connections
-- [[code_2]] - `defines` [EXTRACTED]
+- [[code_1]] - `defines` [EXTRACTED]
 - [[complete_3]] - `defines` [EXTRACTED]
 - [[formula_9]] - `defines` [EXTRACTED]
 - [[graphfingerprint.h]] - `contains` [EXTRACTED]
 - [[missing]] - `defines` [EXTRACTED]
 - [[place_8]] - `defines` [EXTRACTED]
-- [[string_52]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_233

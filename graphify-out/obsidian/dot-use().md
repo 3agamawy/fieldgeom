@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 310"
-location: "L24"
+community: "Community 142"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_142
 ---
 
 # .use()
@@ -14,14 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::CardEvaluator::use` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:24)
+`fg::api::CardBudget::use` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:74)
 
 ```cpp
-  virtual GpuUse use() const = 0;  // since it was made
+  MemoryUse use() const;
+```
+
+Defined at [src/api/gpu_evaluator.cpp:494](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:494):
+
+```cpp
+MemoryUse CardBudget::use() const {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  MemoryUse u;
+  u.allowed = allowed_;
+  u.from = from_;
+  for (const auto& [who, bytes] : taken_) u.used += bytes;
+  return u;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CardEvaluator]] - `method` [EXTRACTED]
+- [[dot-memory()_2]] - `calls` [EXTRACTED]
+- [[CardBudget]] - `method` [EXTRACTED]
+- [[MemoryUse_2]] - `references` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_142

@@ -33,12 +33,12 @@ Where its members come from:
 - [[map_11]] - code - include/fieldgeom/prim/formula.h
 - [[map_cell()]] - code - include/fieldgeom/prim/formula.h
 - [[map_end()]] - code - include/fieldgeom/prim/formula.h
-- [[out_6]] - code - include/fieldgeom/prim/formula.h
+- [[out_5]] - code - include/fieldgeom/prim/formula.h
 - [[point()]] - code - include/fieldgeom/prim/formula.h
 - [[spaces]] - code - include/fieldgeom/prim/formula.h
 - [[steps_2]] - code - include/fieldgeom/prim/formula.h
 - [[to_2]] - code - include/fieldgeom/prim/formula.h
-- [[uint32_t_40]] - code
+- [[uint32_t_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,7 +59,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[View_1]] - degree 26, connects to 5 communities
-- [[uint32_t_40]] - degree 15, connects to 5 communities
+- [[uint32_t_39]] - degree 15, connects to 5 communities
 - [[map_cell()]] - degree 10, connects to 5 communities
 - [[Near_1]] - degree 7, connects to 2 communities
 - [[Foot_1]] - degree 6, connects to 2 communities

@@ -69,7 +69,7 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[SurfaceCloud]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [INFERRED]
+- [[TEST()]] - `calls` [INFERRED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[has_kind()]] - `calls` [EXTRACTED]
 - [[patches()]] - `calls` [INFERRED]

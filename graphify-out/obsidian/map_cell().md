@@ -44,6 +44,6 @@ FG_HOT Active map_cell(const View& v, std::uint32_t i) {
 - [[map_designs()]] - `calls` [INFERRED]
 - [[map_end()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

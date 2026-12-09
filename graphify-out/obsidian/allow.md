@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 234"
-location: "L32"
+community: "Community 133"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_133
 ---
 
 # allow
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:32)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:125](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:125)
 
 ```cpp
-  double allow = 1e-4;        // what a decision right beside a face's boundary may add, in mm
+  float allow;       // how much a decision beside a boundary may add to an error, in mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickOptions]] - `defines` [EXTRACTED]
+- [[View]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_133

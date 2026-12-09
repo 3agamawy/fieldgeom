@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 47"
+community: "Community 204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_204
 ---
 
 # docs/ARCHITECTURE.md
@@ -17,7 +17,7 @@ File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHI
 
 Recent commits:
 
-- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
+- 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
@@ -1677,4 +1677,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_204

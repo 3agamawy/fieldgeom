@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[run_benchmarks()]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
+- [[dot-all()_2]] - `references` [EXTRACTED]
+- [[dot-metrics()]] - `references` [EXTRACTED]
+- [[Context]] - `references` [EXTRACTED]
+- [[Registry]] - `references` [EXTRACTED]
+- [[Result]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_251

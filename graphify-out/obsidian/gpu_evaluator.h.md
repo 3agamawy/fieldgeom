@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h) · 109 lines
+File [src/api/gpu_evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h) · 150 lines
 
 Recent commits:
 
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 
@@ -30,7 +31,7 @@ Opening comment:
 // The field of a scene on the graphics card (docs/reports/STEP5.md, stage 3).
 ```
 
-> [!abstract]- Full source (109 lines)
+> [!abstract]- Full source (150 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -43,6 +44,7 @@ Opening comment:
 > #include <mutex>
 > #include <string>
 > #include <utility>
+> #include <vector>
 >
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/api/scene.h"
@@ -63,10 +65,12 @@ Opening comment:
 > class GpuEvaluator final : public CardEvaluator {
 >  public:
 >   // Null, with `why`: there is no card, or the field is not made of closed solids in their places.
->   // `memory`: the bytes the card may take (EngineConfig::gpu_memory), 0 for what it has free.
+>   // `memory`: the bytes the card may take, 0 for what it has free. When they were too few,
+>   // `needed` (if given) says how many it would need at least.
 >   static std::shared_ptr<GpuEvaluator> create(std::shared_ptr<const compile::Program> program,
 >                                               unsigned threads, std::string& why,
->                                               std::uint64_t memory = 0);
+>                                               std::uint64_t memory = 0,
+>                                               std::uint64_t* needed = nullptr);
 >   ~GpuEvaluator() override;
 >
 >   void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -77,9 +81,13 @@ Opening comment:
 >   GpuUse use() const override;
 >
 >  private:
+>   static std::shared_ptr<GpuEvaluator> make(std::shared_ptr<const compile::Program> program,
+>                                             unsigned threads, std::string& why,
+>                                             std::uint64_t memory, std::uint64_t& needed);
 >   static std::shared_ptr<GpuEvaluator> in_parts(std::shared_ptr<const compile::Program> program,
 >                                                 const brep::BrickOptions& options,
->                                                 std::size_t limit, std::string& why);
+>                                                 std::size_t limit, std::string& why,
+>                                                 std::uint64_t& needed);
 >   void by_parts(std::span<const Vec3> points, std::span<brep::brick::Answer> out) const;
 >   GpuEvaluator();
 >   struct Impl;
@@ -93,22 +101,50 @@ Opening comment:
 >   Faces     // the faces alone
 > };
 >
-> // The faces of a design on the card, made the first time somebody needs them.
+> // The memory the bricks of all scenes of an engine share (EngineConfig::gpu_memory).
+> class CardBudget {
+>  public:
+>   // `given`: EngineConfig::gpu_memory. 0: learnt now.
+>   explicit CardBudget(std::uint64_t given);
+>   MemoryUse use() const;
+>   // What the next scene may take: half of what is left, so that the one after it finds room too.
+>   std::uint64_t share() const;
+>   void take(const void* who, std::uint64_t bytes);
+>   void give_back(const void* who);
+>   // Held while a scene's bricks are made, so that each sees what those before it took.
+>   std::mutex building;
+>
+>  private:
+>   std::uint64_t allowed_ = 0;
+>   std::string from_;
+>   mutable std::mutex mutex_;
+>   std::vector<std::pair<const void*, std::uint64_t>> taken_;
+> };
+>
+> // The faces of a design on the card, made the first time somebody needs them, within what the
+> // budget allows then. Its memory goes back to the budget when it is destroyed.
 > class DesignBricks {
 >  public:
->   DesignBricks(std::shared_ptr<const Scene> scene, unsigned threads, std::uint64_t memory = 0)
->       : scene_(std::move(scene)), threads_(threads), memory_(memory) {}
+>   DesignBricks(std::shared_ptr<const Scene> scene, unsigned threads,
+>                std::shared_ptr<CardBudget> budget)
+>       : scene_(std::move(scene)), threads_(threads), budget_(std::move(budget)) {}
+>   ~DesignBricks();
+>   DesignBricks(const DesignBricks&) = delete;
+>   DesignBricks& operator=(const DesignBricks&) = delete;
 >   std::shared_ptr<GpuEvaluator> get(std::string& why);
 >   std::shared_ptr<GpuEvaluator> made() const;  // null: not yet
+>   // Not made for lack of memory: the bytes they would need at least. 0 otherwise.
+>   std::uint64_t needed() const;
 >
 >  private:
 >   std::shared_ptr<const Scene> scene_;
 >   unsigned threads_;
->   std::uint64_t memory_;
+>   std::shared_ptr<CardBudget> budget_;
 >   mutable std::mutex mutex_;
 >   bool tried_ = false;
 >   std::shared_ptr<GpuEvaluator> made_;
 >   std::string why_;
+>   std::uint64_t needed_ = 0;
 > };
 >
 > // The card with the formula of one design at a time, for every evaluator that uses one.
@@ -119,24 +155,30 @@ Opening comment:
 >   std::uint64_t loaded = 0;  // whose formula is there
 > };
 >
-> // The evaluators of the scene that was asked about last, so that the next job on it need not
-> // prepare it again.
+> // The evaluators of every scene that was asked about and not forgotten, so that the next job on
+> // one need not prepare it again (plans/P6.md, item 1).
 > struct GpuKeeper {
->   explicit GpuKeeper(std::uint64_t memory = 0) : memory_(memory) {}
+>   explicit GpuKeeper(std::uint64_t memory = 0) : budget_(std::make_shared<CardBudget>(memory)) {}
+>   // Null with `use.why`, and `use.needed` when it was for lack of memory.
 >   std::shared_ptr<CardEvaluator> get(const std::shared_ptr<const Scene>& scene, Way way,
->                                      unsigned threads, std::string& why);
+>                                      unsigned threads, GpuUse& use);
+>   void forget(const compile::Program* program);
+>   MemoryUse memory() const { return budget_->use(); }
 >
 >  private:
->   std::uint64_t memory_;  // EngineConfig::gpu_memory
 >   struct Kept {
 >     bool tried = false;
 >     std::shared_ptr<CardEvaluator> evaluator;
 >     std::string why;
 >   };
+>   struct Held {
+>     std::shared_ptr<const compile::Program> program;
+>     std::array<Kept, 3> kept;
+>     std::shared_ptr<DesignBricks> bricks;
+>   };
+>   std::shared_ptr<CardBudget> budget_;
 >   std::mutex mutex_;
->   std::shared_ptr<const compile::Program> program_;
->   std::array<Kept, 3> kept_;
->   std::shared_ptr<DesignBricks> bricks_;
+>   std::vector<Held> held_;
 >   std::shared_ptr<FormulaCard> card_ = std::make_shared<FormulaCard>();
 > };
 >
@@ -146,12 +188,13 @@ Opening comment:
 
 ## Connections
 - [[Array_12]] - `imports` [EXTRACTED]
+- [[CardBudget]] - `contains` [EXTRACTED]
 - [[CardEvaluator]] - `contains` [EXTRACTED]
 - [[DesignBricks]] - `contains` [EXTRACTED]
 - [[FormulaCard]] - `contains` [EXTRACTED]
 - [[GpuEvaluator]] - `contains` [EXTRACTED]
 - [[GpuKeeper]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Way]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -165,5 +208,6 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

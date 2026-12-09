@@ -18,7 +18,7 @@ File [src/gpu/brick_engine_none.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/s
 
 Recent commits:
 
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
@@ -73,7 +73,7 @@ Opening comment:
 - [[BrickEngineempty()]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
-- [[devices()_1]] - `contains` [EXTRACTED]
+- [[devices()]] - `contains` [EXTRACTED]
 - [[free_memory()]] - `contains` [EXTRACTED]
 - [[pinned()]] - `contains` [EXTRACTED]
 - [[short_of_memory()]] - `contains` [EXTRACTED]

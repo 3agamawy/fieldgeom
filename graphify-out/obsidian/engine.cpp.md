@@ -14,23 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 573 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 586 lines
 
 Recent commits:
 
-- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
-- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `f310b7de0` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- and 2 earlier
+- and 3 earlier
 
-> [!abstract]- Full source (573 lines)
+> [!abstract]- Full source (586 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -176,7 +176,7 @@ Recent commits:
 >   Chosen(GpuKeeper* keeper, const char* without, const std::shared_ptr<const Scene>& scene, Way way,
 >          unsigned threads, GpuUse& use) {
 >     if (keeper != nullptr) {
->       card = keeper->get(scene, way, threads, use.why);
+>       card = keeper->get(scene, way, threads, use);
 >     } else {
 >       use.why = without;
 >     }
@@ -594,6 +594,19 @@ Recent commits:
 >   return std::unique_ptr<SurfaceJob>(new SurfaceJob(std::move(impl)));
 > }
 >
+> MemoryUse Engine::memory() const {
+>   if (keeper_ == nullptr) {
+>     MemoryUse none;
+>     none.from = kNoCard;
+>     return none;
+>   }
+>   return keeper_->memory();
+> }
+>
+> void Engine::forget(const std::shared_ptr<const Scene>& scene) {
+>   if (keeper_ != nullptr && scene != nullptr) keeper_->forget(scene->program.get());
+> }
+>
 > std::unique_ptr<SimulateJob> Engine::simulate(Simulation simulation) {
 >   auto impl = std::make_unique<SimulateJob::Impl>();
 >   SimulateJob::Impl* job = impl.get();
@@ -614,10 +627,12 @@ Recent commits:
 - [[EngineEngine()]] - `contains` [EXTRACTED]
 - [[Enginecreate()]] - `contains` [EXTRACTED]
 - [[Engineevaluate()]] - `contains` [EXTRACTED]
+- [[Engineforget()]] - `contains` [EXTRACTED]
 - [[Engineimport()]] - `contains` [EXTRACTED]
 - [[Engineimport_file()]] - `contains` [EXTRACTED]
 - [[Engineload()]] - `contains` [EXTRACTED]
 - [[Engineload_file()]] - `contains` [EXTRACTED]
+- [[Enginememory()]] - `contains` [EXTRACTED]
 - [[Enginesimulate()]] - `contains` [EXTRACTED]
 - [[Enginesurface()]] - `contains` [EXTRACTED]
 - [[EvalJobEvalJob()]] - `contains` [EXTRACTED]

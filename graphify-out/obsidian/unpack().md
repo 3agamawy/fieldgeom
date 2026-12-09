@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 107"
-location: "L108"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:108](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:108)
+in [[data.ts]] · [apps/web/src/data.ts:110](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:110)
 
 ```text
 // A pack of the service (apps/service/pack.h), without copying its numbers.

@@ -27,10 +27,10 @@ struct Spot {
 - [[at_19]] - `defines` [EXTRACTED]
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[u_5]] - `defines` [EXTRACTED]
-- [[uu_2]] - `defines` [EXTRACTED]
-- [[uv_2]] - `defines` [EXTRACTED]
-- [[v_10]] - `defines` [EXTRACTED]
-- [[vv_2]] - `defines` [EXTRACTED]
+- [[u_4]] - `defines` [EXTRACTED]
+- [[uu_1]] - `defines` [EXTRACTED]
+- [[uv_1]] - `defines` [EXTRACTED]
+- [[v_8]] - `defines` [EXTRACTED]
+- [[vv_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_240

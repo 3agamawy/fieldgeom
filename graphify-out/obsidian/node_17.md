@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 45"
-location: "L39"
+community: "Community 57"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_57
 ---
 
 # node
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:39)
+in [[history.h]] · [include/fieldgeom/graph/history.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:30)
 
 ```cpp
-  NodeId node;
+struct AddNode {  // "graph.add_node": node.id is not used, the node gets the graph's next id
+  Node node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceOrigin]] - `defines` [EXTRACTED]
+- [[AddNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_57

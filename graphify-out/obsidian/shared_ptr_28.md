@@ -19,7 +19,7 @@ tags:
 ## Connections
 - [[dot-exact()_1]] - `references` [EXTRACTED]
 - [[dot-field()_1]] - `references` [EXTRACTED]
-- [[dot-memory()]] - `references` [EXTRACTED]
+- [[dot-memory()_1]] - `references` [EXTRACTED]
 - [[DesignFaces]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[SceneSolid]] - `references` [EXTRACTED]

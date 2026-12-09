@@ -59,7 +59,7 @@ struct Control {
 - [[uneven()]] - `references` [EXTRACTED]
 - [[w]] - `defines` [EXTRACTED]
 - [[weighted()]] - `references` [EXTRACTED]
-- [[x_3]] - `defines` [EXTRACTED]
+- [[x_2]] - `defines` [EXTRACTED]
 - [[y_2]] - `defines` [EXTRACTED]
 - [[z_3]] - `defines` [EXTRACTED]
 

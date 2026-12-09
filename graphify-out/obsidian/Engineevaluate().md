@@ -41,7 +41,7 @@ std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[unique_ptr_9]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[unique_ptr_11]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

@@ -35,9 +35,9 @@ Where its members come from:
 - [[on_piece]] - code - src/mesh/surface.cpp
 - [[piece_]] - code - src/mesh/surface.cpp
 - [[plain_]] - code - src/mesh/surface.cpp
-- [[samples_4]] - code - src/mesh/surface.cpp
-- [[size_t_32]] - code
-- [[span_21]] - code
+- [[samples_3]] - code - src/mesh/surface.cpp
+- [[size_t_29]] - code
+- [[span_16]] - code
 - [[unordered_map_2]] - code
 - [[vector_69]] - code
 
@@ -49,19 +49,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 179]]
+- 7 edges to [[_COMMUNITY_Community 184]]
 - 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 123]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 2 edges to [[_COMMUNITY_Community 275]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Field]] - degree 18, connects to 4 communities
 - [[unordered_map_2]] - degree 4, connects to 3 communities
 - [[dot-ask()]] - degree 10, connects to 2 communities
+- [[vector_69]] - degree 10, connects to 2 communities
 - [[Memory_3]] - degree 9, connects to 2 communities
-- [[Certify]] - degree 6, connects to 2 communities

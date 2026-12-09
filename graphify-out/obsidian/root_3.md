@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 24"
-location: "L63"
+community: "Community 254"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_254
 ---
 
 # root
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:63)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:38)
 
 ```cpp
   NodeId root;
@@ -22,6 +22,6 @@ in [[brep_support.h]] · [tests/brep_support.h:63](vscode://file/C:/Users/3agama
 <!-- context:end -->
 
 ## Connections
-- [[Twin]] - `defines` [EXTRACTED]
+- [[Part_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_254

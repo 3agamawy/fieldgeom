@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 109"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_36
 ---
 
 # docs/DECISIONS.md
@@ -17,8 +17,8 @@ File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISION
 
 Recent commits:
 
-- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
@@ -349,4 +349,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_109
+#graphify/document #graphify/EXTRACTED #community/Community_36

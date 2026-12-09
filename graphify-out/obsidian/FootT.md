@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 11"
+community: "Community 318"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_318
 ---
 
 # FootT
@@ -32,10 +32,10 @@ struct FootT {
 - [[dot-beats()]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dist]] - `defines` [EXTRACTED]
-- [[ok]] - `defines` [EXTRACTED]
-- [[q]] - `defines` [EXTRACTED]
+- [[dist_2]] - `defines` [EXTRACTED]
+- [[ok_1]] - `defines` [EXTRACTED]
+- [[q_2]] - `defines` [EXTRACTED]
 - [[rho_1]] - `defines` [EXTRACTED]
-- [[stretch_2]] - `defines` [EXTRACTED]
+- [[stretch_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_318

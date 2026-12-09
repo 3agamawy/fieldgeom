@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[Instr]] - code - include/fieldgeom/compile/program.h
 - [[Leaf_17]] - code - include/fieldgeom/compile/program.h
-- [[Max_3]] - code - include/fieldgeom/compile/program.h
+- [[Max_2]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_3]] - code - include/fieldgeom/compile/program.h
+- [[Min_2]] - code - include/fieldgeom/compile/program.h
 - [[MinRange]] - code - include/fieldgeom/compile/program.h
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h

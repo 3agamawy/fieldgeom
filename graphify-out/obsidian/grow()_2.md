@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 39"
+community: "Community 67"
 location: "L435"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_39
+  - community/Community_67
 ---
 
 # grow()
@@ -138,4 +138,4 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 - [[spread()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_39
+#graphify/code #graphify/INFERRED #community/Community_67

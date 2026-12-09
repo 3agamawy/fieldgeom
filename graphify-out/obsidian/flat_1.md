@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 11"
-location: "L172"
+community: "Community 326"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_326
 ---
 
 # flat
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:172](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:172)
+in [[surface.cpp]] · [src/mesh/surface.cpp:185](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:185)
 
 ```cpp
-  P<R> flat;
+  bool flat = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Axial]] - `defines` [EXTRACTED]
+- [[Sheet]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_326

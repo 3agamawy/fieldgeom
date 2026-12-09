@@ -48,7 +48,7 @@ double face_gap(const Model& m, const ModelCheck& c, std::uint32_t face) {
 
 ## Connections
 - [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_23]] - `references` [EXTRACTED]

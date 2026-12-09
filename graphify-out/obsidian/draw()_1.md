@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 354"
+community: "Community 287"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_287
 ---
 
 # draw()
@@ -24,14 +24,14 @@ double draw(std::mt19937_64& rng, double lo, double hi) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_22]] - `calls` [EXTRACTED]
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST_P()_2]] - `calls` [EXTRACTED]
 - [[expect_body()]] - `calls` [EXTRACTED]
-- [[mt19937_64_9]] - `references` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[rewrite()]] - `calls` [EXTRACTED]
 - [[sheet()]] - `calls` [EXTRACTED]
 - [[some_knots()]] - `calls` [EXTRACTED]
 - [[wavy_block()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_287

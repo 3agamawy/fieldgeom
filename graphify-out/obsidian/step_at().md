@@ -48,7 +48,7 @@ FG_HOT Step step_at(const View& v, std::uint32_t i) {
 - [[in_space()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

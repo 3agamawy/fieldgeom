@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 354"
+community: "Community 287"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_287
 ---
 
 # basis()
@@ -38,8 +38,8 @@ double basis(const std::vector<double>& k, std::size_t i, std::uint32_t p, doubl
 - [[basis()_1]] - `calls` [EXTRACTED]
 - [[by_definition()]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_41]] - `references` [EXTRACTED]
-- [[uint32_t_65]] - `references` [EXTRACTED]
-- [[vector_83]] - `references` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
+- [[vector_90]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_287

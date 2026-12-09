@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 11"
+community: "Community 106"
 location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_106
 ---
 
 # Sink
@@ -49,6 +49,6 @@ struct Sink {
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[size_1]] - `defines` [EXTRACTED]
 - [[to]] - `defines` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_106

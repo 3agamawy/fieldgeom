@@ -38,7 +38,7 @@ BSplineCurve circle_spline(double radius) {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

@@ -32,7 +32,7 @@ tags:
 
 ## Connections
 - [[dot-load()_3]] - `calls` [EXTRACTED]
-- [[dot-make()]] - `calls` [EXTRACTED]
+- [[dot-make()_1]] - `calls` [EXTRACTED]
 - [[dot-put()_4]] - `calls` [INFERRED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]

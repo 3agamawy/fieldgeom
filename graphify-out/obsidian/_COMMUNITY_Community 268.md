@@ -15,16 +15,16 @@ Where its members come from:
 
 ## Members
 - [[Settings]] - code - bench/speed_check.cpp
-- [[bricks_2]] - code - bench/speed_check.cpp
+- [[bricks_3]] - code - bench/speed_check.cpp
 - [[check_2]] - code - bench/speed_check.cpp
 - [[near_7]] - code - bench/speed_check.cpp
 - [[only_build]] - code - bench/speed_check.cpp
-- [[points_12]] - code - bench/speed_check.cpp
+- [[points_11]] - code - bench/speed_check.cpp
 - [[raster]] - code - bench/speed_check.cpp
 - [[reference_1]] - code - bench/speed_check.cpp
 - [[runs_3]] - code - bench/speed_check.cpp
 - [[show_gaps]] - code - bench/speed_check.cpp
-- [[threads_6]] - code - bench/speed_check.cpp
+- [[threads_5]] - code - bench/speed_check.cpp
 
 ## Live Query (requires Dataview plugin)
 

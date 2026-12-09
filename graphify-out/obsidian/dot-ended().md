@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L113"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:113)
+in [[service_test.cpp]] · [tests/service_test.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:116)
 
 ```cpp
   // Waits for a model ("models") or a job ("jobs") and says how it ended.
@@ -42,7 +42,7 @@ in [[service_test.cpp]] · [tests/service_test.cpp:113](vscode://file/C:/Users/3
 - [[dot-result()_2]] - `calls` [EXTRACTED]
 - [[ServiceTest]] - `method` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
-- [[parse()]] - `calls` [EXTRACTED]
-- [[string_80]] - `references` [EXTRACTED]
+- [[parse()_1]] - `calls` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

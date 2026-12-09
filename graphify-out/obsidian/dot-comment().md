@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 224"
+community: "Community 84"
 location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_84
 ---
 
 # .comment()
@@ -29,6 +29,6 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:341](vscode://file/C:/
 ## Connections
 - [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
+- [[string_103]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_84

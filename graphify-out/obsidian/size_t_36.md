@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[check_poses()]] - `references` [EXTRACTED]
-- [[settle()_1]] - `references` [EXTRACTED]
+- [[ScoreReport]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

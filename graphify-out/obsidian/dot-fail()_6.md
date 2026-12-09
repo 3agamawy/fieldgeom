@@ -29,8 +29,8 @@ tags:
 - [[dot-check()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
 - [[dot-stand()]] - `calls` [INFERRED]
-- [[dot-take()_4]] - `calls` [EXTRACTED]
+- [[dot-take()_5]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

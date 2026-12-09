@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 54"
-location: "L114"
+community: "Community 187"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_187
 ---
 
 # core_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:114)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:128)
 
 ```cpp
   std::unique_ptr<Core> core_;
@@ -24,4 +24,4 @@ in [[engine.h]] · [include/fieldgeom/api/engine.h:114](vscode://file/C:/Users/3
 ## Connections
 - [[Job]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_187

@@ -56,11 +56,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HD_3]] - `references` [EXTRACTED]
 - [[FineVote]] - `method` [EXTRACTED]
 - [[foot()]] - `calls` [INFERRED]
 - [[least()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint32_t_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

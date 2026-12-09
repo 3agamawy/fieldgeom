@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 225"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_40
 ---
 
 # surface.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/mesh/surface.h](vscode://file/C:/Users/3agamawy/fieldgeo
 
 Recent commits:
 
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
 Opening comment:
@@ -143,7 +143,7 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_40

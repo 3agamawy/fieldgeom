@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 258"
+community: "Community 291"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_291
 ---
 
 # ShortArc
@@ -39,15 +39,15 @@ struct ShortArc {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[axis_4]] - `defines` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[box_12]] - `defines` [EXTRACTED]
+- [[box_15]] - `defines` [EXTRACTED]
 - [[centre_5]] - `defines` [EXTRACTED]
-- [[from_2]] - `defines` [EXTRACTED]
-- [[off_3]] - `defines` [EXTRACTED]
+- [[from_4]] - `defines` [EXTRACTED]
+- [[off_4]] - `defines` [EXTRACTED]
 - [[on_stand_in()]] - `references` [EXTRACTED]
-- [[radius_4]] - `defines` [EXTRACTED]
+- [[radius_6]] - `defines` [EXTRACTED]
 - [[short_arc()]] - `references` [EXTRACTED]
-- [[to_4]] - `defines` [EXTRACTED]
+- [[to_5]] - `defines` [EXTRACTED]
 - [[to_stand_in()]] - `references` [EXTRACTED]
 - [[turn_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_291

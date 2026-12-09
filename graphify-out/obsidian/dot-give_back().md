@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 131"
-location: "L190"
+community: "Community 142"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_142
 ---
 
 # .give_back()
@@ -14,29 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::give_back` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:190](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:190)
+`fg::api::CardBudget::give_back` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:78)
 
-```text
-  void give_back(void* p, std::size_t bytes) {
-    if (p == nullptr) {
-      return;
-    }
-    if (rounded(bytes) <= kKept) {
-      kept_.emplace(rounded(bytes), p);
-    } else {
-      cudaFree(p);
-      live_ -= rounded(bytes);
-    }
-  }
+```cpp
+  void give_back(const void* who);
+```
+
+Defined at [src/api/gpu_evaluator.cpp:513](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:513):
+
+```cpp
+void CardBudget::give_back(const void* who) {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  std::erase_if(taken_, [who](const auto& t) { return t.first == who; });
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-grow()_5]] - `calls` [INFERRED]
-- [[dot-resize()_1]] - `calls` [INFERRED]
-- [[dot-rounded()_1]] - `calls` [EXTRACTED]
-- [[dot-~Array()]] - `calls` [INFERRED]
-- [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[CardBudget]] - `method` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_142

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 75"
-location: "L56"
+community: "Community 27"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_27
 ---
 
 # path
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:56)
+in [[compile.cpp]] · [src/compile/compile.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:80)
 
 ```cpp
-  std::vector<const fg::io::Occurrence*> path;
+  Interval scale{1.0};  // the product of the Scale factors above
+  std::vector<NodeId> path;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RefPart]] - `defines` [EXTRACTED]
+- [[Context_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_27

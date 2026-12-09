@@ -39,12 +39,12 @@ Surface random_surface(std::mt19937_64& rng, SurfaceKind kind) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_18]] - `references` [EXTRACTED]
+- [[Surface_21]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_6]] - `references` [EXTRACTED]
+- [[mt19937_64_7]] - `references` [EXTRACTED]
 - [[random_frame()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

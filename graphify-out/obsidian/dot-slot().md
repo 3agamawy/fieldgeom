@@ -47,9 +47,9 @@ in [[formula.cpp]] · [src/compile/formula.cpp:229](vscode://file/C:/Users/3agam
 - [[dot-face()_1]] - `calls` [EXTRACTED]
 - [[dot-find()_6]] - `calls` [EXTRACTED]
 - [[dot-turned()]] - `calls` [EXTRACTED]
-- [[dot-use()_3]] - `calls` [EXTRACTED]
+- [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_28]] - `references` [EXTRACTED]
+- [[size_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/workspace.tsx"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 4"
-location: "L32"
+community: "Community 32"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_32
 ---
 
 # kept
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:32](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:32)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:72)
 
-```text
-const kept = new Map<number, Kept>();
+```cpp
+    std::uint64_t kept = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[workspace.tsx]] - `contains` [EXTRACTED]
+- [[Counts]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_32

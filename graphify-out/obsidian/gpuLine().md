@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/gpu.ts"
 type: "code"
-community: "Community 277"
-location: "L8"
+community: "Community 248"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_248
 ---
 
 # gpuLine()
@@ -14,13 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu.ts]] · [apps/web/src/gpu.ts:8](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/gpu.ts:8)
+in [[gpu.ts]] · [apps/web/src/gpu.ts:18](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/gpu.ts:18)
 
 ```text
 // One line for the page. The two shares add up to 100% as shown, and a share that is not nothing
 // never shows as 0 or as 100: then more decimals are shown.
 export function gpuLine(gpu: GpuUse | undefined): string {
   if (!gpu) return '';
+  if (!gpu.used && gpu.needed) {
+    return `Processor only: not enough memory for its bricks, they would need at least ${megabytes(gpu.needed)}`;
+  }
   if (!gpu.used || gpu.points === 0 || gpu.left >= gpu.points) {
     const why = gpu.why || (!gpu.used ? 'the service gave no reason'
       : gpu.points === 0 ? 'the graphics card was asked about no point' : 'the graphics card left every point to it');
@@ -40,6 +43,7 @@ export function gpuLine(gpu: GpuUse | undefined): string {
 - [[Workspace()]] - `calls` [EXTRACTED]
 - [[gpu.test.ts]] - `imports` [EXTRACTED]
 - [[gpu.ts]] - `contains` [EXTRACTED]
+- [[megabytes()_1]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_248

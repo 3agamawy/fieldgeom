@@ -28,9 +28,9 @@ std::shared_ptr<const fg::api::Scene> load(const std::string& file) {
 
 ## Connections
 - [[Scene_23]] - `references` [EXTRACTED]
-- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_27]] - `references` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_315

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 286"
+community: "Community 270"
 location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_270
 ---
 
 # Clock
@@ -24,4 +24,4 @@ using Clock = std::chrono::steady_clock;
 ## Connections
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_270

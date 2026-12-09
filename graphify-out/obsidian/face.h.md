@@ -18,7 +18,7 @@ File [apps/service/face.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/servic
 
 Recent commits:
 
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 
 Opening comment:
 

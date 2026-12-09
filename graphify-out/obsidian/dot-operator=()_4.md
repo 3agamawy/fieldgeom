@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L105"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,18 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:105](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:105)
+`fg::gpu::OnCard::Array::operator=` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:64)
 
 ```text
-  OnCard& operator=(const OnCard&) = delete;
+    Array& operator=(const Array&) = delete;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check()]] - `calls` [EXTRACTED]
-- [[dot-ok()_1]] - `calls` [EXTRACTED]
-- [[OnCard]] - `method` [EXTRACTED]
-- [[follow()]] - `calls` [EXTRACTED]
-- [[since()_1]] - `calls` [EXTRACTED]
+- [[Array]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

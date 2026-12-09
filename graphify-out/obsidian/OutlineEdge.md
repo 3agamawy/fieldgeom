@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 107"
-location: "L24"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:24](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:24)
+in [[data.ts]] · [apps/web/src/data.ts:26](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:26)
 
 ```text
 export interface OutlineEdge {

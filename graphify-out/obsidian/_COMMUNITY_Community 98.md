@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 35
 ---
 
 # Community 98
 
-**Members:** 32 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -42,6 +42,9 @@ Where its members come from:
 - [[dot-setSlice()]] - code - apps/web/src/viewport.ts
 - [[dot-setSolid()]] - code - apps/web/src/viewport.ts
 - [[dot-show()]] - code - apps/web/src/viewport.ts
+- [[Cut]] - code - apps/web/src/viewport.ts
+- [[OutlinePart]] - code - apps/web/src/data.ts
+- [[SliceRequest_1]] - code - apps/web/src/data.ts
 - [[Unpacked_1]] - code - apps/web/src/data.ts
 - [[Vec]] - code - apps/web/src/data.ts
 - [[Viewport]] - code - apps/web/src/viewport.ts
@@ -55,7 +58,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 4]]
+- 15 edges to [[_COMMUNITY_Community 4]]
 - 5 edges to [[_COMMUNITY_Community 107]]
 - 3 edges to [[_COMMUNITY_Community 252]]
 
@@ -63,5 +66,5 @@ SORT file.name ASC
 - [[Viewport]] - degree 32, connects to 2 communities
 - [[Vec]] - degree 11, connects to 2 communities
 - [[Unpacked_1]] - degree 7, connects to 2 communities
-- [[dot-setOutline()]] - degree 7, connects to 2 communities
-- [[dot-paint()]] - degree 8, connects to 1 community
+- [[SliceRequest_1]] - degree 3, connects to 2 communities
+- [[OutlinePart]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 310"
-location: "L57"
+community: "Community 200"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_200
 ---
 
 # room_on_card()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:57)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:71)
 
 ```cpp
 // What the card may take: what was given, or what it has free less a margin for everything else.
@@ -30,9 +30,10 @@ std::size_t room_on_card(std::uint64_t given) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-create()_2]] - `calls` [EXTRACTED]
+- [[dot-make()]] - `calls` [EXTRACTED]
+- [[CardBudgetCardBudget()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[size_t_38]] - `references` [EXTRACTED]
-- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_200

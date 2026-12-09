@@ -39,7 +39,7 @@ IVec3 to_world(const Placement& place, const IVec3& q) {
 - [[Placement_3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
-- [[inside()_2]] - `calls` [INFERRED]
+- [[inside()_3]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

@@ -18,7 +18,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[dot-keep()_2]] - `references` [EXTRACTED]
-- [[dot-make()]] - `references` [EXTRACTED]
+- [[dot-make()_1]] - `references` [EXTRACTED]
 - [[dot-patches()_1]] - `references` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
 

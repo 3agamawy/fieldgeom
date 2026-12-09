@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_169
 ---
 
 # cli_test.cpp
@@ -18,7 +18,7 @@ File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_te
 
 Recent commits:
 
-- 2026-12-09 · `39702b207` · fg view test: the processor line now says why the card was not used
+- 2026-12-09 · `712331290` · fg view test: the processor line now says why the card was not used
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
@@ -962,11 +962,11 @@ Opening comment:
 ## Connections
 - [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_5]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
@@ -988,16 +988,16 @@ Opening comment:
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()_1]] - `contains` [EXTRACTED]
+- [[read_file()_3]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
-- [[shape()]] - `contains` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
+- [[shape()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[without_a_box()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_169

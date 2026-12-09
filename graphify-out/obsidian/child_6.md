@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 52"
-location: "L108"
+community: "Community 355"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_355
 ---
 
 # child
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:108)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:51)
 
 ```cpp
-    std::uint32_t parent = 0;  // components
-    std::uint32_t child = 0;
+  std::uint32_t parent = 0;  // index into Assembly::components: the component that uses
+  std::uint32_t child = 0;   // index into that component's children
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Usage]] - `defines` [EXTRACTED]
+- [[SceneOccurrence]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_355

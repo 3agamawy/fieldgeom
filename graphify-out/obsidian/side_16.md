@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 331"
-location: "L67"
+community: "Community 323"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_331
+  - community/Community_323
 ---
 
 # side
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:67)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:144)
 
 ```cpp
-  float lo, hi;         // the distance to the faces, their edges included
-  std::int8_t side;     // +1: on the side the surface's normal points to. 0: not certain
+  u32 split, words, count, side;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_2]] - `defines` [EXTRACTED]
+- [[Fate]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_331
+#graphify/code #graphify/EXTRACTED #community/Community_323

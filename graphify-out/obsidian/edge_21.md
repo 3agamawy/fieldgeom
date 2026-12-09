@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 70"
-location: "L487"
+community: "Community 95"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_95
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:487](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:487)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:77)
 
 ```cpp
-  const fg::brep::Edge* edge = nullptr;
+  double edge = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found_1]] - `defines` [EXTRACTED]
+- [[Query]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_95

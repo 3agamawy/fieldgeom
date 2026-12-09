@@ -19,7 +19,7 @@ Where its members come from:
 - [[VoteSum]] - code - include/fieldgeom/brep/brick_tree.h
 - [[count_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[far_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[far]] - code - include/fieldgeom/brep/brick_parts.h
 - [[in_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[kMost_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[lowest]] - code - include/fieldgeom/brep/brick_tree.h
@@ -29,7 +29,7 @@ Where its members come from:
 - [[out_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tau]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x_3]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,10 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 39]]
 - 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
 - [[Anchors]] - degree 12, connects to 2 communities
-- [[VoteSum]] - degree 9, connects to 1 community
-- [[CellSum]] - degree 5, connects to 1 community
+- [[VoteSum]] - degree 9, connects to 2 communities
+- [[CellSum]] - degree 5, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 290"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_40
 ---
 
 # face.cpp
@@ -18,7 +18,7 @@ File [apps/service/face.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/serv
 
 Recent commits:
 
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 
 Opening comment:
 
@@ -331,7 +331,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Model_16]] - `imports` [EXTRACTED]
+- [[Model_19]] - `imports` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[ToModel]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -344,12 +344,12 @@ Opening comment:
 - [[face_json()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[put()_1]] - `contains` [EXTRACTED]
+- [[put()_2]] - `contains` [EXTRACTED]
 - [[set_9]] - `imports` [EXTRACTED]
 - [[surface_json()]] - `contains` [EXTRACTED]
 - [[sweep()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_model()]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_40

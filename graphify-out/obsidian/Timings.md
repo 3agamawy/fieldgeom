@@ -49,7 +49,7 @@ export class Timings {
 <!-- context:end -->
 
 ## Connections
-- [[dot-forget()]] - `method` [EXTRACTED]
+- [[dot-forget()_2]] - `method` [EXTRACTED]
 - [[dot-get()_7]] - `method` [EXTRACTED]
 - [[dot-mark()]] - `method` [EXTRACTED]
 - [[dot-opened()]] - `method` [EXTRACTED]

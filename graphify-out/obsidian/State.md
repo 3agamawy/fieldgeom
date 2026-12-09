@@ -58,12 +58,12 @@ struct State {
 ## Connections
 - [[dot-add()_4]] - `method` [EXTRACTED]
 - [[best]] - `defines` [EXTRACTED]
-- [[count_10]] - `defines` [EXTRACTED]
+- [[count_13]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[hi_16]] - `defines` [EXTRACTED]
-- [[lo_17]] - `defines` [EXTRACTED]
+- [[hi_17]] - `defines` [EXTRACTED]
+- [[lo_18]] - `defines` [EXTRACTED]
 - [[look()]] - `references` [EXTRACTED]
 - [[open_6]] - `defines` [EXTRACTED]
-- [[side_17]] - `defines` [EXTRACTED]
+- [[side_18]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_335

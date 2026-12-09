@@ -18,7 +18,7 @@ File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/b
 
 Recent commits:
 
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
@@ -1107,7 +1107,7 @@ Opening comment:
 - [[corners_of()]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `contains` [EXTRACTED]
 - [[entry_of()]] - `contains` [EXTRACTED]
-- [[evaluate()_3]] - `contains` [EXTRACTED]
+- [[evaluate()_2]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[flat()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]

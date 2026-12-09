@@ -2,7 +2,7 @@
 source_file: "docs/reports/VIEWER_FIXES.md"
 type: "document"
 community: "Community 348"
-location: "L45"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -34,7 +34,7 @@ tags:
 >   bricks (mark E5); the brick and GPU tests, which compare bits, passed at the checkpoints.
 >
 
-Open in VS Code: [docs/reports/VIEWER_FIXES.md:45](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:45)
+Open in VS Code: [docs/reports/VIEWER_FIXES.md:46](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:46)
 <!-- context:end -->
 
 ## Connections

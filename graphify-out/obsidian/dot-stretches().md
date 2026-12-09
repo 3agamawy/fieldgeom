@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 278"
 location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_278
 ---
 
 # .stretches()
@@ -107,4 +107,4 @@ in [[table.cpp]] · [src/boundary/table.cpp:399](vscode://file/C:/Users/3agamawy
 - [[key_of()]] - `calls` [EXTRACTED]
 - [[overlap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_278

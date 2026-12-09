@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # Community 200
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()_1]] - code - src/api/scene.cpp
-- [[dot-threads()]] - code - include/fieldgeom/api/scene.h
-- [[DesignFacesfailed()]] - code - src/api/scene.cpp
-- [[NewSize]] - code - include/fieldgeom/api/scene.h
-- [[Scene_15]] - code
-- [[changed()]] - code - src/api/scene.cpp
-- [[describe()_1]] - code - src/api/scene.cpp
-- [[name_17]] - code - include/fieldgeom/api/scene.h
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[path_text()]] - code - src/api/scene.cpp
-- [[span_12]] - code
+- [[dot-create()_2]] - code - src/api/gpu_evaluator.h
+- [[dot-get()_1]] - code - src/api/gpu_evaluator.h
+- [[dot-in_parts()]] - code - src/api/gpu_evaluator.h
+- [[dot-make()]] - code - src/api/gpu_evaluator.h
+- [[dot-needed()]] - code - src/api/gpu_evaluator.h
+- [[dot-share()]] - code - src/api/gpu_evaluator.h
+- [[dot-take()_1]] - code - src/api/gpu_evaluator.h
+- [[CardBudgetCardBudget()]] - code - src/api/gpu_evaluator.cpp
+- [[GpuEvaluatorbatch()]] - code - src/api/gpu_evaluator.cpp
+- [[Tables_3]] - code
+- [[megabytes()]] - code - src/api/gpu_evaluator.cpp
+- [[room_in_process()]] - code - src/api/gpu_evaluator.cpp
+- [[room_on_card()]] - code - src/api/gpu_evaluator.cpp
+- [[shared_ptr_17]] - code
+- [[size_t_19]] - code
 - [[string_38]] - code
-- [[string_39]] - code
-- [[value_2]] - code - include/fieldgeom/api/scene.h
+- [[table_bytes()]] - code - src/api/gpu_evaluator.cpp
+- [[uint64_t_19]] - code
+- [[use_5]] - code - src/api/gpu_evaluator.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,20 +42,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 6 edges to [[_COMMUNITY_Community 152]]
-- 4 edges to [[_COMMUNITY_Community 329]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 175]]
+- 13 edges to [[_COMMUNITY_Community 225]]
+- 8 edges to [[_COMMUNITY_Community 310]]
+- 4 edges to [[_COMMUNITY_Community 142]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 329]]
 
 ## Top bridge nodes
-- [[changed()]] - degree 13, connects to 7 communities
-- [[describe()_1]] - degree 4, connects to 3 communities
-- [[Scene_15]] - degree 8, connects to 2 communities
-- [[path_text()]] - degree 5, connects to 2 communities
-- [[string_39]] - degree 5, connects to 2 communities
+- [[dot-get()_1]] - degree 12, connects to 4 communities
+- [[dot-in_parts()]] - degree 10, connects to 4 communities
+- [[dot-make()]] - degree 9, connects to 3 communities
+- [[dot-create()_2]] - degree 8, connects to 3 communities
+- [[dot-share()]] - degree 6, connects to 3 communities

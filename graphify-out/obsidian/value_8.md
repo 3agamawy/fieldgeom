@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 365"
-location: "L35"
+community: "Community 329"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_365
+  - community/Community_329
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:35)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:132)
 
 ```cpp
-  double value;
+  double value = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hand]] - `defines` [EXTRACTED]
+- [[NewSize]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_365
+#graphify/code #graphify/EXTRACTED #community/Community_329

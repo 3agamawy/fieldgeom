@@ -38,8 +38,8 @@ std::string_view state_name(State s) {
 <!-- context:end -->
 
 ## Connections
-- [[State_7]] - `references` [EXTRACTED]
+- [[State_8]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[string_view_26]] - `references` [EXTRACTED]
+- [[string_view_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

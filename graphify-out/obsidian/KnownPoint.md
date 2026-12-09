@@ -33,6 +33,6 @@ struct KnownPoint {
 - [[inside_3]] - `defines` [EXTRACTED]
 - [[point_12]] - `defines` [EXTRACTED]
 - [[ring_2]] - `defines` [EXTRACTED]
-- [[uint8_t_10]] - `references` [EXTRACTED]
+- [[uint8_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

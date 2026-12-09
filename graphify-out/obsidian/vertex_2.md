@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 21"
-location: "L164"
+community: "Community 125"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_125
 ---
 
 # vertex
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:164](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:164)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:57)
 
 ```cpp
-  std::uint32_t vertex = kNoIndex;
+  std::uint64_t vertex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loop]] - `defines` [EXTRACTED]
+- [[XLoop]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_125

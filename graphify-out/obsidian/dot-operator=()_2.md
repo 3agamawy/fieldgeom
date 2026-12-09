@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 17"
-location: "L110"
+community: "Community 187"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_187
 ---
 
 # .operator=()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::operator=` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:110)
+`fg::api::Job::operator=` · in [[engine.h]] · [include/fieldgeom/api/engine.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:116)
 
 ```cpp
-  FaceSet& operator=(const FaceSet&) = delete;
+  Job& operator=(const Job&) = delete;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_1]] - `method` [EXTRACTED]
+- [[Job]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_187

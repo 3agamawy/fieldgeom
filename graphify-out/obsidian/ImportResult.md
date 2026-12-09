@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 50"
+community: "Community 76"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_76
 ---
 
 # ImportResult
@@ -52,20 +52,20 @@ struct ImportResult {
 - [[all_diagnostics()]] - `references` [EXTRACTED]
 - [[assembly_1]] - `defines` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
-- [[cancelled_2]] - `defines` [EXTRACTED]
+- [[cancelled_3]] - `defines` [EXTRACTED]
 - [[census]] - `defines` [EXTRACTED]
 - [[count_at()]] - `references` [EXTRACTED]
 - [[diagnostics_6]] - `defines` [EXTRACTED]
 - [[expect_accounting()]] - `references` [EXTRACTED]
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
-- [[file_5]] - `defines` [EXTRACTED]
+- [[file_6]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
 - [[import()]] - `references` [EXTRACTED]
 - [[import_step()]] - `references` [EXTRACTED]
 - [[import_text()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[measure()_1]] - `references` [EXTRACTED]
+- [[measure()]] - `references` [EXTRACTED]
 - [[parts_7]] - `defines` [EXTRACTED]
 - [[read()]] - `references` [EXTRACTED]
 - [[read_model()]] - `references` [EXTRACTED]
@@ -84,4 +84,4 @@ struct ImportResult {
 - [[write_parts()_1]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_76

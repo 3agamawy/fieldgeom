@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/gpu.test.ts"
 type: "code"
-community: "Community 277"
+community: "Community 248"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_248
 ---
 
 # gpu.test.ts
@@ -14,18 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/gpu.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/gpu.test.ts) · 26 lines
+File [apps/web/test/gpu.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/gpu.test.ts) · 39 lines
 
 Recent commits:
 
-- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `f310b7de0` · Say on the page what the GPU did, and why not
 
-> [!abstract]- Full source (26 lines)
+> [!abstract]- Full source (39 lines)
 > ```text
 > import assert from 'node:assert/strict';
 > import { test } from 'node:test';
 >
-> import { gpuLine } from '../src/gpu.ts';
+> import { gpuLine, memoryLine } from '../src/gpu.ts';
 >
 > const shares = (line: string) => /^GPU: ([0-9.]+)% of the points, processor: ([0-9.]+)%$/.exec(line)!.slice(1).map(Number);
 >
@@ -48,14 +49,28 @@ Recent commits:
 >   assert.match(gpuLine({ used: false, why: '', points: 0, left: 0 }), /^Processor only: \S/);
 >   assert.equal(gpuLine(undefined), '');
 > });
+>
+> test('a file left to the processor for memory says how much it would need', () => {
+>   assert.equal(gpuLine({ used: false, why: 'not enough memory for its bricks', points: 0, left: 0, needed: 3 * 2 ** 30 }),
+>     'Processor only: not enough memory for its bricks, they would need at least 3072 MB');
+>   assert.equal(gpuLine({ used: false, why: 'x', points: 0, left: 0, needed: 0 }), 'Processor only: x');
+> });
+>
+> test('the memory line gives what is used of what is allowed', () => {
+>   assert.equal(memoryLine({ used: 5 * 2 ** 20, allowed: 2 ** 30, from: 'given' }), 'memory: 5.0 MB used of 1024 MB allowed');
+>   assert.equal(memoryLine({ used: 0, allowed: 0, from: 'the engine was started without the graphics card' }),
+>     'memory: none for the GPU (the engine was started without the graphics card)');
+>   assert.equal(memoryLine(undefined), '');
+> });
 > ```
 <!-- context:end -->
 
 ## Connections
 - [[gpu.ts]] - `imports_from` [EXTRACTED]
 - [[gpuLine()]] - `imports` [EXTRACTED]
+- [[memoryLine()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[shares()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_248

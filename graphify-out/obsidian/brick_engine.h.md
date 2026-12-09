@@ -18,7 +18,7 @@ File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fiel
 
 Recent commits:
 
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
@@ -161,7 +161,7 @@ Opening comment:
 - [[BrickEngine]] - `contains` [EXTRACTED]
 - [[BrickTimes]] - `contains` [EXTRACTED]
 - [[Formula_8]] - `imports` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Place]] - `contains` [EXTRACTED]
 - [[ScoreReport]] - `contains` [EXTRACTED]
 - [[TakePoses]] - `contains` [EXTRACTED]
@@ -182,10 +182,10 @@ Opening comment:
 - [[score.cpp]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[simulator.h_1]] - `imports` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

@@ -31,6 +31,6 @@ std::string lower(std::string_view s) {
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[reader_units.cpp]] - `contains` [EXTRACTED]
 - [[string_64]] - `references` [EXTRACTED]
-- [[string_view_22]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

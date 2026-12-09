@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 283"
-location: "L29"
+community: "Community 291"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_291
 ---
 
 # box
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:29)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:100)
 
 ```cpp
-  bool rational = false;  // false: every weight is exactly 1
-  Box3 box;               // contains the piece
+  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
+  Box3 box;   // contains the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_283
+#graphify/code #graphify/EXTRACTED #community/Community_291

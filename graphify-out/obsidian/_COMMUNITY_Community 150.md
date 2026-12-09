@@ -17,7 +17,7 @@ Where its members come from:
 - [[FileSourceFileSource()]] - code - src/io/source.cpp
 - [[MemorySourceMemorySource()]] - code - src/io/source.cpp
 - [[source.cpp]] - code - src/io/source.cpp
-- [[string_20]] - code
+- [[string_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,10 +32,10 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
 - [[source.cpp]] - degree 12, connects to 8 communities
-- [[string_20]] - degree 3, connects to 1 community
+- [[string_21]] - degree 3, connects to 1 community

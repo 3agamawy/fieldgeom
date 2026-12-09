@@ -24,7 +24,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[Graphrestore()]] - `references` [EXTRACTED]
 - [[Graphwith_node()]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
-- [[describe()_2]] - `references` [EXTRACTED]
+- [[describe()_1]] - `references` [EXTRACTED]
 - [[error()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

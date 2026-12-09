@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/stl.cpp"
 type: "code"
-community: "Community 104"
+community: "Community 317"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_317
 ---
 
 # .Corners()
@@ -25,4 +25,4 @@ in [[stl.cpp]] · [src/io/stl.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[Corners_1]] - `method` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_317

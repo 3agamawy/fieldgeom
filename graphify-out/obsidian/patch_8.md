@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 331"
-location: "L35"
+community: "Community 326"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_331
+  - community/Community_326
 ---
 
 # patch
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:35)
+in [[surface.cpp]] · [src/mesh/surface.cpp:184](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:184)
 
 ```cpp
-  std::uint16_t patch = 0;
+  eval::PatchId patch;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ApiVersion]] - `defines` [EXTRACTED]
+- [[Sheet]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_331
+#graphify/code #graphify/EXTRACTED #community/Community_326

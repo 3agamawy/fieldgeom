@@ -25,7 +25,7 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:191](vscode://file
 - [[dot-index()_1]] - `calls` [EXTRACTED]
 - [[dot-list()_2]] - `calls` [EXTRACTED]
 - [[dot-number()_2]] - `calls` [EXTRACTED]
-- [[dot-take()_2]] - `calls` [EXTRACTED]
+- [[dot-take()_3]] - `calls` [EXTRACTED]
 - [[Line]] - `method` [EXTRACTED]
 - [[string_view_5]] - `references` [EXTRACTED]
 

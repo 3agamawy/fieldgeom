@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 199"
+community: "Community 144"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_144
 ---
 
 # evaluate_slices()
@@ -52,13 +52,13 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
 <!-- context:end -->
 
 ## Connections
-- [[Engine_8]] - `references` [EXTRACTED]
+- [[Engine_6]] - `references` [EXTRACTED]
 - [[Engine_1]] - `references` [INFERRED]
-- [[Scene_14]] - `references` [EXTRACTED]
+- [[Scene_6]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[shared_ptr_18]] - `references` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_144

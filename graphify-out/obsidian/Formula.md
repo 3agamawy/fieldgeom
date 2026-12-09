@@ -67,12 +67,12 @@ struct Formula {
 ## Connections
 - [[dot-source()]] - `method` [EXTRACTED]
 - [[dot-view()_1]] - `method` [EXTRACTED]
-- [[Edge_12]] - `references` [EXTRACTED]
+- [[Edge_10]] - `references` [EXTRACTED]
 - [[From]] - `defines` [EXTRACTED]
 - [[Shape_1]] - `contains` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[cell_4]] - `defines` [EXTRACTED]
-- [[centre_4]] - `defines` [EXTRACTED]
+- [[centre_3]] - `defines` [EXTRACTED]
 - [[compileformula.h]] - `contains` [EXTRACTED]
 - [[edges_4]] - `defines` [EXTRACTED]
 - [[grown_2]] - `defines` [EXTRACTED]
@@ -81,8 +81,8 @@ struct Formula {
 - [[shapes]] - `defines` [EXTRACTED]
 - [[spaces_1]] - `defines` [EXTRACTED]
 - [[steps_3]] - `defines` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 - [[with_edges_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

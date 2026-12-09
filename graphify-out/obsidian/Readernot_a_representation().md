@@ -39,6 +39,6 @@ void Reader::not_a_representation(Inst i, std::string_view effect) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[string_view_20]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

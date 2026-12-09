@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 60"
-location: "L51"
+community: "Community 283"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_283
 ---
 
 # first
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:51)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:26)
 
 ```cpp
-  float band;              // the widest of the sides below it
-  std::uint32_t child[2];  // kNoTrim: a leaf
-  std::uint32_t first, count;
+  std::uint32_t first = 0;  // its control points are number first to first + degree
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TrimNode]] - `defines` [EXTRACTED]
+- [[Piece]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_283

@@ -18,6 +18,6 @@ tags:
 
 ## Connections
 - [[Standing]] - `references` [EXTRACTED]
-- [[bricks_of()]] - `references` [EXTRACTED]
+- [[bricks_of()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

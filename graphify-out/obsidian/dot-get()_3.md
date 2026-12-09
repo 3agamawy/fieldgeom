@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 310"
-location: "L92"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,37 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:92)
+`fg::api::GpuKeeper::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:128)
 
 ```cpp
+  // Null with `use.why`, and `use.needed` when it was for lack of memory.
   std::shared_ptr<CardEvaluator> get(const std::shared_ptr<const Scene>& scene, Way way,
-                                     unsigned threads, std::string& why);
+                                     unsigned threads, GpuUse& use);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:419](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:419):
+Defined at [src/api/gpu_evaluator.cpp:560](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:560):
 
 ```cpp
 std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
-                                              unsigned threads, std::string& why) {
+                                              unsigned threads, GpuUse& use) {
   const std::lock_guard<std::mutex> lock(mutex_);
-  if (program_ != scene->program) {
-    kept_ = {};  // the room on the card first
-    bricks_ = std::make_shared<DesignBricks>(scene, threads, memory_);
-    program_ = scene->program;
+  auto it = std::find_if(held_.begin(), held_.end(),
+                         [&](const Held& h) { return h.program == scene->program; });
+  if (it == held_.end()) {
+    Held h;
+    h.program = scene->program;
+    h.bricks = std::make_shared<DesignBricks>(scene, threads, budget_);
+    held_.push_back(std::move(h));
+    it = held_.end() - 1;
   }
   const bool design = scene->faces != nullptr;
-  Kept& k = kept_[static_cast<std::size_t>(design ? way : Way::Faces)];
+  Kept& k = it->kept[static_cast<std::size_t>(design ? way : Way::Faces)];
   if (!k.tried) {
     k.tried = true;
     if (design && way != Way::Faces) {
-      k.evaluator = FormulaEvaluator::create(scene, way == Way::Exact ? bricks_ : nullptr, threads,
-                                             card_, k.why);
+      k.evaluator = FormulaEvaluator::create(scene, way == Way::Exact ? it->bricks : nullptr,
+                                             threads, card_, k.why);
     }
     if (k.evaluator == nullptr && (!design || way != Way::Formula)) {
-      k.evaluator = bricks_->get(k.why);
+      k.evaluator = it->bricks->get(k.why);
     }
   }
-  why = k.evaluator != nullptr ? "" : k.why;
+  use.why = k.evaluator != nullptr ? "" : k.why;
+  use.needed = k.evaluator != nullptr ? 0 : it->bricks->needed();
   return k.evaluator;
 }
 ```
@@ -53,13 +59,12 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
 ## Connections
 - [[dot-Chosen()]] - `calls` [INFERRED]
 - [[dot-create()_1]] - `calls` [EXTRACTED]
-- [[dot-get()_1]] - `calls` [INFERRED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
+- [[GpuUse_6]] - `references` [EXTRACTED]
 - [[Scene_22]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_26]] - `references` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
+- [[shared_ptr_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_310

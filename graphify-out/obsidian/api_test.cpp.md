@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_225
 ---
 
 # api_test.cpp
@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 1,027 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 1,129 lines
 
 Recent commits:
 
-- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
-- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `f310b7de0` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
-- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
-- and 4 earlier
+- and 5 earlier
 
 Opening comment:
 
@@ -37,7 +37,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (1,027 lines)
+> [!abstract]- Full source (1,129 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -488,7 +488,8 @@ Opening comment:
 >   EXPECT_EQ(all->gpu().groups, 1U);
 >   const std::uint64_t need = all->gpu().memory;
 >   ASSERT_GT(need, 0U);
->   with.gpu_memory = need / 4;
+>   // A scene takes half of what all may take (plans/P6.md, item 1): a quarter of what it needs.
+>   with.gpu_memory = need / 2;
 >   const auto some = fg::api::Engine::create(with)->evaluate(scene, points, quick);
 >   ASSERT_EQ(some->wait(), JobState::Succeeded);
 >   ASSERT_TRUE(some->gpu().used) << some->gpu().why;
@@ -512,6 +513,107 @@ Opening comment:
 >             << " points (all of them " << all->gpu().points - all->gpu().left
 >             << " with no limit), and " << different << " answers differ. " << some->gpu().why
 >             << "\n";
+> }
+>
+> // The open files share the memory the engine may give to bricks (plans/P6.md, item 1). A large file
+> // takes no more than leaves room for a small one, files keep their bricks while others are asked
+> // about, and forgetting a file gives its memory back.
+> TEST(Engine, OpenFilesShareTheMemoryForBricksAndGiveItBack) {
+>   const auto plain = fg::api::Engine::create();
+>   const auto load_large = plain->load_file(data("bracket.stp"));
+>   const auto load_small = plain->load_file(data("box.stp"));
+>   ASSERT_EQ(load_large->wait(), JobState::Succeeded);
+>   ASSERT_EQ(load_small->wait(), JobState::Succeeded);
+>   const auto large = load_large->scene();
+>   const auto small = load_small->scene();
+>   const std::vector<fg::Vec3> points{{0.0, 0.0, 0.0}, {1.0, 2.0, 3.0}, {-4.0, 5.0, 2.5}};
+>   fg::eval::EvalOptions quick;
+>   quick.within_mm = 1e-3;
+>   fg::api::EngineConfig with;
+>   with.threads = 4;
+>   with.gpu = true;
+>   // What each takes with no limit.
+>   std::uint64_t need_large = 0;
+>   std::uint64_t need_small = 0;
+>   {
+>     const auto alone = fg::api::Engine::create(with);
+>     const auto a = alone->evaluate(large, points, quick);
+>     ASSERT_EQ(a->wait(), JobState::Succeeded);
+>     if (!a->gpu().used) GTEST_SKIP() << a->gpu().why;
+>     need_large = a->gpu().memory;
+>     const auto b = alone->evaluate(small, points, quick);
+>     ASSERT_EQ(b->wait(), JobState::Succeeded);
+>     ASSERT_TRUE(b->gpu().used) << b->gpu().why;
+>     need_small = b->gpu().memory;
+>   }
+>   // The large one does not fit whole; after it, a quarter is left for the next one.
+>   with.gpu_memory = need_large;
+>   ASSERT_LT(4 * need_small, with.gpu_memory) << "the small part is not small enough for the test";
+>   const auto engine = fg::api::Engine::create(with);
+>   EXPECT_EQ(engine->memory().allowed, with.gpu_memory);
+>   EXPECT_EQ(engine->memory().used, 0U);
+>   const auto first = engine->evaluate(large, points, quick);
+>   ASSERT_EQ(first->wait(), JobState::Succeeded);
+>   ASSERT_TRUE(first->gpu().used) << first->gpu().why;
+>   EXPECT_GT(first->gpu().groups, 1U);
+>   const std::uint64_t after_large = engine->memory().used;
+>   EXPECT_GT(after_large, 0U);
+>   EXPECT_LE(after_large, with.gpu_memory);
+>   const auto second = engine->evaluate(small, points, quick);
+>   ASSERT_EQ(second->wait(), JobState::Succeeded);
+>   EXPECT_TRUE(second->gpu().used) << second->gpu().why;
+>   EXPECT_EQ(second->gpu().groups, 1U);
+>   const std::uint64_t both = engine->memory().used;
+>   EXPECT_GT(both, after_large);
+>   EXPECT_LE(both, with.gpu_memory);
+>   // The large one kept its bricks: nothing was prepared again.
+>   const auto again = engine->evaluate(large, points, quick);
+>   ASSERT_EQ(again->wait(), JobState::Succeeded);
+>   EXPECT_TRUE(again->gpu().used) << again->gpu().why;
+>   EXPECT_EQ(again->gpu().preparing, 0.0);
+>   engine->forget(large);
+>   const std::uint64_t after_forget = engine->memory().used;
+>   EXPECT_EQ(after_forget, both - after_large);
+>   engine->forget(small);
+>   EXPECT_EQ(engine->memory().used, 0U);
+>   std::cout << "[ measured ] allowed " << with.gpu_memory << " bytes; used after the large part "
+>             << after_large << ", after the small one too " << both
+>             << ", after forgetting the large " << after_forget << ", after forgetting both "
+>             << engine->memory().used << "\n";
+> }
+>
+> // A file whose bricks do not fit in what is left goes to the processor, and says how much it would
+> // need (plans/P6.md, item 1).
+> TEST(Engine, AFileThatDoesNotFitSaysWhatItWouldNeed) {
+>   const auto plain = fg::api::Engine::create();
+>   const auto load = plain->load_file(data("bracket.stp"));
+>   ASSERT_EQ(load->wait(), JobState::Succeeded);
+>   const std::vector<fg::Vec3> points{{0.0, 0.0, 0.0}};
+>   fg::eval::EvalOptions quick;
+>   quick.within_mm = 1e-3;
+>   fg::api::EngineConfig with;
+>   with.gpu = true;
+>   with.gpu_memory = 4096;  // far too little for any part of the bricks
+>   const auto engine = fg::api::Engine::create(with);
+>   const auto job = engine->evaluate(load->scene(), points, quick);
+>   ASSERT_EQ(job->wait(), JobState::Succeeded);
+>   if (job->gpu().why.find("no graphics card") != std::string::npos) GTEST_SKIP();
+>   EXPECT_FALSE(job->gpu().used);
+>   EXPECT_GT(job->gpu().needed, with.gpu_memory) << job->gpu().why;
+>   EXPECT_NE(job->gpu().why.find("memory"), std::string::npos) << job->gpu().why;
+>   EXPECT_EQ(engine->memory().used, 0U);
+> }
+>
+> // Without a limit given, the engine learns one: from the job object it runs in, or else from the
+> // memory that is free (plans/P6.md, item 1).
+> TEST(Engine, LearnsHowMuchMemoryItMayGiveToBricks) {
+>   fg::api::EngineConfig with;
+>   with.gpu = true;
+>   const auto engine = fg::api::Engine::create(with);
+>   const fg::api::MemoryUse m = engine->memory();
+>   EXPECT_GT(m.allowed, 0U);
+>   EXPECT_FALSE(m.from.empty());
+>   std::cout << "[ measured ] allowed for bricks " << m.allowed << " bytes, from " << m.from << "\n";
 > }
 >
 > // Every point the card leaves to the processor is counted under one reason (plans/VIEWER_FIXES.md,
@@ -1071,10 +1173,10 @@ Opening comment:
 
 ## Connections
 - [[Array_12]] - `imports` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
-- [[TEST()_27]] - `contains` [EXTRACTED]
+- [[TEST()_30]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -1098,10 +1200,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_225

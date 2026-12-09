@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_38
 ---
 
 # scene.cpp
@@ -18,7 +18,7 @@ File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene
 
 Recent commits:
 
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
@@ -444,7 +444,7 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[build_scene()]] - `contains` [EXTRACTED]
 - [[changed()]] - `contains` [EXTRACTED]
-- [[describe()_1]] - `contains` [EXTRACTED]
+- [[describe()_3]] - `contains` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[occurrence()]] - `contains` [EXTRACTED]
@@ -453,8 +453,8 @@ Recent commits:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[shape_scene()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_38

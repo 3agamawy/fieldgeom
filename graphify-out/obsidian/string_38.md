@@ -17,7 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[DesignFaces]] - `references` [EXTRACTED]
-- [[NewSize]] - `references` [EXTRACTED]
+- [[dot-create()_2]] - `references` [EXTRACTED]
+- [[dot-get()_1]] - `references` [EXTRACTED]
+- [[dot-in_parts()]] - `references` [EXTRACTED]
+- [[dot-make()]] - `references` [EXTRACTED]
+- [[megabytes()]] - `references` [EXTRACTED]
+- [[room_in_process()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_200

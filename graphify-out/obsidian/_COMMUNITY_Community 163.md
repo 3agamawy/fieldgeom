@@ -17,19 +17,19 @@ Where its members come from:
 - [[Point]] - code - include/fieldgeom/prim/formula.h
 - [[at_least()]] - code - include/fieldgeom/prim/formula.h
 - [[close_look()]] - code - include/fieldgeom/prim/formula.h
-- [[evaluate()_2]] - code - include/fieldgeom/prim/formula.h
+- [[evaluate()_1]] - code - include/fieldgeom/prim/formula.h
 - [[exact_sum()]] - code - include/fieldgeom/prim/formula.h
 - [[finish()]] - code - include/fieldgeom/prim/formula.h
-- [[hi_4]] - code - include/fieldgeom/prim/formula.h
+- [[hi_3]] - code - include/fieldgeom/prim/formula.h
 - [[inside()_1]] - code - include/fieldgeom/prim/formula.h
-- [[lo_4]] - code - include/fieldgeom/prim/formula.h
+- [[lo_3]] - code - include/fieldgeom/prim/formula.h
 - [[most_of()]] - code - include/fieldgeom/prim/formula.h
 - [[moved()]] - code - include/fieldgeom/prim/formula.h
 - [[off_surface()]] - code - include/fieldgeom/prim/formula.h
 - [[outside()]] - code - include/fieldgeom/prim/formula.h
 - [[primformula.h]] - code - include/fieldgeom/prim/formula.h
 - [[rim_look()]] - code - include/fieldgeom/prim/formula.h
-- [[run()_4]] - code - include/fieldgeom/prim/formula.h
+- [[run()_2]] - code - include/fieldgeom/prim/formula.h
 - [[stduint32_t cell_of()_1]] - code - include/fieldgeom/prim/formula.h
 - [[step_at()]] - code - include/fieldgeom/prim/formula.h
 - [[times()_3]] - code - include/fieldgeom/prim/formula.h
@@ -48,18 +48,19 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_Community 214]]
 - 7 edges to [[_COMMUNITY_Community 159]]
 - 3 edges to [[_COMMUNITY_Community 222]]
-- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 358]]
 - 1 edge to [[_COMMUNITY_Community 302]]
 - 1 edge to [[_COMMUNITY_Community 273]]
 - 1 edge to [[_COMMUNITY_Community 285]]
 - 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[primformula.h]] - degree 69, connects to 14 communities
+- [[primformula.h]] - degree 69, connects to 15 communities
 - [[close_look()]] - degree 31, connects to 6 communities
 - [[rim_look()]] - degree 18, connects to 5 communities
-- [[run()_4]] - degree 17, connects to 5 communities
+- [[run()_2]] - degree 17, connects to 5 communities
 - [[finish()]] - degree 18, connects to 4 communities

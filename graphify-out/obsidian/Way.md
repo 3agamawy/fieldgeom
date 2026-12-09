@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 196"
-location: "L56"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Way` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:56)
+`fg::api::Way` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:63)
 
 ```cpp
 // What a job wants of a design. It makes no difference for an import.
@@ -31,7 +31,7 @@ enum class Way {
 - [[dot-draw()]] - `references` [EXTRACTED]
 - [[dot-get()_3]] - `references` [EXTRACTED]
 - [[Exact_3]] - `case_of` [EXTRACTED]
-- [[Faces_5]] - `case_of` [EXTRACTED]
+- [[Faces_4]] - `case_of` [EXTRACTED]
 - [[Formula_7]] - `case_of` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 

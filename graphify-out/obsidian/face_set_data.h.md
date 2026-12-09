@@ -18,8 +18,8 @@ File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/br
 
 Recent commits:
 
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
-- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
@@ -257,7 +257,7 @@ Opening comment:
 ## Connections
 - [[FaceSetData]] - `contains` [EXTRACTED]
 - [[KnownPoint]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Node_1]] - `contains` [EXTRACTED]
 - [[PEdge]] - `contains` [EXTRACTED]
 - [[PFace]] - `contains` [EXTRACTED]
@@ -285,6 +285,6 @@ Opening comment:
 - [[trim.cpp]] - `imports` [EXTRACTED]
 - [[turn()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

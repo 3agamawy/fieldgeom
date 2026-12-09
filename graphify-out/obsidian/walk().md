@@ -44,8 +44,8 @@ void walk(const fg::io::ImportResult& r, std::uint32_t component, const fg::Tran
 ## Connections
 - [[Box_1]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
-- [[Transform_1]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[Transform_2]] - `references` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_11]] - `references` [EXTRACTED]
 - [[walk()]] - `calls` [EXTRACTED]

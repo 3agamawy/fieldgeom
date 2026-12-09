@@ -26,7 +26,7 @@ FG_HD float least_form(float x, float y, float m) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[patch_foot()]] - `calls` [EXTRACTED]
 

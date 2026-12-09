@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/source.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 215"
-location: "L47"
+community: "Community 131"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_131
 ---
 
 # .operator=()
@@ -14,14 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::FileSource::operator=` · in [[source.h]] · [include/fieldgeom/io/source.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:47)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:105](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:105)
 
-```cpp
-  FileSource& operator=(const FileSource&) = delete;
+```text
+  OnCard& operator=(const OnCard&) = delete;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FileSource]] - `method` [EXTRACTED]
+- [[dot-check()]] - `calls` [EXTRACTED]
+- [[dot-ok()_1]] - `calls` [EXTRACTED]
+- [[OnCard]] - `method` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[since()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/Community_131

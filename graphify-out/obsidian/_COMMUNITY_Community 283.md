@@ -17,11 +17,11 @@ Where its members come from:
 - [[Crossing]] - code - include/fieldgeom/brep/bezier.h
 - [[Piece]] - code - include/fieldgeom/brep/bezier.h
 - [[at_23]] - code - include/fieldgeom/brep/bezier.h
-- [[box_15]] - code - include/fieldgeom/brep/bezier.h
+- [[box_14]] - code - include/fieldgeom/brep/bezier.h
 - [[certain_1]] - code - include/fieldgeom/brep/bezier.h
 - [[degree_2]] - code - include/fieldgeom/brep/bezier.h
-- [[first_8]] - code - include/fieldgeom/brep/bezier.h
-- [[piece_7]] - code - include/fieldgeom/brep/bezier.h
+- [[first_9]] - code - include/fieldgeom/brep/bezier.h
+- [[piece_8]] - code - include/fieldgeom/brep/bezier.h
 - [[rational]] - code - include/fieldgeom/brep/bezier.h
 - [[uint32_t_55]] - code
 

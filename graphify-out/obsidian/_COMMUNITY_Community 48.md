@@ -28,39 +28,39 @@ Where its members come from:
 - [[SeveralSolidsAreAnsweredAsOne]] - code
 - [[SeveralSolidsAreScoredAsOne]] - code
 - [[Standing]] - code - tests/bricks_test.cpp
-- [[TEST()_24]] - code - tests/bricks_test.cpp
+- [[TEST()_27]] - code - tests/bricks_test.cpp
 - [[TheGraphicsCardBuildsTheSameBricks]] - code
 - [[TheGraphicsCardGivesTheSameBits]] - code
 - [[TheSecondLookIsRight]] - code
 - [[any()_1]] - code - tests/fingerprint_test.cpp
 - [[any_place()_2]] - code - tests/fingerprint_test.cpp
-- [[at_27]] - code - tests/bricks_test.cpp
+- [[at_28]] - code - tests/bricks_test.cpp
 - [[body_4]] - code - tests/bricks_test.cpp
-- [[bricks_3]] - code - tests/bricks_test.cpp
-- [[bricks_of()]] - code - tests/bricks_test.cpp
-- [[file_4]] - code - tests/bricks_test.cpp
+- [[bricks_4]] - code - tests/bricks_test.cpp
+- [[bricks_of()_1]] - code - tests/bricks_test.cpp
+- [[file_5]] - code - tests/bricks_test.cpp
 - [[frame()]] - code - tests/bricks_test.cpp
 - [[groups()]] - code - tests/bricks_test.cpp
 - [[most_left]] - code - tests/bricks_test.cpp
 - [[motion_of()]] - code - tests/bricks_test.cpp
-- [[mt19937_64_10]] - code
-- [[name_32]] - code - tests/bricks_test.cpp
+- [[mt19937_64_11]] - code
+- [[name_34]] - code - tests/bricks_test.cpp
 - [[placed_8]] - code - tests/bricks_test.cpp
 - [[places]] - code - tests/bricks_test.cpp
-- [[points_15]] - code - tests/bricks_test.cpp
+- [[points_14]] - code - tests/bricks_test.cpp
 - [[points_of()_1]] - code - tests/bricks_test.cpp
-- [[poses_4]] - code - tests/bricks_test.cpp
+- [[poses_3]] - code - tests/bricks_test.cpp
 - [[runs_4]] - code - tests/bricks_test.cpp
 - [[shared_ptr_34]] - code
 - [[size_t_44]] - code
-- [[slack_4]] - code - tests/bricks_test.cpp
-- [[solids_9]] - code - tests/bricks_test.cpp
+- [[slack_5]] - code - tests/bricks_test.cpp
+- [[solids_8]] - code - tests/bricks_test.cpp
 - [[stand()]] - code - tests/bricks_test.cpp
 - [[stands_1]] - code - tests/bricks_test.cpp
 - [[tool()]] - code - tests/bricks_test.cpp
 - [[turn_7]] - code - tests/bricks_test.cpp
-- [[uint64_t_31]] - code
-- [[vector_89]] - code
+- [[uint64_t_34]] - code
+- [[vector_96]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -79,13 +79,13 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[TEST()_24]] - degree 26, connects to 7 communities
+- [[TEST()_27]] - degree 26, connects to 7 communities
 - [[Standing]] - degree 15, connects to 4 communities
-- [[bricks_of()]] - degree 8, connects to 4 communities
+- [[bricks_of()_1]] - degree 8, connects to 4 communities
 - [[Motion]] - degree 9, connects to 3 communities
 - [[points_of()_1]] - degree 8, connects to 3 communities

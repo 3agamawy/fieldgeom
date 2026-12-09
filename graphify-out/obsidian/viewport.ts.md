@@ -18,7 +18,7 @@ File [apps/web/src/viewport.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/w
 
 Recent commits:
 
-- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
+- 2026-12-09 · `3f84a12b6` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
 Opening comment:

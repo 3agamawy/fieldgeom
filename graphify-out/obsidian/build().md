@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 35"
-location: "L41"
+community: "Community 189"
+location: "L1002"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_189
 ---
 
 # build()
@@ -14,27 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:41)
+in [[table.cpp]] · [src/boundary/table.cpp:1002](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:1002)
 
 ```cpp
-std::shared_ptr<const Program> build(const Graph& g, NodeId root) {
-  const Compiled c = compile(g, root);
-  EXPECT_NE(c.program, nullptr);
-  for (const fg::Diagnostic& d : c.diagnostics) {
-    ADD_FAILURE() << d.code << ": " << d.message;
+Table build(const compile::Program& design, unsigned threads, Memory* memory) {
+  const auto start = std::chrono::steady_clock::now();
+  Memory::Impl* const kept = memory != nullptr ? &memory->impl() : nullptr;
+  std::unique_lock<std::mutex> turn;
+  if (kept != nullptr) {
+    turn = std::unique_lock<std::mutex>(kept->mutex);
+    kept->meets.next();
+    kept->cuts.next();
   }
-  return c.program;
+  Table out;
+  try {
+    Builder(design, threads, kept).run(out);
+  } catch (const Refused& r) {
+    out = Table{};
+    out.why = r.why;
+  }
+  out.seconds = std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
+- [[dot-Builder()]] - `calls` [EXTRACTED]
+- [[dot-impl()]] - `calls` [INFERRED]
+- [[Memory_4]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
-- [[compile()]] - `calls` [INFERRED]
-- [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_30]] - `references` [EXTRACTED]
+- [[Table]] - `references` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_189

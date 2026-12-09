@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 74"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_74
 ---
 
 # outline()
@@ -53,4 +53,4 @@ bool outline(const Carrier& c, const Frame3& axis, Outline& out) {
 - [[ring()]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_74

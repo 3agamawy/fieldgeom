@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/app.tsx"
 type: "code"
-community: "Community 252"
-location: "L57"
+community: "Community 248"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_248
 ---
 
 # close()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[app.tsx]] · [apps/web/src/app.tsx:57](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/app.tsx:57)
+in [[app.tsx]] · [apps/web/src/app.tsx:68](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/app.tsx:68)
 
 ```text
   const close = (id: number) => {
@@ -31,4 +31,4 @@ in [[app.tsx]] · [apps/web/src/app.tsx:57](vscode://file/C:/Users/3agamawy/fiel
 - [[App()]] - `contains` [EXTRACTED]
 - [[forget()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_248

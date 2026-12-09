@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Corner]] - code - src/boundary/table.cpp
-- [[p_4]] - code - src/boundary/table.cpp
+- [[p_3]] - code - src/boundary/table.cpp
 - [[slope]] - code - src/boundary/table.cpp
 
 ## Live Query (requires Dataview plugin)

@@ -31,10 +31,10 @@ tags:
 - [[PatchFace]] - `contains` [EXTRACTED]
 - [[box_7]] - `defines` [EXTRACTED]
 - [[cut_3]] - `defines` [EXTRACTED]
-- [[first_2]] - `defines` [EXTRACTED]
+- [[first_3]] - `defines` [EXTRACTED]
 - [[u0_1]] - `defines` [EXTRACTED]
 - [[u1_1]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 - [[v0_3]] - `defines` [EXTRACTED]
 - [[v1_3]] - `defines` [EXTRACTED]
 

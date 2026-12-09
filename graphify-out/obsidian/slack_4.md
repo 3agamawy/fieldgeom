@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 48"
-location: "L404"
+community: "Community 325"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_325
 ---
 
 # slack
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:404](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:404)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:51)
 
 ```cpp
-  std::vector<Vec3> points;  // near the solids, and near where they meet
-  double slack = 0.0;
+  std::vector<std::uint32_t> leaf;  // of each place
+  double slack = 0.0;               // what the gaps of the files add to any bound: the largest
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Standing]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_325

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Community 270
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_14]] - code
-- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
-- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
-- [[child_5]] - code - include/fieldgeom/api/scene.h
-- [[node_12]] - code - include/fieldgeom/api/scene.h
-- [[node_13]] - code - include/fieldgeom/api/scene.h
-- [[parent_1]] - code - include/fieldgeom/api/scene.h
-- [[part_11]] - code - include/fieldgeom/api/scene.h
-- [[set_5]] - code - include/fieldgeom/api/scene.h
-- [[solid_9]] - code - include/fieldgeom/api/scene.h
-- [[uint32_t_53]] - code
+- [[dot-place()_2]] - code - bench/freeform_trial.cpp
+- [[Clock_5]] - code - bench/freeform_trial.cu
+- [[Piece_7]] - code
+- [[cross()_3]] - code - bench/freeform_trial.cu
+- [[cross2()]] - code - bench/freeform_trial.cu
+- [[cuda_runtime]] - concept
+- [[double3]] - code
+- [[evaluate()_3]] - code - bench/freeform_trial.cu
+- [[float3]] - code
+- [[freeform_trial.cu]] - code - bench/freeform_trial.cu
+- [[inside()_2]] - code - bench/freeform_trial.cu
+- [[look()]] - code - bench/freeform_trial.cu
+- [[operator-()]] - code - bench/freeform_trial.cu
+- [[uint32_t_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +37,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 355]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 329]]
+- 7 edges to [[_COMMUNITY_Community 279]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 286]]
+- 3 edges to [[_COMMUNITY_Community 162]]
+- 2 edges to [[_COMMUNITY_Community 240]]
+- 2 edges to [[_COMMUNITY_Community 335]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 256]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[SceneSolid]] - degree 10, connects to 4 communities
-- [[SceneOccurrence]] - degree 7, connects to 3 communities
-- [[uint32_t_53]] - degree 3, connects to 1 community
+- [[freeform_trial.cu]] - degree 22, connects to 9 communities
+- [[dot-place()_2]] - degree 5, connects to 4 communities
+- [[look()]] - degree 10, connects to 3 communities
+- [[float3]] - degree 5, connects to 2 communities
+- [[cross()_3]] - degree 5, connects to 1 community

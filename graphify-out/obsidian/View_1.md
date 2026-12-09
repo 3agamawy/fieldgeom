@@ -43,7 +43,7 @@ struct View {
 - [[count_7]] - `defines` [EXTRACTED]
 - [[edge_count]] - `defines` [EXTRACTED]
 - [[edges_3]] - `defines` [EXTRACTED]
-- [[evaluate()_2]] - `references` [EXTRACTED]
+- [[evaluate()_1]] - `references` [EXTRACTED]
 - [[finish()]] - `references` [EXTRACTED]
 - [[grown_1]] - `defines` [EXTRACTED]
 - [[in_space()]] - `references` [EXTRACTED]
@@ -52,11 +52,11 @@ struct View {
 - [[point()]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `references` [EXTRACTED]
-- [[run()_4]] - `references` [EXTRACTED]
+- [[run()_2]] - `references` [EXTRACTED]
 - [[spaces]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_of()_1]] - `references` [EXTRACTED]
 - [[step_at()]] - `references` [EXTRACTED]
 - [[steps_2]] - `defines` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

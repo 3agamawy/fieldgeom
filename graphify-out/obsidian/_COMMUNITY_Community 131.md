@@ -1,11 +1,11 @@
 ---
 type: community
-members: 71
+members: 70
 ---
 
 # Community 131
 
-**Members:** 71 nodes
+**Members:** 70 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -26,19 +26,19 @@ Where its members come from:
 - [[dot-empty()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-evaluate()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-fail()_6]] - code - src/gpu/brick_engine.cu
-- [[dot-give_back()]] - code - src/gpu/brick_engine.cu
+- [[dot-give_back()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-grow()_5]] - code - src/gpu/brick_engine.cu
 - [[dot-in_pieces()]] - code - src/gpu/brick_engine.cu
 - [[dot-keep()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-limit()]] - code - src/gpu/brick_engine.cu
 - [[dot-live()]] - code - src/gpu/brick_engine.cu
 - [[dot-load()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-make()]] - code - src/gpu/brick_engine.cu
+- [[dot-make()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-no_solids()]] - code - src/gpu/brick_engine.cu
 - [[dot-none_again()]] - code - src/gpu/brick_engine.cu
 - [[dot-ok()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-operator=()_3]] - code - src/gpu/brick_engine.cu
 - [[dot-operator=()_4]] - code - src/gpu/brick_engine.cu
+- [[dot-operator=()_5]] - code - src/gpu/brick_engine.cu
 - [[dot-patches()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-put()_4]] - code - src/gpu/brick_engine.cu
 - [[dot-read()_4]] - code - src/gpu/brick_engine.cu
@@ -51,9 +51,9 @@ Where its members come from:
 - [[dot-solids()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-stand()]] - code - src/gpu/brick_engine.cu
 - [[dot-swap()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_3]] - code - src/gpu/brick_engine.cu
 - [[dot-take()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-use()_5]] - code - src/gpu/brick_engine.cu
+- [[dot-take()_5]] - code - src/gpu/brick_engine.cu
+- [[dot-use()_6]] - code - src/gpu/brick_engine.cu
 - [[dot-why()]] - code - src/gpu/brick_engine.cu
 - [[dot-why()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-~Array()]] - code - src/gpu/brick_engine.cu
@@ -69,7 +69,6 @@ Where its members come from:
 - [[TakePoses]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[card_there()]] - code - src/gpu/brick_engine.cu
 - [[cudaError_t]] - code
-- [[devices()]] - code - src/gpu/brick_engine.cu
 - [[follow()]] - code - src/gpu/brick_engine.cu
 - [[in_portions]] - code - src/gpu/brick_engine.cu
 - [[kKept]] - code - src/gpu/brick_engine.cu
@@ -79,11 +78,11 @@ Where its members come from:
 - [[run_]] - code - src/gpu/brick_engine.cu
 - [[shared_ptr_5]] - code
 - [[since()_1]] - code - src/gpu/brick_engine.cu
-- [[size_t_9]] - code
+- [[size_t_8]] - code
 - [[span_3]] - code
-- [[string_11]] - code
+- [[string_13]] - code
 - [[uint32_t_13]] - code
-- [[unique_ptr_1]] - code
+- [[unique_ptr_2]] - code
 - [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -95,23 +94,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 28 edges to [[_COMMUNITY_Community 132]]
-- 19 edges to [[_COMMUNITY_Community 82]]
+- 21 edges to [[_COMMUNITY_Community 82]]
 - 5 edges to [[_COMMUNITY_Community 69]]
 - 4 edges to [[_COMMUNITY_Community 217]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 309]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[dot-score()_1]] - degree 24, connects to 5 communities
+- [[dot-score()_1]] - degree 24, connects to 4 communities
 - [[dot-evaluate()_2]] - degree 19, connects to 4 communities
 - [[dot-keep()_2]] - degree 12, connects to 3 communities
 - [[BrickEnginecreate()_1]] - degree 9, connects to 3 communities

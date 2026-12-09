@@ -27,10 +27,10 @@ struct XOcc {
 
 ## Connections
 - [[XFile]] - `references` [EXTRACTED]
-- [[array_5]] - `references` [EXTRACTED]
+- [[array_3]] - `references` [EXTRACTED]
 - [[frame_1]] - `defines` [EXTRACTED]
 - [[part_7]] - `defines` [EXTRACTED]
-- [[path_4]] - `defines` [EXTRACTED]
+- [[path_5]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_139

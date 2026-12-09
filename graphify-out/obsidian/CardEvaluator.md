@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 310"
-location: "L22"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::CardEvaluator` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:22)
+`fg::api::CardEvaluator` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:23)
 
 ```cpp
 // An evaluator that uses the card.
@@ -27,7 +27,7 @@ class CardEvaluator : public eval::Evaluator {
 
 ## Connections
 - [[dot-get()_3]] - `references` [EXTRACTED]
-- [[dot-use()]] - `method` [EXTRACTED]
+- [[dot-use()_1]] - `method` [EXTRACTED]
 - [[Chosen]] - `references` [EXTRACTED]
 - [[Evaluator]] - `inherits` [EXTRACTED]
 - [[FormulaEvaluator]] - `inherits` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 86"
-location: "L104"
+community: "Community 57"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_57
 ---
 
 # value
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:104)
+in [[history.h]] · [include/fieldgeom/graph/history.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:27)
 
 ```cpp
-  // Certified: the signed distance. Else: no surface is nearer than this, on either side, and g is
-  // the way off the nearest thing.
-  float value = 0.0F;
+  double value = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `defines` [EXTRACTED]
+- [[SetParam]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_57

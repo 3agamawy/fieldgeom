@@ -30,11 +30,11 @@ tags:
 
 ## Connections
 - [[PatchFace]] - `contains` [EXTRACTED]
-- [[a_1]] - `defines` [EXTRACTED]
+- [[a_2]] - `defines` [EXTRACTED]
 - [[after]] - `defines` [EXTRACTED]
-- [[b_1]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
 - [[band_1]] - `defines` [EXTRACTED]
 - [[before]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

@@ -18,8 +18,8 @@ File [docs/RUNBOOK.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md
 
 Recent commits:
 
-- 2026-12-09 · `85b5dd79b` · Docs: the viewer fixes' report, task list, runbook and P4 spec
-- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
+- 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
+- 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
 ### Full text

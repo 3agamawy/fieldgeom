@@ -32,6 +32,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:262](vscode://file/C:/Users/3agamawy
 - [[Vec3]] - `references` [EXTRACTED]
 - [[grown()_1]] - `calls` [EXTRACTED]
 - [[holds()]] - `calls` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 86"
-location: "L123"
+community: "Community 290"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_290
 ---
 
 # scale
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:123)
+in [[face.cpp]] · [apps/service/face.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:28)
 
 ```cpp
-  double x, y, z;  // the low corner of the whole cube
-  double scale;    // 2^kLevels over its side
+  double scale = 1.0;  // a model length is an own length times this
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View]] - `defines` [EXTRACTED]
+- [[ToModel]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_290

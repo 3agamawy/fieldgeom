@@ -18,7 +18,7 @@ File [docs/plans/VIEWER_FIXES.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs
 
 Recent commits:
 
-- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
+- 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
 
 ### Full text
 

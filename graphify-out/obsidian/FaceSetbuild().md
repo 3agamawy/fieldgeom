@@ -27,8 +27,8 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
 ## Connections
 - [[dot-build_with()]] - `calls` [INFERRED]
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_11]] - `references` [EXTRACTED]

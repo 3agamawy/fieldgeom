@@ -26,6 +26,6 @@ tags:
 ## Connections
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[run()_3]] - `calls` [INFERRED]
+- [[run()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_310

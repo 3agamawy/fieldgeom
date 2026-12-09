@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 140"
+community: "Community 95"
 location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_95
 ---
 
 # Foot
@@ -27,9 +27,9 @@ struct Foot {
 
 ## Connections
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[hi_1]] - `defines` [EXTRACTED]
-- [[lo_1]] - `defines` [EXTRACTED]
+- [[hi_22]] - `defines` [EXTRACTED]
+- [[lo_23]] - `defines` [EXTRACTED]
 - [[nearest()_2]] - `references` [EXTRACTED]
-- [[side_6]] - `defines` [EXTRACTED]
+- [[side_19]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_95

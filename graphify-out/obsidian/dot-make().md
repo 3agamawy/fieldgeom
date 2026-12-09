@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 131"
-location: "L485"
+community: "Community 200"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_200
 ---
 
 # .make()
@@ -14,34 +14,109 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::make` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:485](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:485)
+`fg::api::GpuEvaluator::make` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:49)
 
-```text
-  bool make(const brep::brick::Tables& tables, double& seconds) {
-    run_.check(cudaDeviceSynchronize());
-    const Clock::time_point start = Clock::now();
-    run_.in_portions = !tables.pieces.empty();
-    build_all(run_, tables, patches(tables), tree_, view_);
-    run_.in_portions = false;
-    run_.check(cudaDeviceSynchronize());
-    seconds = since(start);
-    keep(tables);
-    run_.empty();
-    return ready();
+```cpp
+  static std::shared_ptr<GpuEvaluator> make(std::shared_ptr<const compile::Program> program,
+                                            unsigned threads, std::string& why,
+                                            std::uint64_t memory, std::uint64_t& needed);
+```
+
+Defined at [src/api/gpu_evaluator.cpp:203](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:203):
+
+```cpp
+std::shared_ptr<GpuEvaluator> GpuEvaluator::make(std::shared_ptr<const compile::Program> program,
+                                                 unsigned threads, std::string& why,
+                                                 std::uint64_t memory, std::uint64_t& needed) {
+  if (gpu::devices() == 0) {
+    why = "there is no graphics card to use";
+    return nullptr;
   }
+  const Clock::time_point start = Clock::now();
+  const std::size_t limit = room_on_card(memory);
+  std::vector<gpu::Place> places;
+  for (const compile::Instr& i : program->tape) {
+    if (i.op != compile::Op::Leaf && i.op != compile::Op::Min) {
+      why = "the field is more than solids in their places";
+      return nullptr;
+    }
+  }
+  if (program->leaves.empty() || program->leaves.size() > kMostPlaces) {
+    why = program->leaves.empty() ? "there is no solid" : "there are too many placed solids";
+    return nullptr;
+  }
+  std::shared_ptr<GpuEvaluator> out(new GpuEvaluator());
+  for (std::uint32_t i = 0; i < program->leaves.size(); ++i) {
+    const compile::Leaf& leaf = program->leaves[i];
+    gpu::Place place;
+    if (leaf.kind != compile::LeafKind::FaceSet || !frame_of(leaf.place, place.at)) {
+      why = "the field is more than solids in their places";
+      return nullptr;
+    }
+    place.solid = leaf.resource;
+    place.box = program->face_sets[leaf.resource]->info().bounds;
+    places.push_back(place);
+    out->impl_->leaf.push_back(i);
+  }
+  // Around several solids there are points that are near to none of them.
+  brep::BrickOptions options = places.size() > 1 ? brep::motion_options() : brep::BrickOptions{};
+  options.threads = threads;
+  options.cells =
+      static_cast<std::uint32_t>(kMostCells / std::max<std::size_t>(1, program->face_sets.size()));
+  // One solid where it was read can go to the card a part of space at a time.
+  const bool one = program->face_sets.size() == 1 && places.size() == 1 && places[0].at == Frame3{};
+  std::vector<std::shared_ptr<gpu::BrickEngine>> solids;
+  std::uint64_t held = 0;
+  for (const std::shared_ptr<const brep::FaceSet>& set : program->face_sets) {
+    const std::shared_ptr<const brep::brick::Tables> tables = brep::brick_tables(*set, options);
+    if (tables == nullptr) {
+      why = "a solid is not closed, or has a face without a box";
+      return nullptr;
+    }
+    // The allowance the bricks were proven with, which is also the reference's: about twice the
+    // largest gap of the file. One gap alone would state too little.
+    out->impl_->slack = std::max(out->impl_->slack, tables->plan.slack);
+    double seconds = 0.0;
+    solids.push_back(gpu::BrickEngine::build(*tables, seconds, why, 0, limit));
+    if (solids.back() == nullptr && one && gpu::short_of_memory(why)) {
+      const std::string first = why;
+      const double slack = out->impl_->slack;
+      out = in_parts(program, options, limit, why, needed);
+      if (out == nullptr) {
+        why = first + "; " + why;
+        return nullptr;
+      }
+      out->impl_->slack = slack;
+      out->impl_->leaf.push_back(0);
+      break;
+    }
+    if (solids.back() == nullptr) {
+      // More than what it was allowed, at least.
+      if (gpu::short_of_memory(why)) needed = static_cast<std::uint64_t>(limit) + 1;
+      return nullptr;
+    }
+    held += solids.back()->bytes();
+  }
+  if (out->impl_->whole == nullptr) {
+    out->impl_->card = gpu::BrickEngine::join(std::move(solids), places, why);
+    if (out->impl_->card == nullptr) return nullptr;
+    out->impl_->use.groups = 1;
+    out->impl_->use.memory = held;
+  }
+  out->impl_->threads = std::max(1U, threads);
+  if (places.size() == 1) {
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check()]] - `calls` [INFERRED]
-- [[dot-empty()_1]] - `calls` [INFERRED]
-- [[dot-keep()_2]] - `calls` [EXTRACTED]
-- [[dot-patches()_1]] - `calls` [EXTRACTED]
-- [[dot-ready()]] - `calls` [EXTRACTED]
-- [[BrickEnginebuild()_1]] - `calls` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
-- [[Tables_2]] - `references` [EXTRACTED]
-- [[build_all()]] - `calls` [INFERRED]
-- [[since()_1]] - `calls` [EXTRACTED]
+- [[dot-create()_2]] - `calls` [INFERRED]
+- [[dot-in_parts()]] - `calls` [INFERRED]
+- [[GpuEvaluator]] - `method` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[room_on_card()]] - `calls` [EXTRACTED]
+- [[shared_ptr_17]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_200

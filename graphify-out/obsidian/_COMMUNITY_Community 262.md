@@ -23,7 +23,7 @@ Where its members come from:
 - [[finished]] - code - tests/api_test.cpp
 - [[ioImporter]] - code
 - [[promise]] - code
-- [[seen__1]] - code - tests/api_test.cpp
+- [[seen_]] - code - tests/api_test.cpp
 - [[shared_ptr_25]] - code
 - [[started]] - code - tests/api_test.cpp
 
@@ -35,13 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 3 communities
+- [[TestImporter]] - degree 9, connects to 2 communities
 - [[dot-info()_2]] - degree 3, connects to 2 communities
 - [[Seen_1]] - degree 8, connects to 1 community

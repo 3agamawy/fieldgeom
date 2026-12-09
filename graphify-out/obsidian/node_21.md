@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
 community: "Community 57"
-location: "L33"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:33)
+in [[history.h]] · [include/fieldgeom/graph/history.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:36)
 
 ```cpp
-struct SetNode {  // "graph.set_node": replaces the node that has node.id
-  Node node;
+struct SetSuppressed {  // "graph.suppress"
+  NodeId node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetNode]] - `defines` [EXTRACTED]
+- [[SetSuppressed]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

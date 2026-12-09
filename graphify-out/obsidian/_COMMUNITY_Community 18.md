@@ -38,12 +38,12 @@ Where its members come from:
 - [[looks_like_shape()]] - code - src/graph/shape.cpp
 - [[node_lines_]] - code - src/graph/shape.cpp
 - [[ok_]] - code - src/graph/shape.cpp
-- [[string_30]] - code
-- [[string_view_12]] - code
+- [[string_32]] - code
+- [[string_view_11]] - code
 - [[type_name()]] - code - src/graph/shape.cpp
-- [[uint32_t_31]] - code
-- [[uint64_t_15]] - code
-- [[vector_41]] - code
+- [[uint32_t_29]] - code
+- [[uint64_t_17]] - code
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,20 +54,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 97]]
-- 8 edges to [[_COMMUNITY_Community 219]]
-- 7 edges to [[_COMMUNITY_Community 169]]
+- 10 edges to [[_COMMUNITY_Community 219]]
+- 6 edges to [[_COMMUNITY_Community 169]]
 - 3 edges to [[_COMMUNITY_Community 32]]
 - 3 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 101]]
 - 2 edges to [[_COMMUNITY_Community 352]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 293]]
 
 ## Top bridge nodes
+- [[Reader_1]] - degree 20, connects to 3 communities
 - [[dot-read()_2]] - degree 13, connects to 3 communities
 - [[dot-datum()]] - degree 10, connects to 3 communities
 - [[dot-feature()]] - degree 10, connects to 3 communities
 - [[from_json()]] - degree 7, connects to 3 communities
-- [[Reader_1]] - degree 20, connects to 2 communities

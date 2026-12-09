@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 354"
+community: "Community 287"
 location: "L936"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_287
 ---
 
 # rewrite()
@@ -103,12 +103,12 @@ void rewrite(Model& m, Face& face, As as, std::mt19937_64& rng) {
 
 ## Connections
 - [[As]] - `references` [EXTRACTED]
-- [[Face_28]] - `references` [EXTRACTED]
+- [[Face_24]] - `references` [EXTRACTED]
 - [[Model_21]] - `references` [EXTRACTED]
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST_P()_2]] - `calls` [EXTRACTED]
 - [[draw()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_9]] - `references` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_287

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 310"
+community: "Community 234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_234
 ---
 
 # Tables
@@ -17,6 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[table_bytes()]] - `references` [EXTRACTED]
+- [[dot-Filler()]] - `references` [EXTRACTED]
+- [[Filler]] - `references` [EXTRACTED]
+- [[brick_tables()]] - `references` [EXTRACTED]
+- [[patches_of()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_234

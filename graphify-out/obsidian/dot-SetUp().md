@@ -21,6 +21,7 @@ in [[service_test.cpp]] · [tests/service_test.cpp:77](vscode://file/C:/Users/3a
     fg::service::Config config;
     config.threads = 2;
     config.most_bytes = 4 << 20;
+    configure(config);
     service_ = std::make_unique<fg::service::Service>(config);
     ASSERT_TRUE(service_->start());
     http_ = std::make_unique<httplib::Client>("127.0.0.1", service_->port());
@@ -31,6 +32,7 @@ in [[service_test.cpp]] · [tests/service_test.cpp:77](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
+- [[dot-configure()_1]] - `calls` [EXTRACTED]
 - [[dot-key()_1]] - `calls` [INFERRED]
 - [[dot-port()]] - `calls` [INFERRED]
 - [[dot-start()]] - `calls` [INFERRED]

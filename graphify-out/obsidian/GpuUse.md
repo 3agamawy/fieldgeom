@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 197"
-location: "L51"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuUse` · in [[engine.h]] · [include/fieldgeom/api/engine.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:51)
+`fg::api::GpuUse` · in [[engine.h]] · [include/fieldgeom/api/engine.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:62)
 
 ```cpp
 // What the graphics card did for a job.
@@ -52,13 +52,15 @@ struct GpuUse {
   // once: 1 when it could. They go to the card one after the other.
   std::uint32_t groups = 0;
   std::uint64_t memory = 0;  // bytes the bricks and their tables take there, all parts together
+  // Not used because its bricks did not fit in the memory left for them: the bytes they would
+  // need at least. 0 otherwise.
+  std::uint64_t needed = 0;
 };
 ```
 <!-- context:end -->
 
 ## Connections
 - [[3 (A). The page says what the GPU did]] - `references` [INFERRED]
-- [[4 (B). A part never loses the whole GPU for lack of memory]] - `references` [INFERRED]
 - [[LeftBy]] - `contains` [EXTRACTED]
 - [[asking]] - `defines` [EXTRACTED]
 - [[device_1]] - `defines` [EXTRACTED]
@@ -66,12 +68,13 @@ struct GpuUse {
 - [[groups]] - `defines` [EXTRACTED]
 - [[left_1]] - `defines` [EXTRACTED]
 - [[left_by]] - `defines` [EXTRACTED]
-- [[memory_4]] - `defines` [EXTRACTED]
+- [[memory_5]] - `defines` [EXTRACTED]
+- [[needed]] - `defines` [EXTRACTED]
 - [[points_8]] - `defines` [EXTRACTED]
 - [[preparing_1]] - `defines` [EXTRACTED]
-- [[string_88]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint64_t_18]] - `references` [EXTRACTED]
 - [[used]] - `defines` [EXTRACTED]
 - [[why_5]] - `defines` [EXTRACTED]
 

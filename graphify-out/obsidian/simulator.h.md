@@ -101,7 +101,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Simulator]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
@@ -112,6 +112,6 @@ Opening comment:
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[simulate_1]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

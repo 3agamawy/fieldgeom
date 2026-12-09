@@ -24,8 +24,12 @@ struct EngineConfig {
   // Surfaces are drawn with the graphics card, and it answers points that may be a little off
   // (EvalOptions::within_mm). Without a card, or for a field it cannot take, the processor does it.
   bool gpu = false;
-  // For tests: the bytes the card may use for the bricks of a scene. 0: what it has free, less a
-  // margin. What does not fit is taken a part of the space at a time (GpuUse::groups).
+  // The bytes the bricks of all scenes together may take (Engine::memory()). 0: learnt at the
+  // start, the least of what the card has free and what this process may still take (the limit of
+  // the job object it runs in, else the memory that is free), each less a margin. A scene takes at
+  // most half of what is left, so that a small one still fits after a large one. What does not fit
+  // is taken a part of the space at a time (GpuUse::groups), or left to the processor
+  // (GpuUse::needed).
   std::uint64_t gpu_memory = 0;
 };
 ```
@@ -36,9 +40,9 @@ struct EngineConfig {
 - [[EngineEngine()]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[gpu_1]] - `defines` [EXTRACTED]
+- [[gpu]] - `defines` [EXTRACTED]
 - [[gpu_memory]] - `defines` [EXTRACTED]
 - [[threads_2]] - `defines` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_197

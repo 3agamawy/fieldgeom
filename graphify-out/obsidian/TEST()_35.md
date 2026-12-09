@@ -1,8 +1,8 @@
 ---
-source_file: "tests/reader_fuzz_test.cpp"
+source_file: "tests/oracle_test.cpp"
 type: "code"
 community: "Community 92"
-location: "L72"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,19 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:202](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ReaderFuzz.TenThousandCorruptedCopiesNeitherCrashNorHang`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+- [`OutsideCheck.TheStoredShapeFilesAreThePartsBuiltHere`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202): The stored shape files are the ones built above. To write them again run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
+- [`OutsideCheck.VolumesAgreeWithSolidCraftsWithinFourStandardErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:228)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ReaderFuzz]] - `references` [EXTRACTED]
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
-- [[corrupt()]] - `calls` [EXTRACTED]
-- [[read_file()_4]] - `calls` [EXTRACTED]
-- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
+- [[OutsideCheck]] - `references` [EXTRACTED]
+- [[TheStoredShapeFilesAreThePartsBuiltHere]] - `references` [EXTRACTED]
+- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - `references` [EXTRACTED]
+- [[file_of()]] - `calls` [EXTRACTED]
+- [[oracle_test.cpp]] - `contains` [EXTRACTED]
+- [[read_file()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 52"
-location: "L83"
+community: "Community 84"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_84
 ---
 
 # solids
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:83)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:48)
 
 ```cpp
-    Inst usage = kNoInst;  // the usage of a product whose placement this representation carries
-    std::vector<Inst> solids;
+  std::size_t solids = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RepInfo]] - `defines` [EXTRACTED]
+- [[Builder_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_84

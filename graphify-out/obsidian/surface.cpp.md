@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_40
 ---
 
 # surface.cpp
@@ -18,7 +18,7 @@ File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/s
 
 Recent commits:
 
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
@@ -985,7 +985,7 @@ Opening comment:
 - [[Array_12]] - `imports` [EXTRACTED]
 - [[Builder]] - `contains` [EXTRACTED]
 - [[Cell_1]] - `contains` [EXTRACTED]
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[Clock_8]] - `contains` [EXTRACTED]
 - [[Crossing_1]] - `contains` [EXTRACTED]
 - [[Field]] - `contains` [EXTRACTED]
 - [[Sheet]] - `contains` [EXTRACTED]
@@ -1001,7 +1001,7 @@ Opening comment:
 - [[map_13]] - `imports` [EXTRACTED]
 - [[meet()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tuple_2]] - `imports` [EXTRACTED]
@@ -1010,4 +1010,4 @@ Opening comment:
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_40

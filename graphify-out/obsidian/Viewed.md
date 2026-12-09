@@ -41,11 +41,11 @@ struct Viewed {
 - [[note_2]] - `defines` [EXTRACTED]
 - [[page]] - `defines` [EXTRACTED]
 - [[parts_4]] - `defines` [EXTRACTED]
-- [[solids_7]] - `defines` [EXTRACTED]
+- [[solids_6]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
 - [[status_6]] - `defines` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_280

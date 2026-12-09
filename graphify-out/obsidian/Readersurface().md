@@ -118,7 +118,7 @@ std::uint32_t Reader::surface(Inst face) {
 - [[dot-surface_box()]] - `calls` [EXTRACTED]
 - [[dot-swept()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()_6]] - `calls` [EXTRACTED]
+- [[dot-use()_7]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]

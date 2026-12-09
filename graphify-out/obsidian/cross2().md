@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 286"
+community: "Community 270"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_270
 ---
 
 # cross2()
@@ -25,6 +25,6 @@ __device__ float cross2(const float* a, const float* b, const float* p) {
 
 ## Connections
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[inside()_3]] - `calls` [EXTRACTED]
+- [[inside()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_270

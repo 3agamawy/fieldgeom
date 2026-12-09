@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 50
 ---
 
 # Community 284
 
-**Members:** 43 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,26 +16,32 @@ Where its members come from:
 ## Members
 - [[dot-attr_name()]] - code - src/step/schema.h
 - [[dot-diag()]] - code - src/step/reader_impl.h
-- [[dot-enum_text()]] - code - src/step/reader_impl.h
 - [[dot-get()_4]] - code - src/step/reader_impl.h
 - [[dot-label()]] - code - src/step/reader_impl.h
 - [[dot-number()_1]] - code - src/step/reader_impl.h
 - [[dot-reported()]] - code - src/step/reader_impl.h
+- [[dot-role()]] - code - src/step/reader_impl.h
 - [[dot-target()]] - code - src/step/reader_impl.h
+- [[dot-text()_1]] - code - src/step/reader_impl.h
 - [[dot-unit_factor()]] - code - src/step/reader_impl.h
 - [[Attr]] - code - src/step/schema.h
 - [[Context_4]] - code
 - [[Context_5]] - code
 - [[Context_6]] - code
-- [[Edge_14]] - code
+- [[Context_7]] - code
+- [[Edge_12]] - code
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
+- [[P1.5 units and contexts]] - concept - docs/TASKS.md
 - [[Placement_4]] - code
 - [[Placement_5]] - code
 - [[Readercontext_of()]] - code - src/step/reader_units.cpp
 - [[Readerdirection3()]] - code - src/step/reader_geometry.cpp
+- [[Readerface()]] - code - src/step/reader_topology.cpp
 - [[Readerfollow()]] - code - src/step/reader.cpp
 - [[Readerfollow_item()]] - code - src/step/reader.cpp
 - [[Readerfollow_optional()]] - code - src/step/reader.cpp
 - [[Readerknots_of()]] - code - src/step/reader_geometry.cpp
+- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
 - [[Readernot_a_representation()]] - code - src/step/reader_assembly.cpp
 - [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
 - [[Readerpoint3()]] - code - src/step/reader_geometry.cpp
@@ -46,6 +52,7 @@ Where its members come from:
 - [[Readerunit_factor()]] - code - src/step/reader_units.cpp
 - [[Readerunusable()]] - code - src/step/reader.cpp
 - [[index_1]] - code - src/step/schema.h
+- [[int32_t_1]] - code
 - [[int64_t_7]] - code
 - [[lower()]] - code - src/step/reader_units.cpp
 - [[owner_1]] - code - src/step/schema.h
@@ -53,10 +60,10 @@ Where its members come from:
 - [[si_exponent()]] - code - src/step/reader_units.cpp
 - [[size_t_33]] - code
 - [[string_64]] - code
-- [[string_view_20]] - code
-- [[string_view_21]] - code
 - [[string_view_22]] - code
-- [[vector_72]] - code
+- [[string_view_23]] - code
+- [[vector_75]] - code
+- [[vector_76]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,23 +73,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 92 edges to [[_COMMUNITY_Community 7]]
-- 37 edges to [[_COMMUNITY_Community 8]]
-- 13 edges to [[_COMMUNITY_Community 149]]
-- 6 edges to [[_COMMUNITY_Community 10]]
+- 84 edges to [[_COMMUNITY_Community 7]]
+- 36 edges to [[_COMMUNITY_Community 8]]
+- 24 edges to [[_COMMUNITY_Community 109]]
+- 15 edges to [[_COMMUNITY_Community 149]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 251]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 20 communities
+- [[dot-diag()]] - degree 32, connects to 4 communities
+- [[Readerface()]] - degree 19, connects to 4 communities
 - [[Attr]] - degree 14, connects to 4 communities
-- [[reader_units.cpp]] - degree 8, connects to 4 communities
-- [[Readerremove_cycles()]] - degree 6, connects to 4 communities
-- [[dot-diag()]] - degree 32, connects to 3 communities
-- [[Readerplacement_frame()]] - degree 13, connects to 3 communities
+- [[Readerplacement_frame()]] - degree 13, connects to 4 communities

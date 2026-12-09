@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 56"
-location: "L49"
+community: "Community 74"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_74
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:49)
+in [[curves.cpp]] · [src/boundary/curves.cpp:245](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:245)
 
 ```cpp
-  std::vector<Control> points;  // patch by patch, each one row after row: [a * (dv + 1) + b]
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchSurface]] - `defines` [EXTRACTED]
+- [[Walk]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_74

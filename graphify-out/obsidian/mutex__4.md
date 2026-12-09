@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 221"
-location: "L124"
+community: "Community 148"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_148
 ---
 
 # mutex_
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:124)
+in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:49)
 
 ```cpp
+  mutable std::unique_ptr<eval::Evaluator> exact_;  // once it is needed
+  mutable std::size_t waited_ = 0;                  // points left over so far
   mutable std::mutex mutex_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DesignEvaluator]] - `defines` [EXTRACTED]
+- [[FormulaEvaluator]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_148

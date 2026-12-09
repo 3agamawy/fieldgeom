@@ -52,6 +52,6 @@ bool PatchFace::normal_near(const Vec3& x, double off, IVec3& normal) const {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[point_at()]] - `calls` [EXTRACTED]
+- [[point_at()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

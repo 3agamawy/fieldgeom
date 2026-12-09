@@ -17,8 +17,8 @@ File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) ·
 
 Recent commits:
 
-- 2026-12-09 · `6b8eab316` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
-- 2026-12-09 · `85b5dd79b` · Docs: the viewer fixes' report, task list, runbook and P4 spec
+- 2026-12-09 · `d2d05e375` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
+- 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
 - 2026-12-08 · `bfaa854ab` · docs: P4 web viewer, what it must do and its pass marks
 - 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body

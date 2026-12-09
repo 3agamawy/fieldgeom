@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 48"
-location: "L151"
+community: "Community 43"
+location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_43
 ---
 
 # bricks_of()
@@ -14,31 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:151](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:151)
+in [[service_test.cpp]] · [tests/service_test.cpp:480](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:480)
 
 ```cpp
-std::shared_ptr<const Bricks> bricks_of(const char* file, fg::brep::BrickOptions options = {}) {
-  const fg::io::ImportResult r = import_step(file);
-  if (r.parts.size() != 1U) {
-    return nullptr;
-  }
-  fg::Diagnostics diagnostics;
-  const auto set = FaceSet::build(r.parts[0].model, 0,
-                                  r.parts[0].check.solids.at(0).measured_tolerance, diagnostics);
-  options.threads = std::max(1U, std::thread::hardware_concurrency());
-  return build_bricks(set, options);
+// The bytes the bricks of a test part take on the card, with no limit. 0: there is no card.
+std::uint64_t bricks_of(const std::string& name) {
+  fg::api::EngineConfig with;
+  with.gpu = true;
+  const auto engine = fg::api::Engine::create(with);
+  const auto load = engine->load_file(std::string(FG_TEST_DATA_DIR) + "/step/" + name);
+  if (load->wait() != fg::api::JobState::Succeeded) return 0;
+  fg::eval::EvalOptions quick;
+  quick.within_mm = 1e-3;
+  const auto job = engine->evaluate(load->scene(), {{0.0, 0.0, 0.0}}, quick);
+  job->wait();
+  return job->gpu().used ? job->gpu().memory : 0;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
-- [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[build_bricks()]] - `calls` [INFERRED]
-- [[groups()]] - `calls` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[shared_ptr_34]] - `references` [EXTRACTED]
-- [[stand()]] - `calls` [EXTRACTED]
+- [[dot-configure()]] - `calls` [EXTRACTED]
+- [[service_test.cpp]] - `contains` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_43

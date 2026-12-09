@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[dot-limit()]] - `calls` [INFERRED]
-- [[dot-use()_5]] - `calls` [EXTRACTED]
+- [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 11"
-location: "L187"
+community: "Community 12"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_12
 ---
 
 # q
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:187](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:187)
+in [[trim.cpp]] · [src/brep/trim.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:26)
 
 ```cpp
-  P<R> q;
+  IVec3 a;           // a point of the plane the path lies in
+  IVec3 m;           // the normal of that plane
+  IVec3 q;           // where the path starts
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FootT]] - `defines` [EXTRACTED]
+- [[Path]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_12

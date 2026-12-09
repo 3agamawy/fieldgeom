@@ -105,7 +105,7 @@ class Line {
 - [[dot-number()_2]] - `method` [EXTRACTED]
 - [[dot-read()]] - `method` [EXTRACTED]
 - [[dot-skip()]] - `method` [EXTRACTED]
-- [[dot-take()_2]] - `method` [EXTRACTED]
+- [[dot-take()_3]] - `method` [EXTRACTED]
 - [[dot-vector()]] - `method` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_bspline()]] - `references` [EXTRACTED]

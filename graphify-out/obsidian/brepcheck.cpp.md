@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 117"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_117
 ---
 
 # brep/check.cpp
@@ -18,7 +18,7 @@ File [src/brep/check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/che
 
 Recent commits:
 
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `570d8c8fa` · brep: brep.gap says between which two entities the widest gap is
@@ -732,7 +732,7 @@ Recent commits:
 - [[parameter_of()]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[planar_area()]] - `contains` [EXTRACTED]
-- [[point_at()_1]] - `contains` [EXTRACTED]
+- [[point_at()]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
@@ -740,4 +740,4 @@ Recent commits:
 - [[utility]] - `imports` [EXTRACTED]
 - [[valid()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_117

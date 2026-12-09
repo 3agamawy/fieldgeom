@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 310"
-location: "L38"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuEvaluator::eval` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:38)
+`fg::api::GpuEvaluator::eval` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:41)
 
 ```cpp
   void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
             std::span<eval::Sample> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:263](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:263):
+Defined at [src/api/gpu_evaluator.cpp:294](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:294):
 
 ```cpp
 void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -114,6 +114,6 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[Vec3]] - `references` [EXTRACTED]
 - [[count_left()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_26]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_310

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L467"
+location: "L476"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::close` · in [[service.cpp]] · [apps/service/service.cpp:467](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:467)
+`fg::service::Service::Impl::close` · in [[service.cpp]] · [apps/service/service.cpp:476](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:476)
 
 ```cpp
   void close(const std::shared_ptr<Model>& m) {
@@ -33,6 +33,8 @@ tags:
     }
     for (const auto& work : ending) work->job().cancel();
     m->load->cancel();
+    // Its bricks leave the card. A load that did not finish has no scene.
+    if (m->load->wait() == api::JobState::Succeeded) engine->forget(m->load->scene());
   }
 ```
 <!-- context:end -->

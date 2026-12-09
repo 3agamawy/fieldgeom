@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 39"
+community: "Community 67"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_67
 ---
 
 # owners()
@@ -34,4 +34,4 @@ void owners(Exec& run, const u32* first, u32 n, u32* out) {
 - [[grow()_2]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_67

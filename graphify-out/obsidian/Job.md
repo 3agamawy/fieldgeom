@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 54"
-location: "L98"
+community: "Community 187"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_187
 ---
 
 # Job
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job` · in [[engine.h]] · [include/fieldgeom/api/engine.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:98)
+`fg::api::Job` · in [[engine.h]] · [include/fieldgeom/api/engine.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:112)
 
 ```cpp
 // A piece of work running on a thread of its own. Destroying the job cancels it and waits. A job
@@ -45,11 +45,11 @@ class Job {
 - [[dot-cancel()]] - `method` [EXTRACTED]
 - [[dot-failure()]] - `method` [EXTRACTED]
 - [[dot-job()]] - `references` [EXTRACTED]
-- [[dot-operator=()_1]] - `method` [EXTRACTED]
+- [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-progress()]] - `method` [EXTRACTED]
 - [[dot-state()]] - `references` [INFERRED]
 - [[dot-wait()]] - `method` [EXTRACTED]
-- [[Core_1]] - `references` [EXTRACTED]
+- [[Core]] - `references` [EXTRACTED]
 - [[EvalJob]] - `inherits` [EXTRACTED]
 - [[ImportJob]] - `inherits` [EXTRACTED]
 - [[Jobcancel()]] - `method` [EXTRACTED]
@@ -64,4 +64,4 @@ class Job {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[unique_ptr_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_187

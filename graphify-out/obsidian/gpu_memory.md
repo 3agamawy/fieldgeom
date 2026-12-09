@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 197"
-location: "L47"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:47)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:51)
 
 ```cpp
-  // For tests: the bytes the card may use for the bricks of a scene. 0: what it has free, less a
-  // margin. What does not fit is taken a part of the space at a time (GpuUse::groups).
+  // The bytes the bricks of all scenes together may take (Engine::memory()). 0: learnt at the
+  // start, the least of what the card has free and what this process may still take (the limit of
+  // the job object it runs in, else the memory that is free), each less a margin. A scene takes at
+  // most half of what is left, so that a small one still fits after a large one. What does not fit
+  // is taken a part of the space at a time (GpuUse::groups), or left to the processor
+  // (GpuUse::needed).
   std::uint64_t gpu_memory = 0;
 ```
 <!-- context:end -->

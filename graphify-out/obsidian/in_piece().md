@@ -22,7 +22,7 @@ FG_HD float in_piece(float x) { return smaller(larger(x, -0.5F), 0.5F); }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[larger()]] - `calls` [INFERRED]
 - [[patch_foot()]] - `calls` [EXTRACTED]

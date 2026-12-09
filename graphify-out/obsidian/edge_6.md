@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 140"
-location: "L77"
+community: "Community 151"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_151
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:77)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:76)
 
 ```cpp
-  double edge = 0.0;
+  std::uint32_t edge = kNoIndex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Query]] - `defines` [EXTRACTED]
+- [[TrimUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_151

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 230"
-location: "L51"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::start` · in [[service.h]] · [apps/service/service.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:51)
+`fg::service::Service::start` · in [[service.h]] · [apps/service/service.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:55)
 
 ```cpp
   bool start();  // false: the port is taken. Answers come from threads of its own
 ```
 
-Defined at [apps/service/service.cpp:803](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:803):
+Defined at [apps/service/service.cpp:814](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:814):
 
 ```cpp
 bool Service::start() {

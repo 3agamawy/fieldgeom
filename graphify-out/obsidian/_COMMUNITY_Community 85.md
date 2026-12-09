@@ -19,7 +19,7 @@ Where its members come from:
 - [[Motions_5]] - code - python/native.cpp
 - [[Scene_29]] - code - python/native.cpp
 - [[Text]] - code - python/native.cpp
-- [[at_30]] - code - python/native.cpp
+- [[at_29]] - code - python/native.cpp
 - [[ended_well()]] - code - python/native.cpp
 - [[exception]] - concept
 - [[fg_abi()]] - code - python/native.cpp
@@ -44,10 +44,10 @@ Where its members come from:
 - [[room]] - code - python/native.cpp
 - [[string_104]] - code
 - [[string_view_37]] - code
-- [[uint32_t_80]] - code
-- [[uint64_t_45]] - code
-- [[uint8_t_9]] - code
-- [[vector_114]] - code
+- [[uint32_t_81]] - code
+- [[uint64_t_46]] - code
+- [[uint8_t_8]] - code
+- [[vector_117]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,13 +57,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 38]]
 - 3 edges to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[native.cpp]] - degree 35, connects to 4 communities

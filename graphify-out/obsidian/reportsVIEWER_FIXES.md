@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/reports/VIEWER_FIXES.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md) · 110 lines
+File [docs/reports/VIEWER_FIXES.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md) · 111 lines
 
 Recent commits:
 
-- 2026-12-09 · `85b5dd79b` · Docs: the viewer fixes' report, task list, runbook and P4 spec
-- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
-- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
-- 2026-12-09 · `53427179d` · The fingerprint covers freeform faces (viewer fixes, item 6)
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
-- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
-- and 2 earlier
+- 2026-12-09 · `482395430` · docs: the viewer fixes' report names no part of the owner's, and answers two of its questions
+- 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
+- 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `3f84a12b6` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
+- 2026-12-09 · `9511bdf3d` · The fingerprint covers freeform faces (viewer fixes, item 6)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
+- and 3 earlier
 
 ### Full text
 
@@ -41,15 +41,16 @@ Plan: `docs/plans/VIEWER_FIXES.md`. Run unattended on the night of 2026-12-08 to
   before its commit): MSVC 476 of 477, the one failure an `fg view` test that expected the old
   processor line, fixed in its own commit and passed alone, the full MSVC run not repeated then;
   clang-cl 477 of 477. After item 11: MSVC 488 of 488, clang-cl 488 of 488.
-- **Not met:** the bar on private part A drawn without the card still stands still up to 7.7 s
-  inside one step (mark: 5 s). The public parts meet it.
+- **Not met:** on one of the owner's parts, drawn without the card, the bar still stands still up
+  to 7.7 s inside one step (mark: 5 s). The public parts meet it.
 - **Not verified:** F6 of `specs/FREEFORM_GPU.md` (needs an old build); item 1's "bit for bit" after
   the change to where an apex is decided (section below); `--listen` from a second computer through
-  the firewall rule; private part B (does not fit under the memory cap, 3 GB tonight).
-- **Questions:** (1) private part A: the card refuses it ("a solid is not closed, or has a face
-  without a box") and the processor is slow: look into its model?
-  (2) More memory for the night runs, so that part B and the loose-corner box (over 3 GB) can be
-  drawn? (3) The test assembly leaves 7.9% of its points outside its bricks: should the bricks
+  the firewall rule; another of the owner's parts (does not fit under the memory cap, 3 GB tonight).
+- **Questions:** (1) one of the owner's parts: the card refuses it ("a solid is not closed, or has
+  a face without a box") and the processor is slow: look into its model? Answered on 2026-12-09: a
+  wrong side at a fold within the file's gaps was taken for a self-crossing, fixed in 0f3edd92c.
+  (2) More memory for the night runs, so that large parts and the loose-corner box (over 3 GB) can
+  be drawn? The cap is 10 GB since 2026-12-09. (3) The test assembly leaves 7.9% of its points outside its bricks: should the bricks
   cover more (item 9 section)? (4) Build the old version once to measure F6?
 
 ##### The table after each item

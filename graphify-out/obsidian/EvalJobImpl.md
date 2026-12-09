@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 249"
+community: "Community 196"
 location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_196
 ---
 
 # EvalJob::Impl
@@ -63,7 +63,7 @@ struct EvalJob::Impl final : Job::Core {
 
 ## Connections
 - [[dot-run()_9]] - `method` [EXTRACTED]
-- [[Core]] - `inherits` [EXTRACTED]
+- [[Core_1]] - `inherits` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
 - [[GpuUse_5]] - `references` [EXTRACTED]
@@ -71,14 +71,14 @@ struct EvalJob::Impl final : Job::Core {
 - [[Scene_18]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[keeper_1]] - `defines` [EXTRACTED]
-- [[options_2]] - `defines` [EXTRACTED]
-- [[points_11]] - `defines` [EXTRACTED]
-- [[samples_3]] - `defines` [EXTRACTED]
-- [[scene_19]] - `defines` [EXTRACTED]
+- [[keeper]] - `defines` [EXTRACTED]
+- [[options_1]] - `defines` [EXTRACTED]
+- [[points_7]] - `defines` [EXTRACTED]
+- [[samples_2]] - `defines` [EXTRACTED]
+- [[scene_12]] - `defines` [EXTRACTED]
 - [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[threads_5]] - `defines` [EXTRACTED]
+- [[threads]] - `defines` [EXTRACTED]
 - [[use_3]] - `defines` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_196

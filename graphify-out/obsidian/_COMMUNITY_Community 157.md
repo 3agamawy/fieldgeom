@@ -31,22 +31,22 @@ Where its members come from:
 - [[dot-normal_of()]] - code - src/brep/bricks_build.cpp
 - [[dot-operator=()]] - code - src/brep/bricks_build.cpp
 - [[dot-tip()]] - code - src/brep/bricks_build.cpp
-- [[dot-use()_4]] - code - src/brep/bricks_build.cpp
+- [[dot-use()_5]] - code - src/brep/bricks_build.cpp
 - [[Filler]] - code - src/brep/bricks_build.cpp
 - [[Point_1]] - code - src/brep/bricks_build.cpp
 - [[Points]] - code - src/brep/bricks_build.cpp
 - [[all]] - code - src/brep/bricks_build.cpp
-- [[at_10]] - code - src/brep/bricks_build.cpp
+- [[at_11]] - code - src/brep/bricks_build.cpp
 - [[by_1]] - code - src/brep/bricks_build.cpp
 - [[chains_]] - code - src/brep/bricks_build.cpp
 - [[first_]] - code - src/brep/bricks_build.cpp
 - [[flat()]] - code - src/brep/bricks_build.cpp
 - [[mid_]] - code - src/brep/bricks_build.cpp
-- [[name_12]] - code - src/brep/bricks_build.cpp
+- [[name_14]] - code - src/brep/bricks_build.cpp
 - [[normal_2]] - code - src/brep/bricks_build.cpp
 - [[pieces__2]] - code - src/brep/bricks_build.cpp
 - [[uint32_t_25]] - code
-- [[x_9]] - code - src/brep/bricks_build.cpp
+- [[x_11]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,15 +62,16 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 12]]
 - 3 edges to [[_COMMUNITY_Community 217]]
 - 3 edges to [[_COMMUNITY_Community 234]]
-- 2 edges to [[_COMMUNITY_Community 260]]
 - 2 edges to [[_COMMUNITY_Community 91]]
 - 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 260]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
 - [[Filler]] - degree 31, connects to 6 communities

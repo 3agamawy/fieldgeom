@@ -2,7 +2,7 @@
 source_file: "docs/reports/VIEWER_FIXES.md"
 type: "document"
 community: "Community 348"
-location: "L21"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -40,7 +40,7 @@ tags:
 > | 11 | Sharing on the network: a separate bridge program → `--listen ADDRESS`. Unit tests with 127.0.0.2 standing for the network address: with the key 200 (key, cookie, start link 303); without the key, with another Host (3 kinds) or from another Origin (3 kinds) 403; nothing answers at 127.0.0.1 on that port. Without the option: the link still names 127.0.0.1, Host 127.0.0.2 is refused, nothing  …
 >
 
-Open in VS Code: [docs/reports/VIEWER_FIXES.md:21](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:21)
+Open in VS Code: [docs/reports/VIEWER_FIXES.md:22](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:22)
 <!-- context:end -->
 
 ## Connections

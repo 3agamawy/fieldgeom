@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_40
 ---
 
 # formula_evaluator.cpp
@@ -18,7 +18,7 @@ File [src/api/formula_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/s
 
 Recent commits:
 
-- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
+- 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
@@ -198,14 +198,14 @@ Opening comment:
 - [[dot-eval()]] - `contains` [EXTRACTED]
 - [[dot-load()_1]] - `contains` [EXTRACTED]
 - [[dot-range()]] - `contains` [EXTRACTED]
-- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Clock_7]] - `contains` [EXTRACTED]
 - [[FormulaEvaluatoruse()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
-- [[since()_2]] - `contains` [EXTRACTED]
+- [[since()_5]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_40

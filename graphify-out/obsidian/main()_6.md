@@ -1,12 +1,12 @@
 ---
 source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 338"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_338
 ---
 
 # main()
@@ -35,4 +35,4 @@ int main(int argc, char** argv) {
 - [[formula_gaps.cpp]] - `contains` [EXTRACTED]
 - [[look()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_338

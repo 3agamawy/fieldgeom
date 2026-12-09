@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 290
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,23 +18,22 @@ Where its members come from:
 - [[dot-linear()]] - code - apps/service/face.cpp
 - [[dot-point()]] - code - apps/service/face.cpp
 - [[dot-way()]] - code - apps/service/face.cpp
-- [[Curve_12]] - code
-- [[Edge_15]] - code
-- [[Face_24]] - code
-- [[Model_18]] - code
-- [[Scene_21]] - code
-- [[Surface_16]] - code
+- [[Curve_14]] - code
+- [[Edge_13]] - code
+- [[Face_25]] - code
+- [[Model_22]] - code
+- [[Scene_20]] - code
+- [[Surface_19]] - code
 - [[ToModel]] - code - apps/service/face.cpp
-- [[a_3]] - code - apps/service/face.cpp
+- [[a_5]] - code - apps/service/face.cpp
 - [[axis_json()]] - code - apps/service/face.cpp
 - [[cone_ends()]] - code - apps/service/face.cpp
 - [[curve_of()]] - code - apps/service/face.cpp
 - [[edge_json()]] - code - apps/service/face.cpp
-- [[face.cpp]] - code - apps/service/face.cpp
 - [[face_json()]] - code - apps/service/face.cpp
 - [[identity_2]] - code - apps/service/face.cpp
-- [[put()_1]] - code - apps/service/face.cpp
-- [[scale_3]] - code - apps/service/face.cpp
+- [[put()_2]] - code - apps/service/face.cpp
+- [[scale_4]] - code - apps/service/face.cpp
 - [[surface_json()]] - code - apps/service/face.cpp
 - [[sweep()]] - code - apps/service/face.cpp
 - [[t_5]] - code - apps/service/face.cpp
@@ -48,18 +47,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 40]]
 - 5 edges to [[_COMMUNITY_Community 19]]
 - 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[face.cpp]] - degree 20, connects to 4 communities
-- [[face_json()]] - degree 8, connects to 3 communities
-- [[put()_1]] - degree 5, connects to 2 communities
-- [[ToModel]] - degree 14, connects to 1 community
-- [[surface_json()]] - degree 9, connects to 1 community
+- [[face_json()]] - degree 8, connects to 4 communities
+- [[put()_2]] - degree 5, connects to 3 communities
+- [[ToModel]] - degree 14, connects to 2 communities
+- [[surface_json()]] - degree 9, connects to 2 communities
+- [[edge_json()]] - degree 8, connects to 2 communities

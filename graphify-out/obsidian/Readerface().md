@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 8"
+community: "Community 284"
 location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_284
 ---
 
 # Reader::face()
@@ -99,10 +99,10 @@ void Reader::face(Inst f, bool flip, brep::Shell& shell) {
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-surface()_2]] - `calls` [EXTRACTED]
 - [[dot-text()_1]] - `calls` [EXTRACTED]
-- [[dot-use()_6]] - `calls` [EXTRACTED]
+- [[dot-use()_7]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_284

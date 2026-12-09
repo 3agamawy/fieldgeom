@@ -18,7 +18,7 @@ File [docs/specs/FREEFORM_GPU.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs
 
 Recent commits:
 
-- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
+- 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `2e9e35cc4` · bench: the freeform trial as it passed, and its result
 - 2026-12-08 · `f2ee3af02` · docs: freeform faces on the GPU, the trial and its pass marks

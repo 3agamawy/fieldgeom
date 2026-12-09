@@ -31,9 +31,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-give_back()]] - `calls` [EXTRACTED]
-- [[dot-take()_4]] - `calls` [EXTRACTED]
+- [[dot-give_back()_1]] - `calls` [EXTRACTED]
+- [[dot-take()_5]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

@@ -18,7 +18,7 @@ Where its members come from:
 - [[dot-name()_1]] - code - include/fieldgeom/io/source.h
 - [[dot-name()_2]] - code - include/fieldgeom/io/source.h
 - [[dot-ok()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-operator=()_5]] - code - include/fieldgeom/io/source.h
+- [[dot-operator=()_6]] - code - include/fieldgeom/io/source.h
 - [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
 - [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
 - [[dot-size()_3]] - code - include/fieldgeom/io/source.h
@@ -29,11 +29,11 @@ Where its members come from:
 - [[MemorySourceread_at()]] - code - src/io/source.cpp
 - [[bytes__1]] - code - include/fieldgeom/io/source.h
 - [[file_]] - code - include/fieldgeom/io/source.h
-- [[size_t_24]] - code
-- [[span_15]] - code
-- [[string_44]] - code
-- [[uint64_t_18]] - code
-- [[uint64_t_19]] - code
+- [[size_t_21]] - code
+- [[span_10]] - code
+- [[string_43]] - code
+- [[uint64_t_20]] - code
+- [[uint64_t_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,7 +45,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 185]]
 - 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
@@ -53,4 +53,4 @@ SORT file.name ASC
 - [[MemorySource]] - degree 9, connects to 3 communities
 - [[FileSourceread_at()]] - degree 5, connects to 1 community
 - [[MemorySourceread_at()]] - degree 5, connects to 1 community
-- [[uint64_t_19]] - degree 3, connects to 1 community
+- [[uint64_t_21]] - degree 3, connects to 1 community

@@ -41,7 +41,7 @@ std::vector<fg::Vec3> points_around(const fg::Box3& box, int count, std::uint64_
 - [[Vec3]] - `references` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[digest_of()]] - `calls` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[vector_94]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

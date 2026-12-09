@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L195"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:195](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:195)
+`fg::api::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:209](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:209)
 
 ```cpp
 class Engine {
@@ -53,6 +53,12 @@ class Engine {
   // same scores.
   std::unique_ptr<SimulateJob> simulate(Simulation simulation);
 
+  // The memory for bricks, and what the scenes' bricks take of it now.
+  MemoryUse memory() const;
+  // The scene will not be asked about again: its bricks leave the card, and their memory is free
+  // for others once the jobs that still use them have ended.
+  void forget(const std::shared_ptr<const Scene>& scene);
+
  private:
   explicit Engine(const EngineConfig& config);
   EngineConfig config_;
@@ -66,20 +72,24 @@ class Engine {
 ## Connections
 - [[dot-create()]] - `method` [EXTRACTED]
 - [[dot-evaluate()]] - `method` [EXTRACTED]
+- [[dot-forget()]] - `method` [EXTRACTED]
 - [[dot-import()]] - `method` [EXTRACTED]
 - [[dot-import_file()]] - `method` [EXTRACTED]
 - [[dot-importers()]] - `method` [EXTRACTED]
 - [[dot-load()]] - `method` [EXTRACTED]
 - [[dot-load_file()]] - `method` [EXTRACTED]
+- [[dot-memory()]] - `method` [EXTRACTED]
 - [[dot-simulate()]] - `method` [EXTRACTED]
 - [[dot-surface()]] - `method` [EXTRACTED]
 - [[dot-version()]] - `method` [EXTRACTED]
 - [[Enginecreate()]] - `method` [EXTRACTED]
 - [[Engineevaluate()]] - `method` [EXTRACTED]
+- [[Engineforget()]] - `method` [EXTRACTED]
 - [[Engineimport()]] - `method` [EXTRACTED]
 - [[Engineimport_file()]] - `method` [EXTRACTED]
 - [[Engineload()]] - `method` [EXTRACTED]
 - [[Engineload_file()]] - `method` [EXTRACTED]
+- [[Enginememory()]] - `method` [EXTRACTED]
 - [[Enginesimulate()]] - `method` [EXTRACTED]
 - [[Enginesurface()]] - `method` [EXTRACTED]
 - [[EngineConfig]] - `references` [EXTRACTED]

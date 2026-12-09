@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 238"
+community: "Community 92"
 location: "L396"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_92
 ---
 
 # Why the remaining faces are not evaluated: 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-spline curve or a parabola
@@ -28,4 +28,4 @@ Open in VS Code: [docs/reports/P2.md:396](vscode://file/C:/Users/3agamawy/fieldg
 - [[E15 the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_238
+#graphify/concept #graphify/EXTRACTED #community/Community_92

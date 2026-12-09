@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/main.cpp"
 type: "code"
-community: "Community 248"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_92
 ---
 
 # service/main.cpp
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp) · 101 lines
+File [apps/service/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp) · 108 lines
 
 Recent commits:
 
-- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
 Opening comment:
@@ -27,10 +28,11 @@ Opening comment:
 // `fg_service`: the web viewer on this computer. Starts the service and opens the browser.
 ```
 
-> [!abstract]- Full source (101 lines)
+> [!abstract]- Full source (108 lines)
 > ```cpp
 > // `fg_service`: the web viewer on this computer. Starts the service and opens the browser.
 > #include <algorithm>
+> #include <cstdint>
 > #include <cstdio>
 > #include <cstdlib>
 > #include <filesystem>
@@ -55,9 +57,12 @@ Opening comment:
 >
 > constexpr const char* kUsage =
 >     "fg_service [--port N] [--listen ADDRESS] [--threads N] [--web DIR] [--no-gpu] [--no-open]\n"
+>     "           [--gpu-memory MB]\n"
 >     "  Starts the web viewer on this computer and opens the browser. Ctrl+C ends it.\n"
 >     "  --listen ADDRESS: also for the others on the network, at this computer's address there\n"
->     "  (such as 192.168.1.20). They need the link with its key (docs/RUNBOOK.md).\n";
+>     "  (such as 192.168.1.20). They need the link with its key (docs/RUNBOOK.md).\n"
+>     "  --gpu-memory MB: what the bricks of all open files may take together. Without it the\n"
+>     "  service learns it from the graphics card and the memory this program may take.\n";
 >
 > void open_browser(const std::string& url) {
 > #ifdef _WIN32
@@ -87,6 +92,9 @@ Opening comment:
 >       config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
 >     } else if (arg == "--web" && more) {
 >       config.web = argv[++i];
+>     } else if (arg == "--gpu-memory" && more) {
+>       const long long mb = std::clamp(std::atoll(argv[++i]), 1LL, 1LL << 30);
+>       config.gpu_memory = static_cast<std::uint64_t>(mb) << 20;
 >     } else if (arg == "--no-gpu") {
 >       config.gpu = false;
 >     } else if (arg == "--no-open") {
@@ -135,10 +143,11 @@ Opening comment:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
-- [[main()_4]] - `contains` [EXTRACTED]
+- [[main()_11]] - `contains` [EXTRACTED]
 - [[open_browser()]] - `contains` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
 - [[shellapi]] - `imports` [EXTRACTED]
@@ -146,4 +155,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_92

@@ -14,19 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 847 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 858 lines
 
 Recent commits:
 
-- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
-- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
-> [!abstract]- Full source (847 lines)
+> [!abstract]- Full source (858 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -189,6 +190,7 @@ Recent commits:
 >   }
 >   w.end_object();
 >   w.key("groups").count(use.groups);
+>   w.key("needed").count(use.needed);  // left to the processor for memory: bytes, at least
 >   w.end_object();
 > }
 >
@@ -387,6 +389,7 @@ Recent commits:
 >     api::EngineConfig e;
 >     e.threads = std::max(1U, c.threads);
 >     e.gpu = c.gpu;
+>     e.gpu_memory = c.gpu_memory;
 >     engine = api::Engine::create(e);
 >     routes();
 >   }
@@ -477,6 +480,13 @@ Recent commits:
 >       progress(work->job());
 >     }
 >     w.end_array();
+>     // What the bricks of the open files take of what they may.
+>     const api::MemoryUse m = engine->memory();
+>     w.key("memory").begin_object(true);
+>     w.key("used").count(m.used);
+>     w.key("allowed").count(m.allowed);
+>     w.key("from").text(m.from);
+>     w.end_object();
 >     w.end_object();
 >     return w.take();
 >   }
@@ -510,6 +520,8 @@ Recent commits:
 >     }
 >     for (const auto& work : ending) work->job().cancel();
 >     m->load->cancel();
+>     // Its bricks leave the card. A load that did not finish has no scene.
+>     if (m->load->wait() == api::JobState::Succeeded) engine->forget(m->load->scene());
 >   }
 >
 >   // ------------------------------------------------------------------ questions
@@ -915,7 +927,7 @@ Recent commits:
 - [[optional_2]] - `imports` [EXTRACTED]
 - [[pack.h]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
-- [[put()_3]] - `contains` [EXTRACTED]
+- [[put()_1]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
@@ -923,14 +935,14 @@ Recent commits:
 - [[service.h]] - `imports` [EXTRACTED]
 - [[singles()]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
 - [[surface_pack()]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vec()]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_json()]] - `contains` [EXTRACTED]
 

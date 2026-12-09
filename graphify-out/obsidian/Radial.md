@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
+community: "Community 140"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_140
 ---
 
 # Radial
@@ -29,10 +29,10 @@ struct Radial {
 ## Connections
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[m_3]] - `defines` [EXTRACTED]
-- [[r_6]] - `defines` [EXTRACTED]
-- [[rho_2]] - `defines` [EXTRACTED]
+- [[m_2]] - `defines` [EXTRACTED]
+- [[r]] - `defines` [EXTRACTED]
+- [[rho]] - `defines` [EXTRACTED]
 - [[unit_of()]] - `references` [EXTRACTED]
-- [[up_1]] - `defines` [EXTRACTED]
+- [[up]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_140

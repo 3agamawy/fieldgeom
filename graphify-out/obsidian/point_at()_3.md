@@ -58,7 +58,7 @@ Vec3 point_at(const BSplineCurve& c, double t) noexcept {
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[high()]] - `calls` [EXTRACTED]
 - [[is_closed()]] - `calls` [EXTRACTED]
-- [[low()_1]] - `calls` [EXTRACTED]
+- [[low()]] - `calls` [EXTRACTED]
 - [[parameter_of()_1]] - `calls` [EXTRACTED]
 - [[point_on()]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]

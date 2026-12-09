@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint_text.cpp"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 136"
-location: "L185"
+community: "Community 265"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_265
 ---
 
 # .take()
@@ -14,23 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:185](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:185)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:125](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:125)
 
 ```cpp
-  bool take(std::string_view word) {
-    skip();
-    if (!s_.starts_with(word)) return false;
-    s_.remove_prefix(word.size());
-    return true;
-  }
+  bool take(char c) { return now() == c ? (++i_, true) : false; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-list()_2]] - `calls` [EXTRACTED]
-- [[dot-need()]] - `calls` [EXTRACTED]
-- [[dot-skip()]] - `calls` [EXTRACTED]
-- [[Line]] - `method` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
+- [[dot-atom()]] - `calls` [EXTRACTED]
+- [[dot-now()]] - `calls` [EXTRACTED]
+- [[dot-power()]] - `calls` [EXTRACTED]
+- [[dot-product()]] - `calls` [EXTRACTED]
+- [[dot-sum()]] - `calls` [EXTRACTED]
+- [[Formula_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_265

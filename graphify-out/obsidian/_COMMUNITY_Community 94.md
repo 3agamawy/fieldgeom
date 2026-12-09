@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 21
 ---
 
 # Community 94
 
-**Members:** 33 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,7 +18,6 @@ Where its members come from:
 - [[BSpline_1]] - code - include/fieldgeom/brep/model.h
 - [[Circle]] - code - include/fieldgeom/brep/model.h
 - [[Cone_3]] - code - include/fieldgeom/brep/model.h
-- [[Curve]] - code - src/boundary/curves.h
 - [[CurveKind]] - code - include/fieldgeom/brep/model.h
 - [[Cylinder_3]] - code - include/fieldgeom/brep/model.h
 - [[Ellipse]] - code - include/fieldgeom/brep/model.h
@@ -33,20 +32,9 @@ Where its members come from:
 - [[Torus_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
-- [[a_10]] - code - src/boundary/curves.h
-- [[b_9]] - code - src/boundary/curves.h
-- [[bezier_1]] - code - src/boundary/curves.h
-- [[closed_7]] - code - src/boundary/curves.h
-- [[f_4]] - code - src/boundary/curves.h
 - [[has_frame()]] - code - tests/reader_test.cpp
-- [[hi_22]] - code - src/boundary/curves.h
 - [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
-- [[kind_29]] - code - src/boundary/curves.h
-- [[lo_23]] - code - src/boundary/curves.h
-- [[on_1]] - code - src/boundary/curves.h
 - [[to_string()_5]] - code - src/brep/model.cpp
-- [[uint32_t_83]] - code
-- [[vector_120]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,23 +44,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 87]]
 - 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[CurveKind]] - degree 19, connects to 7 communities
+- [[CurveKind]] - degree 19, connects to 8 communities
 - [[SurfaceKind]] - degree 18, connects to 5 communities
-- [[Curve]] - degree 19, connects to 4 communities
 - [[to_string()_5]] - degree 4, connects to 2 communities
 - [[has_frame()]] - degree 4, connects to 2 communities
+- [[is_exact()_1]] - degree 3, connects to 1 community

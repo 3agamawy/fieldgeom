@@ -18,7 +18,7 @@ File [src/brep/kernel.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/ke
 
 Recent commits:
 
-- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
+- 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-05 · `70277d37d` · brep kernel: a ray may start on a surface when the caller asks
@@ -828,6 +828,6 @@ Opening comment:
 - [[roots()]] - `contains` [EXTRACTED]
 - [[start_of()]] - `contains` [EXTRACTED]
 - [[stretch_box()]] - `contains` [EXTRACTED]
-- [[turned()_2]] - `contains` [EXTRACTED]
+- [[turned()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

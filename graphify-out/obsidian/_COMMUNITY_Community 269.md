@@ -18,18 +18,18 @@ Where its members come from:
 - [[big_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[c1_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[count_9]] - code - include/fieldgeom/brep/brick_parts.h
-- [[err_4]] - code - include/fieldgeom/brep/brick_parts.h
-- [[first_7]] - code - include/fieldgeom/brep/brick_parts.h
-- [[hi_14]] - code - include/fieldgeom/brep/brick_parts.h
+- [[err_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[first_8]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_13]] - code - include/fieldgeom/brep/brick_parts.h
 - [[kind_18]] - code - include/fieldgeom/brep/brick_parts.h
-- [[lo_15]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_28]] - code - include/fieldgeom/brep/brick_parts.h
-- [[o_3]] - code - include/fieldgeom/brep/brick_parts.h
-- [[r]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_14]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_29]] - code - include/fieldgeom/brep/brick_parts.h
+- [[o_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[r_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[s1_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[sense_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[tip]] - code - include/fieldgeom/brep/brick_parts.h
-- [[z_10]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_13]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,11 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
 - [[FaceT]] - degree 26, connects to 5 communities

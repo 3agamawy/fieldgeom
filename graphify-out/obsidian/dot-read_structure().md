@@ -130,7 +130,7 @@ void Reader::read_structure() {
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[dot-scan_items()]] - `calls` [EXTRACTED]
 - [[dot-text()_1]] - `calls` [EXTRACTED]
-- [[dot-use()_6]] - `calls` [EXTRACTED]
+- [[dot-use()_7]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[pair_key()]] - `calls` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]

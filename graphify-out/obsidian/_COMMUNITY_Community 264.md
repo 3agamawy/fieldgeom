@@ -17,11 +17,11 @@ Where its members come from:
 - [[FaceSetinfo()]] - code - src/brep/face_set.cpp
 - [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
 - [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[Features_4]] - code - include/fieldgeom/brep/face_set.h
+- [[Features_3]] - code - include/fieldgeom/brep/face_set.h
 - [[None_2]] - code - include/fieldgeom/brep/face_set.h
 - [[Rays]] - code - include/fieldgeom/brep/face_set.h
 - [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_15]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_17]] - code - include/fieldgeom/brep/face_set.h
 - [[Walk_2]] - code - include/fieldgeom/brep/face_set.h
 - [[bound_only_1]] - code - include/fieldgeom/brep/face_set.h
 - [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
@@ -36,15 +36,15 @@ Where its members come from:
 - [[gaps]] - code - include/fieldgeom/brep/face_set.h
 - [[gradient_2]] - code - include/fieldgeom/brep/face_set.h
 - [[has_closest]] - code - include/fieldgeom/brep/face_set.h
-- [[id_11]] - code - include/fieldgeom/brep/face_set.h
+- [[id_12]] - code - include/fieldgeom/brep/face_set.h
 - [[inside_out]] - code - include/fieldgeom/brep/face_set.h
 - [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[sign_by]] - code - include/fieldgeom/brep/face_set.h
 - [[tolerance_4]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_51]] - code
+- [[uint32_t_50]] - code
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 - [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
-- [[value_5]] - code - include/fieldgeom/brep/face_set.h
+- [[value_4]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,7 +57,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 17]]
 - 3 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 22]]

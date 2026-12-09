@@ -27,12 +27,12 @@ struct LoadJob::Impl final : Job::Core {
 
 ## Connections
 - [[ByteSource]] - `references` [EXTRACTED]
-- [[Core]] - `inherits` [EXTRACTED]
+- [[Core_1]] - `inherits` [EXTRACTED]
 - [[Scene_18]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[scene_20]] - `defines` [EXTRACTED]
+- [[scene_19]] - `defines` [EXTRACTED]
 - [[shared_ptr_24]] - `references` [EXTRACTED]
 - [[source_11]] - `defines` [EXTRACTED]
-- [[unique_ptr_9]] - `references` [EXTRACTED]
+- [[unique_ptr_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

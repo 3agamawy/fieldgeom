@@ -40,6 +40,6 @@ std::uint32_t face_count(const compile::Program& program, const compile::Leaf& l
 - [[is_primitive()_2]] - `calls` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]
 - [[shape_of()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
+- [[uint32_t_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

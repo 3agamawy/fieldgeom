@@ -30,8 +30,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:158](vscode://file/C:/Users/3agamawy
 - [[Sample_17]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[index]] - `defines` [EXTRACTED]
-- [[samples_4]] - `defines` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[samples_3]] - `defines` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
 - [[vector_69]] - `references` [EXTRACTED]
 

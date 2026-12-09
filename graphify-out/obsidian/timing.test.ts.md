@@ -18,7 +18,7 @@ File [apps/web/test/timing.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/ap
 
 Recent commits:
 
-- 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
+- 2026-12-09 · `0fa70dc34` · Count a file's times from its own load, once
 
 > [!abstract]- Full source (27 lines)
 > ```text

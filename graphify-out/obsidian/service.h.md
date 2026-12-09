@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 169"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_38
 ---
 
 # service.h
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h) · 68 lines
+File [apps/service/service.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h) · 72 lines
 
 Recent commits:
 
-- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
 Opening comment:
@@ -52,7 +53,7 @@ Opening comment:
 // A request that cannot be done gets a 4xx answer with {"error": "why"}.
 ```
 
-> [!abstract]- Full source (68 lines)
+> [!abstract]- Full source (72 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -83,6 +84,7 @@ Opening comment:
 > #pragma once
 >
 > #include <cstddef>
+> #include <cstdint>
 > #include <memory>
 > #include <string>
 >
@@ -94,6 +96,9 @@ Opening comment:
 >   int port = 0;          // 0: any free one
 >   unsigned threads = 1;  // for the engine's jobs
 >   bool gpu = false;
+>   // The bytes the bricks of all open files may take together. 0: learnt at the start
+>   // (api::EngineConfig::gpu_memory).
+>   std::uint64_t gpu_memory = 0;
 >   std::size_t most_bytes = std::size_t{512} << 20;  // of one file
 > };
 >
@@ -127,12 +132,13 @@ Opening comment:
 
 ## Connections
 - [[Config]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Service]] - `contains` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
 - [[servicemain.cpp]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_38

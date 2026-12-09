@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 325"
-location: "L52"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:52)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:59)
 
 ```cpp
   std::unique_ptr<Impl> impl_;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:32):
+Defined at [src/api/gpu_evaluator.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:46):
 
 ```cpp
 struct GpuEvaluator::Impl {
@@ -51,7 +51,7 @@ struct GpuEvaluator::Impl {
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
-- [[FaceSet_18]] - `references` [EXTRACTED]
+- [[FaceSet_16]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `defines` [EXTRACTED]
 - [[GpuUse_6]] - `references` [EXTRACTED]
@@ -63,20 +63,20 @@ struct GpuEvaluator::Impl {
 - [[leaf_14]] - `defines` [EXTRACTED]
 - [[level_4]] - `defines` [EXTRACTED]
 - [[limit_1]] - `defines` [EXTRACTED]
-- [[mutex_12]] - `defines` [EXTRACTED]
-- [[mutex_5]] - `references` [EXTRACTED]
+- [[mutex_14]] - `defines` [EXTRACTED]
+- [[mutex_6]] - `references` [EXTRACTED]
 - [[parts_5]] - `defines` [EXTRACTED]
-- [[program_6]] - `defines` [EXTRACTED]
+- [[program_7]] - `defines` [EXTRACTED]
 - [[reference_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_26]] - `references` [EXTRACTED]
+- [[shared_ptr_17]] - `references` [EXTRACTED]
 - [[shown_1]] - `defines` [EXTRACTED]
-- [[size_t_38]] - `references` [EXTRACTED]
-- [[slack_3]] - `defines` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
+- [[slack_4]] - `defines` [EXTRACTED]
 - [[threads_7]] - `defines` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
-- [[unique_ptr_11]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
+- [[unique_ptr_13]] - `references` [EXTRACTED]
 - [[use_5]] - `defines` [EXTRACTED]
-- [[vector_80]] - `references` [EXTRACTED]
+- [[vector_86]] - `references` [EXTRACTED]
 - [[whole]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_325

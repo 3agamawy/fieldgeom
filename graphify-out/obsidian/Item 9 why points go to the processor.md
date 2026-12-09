@@ -2,7 +2,7 @@
 source_file: "docs/reports/VIEWER_FIXES.md"
 type: "document"
 community: "Community 348"
-location: "L84"
+location: "L85"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -43,7 +43,7 @@ tags:
 > reasons are "a box is near" and, on the twisted drill, "a trim cannot be told"; marks F1 to F5 and
 > F7 pass there, F6 was not measured.
 
-Open in VS Code: [docs/reports/VIEWER_FIXES.md:84](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:84)
+Open in VS Code: [docs/reports/VIEWER_FIXES.md:85](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:85)
 <!-- context:end -->
 
 ## Connections

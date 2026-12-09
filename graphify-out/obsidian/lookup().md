@@ -86,7 +86,7 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_3]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[Placed_2]] - `references` [EXTRACTED]
 - [[answer_at()]] - `calls` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
@@ -97,6 +97,6 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
 - [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

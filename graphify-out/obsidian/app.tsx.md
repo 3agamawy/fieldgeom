@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/app.tsx"
 type: "code"
-community: "Community 252"
+community: "Community 248"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_248
 ---
 
 # app.tsx
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/app.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/app.tsx) · 109 lines
+File [apps/web/src/app.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/app.tsx) · 121 lines
 
 Recent commits:
 
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // The viewer's page: the open files, and one workspace for the file that is shown.
 ```
 
-> [!abstract]- Full source (109 lines)
+> [!abstract]- Full source (121 lines)
 > ```text
 > // The viewer's page: the open files, and one workspace for the file that is shown.
 > import { useCallback, useEffect, useRef, useState } from 'react';
@@ -34,6 +35,8 @@ Opening comment:
 >
 > import { api, loaded } from './data.ts';
 > import type { ModelState } from './data.ts';
+> import { memoryLine } from './gpu.ts';
+> import type { MemoryUse } from './gpu.ts';
 > import { Workspace, forget, opened } from './workspace.tsx';
 >
 > function App() {
@@ -41,7 +44,16 @@ Opening comment:
 >   const [active, setActive] = useState<number | null>(null);
 >   const [error, setError] = useState('');
 >   const [over, setOver] = useState(false);
+>   const [memory, setMemory] = useState<MemoryUse | undefined>(undefined);
 >   const input = useRef<HTMLInputElement>(null);
+>
+>   // What the bricks of the open files take of the memory they may, every two seconds.
+>   useEffect(() => {
+>     const look = () => api.state().then((s) => setMemory(s.memory), () => undefined);
+>     look();
+>     const timer = setInterval(look, 2000);
+>     return () => clearInterval(timer);
+>   }, []);
 >   const addMap = useRef<(file: File) => void>(null);
 >
 >   const follow = useCallback(async (id: number) => {
@@ -111,6 +123,7 @@ Opening comment:
 >             </span>
 >           ))}
 >         </nav>
+>         {memory && <span id="memory" className="dim" title={memory.from}>{memoryLine(memory)}</span>}
 >         <a href="licenses.txt" target="_blank" className="dim">Licences</a>
 >       </header>
 >       {error && <div className="error" role="alert">{error}<button onClick={() => setError('')}>OK</button></div>}
@@ -142,15 +155,18 @@ Opening comment:
 
 ## Connections
 - [[App()]] - `contains` [EXTRACTED]
+- [[MemoryUse_1]] - `imports` [EXTRACTED]
 - [[ModelState]] - `imports` [EXTRACTED]
 - [[Workspace()]] - `imports` [EXTRACTED]
 - [[api]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[forget()]] - `imports` [EXTRACTED]
+- [[gpu.ts]] - `imports_from` [EXTRACTED]
 - [[loaded()]] - `imports` [EXTRACTED]
+- [[memoryLine()]] - `imports` [EXTRACTED]
 - [[opened()]] - `imports` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
 - [[react-dom]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_248

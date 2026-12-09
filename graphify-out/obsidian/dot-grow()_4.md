@@ -67,8 +67,8 @@ tags:
 - [[dot-run()_12]] - `calls` [EXTRACTED]
 - [[dot-up()]] - `calls` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
-- [[size_t_31]] - `references` [EXTRACTED]
-- [[span_19]] - `references` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[size_t_28]] - `references` [EXTRACTED]
+- [[span_14]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

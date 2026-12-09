@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_225
 ---
 
 # bricks_score.cpp
@@ -18,7 +18,7 @@ File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/b
 
 Recent commits:
 
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
@@ -245,7 +245,7 @@ Opening comment:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[ask()_3]] - `contains` [EXTRACTED]
+- [[ask()_4]] - `contains` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[check_poses()]] - `contains` [EXTRACTED]
@@ -255,4 +255,4 @@ Opening comment:
 - [[settle()_1]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_225

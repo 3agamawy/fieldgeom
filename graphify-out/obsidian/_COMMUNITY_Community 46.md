@@ -20,25 +20,25 @@ Where its members come from:
 - [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - code
 - [[ATriangleCarriesTheFaceItLiesOn]] - code
 - [[Drawn]] - code - tests/mesh_test.cpp
-- [[Engine_10]] - code
-- [[Mesh]] - code
+- [[Engine_11]] - code
+- [[Mesh_1]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
 - [[Scene_24]] - code
-- [[Surface_22]] - code
-- [[TEST()_23]] - code - tests/mesh_test.cpp
+- [[Surface_24]] - code
+- [[TEST()_26]] - code - tests/mesh_test.cpp
 - [[TheBarNeverGoesBackAndPicturesChangeNothing]] - code
 - [[TheDemoBlockEnclosesItsVolume]] - code
 - [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - code
 - [[TheSameWhateverTheNumberOfThreads]] - code
 - [[Triangle]] - code - tests/mesh_test.cpp
 - [[Watched]] - code - tests/mesh_test.cpp
-- [[a_6]] - code - tests/mesh_test.cpp
-- [[b_5]] - code - tests/mesh_test.cpp
+- [[a_7]] - code - tests/mesh_test.cpp
+- [[b_6]] - code - tests/mesh_test.cpp
 - [[c_7]] - code - tests/mesh_test.cpp
 - [[distance_to_triangle()]] - code - tests/mesh_test.cpp
 - [[distance_to_true()]] - code - tests/mesh_test.cpp
 - [[draw()_2]] - code - tests/mesh_test.cpp
-- [[engine_11]] - code - tests/mesh_test.cpp
+- [[engine_12]] - code - tests/mesh_test.cpp
 - [[farthest_drawn_point()]] - code - tests/mesh_test.cpp
 - [[farthest_true_point()]] - code - tests/mesh_test.cpp
 - [[open_sides()]] - code - tests/mesh_test.cpp
@@ -48,12 +48,12 @@ Where its members come from:
 - [[shape()_2]] - code - tests/mesh_test.cpp
 - [[shared_ptr_33]] - code
 - [[size_t_43]] - code
-- [[string_83]] - code
-- [[string_view_27]] - code
-- [[surface_23]] - code - tests/mesh_test.cpp
+- [[string_87]] - code
+- [[string_view_30]] - code
+- [[surface_25]] - code - tests/mesh_test.cpp
 - [[triangle()_1]] - code - tests/mesh_test.cpp
-- [[unique_ptr_15]] - code
-- [[vector_88]] - code
+- [[unique_ptr_17]] - code
+- [[vector_95]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -75,4 +75,4 @@ SORT file.name ASC
 - [[distance_to_true()]] - degree 4, connects to 3 communities
 - [[Triangle]] - degree 6, connects to 2 communities
 - [[distance_to_triangle()]] - degree 3, connects to 2 communities
-- [[TEST()_23]] - degree 18, connects to 1 community
+- [[TEST()_26]] - degree 18, connects to 1 community

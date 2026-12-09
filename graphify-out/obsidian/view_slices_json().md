@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 199"
+community: "Community 144"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_144
 ---
 
 # view_slices_json()
@@ -106,19 +106,19 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
 - [[dot-list()_3]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[PatchTable]] - `references` [INFERRED]
-- [[Scene_14]] - `references` [EXTRACTED]
+- [[Scene_6]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [INFERRED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[Surface_10]] - `references` [EXTRACTED]
+- [[Surface_7]] - `references` [EXTRACTED]
 - [[base64()]] - `calls` [EXTRACTED]
 - [[patch_json()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 - [[put_f32()]] - `calls` [EXTRACTED]
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 - [[vector()_1]] - `calls` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_144

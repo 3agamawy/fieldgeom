@@ -34,7 +34,7 @@ struct Form {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[degree]] - `defines` [EXTRACTED]
 - [[knots]] - `defines` [EXTRACTED]
-- [[name_7]] - `defines` [EXTRACTED]
+- [[name_9]] - `defines` [EXTRACTED]
 - [[points_4]] - `defines` [EXTRACTED]
 - [[same_sense]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
@@ -43,6 +43,6 @@ struct Form {
 - [[uint32_t_12]] - `references` [EXTRACTED]
 - [[vector_15]] - `references` [EXTRACTED]
 - [[weights]] - `defines` [EXTRACTED]
-- [[written]] - `defines` [EXTRACTED]
+- [[written_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_127

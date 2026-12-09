@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 143"
+community: "Community 161"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_161
 ---
 
 # Engine
@@ -103,7 +103,7 @@ class Engine:
 
 ## Connections
 - [[dot-__del__()]] - `method` [EXTRACTED]
-- [[dot-__init__()]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `method` [EXTRACTED]
 - [[dot-distances()]] - `method` [EXTRACTED]
 - [[dot-load()_4]] - `method` [EXTRACTED]
 - [[dot-load_bytes()]] - `method` [EXTRACTED]
@@ -111,4 +111,4 @@ class Engine:
 - [[Stays loaded, with what it has prepared, for as long as it is kept.]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_161

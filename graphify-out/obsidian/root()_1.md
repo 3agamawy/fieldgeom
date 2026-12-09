@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_math.h"
 type: "code"
-community: "Community 60"
+community: "Community 140"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_140
 ---
 
 # root()
@@ -22,8 +22,8 @@ FG_HD float root(float x) { return sqrtf(x); }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
 - [[brick_math.h]] - `contains` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_140

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 202"
+community: "Community 26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_26
 ---
 
 # span
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[BrickEnginejoin()]] - `references` [EXTRACTED]
+- [[dot-around()_2]] - `references` [EXTRACTED]
+- [[dot-grow()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_26

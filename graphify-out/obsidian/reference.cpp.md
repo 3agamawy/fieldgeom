@@ -18,7 +18,7 @@ File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval
 
 Recent commits:
 
-- 2026-12-09 · `265921981` · Share the processor's points over its threads a few at a time
+- 2026-12-09 · `9c95cc1c6` · Share the processor's points over its threads a few at a time
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-06 · `54f041186` · eval: a witness completes a value only on a known side
 - 2026-12-05 · `2a1153101` · eval: the reference evaluator (P2 criteria 3 to 6)
@@ -393,9 +393,9 @@ Opening comment:
 - [[min_of()_1]] - `contains` [EXTRACTED]
 - [[neg_of()]] - `contains` [EXTRACTED]
 - [[offset_of()]] - `contains` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
+- [[run()_6]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[witness()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

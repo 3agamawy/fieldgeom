@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 310"
-location: "L83"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:83)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:97)
 
 ```cpp
 // Why the card left an answer to the processor.

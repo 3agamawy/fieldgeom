@@ -1,12 +1,12 @@
 ---
 source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 338"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_338
 ---
 
 # look()
@@ -106,6 +106,6 @@ void look(const std::string& file, std::size_t count) {
 - [[formula_gaps.cpp]] - `contains` [EXTRACTED]
 - [[main()_6]] - `calls` [EXTRACTED]
 - [[size_t_42]] - `references` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_338

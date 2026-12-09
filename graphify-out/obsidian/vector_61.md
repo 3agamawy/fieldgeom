@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `references` [EXTRACTED]
+- [[dot-Plates()]] - `references` [EXTRACTED]
+- [[dot-deepen()]] - `references` [EXTRACTED]
+- [[dot-find()_6]] - `references` [EXTRACTED]
+- [[Plate]] - `references` [EXTRACTED]
+- [[Plates]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

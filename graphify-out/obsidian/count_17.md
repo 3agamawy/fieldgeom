@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 86"
-location: "L82"
+community: "Community 82"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_82
 ---
 
 # count
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:82)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:240](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:240)
 
-```cpp
-  double x, y, z;       // the centre
-  std::uint32_t first;  // where its list starts, in words
-  std::uint32_t count;  // how many entries it has
+```text
+  unsigned count;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cell]] - `defines` [EXTRACTED]
+- [[Solids]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_82

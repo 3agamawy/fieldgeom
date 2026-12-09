@@ -1,0 +1,40 @@
+---
+type: community
+members: 7
+---
+
+# Community 317
+
+**Members:** 7 nodes
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+Where its members come from:
+<!-- context:end -->
+
+## Members
+- [[dot-Corners()_1]] - code - src/io/stl.cpp
+- [[dot-add()_5]] - code - src/io/stl.cpp
+- [[Corners_1]] - code - src/io/stl.cpp
+- [[array_10]] - code
+- [[map_6]] - code
+- [[seen__1]] - code - src/io/stl.cpp
+- [[uint32_t_59]] - code
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_317
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+
+## Top bridge nodes
+- [[Corners_1]] - degree 9, connects to 2 communities
+- [[dot-add()_5]] - degree 3, connects to 1 community
+- [[dot-Corners()_1]] - degree 2, connects to 1 community

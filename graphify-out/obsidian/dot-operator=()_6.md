@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.h"
+source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 230"
-location: "L49"
+community: "Community 215"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_215
 ---
 
 # .operator=()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::operator=` · in [[service.h]] · [apps/service/service.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:49)
+`fg::io::FileSource::operator=` · in [[source.h]] · [include/fieldgeom/io/source.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:47)
 
 ```cpp
-  Service& operator=(const Service&) = delete;
+  FileSource& operator=(const FileSource&) = delete;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Service]] - `method` [EXTRACTED]
+- [[FileSource]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_215

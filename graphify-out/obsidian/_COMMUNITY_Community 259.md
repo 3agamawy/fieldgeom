@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 15
 ---
 
 # Community 259
 
-**Members:** 4 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
-- [[version()]] - code - src/version.cpp
-- [[version.cpp]] - code - src/version.cpp
-- [[version_string()]] - code - src/version.cpp
+- [[BoundsContainTheSurface]] - code
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
+- [[ConeTipAgainstBruteForce]] - code
+- [[FaceNumbers_1]] - code
+- [[GradientMatchesCentralDifferences]] - code
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
+- [[HandComputedValues]] - code
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
+- [[Prim_1]] - code
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
+- [[SignAgreesWithTheDefinitionOfEachShape]] - code
+- [[SizesAreChecked]] - code
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
+- [[TEST()_17]] - code - tests/prim_test.cpp
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 258]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 
 ## Top bridge nodes
-- [[version.cpp]] - degree 5, connects to 2 communities
-- [[version_string()]] - degree 3, connects to 2 communities
-- [[Project version 0.0.1, passed to the library as definitions]] - degree 3, connects to 2 communities
+- [[TEST()_17]] - degree 22, connects to 5 communities

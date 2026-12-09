@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 210"
+community: "Community 130"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/Community_130
 ---
 
 # Closest
@@ -39,13 +39,13 @@ struct Closest {
 - [[closest_point()]] - `references` [EXTRACTED]
 - [[distance]] - `defines` [EXTRACTED]
 - [[error_bound_1]] - `defines` [EXTRACTED]
-- [[found_4]] - `defines` [EXTRACTED]
-- [[patch_6]] - `defines` [EXTRACTED]
-- [[point_5]] - `defines` [EXTRACTED]
+- [[found_3]] - `defines` [EXTRACTED]
+- [[patch_4]] - `defines` [EXTRACTED]
+- [[point_2]] - `defines` [EXTRACTED]
 - [[point_error]] - `defines` [EXTRACTED]
 - [[query.h]] - `contains` [EXTRACTED]
 - [[sample_json()]] - `references` [EXTRACTED]
 - [[status_4]] - `defines` [EXTRACTED]
 - [[write_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_210
+#graphify/code #graphify/EXTRACTED #community/Community_130

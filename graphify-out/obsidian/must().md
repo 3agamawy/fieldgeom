@@ -30,7 +30,7 @@ void must(Shape& shape, std::vector<Command> commands) {
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Command]] - `references` [EXTRACTED]
 - [[Shape_6]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[block_with_hole()]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[plate_with_two_holes()]] - `calls` [EXTRACTED]

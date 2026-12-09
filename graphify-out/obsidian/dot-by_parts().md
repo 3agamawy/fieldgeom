@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 310"
-location: "L49"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuEvaluator::by_parts` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:49)
+`fg::api::GpuEvaluator::by_parts` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:56)
 
 ```cpp
   void by_parts(std::span<const Vec3> points, std::span<brep::brick::Answer> out) const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:344](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:344):
+Defined at [src/api/gpu_evaluator.cpp:375](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:375):
 
 ```cpp
 // The points of each part through the card, the part on the card first. A part that does not go
@@ -79,6 +79,6 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_26]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_310

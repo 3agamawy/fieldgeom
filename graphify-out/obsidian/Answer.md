@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
+community: "Community 296"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_296
 ---
 
 # Answer
@@ -32,17 +32,17 @@ struct Answer {
 <!-- context:end -->
 
 ## Connections
-- [[bound_4]] - `defines` [EXTRACTED]
+- [[bound_1]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[face_36]] - `defines` [EXTRACTED]
-- [[gx_2]] - `defines` [EXTRACTED]
-- [[gy_2]] - `defines` [EXTRACTED]
-- [[gz_2]] - `defines` [EXTRACTED]
+- [[face_26]] - `defines` [EXTRACTED]
+- [[gx_1]] - `defines` [EXTRACTED]
+- [[gy_1]] - `defines` [EXTRACTED]
+- [[gz_1]] - `defines` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[solid_14]] - `defines` [EXTRACTED]
-- [[state_9]] - `defines` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
-- [[value_11]] - `defines` [EXTRACTED]
+- [[solid_8]] - `defines` [EXTRACTED]
+- [[state_7]] - `defines` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[value_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_296

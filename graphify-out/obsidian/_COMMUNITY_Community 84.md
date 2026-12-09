@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 27
 ---
 
 # Community 84
 
-**Members:** 11 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
-- [[Smoke]] - code
-- [[TEST()_33]] - code - tests/smoke_test.cpp
-- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
-- [[Version]] - code - include/fieldgeom/version.h
-- [[VersionMatchesBuild]] - code
-- [[major_version]] - code - include/fieldgeom/version.h
-- [[minor_version]] - code - include/fieldgeom/version.h
-- [[patch_version]] - code - include/fieldgeom/version.h
-- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
-- [[version.h]] - code - include/fieldgeom/version.h
+- [[dot-build()_3]] - code - src/graph/fingerprint.cpp
+- [[dot-comment()]] - code - src/graph/fingerprint.cpp
+- [[dot-is_sum()]] - code - src/graph/fingerprint.cpp
+- [[dot-leaf()_1]] - code - src/graph/fingerprint.cpp
+- [[dot-write()_1]] - code - src/graph/fingerprint.cpp
+- [[Builder_3]] - code - src/graph/fingerprint.cpp
+- [[Node_22]] - code
+- [[Writer]] - code - src/graph/fingerprint.cpp
+- [[along()_1]] - code - src/graph/fingerprint.cpp
+- [[fingerprint()_2]] - code - src/graph/fingerprint.cpp
+- [[frame_of()_3]] - code - src/graph/fingerprint.cpp
+- [[from_axis()]] - code - src/graph/fingerprint.cpp
+- [[graphfingerprint.cpp]] - code - src/graph/fingerprint.cpp
+- [[inside()_3]] - code - src/graph/fingerprint.cpp
+- [[most()_1]] - code - src/graph/fingerprint.cpp
+- [[no_cone]] - code - src/graph/fingerprint.cpp
+- [[number()_7]] - code - src/graph/fingerprint.cpp
+- [[out_7]] - code - src/graph/fingerprint.cpp
+- [[pieces_9]] - code - src/graph/fingerprint.cpp
+- [[place_text()]] - code - src/graph/fingerprint.cpp
+- [[plus()]] - code - src/graph/fingerprint.cpp
+- [[size_t_52]] - code
+- [[solids_11]] - code - src/graph/fingerprint.cpp
+- [[squared()]] - code - src/graph/fingerprint.cpp
+- [[string_103]] - code
+- [[too_many]] - code - src/graph/fingerprint.cpp
+- [[turned()_2]] - code - src/graph/fingerprint.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,16 +50,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 259]]
-- 2 edges to [[_COMMUNITY_Community 251]]
+- 14 edges to [[_COMMUNITY_Community 224]]
+- 6 edges to [[_COMMUNITY_Community 320]]
+- 4 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 219]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[smoke_test.cpp]] - degree 6, connects to 3 communities
-- [[version.h]] - degree 6, connects to 3 communities
-- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - degree 4, connects to 2 communities
-- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - degree 3, connects to 2 communities
+- [[graphfingerprint.cpp]] - degree 28, connects to 5 communities
+- [[fingerprint()_2]] - degree 11, connects to 4 communities
+- [[dot-build()_3]] - degree 9, connects to 3 communities
+- [[frame_of()_3]] - degree 6, connects to 2 communities
+- [[inside()_3]] - degree 6, connects to 2 communities

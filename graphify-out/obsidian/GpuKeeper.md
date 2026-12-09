@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 142"
-location: "L90"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,27 +14,33 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:90)
+`fg::api::GpuKeeper` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:125](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:125)
 
 ```cpp
-// The evaluators of the scene that was asked about last, so that the next job on it need not
-// prepare it again.
+// The evaluators of every scene that was asked about and not forgotten, so that the next job on
+// one need not prepare it again (plans/P6.md, item 1).
 struct GpuKeeper {
-  explicit GpuKeeper(std::uint64_t memory = 0) : memory_(memory) {}
+  explicit GpuKeeper(std::uint64_t memory = 0) : budget_(std::make_shared<CardBudget>(memory)) {}
+  // Null with `use.why`, and `use.needed` when it was for lack of memory.
   std::shared_ptr<CardEvaluator> get(const std::shared_ptr<const Scene>& scene, Way way,
-                                     unsigned threads, std::string& why);
+                                     unsigned threads, GpuUse& use);
+  void forget(const compile::Program* program);
+  MemoryUse memory() const { return budget_->use(); }
 
  private:
-  std::uint64_t memory_;  // EngineConfig::gpu_memory
   struct Kept {
     bool tried = false;
     std::shared_ptr<CardEvaluator> evaluator;
     std::string why;
   };
+  struct Held {
+    std::shared_ptr<const compile::Program> program;
+    std::array<Kept, 3> kept;
+    std::shared_ptr<DesignBricks> bricks;
+  };
+  std::shared_ptr<CardBudget> budget_;
   std::mutex mutex_;
-  std::shared_ptr<const compile::Program> program_;
-  std::array<Kept, 3> kept_;
-  std::shared_ptr<DesignBricks> bricks_;
+  std::vector<Held> held_;
   std::shared_ptr<FormulaCard> card_ = std::make_shared<FormulaCard>();
 };
 ```
@@ -42,20 +48,19 @@ struct GpuKeeper {
 
 ## Connections
 - [[dot-GpuKeeper()]] - `method` [EXTRACTED]
+- [[dot-forget()_1]] - `method` [EXTRACTED]
 - [[dot-get()_3]] - `method` [EXTRACTED]
-- [[DesignBricks]] - `references` [EXTRACTED]
+- [[dot-memory()_2]] - `method` [EXTRACTED]
+- [[CardBudget]] - `references` [EXTRACTED]
 - [[FormulaCard]] - `references` [EXTRACTED]
-- [[Kept_1]] - `defines` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
-- [[array_6]] - `references` [EXTRACTED]
-- [[bricks_]] - `defines` [EXTRACTED]
+- [[Held]] - `defines` [EXTRACTED]
+- [[Kept_1]] - `contains` [EXTRACTED]
+- [[budget__1]] - `defines` [EXTRACTED]
 - [[card_]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
-- [[memory__1]] - `defines` [EXTRACTED]
-- [[mutex_1]] - `references` [EXTRACTED]
-- [[mutex__2]] - `defines` [EXTRACTED]
-- [[program__1]] - `defines` [EXTRACTED]
+- [[mutex_2]] - `references` [EXTRACTED]
+- [[mutex__3]] - `defines` [EXTRACTED]
 - [[shared_ptr_7]] - `references` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

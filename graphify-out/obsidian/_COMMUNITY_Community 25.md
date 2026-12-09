@@ -38,8 +38,8 @@ Where its members come from:
 - [[dot-slot()]] - code - src/compile/formula.cpp
 - [[dot-source()]] - code - include/fieldgeom/compile/formula.h
 - [[dot-turned()]] - code - src/compile/formula.cpp
-- [[dot-use()_3]] - code - src/compile/formula.cpp
-- [[Edge_12]] - code
+- [[dot-use()_4]] - code - src/compile/formula.cpp
+- [[Edge_10]] - code
 - [[Formula]] - code - include/fieldgeom/compile/formula.h
 - [[Formula_10]] - code
 - [[From]] - code - include/fieldgeom/compile/formula.h
@@ -54,7 +54,7 @@ Where its members come from:
 - [[at_20]] - code - include/fieldgeom/compile/formula.h
 - [[bounded_]] - code - src/compile/formula.cpp
 - [[cell_4]] - code - include/fieldgeom/compile/formula.h
-- [[centre_4]] - code - include/fieldgeom/compile/formula.h
+- [[centre_3]] - code - include/fieldgeom/compile/formula.h
 - [[edges_4]] - code - include/fieldgeom/compile/formula.h
 - [[face_21]] - code - include/fieldgeom/compile/formula.h
 - [[faces_7]] - code - src/compile/formula.cpp
@@ -72,17 +72,17 @@ Where its members come from:
 - [[shape_15]] - code - src/compile/formula.cpp
 - [[shape_of()]] - code - src/compile/formula.cpp
 - [[shapes]] - code - include/fieldgeom/compile/formula.h
-- [[size_t_28]] - code
+- [[size_t_25]] - code
 - [[spaces_1]] - code - include/fieldgeom/compile/formula.h
 - [[step_of()]] - code - src/compile/formula.cpp
 - [[steps_3]] - code - include/fieldgeom/compile/formula.h
-- [[string_57]] - code
+- [[string_55]] - code
 - [[turn_5]] - code - include/fieldgeom/compile/formula.h
+- [[uint32_t_46]] - code
 - [[uint32_t_47]] - code
-- [[uint32_t_48]] - code
-- [[used_2]] - code - src/compile/formula.cpp
+- [[used_3]] - code - src/compile/formula.cpp
+- [[vector_60]] - code
 - [[vector_61]] - code
-- [[vector_62]] - code
 - [[with_edges_1]] - code - include/fieldgeom/compile/formula.h
 
 ## Live Query (requires Dataview plugin)

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_math.h"
 type: "code"
-community: "Community 60"
+community: "Community 140"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_140
 ---
 
 # brick_math.h
@@ -81,17 +81,17 @@ Opening comment:
 - [[V3]] - `contains` [EXTRACTED]
 - [[brick_patch.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()_5]] - `contains` [EXTRACTED]
+- [[cross()_1]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[dot()_5]] - `contains` [EXTRACTED]
+- [[dot()_1]] - `contains` [EXTRACTED]
 - [[larger()]] - `contains` [EXTRACTED]
-- [[norm()_4]] - `contains` [EXTRACTED]
-- [[operator+()_3]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `contains` [EXTRACTED]
+- [[operator+()_1]] - `contains` [EXTRACTED]
 - [[root()_1]] - `contains` [EXTRACTED]
 - [[size()]] - `contains` [EXTRACTED]
 - [[smaller()]] - `contains` [EXTRACTED]
 - [[stduint32_t word()]] - `contains` [EXTRACTED]
 - [[v3()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_140

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Community 36"
+community: "Community 47"
 location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_47
 ---
 
 # Python 3.12.0 (py launcher), 3.10, and Miniconda 3.11.4 first on PATH
@@ -25,4 +25,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:27](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_47

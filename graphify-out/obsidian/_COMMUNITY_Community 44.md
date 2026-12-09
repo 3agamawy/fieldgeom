@@ -17,10 +17,10 @@ Where its members come from:
 - [[Status_10]] - code
 - [[digest_of()]] - code - tests/determinism_test.cpp
 - [[points_around()_1]] - code - tests/determinism_test.cpp
-- [[put()_2]] - code - tests/determinism_test.cpp
-- [[string_81]] - code
-- [[uint64_t_30]] - code
-- [[vector_87]] - code
+- [[put()_3]] - code - tests/determinism_test.cpp
+- [[string_85]] - code
+- [[uint64_t_33]] - code
+- [[vector_94]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,6 +39,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 247]]
 
 ## Top bridge nodes
-- [[put()_2]] - degree 10, connects to 5 communities
+- [[put()_3]] - degree 10, connects to 5 communities
 - [[digest_of()]] - degree 7, connects to 3 communities
 - [[points_around()_1]] - degree 6, connects to 3 communities

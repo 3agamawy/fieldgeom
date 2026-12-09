@@ -82,8 +82,8 @@ Open in VS Code: [docs/plans/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamawy/
 <!-- context:end -->
 
 ## Connections
-- [[Rules for the run]] - `contains` [EXTRACTED]
-- [[The items]] - `contains` [EXTRACTED]
+- [[Rules for the run_1]] - `contains` [EXTRACTED]
+- [[The items_1]] - `contains` [EXTRACTED]
 - [[What to leave for the owner in the morning]] - `contains` [EXTRACTED]
 - [[plansVIEWER_FIXES]] - `contains` [EXTRACTED]
 

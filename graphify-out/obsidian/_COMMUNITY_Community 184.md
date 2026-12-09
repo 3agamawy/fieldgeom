@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 21
 ---
 
 # Community 184
 
-**Members:** 13 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Impl()_1]] - code - apps/service/service.cpp
-- [[dot-stop()]] - code - apps/service/service.h
-- [[dot-stop()_1]] - code - apps/service/service.cpp
-- [[Config]] - code - apps/service/service.h
-- [[ServiceService()]] - code - apps/service/service.cpp
-- [[gpu]] - code - apps/service/service.h
-- [[listen]] - code - apps/service/service.h
-- [[most_bytes]] - code - apps/service/service.h
-- [[port_1]] - code - apps/service/service.h
-- [[size_t_18]] - code
-- [[string_32]] - code
-- [[threads]] - code - apps/service/service.h
-- [[web_1]] - code - apps/service/service.h
+- [[dot-centre()]] - code - src/mesh/surface.cpp
+- [[dot-check_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-find_crossings()]] - code - src/mesh/surface.cpp
+- [[dot-grow()_1]] - code - src/mesh/surface.cpp
+- [[dot-locate()_1]] - code - src/mesh/surface.cpp
+- [[dot-look()_1]] - code - src/mesh/surface.cpp
+- [[dot-make_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-picture()_1]] - code - src/mesh/surface.cpp
+- [[dot-place()_1]] - code - src/mesh/surface.cpp
+- [[dot-place_corners()]] - code - src/mesh/surface.cpp
+- [[dot-run()_5]] - code - src/mesh/surface.cpp
+- [[dot-split()]] - code - src/mesh/surface.cpp
+- [[dot-step()]] - code - src/mesh/surface.cpp
+- [[dot-write()_2]] - code - src/mesh/surface.cpp
+- [[Surface_10]] - code
+- [[int64_t_3]] - code
+- [[meet()]] - code - src/mesh/surface.cpp
+- [[part_of()]] - code - src/brep/bricks_build.cpp
+- [[size_3]] - code - src/mesh/surface.cpp
+- [[uint32_t_32]] - code
+- [[unit()]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,13 +44,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 230]]
+- 16 edges to [[_COMMUNITY_Community 179]]
+- 7 edges to [[_COMMUNITY_Community 263]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 298]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 326]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 349]]
 
 ## Top bridge nodes
-- [[Config]] - degree 12, connects to 2 communities
-- [[dot-stop()]] - degree 3, connects to 2 communities
-- [[dot-Impl()_1]] - degree 3, connects to 1 community
-- [[dot-stop()_1]] - degree 3, connects to 1 community
-- [[ServiceService()]] - degree 3, connects to 1 community
+- [[uint32_t_32]] - degree 12, connects to 5 communities
+- [[meet()]] - degree 5, connects to 4 communities
+- [[dot-write()_2]] - degree 6, connects to 3 communities
+- [[part_of()]] - degree 4, connects to 3 communities
+- [[dot-run()_5]] - degree 12, connects to 2 communities

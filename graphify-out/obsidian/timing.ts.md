@@ -18,8 +18,8 @@ File [apps/web/src/timing.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web
 
 Recent commits:
 
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `0fa70dc34` · Count a file's times from its own load, once
 
 Opening comment:
 

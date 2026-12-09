@@ -25,8 +25,8 @@ inline double since(Clock::time_point from) {
 
 ## Connections
 - [[dot-evaluate()_2]] - `calls` [EXTRACTED]
-- [[dot-make()]] - `calls` [EXTRACTED]
-- [[dot-operator=()_4]] - `calls` [EXTRACTED]
+- [[dot-make()_1]] - `calls` [EXTRACTED]
+- [[dot-operator=()_5]] - `calls` [EXTRACTED]
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[time_point]] - `references` [EXTRACTED]

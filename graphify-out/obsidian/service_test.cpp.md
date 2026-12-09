@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 593 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 656 lines
 
 Recent commits:
 
-- 2026-12-09 · `91d270851` · Service: share on the local network with --listen (item 11)
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
 Opening comment:
@@ -31,7 +32,7 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (593 lines)
+> [!abstract]- Full source (656 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
@@ -113,12 +114,15 @@ Opening comment:
 >     fg::service::Config config;
 >     config.threads = 2;
 >     config.most_bytes = 4 << 20;
+>     configure(config);
 >     service_ = std::make_unique<fg::service::Service>(config);
 >     ASSERT_TRUE(service_->start());
 >     http_ = std::make_unique<httplib::Client>("127.0.0.1", service_->port());
 >     http_->set_default_headers({{"X-FG-Key", service_->key()}});
 >     http_->set_read_timeout(60);
 >   }
+>
+>   virtual void configure(fg::service::Config&) {}
 >
 >   std::string post(const std::string& path, const std::string& body, int expect = 200) {
 >     const auto r = http_->Post("/api/v1" + path, body, "application/octet-stream");
@@ -508,6 +512,66 @@ Opening comment:
 >   get("/info");
 > }
 >
+> // The bytes the bricks of a test part take on the card, with no limit. 0: there is no card.
+> std::uint64_t bricks_of(const std::string& name) {
+>   fg::api::EngineConfig with;
+>   with.gpu = true;
+>   const auto engine = fg::api::Engine::create(with);
+>   const auto load = engine->load_file(std::string(FG_TEST_DATA_DIR) + "/step/" + name);
+>   if (load->wait() != fg::api::JobState::Succeeded) return 0;
+>   fg::eval::EvalOptions quick;
+>   quick.within_mm = 1e-3;
+>   const auto job = engine->evaluate(load->scene(), {{0.0, 0.0, 0.0}}, quick);
+>   job->wait();
+>   return job->gpu().used ? job->gpu().memory : 0;
+> }
+>
+> // The service with the card, allowed what the bracket's bricks take whole.
+> class ServiceCardTest : public ServiceTest {
+>  protected:
+>   void configure(fg::service::Config& config) override {
+>     config.gpu = true;
+>     config.gpu_memory = bricks_of("bracket.stp");
+>   }
+> };
+>
+> // The open files share the memory for bricks, the state says how much, and closing a file gives
+> // its memory back (plans/P6.md, item 1).
+> TEST_F(ServiceCardTest, OpenFilesShareTheMemoryAndTheStateSaysHowMuch) {
+>   const auto memory = [&] {
+>     const JsonValue state = parse(get("/state"));
+>     const JsonValue* m = state.get("memory");
+>     EXPECT_NE(m, nullptr);
+>     return m == nullptr ? std::pair<std::uint64_t, std::uint64_t>{}
+>                         : std::pair{m->get("used")->count, m->get("allowed")->count};
+>   };
+>   const auto [none, allowed] = memory();
+>   if (allowed == 0) GTEST_SKIP() << "no graphics card";
+>   EXPECT_EQ(none, 0U);
+>   const char* cut = R"({"origin":[20,15,5],"u":[1,0,0],"v":[0,1,0],
+>                         "width":60,"height":40,"nx":31,"ny":21})";
+>   const std::string large = load("bracket.stp");
+>   const Unpacked a = result(id_of(post("/models/" + large + "/slice", cut)));
+>   EXPECT_TRUE(a.meta("gpu").get("used")->flag) << a.meta("gpu").get("why")->text;
+>   EXPECT_GT(a.meta("gpu").get("groups")->count, 1U);
+>   EXPECT_EQ(a.meta("gpu").get("needed")->count, 0U);
+>   const std::uint64_t after_large = memory().first;
+>   const std::string small = load("box.stp");
+>   const Unpacked b = result(id_of(post("/models/" + small + "/slice", cut)));
+>   EXPECT_TRUE(b.meta("gpu").get("used")->flag) << b.meta("gpu").get("why")->text;
+>   EXPECT_EQ(b.meta("gpu").get("groups")->count, 1U);
+>   const std::uint64_t both = memory().first;
+>   EXPECT_GT(after_large, 0U);
+>   EXPECT_GT(both, after_large);
+>   EXPECT_LE(both, allowed);
+>   drop("/models/" + large);
+>   EXPECT_EQ(memory().first, both - after_large);
+>   drop("/models/" + small);
+>   EXPECT_EQ(memory().first, 0U);
+>   std::cout << "[ measured ] allowed " << allowed << " bytes; used with the bracket " << after_large
+>             << ", with the box too " << both << ", after closing both " << memory().first << "\n";
+> }
+>
 > // Mark 46.
 > TEST_F(ServiceTest, OnlyItsOwnPageMayAsk) {
 >   const std::string here = "127.0.0.1:" + std::to_string(service_->port());
@@ -630,13 +694,15 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
+- [[ServiceCardTest]] - `contains` [EXTRACTED]
 - [[ServiceTest]] - `contains` [EXTRACTED]
-- [[TEST()_18]] - `contains` [EXTRACTED]
+- [[TEST()_22]] - `contains` [EXTRACTED]
 - [[TEST_F()]] - `contains` [EXTRACTED]
 - [[Unpacked]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[bits()]] - `contains` [EXTRACTED]
+- [[bricks_of()]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -652,8 +718,8 @@ Opening comment:
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[number()_7]] - `contains` [EXTRACTED]
-- [[parse()]] - `contains` [EXTRACTED]
+- [[number()_6]] - `contains` [EXTRACTED]
+- [[parse()_1]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
 - [[slurp()]] - `contains` [EXTRACTED]
@@ -663,6 +729,6 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[unpack()_1]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

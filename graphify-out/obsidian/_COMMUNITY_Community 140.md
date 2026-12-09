@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 22
 ---
 
 # Community 140
 
-**Members:** 25 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-around()_1]] - code - bench/freeform_trial.cpp
-- [[dot-grow()_3]] - code - bench/freeform_trial.cpp
-- [[dot-part()]] - code - bench/freeform_trial.cpp
-- [[FaceSet_4]] - code
-- [[Foot_3]] - code - bench/freeform_trial.cpp
-- [[Part_8]] - code
-- [[Query]] - code - bench/freeform_trial.h
-- [[Settings_1]] - code - bench/freeform_trial.cpp
-- [[at_6]] - code - bench/freeform_trial.h
-- [[check]] - code - bench/freeform_trial.cpp
-- [[edge_6]] - code - bench/freeform_trial.h
-- [[hi_1]] - code - bench/freeform_trial.cpp
-- [[lo_1]] - code - bench/freeform_trial.cpp
-- [[main()]] - code - bench/freeform_trial.cpp
-- [[measure()]] - code - bench/freeform_trial.cpp
-- [[nearest()_2]] - code - bench/freeform_trial.cpp
-- [[points_6]] - code - bench/freeform_trial.cpp
-- [[run()_1]] - code - bench/freeform_trial.cpp
-- [[side_6]] - code - bench/freeform_trial.cpp
-- [[size_t_11]] - code
-- [[span_4]] - code
-- [[string_14]] - code
-- [[timed()]] - code - bench/freeform_trial.cpp
-- [[uint32_t_18]] - code
-- [[vector_22]] - code
+- [[FG_HD_2]] - code
+- [[Near]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[Radial]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[V3]] - code - include/fieldgeom/brep/brick_math.h
+- [[brick_math.h]] - code - include/fieldgeom/brep/brick_math.h
+- [[cross()_1]] - code - include/fieldgeom/brep/brick_math.h
+- [[dist]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[dot()_1]] - code - include/fieldgeom/brep/brick_math.h
+- [[m_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[norm()_1]] - code - include/fieldgeom/brep/brick_math.h
+- [[operator+()_1]] - code - include/fieldgeom/brep/brick_math.h
+- [[r]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[rho]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[root()_1]] - code - include/fieldgeom/brep/brick_math.h
+- [[size()]] - code - include/fieldgeom/brep/brick_math.h
+- [[stduint32_t word()]] - code - include/fieldgeom/brep/brick_math.h
+- [[up]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[w_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[x_9]] - code - include/fieldgeom/brep/brick_math.h
+- [[y_8]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_9]] - code - include/fieldgeom/brep/brick_math.h
+- [[z_9]] - code - include/fieldgeom/brep/brick_math.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,18 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 95]]
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 286]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 234]]
+- 13 edges to [[_COMMUNITY_Community 86]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 341]]
+- 1 edge to [[_COMMUNITY_Community 319]]
+- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[Query]] - degree 8, connects to 4 communities
-- [[measure()]] - degree 11, connects to 3 communities
-- [[run()_1]] - degree 9, connects to 3 communities
-- [[dot-part()]] - degree 7, connects to 3 communities
-- [[nearest()_2]] - degree 8, connects to 2 communities
+- [[V3]] - degree 24, connects to 5 communities
+- [[brick_math.h]] - degree 15, connects to 4 communities
+- [[FG_HD_2]] - degree 10, connects to 2 communities
+- [[Radial]] - degree 7, connects to 1 community
+- [[Near]] - degree 6, connects to 1 community

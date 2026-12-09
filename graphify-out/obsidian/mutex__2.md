@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 142"
-location: "L102"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:102)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:108)
 
 ```cpp
-  std::mutex mutex_;
+  mutable std::mutex mutex_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuKeeper]] - `defines` [EXTRACTED]
+- [[DesignBricks]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

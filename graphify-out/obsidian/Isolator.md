@@ -108,7 +108,7 @@ class Isolator {
 - [[dot-solve()]] - `method` [EXTRACTED]
 - [[Zero]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[budget__3]] - `defines` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
+- [[budget__5]] - `defines` [EXTRACTED]
+- [[vector_107]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

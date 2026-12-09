@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 225"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_169
 ---
 
 # engine.h
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 239 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 259 lines
 
 Recent commits:
 
-- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
@@ -42,7 +43,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (239 lines)
+> [!abstract]- Full source (259 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -88,9 +89,20 @@ Opening comment:
 >   // Surfaces are drawn with the graphics card, and it answers points that may be a little off
 >   // (EvalOptions::within_mm). Without a card, or for a field it cannot take, the processor does it.
 >   bool gpu = false;
->   // For tests: the bytes the card may use for the bricks of a scene. 0: what it has free, less a
->   // margin. What does not fit is taken a part of the space at a time (GpuUse::groups).
+>   // The bytes the bricks of all scenes together may take (Engine::memory()). 0: learnt at the
+>   // start, the least of what the card has free and what this process may still take (the limit of
+>   // the job object it runs in, else the memory that is free), each less a margin. A scene takes at
+>   // most half of what is left, so that a small one still fits after a large one. What does not fit
+>   // is taken a part of the space at a time (GpuUse::groups), or left to the processor
+>   // (GpuUse::needed).
 >   std::uint64_t gpu_memory = 0;
+> };
+>
+> // The memory the engine gives to the bricks of the open scenes on the card.
+> struct MemoryUse {
+>   std::uint64_t allowed = 0;  // bytes, for all scenes together
+>   std::uint64_t used = 0;     // what their bricks take now
+>   std::string from;           // where `allowed` came from
 > };
 >
 > // What the graphics card did for a job.
@@ -128,6 +140,9 @@ Opening comment:
 >   // once: 1 when it could. They go to the card one after the other.
 >   std::uint32_t groups = 0;
 >   std::uint64_t memory = 0;  // bytes the bricks and their tables take there, all parts together
+>   // Not used because its bricks did not fit in the memory left for them: the bytes they would
+>   // need at least. 0 otherwise.
+>   std::uint64_t needed = 0;
 > };
 >
 > enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
@@ -274,6 +289,12 @@ Opening comment:
 >   // same scores.
 >   std::unique_ptr<SimulateJob> simulate(Simulation simulation);
 >
+>   // The memory for bricks, and what the scenes' bricks take of it now.
+>   MemoryUse memory() const;
+>   // The scene will not be asked about again: its bricks leave the card, and their memory is free
+>   // for others once the jobs that still use them have ended.
+>   void forget(const std::shared_ptr<const Scene>& scene);
+>
 >  private:
 >   explicit Engine(const EngineConfig& config);
 >   EngineConfig config_;
@@ -299,7 +320,8 @@ Opening comment:
 - [[JobProgress]] - `contains` [EXTRACTED]
 - [[JobState]] - `contains` [EXTRACTED]
 - [[LoadJob]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
+- [[MemoryUse]] - `contains` [EXTRACTED]
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `implements` [INFERRED]
 - [[SimulateJob]] - `contains` [EXTRACTED]
 - [[Simulator_1]] - `contains` [EXTRACTED]
@@ -333,12 +355,12 @@ Opening comment:
 - [[simulate_1]] - `imports` [EXTRACTED]
 - [[simulate.cpp]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_169

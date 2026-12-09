@@ -27,10 +27,10 @@ std::shared_ptr<const mesh::Surface> SurfaceJob::picture(std::uint64_t* number) 
 <!-- context:end -->
 
 ## Connections
-- [[Surface_14]] - `references` [EXTRACTED]
+- [[Surface_16]] - `references` [EXTRACTED]
 - [[SurfaceJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[uint64_t_16]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

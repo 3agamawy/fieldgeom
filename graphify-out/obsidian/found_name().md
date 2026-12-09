@@ -36,6 +36,6 @@ std::string_view found_name(Found f) {
 ## Connections
 - [[Found_5]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_29]] - `references` [EXTRACTED]
+- [[string_view_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

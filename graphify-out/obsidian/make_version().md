@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 152"
+community: "Community 146"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_146
 ---
 
 # make_version()
@@ -44,6 +44,6 @@ Version make_version(const Simulation& ask, std::size_t row) {
 - [[Version_1]] - `references` [EXTRACTED]
 - [[changed()]] - `calls` [INFERRED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[size_t_15]] - `references` [EXTRACTED]
+- [[size_t_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_146

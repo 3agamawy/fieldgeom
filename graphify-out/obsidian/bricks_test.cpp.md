@@ -18,7 +18,7 @@ File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bri
 
 Recent commits:
 
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
 - 2026-12-07 · `ff1c3f2cb` · Tests: a limit on leftover points, and a solid inside another
@@ -802,17 +802,17 @@ Opening comment:
 
 ## Connections
 - [[Group_2]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
 - [[Standing]] - `contains` [EXTRACTED]
-- [[TEST()_24]] - `contains` [EXTRACTED]
+- [[TEST()_27]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
-- [[bricks_of()]] - `contains` [EXTRACTED]
+- [[bricks_of()_1]] - `contains` [EXTRACTED]
 - [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compare()]] - `contains` [EXTRACTED]
@@ -831,6 +831,6 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[tool()]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

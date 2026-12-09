@@ -18,8 +18,8 @@ File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/f
 
 Recent commits:
 
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
-- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
@@ -1660,9 +1660,9 @@ Opening comment:
 ## Connections
 - [[Frustum]] - `contains` [EXTRACTED]
 - [[Loaded]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Star]] - `contains` [EXTRACTED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[at()_1]] - `contains` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
@@ -1686,6 +1686,6 @@ Opening comment:
 - [[refit_edges()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

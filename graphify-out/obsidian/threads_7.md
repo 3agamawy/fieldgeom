@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 325"
-location: "L51"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:51)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:65)
 
 ```cpp
   unsigned threads = 1;

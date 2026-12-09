@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 325"
-location: "L47"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:47)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:61)
 
 ```cpp
   int level = 0;

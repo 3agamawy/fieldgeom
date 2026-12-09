@@ -84,8 +84,8 @@ int features(const std::vector<std::string>& args, std::string& out, std::string
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[load_model()]] - `calls` [INFERRED]
 - [[run()_5]] - `calls` [INFERRED]
-- [[string_86]] - `references` [EXTRACTED]
-- [[vector_94]] - `references` [EXTRACTED]
+- [[string_90]] - `references` [EXTRACTED]
+- [[vector_101]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 

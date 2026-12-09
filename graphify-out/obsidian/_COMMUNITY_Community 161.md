@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 22
 ---
 
 # Community 161
 
-**Members:** 9 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Damage]] - code - tests/part21_test.cpp
-- [[code_1]] - code - tests/part21_test.cpp
-- [[data_2]] - code - tests/part21_test.cpp
-- [[id_6]] - code - tests/part21_test.cpp
-- [[line_2]] - code - tests/part21_test.cpp
-- [[name_13]] - code - tests/part21_test.cpp
-- [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_27]] - code
-- [[uint64_t_13]] - code
+- [[dot-__del__()]] - code - python/fieldgeom/__init__.py
+- [[dot-__del__()_1]] - code - python/fieldgeom/__init__.py
+- [[dot-__del__()_2]] - code - python/fieldgeom/__init__.py
+- [[dot-__init__()_2]] - code - python/fieldgeom/__init__.py
+- [[dot-__init__()_3]] - code - python/fieldgeom/__init__.py
+- [[dot-__init__()_4]] - code - python/fieldgeom/__init__.py
+- [[dot-changed()]] - code - python/fieldgeom/__init__.py
+- [[dot-load()_4]] - code - python/fieldgeom/__init__.py
+- [[dot-load_bytes()]] - code - python/fieldgeom/__init__.py
+- [[dot-simulate()_2]] - code - python/fieldgeom/__init__.py
+- [[A STEP file or a shape file.]] - rationale - python/fieldgeom/__init__.py
+- [[A part, a fixture or anything else that was loaded.]] - rationale - python/fieldgeom/__init__.py
+- [[Engine_2]] - code - python/fieldgeom/__init__.py
+- [[Motions_1]] - code - python/fieldgeom/__init__.py
+- [[Motions of a tool. Make them once and use them often they stay on the GPU.…]] - rationale - python/fieldgeom/__init__.py
+- [[Result_1]] - code - python/fieldgeom/__init__.py
+- [[Scene_2]] - code - python/fieldgeom/__init__.py
+- [[Scores every motion against every version of the part. around (scene, place)…]] - rationale - python/fieldgeom/__init__.py
+- [[Scores of simulated motions. Every array is (versions, motions). clearance the…]] - rationale - python/fieldgeom/__init__.py
+- [[Stays loaded, with what it has prepared, for as long as it is kept.]] - rationale - python/fieldgeom/__init__.py
+- [[The same design with other sizes.]] - rationale - python/fieldgeom/__init__.py
+- [[_said()]] - code - python/fieldgeom/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 12 edges to [[_COMMUNITY_Community 143]]
 
 ## Top bridge nodes
-- [[Damage]] - degree 10, connects to 2 communities
+- [[Scene_2]] - degree 9, connects to 1 community
+- [[_said()]] - degree 9, connects to 1 community
+- [[Engine_2]] - degree 8, connects to 1 community
+- [[dot-simulate()_2]] - degree 7, connects to 1 community
+- [[Motions_1]] - degree 6, connects to 1 community

@@ -69,7 +69,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:302](vscode://file/C:/Users/3agam
 - [[dot-deepen()]] - `calls` [EXTRACTED]
 - [[dot-find_one()]] - `calls` [EXTRACTED]
 - [[dot-size_of()]] - `calls` [EXTRACTED]
-- [[dot-use()_3]] - `calls` [EXTRACTED]
+- [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[From]] - `references` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]

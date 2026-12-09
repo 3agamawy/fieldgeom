@@ -18,7 +18,7 @@ Where its members come from:
 - [[EveryAddressAtOnceIsNotTaken]] - code
 - [[Refused_2]] - code - apps/service/service.cpp
 - [[ServiceListen]] - code
-- [[TEST()_18]] - code - tests/service_test.cpp
+- [[TEST()_22]] - code - tests/service_test.cpp
 - [[runtime_error]] - code
 - [[status_7]] - code - apps/service/service.cpp
 
@@ -37,5 +37,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Refused_2]] - degree 4, connects to 2 communities
-- [[TEST()_18]] - degree 5, connects to 1 community
+- [[TEST()_22]] - degree 5, connects to 1 community
 - [[status_7]] - degree 3, connects to 1 community

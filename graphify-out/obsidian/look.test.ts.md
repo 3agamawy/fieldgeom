@@ -18,8 +18,8 @@ File [apps/web/test/look.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps
 
 Recent commits:
 
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
 > [!abstract]- Full source (108 lines)

@@ -39,7 +39,7 @@ struct Tally {
 - [[report()_1]] - `references` [EXTRACTED]
 - [[size_t_44]] - `references` [EXTRACTED]
 - [[unknown_4]] - `defines` [EXTRACTED]
-- [[used_1]] - `defines` [EXTRACTED]
+- [[used_2]] - `defines` [EXTRACTED]
 - [[worst_bound]] - `defines` [EXTRACTED]
 - [[worst_error]] - `defines` [EXTRACTED]
 - [[wrong_2]] - `defines` [EXTRACTED]

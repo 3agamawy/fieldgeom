@@ -1,11 +1,11 @@
 ---
 type: community
-members: 69
+members: 60
 ---
 
 # Community 92
 
-**Members:** 69 nodes
+**Members:** 60 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
 - [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - concept - docs/reports/P1.md
+- [[A7 a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified a known gap, found in three files of the BenchCAD edit set]] - concept - docs/OPEN_QUESTIONS.md
 - [[Case_3]] - code - tests/oracle_test.cpp
-- [[IsWhatInspectPrints]] - code
+- [[Criterion 23 passes the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused]] - concept - docs/reports/P2.md
+- [[Criterion 33 passes 0 disagreements at 3,158,380 points; certified points on the 1,588 public files from 81.8% to 90.3%, fully certified files from 1,248 to 1,399, none lost]] - concept - docs/reports/P2.md
+- [[E12 the test on real files reports two widest bounds of all certified points, and of those whose side is known too]] - rationale - docs/DECISIONS.md
+- [[E15 the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words]] - rationale - docs/DECISIONS.md
+- [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - rationale - docs/DECISIONS.md
+- [[H2 a number is written in the shortest form that reads back to the same float64, and minus zero as -0]] - rationale - docs/DECISIONS.md
+- [[H8 the shape file has no checksum; a changed digit gives another valid shape]] - rationale - docs/DECISIONS.md
+- [[Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one]] - concept - docs/reports/P2.md
 - [[OutsideCheck]] - code
 - [[P1 criterion 10 determinism across runs, thread counts and compilers]] - concept - docs/specs/P1.md
 - [[P1 criterion 1 exchange-file parsing]] - concept - docs/specs/P1.md
@@ -30,58 +37,42 @@ Where its members come from:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - concept - docs/specs/P1.md
 - [[P1 pass criteria (twelve checks)]] - concept - docs/specs/P1.md
 - [[P1 tests by module]] - concept - docs/specs/TEST_PLAN.md
-- [[ReaderFuzz]] - code
-- [[TEST()_34]] - code - tests/oracle_test.cpp
-- [[TEST()_35]] - code - tests/reader_fuzz_test.cpp
-- [[TEST_P()_2]] - code - tests/report_test.cpp
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
+- [[P2 criterion 23 a saved shape reads back as the same shape]] - concept - docs/specs/P2.md
+- [[P2 criterion 33, real files 0 sign disagreements, every fully certified file still is, no face left out only because of an edge of these kinds]] - concept - docs/specs/P2.md
+- [[TEST()_35]] - code - tests/oracle_test.cpp
 - [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
-- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - concept - README.md
 - [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
-- [[api_test.cpp]] - code - tests/api_test.cpp
-- [[below()]] - code - tests/reader_fuzz_test.cpp
+- [[Why the remaining faces are not evaluated 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-_707224ab]] - concept - docs/reports/P2.md
 - [[cctype]] - concept
-- [[cli.h]] - code - apps/fg/cli.h
-- [[cli_test.cpp]] - code - tests/cli_test.cpp
-- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
 - [[cstdio]] - concept
+- [[cstdlib]] - concept
 - [[expected_models.inc]] - code - tests/data/step/expected_models.inc
-- [[fcntl]] - concept
-- [[fgmain.cpp]] - code - apps/fg/main.cpp
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - concept - tests/CMakeLists.txt
 - [[file_of()]] - code - tests/oracle_test.cpp
 - [[filesystem]] - concept
 - [[fstream]] - concept
-- [[future]] - concept
 - [[hi_21]] - code - tests/oracle_test.cpp
 - [[id_19]] - code - tests/oracle_test.cpp
-- [[io]] - concept
-- [[job.h]] - code - include/fieldgeom/core/job.h
 - [[lo_22]] - code - tests/oracle_test.cpp
-- [[main()_12]] - code - apps/fg/main.cpp
-- [[model_names()]] - code - tests/report_test.cpp
-- [[mt19937_64_14]] - code
+- [[main()_11]] - code - apps/service/main.cpp
+- [[open_browser()]] - code - apps/service/main.cpp
 - [[oracle_test.cpp]] - code - tests/oracle_test.cpp
-- [[part21_test.cpp]] - code - tests/part21_test.cpp
 - [[path_1]] - code
-- [[path_10]] - code
-- [[read_file()_3]] - code - tests/oracle_test.cpp
-- [[read_file()_4]] - code - tests/reader_fuzz_test.cpp
-- [[read_file()_5]] - code - tests/report_test.cpp
-- [[read_model()]] - code - tests/report_test.cpp
+- [[read_file()_5]] - code - tests/oracle_test.cpp
 - [[reader.h]] - code - include/fieldgeom/step/reader.h
 - [[reader_fuzz_test.cpp]] - code - tests/reader_fuzz_test.cpp
 - [[reader_test.cpp]] - code - tests/reader_test.cpp
+- [[real_files_test.cpp]] - code - tests/real_files_test.cpp
 - [[report_test.cpp]] - code - tests/report_test.cpp
+- [[servicemain.cpp]] - code - apps/service/main.cpp
+- [[shape_test.cpp]] - code - tests/shape_test.cpp
+- [[shellapi]] - concept
 - [[simulate.cpp]] - code - apps/fg/simulate.cpp
-- [[size_t_53]] - code
 - [[spline_test.cpp]] - code - tests/spline_test.cpp
 - [[sstream]] - concept
 - [[string_108]] - code
 - [[string_109]] - code
-- [[string_110]] - code
-- [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_119]] - code
+- [[tessellate.h]] - code - include/fieldgeom/brep/tessellate.h
 - [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -92,66 +83,67 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 64 edges to [[_COMMUNITY_Community 40]]
-- 44 edges to [[_COMMUNITY_Community 87]]
-- 30 edges to [[_COMMUNITY_Community 169]]
-- 22 edges to [[_COMMUNITY_Community 70]]
-- 22 edges to [[_COMMUNITY_Community 225]]
-- 16 edges to [[_COMMUNITY_Community 15]]
-- 11 edges to [[_COMMUNITY_Community 97]]
-- 9 edges to [[_COMMUNITY_Community 59]]
+- 65 edges to [[_COMMUNITY_Community 40]]
+- 41 edges to [[_COMMUNITY_Community 38]]
+- 31 edges to [[_COMMUNITY_Community 169]]
+- 20 edges to [[_COMMUNITY_Community 225]]
+- 10 edges to [[_COMMUNITY_Community 108]]
+- 10 edges to [[_COMMUNITY_Community 97]]
+- 10 edges to [[_COMMUNITY_Community 87]]
 - 9 edges to [[_COMMUNITY_Community 102]]
+- 9 edges to [[_COMMUNITY_Community 70]]
+- 8 edges to [[_COMMUNITY_Community 124]]
 - 8 edges to [[_COMMUNITY_Community 138]]
-- 8 edges to [[_COMMUNITY_Community 238]]
+- 8 edges to [[_COMMUNITY_Community 58]]
+- 7 edges to [[_COMMUNITY_Community 36]]
 - 6 edges to [[_COMMUNITY_Community 128]]
-- 5 edges to [[_COMMUNITY_Community 124]]
+- 6 edges to [[_COMMUNITY_Community 238]]
 - 4 edges to [[_COMMUNITY_Community 125]]
-- 4 edges to [[_COMMUNITY_Community 241]]
-- 4 edges to [[_COMMUNITY_Community 115]]
-- 4 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 4 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 294]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 228]]
+- 3 edges to [[_COMMUNITY_Community 297]]
 - 3 edges to [[_COMMUNITY_Community 127]]
-- 3 edges to [[_COMMUNITY_Community 249]]
+- 3 edges to [[_COMMUNITY_Community 156]]
+- 3 edges to [[_COMMUNITY_Community 251]]
 - 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 228]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 83]]
 - 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 262]]
-- 2 edges to [[_COMMUNITY_Community 32]]
 - 2 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 251]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 248]]
-- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 241]]
+- 2 edges to [[_COMMUNITY_Community 249]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 204]]
+- 2 edges to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 161]]
 - 1 edge to [[_COMMUNITY_Community 237]]
 - 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 258]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[reader_test.cpp]] - degree 64, connects to 17 communities
-- [[cstdio]] - degree 26, connects to 15 communities
-- [[part21_test.cpp]] - degree 27, connects to 8 communities
-- [[job.h]] - degree 22, connects to 8 communities
-- [[api_test.cpp]] - degree 33, connects to 6 communities
+- [[reader_test.cpp]] - degree 64, connects to 18 communities
+- [[cstdio]] - degree 26, connects to 14 communities
+- [[real_files_test.cpp]] - degree 46, connects to 10 communities
+- [[tessellate.h]] - degree 19, connects to 9 communities
+- [[spline_test.cpp]] - degree 41, connects to 7 communities

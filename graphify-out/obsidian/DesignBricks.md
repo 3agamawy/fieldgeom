@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 142"
-location: "L63"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,25 +14,33 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignBricks` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:63)
+`fg::api::DesignBricks` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:91)
 
 ```cpp
-// The faces of a design on the card, made the first time somebody needs them.
+// The faces of a design on the card, made the first time somebody needs them, within what the
+// budget allows then. Its memory goes back to the budget when it is destroyed.
 class DesignBricks {
  public:
-  DesignBricks(std::shared_ptr<const Scene> scene, unsigned threads, std::uint64_t memory = 0)
-      : scene_(std::move(scene)), threads_(threads), memory_(memory) {}
+  DesignBricks(std::shared_ptr<const Scene> scene, unsigned threads,
+               std::shared_ptr<CardBudget> budget)
+      : scene_(std::move(scene)), threads_(threads), budget_(std::move(budget)) {}
+  ~DesignBricks();
+  DesignBricks(const DesignBricks&) = delete;
+  DesignBricks& operator=(const DesignBricks&) = delete;
   std::shared_ptr<GpuEvaluator> get(std::string& why);
   std::shared_ptr<GpuEvaluator> made() const;  // null: not yet
+  // Not made for lack of memory: the bytes they would need at least. 0 otherwise.
+  std::uint64_t needed() const;
 
  private:
   std::shared_ptr<const Scene> scene_;
   unsigned threads_;
-  std::uint64_t memory_;
+  std::shared_ptr<CardBudget> budget_;
   mutable std::mutex mutex_;
   bool tried_ = false;
   std::shared_ptr<GpuEvaluator> made_;
   std::string why_;
+  std::uint64_t needed_ = 0;
 };
 ```
 <!-- context:end -->
@@ -42,20 +50,23 @@ class DesignBricks {
 - [[dot-create()_1]] - `references` [EXTRACTED]
 - [[dot-get()_1]] - `method` [EXTRACTED]
 - [[dot-made()]] - `method` [EXTRACTED]
+- [[dot-needed()]] - `method` [EXTRACTED]
+- [[dot-operator=()_1]] - `method` [EXTRACTED]
+- [[CardBudget]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [EXTRACTED]
-- [[GpuKeeper]] - `references` [EXTRACTED]
-- [[Scene_4]] - `references` [EXTRACTED]
+- [[Held]] - `references` [EXTRACTED]
+- [[Scene_5]] - `references` [EXTRACTED]
+- [[budget_]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
-- [[memory_]] - `defines` [EXTRACTED]
-- [[mutex_1]] - `references` [EXTRACTED]
-- [[mutex__1]] - `defines` [EXTRACTED]
+- [[mutex_2]] - `references` [EXTRACTED]
+- [[mutex__2]] - `defines` [EXTRACTED]
 - [[scene_]] - `defines` [EXTRACTED]
 - [[shared_ptr_7]] - `references` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[threads__1]] - `defines` [EXTRACTED]
 - [[tried_]] - `defines` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
 - [[why_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

@@ -24,11 +24,11 @@ Where its members come from:
 - [[dot-number()_2]] - code - src/brep/fingerprint_text.cpp
 - [[dot-read()]] - code - src/brep/fingerprint_text.cpp
 - [[dot-skip()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-take()_2]] - code - src/brep/fingerprint_text.cpp
+- [[dot-take()_3]] - code - src/brep/fingerprint_text.cpp
 - [[dot-vector()]] - code - src/brep/fingerprint_text.cpp
 - [[Line]] - code - src/brep/fingerprint_text.cpp
 - [[s_]] - code - src/brep/fingerprint_text.cpp
-- [[size_t_10]] - code
+- [[size_t_9]] - code
 - [[string_view_5]] - code
 - [[uint32_t_15]] - code
 

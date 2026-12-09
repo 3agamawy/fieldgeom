@@ -18,11 +18,11 @@ File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps
 
 Recent commits:
 
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
-- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
-- 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `3f84a12b6` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
+- 2026-12-09 · `f310b7de0` · Say on the page what the GPU did, and why not
+- 2026-12-09 · `0fa70dc34` · Count a file's times from its own load, once
 - 2026-12-08 · `e046cb527` · web: a drawing goes on while another file is shown
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
@@ -501,7 +501,7 @@ Opening comment:
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
 - [[BOUND_2]] - `imports` [EXTRACTED]
-- [[CLOSED_3]] - `imports` [EXTRACTED]
+- [[CLOSED_4]] - `imports` [EXTRACTED]
 - [[Camera]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
@@ -536,7 +536,7 @@ Opening comment:
 - [[api]] - `imports` [EXTRACTED]
 - [[app.tsx]] - `imports_from` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
-- [[closed_4]] - `contains` [EXTRACTED]
+- [[closed_5]] - `contains` [EXTRACTED]
 - [[css()]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[drawingOf()]] - `contains` [EXTRACTED]
@@ -546,7 +546,7 @@ Opening comment:
 - [[forget()]] - `contains` [EXTRACTED]
 - [[gpu.ts]] - `imports_from` [EXTRACTED]
 - [[gpuLine()]] - `imports` [EXTRACTED]
-- [[kept_5]] - `contains` [EXTRACTED]
+- [[kept_6]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `imports` [EXTRACTED]

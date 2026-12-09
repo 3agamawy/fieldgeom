@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 70"
+community: "Community 108"
 location: "L797"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_108
 ---
 
 # Ring
@@ -73,14 +73,14 @@ struct Ring {
 
 ## Connections
 - [[dot-Ring()]] - `method` [EXTRACTED]
-- [[Curve_16]] - `references` [EXTRACTED]
+- [[Curve_15]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[curve_18]] - `defines` [EXTRACTED]
+- [[curve_4]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_98]] - `references` [EXTRACTED]
-- [[text_3]] - `defines` [EXTRACTED]
-- [[uint64_t_40]] - `references` [EXTRACTED]
-- [[vertex_3]] - `defines` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
+- [[text_2]] - `defines` [EXTRACTED]
+- [[uint64_t_2]] - `references` [EXTRACTED]
+- [[vertex_1]] - `defines` [EXTRACTED]
 - [[was]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_108

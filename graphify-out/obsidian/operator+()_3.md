@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_math.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 60"
-location: "L24"
+community: "Community 322"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_322
 ---
 
 # operator+()
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_math.h]] · [include/fieldgeom/brep/brick_math.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_math.h:24)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:59)
 
 ```cpp
-FG_HD V3 operator+(V3 a, V3 b) { return {a.x + b.x, a.y + b.y, a.z + b.z}; }
+inline IVec3 operator+(const IVec3& a, const IVec3& b) { return {a.x + b.x, a.y + b.y, a.z + b.z}; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_6]] - `references` [EXTRACTED]
-- [[V3]] - `references` [EXTRACTED]
-- [[brick_math.h]] - `contains` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[ivec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_322

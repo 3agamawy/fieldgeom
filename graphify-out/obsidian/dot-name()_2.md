@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[MemorySource]] - `method` [EXTRACTED]
-- [[string_44]] - `references` [EXTRACTED]
+- [[string_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_215

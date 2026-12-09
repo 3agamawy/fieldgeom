@@ -18,7 +18,7 @@ File [tests/fingerprint_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/test
 
 Recent commits:
 
-- 2026-12-09 · `53427179d` · The fingerprint covers freeform faces (viewer fixes, item 6)
+- 2026-12-09 · `9511bdf3d` · The fingerprint covers freeform faces (viewer fixes, item 6)
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
 Opening comment:
@@ -628,14 +628,14 @@ Opening comment:
 
 ## Connections
 - [[Fingerprint_4]] - `imports` [EXTRACTED]
-- [[TEST()_12]] - `contains` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any()_1]] - `contains` [EXTRACTED]
 - [[any_place()_2]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[code_of()]] - `contains` [EXTRACTED]
+- [[code_of()_1]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
@@ -646,6 +646,6 @@ Opening comment:
 - [[set_9]] - `imports` [EXTRACTED]
 - [[stretched()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

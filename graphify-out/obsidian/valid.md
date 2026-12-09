@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 52"
-location: "L109"
+community: "Community 308"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_308
 ---
 
 # valid
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:109)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:260](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:260)
 
 ```cpp
-    bool valid = false;
+  float sense;    // +1: n points out of the solid. -1: into it
+  float stretch;  // how much a small error across an axis grows on the way to the surface
+  bool valid;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Usage]] - `defines` [EXTRACTED]
+- [[FootF]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_308

@@ -57,8 +57,8 @@ struct FaceSetSample {
 - [[has_closest]] - `defines` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[sign_by]] - `defines` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_50]] - `references` [EXTRACTED]
 - [[upper_ok]] - `defines` [EXTRACTED]
-- [[value_5]] - `defines` [EXTRACTED]
+- [[value_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_264

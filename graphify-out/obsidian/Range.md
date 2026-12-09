@@ -26,7 +26,7 @@ struct Range {
 
 ## Connections
 - [[evaluator.h]] - `contains` [EXTRACTED]
-- [[hi_13]] - `defines` [EXTRACTED]
-- [[lo_14]] - `defines` [EXTRACTED]
+- [[hi_12]] - `defines` [EXTRACTED]
+- [[lo_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_266

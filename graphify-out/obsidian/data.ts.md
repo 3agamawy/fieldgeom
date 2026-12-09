@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 215 lines
+File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 217 lines
 
 Recent commits:
 
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `3f84a12b6` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
 Opening comment:
@@ -30,9 +31,10 @@ Opening comment:
 // What the service answers (apps/service/service.h) and how it is asked.
 ```
 
-> [!abstract]- Full source (215 lines)
+> [!abstract]- Full source (217 lines)
 > ```text
 > // What the service answers (apps/service/service.h) and how it is asked.
+> import type { MemoryUse } from './gpu.ts';
 >
 > export type Vec = [number, number, number];
 >
@@ -45,7 +47,8 @@ Opening comment:
 > export interface ModelState extends Progress { id: number; name: string; bytes: number }
 > // `pictures`: of a drawing, how many it has shown so far while it goes on.
 > export interface JobStatus extends Progress { id: number; model: number; kind: string; pictures?: number }
-> export interface State { models: ModelState[]; jobs: JobStatus[] }
+> // `memory`: what the bricks of the open files take of what they may (gpu.ts).
+> export interface State { models: ModelState[]; jobs: JobStatus[]; memory?: MemoryUse }
 >
 > export interface Issue {
 >   severity: 'info' | 'warning' | 'error' | 'fatal';
@@ -251,12 +254,13 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[CLOSED_3]] - `contains` [EXTRACTED]
+- [[CLOSED_4]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `contains` [EXTRACTED]
 - [[Fingerprint_2]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `contains` [EXTRACTED]
 - [[Issue]] - `contains` [EXTRACTED]
 - [[JobStatus]] - `contains` [EXTRACTED]
+- [[MemoryUse_1]] - `imports` [EXTRACTED]
 - [[ModelState]] - `contains` [EXTRACTED]
 - [[Numbers]] - `contains` [EXTRACTED]
 - [[OutlineEdge]] - `contains` [EXTRACTED]
@@ -276,6 +280,7 @@ Opening comment:
 - [[app.tsx]] - `imports_from` [EXTRACTED]
 - [[ask()]] - `contains` [EXTRACTED]
 - [[finished()]] - `contains` [EXTRACTED]
+- [[gpu.ts]] - `imports_from` [EXTRACTED]
 - [[json()]] - `contains` [EXTRACTED]
 - [[loaded()]] - `contains` [EXTRACTED]
 - [[look.test.ts]] - `imports_from` [EXTRACTED]

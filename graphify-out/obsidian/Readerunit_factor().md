@@ -101,7 +101,7 @@ bool Reader::unit_factor(Inst unit, bool length, double& factor, std::string& na
 - [[dot-text()_1]] - `calls` [EXTRACTED]
 - [[dot-unit_factor()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()_6]] - `calls` [EXTRACTED]
+- [[dot-use()_7]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[lower()]] - `calls` [EXTRACTED]

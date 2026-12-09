@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 99"
-location: "L115"
+community: "Community 51"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_51
 ---
 
 # closest
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:115](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:115)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:96)
 
 ```cpp
   IVec3 closest;
@@ -22,6 +22,6 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:115](vscode://file/C:/U
 <!-- context:end -->
 
 ## Connections
-- [[LeafSample]] - `defines` [EXTRACTED]
+- [[Detail]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_51

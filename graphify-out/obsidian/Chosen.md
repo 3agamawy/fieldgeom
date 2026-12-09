@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 249"
+community: "Community 196"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_196
 ---
 
 # Chosen
@@ -27,7 +27,7 @@ struct Chosen {
   Chosen(GpuKeeper* keeper, const char* without, const std::shared_ptr<const Scene>& scene, Way way,
          unsigned threads, GpuUse& use) {
     if (keeper != nullptr) {
-      card = keeper->get(scene, way, threads, use.why);
+      card = keeper->get(scene, way, threads, use);
     } else {
       use.why = without;
     }
@@ -60,10 +60,10 @@ struct Chosen {
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[GpuUse_5]] - `references` [EXTRACTED]
-- [[before_2]] - `defines` [EXTRACTED]
+- [[before_1]] - `defines` [EXTRACTED]
 - [[card]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[evaluator_2]] - `defines` [EXTRACTED]
 - [[shared_ptr_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_196

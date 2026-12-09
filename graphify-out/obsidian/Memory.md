@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 356"
+community: "Community 189"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_356
+  - community/Community_189
 ---
 
 # Memory
@@ -34,8 +34,8 @@ class Memory {
 
 ## Connections
 - [[dot-impl()]] - `method` [EXTRACTED]
-- [[Impl_3]] - `references` [EXTRACTED]
+- [[Impl]] - `references` [EXTRACTED]
 - [[table.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_13]] - `references` [EXTRACTED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_356
+#graphify/code #graphify/EXTRACTED #community/Community_189

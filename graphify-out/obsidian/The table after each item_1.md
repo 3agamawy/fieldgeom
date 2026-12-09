@@ -27,6 +27,6 @@ Open in VS Code: [docs/plans/VIEWER_FIXES.md:62](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[Rules for the run]] - `contains` [EXTRACTED]
+- [[Rules for the run_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_72

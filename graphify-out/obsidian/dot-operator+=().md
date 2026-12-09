@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 197"
-location: "L77"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuUse::LeftBy::operator-=` · in [[engine.h]] · [include/fieldgeom/api/engine.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:77)
+`fg::api::GpuUse::LeftBy::operator-=` · in [[engine.h]] · [include/fieldgeom/api/engine.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:88)
 
 ```cpp
     // Reason by reason.

@@ -58,6 +58,6 @@ class Out:
 - [[dot-file()]] - `method` [EXTRACTED]
 - [[dot-finish()_5]] - `method` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_11]] - `calls` [EXTRACTED]
+- [[main()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_81

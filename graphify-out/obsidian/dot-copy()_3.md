@@ -35,10 +35,10 @@ tags:
 ## Connections
 - [[dot-copy()_4]] - `calls` [INFERRED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
-- [[dot-use()_5]] - `calls` [EXTRACTED]
+- [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 109"
+community: "Community 36"
 location: "L95"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_109
+  - community/Community_36
 ---
 
 # Sources for the format: public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files
@@ -44,4 +44,4 @@ Open in VS Code: [docs/specs/P1.md:95](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[express_attrs.py]] - `references` [EXTRACTED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_109
+#graphify/concept #graphify/INFERRED #community/Community_36

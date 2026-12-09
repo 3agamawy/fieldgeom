@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 72"
+community: "Community 252"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_252
 ---
 
 # job()
@@ -26,4 +26,4 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:51](vscode://file/C:/Users/3
 ## Connections
 - [[drawingOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_252

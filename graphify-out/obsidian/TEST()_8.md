@@ -1,12 +1,12 @@
 ---
-source_file: "tests/real_files_test.cpp"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 156"
-location: "L77"
+community: "Community 177"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_177
 ---
 
 # TEST()
@@ -14,27 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[real_files_test.cpp]] · [tests/real_files_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:77)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`RealFiles.ExchangeFileLayer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:77)
-- [`RealFiles.WholeImport`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:116): P1 criterion 12: every file is read to the end through the engine, as a client reads it, without a crash or a hang, and every instance in it is accounted for (criterion 7). What the reader made of each file is printed: the P1 report quotes these lines.
-- [`RealFiles.TheSignAgreesWithRaysAndTheStatusesAreMeasured`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:212): P2 criterion 22: on real exporter output the sign found from the nearest face, edge or vertex agrees with the sign found by counting crossings along rays, which uses no face normal. The shares of certified, bound-only and unknown results are measured over each model's field.  One line is printed per folder under samples/, never per file: the folder of the user's own files is private (docs/DECISIONS.md, U16), and a line of totals says nothing about a part.
-- [`RealFiles.ABoundForEachPlaceHoldsOnPublicParts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:393): plans/VIEWER_FIXES.md, item 5, mark E3 on public files: on the files of samples/benchcad (100 of them in the quick tier), every exact solid of planes, cylinders and cones, which a brute-force search can sample without a twin, is asked by the reference and by the bricks (the bits the card gives). With the gaps that can matter at each point no answer may miss the brute-force distance where it does not miss it with the gaps of the whole solid too: those misses come from the samples, and are counted apart. One line of totals is printed, never a line per file.
-- [`RealFiles.FreeformPublicPartsHaveAFullFingerprint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:503): plans/VIEWER_FIXES.md, item 6, on public files. Of the solids of samples/benchcad with a freeform face, every one that is closed and has all its faces evaluated gets a full code. On the first 10 of those with at most 300 faces, in the order of the names: 20 moves each keep the code; every control point (at most 40 a solid) moved by 0.001 mm changes it; and the equation, read back, gives the engine's distances within both stated bounds and 0.000001 mm more (the text gives places to that) at 1,000 points. One line of totals, never a line per file.
+- [`Shell.ASolidThatTouchesItselfAlongAnEdgeIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
+- [`Shell.ASlitInsideAFaceBoundsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:335): The line where the two touch may end inside a face. That face then has it as a loop of its own, there and back, which bounds nothing.
+- [`Shell.ACornerWrittenTwiceIsOneCorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:371): Where a solid touches itself a file may write one corner twice, as two vertices at one place. The loops then go from the one to the other. It is the same solid.
+- [`Shell.AnEdgeWhoseUsesDoNotPairUpIsStillRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:422): Four uses that do not pair up, or three, are no touching surface: something is wrong there.
+- [`Shell.ALoopThatRunsAgainstAllItsNeighboursIsTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:467): A loop on a ring or a ball bounds two pieces of it, and only its direction says which of them is the face. When every face around it says the other direction, they are believed.
+- [`Shell.ALoopOnAPlaneOrACylinderIsNeverTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:506): On a plane, a cylinder or a cone only one side of a loop is a face. A loop there that disagrees with its neighbours says that something else is wrong, and nothing is changed.
+- [`Shell.ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:530): Where the faces on both sides of the disagreement could be the wrong one, nobody can tell.
 <!-- context:end -->
 
 ## Connections
-- [[ABoundForEachPlaceHoldsOnPublicParts]] - `references` [EXTRACTED]
-- [[ExchangeFileLayer]] - `references` [EXTRACTED]
-- [[FreeformPublicPartsHaveAFullFingerprint]] - `references` [EXTRACTED]
-- [[RealFiles]] - `references` [EXTRACTED]
-- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - `references` [EXTRACTED]
-- [[WholeImport]] - `references` [EXTRACTED]
-- [[brute()]] - `calls` [INFERRED]
-- [[real_files_test.cpp]] - `contains` [EXTRACTED]
-- [[sample_files()]] - `calls` [EXTRACTED]
-- [[top_folder()]] - `calls` [EXTRACTED]
+- [[ACornerWrittenTwiceIsOneCorner]] - `references` [EXTRACTED]
+- [[ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone]] - `references` [EXTRACTED]
+- [[ALoopOnAPlaneOrACylinderIsNeverTurned]] - `references` [EXTRACTED]
+- [[ALoopThatRunsAgainstAllItsNeighboursIsTurned]] - `references` [EXTRACTED]
+- [[ASlitInsideAFaceBoundsNothing]] - `references` [EXTRACTED]
+- [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - `references` [EXTRACTED]
+- [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - `references` [EXTRACTED]
+- [[Shell]] - `references` [EXTRACTED]
+- [[draw_out()]] - `calls` [EXTRACTED]
+- [[drawn_out()]] - `calls` [EXTRACTED]
+- [[expect_distance()]] - `calls` [EXTRACTED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[in_box()]] - `calls` [EXTRACTED]
+- [[in_disc()]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
+- [[shell_test.cpp]] - `contains` [EXTRACTED]
+- [[touching()]] - `calls` [EXTRACTED]
+- [[turn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_177

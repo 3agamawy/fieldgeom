@@ -118,11 +118,11 @@ class Plates {
 - [[dot-size_of()]] - `method` [EXTRACTED]
 - [[dot-slot()]] - `method` [EXTRACTED]
 - [[dot-turned()]] - `method` [EXTRACTED]
-- [[dot-use()_3]] - `method` [EXTRACTED]
+- [[dot-use()_4]] - `method` [EXTRACTED]
 - [[Group_1]] - `references` [EXTRACTED]
 - [[Plate]] - `contains` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 - [[kSame]] - `defines` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

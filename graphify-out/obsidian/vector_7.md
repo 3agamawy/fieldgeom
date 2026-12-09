@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Compiled]] - `references` [EXTRACTED]
-- [[InstanceInfo]] - `references` [EXTRACTED]
-- [[Leaf]] - `references` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
+- [[codes()]] - `references` [EXTRACTED]
+- [[ops()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

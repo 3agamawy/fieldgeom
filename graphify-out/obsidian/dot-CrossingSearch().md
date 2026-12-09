@@ -25,7 +25,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1334](vscode://file/C:
 
 ## Connections
 - [[CrossingSearch]] - `method` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

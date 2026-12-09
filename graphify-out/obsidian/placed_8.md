@@ -24,7 +24,7 @@ in [[bricks_test.cpp]] · [tests/bricks_test.cpp:400](vscode://file/C:/Users/3ag
 
 ## Connections
 - [[Standing]] - `defines` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[stand()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

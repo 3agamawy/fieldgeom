@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 74"
 location: "L78"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/Community_74
 ---
 
 # to_local
@@ -32,4 +32,4 @@ in [[compile.cpp]] · [src/compile/compile.cpp:78](vscode://file/C:/Users/3agama
 - [[same()_2]] - `calls` [INFERRED]
 - [[value()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/Community_74

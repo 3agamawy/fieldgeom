@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 17
 ---
 
 # Community 210
 
-**Members:** 11 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[Status_5]] - code
-- [[closest_point()]] - code - src/query/query.cpp
-- [[distance]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_4]] - code - include/fieldgeom/query/query.h
-- [[patch_6]] - code - include/fieldgeom/query/query.h
-- [[point_5]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_4]] - code - include/fieldgeom/query/query.h
+- [[Engine_7]] - code
+- [[Loaded_1]] - code - tests/cli_test.cpp
+- [[Scene_14]] - code
+- [[data()_1]] - code - tests/cli_test.cpp
+- [[engine_8]] - code - tests/cli_test.cpp
+- [[fresh_folder()]] - code - tests/cli_test.cpp
+- [[json_number()]] - code - tests/cli_test.cpp
+- [[load()]] - code - tests/cli_test.cpp
+- [[load_path()]] - code - tests/cli_test.cpp
+- [[path_7]] - code
+- [[read_file()_3]] - code - tests/cli_test.cpp
+- [[scene_15]] - code - tests/cli_test.cpp
+- [[shape()_1]] - code - tests/cli_test.cpp
+- [[shared_ptr_19]] - code
+- [[string_42]] - code
+- [[unique_ptr_9]] - code
+- [[without_a_box()]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +40,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 9 edges to [[_COMMUNITY_Community 169]]
+- 9 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 276]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 4 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
+- [[json_number()]] - degree 4, connects to 3 communities
+- [[load()]] - degree 6, connects to 2 communities
+- [[load_path()]] - degree 6, connects to 2 communities
+- [[without_a_box()]] - degree 6, connects to 2 communities
+- [[data()_1]] - degree 5, connects to 2 communities

@@ -16,8 +16,8 @@ Where its members come from:
 ## Members
 - [[Answer_6]] - code
 - [[Placed_5]] - code
-- [[evaluate()_3]] - code - src/brep/bricks_build.cpp
-- [[span_20]] - code
+- [[evaluate()_2]] - code - src/brep/bricks_build.cpp
+- [[span_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,4 +32,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 349]]
 
 ## Top bridge nodes
-- [[evaluate()_3]] - degree 8, connects to 3 communities
+- [[evaluate()_2]] - degree 8, connects to 3 communities

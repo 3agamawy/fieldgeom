@@ -32,16 +32,16 @@ tags:
 
 ## Connections
 - [[dot-load()_3]] - `calls` [EXTRACTED]
-- [[dot-make()]] - `calls` [EXTRACTED]
+- [[dot-make()_1]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
 - [[dot-put()_4]] - `calls` [INFERRED]
-- [[dot-use()_5]] - `calls` [EXTRACTED]
+- [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[Tables_2]] - `references` [EXTRACTED]
 - [[fine_of()]] - `calls` [INFERRED]
 - [[span_3]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

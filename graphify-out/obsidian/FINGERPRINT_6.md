@@ -18,7 +18,7 @@ File [docs/reports/FINGERPRINT.md](vscode://file/C:/Users/3agamawy/fieldgeom/doc
 
 Recent commits:
 
-- 2026-12-09 · `53427179d` · The fingerprint covers freeform faces (viewer fixes, item 6)
+- 2026-12-09 · `9511bdf3d` · The fingerprint covers freeform faces (viewer fixes, item 6)
 - 2026-12-07 · `9b2e88876` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `bd8d11b17` · Docs: the fingerprint, its four marks and what was measured
 

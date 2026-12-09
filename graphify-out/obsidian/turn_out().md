@@ -32,7 +32,7 @@ FG_HD void turn_out(const Placed& s, float& x, float& y, float& z) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_3]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[Placed_2]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]

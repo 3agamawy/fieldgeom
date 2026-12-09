@@ -24,15 +24,16 @@ tags:
 >   before its commit): MSVC 476 of 477, the one failure an `fg view` test that expected the old
 >   processor line, fixed in its own commit and passed alone, the full MSVC run not repeated then;
 >   clang-cl 477 of 477. After item 11: MSVC 488 of 488, clang-cl 488 of 488.
-> - **Not met:** the bar on private part A drawn without the card still stands still up to 7.7 s
->   inside one step (mark: 5 s). The public parts meet it.
+> - **Not met:** on one of the owner's parts, drawn without the card, the bar still stands still up
+>   to 7.7 s inside one step (mark: 5 s). The public parts meet it.
 > - **Not verified:** F6 of `specs/FREEFORM_GPU.md` (needs an old build); item 1's "bit for bit" after
 >   the change to where an apex is decided (section below); `--listen` from a second computer through
->   the firewall rule; private part B (does not fit under the memory cap, 3 GB tonight).
-> - **Questions:** (1) private part A: the card refuses it ("a solid is not closed, or has a face
->   without a box") and the processor is slow: look into its model?
->   (2) More memory for the night runs, so that part B and the loose-corner box (over 3 GB) can be
->   drawn? (3) The test assembly leaves 7.9% of its points outside its bricks: should the bricks
+>   the firewall rule; another of the owner's parts (does not fit under the memory cap, 3 GB tonight).
+> - **Questions:** (1) one of the owner's parts: the card refuses it ("a solid is not closed, or has
+>   a face without a box") and the processor is slow: look into its model? Answered on 2026-12-09: a
+>   wrong side at a fold within the file's gaps was taken for a self-crossing, fixed in 0f3edd92c.
+>   (2) More memory for the night runs, so that large parts and the loose-corner box (over 3 GB) can
+>   be drawn? The cap is 10 GB since 2026-12-09. (3) The test assembly leaves 7.9% of its points outside its bricks: should the bricks
 >   cover more (item 9 section)? (4) Build the old version once to measure F6?
 >
 > **The table after each item**
@@ -74,9 +75,8 @@ tags:
 >   which comes from the boxes). The change to where an apex is decided came after this comparison,
 >   and the comparison was not repeated: "bit for bit" is only partly checked for item 1.
 > - Item 5 made the bound local on purpose (decision G50): the identity now holds each face's gap,
->   and the bounds near tight faces are narrower. What the plan asks to stay the same there is the
 >
-> *… 50 more lines in the source.*
+> *… 51 more lines in the source.*
 
 Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:1)
 <!-- context:end -->

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 15"
+community: "Community 276"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_276
 ---
 
 # Ran
@@ -27,10 +27,10 @@ struct Ran {
 
 ## Connections
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[code]] - `defines` [EXTRACTED]
-- [[err_2]] - `defines` [EXTRACTED]
-- [[out_3]] - `defines` [EXTRACTED]
-- [[run()_2]] - `references` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
+- [[code_3]] - `defines` [EXTRACTED]
+- [[err_3]] - `defines` [EXTRACTED]
+- [[out_6]] - `defines` [EXTRACTED]
+- [[run()_4]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_276

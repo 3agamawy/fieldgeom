@@ -22,7 +22,7 @@ FG_HD float larger(float a, float b) { return a < b ? b : a; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
 - [[brick_math.h]] - `contains` [EXTRACTED]
 - [[each_piece()]] - `calls` [INFERRED]
 - [[evaluate()_5]] - `calls` [INFERRED]

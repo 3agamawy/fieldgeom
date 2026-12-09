@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 249"
+community: "Community 196"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_196
 ---
 
 # .Chosen()
@@ -20,7 +20,7 @@ in [[engine.cpp]] · [src/api/engine.cpp:142](vscode://file/C:/Users/3agamawy/fi
   Chosen(GpuKeeper* keeper, const char* without, const std::shared_ptr<const Scene>& scene, Way way,
          unsigned threads, GpuUse& use) {
     if (keeper != nullptr) {
-      card = keeper->get(scene, way, threads, use.why);
+      card = keeper->get(scene, way, threads, use);
     } else {
       use.why = without;
     }
@@ -46,4 +46,4 @@ in [[engine.cpp]] · [src/api/engine.cpp:142](vscode://file/C:/Users/3agamawy/fi
 - [[shared_ptr_24]] - `references` [EXTRACTED]
 - [[use_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_196

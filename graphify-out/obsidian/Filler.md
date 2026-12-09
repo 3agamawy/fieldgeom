@@ -118,13 +118,13 @@ class Filler {
 - [[dot-low()]] - `method` [EXTRACTED]
 - [[dot-normal_of()]] - `method` [EXTRACTED]
 - [[dot-tip()]] - `method` [EXTRACTED]
-- [[dot-use()_4]] - `method` [EXTRACTED]
+- [[dot-use()_5]] - `method` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
 - [[Pieces]] - `references` [EXTRACTED]
 - [[Point_1]] - `method` [EXTRACTED]
 - [[Points]] - `contains` [EXTRACTED]
-- [[Tables_5]] - `references` [EXTRACTED]
+- [[Tables_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[chains_]] - `defines` [EXTRACTED]
@@ -132,6 +132,6 @@ class Filler {
 - [[mid_]] - `defines` [EXTRACTED]
 - [[pieces__2]] - `defines` [EXTRACTED]
 - [[uint32_t_25]] - `references` [EXTRACTED]
-- [[vector_116]] - `references` [EXTRACTED]
+- [[vector_119]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

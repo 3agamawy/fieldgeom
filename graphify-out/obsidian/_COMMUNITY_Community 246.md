@@ -15,13 +15,13 @@ Where its members come from:
 
 ## Members
 - [[Cell_1]] - code - src/mesh/surface.cpp
-- [[child_4]] - code - src/mesh/surface.cpp
+- [[child_3]] - code - src/mesh/surface.cpp
 - [[live]] - code - src/mesh/surface.cpp
 - [[near_6]] - code - src/mesh/surface.cpp
 - [[near_count]] - code - src/mesh/surface.cpp
-- [[x_13]] - code - src/mesh/surface.cpp
-- [[y_8]] - code - src/mesh/surface.cpp
-- [[z_9]] - code - src/mesh/surface.cpp
+- [[x_15]] - code - src/mesh/surface.cpp
+- [[y_12]] - code - src/mesh/surface.cpp
+- [[z_12]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Cell_1]] - degree 11, connects to 2 communities
+- [[Cell_1]] - degree 11, connects to 3 communities

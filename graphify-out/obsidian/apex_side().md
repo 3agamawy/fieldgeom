@@ -106,7 +106,7 @@ ApexSide apex_side(const Model& m, const FaceSet::Data& d,
 - [[ApexSide]] - `references` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Face_6]] - `references` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[add_ellipse()]] - `calls` [INFERRED]

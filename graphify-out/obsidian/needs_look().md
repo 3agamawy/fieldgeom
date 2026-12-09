@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 111"
+community: "Community 82"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_82
 ---
 
 # needs_look()
@@ -30,4 +30,4 @@ FG_HD bool needs_look(const PoseScore& o, const Later& l) { return l.floor < o.k
 - [[score_pose()]] - `calls` [EXTRACTED]
 - [[score_poses()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_82

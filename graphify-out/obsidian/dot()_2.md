@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 28"
-location: "L23"
+community: "Community 159"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_159
 ---
 
 # dot()
@@ -14,18 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:23)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:46)
 
 ```cpp
-constexpr double dot(Vec3 a, Vec3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+FG_HOT float dot(V a, V b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vec3]] - `references` [EXTRACTED]
-- [[inverse()_1]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
-- [[to_local()]] - `calls` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[V]] - `references` [EXTRACTED]
+- [[formula_edges.h]] - `contains` [EXTRACTED]
+- [[from_afar()]] - `calls` [EXTRACTED]
+- [[to_edge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_159

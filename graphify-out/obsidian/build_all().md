@@ -70,11 +70,11 @@ void build_all(Exec& run, const Tables& t, const Patches& patches, Tree<Exec>& t
 <!-- context:end -->
 
 ## Connections
-- [[dot-make()]] - `calls` [INFERRED]
+- [[dot-make()_1]] - `calls` [INFERRED]
 - [[Patches]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
-- [[View_15]] - `references` [EXTRACTED]
+- [[View_16]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[build_tree()]] - `calls` [EXTRACTED]

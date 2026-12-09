@@ -37,8 +37,8 @@ struct Context {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[identity_1]] - `defines` [EXTRACTED]
-- [[path_8]] - `defines` [EXTRACTED]
-- [[scale_2]] - `defines` [EXTRACTED]
+- [[path_9]] - `defines` [EXTRACTED]
+- [[scale_3]] - `defines` [EXTRACTED]
 - [[to_local_1]] - `defines` [EXTRACTED]
 - [[vector_70]] - `references` [EXTRACTED]
 

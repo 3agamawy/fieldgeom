@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 310"
-location: "L46"
+community: "Community 200"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_200
 ---
 
 # .in_parts()
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuEvaluator::in_parts` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:46)
+`fg::api::GpuEvaluator::in_parts` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:52)
 
 ```cpp
   static std::shared_ptr<GpuEvaluator> in_parts(std::shared_ptr<const compile::Program> program,
                                                 const brep::BrickOptions& options,
-                                                std::size_t limit, std::string& why);
+                                                std::size_t limit, std::string& why,
+                                                std::uint64_t& needed);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:129):
+Defined at [src/api/gpu_evaluator.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:143):
 
 ```cpp
 // The bricks of one solid where it was read, built here and taken to the card a part of space at a
@@ -30,7 +31,7 @@ Defined at [src/api/gpu_evaluator.cpp:129](vscode://file/C:/Users/3agamawy/field
 // what a part leaves (brep::split_bricks()), so nothing depends on the parts.
 std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
     std::shared_ptr<const compile::Program> program, const brep::BrickOptions& options,
-    std::size_t limit, std::string& why) {
+    std::size_t limit, std::string& why, std::uint64_t& needed) {
   const auto whole = brep::build_bricks(program->face_sets[0], options);
   if (whole == nullptr || whole->tables == nullptr) {
     why = "a solid is not closed, or has a face without a box";
@@ -43,6 +44,7 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
   int level = 0;
   std::size_t largest = 0;
   std::size_t all = 0;
+  std::size_t least = 0;  // the limit the finest cut tried would need
   for (int l = 1; l <= std::min(4, whole->shape.grid_level) && level == 0; ++l) {
     const std::vector<std::size_t> bytes = brep::part_bytes(*whole, l);
     if (bytes.empty()) {
@@ -50,6 +52,8 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
       return nullptr;
     }
     largest = *std::max_element(bytes.begin(), bytes.end());
+    const std::size_t base = 2 * (tables + largest);  // and the points, an eighth of the limit
+    least = std::max(base + (std::size_t{1} << 20), base + base / 7 + 1);
     if (2 * (tables + largest) + points <= limit) {
       level = l;
       for (const std::size_t b : bytes) all += b;
@@ -57,6 +61,7 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
   }
   if (level == 0) {
     why = "not even a part of the bricks fits in the memory of the graphics card";
+    needed = least;
     return nullptr;
   }
   std::shared_ptr<GpuEvaluator> out(new GpuEvaluator());
@@ -78,14 +83,15 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
 <!-- context:end -->
 
 ## Connections
-- [[dot-create()_2]] - `calls` [INFERRED]
+- [[dot-make()]] - `calls` [INFERRED]
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_26]] - `references` [EXTRACTED]
-- [[size_t_38]] - `references` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
+- [[shared_ptr_17]] - `references` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
 - [[table_bytes()]] - `calls` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_200

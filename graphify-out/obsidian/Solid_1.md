@@ -36,7 +36,7 @@ tags:
 - [[cards]] - `defines` [EXTRACTED]
 - [[set_1]] - `defines` [EXTRACTED]
 - [[shared_ptr_6]] - `references` [EXTRACTED]
-- [[slack]] - `defines` [EXTRACTED]
+- [[slack_1]] - `defines` [EXTRACTED]
 - [[vector_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

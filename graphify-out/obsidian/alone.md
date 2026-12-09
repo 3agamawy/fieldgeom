@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 325"
-location: "L40"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:40)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:54)
 
 ```cpp
   // One solid: what its gaps add at each place instead (docs/specs/P2.md, section 14). Null with

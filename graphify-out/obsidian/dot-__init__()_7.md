@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 176"
-location: "L961"
+community: "Community 199"
+location: "L1288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_199
 ---
 
 # .__init__()
@@ -14,30 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:961](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:961)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1288](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1288)
 
 ```python
-    def __init__(self, title, ap='AP214'):
-        self.title, self.ap = title, ap
-        self.items = []
-        self.next = 10
-        self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
-                     "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
-                     "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
-                     "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
-        app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
-        self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
-        if ap == 'AP203':
-            self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
-        else:
-            self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
+    def __init__(self, w, name, u, solids=(), indirect=False, uncertainty=1e-6):
+        self.w, self.name, self.u = w, name, u
+        self.pd, self.pds = w.product(name)
+        self.ctx = w.context(u, uncertainty)
+        self.origin = w.placement((0.0, 0.0, 0.0), Z, X)
+        self.items = [self.origin]
+        self.rep = w.reserve()
+        w.add("SHAPE_DEFINITION_REPRESENTATION(#%d,#%d)" % (self.pds, self.rep))
+        self.solids = []
+        self.extra_absr_items = []
+        self.absr = None
+        self.indirect = indirect
+        self.stated = uncertainty * u.len
+        for s in solids:
+            self.solids.append(emit_solid(w, s, u))
+        if solids and indirect:
+            self.absr = w.reserve()
+            w.add("SHAPE_REPRESENTATION_RELATIONSHIP('','',#%d,#%d)" % (self.rep, self.absr))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `calls` [EXTRACTED]
-- [[Writer_1]] - `method` [EXTRACTED]
+- [[Shape_3]] - `method` [EXTRACTED]
+- [[emit_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_199

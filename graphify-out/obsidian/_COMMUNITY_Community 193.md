@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[Edge_3]] - code - src/boundary/table.cpp
 - [[Use]] - code - src/boundary/table.cpp
-- [[array_7]] - code
+- [[array_5]] - code
 - [[c0]] - code - src/boundary/table.cpp
 - [[c1]] - code - src/boundary/table.cpp
 - [[carrier_1]] - code - src/boundary/table.cpp
-- [[curve_6]] - code - src/boundary/table.cpp
+- [[curve_9]] - code - src/boundary/table.cpp
 - [[forward_1]] - code - src/boundary/table.cpp
-- [[out_4]] - code - src/boundary/table.cpp
+- [[out_3]] - code - src/boundary/table.cpp
 - [[probe_1]] - code - src/boundary/table.cpp
 - [[t0_3]] - code - src/boundary/table.cpp
 - [[t1_3]] - code - src/boundary/table.cpp

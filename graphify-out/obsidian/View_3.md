@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 107"
-location: "L38"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:38)
+in [[data.ts]] · [apps/web/src/data.ts:40](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:40)
 
 ```text
 export interface View {

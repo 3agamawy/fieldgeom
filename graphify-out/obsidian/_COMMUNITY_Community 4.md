@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 44
 ---
 
 # Community 4
 
-**Members:** 45 nodes
+**Members:** 44 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,10 +17,9 @@ Where its members come from:
 - [[AXES]] - code - apps/web/src/workspace.tsx
 - [[BOUND_2]] - code - apps/web/src/look.ts
 - [[CAP]] - code - apps/web/src/look.ts
-- [[CLOSED_3]] - code - apps/web/src/data.ts
+- [[CLOSED_4]] - code - apps/web/src/data.ts
 - [[Camera]] - code - apps/web/src/viewport.ts
 - [[Chosen_1]] - code - apps/web/src/viewport.ts
-- [[Cut]] - code - apps/web/src/viewport.ts
 - [[FaceNumbers]] - code - apps/web/src/data.ts
 - [[HUE_GLSL]] - code - apps/web/src/look.ts
 - [[INSIDE_1]] - code - apps/web/src/look.ts
@@ -42,13 +41,13 @@ Where its members come from:
 - [[Sample_3]] - code - apps/web/src/data.ts
 - [[Spot_1]] - code - apps/web/src/workspace.tsx
 - [[bound()]] - code - apps/web/src/look.ts
-- [[closed_4]] - code - apps/web/src/workspace.tsx
+- [[closed_5]] - code - apps/web/src/workspace.tsx
 - [[drawings]] - code - apps/web/src/workspace.tsx
 - [[f()]] - code - apps/web/src/look.ts
 - [[faceLines()]] - code - apps/web/src/look.ts
 - [[hex()]] - code - apps/web/src/look.ts
 - [[hue()]] - code - apps/web/src/look.ts
-- [[kept_5]] - code - apps/web/src/workspace.tsx
+- [[kept_6]] - code - apps/web/src/workspace.tsx
 - [[len()]] - code - apps/web/src/look.ts
 - [[look.test.ts]] - code - apps/web/test/look.test.ts
 - [[look.ts]] - code - apps/web/src/look.ts
@@ -68,12 +67,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 107]]
-- 20 edges to [[_COMMUNITY_Community 252]]
-- 13 edges to [[_COMMUNITY_Community 98]]
-- 7 edges to [[_COMMUNITY_Community 277]]
+- 28 edges to [[_COMMUNITY_Community 107]]
+- 17 edges to [[_COMMUNITY_Community 252]]
+- 15 edges to [[_COMMUNITY_Community 98]]
+- 7 edges to [[_COMMUNITY_Community 248]]
+- 4 edges to [[_COMMUNITY_Community 277]]
 - 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
 - [[workspace.tsx]] - degree 61, connects to 6 communities

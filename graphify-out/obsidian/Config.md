@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 184"
-location: "L35"
+community: "Community 230"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_230
 ---
 
 # Config
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Config` · in [[service.h]] · [apps/service/service.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:35)
+`fg::service::Config` · in [[service.h]] · [apps/service/service.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:36)
 
 ```cpp
 struct Config {
@@ -23,6 +23,9 @@ struct Config {
   int port = 0;          // 0: any free one
   unsigned threads = 1;  // for the engine's jobs
   bool gpu = false;
+  // The bytes the bricks of all open files may take together. 0: learnt at the start
+  // (api::EngineConfig::gpu_memory).
+  std::uint64_t gpu_memory = 0;
   std::size_t most_bytes = std::size_t{512} << 20;  // of one file
 };
 ```
@@ -30,16 +33,20 @@ struct Config {
 
 ## Connections
 - [[dot-Impl()_1]] - `references` [EXTRACTED]
+- [[dot-configure()]] - `references` [EXTRACTED]
+- [[dot-configure()_1]] - `references` [EXTRACTED]
 - [[ServiceService()]] - `references` [EXTRACTED]
-- [[gpu]] - `defines` [EXTRACTED]
+- [[gpu_1]] - `defines` [EXTRACTED]
+- [[gpu_memory_1]] - `defines` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
 - [[listen]] - `defines` [EXTRACTED]
 - [[most_bytes]] - `defines` [EXTRACTED]
 - [[port_1]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[size_t_18]] - `references` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
-- [[threads]] - `defines` [EXTRACTED]
+- [[size_t_24]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
 - [[web_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_230

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L415"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::state` · in [[service.cpp]] · [apps/service/service.cpp:415](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:415)
+`fg::service::Service::Impl::state` · in [[service.cpp]] · [apps/service/service.cpp:417](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:417)
 
 ```cpp
   std::string state() {
@@ -52,6 +52,13 @@ tags:
       progress(work->job());
     }
     w.end_array();
+    // What the bricks of the open files take of what they may.
+    const api::MemoryUse m = engine->memory();
+    w.key("memory").begin_object(true);
+    w.key("used").count(m.used);
+    w.key("allowed").count(m.allowed);
+    w.key("from").text(m.from);
+    w.end_object();
     w.end_object();
     return w.take();
   }
@@ -63,6 +70,6 @@ tags:
 - [[Job]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

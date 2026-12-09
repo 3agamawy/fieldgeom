@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 34"
-location: "L401"
+community: "Community 334"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_334
 ---
 
 # bound_only
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:401](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:401)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:66)
 
 ```cpp
   std::uint32_t bound_only = 0;
@@ -22,6 +22,6 @@ in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:401](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Refused_1]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_334

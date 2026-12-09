@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 443 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 604 lines
 
 Recent commits:
 
-- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
-- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
@@ -33,7 +34,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (443 lines)
+> [!abstract]- Full source (604 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -52,6 +53,20 @@ Opening comment:
 > #include "fieldgeom/brep/face_set.h"
 > #include "fieldgeom/gpu/brick_engine.h"
 > #include "simulator.h"
+>
+> #ifdef _WIN32
+> #ifndef NOMINMAX
+> #define NOMINMAX
+> #endif
+> #ifndef WIN32_LEAN_AND_MEAN
+> #define WIN32_LEAN_AND_MEAN
+> #endif
+> #include <windows.h>
+> // After windows.h
+> #include <psapi.h>
+> #else
+> #include <unistd.h>
+> #endif
 >
 > namespace fg::api {
 > namespace {
@@ -165,7 +180,7 @@ Opening comment:
 > // what a part leaves (brep::split_bricks()), so nothing depends on the parts.
 > std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
 >     std::shared_ptr<const compile::Program> program, const brep::BrickOptions& options,
->     std::size_t limit, std::string& why) {
+>     std::size_t limit, std::string& why, std::uint64_t& needed) {
 >   const auto whole = brep::build_bricks(program->face_sets[0], options);
 >   if (whole == nullptr || whole->tables == nullptr) {
 >     why = "a solid is not closed, or has a face without a box";
@@ -178,6 +193,7 @@ Opening comment:
 >   int level = 0;
 >   std::size_t largest = 0;
 >   std::size_t all = 0;
+>   std::size_t least = 0;  // the limit the finest cut tried would need
 >   for (int l = 1; l <= std::min(4, whole->shape.grid_level) && level == 0; ++l) {
 >     const std::vector<std::size_t> bytes = brep::part_bytes(*whole, l);
 >     if (bytes.empty()) {
@@ -185,6 +201,8 @@ Opening comment:
 >       return nullptr;
 >     }
 >     largest = *std::max_element(bytes.begin(), bytes.end());
+>     const std::size_t base = 2 * (tables + largest);  // and the points, an eighth of the limit
+>     least = std::max(base + (std::size_t{1} << 20), base + base / 7 + 1);
 >     if (2 * (tables + largest) + points <= limit) {
 >       level = l;
 >       for (const std::size_t b : bytes) all += b;
@@ -192,6 +210,7 @@ Opening comment:
 >   }
 >   if (level == 0) {
 >     why = "not even a part of the bricks fits in the memory of the graphics card";
+>     needed = least;
 >     return nullptr;
 >   }
 >   std::shared_ptr<GpuEvaluator> out(new GpuEvaluator());
@@ -212,7 +231,16 @@ Opening comment:
 >
 > std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile::Program> program,
 >                                                    unsigned threads, std::string& why,
->                                                    std::uint64_t memory) {
+>                                                    std::uint64_t memory, std::uint64_t* needed) {
+>   std::uint64_t need = 0;
+>   const auto out = make(std::move(program), threads, why, memory, need);
+>   if (needed != nullptr) *needed = out == nullptr ? need : 0;
+>   return out;
+> }
+>
+> std::shared_ptr<GpuEvaluator> GpuEvaluator::make(std::shared_ptr<const compile::Program> program,
+>                                                  unsigned threads, std::string& why,
+>                                                  std::uint64_t memory, std::uint64_t& needed) {
 >   if (gpu::devices() == 0) {
 >     why = "there is no graphics card to use";
 >     return nullptr;
@@ -266,7 +294,7 @@ Opening comment:
 >     if (solids.back() == nullptr && one && gpu::short_of_memory(why)) {
 >       const std::string first = why;
 >       const double slack = out->impl_->slack;
->       out = in_parts(program, options, limit, why);
+>       out = in_parts(program, options, limit, why, needed);
 >       if (out == nullptr) {
 >         why = first + "; " + why;
 >         return nullptr;
@@ -275,7 +303,11 @@ Opening comment:
 >       out->impl_->leaf.push_back(0);
 >       break;
 >     }
->     if (solids.back() == nullptr) return nullptr;
+>     if (solids.back() == nullptr) {
+>       // More than what it was allowed, at least.
+>       if (gpu::short_of_memory(why)) needed = static_cast<std::uint64_t>(limit) + 1;
+>       return nullptr;
+>     }
 >     held += solids.back()->bytes();
 >   }
 >   if (out->impl_->whole == nullptr) {
@@ -435,14 +467,120 @@ Opening comment:
 >   return impl_->use;
 > }
 >
+> namespace {
+>
+> std::string megabytes(std::uint64_t bytes) {
+>   return std::to_string((bytes + (std::uint64_t{1} << 20) - 1) >> 20) + " MB";
+> }
+>
+> // What this process may still take: under the limit of the job object it runs in (tools/gentle.ps1
+> // makes one), else of the memory that is free. Less a margin for everything else it does: the
+> // reference, the drawings, the files.
+> std::uint64_t room_in_process(std::string& from) {
+>   std::uint64_t room = 0;
+> #ifdef _WIN32
+>   BOOL in_job = FALSE;
+>   JOBOBJECT_EXTENDED_LIMIT_INFORMATION job{};
+>   PROCESS_MEMORY_COUNTERS_EX mine{};
+>   mine.cb = sizeof mine;
+>   if (IsProcessInJob(GetCurrentProcess(), nullptr, &in_job) && in_job &&
+>       QueryInformationJobObject(nullptr, JobObjectExtendedLimitInformation, &job, sizeof job,
+>                                 nullptr) &&
+>       (job.BasicLimitInformation.LimitFlags & JOB_OBJECT_LIMIT_JOB_MEMORY) != 0 &&
+>       GetProcessMemoryInfo(GetCurrentProcess(), reinterpret_cast<PROCESS_MEMORY_COUNTERS*>(&mine),
+>                            sizeof mine)) {
+>     const std::uint64_t limit = job.JobMemoryLimit;
+>     room = limit > mine.PrivateUsage ? limit - mine.PrivateUsage : 0;
+>     from = "the limit of the job this program runs in";
+>   } else {
+>     MEMORYSTATUSEX status{};
+>     status.dwLength = sizeof status;
+>     if (GlobalMemoryStatusEx(&status)) room = status.ullAvailPhys;
+>     from = "the memory that was free at the start";
+>   }
+> #else
+>   const long pages = sysconf(_SC_AVPHYS_PAGES);
+>   const long size = sysconf(_SC_PAGESIZE);
+>   if (pages > 0 && size > 0) room = static_cast<std::uint64_t>(pages) * size;
+>   from = "the memory that was free at the start";
+> #endif
+>   // A quarter, and at least 512 MB, stays for the rest of the work.
+>   const std::uint64_t margin = std::max<std::uint64_t>(room / 4, std::uint64_t{512} << 20);
+>   return room > margin ? room - margin : 0;
+> }
+>
+> }  // namespace
+>
+> CardBudget::CardBudget(std::uint64_t given) {
+>   if (given != 0) {
+>     allowed_ = given;
+>     from_ = "given";
+>     return;
+>   }
+>   if (gpu::devices() == 0) {
+>     from_ = "there is no graphics card to use";
+>     return;
+>   }
+>   allowed_ = room_in_process(from_);
+>   const std::uint64_t card = room_on_card(0);
+>   if (card < allowed_) {
+>     allowed_ = card;
+>     from_ = "the memory the graphics card had free at the start";
+>   }
+> }
+>
+> MemoryUse CardBudget::use() const {
+>   const std::lock_guard<std::mutex> lock(mutex_);
+>   MemoryUse u;
+>   u.allowed = allowed_;
+>   u.from = from_;
+>   for (const auto& [who, bytes] : taken_) u.used += bytes;
+>   return u;
+> }
+>
+> std::uint64_t CardBudget::share() const {
+>   const MemoryUse u = use();
+>   return u.used < u.allowed ? (u.allowed - u.used) / 2 : 0;
+> }
+>
+> void CardBudget::take(const void* who, std::uint64_t bytes) {
+>   const std::lock_guard<std::mutex> lock(mutex_);
+>   taken_.emplace_back(who, bytes);
+> }
+>
+> void CardBudget::give_back(const void* who) {
+>   const std::lock_guard<std::mutex> lock(mutex_);
+>   std::erase_if(taken_, [who](const auto& t) { return t.first == who; });
+> }
+>
+> DesignBricks::~DesignBricks() { budget_->give_back(this); }
+>
 > std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 >   const std::lock_guard<std::mutex> lock(mutex_);
 >   if (!tried_) {
 >     tried_ = true;
+>     const std::lock_guard<std::mutex> one_at_a_time(budget_->building);
+>     const std::uint64_t share = budget_->share();
+>     const MemoryUse before = budget_->use();
 >     try {
->       made_ = GpuEvaluator::create(scene_->field(), threads_, why_, memory_);
+>       if (share == 0) {
+>         why_ = "no memory is left for its bricks";
+>         needed_ = 1;
+>       } else {
+>         made_ = GpuEvaluator::create(scene_->field(), threads_, why_, share, &needed_);
+>       }
 >     } catch (const std::bad_alloc&) {
->       why_ = "there is not enough memory for it";  // the reference needs far less
+>       why_ =
+>           "this program ran out of memory while making its bricks";  // the reference needs far less
+>     }
+>     if (made_ != nullptr) {
+>       // In parts of space, the card never holds more than the share at once.
+>       budget_->take(this, std::min(made_->use().memory, share));
+>     } else if (needed_ != 0) {
+>       why_ = "not enough memory for its bricks: they need at least " + megabytes(needed_) +
+>              ", and " + megabytes(share) + " of the " + megabytes(before.allowed) +
+>              " allowed could be given to them (" + megabytes(before.used) +
+>              " taken by other files). " + why_;
 >     }
 >   }
 >   if (made_ == nullptr) why = why_;
@@ -452,29 +590,53 @@ Opening comment:
 >   const std::lock_guard<std::mutex> lock(mutex_);
 >   return made_;
 > }
+> std::uint64_t DesignBricks::needed() const {
+>   const std::lock_guard<std::mutex> lock(mutex_);
+>   return needed_;
+> }
 >
 > std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
->                                               unsigned threads, std::string& why) {
+>                                               unsigned threads, GpuUse& use) {
 >   const std::lock_guard<std::mutex> lock(mutex_);
->   if (program_ != scene->program) {
->     kept_ = {};  // the room on the card first
->     bricks_ = std::make_shared<DesignBricks>(scene, threads, memory_);
->     program_ = scene->program;
+>   auto it = std::find_if(held_.begin(), held_.end(),
+>                          [&](const Held& h) { return h.program == scene->program; });
+>   if (it == held_.end()) {
+>     Held h;
+>     h.program = scene->program;
+>     h.bricks = std::make_shared<DesignBricks>(scene, threads, budget_);
+>     held_.push_back(std::move(h));
+>     it = held_.end() - 1;
 >   }
 >   const bool design = scene->faces != nullptr;
->   Kept& k = kept_[static_cast<std::size_t>(design ? way : Way::Faces)];
+>   Kept& k = it->kept[static_cast<std::size_t>(design ? way : Way::Faces)];
 >   if (!k.tried) {
 >     k.tried = true;
 >     if (design && way != Way::Faces) {
->       k.evaluator = FormulaEvaluator::create(scene, way == Way::Exact ? bricks_ : nullptr, threads,
->                                              card_, k.why);
+>       k.evaluator = FormulaEvaluator::create(scene, way == Way::Exact ? it->bricks : nullptr,
+>                                              threads, card_, k.why);
 >     }
 >     if (k.evaluator == nullptr && (!design || way != Way::Formula)) {
->       k.evaluator = bricks_->get(k.why);
+>       k.evaluator = it->bricks->get(k.why);
 >     }
 >   }
->   why = k.evaluator != nullptr ? "" : k.why;
+>   use.why = k.evaluator != nullptr ? "" : k.why;
+>   use.needed = k.evaluator != nullptr ? 0 : it->bricks->needed();
 >   return k.evaluator;
+> }
+>
+> void GpuKeeper::forget(const compile::Program* program) {
+>   std::vector<Held> gone;  // destroyed outside the lock
+>   {
+>     const std::lock_guard<std::mutex> lock(mutex_);
+>     for (auto it = held_.begin(); it != held_.end();) {
+>       if (it->program.get() == program) {
+>         gone.push_back(std::move(*it));
+>         it = held_.erase(it);
+>       } else {
+>         ++it;
+>       }
+>     }
+>   }
 > }
 >
 > }  // namespace fg::api
@@ -485,12 +647,21 @@ Opening comment:
 - [[dot-by_parts()]] - `contains` [EXTRACTED]
 - [[dot-create()_2]] - `contains` [EXTRACTED]
 - [[dot-eval()_1]] - `contains` [EXTRACTED]
+- [[dot-forget()_1]] - `contains` [EXTRACTED]
 - [[dot-get()_1]] - `contains` [EXTRACTED]
 - [[dot-get()_3]] - `contains` [EXTRACTED]
+- [[dot-give_back()]] - `contains` [EXTRACTED]
 - [[dot-in_parts()]] - `contains` [EXTRACTED]
 - [[dot-made()]] - `contains` [EXTRACTED]
+- [[dot-make()]] - `contains` [EXTRACTED]
+- [[dot-needed()]] - `contains` [EXTRACTED]
 - [[dot-range()_1]] - `contains` [EXTRACTED]
-- [[Clock_2]] - `contains` [EXTRACTED]
+- [[dot-share()]] - `contains` [EXTRACTED]
+- [[dot-take()_1]] - `contains` [EXTRACTED]
+- [[dot-use()]] - `contains` [EXTRACTED]
+- [[CardBudgetCardBudget()]] - `contains` [EXTRACTED]
+- [[Clock_3]] - `contains` [EXTRACTED]
+- [[DesignBricks~DesignBricks()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatoruse()]] - `contains` [EXTRACTED]
@@ -505,11 +676,16 @@ Opening comment:
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[impl__1]] - `contains` [EXTRACTED]
+- [[megabytes()]] - `contains` [EXTRACTED]
 - [[new]] - `imports` [EXTRACTED]
+- [[psapi]] - `imports` [EXTRACTED]
+- [[room_in_process()]] - `contains` [EXTRACTED]
 - [[room_on_card()]] - `contains` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[table_bytes()]] - `contains` [EXTRACTED]
+- [[unistd]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
+- [[windows]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

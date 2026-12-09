@@ -17,14 +17,14 @@ Where its members come from:
 - [[Edge]] - code - include/fieldgeom/prim/formula_edges.h
 - [[EdgeKind]] - code - include/fieldgeom/prim/formula_edges.h
 - [[FG_HOT_1]] - code
-- [[Point_2]] - code
-- [[at_12]] - code - include/fieldgeom/prim/formula_edges.h
-- [[axis_1]] - code - include/fieldgeom/prim/formula_edges.h
+- [[Point_3]] - code
+- [[at_13]] - code - include/fieldgeom/prim/formula_edges.h
+- [[axis_2]] - code - include/fieldgeom/prim/formula_edges.h
 - [[cos]] - code - include/fieldgeom/prim/formula_edges.h
-- [[dot()_1]] - code - include/fieldgeom/prim/formula_edges.h
+- [[dot()_2]] - code - include/fieldgeom/prim/formula_edges.h
 - [[edge_at()]] - code - include/fieldgeom/prim/formula_edges.h
 - [[edge_off()]] - code - include/fieldgeom/prim/formula_edges.h
-- [[face_7]] - code - include/fieldgeom/prim/formula_edges.h
+- [[face_8]] - code - include/fieldgeom/prim/formula_edges.h
 - [[formula_edges.h]] - code - include/fieldgeom/prim/formula_edges.h
 - [[from_afar()]] - code - include/fieldgeom/prim/formula_edges.h
 - [[from_edge()]] - code - include/fieldgeom/prim/formula_edges.h
@@ -32,7 +32,7 @@ Where its members come from:
 - [[kArc]] - code - include/fieldgeom/prim/formula_edges.h
 - [[kLine]] - code - include/fieldgeom/prim/formula_edges.h
 - [[kSpace]] - code - include/fieldgeom/prim/formula_edges.h
-- [[kind_11]] - code - include/fieldgeom/prim/formula_edges.h
+- [[kind_10]] - code - include/fieldgeom/prim/formula_edges.h
 - [[other]] - code - include/fieldgeom/prim/formula_edges.h
 - [[pad]] - code - include/fieldgeom/prim/formula_edges.h
 - [[radius_2]] - code - include/fieldgeom/prim/formula_edges.h
@@ -43,7 +43,7 @@ Where its members come from:
 - [[step_1]] - code - include/fieldgeom/prim/formula_edges.h
 - [[to_edge()]] - code - include/fieldgeom/prim/formula_edges.h
 - [[uint32_t_26]] - code
-- [[x_10]] - code - include/fieldgeom/prim/formula_edges.h
+- [[x_12]] - code - include/fieldgeom/prim/formula_edges.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -28,10 +28,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-make()]] - `calls` [INFERRED]
+- [[dot-make()_1]] - `calls` [INFERRED]
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
 - [[dot-swap()_1]] - `calls` [EXTRACTED]
-- [[dot-take()_4]] - `calls` [EXTRACTED]
+- [[dot-take()_5]] - `calls` [EXTRACTED]
 - [[dot-~OnCard()]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
 

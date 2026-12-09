@@ -17,7 +17,7 @@ File [docs/specs/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.
 
 Recent commits:
 
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
 - 2026-12-05 · `acdc58497` · docs: part 2d, what it builds and its pass criteria 30 to 35 (U22)
 - 2026-12-05 · `3d4ec6f41` · docs: step 2 starts, with fields without STEP and the feature layer

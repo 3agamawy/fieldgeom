@@ -37,6 +37,7 @@ void gpu_json(JsonWriter& w, const api::GpuUse& use) {
   }
   w.end_object();
   w.key("groups").count(use.groups);
+  w.key("needed").count(use.needed);  // left to the processor for memory: bytes, at least
   w.end_object();
 }
 ```

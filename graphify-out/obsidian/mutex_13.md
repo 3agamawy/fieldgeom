@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 54"
-location: "L238"
+community: "Community 278"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_278
 ---
 
 # mutex
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:238](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:238)
+in [[table.cpp]] · [src/boundary/table.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:56)
 
 ```cpp
-  mutable std::mutex mutex;
+  std::mutex mutex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JobCore]] - `defines` [EXTRACTED]
+- [[MemoryImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_278

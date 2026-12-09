@@ -22,7 +22,7 @@ class Memory;
 <!-- context:end -->
 
 ## Connections
-- [[dot-memory()]] - `references` [EXTRACTED]
+- [[dot-memory()_1]] - `references` [EXTRACTED]
 - [[DesignFaces]] - `references` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 

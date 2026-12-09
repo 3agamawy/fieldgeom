@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 364 lines
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 410 lines
 
 Recent commits:
 
-- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
-- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
-- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
-- 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
-- 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
+- 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
+- 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `3f84a12b6` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
+- 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
+- 2026-12-09 · `f310b7de0` · Say on the page what the GPU did, and why not
+- 2026-12-09 · `0fa70dc34` · Count a file's times from its own load, once
 - 2026-12-08 · `e046cb527` · web: a drawing goes on while another file is shown
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
@@ -36,7 +37,7 @@ Opening comment:
 //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
 ```
 
-> [!abstract]- Full source (364 lines)
+> [!abstract]- Full source (410 lines)
 > ```text
 > // The viewer as a person uses it: starts the service, opens the page in a real browser without a
 > // window, does everything the page offers and checks what it says. Pictures go to the output folder.
@@ -387,6 +388,52 @@ Opening comment:
 >     } finally {
 >       plain.removeAllListeners('exit');
 >       plain.kill();
+>     }
+>
+>     // With a limit for the bricks, a large file and then a small one: both on the card, the header
+>     // says how much they take, and closing one gives its memory back (plans/P6.md, item 1).
+>     const memoryText = () => run(`document.querySelector('#memory')?.innerText ?? ''`);
+>     const usedMb = async () => Number(/memory: ([0-9.]+) MB used of/.exec(await memoryText())?.[1]);
+>     const [tight, tightUrl] = await started(service, ['--web', web, '--no-open', '--gpu-memory', '11'], /(http:\S+)/, 'stdout');
+>     try {
+>       await send('Page.navigate', { url: tightUrl });
+>       await until(has('Drop a STEP file here'));
+>       await until(`/memory: 0\\.0 MB used of 11 MB allowed/.test(document.querySelector('#memory')?.innerText ?? '')`, 'the memory line');
+>       await open(resolve(data, 'step/bracket.stp'));
+>       await until(`${has('bracket.stp', 'aside h1')} && ${has('solid after')}`, 'the large solid under a limit');
+>       console.log('large under 11 MB:', await gpuShares('#gpu-solid'));
+>       await until(`!/memory: 0\\.0 MB/.test(document.querySelector('#memory')?.innerText ?? '')`, 'the memory it takes');
+>       const large = await usedMb();
+>       await open(resolve(data, 'step/box.stp'));
+>       await until(`${has('box.stp', 'aside h1')} && ${has('solid after')}`, 'the small solid after it');
+>       console.log('small after it:', await gpuShares('#gpu-solid'));
+>       for (let i = 0; i < 60 && (await usedMb()) <= large; ++i) await pause(100);
+>       const both = await usedMb();
+>       assert.ok(both > large && both <= 11, `both take their memory, within the limit: ${await memoryText()}`);
+>       await run(`document.querySelector('[aria-label="Close bracket.stp"]').click()`);
+>       for (let i = 0; i < 60 && (await usedMb()) >= both; ++i) await pause(100);
+>       const after = await usedMb();
+>       assert.ok(after < both, `closing the large file gives its memory back: ${await memoryText()}`);
+>       console.log(`memory: ${large} MB with the large file, ${both} MB with both, ${after} MB after closing the large`);
+>       assert.deepEqual(complaints, []);
+>     } finally {
+>       tight.removeAllListeners('exit');
+>       tight.kill();
+>     }
+>     // A file whose bricks cannot fit says how much they would need.
+>     const [tiny, tinyUrl] = await started(service, ['--web', web, '--no-open', '--gpu-memory', '1'], /(http:\S+)/, 'stdout');
+>     try {
+>       await send('Page.navigate', { url: tinyUrl });
+>       await until(has('Drop a STEP file here'));
+>       await open(resolve(data, 'step/bracket.stp'));
+>       await until(`${has('bracket.stp', 'aside h1')} && ${has('solid after')}`, 'the solid with too little memory');
+>       const line = await run(`document.querySelector('#gpu-solid')?.innerText ?? ''`);
+>       assert.match(line, /Processor only: not enough memory for its bricks, they would need at least [0-9.]+ MB/, line);
+>       console.log('too little memory:', line);
+>       assert.deepEqual(complaints, []);
+>     } finally {
+>       tiny.removeAllListeners('exit');
+>       tiny.kill();
 >     }
 >     console.log('every step worked');
 >   }

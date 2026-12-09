@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 140"
-location: "L376"
+community: "Community 162"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_162
 ---
 
 # timed()
@@ -14,32 +14,36 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:376](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:376)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:46)
 
 ```cpp
 template <class Work>
-double timed(std::size_t n, const Work& work) {
+double timed(unsigned threads, std::size_t n, const Work& work) {
   const Clock::time_point start = Clock::now();
   std::vector<std::thread> pool;
-  for (unsigned k = 0; k < kThreads; ++k) {
-    pool.emplace_back([&work, k, n] {
-      for (std::size_t i = k; i < n; i += kThreads) {
-        work(i);
-      }
-    });
+  const auto part = [&](std::size_t k) {
+    for (std::size_t i = k; i < n; i += threads) {
+      work(i);
+    }
+  };
+  for (unsigned k = 1; k < threads; ++k) {
+    pool.emplace_back(part, k);
   }
+  part(0);
   for (std::thread& t : pool) {
     t.join();
   }
-  return std::chrono::duration<double>(Clock::now() - start).count();
+  return since(start);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[measure()]] - `calls` [EXTRACTED]
+- [[make_runs()]] - `calls` [EXTRACTED]
 - [[run()_1]] - `calls` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
+- [[simulate()]] - `calls` [EXTRACTED]
+- [[since()_3]] - `calls` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
+- [[speed_check.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_162

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 230"
-location: "L44"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service` · in [[service.h]] · [apps/service/service.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:44)
+`fg::service::Service` · in [[service.h]] · [apps/service/service.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:48)
 
 ```cpp
 class Service {
@@ -44,16 +44,16 @@ class Service {
 - [[dot-Service()]] - `method` [EXTRACTED]
 - [[dot-banner()]] - `method` [EXTRACTED]
 - [[dot-key()_1]] - `method` [EXTRACTED]
-- [[dot-operator=()_6]] - `method` [EXTRACTED]
+- [[dot-operator=()_7]] - `method` [EXTRACTED]
 - [[dot-port()]] - `method` [EXTRACTED]
 - [[dot-start()]] - `method` [EXTRACTED]
 - [[dot-stop()]] - `method` [EXTRACTED]
 - [[dot-url()]] - `method` [EXTRACTED]
 - [[dot-wait()_1]] - `method` [EXTRACTED]
-- [[Impl_1]] - `references` [EXTRACTED]
+- [[Impl_2]] - `references` [EXTRACTED]
 - [[ServiceTest]] - `references` [EXTRACTED]
 - [[impl_]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_8]] - `references` [EXTRACTED]
+- [[unique_ptr_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

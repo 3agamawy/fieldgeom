@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 67"
-location: "L107"
+community: "Community 135"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_135
 ---
 
 # bytes
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:107)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:97)
 
 ```cpp
   std::uint64_t bytes = 0;
@@ -22,6 +22,6 @@ in [[service.cpp]] · [apps/service/service.cpp:107](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[Model_2]] - `defines` [EXTRACTED]
+- [[FileInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_135

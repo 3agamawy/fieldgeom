@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 286"
+community: "Community 270"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_270
 ---
 
 # look()
@@ -102,15 +102,15 @@ __device__ void look(const View& v, const Piece& piece, const double3& at, State
 <!-- context:end -->
 
 ## Connections
-- [[Piece_8]] - `references` [EXTRACTED]
+- [[Piece_7]] - `references` [EXTRACTED]
 - [[State]] - `references` [EXTRACTED]
 - [[View_2]] - `references` [EXTRACTED]
 - [[answer()]] - `calls` [EXTRACTED]
-- [[cross()_2]] - `calls` [EXTRACTED]
+- [[cross()_3]] - `calls` [EXTRACTED]
 - [[dot()_6]] - `calls` [EXTRACTED]
 - [[double3]] - `references` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
+- [[evaluate()_3]] - `calls` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[inside()_3]] - `calls` [EXTRACTED]
+- [[inside()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_270

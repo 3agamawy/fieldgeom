@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 122"
-location: "L62"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:62)
+in [[service.h]] · [apps/service/service.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:66)
 
 ```cpp
   std::unique_ptr<Impl> impl_;
 ```
 
-Defined at [apps/service/service.cpp:355](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:355):
+Defined at [apps/service/service.cpp:356](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:356):
 
 ```cpp
 struct Service::Impl {
@@ -28,6 +28,7 @@ struct Service::Impl {
     api::EngineConfig e;
     e.threads = std::max(1U, c.threads);
     e.gpu = c.gpu;
+    e.gpu_memory = c.gpu_memory;
     engine = api::Engine::create(e);
     routes();
   }
@@ -102,7 +103,6 @@ struct Service::Impl {
       w.key("name").text(m->name);
       w.key("bytes").count(m->bytes);
       progress(*m->load);
-    }
 ```
 <!-- context:end -->
 
@@ -131,28 +131,28 @@ struct Service::Impl {
 - [[dot-surface()_6]] - `method` [EXTRACTED]
 - [[dot-view()_2]] - `method` [EXTRACTED]
 - [[Config]] - `references` [EXTRACTED]
-- [[Engine_4]] - `references` [EXTRACTED]
+- [[Engine_3]] - `references` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Server_1]] - `references` [EXTRACTED]
 - [[Service]] - `defines` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[config_1]] - `defines` [EXTRACTED]
-- [[engine_3]] - `defines` [EXTRACTED]
+- [[engine_4]] - `defines` [EXTRACTED]
 - [[key]] - `defines` [EXTRACTED]
-- [[map_1]] - `references` [EXTRACTED]
+- [[map]] - `references` [EXTRACTED]
 - [[models]] - `defines` [EXTRACTED]
-- [[mutex_9]] - `defines` [EXTRACTED]
-- [[mutex_7]] - `references` [EXTRACTED]
+- [[mutex_10]] - `defines` [EXTRACTED]
+- [[mutex]] - `references` [EXTRACTED]
 - [[next]] - `defines` [EXTRACTED]
 - [[port]] - `defines` [EXTRACTED]
 - [[server]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[thread_3]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
-- [[uint64_t_38]] - `references` [EXTRACTED]
-- [[unique_ptr_16]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 - [[works]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

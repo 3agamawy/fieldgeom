@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 83"
+community: "Community 69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_69
 ---
 
 # unique_ptr
@@ -18,5 +18,6 @@ tags:
 
 ## Connections
 - [[load()_3]] - `references` [EXTRACTED]
+- [[on_gpu()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_69

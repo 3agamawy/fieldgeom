@@ -24,7 +24,7 @@ Where its members come from:
 - [[most]] - code - tests/boundary_test.cpp
 - [[other_bits]] - code - tests/boundary_test.cpp
 - [[side_11]] - code - tests/boundary_test.cpp
-- [[size_t_22]] - code
+- [[size_t_18]] - code
 - [[with_edges]] - code - tests/boundary_test.cpp
 - [[wrong_1]] - code - tests/boundary_test.cpp
 

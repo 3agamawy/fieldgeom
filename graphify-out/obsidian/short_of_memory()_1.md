@@ -25,6 +25,6 @@ bool short_of_memory(const std::string& why) {
 
 ## Connections
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

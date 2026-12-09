@@ -24,7 +24,7 @@ DesignFaces::DesignFaces(std::shared_ptr<const compile::Program> design, unsigne
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `references` [EXTRACTED]
+- [[Memory_6]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_12]] - `references` [EXTRACTED]

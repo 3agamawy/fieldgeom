@@ -61,6 +61,6 @@ ParseOutcome parse_arguments(int argc, char** argv) {
 ## Connections
 - [[ParseOutcome]] - `references` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_251

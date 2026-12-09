@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 254"
-location: "L125"
+community: "Community 200"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_200
 ---
 
 # .take()
@@ -14,19 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:125](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:125)
+`fg::api::CardBudget::take` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:77)
 
 ```cpp
-  bool take(char c) { return now() == c ? (++i_, true) : false; }
+  void take(const void* who, std::uint64_t bytes);
+```
+
+Defined at [src/api/gpu_evaluator.cpp:508](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:508):
+
+```cpp
+void CardBudget::take(const void* who, std::uint64_t bytes) {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  taken_.emplace_back(who, bytes);
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-atom()]] - `calls` [EXTRACTED]
-- [[dot-now()]] - `calls` [EXTRACTED]
-- [[dot-power()]] - `calls` [EXTRACTED]
-- [[dot-product()]] - `calls` [EXTRACTED]
-- [[dot-sum()]] - `calls` [EXTRACTED]
-- [[Formula_1]] - `method` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [INFERRED]
+- [[CardBudget]] - `method` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_200

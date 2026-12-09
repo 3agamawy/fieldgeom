@@ -17,11 +17,11 @@ Where its members come from:
 - [[dot-add()_4]] - code - bench/freeform_trial.cu
 - [[State]] - code - bench/freeform_trial.cu
 - [[best]] - code - bench/freeform_trial.cu
-- [[count_10]] - code - bench/freeform_trial.cu
-- [[hi_16]] - code - bench/freeform_trial.cu
-- [[lo_17]] - code - bench/freeform_trial.cu
+- [[count_13]] - code - bench/freeform_trial.cu
+- [[hi_17]] - code - bench/freeform_trial.cu
+- [[lo_18]] - code - bench/freeform_trial.cu
 - [[open_6]] - code - bench/freeform_trial.cu
-- [[side_17]] - code - bench/freeform_trial.cu
+- [[side_18]] - code - bench/freeform_trial.cu
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 286]]
+- 2 edges to [[_COMMUNITY_Community 270]]
 
 ## Top bridge nodes
 - [[State]] - degree 9, connects to 1 community

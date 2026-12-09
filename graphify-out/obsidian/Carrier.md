@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 38"
+community: "Community 74"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_74
 ---
 
 # Carrier
@@ -39,22 +39,22 @@ struct Carrier {
 - [[common_point()]] - `references` [EXTRACTED]
 - [[crossings()]] - `references` [EXTRACTED]
 - [[curves.h]] - `contains` [EXTRACTED]
-- [[f_2]] - `defines` [EXTRACTED]
+- [[f_4]] - `defines` [EXTRACTED]
 - [[fit()]] - `references` [EXTRACTED]
 - [[follow()_1]] - `references` [EXTRACTED]
 - [[followed()]] - `references` [EXTRACTED]
 - [[k_6]] - `defines` [EXTRACTED]
-- [[kind_22]] - `defines` [EXTRACTED]
+- [[kind_28]] - `defines` [EXTRACTED]
 - [[meet()_1]] - `references` [EXTRACTED]
 - [[normal()]] - `references` [EXTRACTED]
 - [[outline()_1]] - `references` [EXTRACTED]
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
 - [[plane_cylinder()]] - `references` [EXTRACTED]
-- [[r_5]] - `defines` [EXTRACTED]
+- [[r_6]] - `defines` [EXTRACTED]
 - [[roundness()]] - `references` [EXTRACTED]
 - [[same()_2]] - `references` [EXTRACTED]
 - [[settle()_2]] - `references` [EXTRACTED]
 - [[touching_point()]] - `references` [EXTRACTED]
 - [[value()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_74

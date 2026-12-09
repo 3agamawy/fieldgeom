@@ -35,12 +35,12 @@ class Share final : public JobContext {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Share()]] - `method` [EXTRACTED]
+- [[dot-Share()_1]] - `method` [EXTRACTED]
 - [[dot-cancelled()_2]] - `method` [EXTRACTED]
 - [[dot-report()_3]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[from_]] - `defines` [EXTRACTED]
+- [[from__1]] - `defines` [EXTRACTED]
 - [[to_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_152

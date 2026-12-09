@@ -18,9 +18,9 @@ Where its members come from:
 - [[Capsule_2]] - code - include/fieldgeom/compile/program.h
 - [[Cone_2]] - code - include/fieldgeom/compile/program.h
 - [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_17]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_15]] - code - include/fieldgeom/compile/program.h
 - [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_4]] - code - include/fieldgeom/compile/program.h
+- [[Plane_3]] - code - include/fieldgeom/compile/program.h
 - [[Revolve_1]] - code - include/fieldgeom/compile/program.h
 - [[Sphere_2]] - code - include/fieldgeom/compile/program.h
 - [[Sweep_3]] - code - include/fieldgeom/compile/program.h

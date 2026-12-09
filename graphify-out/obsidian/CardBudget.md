@@ -1,0 +1,62 @@
+---
+source_file: "src/api/gpu_evaluator.h"
+type: "code"
+community: "Community 142"
+location: "L70"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_142
+---
+
+# CardBudget
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::CardBudget` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:70)
+
+```cpp
+// The memory the bricks of all scenes of an engine share (EngineConfig::gpu_memory).
+class CardBudget {
+ public:
+  // `given`: EngineConfig::gpu_memory. 0: learnt now.
+  explicit CardBudget(std::uint64_t given);
+  MemoryUse use() const;
+  // What the next scene may take: half of what is left, so that the one after it finds room too.
+  std::uint64_t share() const;
+  void take(const void* who, std::uint64_t bytes);
+  void give_back(const void* who);
+  // Held while a scene's bricks are made, so that each sees what those before it took.
+  std::mutex building;
+
+ private:
+  std::uint64_t allowed_ = 0;
+  std::string from_;
+  mutable std::mutex mutex_;
+  std::vector<std::pair<const void*, std::uint64_t>> taken_;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-DesignBricks()]] - `references` [EXTRACTED]
+- [[dot-give_back()]] - `method` [EXTRACTED]
+- [[dot-share()]] - `method` [EXTRACTED]
+- [[dot-take()_1]] - `method` [EXTRACTED]
+- [[dot-use()]] - `method` [EXTRACTED]
+- [[DesignBricks]] - `references` [EXTRACTED]
+- [[GpuKeeper]] - `references` [EXTRACTED]
+- [[allowed_]] - `defines` [EXTRACTED]
+- [[building]] - `defines` [EXTRACTED]
+- [[from_]] - `defines` [EXTRACTED]
+- [[gpu_evaluator.h]] - `contains` [EXTRACTED]
+- [[mutex_2]] - `references` [EXTRACTED]
+- [[mutex__1]] - `defines` [EXTRACTED]
+- [[pair_4]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
+- [[taken_]] - `defines` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_142

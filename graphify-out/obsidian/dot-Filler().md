@@ -24,7 +24,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:249](vscode://file/C:/User
 ## Connections
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
-- [[Tables_5]] - `references` [EXTRACTED]
+- [[Tables_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brick_tables()]] - `calls` [EXTRACTED]
 

@@ -107,7 +107,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:485](vscode://file/C:/User
 - [[dot-has_ends()]] - `calls` [EXTRACTED]
 - [[dot-normal_of()]] - `calls` [EXTRACTED]
 - [[dot-tip()]] - `calls` [EXTRACTED]
-- [[dot-use()_4]] - `calls` [EXTRACTED]
+- [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]

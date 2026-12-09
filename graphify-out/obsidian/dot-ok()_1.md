@@ -31,12 +31,12 @@ tags:
 - [[dot-grow()_5]] - `calls` [INFERRED]
 - [[dot-in_pieces()]] - `calls` [INFERRED]
 - [[dot-keep()_2]] - `calls` [INFERRED]
-- [[dot-operator=()_4]] - `calls` [EXTRACTED]
+- [[dot-operator=()_5]] - `calls` [EXTRACTED]
 - [[dot-put()_4]] - `calls` [EXTRACTED]
 - [[dot-ready()]] - `calls` [INFERRED]
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[dot-swap()_1]] - `calls` [INFERRED]
-- [[dot-take()_4]] - `calls` [EXTRACTED]
+- [[dot-take()_5]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_131

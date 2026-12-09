@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 3"
+community: "Community 183"
 location: "L37"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_183
 ---
 
 # Queries: closest point, ray and sphere cast, engagement volume, collision, clearance
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:37](vscode://file/C:/Users/3agamawy/fiel
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [INFERRED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_183

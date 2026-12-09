@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w03-face-set.html"
 type: "concept"
-community: "Community 5"
+community: "Community 204"
 location: "L63"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_204
 ---
 
 # The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added
@@ -48,4 +48,4 @@ Groups it belongs to:
 - [[imgface-set.png]] - `references` [EXTRACTED]
 - [[interactivesw03-face-set.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_204

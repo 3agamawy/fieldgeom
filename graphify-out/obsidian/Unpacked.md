@@ -39,10 +39,10 @@ struct Unpacked {
 - [[dot-meta()]] - `method` [EXTRACTED]
 - [[dot-result()_2]] - `references` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[data_3]] - `defines` [EXTRACTED]
+- [[data_2]] - `defines` [EXTRACTED]
 - [[header_3]] - `defines` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[string_80]] - `references` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
 - [[unpack()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

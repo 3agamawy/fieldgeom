@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 137"
-location: "L35"
+community: "Community 133"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_133
 ---
 
 # slack
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[src/api/simulator.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:35)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:126)
 
 ```cpp
-    std::vector<std::shared_ptr<gpu::BrickEngine>> cards;  // or on every card
-    double slack = 0.0;
+  float allow;       // how much a decision beside a boundary may add to an error, in mm
+  float slack;       // how far off the file's own gaps may make a distance, in mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `defines` [EXTRACTED]
+- [[View]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_133

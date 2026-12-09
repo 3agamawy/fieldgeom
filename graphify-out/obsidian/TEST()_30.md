@@ -1,12 +1,12 @@
 ---
-source_file: "tests/core_test.cpp"
+source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 71"
-location: "L36"
+community: "Diagnostic Severity"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Diagnostic_Severity
 ---
 
 # TEST()
@@ -14,62 +14,83 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[core_test.cpp]] · [tests/core_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
+in [[api_test.cpp]] · [tests/api_test.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:83)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Vec3.Arithmetic`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
-- [`Vec3.CrossIsRightHanded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:49)
-- [`IVec3.CrossEnclosesTheCrossOfEveryPairOfPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:55)
-- [`Vec3.IsFinite`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:83)
-- [`Frame3.DefaultIsIdentity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:89)
-- [`Frame3.MakeFrameIsOrthonormalAndKeepsTheAxis`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:97)
-- [`Frame3.MakeFrameKeepsAnExactlyPerpendicularReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:120)
-- [`Frame3.MakeFrameRejectsBadInput`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:130)
-- [`Frame3.ComposeAndInverse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:145)
-- [`Frame3.AnyPerpendicular`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:172)
-- [`Diagnostics.KeepsOrderCountsAndCaps`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:191)
-- [`Diagnostics.SeverityNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:225)
-- [`JobContext.NullContextNeverCancels`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:231)
-- [`ByteSource.MemorySource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:237)
-- [`ByteSource.FileSource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:253)
-- [`ByteSource.BaseName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:289)
-- [`BrepModel.KindNamesAndExactness`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:296)
-- [`Sha256.StandardExamples`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:351)
-- [`Sha256.EveryLengthAroundABlockAndEveryWayOfFeedingIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:363)
+- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:83)
+- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:92)
+- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:112)
+- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:124)
+- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:133)
+- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:145)
+- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:156)
+- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:177)
+- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:188)
+- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:201)
+- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:225)
+- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:245)
+- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:267)
+- [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:288): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
+- [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:344): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
+- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:360)
+- [`Engine.AJobWithoutTheGraphicsCardSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:396): A job that the graphics card did not answer says why, so that the page can say it (plans/VIEWER_FIXES.md, item 3).
+- [`Engine.ACardWithLittleMemoryAnswersInGroupsWithTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:426): A card with too little memory for the bricks of a part takes them a part of the space at a time. The answers stay the same, bit for bit, and the card still gives most of them (plans/VIEWER_FIXES.md, item 4).
+- [`Engine.OpenFilesShareTheMemoryForBricksAndGiveItBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:480): The open files share the memory the engine may give to bricks (plans/P6.md, item 1). A large file takes no more than leaves room for a small one, files keep their bricks while others are asked about, and forgetting a file gives its memory back.
+- [`Engine.AFileThatDoesNotFitSaysWhatItWouldNeed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:546): A file whose bricks do not fit in what is left goes to the processor, and says how much it would need (plans/P6.md, item 1).
+- [`Engine.LearnsHowMuchMemoryItMayGiveToBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:568): Without a limit given, the engine learns one: from the job object it runs in, or else from the memory that is free (plans/P6.md, item 1).
+- [`Engine.ThePointsLeftToTheProcessorAreCountedByReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:580): Every point the card leaves to the processor is counted under one reason (plans/VIEWER_FIXES.md, item 9). A bound tighter than float32 can give leaves the answers it had as "wider than allowed".
+- [`Engine.TheGraphicsCardAnswersWithinTheBoundThatWasAllowed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:626): With a graphics card the answers are the reference's within the bound that was allowed, and name the same faces. Without `within_mm` they are the reference's, bit for bit.
+- [`Engine.ABoundHoldsTheGapsOfThePlaceAndNoOthers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:717): plans/VIEWER_FIXES.md, item 5 (E1, E2): one corner of the box is 0.01 mm off its edges. Near the opposite corner a bound holds no gap at all, on the processor and on the card; near the loose corner it holds twice the gap. The file is read as a client reads it.
+- [`Engine.ADesignedPartRunsOnTheGraphicsCard`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:791): A part that was designed here runs on the GPU as a solid from a file does, and gives the distances of the STEP version of the same part. A pocket with a rounded floor has no such version: there the processor is asked.
+- [`Engine.TwoDesignsAtOnceKeepTheirOwnFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:848): The card holds the formula of one design at a time. Jobs on two designs that run at once must not get each other's.
+- [`Engine.AToolIsCoveredByItsBalls`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:885): The balls of a tool cover it as well as they say, and stick out of it no more than they say.
+- [`Engine.SimulationsKeepTheFixtureAndTryManyVersions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:932): A fixture beside a part with many versions, on the GPU and on the processor. The versions in one call score as each of them does alone, from a fresh start. The fixture is prepared once.
+- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:1070)
+- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:1090): ----------------------------------------------------------------------------- queries
+- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:1121)
 <!-- context:end -->
 
 ## Connections
-- [[AnyPerpendicular]] - `references` [EXTRACTED]
-- [[Arithmetic]] - `references` [EXTRACTED]
-- [[BaseName]] - `references` [EXTRACTED]
-- [[BrepModel]] - `references` [EXTRACTED]
-- [[ByteSource]] - `references` [EXTRACTED]
-- [[ComposeAndInverse]] - `references` [EXTRACTED]
-- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - `references` [EXTRACTED]
-- [[CrossIsRightHanded]] - `references` [EXTRACTED]
-- [[DefaultIsIdentity]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
-- [[Frame3]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[IsFinite]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[KeepsOrderCountsAndCaps]] - `references` [EXTRACTED]
-- [[KindNamesAndExactness]] - `references` [EXTRACTED]
-- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - `references` [EXTRACTED]
-- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - `references` [EXTRACTED]
-- [[MakeFrameRejectsBadInput]] - `references` [EXTRACTED]
-- [[MemorySource]] - `references` [EXTRACTED]
-- [[NullContextNeverCancels]] - `references` [EXTRACTED]
-- [[SeverityNames]] - `references` [EXTRACTED]
-- [[Sha256]] - `references` [EXTRACTED]
-- [[StandardExamples]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bytes_of()]] - `calls` [EXTRACTED]
-- [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[random_vec()]] - `calls` [EXTRACTED]
-- [[uniform()_1]] - `calls` [EXTRACTED]
+- [[dot-import()_2]] - `calls` [EXTRACTED]
+- [[dot-info()_2]] - `calls` [EXTRACTED]
+- [[dot-share()]] - `calls` [INFERRED]
+- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
+- [[ABoundHoldsTheGapsOfThePlaceAndNoOthers]] - `references` [EXTRACTED]
+- [[ACardWithLittleMemoryAnswersInGroupsWithTheSameBits]] - `references` [EXTRACTED]
+- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
+- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
+- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - `references` [EXTRACTED]
+- [[ADesignedPartRunsOnTheGraphicsCard]] - `references` [EXTRACTED]
+- [[AFileThatDoesNotFitSaysWhatItWouldNeed]] - `references` [EXTRACTED]
+- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
+- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
+- [[AJobWithoutTheGraphicsCardSaysWhy]] - `references` [EXTRACTED]
+- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
+- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - `references` [EXTRACTED]
+- [[AToolIsCoveredByItsBalls]] - `references` [EXTRACTED]
+- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
+- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
+- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
+- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
+- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
+- [[Engine_13]] - `references` [EXTRACTED]
+- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
+- [[JobsRunSideBySide]] - `references` [EXTRACTED]
+- [[LearnsHowMuchMemoryItMayGiveToBricks]] - `references` [EXTRACTED]
+- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
+- [[OpenFilesShareTheMemoryForBricksAndGiveItBack]] - `references` [EXTRACTED]
+- [[Query]] - `references` [EXTRACTED]
+- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
+- [[SimulationsKeepTheFixtureAndTryManyVersions]] - `references` [EXTRACTED]
+- [[StatesHaveNames]] - `references` [EXTRACTED]
+- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
+- [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - `references` [EXTRACTED]
+- [[ThePointsLeftToTheProcessorAreCountedByReason]] - `references` [EXTRACTED]
+- [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - `references` [EXTRACTED]
+- [[api_test.cpp]] - `contains` [EXTRACTED]
+- [[data()_2]] - `calls` [EXTRACTED]
+- [[report_of()]] - `calls` [EXTRACTED]
+- [[some_points()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

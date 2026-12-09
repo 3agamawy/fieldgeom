@@ -22,7 +22,7 @@ inline bool is_primitive(Kind k) { return static_cast<int>(k) <= static_cast<int
 <!-- context:end -->
 
 ## Connections
-- [[Kind_8]] - `references` [EXTRACTED]
+- [[Kind_6]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 194"
-location: "L76"
+community: "Community 142"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_142
 ---
 
 # building
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:76)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:80)
 
 ```cpp
-  bool copied = false;       // the motions had to go to the card
-  double preparing = 0.0;    // seconds for the solids
-  double building = 0.0;     // for the versions
+  // Held while a scene's bricks are made, so that each sees what those before it took.
+  std::mutex building;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SimulationResult]] - `defines` [EXTRACTED]
+- [[CardBudget]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_142

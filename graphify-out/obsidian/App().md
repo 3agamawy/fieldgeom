@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/app.tsx"
 type: "code"
-community: "Community 252"
-location: "L9"
+community: "Community 248"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_248
 ---
 
 # App()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[app.tsx]] · [apps/web/src/app.tsx:9](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/app.tsx:9)
+in [[app.tsx]] · [apps/web/src/app.tsx:11](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/app.tsx:11)
 
 ```text
 function App() {
@@ -22,7 +22,16 @@ function App() {
   const [active, setActive] = useState<number | null>(null);
   const [error, setError] = useState('');
   const [over, setOver] = useState(false);
+  const [memory, setMemory] = useState<MemoryUse | undefined>(undefined);
   const input = useRef<HTMLInputElement>(null);
+
+  // What the bricks of the open files take of the memory they may, every two seconds.
+  useEffect(() => {
+    const look = () => api.state().then((s) => setMemory(s.memory), () => undefined);
+    look();
+    const timer = setInterval(look, 2000);
+    return () => clearInterval(timer);
+  }, []);
   const addMap = useRef<(file: File) => void>(null);
 
   const follow = useCallback(async (id: number) => {
@@ -88,17 +97,8 @@ function App() {
           {models.map((m) => (
             <span key={m.id} className={m.id === active ? 'tab on' : 'tab'}>
               <button onClick={() => setActive(m.id)} title={m.name}>{m.name}</button>
-              <button onClick={() => close(m.id)} aria-label={`Close ${m.name}`} title="Close: the program forgets the file">×</button>
-            </span>
-          ))}
-        </nav>
-        <a href="licenses.txt" target="_blank" className="dim">Licences</a>
-      </header>
-      {error && <div className="error" role="alert">{error}<button onClick={() => setError('')}>OK</button></div>}
-      {!shown && (
-        <div className="empty">
 ```
-*… 19 more lines: [apps/web/src/app.tsx:9-107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/app.tsx:9)*
+*… 29 more lines: [apps/web/src/app.tsx:11-119](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/app.tsx:11)*
 <!-- context:end -->
 
 ## Connections
@@ -106,6 +106,7 @@ function App() {
 - [[app.tsx]] - `contains` [EXTRACTED]
 - [[close()]] - `contains` [EXTRACTED]
 - [[loaded()]] - `calls` [EXTRACTED]
+- [[memoryLine()]] - `calls` [EXTRACTED]
 - [[opened()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_248

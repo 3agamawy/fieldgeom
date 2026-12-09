@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 60"
+community: "Community 260"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_260
 ---
 
 # TrimNode
@@ -31,13 +31,13 @@ struct TrimNode {
 - [[Patches]] - `references` [EXTRACTED]
 - [[Pieces]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
-- [[band_4]] - `defines` [EXTRACTED]
+- [[band_3]] - `defines` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
-- [[child_8]] - `defines` [EXTRACTED]
-- [[count_12]] - `defines` [EXTRACTED]
-- [[first_9]] - `defines` [EXTRACTED]
-- [[hi_19]] - `defines` [EXTRACTED]
-- [[lo_20]] - `defines` [EXTRACTED]
-- [[uint32_t_73]] - `references` [EXTRACTED]
+- [[child_4]] - `defines` [EXTRACTED]
+- [[count_8]] - `defines` [EXTRACTED]
+- [[first_7]] - `defines` [EXTRACTED]
+- [[hi_11]] - `defines` [EXTRACTED]
+- [[lo_12]] - `defines` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_260

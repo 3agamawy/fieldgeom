@@ -34,10 +34,10 @@ struct Part {
 - [[SideNode]] - `references` [EXTRACTED]
 - [[centre_2]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[nodes_2]] - `defines` [EXTRACTED]
-- [[pieces_2]] - `defines` [EXTRACTED]
+- [[nodes_3]] - `defines` [EXTRACTED]
+- [[pieces_1]] - `defines` [EXTRACTED]
 - [[side_nodes]] - `defines` [EXTRACTED]
 - [[sides_1]] - `defines` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

@@ -18,7 +18,7 @@ File [tests/mesh_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_
 
 Recent commits:
 
-- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
+- 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
@@ -393,8 +393,8 @@ Opening comment:
 ## Connections
 - [[Array_12]] - `imports` [EXTRACTED]
 - [[Drawn]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
-- [[TEST()_23]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
+- [[TEST()_26]] - `contains` [EXTRACTED]
 - [[Triangle]] - `contains` [EXTRACTED]
 - [[Watched]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -421,7 +421,7 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[triangle()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[volume()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

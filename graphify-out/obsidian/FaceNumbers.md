@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 4"
-location: "L90"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:90](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:90)
+in [[data.ts]] · [apps/web/src/data.ts:92](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:92)
 
 ```text
 // The numbers of a face of a file, in the model's frame and mm (apps/service/face.h).

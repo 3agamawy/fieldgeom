@@ -50,7 +50,7 @@ struct PatchSurface {
 - [[brute()]] - `references` [EXTRACTED]
 - [[du]] - `defines` [EXTRACTED]
 - [[dv]] - `defines` [EXTRACTED]
-- [[error_6]] - `defines` [EXTRACTED]
+- [[error_7]] - `defines` [EXTRACTED]
 - [[from_extrusion()]] - `references` [EXTRACTED]
 - [[from_revolution()]] - `references` [EXTRACTED]
 - [[from_spline()]] - `references` [EXTRACTED]
@@ -59,10 +59,10 @@ struct PatchSurface {
 - [[open_7]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[patches_of()]] - `references` [EXTRACTED]
-- [[point_at()]] - `references` [EXTRACTED]
-- [[points_18]] - `defines` [EXTRACTED]
+- [[point_at()_1]] - `references` [EXTRACTED]
+- [[points_16]] - `defines` [EXTRACTED]
 - [[rational_1]] - `defines` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[uint8_t_6]] - `references` [EXTRACTED]
+- [[vector_103]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

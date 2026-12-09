@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 66"
-location: "L38"
+community: "Community 48"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_48
 ---
 
 # slack
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:38)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:404](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:404)
 
 ```cpp
-  double slack;
+  std::vector<Vec3> points;  // near the solids, and near where they meet
+  double slack = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plan]] - `defines` [EXTRACTED]
+- [[Standing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_48

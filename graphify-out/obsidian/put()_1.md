@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/face.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 290"
-location: "L80"
+community: "Community 171"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_171
 ---
 
 # put()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:80)
+in [[service.cpp]] · [apps/service/service.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:99)
 
 ```cpp
 void put(JsonWriter& w, const Vec3& v) {
@@ -26,8 +26,8 @@ void put(JsonWriter& w, const Vec3& v) {
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[axis_json()]] - `calls` [EXTRACTED]
-- [[face.cpp]] - `contains` [EXTRACTED]
-- [[surface_json()]] - `calls` [EXTRACTED]
+- [[map_pack()]] - `calls` [EXTRACTED]
+- [[service.cpp]] - `contains` [EXTRACTED]
+- [[view_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_171

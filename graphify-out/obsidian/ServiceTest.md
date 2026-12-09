@@ -23,12 +23,15 @@ class ServiceTest : public ::testing::Test {
     fg::service::Config config;
     config.threads = 2;
     config.most_bytes = 4 << 20;
+    configure(config);
     service_ = std::make_unique<fg::service::Service>(config);
     ASSERT_TRUE(service_->start());
     http_ = std::make_unique<httplib::Client>("127.0.0.1", service_->port());
     http_->set_default_headers({{"X-FG-Key", service_->key()}});
     http_->set_read_timeout(60);
   }
+
+  virtual void configure(fg::service::Config&) {}
 
   std::string post(const std::string& path, const std::string& body, int expect = 200) {
     const auto r = http_->Post("/api/v1" + path, body, "application/octet-stream");
@@ -88,6 +91,7 @@ class ServiceTest : public ::testing::Test {
 
 ## Connections
 - [[dot-SetUp()]] - `method` [EXTRACTED]
+- [[dot-configure()_1]] - `method` [EXTRACTED]
 - [[dot-drop()]] - `method` [EXTRACTED]
 - [[dot-ended()]] - `method` [EXTRACTED]
 - [[dot-get()_6]] - `method` [EXTRACTED]
@@ -97,11 +101,12 @@ class ServiceTest : public ::testing::Test {
 - [[dot-result()_2]] - `method` [EXTRACTED]
 - [[Client]] - `references` [EXTRACTED]
 - [[Service]] - `references` [EXTRACTED]
+- [[ServiceCardTest]] - `inherits` [EXTRACTED]
 - [[TEST_F()]] - `references` [EXTRACTED]
 - [[http_]] - `defines` [EXTRACTED]
 - [[service_]] - `defines` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 - [[testingTest]] - `inherits` [EXTRACTED]
-- [[unique_ptr_14]] - `references` [EXTRACTED]
+- [[unique_ptr_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 230"
-location: "L52"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::wait` · in [[service.h]] · [apps/service/service.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:52)
+`fg::service::Service::wait` · in [[service.h]] · [apps/service/service.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:56)
 
 ```cpp
   bool start();  // false: the port is taken. Answers come from threads of its own
   void wait();   // until somebody calls stop()
 ```
 
-Defined at [apps/service/service.cpp:816](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:816):
+Defined at [apps/service/service.cpp:827](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:827):
 
 ```cpp
 void Service::wait() {
