@@ -37,7 +37,7 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(httplib)
 find_package(Threads REQUIRED)
 
-add_library(fg_service_lib STATIC service/service.cpp)
+add_library(fg_service_lib STATIC service/service.cpp service/face.cpp)
 target_include_directories(fg_service_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/service)
 target_include_directories(fg_service_lib SYSTEM PUBLIC ${httplib_SOURCE_DIR})
 target_link_libraries(fg_service_lib PUBLIC fg_cli Threads::Threads)

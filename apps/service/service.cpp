@@ -14,6 +14,7 @@
 #include <utility>
 #include <vector>
 
+#include "face.h"
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/core/json.h"
 #include "fieldgeom/core/json_value.h"
@@ -509,6 +510,26 @@ struct Service::Impl {
     return w.take();
   }
 
+  // The numbers of a face that results name, by its number there (plans/VIEWER_FIXES.md, item 10).
+  static std::string face(Model& m, const Request& q) {
+    const std::shared_ptr<const api::Scene> scene = m.solid();
+    std::size_t number = 0;
+    const std::string text = q.get_param_value("patch");
+    const auto [end, error] = std::from_chars(text.data(), text.data() + text.size(), number);
+    if (error != std::errc{} || end != text.data() + text.size() || number == 0) {
+      throw Refused(400, "patch is not the number of a face");
+    }
+    eval::PatchId patch;
+    {
+      const std::lock_guard<std::mutex> lock(m.mutex);
+      if (number > m.table.list().size()) throw Refused(404, "no result has named that face yet");
+      patch = m.table.list()[number - 1];
+    }
+    JsonWriter w;
+    if (!face_json(*scene, patch, w)) throw Refused(404, "that face is not a face of the file");
+    return w.take();
+  }
+
   std::string probe(Model& m, const Request& q) {
     const std::shared_ptr<const api::Scene> scene = m.solid();
     const JsonValue in = body_of(q);
@@ -729,6 +750,8 @@ struct Service::Impl {
     server.Get(model + "/view", json([this](const Request& q) { return view(*find(models, q)); }));
     server.Get(model + "/patches",
                json([this](const Request& q) { return patches(*find(models, q), q); }));
+    server.Get(model + "/face",
+               json([this](const Request& q) { return face(*find(models, q), q); }));
     server.Post(model + "/probe",
                 json([this](const Request& q) { return probe(*find(models, q), q); }));
     server.Post(model + "/pick",

@@ -3,8 +3,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode, RefObject } from 'react';
 
 import { CLOSED, api, finished } from './data.ts';
-import type { JobStatus, Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
-import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, mm, niceStep, plane, point, readPoint } from './look.ts';
+import type { FaceNumbers, JobStatus, Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
+import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, faceLines, mm, niceStep, plane, point, readPoint } from './look.ts';
 import { gpuLine } from './gpu.ts';
 import type { GpuUse } from './gpu.ts';
 import { Report, Tree } from './panels.tsx';
@@ -93,7 +93,7 @@ function Swatch({ colour, children }: { colour: string; children: ReactNode }) {
 }
 
 // The engine's answer about one place.
-interface Spot { sample: Sample; what: string; from?: Vec; certain: boolean; within?: number }
+interface Spot { sample: Sample; what: string; from?: Vec; certain: boolean; within?: number; numbers?: FaceNumbers }
 
 function Readout({ spot }: { spot: Spot }) {
   const s = spot.sample;
@@ -114,6 +114,8 @@ function Readout({ spot }: { spot: Spot }) {
       {s.part && <tr><th>Part</th><td>{s.part}{s.occurrence && <span className="dim"> at {s.occurrence}</span>}</td></tr>}
       {s.node && <tr><th>Made by</th><td>{s.node.name || s.node.kind} <span className="dim">({s.node.kind}, node {s.node.id})</span></td></tr>}
       {s.feature && <tr><th>Feature</th><td>{s.feature.name || s.feature.kind} {s.feature.role}</td></tr>}
+      {spot.numbers && <tr><th>The face</th>
+        <td id="face-numbers">{faceLines(spot.numbers).map((line, i) => <div key={i}>{line}</div>)}</td></tr>}
       {s.closest && <tr><th>Nearest surface point</th><td className="mono">{point(s.closest)}</td></tr>}
       {step && <tr><th>From the spot before</th>
         <td className="mono">{mm(Math.hypot(...step))} mm<div className="dim">{point(step)}</div></td></tr>}
@@ -346,6 +348,11 @@ export function Workspace({ model, addMap, fail }: {
       const s = p.sample!;
       setChosen({ part: s.part_index, face: s.face?.index, patch: p.patch });
       say({ sample: s, what: p.cut ? 'On the cut, inside the material' : 'On the surface', certain: p.certain, within: p.within });
+      // The numbers of a face of the file, when they come, while this spot is still shown.
+      if (!p.cut && s.face && p.patch) {
+        const numbers = await api.face(model, p.patch);
+        setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+      }
     } catch (e) {
       wrong(e);
     } finally {

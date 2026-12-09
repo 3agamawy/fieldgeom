@@ -136,7 +136,13 @@ try {
     const drawing = () => run(`fetch('/api/v1/state').then((r) => r.json()).then((s) => s.jobs.filter((j) => j.kind === 'surface').map((j) => j.id))`);
     await open(resolve(data, 'step/assembly_nauo.stp'));
     await until(has('Drawing the solid'), 'a drawing that takes a while');
-    const [slow] = await drawing();
+    // The page says so before the service has the job: wait for it there.
+    let [slow] = await drawing();
+    for (let i = 0; i < 100 && slow === undefined; ++i) {
+      await pause(50);
+      [slow] = await drawing();
+    }
+    assert.ok(slow !== undefined, 'the service draws the first file');
     await open(resolve(data, 'step/bracket.stp'));
     await until(has('solid after'), 'the solid');
     console.log('bracket:', await times());
@@ -206,12 +212,26 @@ try {
     await click(0.5, 0.5);
     await until(has('On the surface', '#readout'));
     assert.match(await readout(), /,\s+12\.7\s/);
+    // The numbers of the picked face (plans/VIEWER_FIXES.md, item 10).
+    await until(has('Plane through', '#face-numbers'), 'the numbers of the top');
+    assert.match(await readout(), /12\.7, facing 0,\s+0,\s+1/);
     await run(`document.querySelector('[aria-label="A place to ask about"]').focus()`);
     await send('Input.insertText', { text: '20 15 3' });
     await press('Probe');
     await until(has('-3 mm', '#readout'), 'the probe');
     assert.match(await readout(), /From the spot before/);
     await picture('7_probe');
+
+    // A cylinder of radius 7.5 mm, seen along x: the face in the middle says its radius.
+    await open(resolve(data, 'step/cylinder_seam.stp'));
+    await until(`${has('cylinder_seam.stp', 'aside h1')} && ${has('solid after')}`, 'the cylinder');
+    await press('x', 'fieldset:nth-child(2)');
+    await click(0.5, 0.5);
+    await until(has('radius 7.5 mm, diameter 15 mm', '#face-numbers'), 'the radius of the cylinder');
+    console.log('cylinder face:', (await run(`document.querySelector('#face-numbers').innerText`)).replace(/\n/g, ' | '));
+    await picture('7_face');
+    await run(`document.querySelector('[aria-label="Close cylinder_seam.stp"]').click()`);
+    await until(`!${has('cylinder_seam.stp', 'nav')}`, 'the cylinder closed');
 
     // An STL that is 0.1 mm too high on one half.
     const z = 12.7;
@@ -235,6 +255,9 @@ try {
     assert.ok(await run(`document.querySelectorAll('#not-read .issue').length > 0`));
     await pause(1500);
     await picture('9_not_read');
+    // Closed again: this test may have little memory (tools/gentle.ps1).
+    await run(`document.querySelector('[aria-label="Close box_missing_face.stp"]').click()`);
+    await until(`!${has('box_missing_face.stp', 'nav')}`, 'the box without a face closed');
 
     // The loosest seams of a file with a corner off its edges (plans/VIEWER_FIXES.md, item 5, E4).
     await open(resolve(data, 'step/box_displaced_vertex.stp'));
@@ -288,19 +311,20 @@ try {
     for (const name of ['cylinder_seam.stp', 'torus.stp']) {
       await run(`document.querySelector('[aria-label="Close ${name}"]').click()`);
     }
-    for (let i = 0; i < 40 && (await count()) !== 5; ++i) await pause(50);
+    // Open: the bracket, the box, the assembly and the design.
+    for (let i = 0; i < 40 && (await count()) !== 4; ++i) await pause(50);
 
     // Closed means gone, and a reload finds what is still open.
-    assert.equal(await count(), 5);
-    await run(`document.querySelector('[aria-label="Close milled_part.shape.json"]').click()`);
-    for (let i = 0; i < 40 && (await count()) !== 4; ++i) await pause(50);
     assert.equal(await count(), 4);
+    await run(`document.querySelector('[aria-label="Close milled_part.shape.json"]').click()`);
+    for (let i = 0; i < 40 && (await count()) !== 3; ++i) await pause(50);
+    assert.equal(await count(), 3);
     // A finished solid stays with the service while its file is open: after a reload it is shown,
     // not drawn again (item 7).
     const solids = await drawing();
     assert.ok(solids.length > 0, 'the service keeps the finished solids of open files');
     await send('Page.reload');
-    await until(`document.querySelectorAll('.tab').length === 4`);
+    await until(`document.querySelectorAll('.tab').length === 3`);
     await until(`document.querySelector('#gpu-solid') !== null`, 'the solid after a reload');
     assert.deepEqual((await drawing()).filter((id) => !solids.includes(id)), [], 'nothing is drawn again');
     assert.deepEqual(complaints, []);

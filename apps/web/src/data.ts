@@ -86,6 +86,18 @@ export interface Sample {
 export interface Pick {
   hit: boolean; certain: boolean; cut: boolean; within?: number; patch?: number; sample?: Sample;
 }
+// The numbers of a face of a file, in the model's frame and mm (apps/service/face.h).
+export interface FaceNumbers {
+  id: number; name: string; part: string; path: string; placed: boolean;
+  surface: {
+    kind: string; point?: Vec; normal?: Vec; axis?: { point: Vec; direction: Vec }; radius?: number;
+    diameter?: number; half_angle?: number; half_angle_degrees?: number; radius_at_axis_point?: number;
+    apex?: Vec; radii_at_ends?: number[]; centre?: Vec; major_radius?: number; minor_radius?: number;
+    degrees?: number[]; counts?: number[]; rational?: boolean; direction?: Vec; curve?: string;
+  };
+  edges: { id: number; kind: string; length?: number; radius?: number; diameter?: number; radii?: number[]; measured_within?: number }[];
+  neighbours: { id: number; surface: string }[];
+}
 
 // ---------------------------------------------------------------------------- binary results
 type Numbers = Float64Array | Float32Array | Uint32Array | Uint8Array | Int8Array;
@@ -139,6 +151,8 @@ export const api = {
     (await post<{ points: Sample[] }>(`models/${model}/probe`, { points: [point] })).points[0]!,
   pick: (model: number, ray: { origin: Vec; direction: Vec; keep?: { point: Vec; normal: Vec } }) =>
     post<Pick>(`models/${model}/pick`, ray),
+  // A face by its number in the results.
+  face: (model: number, patch: number) => json<FaceNumbers>(`models/${model}/face?patch=${patch}`),
   surface: (model: number) => post<{ id: number }>(`models/${model}/surface`, {}),
   slice: (model: number, s: SliceRequest) => post<{ id: number }>(`models/${model}/slice`, s),
   deviation: (model: number, file: File) =>

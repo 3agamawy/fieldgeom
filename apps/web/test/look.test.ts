@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { unpack } from '../src/data.ts';
-import { bound, hue, mm, niceStep, plane, point, readPoint, seamLine, tree } from '../src/look.ts';
+import { bound, faceLines, hue, mm, niceStep, plane, point, readPoint, seamLine, tree } from '../src/look.ts';
 
 test('a pack comes apart as apps/service/pack.h puts it together', () => {
   let header = JSON.stringify({
@@ -75,4 +75,34 @@ test('a seam says its edge, its faces and its gap, never rounded to nothing', ()
   assert.equal(seamLine({ part: 0, edge: 12, faces: [3, 4], gap: 0.01 }), 'edge #12 between faces #3 and #4: 0.01 mm');
   assert.equal(seamLine({ part: 0, edge: 7, faces: [9], gap: 2.5e-7 }), 'edge #7 of face #9: 0.00000025 mm');
   assert.equal(seamLine({ part: 1, edge: 7, faces: [], gap: 3e-12 }, 'pin'), 'pin: edge #7: 3.0e-12 mm');
+});
+
+test('a picked face says its numbers as the file gives them', () => {
+  const edges = [
+    { id: 20, kind: 'circle', radius: 7.5, diameter: 15, length: 47.12388980384689 },
+    { id: 21, kind: 'line', length: 22 },
+    { id: 22, kind: 'b_spline', length: 3.25, measured_within: 1e-4 },
+  ];
+  const neighbours = [{ id: 30, surface: 'plane' }, { id: 31, surface: 'plane' }];
+  const base = { id: 12, name: '', part: 'cylinder', path: '', placed: false, edges, neighbours };
+  const cylinder = faceLines({ ...base, surface: { kind: 'cylinder', axis: { point: [5, -3, 2], direction: [0, 0, 1] }, radius: 7.5, diameter: 15 } });
+  assert.deepEqual(cylinder, [
+    'Cylinder, radius 7.5 mm, diameter 15 mm',
+    'Axis through 5,  -3,  2 along 0,  0,  1',
+    'Edges: circle #20 radius 7.5 mm (47.12389 mm long), line #21 22 mm long, b_spline #22 about 3.25 mm long',
+    'Next to faces #30 (plane), #31 (plane)',
+  ]);
+  const cone = faceLines({ ...base, edges: [], neighbours: [], surface: {
+    kind: 'cone', axis: { point: [0, 0, 0], direction: [0, 0, 1] }, half_angle: 0.3217505543966422,
+    half_angle_degrees: 18.43494882292201, radius_at_axis_point: 6, apex: [0, 0, -18], radii_at_ends: [6, 11] } });
+  assert.equal(cone[0], 'Cone, half angle 18.434949°, radii 6 mm and 11 mm at its ends');
+  assert.equal(cone[1], 'Axis through 0,  0,  0 along 0,  0,  1, apex at 0,  0,  -18');
+  const plane = faceLines({ ...base, edges: [], neighbours: [], surface: { kind: 'plane', point: [0, 0, 12.7], normal: [0, 0, 1] } });
+  assert.deepEqual(plane, ['Plane through 0,  0,  12.7, facing 0,  0,  1']);
+  const torus = faceLines({ ...base, edges: [], neighbours: [], surface: { kind: 'torus', axis: { point: [0, 0, 5], direction: [0, 0, 1] }, major_radius: 20, minor_radius: 6 } });
+  assert.equal(torus[0], 'Torus, radii 20 mm and 6 mm');
+  const sphere = faceLines({ ...base, edges: [], neighbours: [], surface: { kind: 'sphere', centre: [1, 2, 3], radius: 12.5, diameter: 25 } });
+  assert.equal(sphere[0], 'Sphere, radius 12.5 mm, diameter 25 mm, centre 1,  2,  3');
+  const spline = faceLines({ ...base, edges: [], neighbours: [], placed: true, surface: { kind: 'b_spline', degrees: [3, 2], counts: [8, 6], rational: true } });
+  assert.deepEqual(spline, ['B-spline surface, degrees 3 and 2, 8 by 6 control points, with weights', "Moved from the part's own frame to the model's"]);
 });
