@@ -89,7 +89,7 @@ Tally compare(const std::string& name, const Bricks& b, const std::vector<Vec3>&
 - [[Tally_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
+- [[vector_94]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

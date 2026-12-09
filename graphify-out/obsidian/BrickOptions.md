@@ -49,8 +49,8 @@ struct BrickOptions {
 - [[most_error]] - `defines` [EXTRACTED]
 - [[motion_options()]] - `references` [EXTRACTED]
 - [[simulate()]] - `references` [EXTRACTED]
-- [[threads_4]] - `defines` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[threads]] - `defines` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 - [[worth]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

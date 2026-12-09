@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 44"
+community: "Community 4"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # INSIDE
@@ -27,4 +27,4 @@ export const INSIDE: [Rgb, Rgb] = [hex('a9c6f7'), hex('163482')];
 - [[viewport.ts]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

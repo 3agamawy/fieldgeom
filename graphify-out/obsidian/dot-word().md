@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 268"
+community: "Community 254"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_254
 ---
 
 # .word()
@@ -28,6 +28,6 @@ in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:126](vsco
 ## Connections
 - [[dot-atom()]] - `calls` [EXTRACTED]
 - [[Formula_1]] - `method` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_254

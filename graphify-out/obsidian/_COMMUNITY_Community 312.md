@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Foot]] - code - include/fieldgeom/brep/kernel.h
 - [[apex_2]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_5]] - code - include/fieldgeom/brep/kernel.h
+- [[distance_2]] - code - include/fieldgeom/brep/kernel.h
 - [[normal_4]] - code - include/fieldgeom/brep/kernel.h
 - [[point_8]] - code - include/fieldgeom/brep/kernel.h
 - [[side_15]] - code - include/fieldgeom/brep/kernel.h
@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes

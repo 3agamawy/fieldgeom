@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 88"
-location: "L437"
+location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::import_file` · in [[engine.cpp]] · [src/api/engine.cpp:437](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:437)
+`fg::api::Engine::import_file` · in [[engine.cpp]] · [src/api/engine.cpp:458](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:458)
 
 ```cpp
 std::unique_ptr<ImportJob> Engine::import_file(const std::string& path,
@@ -31,13 +31,12 @@ std::unique_ptr<ImportJob> Engine::import_file(const std::string& path,
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_5]] - `calls` [EXTRACTED]
 - [[dot-import()]] - `calls` [EXTRACTED]
 - [[Engine_1]] - `method` [EXTRACTED]
 - [[ImportJob]] - `references` [EXTRACTED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_105]] - `references` [EXTRACTED]
+- [[string_92]] - `references` [EXTRACTED]
 - [[unique_ptr]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

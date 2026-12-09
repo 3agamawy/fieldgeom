@@ -94,11 +94,11 @@ in [[table.cpp]] · [src/boundary/table.cpp:178](vscode://file/C:/Users/3agamawy
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[dot-side()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[Leaf_7]] - `references` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()_2]] - `calls` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
-- [[unit()_5]] - `calls` [INFERRED]
+- [[unit()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

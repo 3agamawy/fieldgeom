@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/viewport.ts"
 type: "code"
-community: "Community 44"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # viewport.ts
@@ -450,7 +450,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_3]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
 - [[CAP]] - `imports` [EXTRACTED]
 - [[Camera]] - `contains` [EXTRACTED]
 - [[Chosen_1]] - `contains` [EXTRACTED]
@@ -480,4 +480,4 @@ Opening comment:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

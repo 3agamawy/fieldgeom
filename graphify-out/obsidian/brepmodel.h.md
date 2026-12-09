@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 284"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_87
 ---
 
 # brep/model.h
@@ -266,7 +266,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[BSplineCurve]] - `contains` [EXTRACTED]
 - [[BSplineSurface]] - `contains` [EXTRACTED]
 - [[CoEdge]] - `contains` [EXTRACTED]
@@ -303,7 +303,7 @@ Opening comment:
 - [[table.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_87

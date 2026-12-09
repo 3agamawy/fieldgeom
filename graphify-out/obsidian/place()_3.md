@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 38"
-location: "L478"
+community: "Diagnostics Counts"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Diagnostics_Counts
 ---
 
 # place()
@@ -14,29 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:478](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:478)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:147](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:147)
 
 ```cpp
-// ----------------------------------------------------------------------------- the basics
-std::string place(const Vec3& p) {
-  char text[96];
-  std::snprintf(text, sizeof text, "(%.4f, %.4f, %.4f)", p.x, p.y, p.z);
-  return text;
+NodeId place(Graph& g, NodeId n, const Frame3& f, double scale) {
+  const NodeId moved = g.add(Kind::Transform, {n},
+                             {f.origin.x, f.origin.y, f.origin.z, f.x.x, f.x.y, f.x.z, f.y.x, f.y.y,
+                              f.y.z, f.z.x, f.z.y, f.z.z});
+  return scale == 1.0 ? moved : g.add(Kind::Scale, {moved}, {scale});
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
-- [[dot-join()_2]] - `calls` [INFERRED]
-- [[dot-stretch()]] - `calls` [INFERRED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[curves.cpp]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `calls` [EXTRACTED]
-- [[followed()]] - `calls` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
-- [[pipe_and_bend()]] - `calls` [EXTRACTED]
-- [[plane_cylinder()]] - `calls` [EXTRACTED]
-- [[string_85]] - `references` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

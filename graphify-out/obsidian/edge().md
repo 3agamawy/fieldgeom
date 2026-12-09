@@ -36,11 +36,11 @@ double edge(const fg::brep::FaceSet::Data& d, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[for_edges()]] - `calls` [INFERRED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[nearest_on()_1]] - `calls` [INFERRED]
-- [[run()_4]] - `calls` [EXTRACTED]
+- [[nearest_on()]] - `calls` [INFERRED]
+- [[run()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

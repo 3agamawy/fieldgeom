@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 290"
+community: "Community 13"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_13
 ---
 
 # block_with_hole()
@@ -54,10 +54,10 @@ Shape block_with_hole() {
 ## Connections
 - [[Graph]] - `references` [INFERRED]
 - [[Scalar]] - `calls` [INFERRED]
-- [[Shape_17]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[Shape_4]] - `references` [EXTRACTED]
+- [[TEST()_2]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[must()]] - `calls` [EXTRACTED]
 - [[plate_with_two_holes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_13

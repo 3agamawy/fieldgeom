@@ -30,10 +30,10 @@ Where its members come from:
 - [[bytes__1]] - code - include/fieldgeom/io/source.h
 - [[file_]] - code - include/fieldgeom/io/source.h
 - [[size_t_22]] - code
-- [[span_19]] - code
-- [[string_38]] - code
-- [[uint64_t_15]] - code
-- [[uint64_t_16]] - code
+- [[span_17]] - code
+- [[string_36]] - code
+- [[uint64_t_20]] - code
+- [[uint64_t_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,11 +46,11 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 266]]
 - 2 edges to [[_COMMUNITY_Community 71]]
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 345]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
 - [[FileSource]] - degree 13, connects to 3 communities
 - [[MemorySource]] - degree 9, connects to 3 communities
 - [[FileSourceread_at()]] - degree 5, connects to 1 community
 - [[MemorySourceread_at()]] - degree 5, connects to 1 community
-- [[uint64_t_16]] - degree 3, connects to 1 community
+- [[uint64_t_21]] - degree 3, connects to 1 community

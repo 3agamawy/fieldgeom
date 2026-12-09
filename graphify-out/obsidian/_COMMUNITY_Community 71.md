@@ -45,17 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 284]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 215]]
+- 2 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 266]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[TEST()_31]] - degree 31, connects to 9 communities
+- [[TEST()_31]] - degree 31, connects to 10 communities
 - [[random_vec()]] - degree 5, connects to 2 communities
 - [[uniform()_1]] - degree 4, connects to 1 community

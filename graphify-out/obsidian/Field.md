@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 263"
-location: "L28"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:28)
+in [[surface.cpp]] · [src/mesh/surface.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:36)
 
 ```cpp
 // ------------------------------------------------------------------------------ asking the engine
@@ -25,6 +25,9 @@ class Field {
   Field(const eval::Evaluator& evaluator, JobContext& job) : evaluator_(evaluator), job_(job) {}
   // How far off a certified value may be. The bound says it, and it counts.
   void within(double mm) { within_ = mm; }
+  double waited() const { return waited_; }  // for the field's answers, seconds
+  // After each piece of a question: how many of its new points have their answers.
+  std::function<void(std::size_t done, std::size_t of)> on_piece;
 
   // One sample per point. After a cancel the samples are empty ones.
   std::vector<eval::Sample> ask(std::span<const Vec3> points, eval::Certify certify) {
@@ -43,11 +46,22 @@ class Field {
     options.certify = certify;
     options.within_mm = within_;
     const std::size_t kPiece = evaluator_.batch();
-    for (std::size_t from = 0; from < fresh.size() && !job_.cancelled(); from += kPiece) {
-      const std::size_t n = std::min(kPiece, fresh.size() - from);
+    const Clock::time_point start = Clock::now();
+    if (on_piece && !fresh.empty()) on_piece(0, fresh.size());
+    // Pieces of about half a second, so that the bar moves and a cancel is heard, and never
+    // larger than the evaluator's own. An answer does not depend on the piece it was asked in.
+    for (std::size_t from = 0, n = 0; from < fresh.size() && !job_.cancelled(); from += n) {
+      n = std::min(std::min(piece_, kPiece), fresh.size() - from);
+      const Clock::time_point asked = Clock::now();
       evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
                       std::span<eval::Sample>(m.samples).subspan(base + from, n));
+      const double took = since(asked);
+      const double fits = took > 0.0 ? 0.5 * static_cast<double>(n) / took : 4.0 * n;
+      piece_ = std::clamp<std::size_t>(static_cast<std::size_t>(std::min(fits, 4.0 * n)), 256,
+                                       std::max<std::size_t>(kPiece, 256));
+      if (on_piece) on_piece(from + n, fresh.size());
     }
+    waited_ += since(start);
     std::vector<eval::Sample> out(points.size());
     for (std::size_t i = 0; i < points.size(); ++i) out[i] = m.samples[at[i]];
     return out;
@@ -83,22 +97,8 @@ class Field {
         const std::size_t i = open[k];
         if (s[k].status == eval::Status::Certified) {
           out[i] = norm(at[i] - points[i]) + std::abs(s[k].value) + s[k].error_bound;
-        } else if (std::isfinite(s[k].value)) {
-          at[i] = at[i] - s[k].value * s[k].gradient;
-          left.push_back(i);
-        }
-      }
-      open = std::move(left);
-    }
-    // Eight directions that no plane of a usual part holds.
-    const double len = std::sqrt(0.53 * 0.53 + 0.57 * 0.57 + 0.63 * 0.63) * (1.0 + 1e-12);
-    const double a = 0.53 * step_mm / len;
-    const double b = 0.57 * step_mm / len;
-    const double c = 0.63 * step_mm / len;
-    std::vector<Vec3> around;
-    for (const std::size_t i : open) {
 ```
-*… 41 more lines: [src/mesh/surface.cpp:25-145](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:25)*
+*… 58 more lines: [src/mesh/surface.cpp:33-170](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:33)*
 <!-- context:end -->
 
 ## Connections
@@ -106,14 +106,19 @@ class Field {
 - [[dot-ask()]] - `method` [EXTRACTED]
 - [[dot-project()]] - `method` [EXTRACTED]
 - [[dot-upper()]] - `method` [EXTRACTED]
+- [[dot-waited()]] - `method` [EXTRACTED]
 - [[dot-within()]] - `method` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[Hash]] - `contains` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Memory_3]] - `contains` [EXTRACTED]
 - [[certified_]] - `defines` [EXTRACTED]
+- [[function_3]] - `references` [EXTRACTED]
+- [[on_piece]] - `defines` [EXTRACTED]
+- [[piece_]] - `defines` [EXTRACTED]
 - [[plain_]] - `defines` [EXTRACTED]
+- [[size_t_32]] - `references` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

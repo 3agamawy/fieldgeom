@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
-location: "L151"
+community: "Community 252"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_252
 ---
 
 # draw()
@@ -14,12 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:151](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:151)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:169](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:169)
 
 ```text
   const draw = async () => {
     const d = drawingOf(model);
     d.watch = setDrawing;
+    // The triangles so far, while the drawing goes on.
+    d.show = (r) => {
+      if (!port.current) return;
+      port.current.setSolid(r);
+      setTimes(timings.mark(model, 'picture', performance.now()));
+      void learn();
+    };
+    if (d.picture && d.done === undefined) d.show(d.picture);
     if (!d.done) setDrawing(d.progress);
     try {
       const r = await d.solid;
@@ -44,4 +52,4 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:151](vscode://file/C:/Users/
 - [[learn()]] - `calls` [EXTRACTED]
 - [[wrong()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_252

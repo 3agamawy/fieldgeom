@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 33"
-location: "L55"
+community: "Community 39"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_39
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:55)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:183](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:183)
 
 ```cpp
-  NodeId part;
+  VoteSum* part;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Block]] - `defines` [EXTRACTED]
+- [[Batch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_39

@@ -35,13 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 239]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 122]]
 - 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 289]]
+- 1 edge to [[_COMMUNITY_Community 239]]
 
 ## Top bridge nodes
-- [[Service]] - degree 13, connects to 3 communities
+- [[Service]] - degree 13, connects to 4 communities
 - [[dot-key()_1]] - degree 5, connects to 3 communities
 - [[dot-url()]] - degree 3, connects to 2 communities
 - [[dot-start()]] - degree 4, connects to 1 community

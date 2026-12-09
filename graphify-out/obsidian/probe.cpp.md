@@ -393,7 +393,7 @@ Recent commits:
 - [[sample_json()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[side_of()]] - `contains` [EXTRACTED]
-- [[string_view_37]] - `imports` [EXTRACTED]
+- [[string_view_38]] - `imports` [EXTRACTED]
 - [[text_of()_1]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector()]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 44"
-location: "L63"
+community: "Community 4"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # Seam
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:63](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:63)
+in [[data.ts]] · [apps/web/src/data.ts:64](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:64)
 
 ```text
 export interface Seam { part: number; edge: number; faces: number[]; gap: number }
@@ -25,4 +25,4 @@ export interface Seam { part: number; edge: number; faces: number[]; gap: number
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

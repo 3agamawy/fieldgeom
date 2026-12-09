@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 11
 ---
 
 # Community 319
 
-**Members:** 3 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
-- [[int64_t_7]] - code
-- [[uint64_t_23]] - code
+- [[Sample_18]] - code
+- [[Slice]] - code - apps/fg/view.h
+- [[SliceRequest_3]] - code
+- [[Slices]] - code - apps/fg/view.h
+- [[at_24]] - code - apps/fg/view.h
+- [[axis_4]] - code - apps/fg/view.h
+- [[list_2]] - code - apps/fg/view.h
+- [[note_2]] - code - apps/fg/view.h
+- [[request_1]] - code - apps/fg/view.h
+- [[samples_5]] - code - apps/fg/view.h
+- [[string_69]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 290]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 364]]
 
 ## Top bridge nodes
-- [[ExchangeFilefind()]] - degree 4, connects to 2 communities
-- [[uint64_t_23]] - degree 3, connects to 1 community
+- [[Slices]] - degree 10, connects to 5 communities
+- [[Slice]] - degree 9, connects to 2 communities

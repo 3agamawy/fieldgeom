@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 272"
-location: "L345"
+community: "Community 179"
+location: "L402"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_179
 ---
 
 # .look()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:345](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:345)
+in [[surface.cpp]] · [src/mesh/surface.cpp:402](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:402)
 
 ```cpp
   // Appends the elements that reach into a cell to near_. True when the cell is fine enough.
@@ -75,7 +75,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:345](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-centre()]] - `calls` [EXTRACTED]
 - [[dot-grow()_1]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[Builder]] - `method` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_179

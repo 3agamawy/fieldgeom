@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 23
 ---
 
 # Community 184
 
-**Members:** 16 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_1]] - code - include/fieldgeom/brep/model.h
-- [[Surface]] - code - include/fieldgeom/brep/model.h
+- [[dot-count()_2]] - code - src/graph/fingerprint.cpp
+- [[dot-gather()]] - code - src/graph/fingerprint.cpp
+- [[dot-leaf()]] - code - src/graph/fingerprint.cpp
+- [[Counter_1]] - code - src/graph/fingerprint.cpp
+- [[Kind_10]] - code
+- [[Numbers_1]] - code - src/graph/fingerprint.cpp
+- [[Term]] - code - src/graph/fingerprint.cpp
 - [[array_7]] - code
-- [[box_8]] - code - include/fieldgeom/brep/model.h
-- [[boxed_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_8]] - code - include/fieldgeom/brep/model.h
-- [[frame_1]] - code - include/fieldgeom/brep/model.h
-- [[frame_2]] - code - include/fieldgeom/brep/model.h
-- [[kind_10]] - code - include/fieldgeom/brep/model.h
-- [[kind_11]] - code - include/fieldgeom/brep/model.h
-- [[params_1]] - code - include/fieldgeom/brep/model.h
-- [[params_2]] - code - include/fieldgeom/brep/model.h
-- [[source_6]] - code - include/fieldgeom/brep/model.h
-- [[source_7]] - code - include/fieldgeom/brep/model.h
-- [[spline]] - code - include/fieldgeom/brep/model.h
-- [[spline_1]] - code - include/fieldgeom/brep/model.h
+- [[at_13]] - code - src/graph/fingerprint.cpp
+- [[by_2]] - code - src/graph/fingerprint.cpp
+- [[collect()]] - code - src/graph/fingerprint.cpp
+- [[frame_1]] - code - src/graph/fingerprint.cpp
+- [[in_5]] - code - src/graph/fingerprint.cpp
+- [[int64_t_3]] - code
+- [[kind_11]] - code - src/graph/fingerprint.cpp
+- [[name_18]] - code - src/graph/fingerprint.cpp
+- [[op_4]] - code - src/graph/fingerprint.cpp
+- [[points_of()]] - code - src/graph/fingerprint.cpp
+- [[reach_3]] - code - src/graph/fingerprint.cpp
+- [[size_4]] - code - src/graph/fingerprint.cpp
+- [[solid_5]] - code - src/graph/fingerprint.cpp
+- [[steps()_1]] - code - src/graph/fingerprint.cpp
+- [[vector_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,13 +46,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 94]]
+- 13 edges to [[_COMMUNITY_Community 24]]
 - 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 365]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 361]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[Surface]] - degree 16, connects to 6 communities
-- [[Curve_1]] - degree 12, connects to 5 communities
+- [[Term]] - degree 25, connects to 4 communities
+- [[collect()]] - degree 9, connects to 3 communities
+- [[Counter_1]] - degree 7, connects to 2 communities
+- [[points_of()]] - degree 6, connects to 2 communities
+- [[dot-leaf()]] - degree 7, connects to 1 community

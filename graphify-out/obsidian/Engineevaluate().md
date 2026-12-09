@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 109"
-location: "L493"
+location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::evaluate` · in [[engine.cpp]] · [src/api/engine.cpp:493](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:493)
+`fg::api::Engine::evaluate` · in [[engine.cpp]] · [src/api/engine.cpp:514](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:514)
 
 ```cpp
 std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,

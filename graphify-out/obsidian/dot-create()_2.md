@@ -117,8 +117,8 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[room_on_card()]] - `calls` [EXTRACTED]
-- [[shared_ptr_28]] - `references` [EXTRACTED]
-- [[string_78]] - `references` [EXTRACTED]
-- [[uint64_t_28]] - `references` [EXTRACTED]
+- [[shared_ptr_27]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
+- [[uint64_t_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

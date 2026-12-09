@@ -223,7 +223,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Graph]] - `contains` [EXTRACTED]
 - [[Kind_3]] - `contains` [EXTRACTED]
 - [[Node]] - `contains` [EXTRACTED]
@@ -248,9 +248,9 @@ Opening comment:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[span_34]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[string_view_37]] - `imports` [EXTRACTED]
+- [[string_view_38]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

@@ -69,7 +69,7 @@ def box_solid(name, lo, hi):
 - [[box_void_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

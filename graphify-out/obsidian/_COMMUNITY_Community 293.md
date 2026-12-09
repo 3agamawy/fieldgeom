@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 293
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_23]] - code
-- [[Named]] - code - apps/fg/probe.cpp
-- [[Node_12]] - code
-- [[Part_12]] - code
-- [[face_24]] - code - apps/fg/probe.cpp
-- [[feature_1]] - code - apps/fg/probe.cpp
-- [[info]] - code - apps/fg/probe.cpp
-- [[node_13]] - code - apps/fg/probe.cpp
-- [[occurrence_1]] - code - apps/fg/probe.cpp
-- [[owner_2]] - code - apps/fg/probe.cpp
-- [[part_13]] - code - apps/fg/probe.cpp
-- [[surface_17]] - code - apps/fg/probe.cpp
+- [[dot-Parser()]] - code - src/core/json_value.cpp
+- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
+- [[JsonError]] - code - include/fieldgeom/core/json_value.h
+- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValueget()]] - code - src/core/json_value.cpp
+- [[column]] - code - include/fieldgeom/core/json_value.h
+- [[line_5]] - code - include/fieldgeom/core/json_value.h
+- [[max_bytes_1]] - code - include/fieldgeom/core/json_value.h
+- [[max_depth]] - code - include/fieldgeom/core/json_value.h
+- [[message]] - code - include/fieldgeom/core/json_value.h
+- [[parse_json()]] - code - src/core/json_value.cpp
+- [[size_t_37]] - code
+- [[string_61]] - code
+- [[string_view_17]] - code
+- [[uint32_t_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[Named]] - degree 17, connects to 4 communities
+- [[parse_json()]] - degree 10, connects to 5 communities
+- [[JsonError]] - degree 9, connects to 2 communities
+- [[JsonLimits]] - degree 8, connects to 2 communities
+- [[JsonValueget()]] - degree 3, connects to 2 communities
+- [[string_view_17]] - degree 5, connects to 1 community

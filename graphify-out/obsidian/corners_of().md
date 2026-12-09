@@ -78,7 +78,7 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 ## Connections
 - [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[Corner_1]] - `references` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `calls` [EXTRACTED]
@@ -86,7 +86,7 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 - [[left_of()]] - `calls` [EXTRACTED]
 - [[plain()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]
-- [[unit()_1]] - `calls` [EXTRACTED]
-- [[vector_116]] - `references` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
+- [[vector_119]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

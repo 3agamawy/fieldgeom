@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 77"
+community: "Community 74"
 location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_74
 ---
 
 # describe()
@@ -58,7 +58,7 @@ PatchInfo describe(const Scene& scene, const eval::PatchId& patch) {
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[Scene_27]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_74

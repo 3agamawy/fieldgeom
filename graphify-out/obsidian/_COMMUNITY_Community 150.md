@@ -19,9 +19,9 @@ Where its members come from:
 - [[formula_5]] - code - src/api/simulator.cpp
 - [[make_version()]] - code - src/api/simulator.cpp
 - [[program_4]] - code - src/api/simulator.cpp
-- [[shared_ptr_11]] - code
-- [[size_t_12]] - code
-- [[why_1]] - code - src/api/simulator.cpp
+- [[shared_ptr_12]] - code
+- [[size_t_11]] - code
+- [[why_2]] - code - src/api/simulator.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 296]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
 - [[make_version()]] - degree 6, connects to 4 communities

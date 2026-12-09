@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 44"
+community: "Community 4"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # CAP
@@ -25,4 +25,4 @@ export const CAP = hex('8d97a8');
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

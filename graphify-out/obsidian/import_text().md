@@ -28,6 +28,6 @@ fg::io::ImportResult import_text(const std::string& text) {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[TEST()_30]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_144

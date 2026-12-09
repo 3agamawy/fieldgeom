@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 320"
+community: "Community 44"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_44
 ---
 
 # is_finite()
@@ -27,4 +27,4 @@ inline bool is_finite(Vec3 a) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_44

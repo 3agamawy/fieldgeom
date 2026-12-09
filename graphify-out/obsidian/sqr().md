@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 141"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_322
+  - community/Community_141
 ---
 
 # sqr()
@@ -53,7 +53,7 @@ inline Interval sqr(const Interval& a) {
 - [[down()]] - `calls` [EXTRACTED]
 - [[extent()]] - `calls` [INFERRED]
 - [[finish_placement()]] - `calls` [INFERRED]
-- [[foot()_3]] - `calls` [INFERRED]
+- [[foot()_1]] - `calls` [INFERRED]
 - [[in_ruled()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
@@ -66,7 +66,7 @@ inline Interval sqr(const Interval& a) {
 - [[offer_cap()]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
 - [[plane_value()]] - `calls` [INFERRED]
-- [[point_at()_3]] - `calls` [INFERRED]
+- [[point_at()_1]] - `calls` [INFERRED]
 - [[quadratic()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
@@ -78,4 +78,4 @@ inline Interval sqr(const Interval& a) {
 - [[torus_value()]] - `calls` [INFERRED]
 - [[up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_322
+#graphify/code #graphify/INFERRED #community/Community_141

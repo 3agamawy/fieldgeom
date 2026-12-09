@@ -106,12 +106,12 @@ class ExchangeFile {
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[records]] - `defines` [EXTRACTED]
-- [[string_49]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
 - [[text_3]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
-- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
 - [[values]] - `defines` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

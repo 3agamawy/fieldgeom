@@ -54,7 +54,7 @@ Foot cone_foot(const Params& k, const IVec3& p) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_3]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
-- [[foot()_2]] - `calls` [EXTRACTED]
+- [[foot()_3]] - `calls` [EXTRACTED]
 - [[offer_cap()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[radial()]] - `calls` [EXTRACTED]

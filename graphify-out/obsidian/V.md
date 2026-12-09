@@ -34,7 +34,7 @@ struct V {
 - [[distance()]] - `references` [EXTRACTED]
 - [[dot()_2]] - `references` [EXTRACTED]
 - [[edge_off()]] - `references` [EXTRACTED]
-- [[foot()_1]] - `references` [EXTRACTED]
+- [[foot()_2]] - `references` [EXTRACTED]
 - [[foot_on()]] - `references` [EXTRACTED]
 - [[length()_1]] - `references` [EXTRACTED]
 - [[longest()]] - `references` [EXTRACTED]

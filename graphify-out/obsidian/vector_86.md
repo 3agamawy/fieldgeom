@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[cases()_1]] - `references` [EXTRACTED]
+- [[FaceCloud]] - `references` [EXTRACTED]
+- [[loop_points()]] - `references` [EXTRACTED]
+- [[solid_points()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 109"
-location: "L418"
+location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::create` · in [[engine.cpp]] · [src/api/engine.cpp:418](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:418)
+`fg::api::Engine::create` · in [[engine.cpp]] · [src/api/engine.cpp:439](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:439)
 
 ```cpp
 // ------------------------------------------------------------------------------- engine

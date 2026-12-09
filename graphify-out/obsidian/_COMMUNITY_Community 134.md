@@ -19,15 +19,15 @@ Where its members come from:
 - [[closed_1]] - code - tests/reader_test.cpp
 - [[e]] - code - tests/reader_test.cpp
 - [[f]] - code - tests/reader_test.cpp
-- [[faces_4]] - code - tests/reader_test.cpp
+- [[faces_3]] - code - tests/reader_test.cpp
 - [[genus]] - code - tests/reader_test.cpp
 - [[id_3]] - code - tests/reader_test.cpp
-- [[is_void_1]] - code - tests/reader_test.cpp
+- [[is_void]] - code - tests/reader_test.cpp
 - [[l]] - code - tests/reader_test.cpp
 - [[misoriented]] - code - tests/reader_test.cpp
 - [[nonmanifold]] - code - tests/reader_test.cpp
 - [[open_loops]] - code - tests/reader_test.cpp
-- [[v_3]] - code - tests/reader_test.cpp
+- [[v_4]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes

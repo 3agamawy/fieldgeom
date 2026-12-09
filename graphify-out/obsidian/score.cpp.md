@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/score.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 345"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_345
 ---
 
 # score.cpp
@@ -126,10 +126,10 @@ Opening comment:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[atomic_2]] - `imports` [EXTRACTED]
+- [[atomic_1]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[score()_1]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_345

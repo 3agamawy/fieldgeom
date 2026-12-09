@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 239"
+community: "Community 122"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_122
 ---
 
 # impl_
@@ -20,7 +20,7 @@ in [[service.h]] · [apps/service/service.h:58](vscode://file/C:/Users/3agamawy/
   std::unique_ptr<Impl> impl_;
 ```
 
-Defined at [apps/service/service.cpp:330](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:330):
+Defined at [apps/service/service.cpp:341](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:341):
 
 ```cpp
 struct Service::Impl {
@@ -118,6 +118,7 @@ struct Service::Impl {
 - [[dot-open()]] - `method` [EXTRACTED]
 - [[dot-patches()_2]] - `method` [EXTRACTED]
 - [[dot-pick()]] - `method` [EXTRACTED]
+- [[dot-picture()_2]] - `method` [EXTRACTED]
 - [[dot-probe()_3]] - `method` [EXTRACTED]
 - [[dot-refuse()]] - `method` [EXTRACTED]
 - [[dot-result()_3]] - `method` [EXTRACTED]
@@ -128,28 +129,28 @@ struct Service::Impl {
 - [[dot-surface()_6]] - `method` [EXTRACTED]
 - [[dot-view()_2]] - `method` [EXTRACTED]
 - [[Config]] - `references` [EXTRACTED]
-- [[Engine_8]] - `references` [EXTRACTED]
+- [[Engine_4]] - `references` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Server_1]] - `references` [EXTRACTED]
 - [[Service]] - `defines` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[config_1]] - `defines` [EXTRACTED]
-- [[engine_9]] - `defines` [EXTRACTED]
-- [[key_1]] - `defines` [EXTRACTED]
-- [[map_6]] - `references` [EXTRACTED]
+- [[engine_5]] - `defines` [EXTRACTED]
+- [[key]] - `defines` [EXTRACTED]
+- [[map_1]] - `references` [EXTRACTED]
 - [[models]] - `defines` [EXTRACTED]
-- [[mutex_12]] - `defines` [EXTRACTED]
+- [[mutex_9]] - `defines` [EXTRACTED]
 - [[mutex_5]] - `references` [EXTRACTED]
-- [[next_1]] - `defines` [EXTRACTED]
-- [[port_1]] - `defines` [EXTRACTED]
+- [[next]] - `defines` [EXTRACTED]
+- [[port]] - `defines` [EXTRACTED]
 - [[server]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_5]] - `references` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]
 - [[thread_3]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_7]] - `references` [EXTRACTED]
 - [[unique_ptr_10]] - `references` [EXTRACTED]
 - [[works]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_122

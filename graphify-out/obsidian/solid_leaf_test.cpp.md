@@ -574,11 +574,11 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[load()_2]] - `contains` [EXTRACTED]
 - [[only()]] - `contains` [EXTRACTED]
-- [[place()_4]] - `contains` [EXTRACTED]
+- [[place()_3]] - `contains` [EXTRACTED]
 - [[placed()_2]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -39,8 +39,8 @@ struct Tally {
 - [[samples_4]] - `defines` [EXTRACTED]
 - [[shown_1]] - `defines` [EXTRACTED]
 - [[shows_1]] - `defines` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
-- [[uint8_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
 - [[unknown_4]] - `defines` [EXTRACTED]
 - [[vector_85]] - `references` [EXTRACTED]
 

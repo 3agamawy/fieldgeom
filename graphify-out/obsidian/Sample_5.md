@@ -17,6 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()_5]] - `references` [EXTRACTED]
+- [[probe()]] - `references` [EXTRACTED]
+- [[slice()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_119

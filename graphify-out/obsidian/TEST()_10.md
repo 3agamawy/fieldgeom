@@ -1,12 +1,12 @@
 ---
-source_file: "tests/graph_test.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 219"
-location: "L53"
+community: "Community 207"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_207
 ---
 
 # TEST()
@@ -14,41 +14,48 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph_test.cpp]] · [tests/graph_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Graph.IdsGoUpAndAreNeverReused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
-- [`Graph.AnEditGivesANewGraphAndLeavesTheOldOneAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:68)
-- [`Graph.PrimitivesAndExactImportedSolidsAreExactOnBothSides`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:93)
-- [`Graph.ClassesFollowTheTable`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:109)
-- [`Graph.AnOffsetOfASideThatIsOnlyABoundIsRejected`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:152)
-- [`Graph.AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:175)
-- [`Graph.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:191)
-- [`Graph.ValidateNamesWhatCannotBeBuilt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:221)
-- [`Graph.ACycleIsFoundAndNotFollowedForever`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:255)
-- [`Graph.ASharedInputIsCheckedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:267)
+- [`Bezier.ThePiecesAreTheCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326): --------------------------------------------------------------------------------- the pieces
+- [`Bezier.TheDistanceIntervalContainsTheSlowSearch`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:384): --------------------------------------------------------------- criterion 30, nearest point
+- [`Bezier.CrossingsOfAPlaneAreTheSignChanges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:443): ------------------------------------------------------------ criterion 30, crossing a plane
+- [`Bezier.PointsWhereEveryPlaceIsAsNear`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:586)
+- [`Bezier.PointsOnTheCurveAtItsEndsAndAtACorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:620)
+- [`Bezier.CurvesThatCannotBeReadAreRefusedWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:681): --------------------------------------------------------------------------- what is refused
+- [`Bezier.AnEllipseInPiecesIsTheEllipse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:790)
+- [`Bezier.AShortArcStaysWithinItsBound`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:871): Every point of a part of a curve is within the stated distance of the segment or arc that stands in for it, and every point of that is as near to the part.
 <!-- context:end -->
 
 ## Connections
-- [[ACycleIsFoundAndNotFollowedForever]] - `references` [EXTRACTED]
-- [[ASharedInputIsCheckedOnce]] - `references` [EXTRACTED]
-- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - `references` [EXTRACTED]
-- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - `references` [EXTRACTED]
-- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - `references` [EXTRACTED]
-- [[ClassesFollowTheTable]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[IdsGoUpAndAreNeverReused]] - `references` [EXTRACTED]
-- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
-- [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
-- [[box()]] - `calls` [EXTRACTED]
-- [[codes()]] - `calls` [EXTRACTED]
-- [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[has()_1]] - `calls` [EXTRACTED]
-- [[kinds()]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [EXTRACTED]
-- [[sphere()]] - `calls` [EXTRACTED]
+- [[AShortArcStaysWithinItsBound]] - `references` [EXTRACTED]
+- [[AnEllipseInPiecesIsTheEllipse]] - `references` [EXTRACTED]
+- [[Bezier]] - `references` [EXTRACTED]
+- [[CrossingsOfAPlaneAreTheSignChanges]] - `references` [EXTRACTED]
+- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - `references` [EXTRACTED]
+- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - `references` [EXTRACTED]
+- [[PointsWhereEveryPlaceIsAsNear]] - `references` [EXTRACTED]
+- [[TheDistanceIntervalContainsTheSlowSearch]] - `references` [EXTRACTED]
+- [[ThePiecesAreTheCurve]] - `references` [EXTRACTED]
+- [[at_19]] - `calls` [EXTRACTED]
+- [[bezier_test.cpp]] - `contains` [EXTRACTED]
+- [[brute_nearest()]] - `calls` [EXTRACTED]
+- [[circle_spline()]] - `calls` [EXTRACTED]
+- [[curve()_1]] - `calls` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[inflate()]] - `calls` [INFERRED]
+- [[on_stand_in()]] - `calls` [EXTRACTED]
+- [[query_point()]] - `calls` [EXTRACTED]
+- [[random_direction()]] - `calls` [EXTRACTED]
+- [[random_frame()_1]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_spline()]] - `calls` [EXTRACTED]
+- [[random_turn()]] - `calls` [EXTRACTED]
+- [[short_arc()]] - `calls` [INFERRED]
+- [[size_5]] - `calls` [EXTRACTED]
+- [[to_segment()]] - `calls` [EXTRACTED]
+- [[to_stand_in()]] - `calls` [EXTRACTED]
+- [[travel_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_207

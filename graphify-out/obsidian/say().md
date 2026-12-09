@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
-location: "L298"
+community: "Community 252"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_252
 ---
 
 # say()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:298](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:298)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:324](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:324)
 
 ```text
   const say = (s: Omit<Spot, 'from'>) => {
@@ -28,4 +28,4 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:298](vscode://file/C:/Users/
 - [[Workspace()]] - `contains` [EXTRACTED]
 - [[click()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_252

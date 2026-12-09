@@ -33,7 +33,7 @@ Foot sphere_foot(const Params& k, const IVec3& p) {
 - [[Foot_2]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_3]] - `references` [EXTRACTED]
-- [[foot()_2]] - `calls` [EXTRACTED]
+- [[foot()_3]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

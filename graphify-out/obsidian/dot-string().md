@@ -111,6 +111,6 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:277](vscode://file/C:/Users/3a
 - [[dot-utf8()]] - `calls` [EXTRACTED]
 - [[dot-value()_1]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_3]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

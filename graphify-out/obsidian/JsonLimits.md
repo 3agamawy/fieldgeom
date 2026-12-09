@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 110"
+community: "Community 293"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_293
 ---
 
 # JsonLimits
@@ -28,10 +28,10 @@ struct JsonLimits {
 - [[dot-Parser()]] - `references` [EXTRACTED]
 - [[Parser]] - `references` [EXTRACTED]
 - [[json_value.h]] - `contains` [EXTRACTED]
-- [[max_bytes]] - `defines` [EXTRACTED]
+- [[max_bytes_1]] - `defines` [EXTRACTED]
 - [[max_depth]] - `defines` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[size_t_3]] - `references` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[size_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_293

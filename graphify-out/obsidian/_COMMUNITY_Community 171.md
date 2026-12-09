@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 171
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,10 +18,10 @@ Where its members come from:
 - [[dot-add()_16]] - code - apps/service/pack.h
 - [[dot-result()_3]] - code - apps/service/service.cpp
 - [[dot-take()_5]] - code - apps/service/pack.h
-- [[GpuUse_4]] - code
+- [[GpuUse_2]] - code
 - [[Pack]] - code - apps/service/pack.h
-- [[Sample_12]] - code
-- [[Surface_9]] - code
+- [[Sample_11]] - code
+- [[Surface_10]] - code
 - [[add_samples()]] - code - apps/service/service.cpp
 - [[arrays_]] - code - apps/service/pack.h
 - [[data_]] - code - apps/service/pack.h
@@ -29,12 +29,11 @@ Where its members come from:
 - [[map_pack()]] - code - apps/service/service.cpp
 - [[singles()]] - code - apps/service/service.cpp
 - [[slice_pack()]] - code - apps/service/service.cpp
+- [[span_12]] - code
 - [[span_13]] - code
-- [[span_14]] - code
-- [[string_23]] - code
-- [[string_view_13]] - code
+- [[string_26]] - code
+- [[string_view_8]] - code
 - [[surface_pack()]] - code - apps/service/service.cpp
-- [[vector_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +43,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 122]]
 - 8 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 122]]
-- 7 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 239]]
+- 6 edges to [[_COMMUNITY_Community 238]]
+- 6 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
 - [[map_pack()]] - degree 13, connects to 4 communities
+- [[surface_pack()]] - degree 12, connects to 4 communities
 - [[slice_pack()]] - degree 11, connects to 4 communities
-- [[surface_pack()]] - degree 11, connects to 4 communities
-- [[dot-result()_3]] - degree 8, connects to 3 communities
 - [[gpu_json()]] - degree 7, connects to 3 communities
+- [[singles()]] - degree 6, connects to 3 communities

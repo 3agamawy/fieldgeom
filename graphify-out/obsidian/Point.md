@@ -27,7 +27,7 @@ struct Point {  // the sum of the two, from the centre
 - [[V]] - `references` [EXTRACTED]
 - [[active_in()]] - `references` [EXTRACTED]
 - [[close_look()]] - `references` [EXTRACTED]
-- [[evaluate()_1]] - `references` [EXTRACTED]
+- [[evaluate()_2]] - `references` [EXTRACTED]
 - [[finish()]] - `references` [EXTRACTED]
 - [[hi_4]] - `defines` [EXTRACTED]
 - [[in_space()]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 322"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_322
 ---
 
 # brute_nearest()
@@ -63,4 +63,4 @@ Brute brute_nearest(const Stretch& st, double t0, double span, const Vec3& p, in
 - [[expect_nearest()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_322

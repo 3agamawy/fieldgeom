@@ -86,11 +86,11 @@ in [[table.cpp]] · [src/boundary/table.cpp:743](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-faces()]] - `calls` [EXTRACTED]
 - [[dot-use_of()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[crossings()]] - `calls` [INFERRED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

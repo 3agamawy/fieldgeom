@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 44"
+community: "Community 4"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # PLAIN
@@ -25,4 +25,4 @@ export const PLAIN = hex('aab4c3');
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

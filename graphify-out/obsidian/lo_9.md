@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 225"
-location: "L58"
+community: "Community 223"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_223
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:58)
+in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h:27)
 
 ```cpp
-  double lo = 0.0;  // lo <= f(x) <= hi for every x in the box
+  double lo[3], hi[3];  // the solid's box, in its own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range]] - `defines` [EXTRACTED]
+- [[Placed_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_223

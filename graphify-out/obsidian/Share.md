@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 78"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_78
 ---
 
 # Share
@@ -36,11 +36,11 @@ class Share final : public JobContext {
 
 ## Connections
 - [[dot-Share()]] - `method` [EXTRACTED]
-- [[dot-cancelled()_1]] - `method` [EXTRACTED]
-- [[dot-report()_2]] - `method` [EXTRACTED]
+- [[dot-cancelled()_2]] - `method` [EXTRACTED]
+- [[dot-report()_3]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[from_]] - `defines` [EXTRACTED]
-- [[to_]] - `defines` [EXTRACTED]
+- [[to__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_78

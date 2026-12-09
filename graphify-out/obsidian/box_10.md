@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 188"
-location: "L154"
+community: "Community 20"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_20
 ---
 
 # box
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:154](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:154)
+in [[table.cpp]] · [src/boundary/table.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:118)
 
 ```cpp
-    Box3 box;
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_3]] - `defines` [EXTRACTED]
+- [[Piece_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_20

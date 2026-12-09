@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 54"
-location: "L325"
+community: "Community 249"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_249
 ---
 
 # .run()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:325)
+`fg::api::SurfaceJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:328](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:328)
 
 ```cpp
   JobState run() {
@@ -34,7 +34,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()_4]] - `calls` [EXTRACTED]
+- [[dot-cancelled()_5]] - `calls` [EXTRACTED]
 - [[dot-draw()]] - `calls` [EXTRACTED]
 - [[dot-end()]] - `calls` [EXTRACTED]
 - [[dot-field()_1]] - `calls` [INFERRED]
@@ -42,4 +42,4 @@ tags:
 - [[JobState]] - `references` [EXTRACTED]
 - [[SurfaceJobImpl]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_249

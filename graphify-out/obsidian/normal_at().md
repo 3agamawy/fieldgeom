@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 322"
+community: "Community 141"
 location: "L486"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_322
+  - community/Community_141
 ---
 
 # normal_at()
@@ -66,7 +66,7 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
 - [[face_normal()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[left_of()]] - `calls` [INFERRED]
@@ -74,6 +74,6 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 - [[side_by_nearest()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[turned()_1]] - `calls` [EXTRACTED]
+- [[turned()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_322
+#graphify/code #graphify/INFERRED #community/Community_141

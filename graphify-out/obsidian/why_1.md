@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 150"
-location: "L35"
+community: "Community 142"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_142
 ---
 
 # why
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.cpp]] · [src/api/simulator.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:35)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:100)
 
 ```cpp
-  std::string why;
+    std::string why;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Version_1]] - `defines` [EXTRACTED]
+- [[Kept_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_142

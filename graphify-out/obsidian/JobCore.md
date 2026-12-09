@@ -88,22 +88,22 @@ struct Job::Core : JobContext {
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()_4]] - `method` [EXTRACTED]
+- [[dot-cancelled()_5]] - `method` [EXTRACTED]
 - [[dot-fail()_5]] - `method` [EXTRACTED]
 - [[dot-finish()_4]] - `method` [EXTRACTED]
 - [[dot-read()_3]] - `method` [EXTRACTED]
-- [[dot-report()_5]] - `method` [EXTRACTED]
+- [[dot-report()_6]] - `method` [EXTRACTED]
 - [[dot-start()_1]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[JobProgress]] - `references` [EXTRACTED]
-- [[atomic_1]] - `references` [EXTRACTED]
+- [[atomic]] - `references` [EXTRACTED]
 - [[cancel]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[failure]] - `defines` [EXTRACTED]
 - [[mutex_15]] - `defines` [EXTRACTED]
 - [[mutex_4]] - `references` [EXTRACTED]
 - [[progress_1]] - `defines` [EXTRACTED]
-- [[string_105]] - `references` [EXTRACTED]
+- [[string_92]] - `references` [EXTRACTED]
 - [[thread_4]] - `defines` [EXTRACTED]
 - [[thread_1]] - `references` [EXTRACTED]
 

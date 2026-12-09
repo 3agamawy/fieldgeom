@@ -27,10 +27,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:620](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-join()_2]] - `references` [EXTRACTED]
 - [[dot-split()_1]] - `references` [EXTRACTED]
-- [[Builder]] - `contains` [EXTRACTED]
+- [[Builder_1]] - `contains` [EXTRACTED]
 - [[Face_1]] - `references` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[halves]] - `defines` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

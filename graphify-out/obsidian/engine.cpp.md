@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 529 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 550 lines
 
 Recent commits:
 
+- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
@@ -27,9 +28,9 @@ Recent commits:
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
+- and 1 earlier
 
-> [!abstract]- Full source (529 lines)
+> [!abstract]- Full source (550 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -354,6 +355,9 @@ Recent commits:
 >   mesh::Surface surface;
 >   std::shared_ptr<GpuKeeper> keeper;
 >   GpuUse use;
+>   mutable std::mutex picture_mutex;
+>   std::shared_ptr<const mesh::Surface> picture;
+>   std::uint64_t pictures = 0;
 >
 >   JobState run() {
 >     if (scene == nullptr || scene->program == nullptr) {
@@ -380,7 +384,19 @@ Recent commits:
 >   }
 >   void draw(Way way, const compile::Program& program) {
 >     const Chosen chosen(keeper.get(), kNoCard, scene, way, threads, use);
->     surface = mesh::extract(program, *chosen.evaluator, options, *this);
+>     mesh::SurfaceOptions asked = options;
+>     asked.on_round = [this](mesh::Surface s) {
+>       auto shown = std::make_shared<const mesh::Surface>(std::move(s));
+>       const std::lock_guard<std::mutex> lock(picture_mutex);
+>       picture = std::move(shown);
+>       ++pictures;
+>     };
+>     surface = mesh::extract(program, *chosen.evaluator, asked, *this);
+>     {
+>       // The solid is there: a picture of it on the way is not needed any more.
+>       const std::lock_guard<std::mutex> lock(picture_mutex);
+>       picture.reset();
+>     }
 >     chosen.report(use);
 >   }
 >   JobState end() {
@@ -396,6 +412,12 @@ Recent commits:
 >   return static_cast<const Impl&>(*core_).surface;
 > }
 > const GpuUse& SurfaceJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
+> std::shared_ptr<const mesh::Surface> SurfaceJob::picture(std::uint64_t* number) const {
+>   const Impl& impl = static_cast<const Impl&>(*core_);
+>   const std::lock_guard<std::mutex> lock(impl.picture_mutex);
+>   if (number != nullptr) *number = impl.pictures;
+>   return impl.picture;
+> }
 >
 > // ----------------------------------------------------------------------------- simulate
 > struct SimulateJob::Impl final : Job::Core {
@@ -602,9 +624,10 @@ Recent commits:
 - [[SurfaceJobImpl]] - `contains` [EXTRACTED]
 - [[SurfaceJobSurfaceJob()]] - `contains` [EXTRACTED]
 - [[SurfaceJobgpu()]] - `contains` [EXTRACTED]
+- [[SurfaceJobpicture()]] - `contains` [EXTRACTED]
 - [[SurfaceJobsurface()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[atomic_2]] - `imports` [EXTRACTED]
+- [[atomic_1]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[exception]] - `imports` [EXTRACTED]
@@ -616,7 +639,7 @@ Recent commits:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[to_string()_2]] - `contains` [EXTRACTED]
+- [[to_string()_4]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

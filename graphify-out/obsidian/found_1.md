@@ -26,13 +26,13 @@ struct Found {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_14]] - `references` [EXTRACTED]
+- [[Curve_15]] - `references` [EXTRACTED]
 - [[Edge_14]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
-- [[curve_15]] - `defines` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
+- [[curve_16]] - `defines` [EXTRACTED]
 - [[edge_15]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
-- [[model_21]] - `defines` [EXTRACTED]
+- [[model_22]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_291

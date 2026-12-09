@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 40"
+source_file: "include/fieldgeom/mesh/surface.h"
+type: "code"
+community: "Community 340"
+location: "L50"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_340
 ---
 
 # check
@@ -13,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`<check>`, a header or library from outside this repository, included by the files in the connections below.
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:50)
+
+```cpp
+  double corners = 0.0;    // a corner in each cell
+  double triangles = 0.0;  // making the triangles
+  double check = 0.0;      // probing them
+```
 <!-- context:end -->
 
 ## Connections
-- [[bricks_test.cpp]] - `imports` [EXTRACTED]
-- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
-- [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
-- [[kernel_test.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[SurfaceTimes]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_340

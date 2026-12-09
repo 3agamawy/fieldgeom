@@ -166,7 +166,7 @@ class PatchFace {
 - [[follow_ray()]] - `references` [INFERRED]
 - [[hit_face()]] - `references` [INFERRED]
 - [[measure()]] - `references` [EXTRACTED]
-- [[nearest()_1]] - `references` [EXTRACTED]
+- [[nearest()]] - `references` [EXTRACTED]
 - [[nodes_]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[points__1]] - `defines` [EXTRACTED]
@@ -177,6 +177,6 @@ class PatchFace {
 - [[sides_]] - `defines` [EXTRACTED]
 - [[uint32_t_32]] - `references` [EXTRACTED]
 - [[uint8_t_8]] - `references` [EXTRACTED]
-- [[vector_100]] - `references` [EXTRACTED]
+- [[vector_101]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

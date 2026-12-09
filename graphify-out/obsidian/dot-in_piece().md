@@ -30,7 +30,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:267](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[dot-inside()_1]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[Piece_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[holds()]] - `calls` [EXTRACTED]

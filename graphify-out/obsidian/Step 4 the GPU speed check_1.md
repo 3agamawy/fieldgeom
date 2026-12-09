@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/STEP4.md"
 type: "document"
-community: "Community 47"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # Step 4: the GPU speed check
@@ -85,4 +85,4 @@ Open in VS Code: [docs/reports/STEP4.md:1](vscode://file/C:/Users/3agamawy/field
 - [[What it tells us]] - `contains` [EXTRACTED]
 - [[reportsSTEP4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_9

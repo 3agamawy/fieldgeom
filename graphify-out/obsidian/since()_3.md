@@ -26,6 +26,6 @@ double since(Clock::time_point from) {
 ## Connections
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[search()]] - `calls` [EXTRACTED]
-- [[time_point_3]] - `references` [EXTRACTED]
+- [[time_point_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_308

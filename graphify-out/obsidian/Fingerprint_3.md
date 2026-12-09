@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_7]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `references` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

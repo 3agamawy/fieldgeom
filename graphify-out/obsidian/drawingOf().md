@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
-location: "L39"
+community: "Community 252"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_252
 ---
 
 # drawingOf()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:39](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:39)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:46](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:46)
 
 ```text
 function drawingOf(model: number): Drawing {
@@ -26,10 +26,21 @@ function drawingOf(model: number): Drawing {
     (await api.state()).jobs.find((j) => j.model === model && j.kind === 'surface' && j.state !== 'failed' && j.state !== 'cancelled')
     ?? api.surface(model);
   const stop = new AbortController();
+  // A picture that cannot be had is not needed: the solid follows.
+  const picture = (id: number) => api.picture(id).then((r) => {
+    if (d.done === undefined && !stop.signal.aborted) { d.picture = r; d.show?.(r); }
+  }, () => undefined);
   const d: Drawing = {
-    stop, progress: { state: 'running', stage: 'starting', fraction: 0, failure: '' },
-    solid: finished(job(), stop.signal, (p) => { d.progress = p; d.watch?.(p); }, true).then(
-      (r) => { d.done = performance.now(); return r; }),
+    stop, pictures: 0, progress: { state: 'running', stage: 'starting', fraction: 0, failure: '' },
+    solid: finished(job(), stop.signal, (p) => {
+      d.progress = p;
+      d.watch?.(p);
+      const j = p as JobStatus;
+      if ((j.pictures ?? 0) > d.pictures) {
+        d.pictures = j.pictures!;
+        void picture(j.id);
+      }
+    }, true).then((r) => { d.done = performance.now(); d.picture = undefined; return r; }),
   };
   drawings.set(model, d);
   // One that was cancelled or failed starts anew when it is asked for again.
@@ -46,6 +57,7 @@ function drawingOf(model: number): Drawing {
 - [[drop()]] - `contains` [EXTRACTED]
 - [[finished()]] - `calls` [EXTRACTED]
 - [[job()]] - `contains` [EXTRACTED]
+- [[picture()_1]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_252

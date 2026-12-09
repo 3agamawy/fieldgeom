@@ -36,7 +36,7 @@ struct XGeo {
 - [[o_2]] - `defines` [EXTRACTED]
 - [[params]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_4]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 - [[x_6]] - `defines` [EXTRACTED]
 - [[y_5]] - `defines` [EXTRACTED]
 - [[z_6]] - `defines` [EXTRACTED]

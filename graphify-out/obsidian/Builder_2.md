@@ -110,15 +110,15 @@ struct Builder {
 - [[dot-inner_uses()]] - `method` [EXTRACTED]
 - [[dot-read_loops()]] - `method` [EXTRACTED]
 - [[dot-run()_4]] - `method` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
 - [[Model_9]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

@@ -31,7 +31,7 @@ def ask(pool, which, path, points):
 
 ## Connections
 - [[race.py]] - `contains` [EXTRACTED]
-- [[run()_7]] - `calls` [EXTRACTED]
+- [[run()_8]] - `calls` [EXTRACTED]
 - [[time]] - `calls` [EXTRACTED]
 - [[worker()]] - `indirect_call` [INFERRED]
 

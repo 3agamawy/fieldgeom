@@ -45,7 +45,7 @@ Tri in_sphere(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]

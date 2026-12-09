@@ -50,7 +50,7 @@ struct Scratch {
 - [[touched_edges]] - `defines` [EXTRACTED]
 - [[touched_vertices]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 - [[uint8_t]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
 - [[vector_11]] - `references` [EXTRACTED]

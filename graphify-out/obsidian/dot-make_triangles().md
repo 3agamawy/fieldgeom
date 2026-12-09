@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 272"
-location: "L663"
+community: "Community 179"
+location: "L720"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_179
 ---
 
 # .make_triangles()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:663](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:663)
+in [[surface.cpp]] · [src/mesh/surface.cpp:720](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:720)
 
 ```cpp
   // The cells around every crossing, as one or two triangles.
@@ -76,7 +76,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:663](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[dot-step()]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[size_6]] - `calls` [EXTRACTED]
+- [[Builder]] - `method` [EXTRACTED]
+- [[size_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_179

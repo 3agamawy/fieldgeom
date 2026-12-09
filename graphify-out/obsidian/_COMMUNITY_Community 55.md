@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[Extent]] - code - include/fieldgeom/brep/tessellate.h
-- [[Face_32]] - code
-- [[Model_28]] - code
+- [[Face_33]] - code
+- [[Model_29]] - code
 - [[Reach]] - code - include/fieldgeom/brep/tessellate.h
-- [[Solid_13]] - code
-- [[Surface_24]] - code
-- [[Transform_4]] - code
+- [[Solid_11]] - code
+- [[Surface_26]] - code
+- [[Transform_3]] - code
 - [[arcs]] - code - include/fieldgeom/brep/tessellate.h
 - [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[edges_not_measured_2]] - code - include/fieldgeom/brep/tessellate.h
@@ -32,11 +32,11 @@ Where its members come from:
 - [[max_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[merge()_1]] - code - src/brep/tessellate.cpp
 - [[min_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_16]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_17]] - code - include/fieldgeom/brep/tessellate.h
 - [[reach_of()_1]] - code - src/brep/tessellate.cpp
-- [[uint32_t_68]] - code
+- [[uint32_t_70]] - code
 - [[valid_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_99]] - code
+- [[vector_100]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,12 +47,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 173]]
-- 4 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 44]]
 - 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 313]]
 - 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 330]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 17]]

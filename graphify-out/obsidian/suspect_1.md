@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 298"
-location: "L796"
+location: "L822"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:796](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:796)
+in [[surface.cpp]] · [src/mesh/surface.cpp:822](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:822)
 
 ```cpp
     bool suspect = false;

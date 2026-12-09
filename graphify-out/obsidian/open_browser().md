@@ -28,8 +28,8 @@ void open_browser(const std::string& url) {
 <!-- context:end -->
 
 ## Connections
-- [[main()_4]] - `calls` [EXTRACTED]
+- [[main()_3]] - `calls` [EXTRACTED]
 - [[servicemain.cpp]] - `contains` [EXTRACTED]
-- [[string_63]] - `references` [EXTRACTED]
+- [[string_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_289

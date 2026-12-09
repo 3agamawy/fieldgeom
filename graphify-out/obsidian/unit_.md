@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 179"
-location: "L807"
+location: "L908"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:807](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:807)
+in [[surface.cpp]] · [src/mesh/surface.cpp:908](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:908)
 
 ```cpp
   bool only_solids_ = false;  // the shape is imported solids and nothing else
@@ -24,6 +24,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:807](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[Builder_1]] - `defines` [EXTRACTED]
+- [[Builder]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_179

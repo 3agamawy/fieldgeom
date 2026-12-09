@@ -43,6 +43,6 @@ std::span<const Size> sizes_of(Kind k) {
 - [[Kind_23]] - `references` [EXTRACTED]
 - [[Size]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[span_29]] - `references` [EXTRACTED]
+- [[span_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_330

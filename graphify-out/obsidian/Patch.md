@@ -29,9 +29,9 @@ struct Patch {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_4]] - `defines` [EXTRACTED]
+- [[at_27]] - `defines` [EXTRACTED]
 - [[ball()]] - `references` [EXTRACTED]
-- [[function_6]] - `references` [EXTRACTED]
+- [[function_7]] - `references` [EXTRACTED]
 - [[lu]] - `defines` [EXTRACTED]
 - [[lv]] - `defines` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]

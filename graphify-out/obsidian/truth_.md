@@ -24,6 +24,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:992](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `defines` [EXTRACTED]
+- [[Builder_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

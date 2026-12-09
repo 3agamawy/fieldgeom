@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/mesh/surface.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h) · 62 lines
+File [include/fieldgeom/mesh/surface.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h) · 85 lines
 
 Recent commits:
 
+- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
 Opening comment:
@@ -37,7 +38,7 @@ Opening comment:
 // What is left over is counted and said, never dropped in silence.
 ```
 
-> [!abstract]- Full source (62 lines)
+> [!abstract]- Full source (85 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -54,6 +55,7 @@ Opening comment:
 > #pragma once
 >
 > #include <cstdint>
+> #include <functional>
 > #include <string>
 > #include <vector>
 >
@@ -64,12 +66,33 @@ Opening comment:
 >
 > namespace fg::mesh {
 >
+> struct Surface;
+>
 > struct SurfaceOptions {
 >   // How far the drawn surface may be from the true one, mm. 0: a four-thousandth of the diagonal
 >   // of the shape's box, as for the curved edges that `fg view` draws.
 >   double tolerance = 0.0;
 >   // The octree stops growing at this many cells. The surface then says so.
 >   std::uint32_t max_cells = 2'000'000;
+>   // Given, it receives a picture after a round of a drawing that takes long enough to need one:
+>   // the first after `first_picture` seconds or more, the next ones at least `picture_every` apart.
+>   // The last round gives none: the finished surface follows. It does not depend on the pictures.
+>   std::function<void(Surface)> on_round;
+>   double first_picture = 1.0;
+>   double picture_every = 3.0;
+> };
+>
+> // Where the time of a drawing went, in seconds of the clock. Waiting for the field's answers is
+> // counted in the step that asked, and once more on its own in `field`.
+> struct SurfaceTimes {
+>   double grow = 0.0;       // refining the octree until no cell can hide anything
+>   double crossings = 0.0;  // where the surface crosses the edges of the cells
+>   double corners = 0.0;    // a corner in each cell
+>   double triangles = 0.0;  // making the triangles
+>   double check = 0.0;      // probing them
+>   double write = 0.0;      // writing them out and cutting them where faces meet
+>   double field = 0.0;      // of all the above, waiting for the field
+>   int rounds = 0;          // of checking and splitting
 > };
 >
 > struct Surface {
@@ -94,6 +117,7 @@ Opening comment:
 >   std::uint64_t open = 0;  // places left out because the side of a point is not known
 >   bool limited = false;    // the octree reached max_cells
 >   std::string note;        // when there are no triangles: why
+>   SurfaceTimes times;
 > };
 >
 > // Cancelled through `job`, it returns what has no triangles.
@@ -105,19 +129,21 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `contains` [EXTRACTED]
+- [[Surface_2]] - `contains` [EXTRACTED]
 - [[SurfaceOptions]] - `contains` [EXTRACTED]
+- [[SurfaceTimes]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[faces.h]] - `imports` [EXTRACTED]
+- [[functional]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

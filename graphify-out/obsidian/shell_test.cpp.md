@@ -584,7 +584,7 @@ Opening comment:
 ## Connections
 - [[Profile]] - `contains` [EXTRACTED]
 - [[Side_3]] - `contains` [EXTRACTED]
-- [[TEST()_6]] - `contains` [EXTRACTED]
+- [[TEST()_7]] - `contains` [EXTRACTED]
 - [[Touching]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[along()]] - `contains` [EXTRACTED]
@@ -610,6 +610,6 @@ Opening comment:
 - [[touching()]] - `contains` [EXTRACTED]
 - [[turn()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

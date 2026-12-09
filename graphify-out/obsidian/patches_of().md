@@ -64,8 +64,8 @@ const char* patches_of(const Model& m, const Face& face, PatchSurface& out) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_11]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Face_12]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[from_extrusion()]] - `calls` [EXTRACTED]
 - [[from_revolution()]] - `calls` [EXTRACTED]

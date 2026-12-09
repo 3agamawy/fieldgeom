@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 272
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-centre()]] - code - src/mesh/surface.cpp
-- [[dot-check_triangles()]] - code - src/mesh/surface.cpp
-- [[dot-find_crossings()]] - code - src/mesh/surface.cpp
-- [[dot-grow()_1]] - code - src/mesh/surface.cpp
-- [[dot-locate()_1]] - code - src/mesh/surface.cpp
-- [[dot-look()_1]] - code - src/mesh/surface.cpp
-- [[dot-make_triangles()]] - code - src/mesh/surface.cpp
-- [[dot-place()_1]] - code - src/mesh/surface.cpp
-- [[dot-place_corners()]] - code - src/mesh/surface.cpp
-- [[dot-run()_5]] - code - src/mesh/surface.cpp
-- [[dot-split()]] - code - src/mesh/surface.cpp
-- [[dot-step()]] - code - src/mesh/surface.cpp
-- [[dot-write()_2]] - code - src/mesh/surface.cpp
-- [[Surface_16]] - code
-- [[int64_t_5]] - code
-- [[meet()]] - code - src/mesh/surface.cpp
-- [[size_6]] - code - src/mesh/surface.cpp
-- [[uint32_t_52]] - code
-- [[unit()_2]] - code - src/mesh/surface.cpp
+- [[dot-range_of()]] - code - tools/gen_step_fixtures.py
+- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
+- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
+- [[Where edge number ei runs on its curve.]] - rationale - tools/gen_step_fixtures.py
+- [[Writes a B-spline curve. The keywords replace what the curve really has, for…]] - rationale - tools/gen_step_fixtures.py
+- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
+- [[edge_range()]] - code - tools/gen_step_fixtures.py
+- [[emit_solid()]] - code - tools/gen_step_fixtures.py
+- [[find()]] - code - tools/gen_step_fixtures.py
+- [[flag()]] - code - tools/gen_step_fixtures.py
+- [[grow()_1]] - code - tools/gen_step_fixtures.py
+- [[lengths()]] - code - tools/gen_step_fixtures.py
+- [[open_shell()]] - code - tools/gen_step_fixtures.py
+- [[pcurve()]] - code - tools/gen_step_fixtures.py
+- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
+- [[scaled()]] - code - tools/gen_step_fixtures.py
+- [[shell_stats()]] - code - tools/gen_step_fixtures.py
+- [[write_spline()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,18 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 179]]
-- 6 edges to [[_COMMUNITY_Community 263]]
-- 4 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 298]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 345]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 8 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 248]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 176]]
 
 ## Top bridge nodes
-- [[uint32_t_52]] - degree 12, connects to 5 communities
-- [[meet()]] - degree 5, connects to 4 communities
-- [[dot-grow()_1]] - degree 8, connects to 2 communities
-- [[dot-place_corners()]] - degree 7, connects to 2 communities
-- [[dot-split()]] - degree 6, connects to 2 communities
+- [[emit_solid()]] - degree 20, connects to 5 communities
+- [[write_spline()]] - degree 5, connects to 3 communities
+- [[scaled()]] - degree 6, connects to 2 communities
+- [[shell_stats()]] - degree 5, connects to 2 communities
+- [[edge_range()]] - degree 4, connects to 2 communities

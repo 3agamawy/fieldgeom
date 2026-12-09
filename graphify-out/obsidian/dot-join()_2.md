@@ -75,12 +75,12 @@ in [[table.cpp]] · [src/boundary/table.cpp:691](vscode://file/C:/Users/3agamawy
 - [[dot-hold_against_the_formula()]] - `calls` [EXTRACTED]
 - [[dot-leaving()]] - `calls` [EXTRACTED]
 - [[dot-to()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[normal()]] - `calls` [INFERRED]
-- [[place()_3]] - `calls` [INFERRED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[place()_2]] - `calls` [INFERRED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

@@ -2,7 +2,7 @@
 source_file: "src/eval/reference.cpp"
 type: "code"
 community: "Community 51"
-location: "L74"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:74)
+in [[reference.cpp]] · [src/eval/reference.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:75)
 
 ```cpp
 Slot neg_of(const Slot& a) {
@@ -32,6 +32,6 @@ Slot neg_of(const Slot& a) {
 ## Connections
 - [[Slot_2]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

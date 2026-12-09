@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 272"
-location: "L413"
+community: "Community 179"
+location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_179
 ---
 
 # .find_crossings()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:413](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:413)
+in [[surface.cpp]] · [src/mesh/surface.cpp:470](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:470)
 
 ```cpp
   // Every edge of the octree that no finer cell divides and whose ends are on different sides.
@@ -98,15 +98,15 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:413](vscode://file/C:/Users/3agamawy
           Root r;
           r.in = up ? pa : pb;
 ```
-*… 48 more lines: [src/mesh/surface.cpp:412-539](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:412)*
+*… 48 more lines: [src/mesh/surface.cpp:469-596](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:469)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-locate()_1]] - `calls` [EXTRACTED]
 - [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_5]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[size_6]] - `calls` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[Builder]] - `method` [EXTRACTED]
+- [[size_3]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_179

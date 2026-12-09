@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 287"
-location: "L31"
+community: "Community 107"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_287
+  - community/Community_107
 ---
 
 # opened()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:31](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:31)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:37](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:37)
 
 ```text
 export const opened = (model: number, at: number) => { timings.opened(model, at); };
@@ -26,4 +26,4 @@ export const opened = (model: number, at: number) => { timings.opened(model, at)
 - [[app.tsx]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_287
+#graphify/code #graphify/EXTRACTED #community/Community_107

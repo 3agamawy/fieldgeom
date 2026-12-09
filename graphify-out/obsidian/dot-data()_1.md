@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 222"
+community: "Community 332"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_332
 ---
 
 # .data()
@@ -22,9 +22,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `method` [EXTRACTED]
 - [[brick_tables()]] - `calls` [INFERRED]
-- [[run()_4]] - `calls` [INFERRED]
+- [[run()_6]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_332

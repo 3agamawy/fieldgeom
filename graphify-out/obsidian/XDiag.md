@@ -30,10 +30,10 @@ struct XDiag {
 - [[XFile]] - `references` [EXTRACTED]
 - [[code_3]] - `defines` [EXTRACTED]
 - [[id_10]] - `defines` [EXTRACTED]
-- [[line_4]] - `defines` [EXTRACTED]
+- [[line_3]] - `defines` [EXTRACTED]
 - [[n_2]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_15]] - `references` [EXTRACTED]
-- [[uint64_t_4]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_237

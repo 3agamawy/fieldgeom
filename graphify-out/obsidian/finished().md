@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 107"
-location: "L169"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:169](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:169)
+in [[data.ts]] · [apps/web/src/data.ts:176](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:176)
 
 ```text
 // Follows a job, takes its result, and has the service forget it. Null: it was cancelled, here by
@@ -24,9 +24,11 @@ export async function finished(started: Promise<{ id: number }>, signal: AbortSi
                                report?: (p: Progress) => void, keep = false): Promise<Unpacked | null> {
   const { id } = await started;
   let done = false;
+  let gone = false;
   try {
     for (let wait = 15; !signal.aborted; wait = Math.min(150, wait * 1.5)) {
       const job = (await api.state()).jobs.find((x) => x.id === id);
+      gone = !job;
       if (!job || job.state === 'cancelled') return null;
       if (job.state === 'failed') throw new Error(job.failure);
       if (job.state === 'succeeded') {
@@ -39,7 +41,9 @@ export async function finished(started: Promise<{ id: number }>, signal: AbortSi
     }
     return null;
   } finally {
-    if (!(keep && done)) api.drop(id).catch(() => undefined);  // gone already, with its model
+    gone ||= signal.aborted && signal.reason === CLOSED;
+    // It may still be gone already, with its model closed in another tab.
+    if (!(keep && done) && !gone) api.drop(id).catch(() => undefined);
   }
 }
 ```

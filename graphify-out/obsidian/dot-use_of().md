@@ -27,7 +27,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:629](vscode://file/C:/Users/3agamawy
 - [[dot-leaving()]] - `calls` [EXTRACTED]
 - [[dot-split()_1]] - `calls` [EXTRACTED]
 - [[dot-to()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[Use]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

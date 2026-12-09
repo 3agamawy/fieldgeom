@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 757 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 785 lines
 
 Recent commits:
 
+- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
-> [!abstract]- Full source (757 lines)
+> [!abstract]- Full source (785 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -234,6 +235,17 @@ Recent commits:
 >   w.key("suspect").count(s.suspect);
 >   w.key("limited").flag(s.limited);
 >   gpu_json(w, use);
+>   // Where the drawing's time went, seconds.
+>   const mesh::SurfaceTimes& t = s.times;
+>   w.key("times").begin_object(true);
+>   w.key("rounds").count(static_cast<std::uint64_t>(t.rounds));
+>   for (const auto& [name, v] :
+>        {std::pair{"grow", t.grow}, std::pair{"crossings", t.crossings},
+>         std::pair{"corners", t.corners}, std::pair{"triangles", t.triangles},
+>         std::pair{"check", t.check}, std::pair{"write", t.write}, std::pair{"field", t.field}}) {
+>     w.key(name).number(v);
+>   }
+>   w.end_object();
 >   w.end_object();
 >   return pack.take(w.take());
 > }
@@ -439,6 +451,11 @@ Recent commits:
 >       w.key("id").count(id);
 >       w.key("model").count(work->model->id);
 >       w.key("kind").text(work->kind);
+>       if (work->surface != nullptr) {  // pictures shown while it draws
+>         std::uint64_t pictures = 0;
+>         work->surface->picture(&pictures);
+>         w.key("pictures").count(pictures);
+>       }
 >       progress(work->job());
 >     }
 >     w.end_array();
@@ -659,6 +676,15 @@ Recent commits:
 >     return slice_pack(work.eval->samples(), work.eval->gpu(), *work.model);
 >   }
 >
+>   // The latest picture of a drawing that goes on.
+>   static std::string picture(Work& work) {
+>     if (work.surface == nullptr) throw Refused(409, "only a drawing has pictures");
+>     const std::shared_ptr<const mesh::Surface> shown = work.surface->picture();
+>     if (shown == nullptr)
+>       throw Refused(409, "there is no picture: none yet, or the drawing is over");
+>     return surface_pack(*shown, api::GpuUse{}, *work.model);
+>   }
+>
 >   std::string drop(const std::shared_ptr<Work>& work) {
 >     work->job().cancel();
 >     const std::lock_guard<std::mutex> lock(mutex);
@@ -730,6 +756,9 @@ Recent commits:
 >     server.Get(job + "/result", [this](const Request& q, Response& r) {
 >       r.set_content(result(*find(works, q)), "application/octet-stream");
 >     });
+>     server.Get(job + "/picture", [this](const Request& q, Response& r) {
+>       r.set_content(picture(*find(works, q)), "application/octet-stream");
+>     });
 >     server.Delete(job, json([this](const Request& q) { return drop(find(works, q)); }));
 >     if (!config.web.empty()) server.set_mount_point("/", config.web);
 >   }
@@ -791,7 +820,7 @@ Recent commits:
 - [[dot-stop()]] - `contains` [EXTRACTED]
 - [[dot-url()]] - `contains` [EXTRACTED]
 - [[dot-wait()_1]] - `contains` [EXTRACTED]
-- [[Fingerprint_5]] - `imports` [EXTRACTED]
+- [[Fingerprint_7]] - `imports` [EXTRACTED]
 - [[Model_2]] - `contains` [EXTRACTED]
 - [[Refused_2]] - `contains` [EXTRACTED]
 - [[ServiceService()]] - `contains` [EXTRACTED]
@@ -833,7 +862,7 @@ Recent commits:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vec()]] - `contains` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_json()]] - `contains` [EXTRACTED]
 

@@ -29,11 +29,11 @@ struct Query {
 ## Connections
 - [[TEST()_28]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_18]] - `defines` [EXTRACTED]
+- [[at_16]] - `defines` [EXTRACTED]
 - [[edge_10]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
-- [[nearest()_1]] - `references` [EXTRACTED]
+- [[nearest()]] - `references` [EXTRACTED]
 - [[search()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_222

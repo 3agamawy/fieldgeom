@@ -278,13 +278,13 @@ Opening comment:
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[model_31]] - `imports` [EXTRACTED]
-- [[nearest_on()]] - `contains` [EXTRACTED]
+- [[nearest_on()_1]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[positive()]] - `contains` [EXTRACTED]
 - [[to_frame()]] - `contains` [EXTRACTED]
 - [[trim.cpp]] - `imports` [EXTRACTED]
 - [[turn()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 57
+members: 46
 ---
 
 # Community 28
 
-**Members:** 57 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -37,40 +37,29 @@ Where its members come from:
 - [[dot-point()]] - code - src/compile/formula_edges.cpp
 - [[dot-run()_7]] - code - src/compile/formula_edges.cpp
 - [[dot-walk()_1]] - code - src/compile/formula_edges.cpp
-- [[Active]] - code - include/fieldgeom/prim/formula.h
 - [[Edge_13]] - code
 - [[Finder]] - code - src/compile/formula_edges.cpp
 - [[Piece_4]] - code - src/compile/formula_edges.cpp
 - [[Shape_16]] - code
-- [[Surface_2]] - code - src/compile/formula_edges.cpp
-- [[Trace]] - code - src/compile/formula_edges.cpp
-- [[View_14]] - code
+- [[Surface_1]] - code - src/compile/formula_edges.cpp
+- [[View_13]] - code
 - [[all_]] - code - src/compile/formula_edges.cpp
 - [[box__1]] - code - src/compile/formula_edges.cpp
-- [[c_6]] - code - src/compile/formula_edges.cpp
-- [[dr]] - code - src/compile/formula_edges.cpp
-- [[dz]] - code - src/compile/formula_edges.cpp
-- [[face_21]] - code - src/compile/formula_edges.cpp
+- [[c_4]] - code - src/compile/formula_edges.cpp
+- [[face_19]] - code - src/compile/formula_edges.cpp
 - [[from_3]] - code - src/compile/formula_edges.cpp
-- [[load_1]] - code - include/fieldgeom/prim/formula.h
 - [[middle_]] - code - src/compile/formula_edges.cpp
 - [[n_3]] - code - src/compile/formula_edges.cpp
 - [[near__2]] - code - src/compile/formula_edges.cpp
 - [[r_1]] - code - src/compile/formula_edges.cpp
-- [[r_2]] - code - src/compile/formula_edges.cpp
-- [[radius_5]] - code - src/compile/formula_edges.cpp
-- [[round_2]] - code - src/compile/formula_edges.cpp
-- [[run_1]] - code - include/fieldgeom/prim/formula.h
 - [[size__4]] - code - src/compile/formula_edges.cpp
 - [[step_4]] - code - src/compile/formula_edges.cpp
 - [[surfaces_]] - code - src/compile/formula_edges.cpp
-- [[to_5]] - code - src/compile/formula_edges.cpp
+- [[to_4]] - code - src/compile/formula_edges.cpp
 - [[tube_1]] - code - src/compile/formula_edges.cpp
-- [[uint32_t_53]] - code
-- [[uint64_t_20]] - code
-- [[vector_72]] - code
+- [[uint32_t_50]] - code
+- [[vector_71]] - code
 - [[view__1]] - code - src/compile/formula_edges.cpp
-- [[z_12]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,25 +69,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 163]]
+- 18 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 211]]
 - 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 355]]
 - 1 edge to [[_COMMUNITY_Community 214]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 253]]
-- 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 338]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 368]]
 - 1 edge to [[_COMMUNITY_Community 189]]
-- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[Active]] - degree 16, connects to 6 communities
-- [[Finder]] - degree 42, connects to 4 communities
-- [[Surface_2]] - degree 25, connects to 3 communities
+- [[Finder]] - degree 42, connects to 6 communities
+- [[Surface_1]] - degree 25, connects to 4 communities
 - [[dot-plate()]] - degree 7, connects to 3 communities
-- [[dot-blank()]] - degree 9, connects to 2 communities
+- [[dot-find_pairs()]] - degree 10, connects to 2 communities
+- [[dot-clear_around()]] - degree 9, connects to 2 communities

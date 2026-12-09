@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 44"
-location: "L30"
+community: "Community 107"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_107
 ---
 
 # OutlinePart
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:30](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:30)
+in [[data.ts]] · [apps/web/src/data.ts:31](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:31)
 
 ```text
 export interface OutlinePart {
@@ -31,4 +31,4 @@ export interface OutlinePart {
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_107

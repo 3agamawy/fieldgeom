@@ -1,12 +1,12 @@
 ---
-source_file: "bench/engine_race.cpp"
+source_file: "src/api/formula_evaluator.cpp"
 type: "code"
-community: "Community 228"
-location: "L34"
+community: "Community 345"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/Community_345
 ---
 
 # Clock
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine_race.cpp]] · [bench/engine_race.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:34)
+in [[formula_evaluator.cpp]] · [src/api/formula_evaluator.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:13)
 
 ```cpp
 using Clock = std::chrono::steady_clock;
@@ -22,6 +22,6 @@ using Clock = std::chrono::steady_clock;
 <!-- context:end -->
 
 ## Connections
-- [[engine_race.cpp]] - `contains` [EXTRACTED]
+- [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_228
+#graphify/code #graphify/EXTRACTED #community/Community_345

@@ -37,7 +37,7 @@ Vec3 by_definition(const BSplineSurface& s, double u, double v) {
 
 ## Connections
 - [[BSplineSurface]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[basis()_1]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]

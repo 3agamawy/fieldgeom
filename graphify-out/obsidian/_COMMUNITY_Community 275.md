@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 17
 ---
 
 # Community 275
 
-**Members:** 8 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_13]] - code - include/fieldgeom/brep/model.h
-- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
-- [[source_10]] - code - include/fieldgeom/brep/model.h
-- [[t0_4]] - code - include/fieldgeom/brep/model.h
-- [[t1_4]] - code - include/fieldgeom/brep/model.h
-- [[v0_6]] - code - include/fieldgeom/brep/model.h
-- [[v1_6]] - code - include/fieldgeom/brep/model.h
+- [[between()]] - code - tests/prim_support.h
+- [[bezier_test.cpp]] - code - tests/bezier_test.cpp
+- [[curve()_1]] - code - tests/bezier_test.cpp
+- [[hyperbola_ref()]] - code - tests/bezier_test.cpp
+- [[mt19937_64_4]] - code
+- [[mt19937_64_5]] - code
+- [[parabola_ref()]] - code - tests/bezier_test.cpp
+- [[query_point()]] - code - tests/bezier_test.cpp
+- [[random_direction()]] - code - tests/bezier_test.cpp
+- [[random_frame()_1]] - code - tests/bezier_test.cpp
+- [[random_point()]] - code - tests/prim_support.h
+- [[random_spline()]] - code - tests/bezier_test.cpp
+- [[random_turn()]] - code - tests/bezier_test.cpp
+- [[sample()]] - code - tests/bezier_test.cpp
+- [[spline_at()]] - code - tests/bezier_test.cpp
+- [[spline_ref()]] - code - tests/bezier_test.cpp
+- [[unit()_2]] - code - tests/prim_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +40,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 12 edges to [[_COMMUNITY_Community 207]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 268]]
+- 7 edges to [[_COMMUNITY_Community 271]]
+- 6 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 372]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 232]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 189]]
 - 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 236]]
 
 ## Top bridge nodes
-- [[Edge_1]] - degree 11, connects to 3 communities
+- [[between()]] - degree 30, connects to 12 communities
+- [[random_point()]] - degree 20, connects to 10 communities
+- [[bezier_test.cpp]] - degree 32, connects to 8 communities
+- [[query_point()]] - degree 8, connects to 3 communities
+- [[random_frame()_1]] - degree 9, connects to 2 communities

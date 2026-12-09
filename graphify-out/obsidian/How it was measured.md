@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/RACE.md"
 type: "document"
-community: "Community 47"
+community: "Community 9"
 location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # How it was measured
@@ -31,4 +31,4 @@ Open in VS Code: [docs/reports/RACE.md:49](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[fieldgeom against Open CASCADE and CadQuery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_9

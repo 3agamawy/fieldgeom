@@ -54,7 +54,7 @@ Shape one_of_everything() {
 - [[Scalar]] - `calls` [INFERRED]
 - [[Shape_24]] - `references` [EXTRACTED]
 - [[TEST()_26]] - `calls` [EXTRACTED]
-- [[What it does not do_3]] - `references` [INFERRED]
+- [[What it does not do_2]] - `references` [INFERRED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_58

@@ -33,7 +33,7 @@ Where its members come from:
 - [[dot-vote_stays()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[dot-votes_from()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[dot-write()_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[Corners_3]] - code
+- [[Corners_4]] - code
 - [[FG_HD_7]] - code
 - [[FG_HD_8]] - code
 - [[Writer_2]] - code

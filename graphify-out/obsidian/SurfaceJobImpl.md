@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 109"
+community: "Community 249"
 location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_249
 ---
 
 # SurfaceJob::Impl
@@ -25,6 +25,9 @@ struct SurfaceJob::Impl final : Job::Core {
   mesh::Surface surface;
   std::shared_ptr<GpuKeeper> keeper;
   GpuUse use;
+  mutable std::mutex picture_mutex;
+  std::shared_ptr<const mesh::Surface> picture;
+  std::uint64_t pictures = 0;
 
   JobState run() {
     if (scene == nullptr || scene->program == nullptr) {
@@ -51,7 +54,19 @@ struct SurfaceJob::Impl final : Job::Core {
   }
   void draw(Way way, const compile::Program& program) {
     const Chosen chosen(keeper.get(), kNoCard, scene, way, threads, use);
-    surface = mesh::extract(program, *chosen.evaluator, options, *this);
+    mesh::SurfaceOptions asked = options;
+    asked.on_round = [this](mesh::Surface s) {
+      auto shown = std::make_shared<const mesh::Surface>(std::move(s));
+      const std::lock_guard<std::mutex> lock(picture_mutex);
+      picture = std::move(shown);
+      ++pictures;
+    };
+    surface = mesh::extract(program, *chosen.evaluator, asked, *this);
+    {
+      // The solid is there: a picture of it on the way is not needed any more.
+      const std::lock_guard<std::mutex> lock(picture_mutex);
+      picture.reset();
+    }
     chosen.report(use);
   }
   JobState end() {
@@ -70,17 +85,22 @@ struct SurfaceJob::Impl final : Job::Core {
 - [[dot-simple()]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
-- [[GpuUse_2]] - `references` [EXTRACTED]
+- [[GpuUse_3]] - `references` [EXTRACTED]
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[Surface_3]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[keeper_1]] - `defines` [EXTRACTED]
-- [[options_2]] - `defines` [EXTRACTED]
-- [[scene_6]] - `defines` [EXTRACTED]
+- [[keeper]] - `defines` [EXTRACTED]
+- [[mutex_4]] - `references` [EXTRACTED]
+- [[options_1]] - `defines` [EXTRACTED]
+- [[picture]] - `defines` [EXTRACTED]
+- [[picture_mutex]] - `defines` [EXTRACTED]
+- [[pictures]] - `defines` [EXTRACTED]
+- [[scene_15]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
-- [[surface_4]] - `defines` [EXTRACTED]
-- [[threads_1]] - `defines` [EXTRACTED]
-- [[use_2]] - `defines` [EXTRACTED]
+- [[surface_17]] - `defines` [EXTRACTED]
+- [[threads_2]] - `defines` [EXTRACTED]
+- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[use_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_249

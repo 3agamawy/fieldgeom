@@ -51,9 +51,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()_4]] - `calls` [EXTRACTED]
+- [[dot-cancelled()_5]] - `calls` [EXTRACTED]
 - [[dot-eval()_3]] - `calls` [INFERRED]
-- [[dot-report()_5]] - `calls` [EXTRACTED]
+- [[dot-report()_6]] - `calls` [EXTRACTED]
 - [[EvalJobImpl]] - `method` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
 

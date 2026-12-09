@@ -56,6 +56,6 @@ in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:254](vscode://file
 ## Connections
 - [[FG_HD_MEMBER]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

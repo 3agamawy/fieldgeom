@@ -33,10 +33,10 @@ struct Side {
 - [[dot-side()]] - `references` [EXTRACTED]
 - [[Piece_3]] - `references` [EXTRACTED]
 - [[carrier_2]] - `defines` [EXTRACTED]
-- [[face_14]] - `defines` [EXTRACTED]
+- [[face_13]] - `defines` [EXTRACTED]
 - [[shows]] - `defines` [EXTRACTED]
 - [[sign]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

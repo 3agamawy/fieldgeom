@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 360
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Range_2]] - code - bench/freeform_trial.cpp
-- [[middle_2]] - code - bench/freeform_trial.cpp
-- [[off_6]] - code - bench/freeform_trial.cpp
-- [[with_1]] - code - bench/freeform_trial.cpp
+- [[dot-impl()]] - code - include/fieldgeom/boundary/table.h
+- [[Impl_3]] - code
+- [[Memory]] - code - include/fieldgeom/boundary/table.h
+- [[Memory_6]] - code
+- [[build()_1]] - code - src/boundary/table.cpp
+- [[unique_ptr_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 282]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 
 ## Top bridge nodes
-- [[Range_2]] - degree 5, connects to 1 community
+- [[build()_1]] - degree 6, connects to 4 communities
+- [[Memory]] - degree 4, connects to 1 community

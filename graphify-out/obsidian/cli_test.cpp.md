@@ -960,13 +960,13 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_5]] - `imports` [EXTRACTED]
+- [[Fingerprint_7]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_3]] - `contains` [EXTRACTED]
+- [[TEST()_4]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
@@ -996,7 +996,7 @@ Opening comment:
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[without_a_box()]] - `contains` [EXTRACTED]
 

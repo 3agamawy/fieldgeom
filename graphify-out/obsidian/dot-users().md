@@ -34,6 +34,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:249](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[dot-run()_3]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 124
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,14 +18,15 @@ Where its members come from:
 - [[dot-by_parts()]] - code - src/api/gpu_evaluator.h
 - [[dot-eval()_1]] - code - src/api/gpu_evaluator.h
 - [[dot-range()_1]] - code - src/api/gpu_evaluator.h
+- [[dot-use()]] - code - src/api/gpu_evaluator.h
 - [[dot-use()_2]] - code - src/api/gpu_evaluator.h
 - [[Answer_3]] - code
+- [[CardEvaluator]] - code - src/api/gpu_evaluator.h
 - [[GpuEvaluator]] - code - src/api/gpu_evaluator.h
-- [[GpuEvaluatoruse()]] - code - src/api/gpu_evaluator.cpp
-- [[GpuUse_3]] - code
 - [[Impl]] - code
-- [[Range_4]] - code
-- [[Sample_7]] - code
+- [[Range_5]] - code
+- [[Range_6]] - code
+- [[Sample_6]] - code
 - [[span_5]] - code
 - [[unique_ptr_2]] - code
 
@@ -37,19 +38,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 337]]
+- 5 edges to [[_COMMUNITY_Community 337]]
+- 5 edges to [[_COMMUNITY_Community 345]]
 - 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 325]]
-- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 261]]
 
 ## Top bridge nodes
-- [[GpuEvaluator]] - degree 18, connects to 6 communities
+- [[CardEvaluator]] - degree 8, connects to 6 communities
+- [[GpuEvaluator]] - degree 18, connects to 5 communities
 - [[dot-eval()_1]] - degree 8, connects to 4 communities
 - [[dot-by_parts()]] - degree 6, connects to 2 communities
-- [[dot-range()_1]] - degree 5, connects to 2 communities
-- [[GpuEvaluatoruse()]] - degree 3, connects to 1 community
+- [[dot-range()_1]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/brep/brick_math.h"
 type: "code"
-community: "Community 320"
-location: "L27"
+community: "Community 324"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_324
 ---
 
 # norm()
@@ -14,16 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:27)
+in [[brick_math.h]] · [include/fieldgeom/brep/brick_math.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_math.h:32)
 
 ```cpp
-inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
+FG_HD float norm(V3 a) { return root(dot(a, a)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vec3]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[V3]] - `references` [EXTRACTED]
+- [[brick_math.h]] - `contains` [EXTRACTED]
 - [[dot()_4]] - `calls` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[root()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_324

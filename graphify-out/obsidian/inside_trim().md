@@ -96,6 +96,6 @@ FG_HD int inside_trim(const Patches& all, std::uint32_t root_node, const float* 
 - [[patch_foot()]] - `calls` [EXTRACTED]
 - [[root_8]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_71]] - `references` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

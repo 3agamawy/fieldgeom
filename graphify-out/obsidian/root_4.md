@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 245"
-location: "L34"
+community: "Community 271"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_271
 ---
 
 # root
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:34)
+in [[scene_support.h]] · [tests/scene_support.h:332](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:332)
 
 ```cpp
-  std::uint32_t root;  // the nodes over the sides of its face. kNone: the boundary is not near
+  NodeId root;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_1]] - `defines` [EXTRACTED]
+- [[Scene_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_271

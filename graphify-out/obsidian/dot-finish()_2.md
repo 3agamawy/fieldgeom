@@ -106,7 +106,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:824](vscode://file/C:/Users/3agamawy
 - [[dot-origin()]] - `calls` [EXTRACTED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[dot-use_of()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Table]] - `references` [EXTRACTED]
 

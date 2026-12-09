@@ -79,7 +79,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:308](vscode://file/C:
 - [[dot-off_face()]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Piece_4]] - `references` [EXTRACTED]
-- [[Surface_2]] - `references` [EXTRACTED]
-- [[vector_72]] - `references` [EXTRACTED]
+- [[Surface_1]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

@@ -22,7 +22,7 @@ Where its members come from:
 - [[Sha256block()]] - code - src/core/sha256.cpp
 - [[Sha256finish()]] - code - src/core/sha256.cpp
 - [[Sha256update()]] - code - src/core/sha256.cpp
-- [[array_11]] - code
+- [[array_12]] - code
 - [[buffer_]] - code - include/fieldgeom/core/sha256.h
 - [[bytes__2]] - code - include/fieldgeom/core/sha256.h
 - [[filled_]] - code - include/fieldgeom/core/sha256.h
@@ -33,7 +33,7 @@ Where its members come from:
 - [[string_110]] - code
 - [[to_hex()]] - code - src/core/sha256.cpp
 - [[uint32_t_84]] - code
-- [[uint64_t_46]] - code
+- [[uint64_t_47]] - code
 - [[uint8_t_10]] - code
 - [[uint8_t_11]] - code
 
@@ -45,9 +45,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 345]]
-- 2 edges to [[_COMMUNITY_Community 248]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 189]]
 - 2 edges to [[_COMMUNITY_Community 151]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 218]]
 - 1 edge to [[_COMMUNITY_Community 71]]

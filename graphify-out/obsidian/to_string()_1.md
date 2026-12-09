@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/importer.cpp"
+source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 50"
+community: "Community 300"
 location: "L5"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_50
+  - graphify/EXTRACTED
+  - community/Community_300
 ---
 
 # to_string()
@@ -14,21 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.cpp]] · [src/io/importer.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/importer.cpp:5)
+in [[brepmodel.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
 
 ```cpp
-const char* to_string(Treatment t) noexcept {
-  switch (t) {
-    case Treatment::Read:
-      return "read";
-    case Treatment::Ignored:
-      return "ignored";
-    case Treatment::Deferred:
-      return "deferred";
-    case Treatment::Unsupported:
+const char* to_string(SurfaceKind k) noexcept {
+  switch (k) {
+    case SurfaceKind::Plane:
+      return "plane";
+    case SurfaceKind::Cylinder:
+      return "cylinder";
+    case SurfaceKind::Cone:
+      return "cone";
+    case SurfaceKind::Sphere:
+      return "sphere";
+    case SurfaceKind::Torus:
+      return "torus";
+    case SurfaceKind::BSpline:
+      return "b_spline";
+    case SurfaceKind::Revolution:
+      return "revolution";
+    case SurfaceKind::Extrusion:
+      return "extrusion";
+    case SurfaceKind::Unsupported:
       return "unsupported";
-    case Treatment::Unknown:
-      return "unknown";
   }
   return "unknown";
 }
@@ -36,10 +44,8 @@ const char* to_string(Treatment t) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Treatment]] - `references` [EXTRACTED]
-- [[importer.cpp]] - `contains` [EXTRACTED]
-- [[report_text()]] - `calls` [INFERRED]
-- [[write_census()]] - `calls` [INFERRED]
-- [[write_diagnostics()]] - `calls` [INFERRED]
+- [[CurveKind]] - `references` [EXTRACTED]
+- [[SurfaceKind]] - `references` [EXTRACTED]
+- [[brepmodel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_300

@@ -118,8 +118,8 @@ class PatchRay {
 - [[p__2]] - `defines` [EXTRACTED]
 - [[patch_ray.cpp]] - `contains` [EXTRACTED]
 - [[right_]] - `defines` [EXTRACTED]
-- [[size__1]] - `defines` [EXTRACTED]
-- [[size_t_13]] - `references` [EXTRACTED]
+- [[size__2]] - `defines` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
 - [[up_]] - `defines` [EXTRACTED]
 - [[way_]] - `defines` [EXTRACTED]
 

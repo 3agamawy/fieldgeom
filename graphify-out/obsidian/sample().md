@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 207"
+community: "Community 275"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_275
 ---
 
 # sample()
@@ -43,4 +43,4 @@ void sample(Ref& r, int per_span) {
 - [[parabola_ref()]] - `calls` [EXTRACTED]
 - [[spline_ref()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_275

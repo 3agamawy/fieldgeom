@@ -1,11 +1,11 @@
 ---
 type: community
-members: 108
+members: 115
 ---
 
 # Community 2
 
-**Members:** 108 nodes
+**Members:** 115 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,6 +15,7 @@ Where its members come from:
 
 ## Members
 - [[A 2011 paper on GPU minimum distance and clearance queries (no open copy found)]] - paper - docs/refs/MISSING.md
+- [[A box farther away than the closest face found so far is skipped, and the answer equals measuring every face]] - rationale - docs/interactives/w04-bvh.html
 - [[Abdel-Malek, Blackmore, Joy 2006 Swept Volumes review]] - paper - docs/refs/READING_LIST.md
 - [[Added after the second pass]] - concept - docs/refs/READING_LIST.md
 - [[Added by Claude (first pass)]] - concept - docs/refs/READING_LIST.md
@@ -28,9 +29,12 @@ Where its members come from:
 - [[Brief section 4, claim by claim confirmed, confirmed in part, or narrowed]] - concept - docs/refs/READING_LIST.md
 - [[Bálint, Valasek, Gergó 2019 Operations on Signed Distance Functions]] - paper - docs/refs/READING_LIST.md
 - [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - concept - docs/PROJECT_BRIEF.md
+- [[C3 the NanoVDB licence is Apache 2.0; nothing is built on it]] - concept - docs/OPEN_QUESTIONS.md
 - [[Chen, Zheng, Zhu 2026 review of machining process-route planning]] - paper - docs/refs/READING_LIST.md
 - [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - concept - docs/ARCHITECTURE.md
 - [[Considered and not taken converting a B-rep to a Boolean expression]] - rationale - docs/ARCHITECTURE.md
+- [[D2 four reference papers are still missing; none blocks a decision in Phase 1 or 2]] - concept - docs/OPEN_QUESTIONS.md
+- [[D3 the review of libfive and nTop is still owed before M7]] - concept - docs/OPEN_QUESTIONS.md
 - [[Dekkers et al. 2004 CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved)]] - paper - docs/refs/READING_LIST.md
 - [[Differentiator analytic fields + certified bounds + provenance, not GPU alone]] - rationale - docs/PROJECT_BRIEF.md
 - [[Download rules open sources only, no paywall bypass, no shadow libraries]] - rationale - docs/PROJECT_BRIEF.md
@@ -56,16 +60,17 @@ Where its members come from:
 - [[Ju et al. 2002 Dual Contouring of Hermite Data]] - paper - docs/refs/READING_LIST.md
 - [[Kabaldin, Shatagin 2020 AI and cyberphysical machining systems]] - paper - docs/refs/READING_LIST.md
 - [[Karakoç 2024 SDF toolpath generator for additive manufacturing]] - paper - docs/refs/READING_LIST.md
+- [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - paper - docs/refs/READING_LIST.md
 - [[Keeter 2020 Massively Parallel Rendering of Complex Closed-Form Implicit Surfaces]] - paper - docs/refs/READING_LIST.md
 - [[Kobbelt et al. 2001 Feature Sensitive Surface Extraction from Volume Data]] - paper - docs/refs/READING_LIST.md
 - [[Krishnamurthy et al. 2009 NURBS modeling operations on the GPU]] - paper - docs/refs/READING_LIST.md
 - [[Kurfess et al. 2018 Multi-Axis Voxel-Based CNC Machining of Centrifugal Compressor Assemblies]] - paper - docs/refs/READING_LIST.md
 - [[Kurfess et al. Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved)]] - paper - docs/refs/READING_LIST.md
 - [[Literature context, as verified against the papers (brief section 4)]] - concept - docs/PROJECT_BRIEF.md
-- [[Liu et al. 2020 Optimal Path Planning for Automated Dimensional Inspection]] - paper - docs/refs/READING_LIST.md
 - [[M4 continuous 5-axis swept volumes]] - concept - docs/PROJECT_BRIEF.md
 - [[M5 curve tracing and 3D constant engagement (research risk)]] - concept - docs/PROJECT_BRIEF.md
 - [[M6 accessibility and sequencing against the PARC baseline]] - concept - docs/PROJECT_BRIEF.md
+- [[M7 CAD modeling layer]] - concept - docs/PROJECT_BRIEF.md
 - [[Mass properties as enclosures computed from ranges]] - concept - docs/ARCHITECTURE.md
 - [[Measured by a certified branch-and-bound height search over ranges, not by sampling]] - rationale - docs/specs/C1.md
 - [[Miers et al. 2021 Voxel-Based Modeling of Transient Material Removal]] - paper - docs/refs/READING_LIST.md
@@ -113,11 +118,13 @@ Where its members come from:
 - [[Three of the four are free to read and refuse only automated clients; Dekkers is paywalled]] - concept - docs/refs/MISSING.md
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - concept - docs/PROJECT_BRIEF.md
 - [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - rationale - docs/DECISIONS.md
+- [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
 - [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - paper - docs/refs/READING_LIST.md
 - [[Wang et al. 2024 Implicit Swept Volume SDF]] - paper - docs/refs/READING_LIST.md
 - [[Wang et al. 2025 Swept Volume Computation with Enhanced Geometric Detail Preservation]] - paper - docs/refs/READING_LIST.md
 - [[What the reading changed, and what each source contributed (section 15)]] - concept - docs/ARCHITECTURE.md
 - [[Zhang et al. 2025 B-Rep Distance Functions (BR-DF)]] - paper - docs/refs/READING_LIST.md
+- [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - concept - docs/refs/READING_LIST.md
 - [[referencesREADME]] - document - research/references/README.md
 - [[refsMISSING]] - paper - docs/refs/MISSING.md
 - [[refsREADING_LIST]] - document - docs/refs/READING_LIST.md
@@ -131,22 +138,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 204]]
-- 20 edges to [[_COMMUNITY_Community 133]]
-- 16 edges to [[_COMMUNITY_Community 67]]
-- 16 edges to [[_COMMUNITY_Community 47]]
-- 13 edges to [[_COMMUNITY_Community 168]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 9]]
+- 33 edges to [[_COMMUNITY_Community 67]]
+- 23 edges to [[_COMMUNITY_Community 168]]
+- 19 edges to [[_COMMUNITY_Community 204]]
+- 17 edges to [[_COMMUNITY_Community 47]]
+- 16 edges to [[_COMMUNITY_Community 133]]
+- 10 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 5]]
 - 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 5]]
 - 4 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - degree 12, connects to 5 communities
-- [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - degree 11, connects to 5 communities
+- [[M7 CAD modeling layer]] - degree 19, connects to 4 communities
+- [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - degree 16, connects to 4 communities
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - degree 12, connects to 4 communities
+- [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - degree 11, connects to 4 communities
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - degree 54, connects to 3 communities
-- [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - degree 16, connects to 3 communities
-- [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - degree 11, connects to 3 communities

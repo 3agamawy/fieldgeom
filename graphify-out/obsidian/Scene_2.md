@@ -52,7 +52,7 @@ class Scene:
 
 ## Connections
 - [[dot-__del__()_2]] - `method` [EXTRACTED]
-- [[dot-__init__()_7]] - `method` [EXTRACTED]
+- [[dot-__init__()_9]] - `method` [EXTRACTED]
 - [[dot-changed()]] - `method` [EXTRACTED]
 - [[dot-distances()]] - `references` [EXTRACTED]
 - [[dot-load()_4]] - `references` [EXTRACTED]

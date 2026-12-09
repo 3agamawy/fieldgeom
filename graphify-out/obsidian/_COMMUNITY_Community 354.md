@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Body]] - code - tests/patch_test.cpp
-- [[FaceSet_20]] - code
+- [[FaceSet_19]] - code
 - [[FreeformTwin]] - code - tests/patch_test.cpp
 - [[GivesTheDistancesOfTheExactSolid]] - code
-- [[TEST_P()_1]] - code - tests/patch_test.cpp
+- [[TEST_P()_2]] - code - tests/patch_test.cpp
 - [[TestWithParamconst char]] - code
 - [[around_2]] - code - tests/patch_test.cpp
 - [[boundary_2]] - code - tests/patch_test.cpp
@@ -27,12 +27,12 @@ Where its members come from:
 - [[expect_body()]] - code - tests/patch_test.cpp
 - [[expect_bricks()]] - code - tests/patch_test.cpp
 - [[full_tier()]] - code - tests/brep_support.h
-- [[function_7]] - code
+- [[function_8]] - code
 - [[inner]] - code - tests/patch_test.cpp
-- [[shared_ptr_31]] - code
-- [[string_84]] - code
+- [[shared_ptr_30]] - code
+- [[string_80]] - code
 - [[to_points()]] - code - tests/patch_test.cpp
-- [[vector_88]] - code
+- [[vector_89]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,28 +44,26 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 40]]
 - 6 edges to [[_COMMUNITY_Community 175]]
-- 4 edges to [[_COMMUNITY_Community 320]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 141]]
 - 3 edges to [[_COMMUNITY_Community 255]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 177]]
 - 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_Community 234]]
-- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[full_tier()]] - degree 13, connects to 11 communities
+- [[full_tier()]] - degree 13, connects to 10 communities
 - [[brute()]] - degree 7, connects to 6 communities
 - [[expect_bricks()]] - degree 11, connects to 5 communities
-- [[TEST_P()_1]] - degree 9, connects to 4 communities
+- [[TEST_P()_2]] - degree 9, connects to 4 communities
 - [[expect_body()]] - degree 8, connects to 3 communities

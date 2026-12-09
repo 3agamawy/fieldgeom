@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 327
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-use()]] - code - src/api/gpu_evaluator.h
-- [[CardEvaluator]] - code - src/api/gpu_evaluator.h
-- [[Kept_1]] - code - src/api/gpu_evaluator.h
-- [[evaluator_2]] - code - src/api/gpu_evaluator.h
-- [[string_74]] - code
-- [[tried]] - code - src/api/gpu_evaluator.h
-- [[why_6]] - code - src/api/gpu_evaluator.h
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[Status_8]] - code
+- [[closest_point()]] - code - src/query/query.cpp
+- [[distance_4]] - code - include/fieldgeom/query/query.h
+- [[error_bound_1]] - code - include/fieldgeom/query/query.h
+- [[found_4]] - code - include/fieldgeom/query/query.h
+- [[patch_8]] - code - include/fieldgeom/query/query.h
+- [[point_9]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[status_7]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +34,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 337]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 290]]
 - 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[CardEvaluator]] - degree 8, connects to 6 communities
-- [[Kept_1]] - degree 7, connects to 1 community
-- [[string_74]] - degree 2, connects to 1 community
+- [[Closest]] - degree 14, connects to 4 communities
+- [[closest_point()]] - degree 6, connects to 4 communities

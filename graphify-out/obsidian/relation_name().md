@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 18"
+community: "Fixture Part Writers"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Fixture_Part_Writers
 ---
 
 # relation_name()
@@ -37,8 +37,8 @@ std::string_view relation_name(RelationKind k) {
 - [[dot-feature()]] - `calls` [INFERRED]
 - [[RelationKind]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_26]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
 - [[to_json()]] - `calls` [INFERRED]
 - [[validate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

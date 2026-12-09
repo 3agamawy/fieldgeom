@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 214 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 217 lines
 
 Recent commits:
 
+- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
@@ -40,7 +41,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (214 lines)
+> [!abstract]- Full source (217 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -181,6 +182,9 @@ Opening comment:
 >   // After wait(): the surface. Empty unless the job succeeded. One without triangles says why.
 >   const mesh::Surface& surface() const;
 >   const GpuUse& gpu() const;  // after wait()
+>   // While it runs: the latest picture of a round (mesh::SurfaceOptions::on_round), to be shown
+>   // early. Null before the first and once the drawing is over. `number` counts the pictures so far.
+>   std::shared_ptr<const mesh::Surface> picture(std::uint64_t* number = nullptr) const;
 >
 >  private:
 >   friend class Engine;
@@ -311,7 +315,7 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

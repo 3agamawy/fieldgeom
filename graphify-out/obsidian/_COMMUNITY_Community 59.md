@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
+- [[dot-cancelled()_3]] - code - tests/part21_test.cpp
 - [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-report()_3]] - code - tests/part21_test.cpp
+- [[dot-report()_4]] - code - tests/part21_test.cpp
 - [[ByteOrderMark]] - code
 - [[CommentsAnywhereBetweenTokens]] - code
 - [[ComplexInstances]] - code
@@ -59,10 +59,10 @@ Where its members come from:
 - [[parse()_1]] - code - tests/part21_test.cpp
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
-- [[string_98]] - code
-- [[string_view_30]] - code
-- [[vector_102]] - code
+- [[string_95]] - code
+- [[string_view_31]] - code
 - [[vector_103]] - code
+- [[vector_104]] - code
 - [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -78,22 +78,22 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 311]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 276]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 199]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
 - [[dot-items()]] - degree 24, connects to 16 communities

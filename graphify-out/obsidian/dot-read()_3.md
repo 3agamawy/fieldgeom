@@ -38,7 +38,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()_4]] - `calls` [EXTRACTED]
+- [[dot-cancelled()_5]] - `calls` [EXTRACTED]
 - [[dot-import()_1]] - `calls` [INFERRED]
 - [[dot-name()]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]

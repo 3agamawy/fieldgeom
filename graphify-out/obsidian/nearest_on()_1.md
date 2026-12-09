@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 322"
-location: "L370"
+community: "Community 17"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_17
 ---
 
 # nearest_on()
@@ -14,31 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:370](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:370)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:182](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:182)
 
 ```cpp
-Nearest nearest_on(const Stretch& st, const Vec3& p) {
-  switch (st.kind) {
-    case CurveKind::Line:
-      return nearest_on_line(st, IVec3(p));
-    case CurveKind::Circle:
-      return nearest_on_circle(st, IVec3(p));
-    default:
-      return nearest_on_ellipse(st, IVec3(p));
-  }
+// The point of an edge nearest to p, whatever the edge's curve.
+inline Nearest nearest_on(const FaceSet::Data& d, const PEdge& e, const Vec3& p) {
+  return e.pieces == kNoIndex ? nearest_on(e.st, p) : nearest_on(d.curves[e.pieces], p);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Nearest_6]] - `references` [EXTRACTED]
-- [[Stretch]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
+- [[Nearest_5]] - `references` [EXTRACTED]
+- [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[edge()]] - `calls` [INFERRED]
-- [[expect_nearest()]] - `calls` [INFERRED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[nearest_on_circle()]] - `calls` [EXTRACTED]
-- [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
-- [[nearest_on_line()]] - `calls` [EXTRACTED]
+- [[face_set_data.h]] - `contains` [EXTRACTED]
+- [[follow_ray()]] - `calls` [INFERRED]
+- [[near_of()]] - `calls` [INFERRED]
+- [[nearest_on()_1]] - `calls` [EXTRACTED]
+- [[side_by_nearest()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_17

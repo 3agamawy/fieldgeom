@@ -55,7 +55,7 @@ class Elements {
 - [[dot-same_skin()]] - `method` [EXTRACTED]
 - [[dot-see()]] - `method` [EXTRACTED]
 - [[dot-size()_5]] - `method` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
 - [[Element]] - `references` [EXTRACTED]
 - [[Place_3]] - `contains` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]

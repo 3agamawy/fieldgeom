@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 242"
-location: "L1375"
+community: "Community 372"
+location: "L752"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_372
 ---
 
 # angle
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1375](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1375)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:752](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:752)
 
 ```cpp
-  Vec3 base;      // the centre of the base
-  Vec3 axis;      // unit, from the base to the top
-  double angle;   // half angle, radians
+  double angle = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frustum]] - `defines` [EXTRACTED]
+- [[Turn]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_242
+#graphify/code #graphify/EXTRACTED #community/Community_372

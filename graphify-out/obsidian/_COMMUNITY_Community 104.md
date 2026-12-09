@@ -28,12 +28,12 @@ Where its members come from:
 - [[refine()]] - code - src/io/stl.cpp
 - [[seen_]] - code - src/io/stl.cpp
 - [[size_t_2]] - code
-- [[string]] - code
-- [[string_view_2]] - code
+- [[string_1]] - code
+- [[string_view_3]] - code
 - [[triangle()]] - code - src/io/stl.cpp
 - [[triangles]] - code - include/fieldgeom/io/stl.h
-- [[uint32_t_1]] - code
-- [[uint32_t_2]] - code
+- [[uint32_t_3]] - code
+- [[uint32_t_4]] - code
 - [[vector_6]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -44,10 +44,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 345]]
-- 4 edges to [[_COMMUNITY_Community 320]]
+- 7 edges to [[_COMMUNITY_Community 345]]
+- 4 edges to [[_COMMUNITY_Community 44]]
 - 2 edges to [[_COMMUNITY_Community 267]]
 - 1 edge to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[TriangleMesh]] - degree 16, connects to 4 communities

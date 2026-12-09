@@ -36,6 +36,6 @@ struct Use {
 - [[out_6]] - `defines` [EXTRACTED]
 - [[probe_2]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_224

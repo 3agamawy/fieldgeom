@@ -106,7 +106,7 @@ bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<In
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]

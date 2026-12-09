@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 34
 ---
 
 # Community 101
 
-**Members:** 30 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
 - [[Box_3]] - code - include/fieldgeom/graph/graph.h
 - [[Capsule]] - code - include/fieldgeom/graph/graph.h
@@ -43,6 +45,8 @@ Where its members come from:
 - [[resources]] - code - include/fieldgeom/graph/graph.h
 - [[span_1]] - code
 - [[suppressed]] - code - include/fieldgeom/graph/graph.h
+- [[to_json()]] - code - src/graph/shape.cpp
+- [[uint64_t_3]] - code
 - [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -53,14 +57,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 365]]
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[Node]] - degree 16, connects to 3 communities
-- [[dot-nodes()]] - degree 4, connects to 2 communities
+- [[to_json()]] - degree 13, connects to 8 communities
+- [[Node]] - degree 16, connects to 4 communities
+- [[uint64_t_3]] - degree 5, connects to 2 communities
 - [[Kind_3]] - degree 20, connects to 1 community
-- [[span_1]] - degree 2, connects to 1 community
-- [[vector_3]] - degree 2, connects to 1 community
+- [[dot-nodes()]] - degree 4, connects to 1 community

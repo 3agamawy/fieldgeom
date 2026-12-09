@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 199"
+community: "Community 290"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_290
 ---
 
 # PatchTable
@@ -36,12 +36,12 @@ class PatchTable {
 - [[Model_2]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchTableindex()]] - `method` [EXTRACTED]
-- [[map_4]] - `references` [EXTRACTED]
-- [[tuple]] - `references` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[map_6]] - `references` [EXTRACTED]
+- [[tuple_1]] - `references` [EXTRACTED]
+- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[vector_75]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_290

@@ -886,7 +886,7 @@ Opening comment:
 
 ## Connections
 - [[Quick]] - `contains` [EXTRACTED]
-- [[TEST()_8]] - `contains` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -905,15 +905,15 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[points_around()_1]] - `contains` [EXTRACTED]
+- [[points_around()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_design()]] - `contains` [EXTRACTED]
 - [[set_9]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[string_view_37]] - `imports` [EXTRACTED]
+- [[string_view_38]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

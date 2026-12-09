@@ -17,7 +17,7 @@ Where its members come from:
 - [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - code
 - [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - code
 - [[Cli]] - code
-- [[Engine_5]] - code
+- [[Engine_7]] - code
 - [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - code
 - [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - code
 - [[FeaturesSaysWhatAnEditDidToAFeature]] - code
@@ -32,9 +32,9 @@ Where its members come from:
 - [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
 - [[Ran]] - code - tests/cli_test.cpp
 - [[SaysHowItIsUsed]] - code
-- [[Scene_12]] - code
+- [[Scene_8]] - code
 - [[SimulateTriesAToolInVersionsOfADesign]] - code
-- [[TEST()_3]] - code - tests/cli_test.cpp
+- [[TEST()_4]] - code - tests/cli_test.cpp
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheFingerprintOfEverySolid]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
@@ -49,7 +49,7 @@ Where its members come from:
 - [[code]] - code - tests/cli_test.cpp
 - [[count()]] - code - tests/cli_test.cpp
 - [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_6]] - code - tests/cli_test.cpp
+- [[engine_8]] - code - tests/cli_test.cpp
 - [[err_2]] - code - tests/cli_test.cpp
 - [[fresh_folder()]] - code - tests/cli_test.cpp
 - [[json_number()]] - code - tests/cli_test.cpp
@@ -61,15 +61,15 @@ Where its members come from:
 - [[path_5]] - code
 - [[read_file()_2]] - code - tests/cli_test.cpp
 - [[run()_1]] - code - tests/cli_test.cpp
-- [[scene_13]] - code - tests/cli_test.cpp
+- [[scene_9]] - code - tests/cli_test.cpp
 - [[shape()]] - code - tests/cli_test.cpp
-- [[shared_ptr_10]] - code
-- [[size_t_11]] - code
-- [[string_16]] - code
-- [[string_view_11]] - code
+- [[shared_ptr_11]] - code
+- [[size_t_10]] - code
+- [[string_17]] - code
+- [[string_view_7]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
 - [[unique_ptr_6]] - code
-- [[vector_25]] - code
+- [[vector_26]] - code
 - [[without_a_box()]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -83,11 +83,11 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 319]]
 - 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[TEST()_3]] - degree 44, connects to 3 communities
+- [[TEST()_4]] - degree 44, connects to 3 communities
 - [[count()]] - degree 5, connects to 2 communities
 - [[json_number()]] - degree 4, connects to 2 communities
 - [[Loaded_1]] - degree 9, connects to 1 community

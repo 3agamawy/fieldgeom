@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Community 339
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc_3]] - code - src/mesh/elements.h
-- [[Blob]] - code - src/mesh/elements.h
-- [[BoxPart]] - code - src/mesh/elements.h
-- [[Kind_4]] - code - src/mesh/elements.h
-- [[Plane_4]] - code - src/mesh/elements.h
-- [[Segment]] - code - src/mesh/elements.h
+- [[Piece_1]] - code - bench/freeform_trial.h
+- [[c_7]] - code - bench/freeform_trial.h
+- [[centre_7]] - code - bench/freeform_trial.h
+- [[ends_3]] - code - bench/freeform_trial.h
+- [[err_4]] - code - bench/freeform_trial.h
+- [[loss]] - code - bench/freeform_trial.h
+- [[root_5]] - code - bench/freeform_trial.h
+- [[uv_3]] - code - bench/freeform_trial.h
+- [[vary]] - code - bench/freeform_trial.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Kind_4]] - degree 6, connects to 1 community
+- [[Piece_1]] - degree 11, connects to 2 communities

@@ -21,7 +21,7 @@ Where its members come from:
 - [[samples_4]] - code - src/feature/check.cpp
 - [[shown_1]] - code - src/feature/check.cpp
 - [[shows_1]] - code - src/feature/check.cpp
-- [[uint8_t_4]] - code
+- [[uint8_t_3]] - code
 - [[unknown_4]] - code - src/feature/check.cpp
 
 ## Live Query (requires Dataview plugin)

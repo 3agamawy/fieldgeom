@@ -40,11 +40,11 @@ Vec3 middle_of(const FaceSet::Data& d, const PEdge& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_2]] - `calls` [INFERRED]
+- [[point_at()]] - `calls` [INFERRED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

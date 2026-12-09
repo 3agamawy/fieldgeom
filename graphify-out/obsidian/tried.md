@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 327"
+community: "Community 142"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_327
+  - community/Community_142
 ---
 
 # tried
@@ -24,4 +24,4 @@ in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:98](vscode://file/C:/Users/3a
 ## Connections
 - [[Kept_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_327
+#graphify/code #graphify/EXTRACTED #community/Community_142

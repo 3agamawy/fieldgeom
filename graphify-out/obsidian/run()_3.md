@@ -56,15 +56,15 @@ FG_HOT void run(const View& v, const Point& p, const Active& active, T& now) {
 
 ## Connections
 - [[Active]] - `references` [EXTRACTED]
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[all_steps()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
+- [[evaluate()_2]] - `calls` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]
 - [[greatest()]] - `calls` [EXTRACTED]
-- [[grown()_2]] - `calls` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
 - [[least()_2]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()]] - `calls` [EXTRACTED]

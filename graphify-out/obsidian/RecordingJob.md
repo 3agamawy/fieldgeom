@@ -37,15 +37,15 @@ class RecordingJob final : public fg::JobContext {
 
 ## Connections
 - [[dot-RecordingJob()]] - `method` [EXTRACTED]
-- [[dot-cancelled()_2]] - `method` [EXTRACTED]
-- [[dot-report()_3]] - `method` [EXTRACTED]
+- [[dot-cancelled()_3]] - `method` [EXTRACTED]
+- [[dot-report()_4]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[cancel_after_]] - `defines` [EXTRACTED]
 - [[fractions]] - `defines` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[polls_]] - `defines` [EXTRACTED]
 - [[stages]] - `defines` [EXTRACTED]
-- [[string_98]] - `references` [EXTRACTED]
-- [[vector_103]] - `references` [EXTRACTED]
+- [[string_95]] - `references` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_59

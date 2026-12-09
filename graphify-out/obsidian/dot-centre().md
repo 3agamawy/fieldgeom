@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 272"
-location: "L339"
+community: "Community 179"
+location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_179
 ---
 
 # .centre()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:339](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:339)
+in [[surface.cpp]] · [src/mesh/surface.cpp:396](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:396)
 
 ```cpp
   Vec3 centre(std::uint32_t c) const {
@@ -28,8 +28,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:339](vscode://file/C:/Users/3agamawy
 - [[dot-grow()_1]] - `calls` [EXTRACTED]
 - [[dot-look()_1]] - `calls` [EXTRACTED]
 - [[dot-place()_1]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
+- [[Builder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_179

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 145"
-location: "L31"
+community: "Community 123"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_123
 ---
 
 # max_cells
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:31)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:34)
 
 ```cpp
   // The octree stops growing at this many cells. The surface then says so.
@@ -25,4 +25,4 @@ in [[surface.h]] · [include/fieldgeom/mesh/surface.h:31](vscode://file/C:/Users
 ## Connections
 - [[SurfaceOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_123

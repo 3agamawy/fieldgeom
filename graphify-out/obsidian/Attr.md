@@ -36,7 +36,7 @@ struct Attr {
 - [[Readerknots_of()]] - `references` [EXTRACTED]
 - [[Readerunusable()]] - `references` [EXTRACTED]
 - [[index]] - `defines` [EXTRACTED]
-- [[owner_1]] - `defines` [EXTRACTED]
+- [[owner_2]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
 - [[uint16_t]] - `references` [EXTRACTED]
 

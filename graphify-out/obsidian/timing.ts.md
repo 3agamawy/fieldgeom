@@ -14,26 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/timing.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/timing.ts) · 33 lines
+File [apps/web/src/timing.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/timing.ts) · 34 lines
 
 Recent commits:
 
+- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
 
 Opening comment:
 
 ```text
-// How long a file took to its outline and to its solid, counted from the start of its own load.
+// How long a file took to its outline, to the first picture of its solid while that is drawn, and
+// to its solid, counted from the start of its own load.
 // Each time is measured once: a tab that is shown again keeps what was measured then, and a file
 // that this page did not open (one found after a reload) has no start and so no times.
 ```
 
-> [!abstract]- Full source (33 lines)
+> [!abstract]- Full source (34 lines)
 > ```text
-> // How long a file took to its outline and to its solid, counted from the start of its own load.
+> // How long a file took to its outline, to the first picture of its solid while that is drawn, and
+> // to its solid, counted from the start of its own load.
 > // Each time is measured once: a tab that is shown again keeps what was measured then, and a file
 > // that this page did not open (one found after a reload) has no start and so no times.
-> export interface Times { outline?: number; solid?: number }
+> export interface Times { outline?: number; picture?: number; solid?: number }
 >
 > export class Timings {
 >   private readonly starts = new Map<number, number>();

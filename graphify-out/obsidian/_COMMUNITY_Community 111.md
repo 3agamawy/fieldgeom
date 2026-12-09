@@ -52,11 +52,11 @@ Where its members come from:
 - [[score_design()]] - code - include/fieldgeom/brep/brick_score.h
 - [[score_pose()]] - code - include/fieldgeom/brep/brick_score.h
 - [[score_solid()]] - code - include/fieldgeom/brep/brick_score.h
-- [[size_t_5]] - code
+- [[size_t_4]] - code
 - [[turn_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[turn_2]] - code - include/fieldgeom/brep/brick_score.h
 - [[turn_of()]] - code - include/fieldgeom/brep/brick_score.h
-- [[uint32_t_6]] - code
+- [[uint32_t_7]] - code
 - [[vague]] - code - include/fieldgeom/brep/brick_score.h
 - [[x_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[y_1]] - code - include/fieldgeom/brep/brick_score.h
@@ -70,16 +70,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 169]]
-- 6 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 223]]
+- 15 edges to [[_COMMUNITY_Community 29]]
+- 11 edges to [[_COMMUNITY_Community 82]]
 - 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 223]]
+- 4 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 69]]
 - 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 131]]
@@ -87,8 +87,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 163]]
 
 ## Top bridge nodes
-- [[brick_score.h]] - degree 41, connects to 9 communities
-- [[Pose]] - degree 21, connects to 8 communities
+- [[brick_score.h]] - degree 41, connects to 8 communities
+- [[Pose]] - degree 21, connects to 7 communities
 - [[full_score()]] - degree 14, connects to 3 communities
 - [[score_solid()]] - degree 11, connects to 3 communities
 - [[add_pose()]] - degree 7, connects to 3 communities

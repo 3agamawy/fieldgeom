@@ -579,7 +579,7 @@ Opening comment:
 - [[Line]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
-- [[check_3]] - `imports` [EXTRACTED]
+- [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[edge_text()]] - `contains` [EXTRACTED]
 - [[equation_text()]] - `contains` [EXTRACTED]
@@ -603,7 +603,7 @@ Opening comment:
 - [[swept_text()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[way()]] - `contains` [EXTRACTED]
 - [[weights_ok()]] - `contains` [EXTRACTED]
 

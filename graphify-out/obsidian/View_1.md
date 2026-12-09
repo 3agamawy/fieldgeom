@@ -43,7 +43,7 @@ struct View {
 - [[count_7]] - `defines` [EXTRACTED]
 - [[edge_count]] - `defines` [EXTRACTED]
 - [[edges_3]] - `defines` [EXTRACTED]
-- [[evaluate()_1]] - `references` [EXTRACTED]
+- [[evaluate()_2]] - `references` [EXTRACTED]
 - [[finish()]] - `references` [EXTRACTED]
 - [[grown]] - `defines` [EXTRACTED]
 - [[in_space()]] - `references` [EXTRACTED]
@@ -57,6 +57,6 @@ struct View {
 - [[stduint32_t cell_of()_1]] - `references` [EXTRACTED]
 - [[step_at()]] - `references` [EXTRACTED]
 - [[steps_2]] - `defines` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

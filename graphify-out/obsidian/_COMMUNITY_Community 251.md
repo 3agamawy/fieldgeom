@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 251
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,6 @@ Where its members come from:
 
 ## Members
 - [[dot-accuracy()]] - code - bench/harness.h
-- [[dot-metrics()]] - code - bench/harness.h
 - [[dot-no_accuracy_reason()]] - code - bench/harness.h
 - [[dot-reported_accuracy()]] - code - bench/harness.h
 - [[Accuracy]] - code - bench/harness.h
@@ -26,16 +25,16 @@ Where its members come from:
 - [[bound_mm]] - code - bench/harness.h
 - [[error_mm]] - code - bench/harness.h
 - [[metrics]] - code - bench/harness.h
+- [[name_24]] - code - bench/harness.h
 - [[name_25]] - code - bench/harness.h
-- [[name_26]] - code - bench/harness.h
 - [[no_accuracy_reason]] - code - bench/harness.h
 - [[optional_1]] - code
 - [[repetitions]] - code - bench/harness.h
 - [[seconds_median]] - code - bench/harness.h
 - [[seconds_min]] - code - bench/harness.h
-- [[string_52]] - code
+- [[string_48]] - code
 - [[unit]] - code - bench/harness.h
-- [[value_3]] - code - bench/harness.h
+- [[value_2]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,16 +45,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 270]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 295]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 342]]
 - 1 edge to [[_COMMUNITY_Community 280]]
 - 1 edge to [[_COMMUNITY_Community 343]]
 - 1 edge to [[_COMMUNITY_Community 292]]
-- 1 edge to [[_COMMUNITY_Community 289]]
 
 ## Top bridge nodes
 - [[Context]] - degree 12, connects to 3 communities
-- [[string_52]] - degree 7, connects to 3 communities
+- [[string_48]] - degree 7, connects to 3 communities
 - [[Result]] - degree 13, connects to 2 communities
+- [[Metric]] - degree 8, connects to 2 communities
 - [[Accuracy]] - degree 7, connects to 2 communities
-- [[Metric]] - degree 8, connects to 1 community

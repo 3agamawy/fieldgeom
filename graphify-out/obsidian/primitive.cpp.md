@@ -451,7 +451,7 @@ Opening comment:
 - [[face_count()]] - `contains` [EXTRACTED]
 - [[face_name()]] - `contains` [EXTRACTED]
 - [[first_error()]] - `contains` [EXTRACTED]
-- [[foot()_2]] - `contains` [EXTRACTED]
+- [[foot()_3]] - `contains` [EXTRACTED]
 - [[initializer_list_3]] - `imports` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
 - [[name()_1]] - `contains` [EXTRACTED]

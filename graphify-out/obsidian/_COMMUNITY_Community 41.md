@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 41
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Counter()]] - code - src/brep/fingerprint.cpp
 - [[dot-curve()_2]] - code - src/brep/fingerprint.cpp
 - [[dot-direction()]] - code - src/brep/fingerprint.cpp
 - [[dot-edge()_2]] - code - src/brep/fingerprint.cpp
@@ -33,16 +32,16 @@ Where its members come from:
 - [[Counter]] - code - src/brep/fingerprint.cpp
 - [[Curve_18]] - code
 - [[Edge_16]] - code
-- [[Face_29]] - code
+- [[Face_30]] - code
 - [[Numbers_3]] - code - src/brep/fingerprint.cpp
-- [[Surface_21]] - code
+- [[Surface_23]] - code
 - [[edges__2]] - code - src/brep/fingerprint.cpp
 - [[frame_]] - code - src/brep/fingerprint.cpp
 - [[has_data()]] - code - src/brep/fingerprint.cpp
 - [[is_conic()]] - code - include/fieldgeom/brep/model.h
 - [[reach_]] - code - src/brep/fingerprint.cpp
-- [[to__1]] - code - src/brep/fingerprint.cpp
-- [[vector_90]] - code
+- [[to_]] - code - src/brep/fingerprint.cpp
+- [[upper_half()]] - code - src/brep/fingerprint.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,20 +51,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 316]]
-- 8 edges to [[_COMMUNITY_Community 320]]
+- 10 edges to [[_COMMUNITY_Community 154]]
+- 7 edges to [[_COMMUNITY_Community 44]]
 - 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 243]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 300]]
 - 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 330]]
 
 ## Top bridge nodes
 - [[is_conic()]] - degree 10, connects to 5 communities
+- [[Counter]] - degree 27, connects to 3 communities
 - [[dot-direction()]] - degree 14, connects to 3 communities
-- [[Counter]] - degree 27, connects to 2 communities
+- [[has_data()]] - degree 10, connects to 3 communities
 - [[dot-surface()_4]] - degree 16, connects to 2 communities
-- [[has_data()]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 295"
+community: "Community 342"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_295
+  - community/Community_342
 ---
 
 # .no_accuracy()
@@ -31,6 +31,6 @@ void Context::no_accuracy(std::string_view reason) { no_accuracy_reason_ = std::
 - [[Context]] - `method` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[probe_model()]] - `calls` [INFERRED]
-- [[string_view_20]] - `references` [EXTRACTED]
+- [[string_view_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_295
+#graphify/code #graphify/EXTRACTED #community/Community_342

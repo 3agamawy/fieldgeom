@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 50"
+community: "Community 21"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_21
 ---
 
 # write_shell()
@@ -45,4 +45,4 @@ void write_shell(JsonWriter& j, const brep::Shell& shell, const brep::ShellCheck
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_21

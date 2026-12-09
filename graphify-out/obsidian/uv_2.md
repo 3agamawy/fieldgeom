@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 245"
-location: "L27"
+community: "Community 240"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_240
 ---
 
 # uv
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:27)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:42](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:42)
 
-```cpp
-  float uv[4];  // the parameters at s = t = 0 and how they change with s and with t
+```text
+  float3 at, u, v, uu, uv, vv;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_1]] - `defines` [EXTRACTED]
+- [[Spot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_240

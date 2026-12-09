@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 26
 ---
 
 # Community 123
 
-**Members:** 12 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Apply]] - code - src/graph/history.cpp
-- [[Command]] - code - include/fieldgeom/graph/history.h
-- [[HistoryHistory()]] - code - src/graph/history.cpp
-- [[Historyapply()]] - code - src/graph/history.cpp
-- [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
-- [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
-- [[Shape_4]] - code
-- [[apply()]] - code - src/graph/history.cpp
-- [[history.cpp]] - code - src/graph/history.cpp
+- [[dot-Builder()_2]] - code - src/mesh/surface.cpp
+- [[dot-Cutter()]] - code - src/mesh/faces.cpp
+- [[dot-Field()]] - code - src/mesh/surface.cpp
+- [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-begin()]] - code - src/mesh/surface.cpp
+- [[dot-range()]] - code - src/api/formula_evaluator.h
+- [[dot-range()_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-say()_1]] - code - src/mesh/surface.cpp
+- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
+- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
+- [[Range_4]] - code
+- [[Surface_5]] - code
+- [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
+- [[cut_at_faces()]] - code - src/mesh/faces.cpp
+- [[extract()]] - code - src/mesh/surface.cpp
+- [[first_picture]] - code - include/fieldgeom/mesh/surface.h
+- [[function]] - code
+- [[max_cells]] - code - include/fieldgeom/mesh/surface.h
+- [[on_round]] - code - include/fieldgeom/mesh/surface.h
+- [[picture_every]] - code - include/fieldgeom/mesh/surface.h
+- [[since()]] - code - src/mesh/surface.cpp
+- [[size_t_5]] - code
 - [[span_4]] - code
-- [[string_view_4]] - code
-- [[type_of()]] - code - src/graph/history.cpp
+- [[time_point]] - code
+- [[tolerance_2]] - code - include/fieldgeom/mesh/surface.h
+- [[uint32_t_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,21 +49,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 279]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 345]]
-- 1 edge to [[_COMMUNITY_Community 353]]
+- 8 edges to [[_COMMUNITY_Community 179]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 263]]
+- 4 edges to [[_COMMUNITY_Community 345]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 261]]
+- 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 193]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 7 communities
-- [[apply()]] - degree 9, connects to 3 communities
-- [[Historyapply()]] - degree 9, connects to 2 communities
-- [[Command]] - degree 5, connects to 2 communities
-- [[Apply]] - degree 3, connects to 1 community
+- [[Evaluator]] - degree 19, connects to 10 communities
+- [[extract()]] - degree 10, connects to 5 communities
+- [[SurfaceOptions]] - degree 13, connects to 4 communities
+- [[dot-Builder()_2]] - degree 7, connects to 3 communities
+- [[dot-range()]] - degree 6, connects to 3 communities

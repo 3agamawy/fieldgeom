@@ -71,7 +71,7 @@ struct PFace {
 - [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
-- [[exact_2]] - `defines` [EXTRACTED]
+- [[exact_1]] - `defines` [EXTRACTED]
 - [[face_normal()]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]

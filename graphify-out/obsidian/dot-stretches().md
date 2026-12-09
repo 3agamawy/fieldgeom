@@ -99,11 +99,11 @@ in [[table.cpp]] · [src/boundary/table.cpp:399](vscode://file/C:/Users/3agamawy
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[dot-speed()]] - `calls` [INFERRED]
 - [[dot-stretch()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[add()_1]] - `calls` [EXTRACTED]
 - [[common_point()]] - `calls` [INFERRED]
 - [[crossings()]] - `calls` [INFERRED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()_2]] - `calls` [EXTRACTED]
 - [[key_of()]] - `calls` [EXTRACTED]
 - [[overlap()]] - `calls` [EXTRACTED]
 

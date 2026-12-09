@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 30"
+community: "Community 287"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_287
 ---
 
 # SurfaceGeom
@@ -39,16 +39,16 @@ struct SurfaceGeom {
 - [[cone_distance()]] - `references` [EXTRACTED]
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
-- [[foot()_3]] - `references` [EXTRACTED]
+- [[foot()_1]] - `references` [EXTRACTED]
 - [[frame_4]] - `defines` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
 - [[k_3]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_18]] - `defines` [EXTRACTED]
+- [[kind_19]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[prepare()]] - `references` [EXTRACTED]
-- [[r_3]] - `defines` [EXTRACTED]
+- [[r_2]] - `defines` [EXTRACTED]
 - [[ray_hits()]] - `references` [EXTRACTED]
 - [[ring_point()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_287

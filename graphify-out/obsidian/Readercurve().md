@@ -29,9 +29,9 @@ std::uint32_t Reader::curve(Inst edge) {
 - [[dot-curve_at()]] - `calls` [EXTRACTED]
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-placeholder_curve()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_73]] - `references` [EXTRACTED]
+- [[uint32_t_75]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

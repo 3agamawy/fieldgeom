@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/STEP4.md"
 type: "document"
-community: "Community 47"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # reports/STEP4.md
@@ -89,4 +89,4 @@ How it is built: `DECISIONS.md`, G1 to G9.
 - [[README]] - `references` [EXTRACTED]
 - [[Step 4 the GPU speed check_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_9

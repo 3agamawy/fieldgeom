@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 292"
+community: "Community 270"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/Community_270
 ---
 
 # is_selected()
@@ -29,4 +29,4 @@ bool is_selected(const Benchmark& benchmark, const Options& options) {
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[run_benchmarks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/Community_270

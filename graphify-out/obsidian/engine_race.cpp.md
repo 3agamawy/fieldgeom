@@ -270,8 +270,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
+- [[Clock]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -279,7 +279,7 @@ Opening comment:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[main()_1]] - `contains` [EXTRACTED]
 - [[make_points()_1]] - `contains` [EXTRACTED]
 - [[middle_of_three()]] - `contains` [EXTRACTED]
 - [[once()]] - `contains` [EXTRACTED]
@@ -288,6 +288,6 @@ Opening comment:
 - [[read_points()_1]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_228

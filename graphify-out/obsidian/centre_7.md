@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 315"
-location: "L31"
+community: "Community 339"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_339
 ---
 
 # centre
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:31)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:26)
 
 ```cpp
-  Vec3 centre;
+  double centre[3];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Known]] - `defines` [EXTRACTED]
+- [[Piece_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_339

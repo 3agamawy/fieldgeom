@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L40"
+community: "Community 48"
+location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_48
 ---
 
 # file
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:40)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:371](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:371)
 
 ```cpp
-  std::string file;
+    const char* file;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid_2]] - `defines` [EXTRACTED]
+- [[One]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_48

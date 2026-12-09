@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 272"
-location: "L311"
+community: "Community 179"
+location: "L368"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_179
 ---
 
 # .grow()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:311](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:311)
+in [[surface.cpp]] · [src/mesh/surface.cpp:368](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:368)
 
 ```cpp
   // Refines the given cells until none of them can hide anything: at most one smooth piece of
@@ -55,9 +55,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:311](vscode://file/C:/Users/3agamawy
 - [[dot-look()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[dot-split()]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[size_6]] - `calls` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[Builder]] - `method` [EXTRACTED]
+- [[size_3]] - `calls` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[vector_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_179

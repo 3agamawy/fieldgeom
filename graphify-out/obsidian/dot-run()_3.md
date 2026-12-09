@@ -45,7 +45,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:149](vscode://file/C:/Users/3agamawy
 - [[dot-stretches()]] - `calls` [EXTRACTED]
 - [[dot-take_apart()]] - `calls` [EXTRACTED]
 - [[dot-users()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

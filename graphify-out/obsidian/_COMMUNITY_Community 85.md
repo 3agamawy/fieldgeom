@@ -42,12 +42,12 @@ Where its members come from:
 - [[lines()]] - code - python/native.cpp
 - [[native.cpp]] - code - python/native.cpp
 - [[room]] - code - python/native.cpp
-- [[string_104]] - code
-- [[string_view_35]] - code
+- [[string_107]] - code
+- [[string_view_37]] - code
 - [[uint32_t_80]] - code
-- [[uint64_t_42]] - code
+- [[uint64_t_44]] - code
 - [[uint8_t_9]] - code
-- [[vector_115]] - code
+- [[vector_117]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,17 +57,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 
 ## Top bridge nodes
-- [[native.cpp]] - degree 35, connects to 5 communities
+- [[native.cpp]] - degree 35, connects to 4 communities
 - [[ended_well()]] - degree 6, connects to 1 community
 - [[fg_scene_about()]] - degree 4, connects to 1 community
 - [[exception]] - degree 2, connects to 1 community

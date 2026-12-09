@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 199"
+community: "Community 76"
 location: "L421"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_76
 ---
 
 # A slice has four layers: distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)
@@ -29,4 +29,4 @@ void main() {
 - [[A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered]] - `references` [EXTRACTED]
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_199
+#graphify/concept #graphify/EXTRACTED #community/Community_76

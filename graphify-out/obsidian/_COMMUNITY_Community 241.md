@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_3]] - code - tools/express_attrs.py
+- [[dot-__init__()_4]] - code - tools/express_attrs.py
 - [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
 - [[Entity]] - code - tools/express_attrs.py
 - [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
@@ -24,7 +24,7 @@ Where its members come from:
 - [[describe()]] - code - tools/express_attrs.py
 - [[express_attrs.py]] - code - tools/express_attrs.py
 - [[full_order()]] - code - tools/express_attrs.py
-- [[main()_3]] - code - tools/express_attrs.py
+- [[main()_2]] - code - tools/express_attrs.py
 - [[parse_schema()]] - code - tools/express_attrs.py
 - [[re]] - concept
 - [[strip_comments()]] - code - tools/express_attrs.py
@@ -38,9 +38,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
 - [[express_attrs.py]] - degree 14, connects to 2 communities

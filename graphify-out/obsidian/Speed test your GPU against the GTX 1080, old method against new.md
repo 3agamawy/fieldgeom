@@ -1,12 +1,12 @@
 ---
 source_file: "speedtest/README.md"
 type: "document"
-community: "Community 47"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # Speed test: your GPU against the GTX 1080, old method against new
@@ -67,4 +67,4 @@ Open in VS Code: [speedtest/README.md:1](vscode://file/C:/Users/3agamawy/fieldge
 - [[What makes it fair]] - `contains` [EXTRACTED]
 - [[speedtestREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_9

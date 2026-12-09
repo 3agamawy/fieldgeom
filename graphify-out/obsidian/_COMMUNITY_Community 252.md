@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 18
 ---
 
 # Community 252
 
-**Members:** 11 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_13]] - code - include/fieldgeom/compile/program.h
-- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
-- [[Cone_2]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_14]] - code - include/fieldgeom/compile/program.h
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_3]] - code - include/fieldgeom/compile/program.h
-- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
-- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
-- [[Torus_2]] - code - include/fieldgeom/compile/program.h
+- [[7. Tabs keep their view, and finished solids survive a reload]] - document - docs/plans/VIEWER_FIXES.md
+- [[Scale()]] - code - apps/web/src/workspace.tsx
+- [[Swatch()]] - code - apps/web/src/workspace.tsx
+- [[Workspace()]] - code - apps/web/src/workspace.tsx
+- [[click()_1]] - code - apps/web/src/workspace.tsx
+- [[css()]] - code - apps/web/src/look.ts
+- [[draw()_1]] - code - apps/web/src/workspace.tsx
+- [[drawingOf()]] - code - apps/web/src/workspace.tsx
+- [[drop()]] - code - apps/web/src/workspace.tsx
+- [[dropMap()]] - code - apps/web/src/workspace.tsx
+- [[job()]] - code - apps/web/src/workspace.tsx
+- [[learn()]] - code - apps/web/src/workspace.tsx
+- [[picture()_1]] - code - apps/web/src/workspace.tsx
+- [[reason()]] - code - apps/web/src/workspace.tsx
+- [[say()]] - code - apps/web/src/workspace.tsx
+- [[seconds()]] - code - apps/web/src/workspace.tsx
+- [[turnCut()]] - code - apps/web/src/workspace.tsx
+- [[wrong()]] - code - apps/web/src/workspace.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
-- [[LeafKind]] - degree 17, connects to 4 communities
+- [[Workspace()]] - degree 28, connects to 4 communities
+- [[drawingOf()]] - degree 7, connects to 2 communities
+- [[css()]] - degree 3, connects to 1 community
+- [[reason()]] - degree 2, connects to 1 community
+- [[Scale()]] - degree 2, connects to 1 community

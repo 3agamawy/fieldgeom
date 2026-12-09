@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_math.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 324"
-location: "L32"
+community: "Community 37"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_37
 ---
 
 # norm()
@@ -14,18 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_math.h]] · [include/fieldgeom/brep/brick_math.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_math.h:32)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:54](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:54)
 
-```cpp
-FG_HD float norm(V3 a) { return root(dot(a, a)); }
+```python
+def norm(a):
+    return math.sqrt(dot(a, a))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
-- [[V3]] - `references` [EXTRACTED]
-- [[brick_math.h]] - `contains` [EXTRACTED]
+- [[check_solid()]] - `calls` [EXTRACTED]
 - [[dot()_5]] - `calls` [EXTRACTED]
-- [[root()_1]] - `calls` [EXTRACTED]
+- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[math]] - `calls` [EXTRACTED]
+- [[point_line_distance()]] - `calls` [EXTRACTED]
+- [[surf_project()]] - `calls` [EXTRACTED]
+- [[tw()]] - `calls` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_37

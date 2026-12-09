@@ -2,7 +2,7 @@
 source_file: "src/eval/reference.cpp"
 type: "code"
 community: "Community 51"
-location: "L138"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:138)
+in [[reference.cpp]] · [src/eval/reference.cpp:139](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:139)
 
 ```cpp
 // Is the surface point in `q` (a point of the winning leaf's surface) on the surface of the whole
@@ -73,6 +73,6 @@ bool witness(const Program& program, Scratch& scratch, const IVec3& q) {
 - [[Scratch]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

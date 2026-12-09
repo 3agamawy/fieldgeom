@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
 community: "Community 184"
-location: "L114"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:114)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:153)
 
 ```cpp
-  Frame3 frame;
+  const Frame3* frame = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve_1]] - `defines` [EXTRACTED]
+- [[Counter_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

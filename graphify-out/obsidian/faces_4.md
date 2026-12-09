@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 134"
-location: "L70"
+community: "Community 196"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_196
 ---
 
 # faces
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:70)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:94)
 
 ```cpp
-  std::vector<std::uint64_t> faces;
+  // A shape file only. Null for an import.
+  std::shared_ptr<const DesignFaces> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XShell]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_196

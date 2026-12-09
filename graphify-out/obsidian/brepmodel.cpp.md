@@ -117,6 +117,6 @@ Recent commits:
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]
 - [[is_freeform()]] - `contains` [EXTRACTED]
-- [[to_string()_5]] - `contains` [EXTRACTED]
+- [[to_string()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_300

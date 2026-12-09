@@ -105,7 +105,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_3]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[hue()]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 83"
-location: "L389"
+community: "Community 122"
+location: "L400"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_122
 ---
 
 # .state()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::state` · in [[service.cpp]] · [apps/service/service.cpp:389](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:389)
+`fg::service::Service::Impl::state` · in [[service.cpp]] · [apps/service/service.cpp:400](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:400)
 
 ```cpp
   std::string state() {
@@ -44,6 +44,11 @@ tags:
       w.key("id").count(id);
       w.key("model").count(work->model->id);
       w.key("kind").text(work->kind);
+      if (work->surface != nullptr) {  // pictures shown while it draws
+        std::uint64_t pictures = 0;
+        work->surface->picture(&pictures);
+        w.key("pictures").count(pictures);
+      }
       progress(work->job());
     }
     w.end_array();
@@ -60,4 +65,4 @@ tags:
 - [[impl_]] - `method` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_122

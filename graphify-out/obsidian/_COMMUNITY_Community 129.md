@@ -24,7 +24,7 @@ Where its members come from:
 - [[level_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[use0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0]] - code - include/fieldgeom/brep/brick_tree.h

@@ -39,8 +39,8 @@ Reader::Placement Reader::placement_frame(Inst item, const Context& c, Frame3& o
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[Context_5]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
-- [[Placement_4]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
+- [[Placement_3]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 

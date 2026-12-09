@@ -35,9 +35,9 @@ struct Part {
 - [[centre_3]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[nodes_3]] - `defines` [EXTRACTED]
-- [[pieces_4]] - `defines` [EXTRACTED]
+- [[pieces_3]] - `defines` [EXTRACTED]
 - [[side_nodes]] - `defines` [EXTRACTED]
 - [[sides_1]] - `defines` [EXTRACTED]
-- [[vector_56]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

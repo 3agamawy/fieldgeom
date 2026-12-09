@@ -37,7 +37,7 @@ int edge_sign(const FaceSet::Data& d, const PEdge& e, const IVec3& x, const Vec3
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "apps/web/src/timing.ts"
 type: "code"
 community: "Community 277"
-location: "L15"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[timing.ts]] · [apps/web/src/timing.ts:15](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/timing.ts:15)
+in [[timing.ts]] · [apps/web/src/timing.ts:16](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/timing.ts:16)
 
 ```text
   forget(model: number): void {

@@ -31,7 +31,7 @@ void gpu_json(JsonWriter& w, const api::GpuUse& use) {
 
 ## Connections
 - [[3 (A). The page says what the GPU did]] - `references` [INFERRED]
-- [[GpuUse_4]] - `references` [EXTRACTED]
+- [[GpuUse_2]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]

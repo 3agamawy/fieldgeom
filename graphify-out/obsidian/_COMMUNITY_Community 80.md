@@ -42,9 +42,9 @@ Where its members come from:
 - [[next_datum]] - code - include/fieldgeom/graph/feature.h
 - [[next_feature]] - code - include/fieldgeom/graph/feature.h
 - [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_40]] - code
+- [[uint64_t_43]] - code
 - [[v_13]] - code - include/fieldgeom/graph/feature.h
-- [[vector_114]] - code
+- [[vector_116]] - code
 - [[waiting_2]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)

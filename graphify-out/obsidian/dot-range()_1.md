@@ -32,7 +32,8 @@ void GpuEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Range_4]] - `references` [EXTRACTED]
+- [[Range_5]] - `references` [EXTRACTED]
+- [[Range_6]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
 

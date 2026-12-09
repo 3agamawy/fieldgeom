@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 37
 ---
 
 # Community 155
 
-**Members:** 34 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -27,27 +27,30 @@ Where its members come from:
 - [[dot-to_its_side()]] - code - src/brep/patch_trim.cpp
 - [[dot-walk()_2]] - code - src/brep/patch_trim.cpp
 - [[BoundaryRun]] - code - include/fieldgeom/brep/patch.h
+- [[PatchFaceboxes()]] - code - src/brep/patch_trim.cpp
 - [[PatchTracer]] - code - src/brep/patch_trim.cpp
 - [[Sample_2]] - code - src/brep/patch_trim.cpp
 - [[at_7]] - code - include/fieldgeom/brep/patch.h
 - [[at_8]] - code - src/brep/patch_trim.cpp
+- [[box_of()_1]] - code - src/brep/patch_trim.cpp
 - [[closed_]] - code - src/brep/patch_trim.cpp
 - [[e_1]] - code - src/brep/patch_trim.cpp
 - [[f_1]] - code - src/brep/patch_trim.cpp
-- [[function_1]] - code
+- [[function_2]] - code
 - [[g_1]] - code - src/brep/patch_trim.cpp
 - [[hi_]] - code - src/brep/patch_trim.cpp
 - [[lo_]] - code - src/brep/patch_trim.cpp
 - [[near_]] - code - src/brep/patch_trim.cpp
-- [[off_1]] - code - src/brep/patch_trim.cpp
+- [[off_2]] - code - src/brep/patch_trim.cpp
 - [[pieces__1]] - code - src/brep/patch_trim.cpp
 - [[point_]] - code - src/brep/patch_trim.cpp
 - [[samples_]] - code - src/brep/patch_trim.cpp
 - [[sense_]] - code - src/brep/patch_trim.cpp
-- [[span_12]] - code
+- [[size_t_13]] - code
+- [[span_11]] - code
 - [[steps]] - code - include/fieldgeom/brep/patch.h
 - [[t]] - code - src/brep/patch_trim.cpp
-- [[vector_30]] - code
+- [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,15 +60,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 322]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 11 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 284]]
+- 4 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
+- [[box_of()_1]] - degree 6, connects to 4 communities
 - [[dot-settle()_2]] - degree 8, connects to 3 communities
 - [[dot-at_side()]] - degree 6, connects to 3 communities
-- [[dot-walk()_2]] - degree 11, connects to 2 communities
-- [[BoundaryRun]] - degree 8, connects to 2 communities
-- [[PatchTracer]] - degree 27, connects to 1 community
+- [[PatchFaceboxes()]] - degree 5, connects to 3 communities
+- [[PatchTracer]] - degree 27, connects to 2 communities

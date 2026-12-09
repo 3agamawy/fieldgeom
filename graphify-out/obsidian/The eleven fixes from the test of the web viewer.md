@@ -39,12 +39,35 @@ tags:
 > | 5 | Widest bound away from a loose seam. Box with one edge curve moved 0.003 mm, 8,116 points on the tight faces: 0.006 → 1.3e-12 mm; beside the seam never below 0.006 mm (E1, E2). Box with a corner 0.01 mm off (`box_displaced_vertex.stp`), near the opposite corner: processor 0.0192 → 6.7e-13 mm, card 0.0200 → 4.3e-5 mm (its float32 bound alone); near the loose corner both ≥ 0.02 mm. Cut of 1,60 …
 > | 6 | Fingerprint of a part with freeform faces: `FG1-PART-` and INCOMPLETE (the rule before) → a full `FG1-` code. Test parts with a B-spline surface or a surface of revolution or extrusion (3 files): 60 moves, the same code; 10 control points moved by 0.001 mm, none missed; read back, 3,000 points inside both stated bounds. First 10 public freeform parts (BenchCAD): 200 moves, the same code; 256 …
 > | 7 | In the browser test: the bracket left with a cut (z at 0.3, nearest face, outside too) and looked at along x, then the box shown and the bracket again. Before: the camera went back to the corner view and the cut was off (the page kept nothing per tab; the new check failed at its first step). After: camera position, target, up and zoom within 1e-9 of what they were, the cut, what it shows and …
+> | 8 | Bar, pictures, processors. With the card: the bar stood still up to 0.68 s and went 10% a round → it moves by the points answered in each round, named ("round N: step, n of m points"), stood still at most 0.59 s, never went back. First picture: none before the end → 1.38 s (exact) and 1.80 s (freeform) after the request; on screen in the browser the freeform part shows its first picture 3.02 …
+>
+> **Where a drawing's time goes (item 8)**
+>
+> Seconds, final build, one run each, through the service under `tools/gentle.ps1` (8 processors).
+> Each step's time holds the time it waited for the field's answers; "field" is the sum of those
+> waits. "Write" is turning the cells into the result, and pictures on the way.
+>
+> | Part, evaluator | Rounds | Grow | Crossings | Corners | Triangles | Check | Write | Field | Time to the solid |
+> |---|---|---|---|---|---|---|---|---|---|
+> | Exact, card | 6 | 0.062 | 0.640 | 0.303 | 0.125 | 0.437 | 0.105 | 0.146 | 1.968 |
+> | Freeform, card | 5 | 0.073 | 0.625 | 0.357 | 0.173 | 0.396 | 0.269 | 0.251 | 3.135 |
+> | Exact, processor | 6 | 0.758 | 1.503 | 0.615 | 0.244 | 1.963 | 0.231 | 3.646 | 5.518 |
+> | Freeform, processor | 5 | 9.109 | 15.227 | 8.603 | 8.117 | 21.714 | 0.461 | 61.419 | 63.902 |
+>
+> With the card, no step is large: the field's answers take 7 to 8% of the time. The steps add up to
+> 1.67 s of the exact part's 1.968 s and 1.89 s of the freeform part's 3.135 s; the rest is reading
+> the file, building the bricks and fetching the result. Without the card the field's
+> answers take 96% of the freeform part's time. So the only change to the work itself was to
+> share the processor's points over the threads a few at a time (before, each thread took one
+> stretch and the others waited for the slowest). A picture is sent after a round once 1 s has gone
+> by since the start (then every 3 s), so that a part drawn in under a second is not slowed by it.
 
 Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:1)
 <!-- context:end -->
 
 ## Connections
 - [[The table after each item]] - `contains` [EXTRACTED]
+- [[Where a drawing's time goes (item 8)]] - `contains` [EXTRACTED]
 - [[reportsVIEWER_FIXES]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_348

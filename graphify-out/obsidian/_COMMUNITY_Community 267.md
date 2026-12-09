@@ -18,10 +18,10 @@ Where its members come from:
 - [[ReadsTextAndBinaryTheSame]] - code
 - [[RefusesWhatItIsNot]] - code
 - [[Stl]] - code
-- [[TEST()_15]] - code - tests/stl_test.cpp
+- [[TEST()_17]] - code - tests/stl_test.cpp
 - [[area()]] - code - tests/stl_test.cpp
 - [[binary()]] - code - tests/stl_test.cpp
-- [[string_54]] - code
+- [[string_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 345]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 255]]
 
 ## Top bridge nodes
 - [[area()]] - degree 4, connects to 3 communities
 - [[binary()]] - degree 4, connects to 2 communities
-- [[TEST()_15]] - degree 7, connects to 1 community
+- [[TEST()_17]] - degree 7, connects to 1 community

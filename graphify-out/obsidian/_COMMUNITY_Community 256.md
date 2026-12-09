@@ -21,7 +21,7 @@ Where its members come from:
 - [[degree_v]] - code - include/fieldgeom/brep/model.h
 - [[knots_u]] - code - include/fieldgeom/brep/model.h
 - [[knots_v]] - code - include/fieldgeom/brep/model.h
-- [[points_11]] - code - include/fieldgeom/brep/model.h
+- [[points_7]] - code - include/fieldgeom/brep/model.h
 - [[rows]] - code - include/fieldgeom/brep/model.h
 - [[weights_1]] - code - include/fieldgeom/brep/model.h
 
@@ -35,12 +35,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 44]]
 - 2 edges to [[_COMMUNITY_Community 255]]
 - 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[BSplineSurface]] - degree 17, connects to 6 communities

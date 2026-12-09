@@ -28,6 +28,6 @@ tags:
 - [[PatchFacefinish()]] - `calls` [INFERRED]
 - [[PatchFacegrow()]] - `calls` [INFERRED]
 - [[PatchSurface]] - `method` [EXTRACTED]
-- [[point_at()_1]] - `calls` [INFERRED]
+- [[point_at()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_56

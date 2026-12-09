@@ -872,7 +872,7 @@ Opening comment:
 - [[dot-at()]] - `contains` [EXTRACTED]
 - [[dot-radius()]] - `contains` [EXTRACTED]
 - [[dot-speed()]] - `contains` [EXTRACTED]
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Flat]] - `contains` [EXTRACTED]
 - [[Outline]] - `contains` [EXTRACTED]
 - [[Walk]] - `contains` [EXTRACTED]
@@ -896,7 +896,7 @@ Opening comment:
 - [[outline()_1]] - `contains` [EXTRACTED]
 - [[parallel()]] - `contains` [EXTRACTED]
 - [[pipe_and_bend()]] - `contains` [EXTRACTED]
-- [[place()_3]] - `contains` [EXTRACTED]
+- [[place()_2]] - `contains` [EXTRACTED]
 - [[plane_cylinder()]] - `contains` [EXTRACTED]
 - [[ring()]] - `contains` [EXTRACTED]
 - [[roundness()]] - `contains` [EXTRACTED]
@@ -906,7 +906,7 @@ Opening comment:
 - [[solve()]] - `contains` [EXTRACTED]
 - [[to_chord()]] - `contains` [EXTRACTED]
 - [[touching_point()]] - `contains` [EXTRACTED]
-- [[unit()_5]] - `contains` [EXTRACTED]
+- [[unit()_4]] - `contains` [EXTRACTED]
 - [[value()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

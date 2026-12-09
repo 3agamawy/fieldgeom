@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/viewport.ts"
 type: "code"
-community: "Community 44"
+community: "Community 4"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # Chosen
@@ -25,4 +25,4 @@ export interface Chosen { part?: number; face?: number; instance?: number; patch
 - [[viewport.ts]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

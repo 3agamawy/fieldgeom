@@ -32,7 +32,7 @@ Where its members come from:
 - [[TextReadsBackAsItWasWritten]] - code
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - code
-- [[What it does not do_3]] - document - docs/reports/DESIGNS.md
+- [[What it does not do_2]] - document - docs/reports/DESIGNS.md
 - [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
 - [[WhatIsNotJsonIsRefusedWithThePlace]] - code
 - [[bits()_1]] - code - tests/shape_test.cpp
@@ -42,9 +42,9 @@ Where its members come from:
 - [[points()]] - code - tests/shape_test.cpp
 - [[same_bits()_1]] - code - tests/shape_test.cpp
 - [[stored()_1]] - code - tests/shape_test.cpp
-- [[string_97]] - code
-- [[uint64_t_34]] - code
-- [[vector_101]] - code
+- [[string_94]] - code
+- [[uint64_t_37]] - code
+- [[vector_102]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,10 +54,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes

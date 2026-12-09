@@ -2,7 +2,7 @@
 source_file: "apps/web/src/timing.ts"
 type: "code"
 community: "Community 277"
-location: "L10"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[timing.ts]] · [apps/web/src/timing.ts:10](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/timing.ts:10)
+in [[timing.ts]] · [apps/web/src/timing.ts:11](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/timing.ts:11)
 
 ```text
   opened(model: number, at: number): void {

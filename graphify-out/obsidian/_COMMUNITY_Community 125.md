@@ -27,7 +27,7 @@ Where its members come from:
 - [[same]] - code - tests/reader_test.cpp
 - [[same_cycle()]] - code - tests/reader_test.cpp
 - [[surface_6]] - code - tests/reader_test.cpp
-- [[uint64_t_4]] - code
+- [[uint64_t_8]] - code
 - [[vertex_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,7 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 169]]
 - 3 edges to [[_COMMUNITY_Community 102]]
 - 2 edges to [[_COMMUNITY_Community 126]]
 - 2 edges to [[_COMMUNITY_Community 138]]
@@ -49,7 +49,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 139]]
 
 ## Top bridge nodes
-- [[uint64_t_4]] - degree 11, connects to 8 communities
+- [[uint64_t_8]] - degree 11, connects to 8 communities
 - [[XFace]] - degree 9, connects to 3 communities
 - [[XLoop]] - degree 8, connects to 2 communities
 - [[same_cycle()]] - degree 5, connects to 2 communities

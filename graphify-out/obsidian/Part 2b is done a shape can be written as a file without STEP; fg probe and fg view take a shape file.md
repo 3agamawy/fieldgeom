@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Community 232"
+community: "Community 31"
 location: "L31"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_31
 ---
 
 # Part 2b is done: a shape can be written as a file without STEP; fg probe and fg view take a shape file
@@ -25,4 +25,4 @@ Open in VS Code: [docs/TASKS.md:31](vscode://file/C:/Users/3agamawy/fieldgeom/do
 ## Connections
 - [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_232
+#graphify/concept #graphify/EXTRACTED #community/Community_31

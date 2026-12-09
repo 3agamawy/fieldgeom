@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 17"
+community: "Community 141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_141
 ---
 
 # Nearest
@@ -17,7 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_1]] - `references` [EXTRACTED]
-- [[near_of()]] - `references` [EXTRACTED]
+- [[nearest_on()]] - `references` [EXTRACTED]
+- [[nearest_on_circle()]] - `references` [EXTRACTED]
+- [[nearest_on_ellipse()]] - `references` [EXTRACTED]
+- [[nearest_on_line()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_141

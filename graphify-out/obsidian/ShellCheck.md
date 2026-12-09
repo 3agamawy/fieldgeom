@@ -47,7 +47,7 @@ struct ShellCheck {
 - [[boundary_edges]] - `defines` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed_5]] - `defines` [EXTRACTED]
+- [[closed_7]] - `defines` [EXTRACTED]
 - [[edges_6]] - `defines` [EXTRACTED]
 - [[faces_14]] - `defines` [EXTRACTED]
 - [[genus_1]] - `defines` [EXTRACTED]
@@ -60,7 +60,7 @@ struct ShellCheck {
 - [[pieces_9]] - `defines` [EXTRACTED]
 - [[shared_edges]] - `defines` [EXTRACTED]
 - [[turned_loops]] - `defines` [EXTRACTED]
-- [[uint32_t_72]] - `references` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
 - [[vertices_3]] - `defines` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 

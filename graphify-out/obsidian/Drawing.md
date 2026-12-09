@@ -24,6 +24,9 @@ interface Drawing {
   progress: Progress;
   done?: number;  // when
   watch?: (p: Progress) => void;
+  pictures: number;  // that the service has shown so far, while it draws
+  picture?: Unpacked;  // the latest
+  show?: (r: Unpacked) => void;
 }
 ```
 <!-- context:end -->

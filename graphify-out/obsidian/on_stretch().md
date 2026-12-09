@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 322"
+community: "Community 141"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_141
 ---
 
 # on_stretch()
@@ -47,7 +47,7 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
@@ -56,4 +56,4 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[stretch_box()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_141

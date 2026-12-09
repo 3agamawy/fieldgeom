@@ -47,11 +47,11 @@ struct FaceCheck {
 - [[finding()]] - `references` [EXTRACTED]
 - [[name_2]] - `defines` [EXTRACTED]
 - [[resolved_1]] - `defines` [EXTRACTED]
-- [[samples]] - `defines` [EXTRACTED]
-- [[sectors]] - `defines` [EXTRACTED]
+- [[samples_1]] - `defines` [EXTRACTED]
+- [[sectors_1]] - `defines` [EXTRACTED]
 - [[sectors_shown]] - `defines` [EXTRACTED]
 - [[shown]] - `defines` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
 - [[unknown_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

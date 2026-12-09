@@ -23,10 +23,10 @@ def _said(text) -> str:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `calls` [EXTRACTED]
-- [[dot-__init__()_5]] - `calls` [EXTRACTED]
-- [[dot-__init__()_6]] - `calls` [EXTRACTED]
 - [[dot-__init__()_7]] - `calls` [EXTRACTED]
+- [[dot-__init__()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_8]] - `calls` [EXTRACTED]
+- [[dot-__init__()_9]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [EXTRACTED]
 - [[dot-distances()]] - `calls` [EXTRACTED]
 - [[dot-load_bytes()]] - `calls` [EXTRACTED]

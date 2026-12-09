@@ -47,7 +47,7 @@ struct PEdge {
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
 - [[middle_of()]] - `references` [EXTRACTED]
-- [[nearest_on()]] - `references` [EXTRACTED]
+- [[nearest_on()_1]] - `references` [EXTRACTED]
 - [[pieces_1]] - `defines` [EXTRACTED]
 - [[plain()]] - `references` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]

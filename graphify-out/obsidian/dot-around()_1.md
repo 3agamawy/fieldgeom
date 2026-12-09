@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 140"
+community: "Community 222"
 location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_222
 ---
 
 # .around()
@@ -34,8 +34,8 @@ tags:
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
-- [[span_7]] - `references` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[span_19]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_222

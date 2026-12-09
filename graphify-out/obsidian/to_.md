@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 137"
-location: "L50"
+community: "Community 41"
+location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_41
 ---
 
 # to_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:50)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:261](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:261)
 
 ```cpp
-  double to_;
+  Numbers* to_ = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Share]] - `defines` [EXTRACTED]
+- [[Counter]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_41

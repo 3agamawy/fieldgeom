@@ -28,7 +28,7 @@ export function mm(v: number | null | undefined, digits = 6): string {
 
 ## Connections
 - [[Readout()_1]] - `calls` [EXTRACTED]
-- [[Report()]] - `calls` [EXTRACTED]
+- [[Report()_1]] - `calls` [EXTRACTED]
 - [[Workspace()]] - `calls` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]

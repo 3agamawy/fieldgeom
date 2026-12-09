@@ -33,7 +33,7 @@ brick::View Bricks::view() const {
 ## Connections
 - [[dot-data()]] - `calls` [EXTRACTED]
 - [[Bricks]] - `method` [EXTRACTED]
-- [[View_11]] - `references` [EXTRACTED]
+- [[View_10]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[patches_of()_1]] - `calls` [EXTRACTED]
 

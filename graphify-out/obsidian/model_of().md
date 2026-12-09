@@ -26,11 +26,11 @@ Model model_of(const std::string& file) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_12]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
-- [[code_of()]] - `calls` [EXTRACTED]
+- [[Model_13]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[code_of()_1]] - `calls` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[string_24]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

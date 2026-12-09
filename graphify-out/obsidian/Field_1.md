@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 366"
 location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_366
 ---
 
 # Field
@@ -30,4 +30,4 @@ enum Field { kAloneSolid, kSolids, kDesigns, kSolidsAndDesigns };
 - [[kSolids]] - `case_of` [EXTRACTED]
 - [[kSolidsAndDesigns]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_366

@@ -109,15 +109,15 @@ class Checker {
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[LeafTally]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_20]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[leaves__1]] - `defines` [EXTRACTED]
 - [[map_8]] - `references` [EXTRACTED]
 - [[options__1]] - `defines` [EXTRACTED]
 - [[program__2]] - `defines` [EXTRACTED]
 - [[tallies_]] - `defines` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
 - [[vector_85]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

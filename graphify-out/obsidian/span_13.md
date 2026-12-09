@@ -17,6 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `references` [EXTRACTED]
+- [[add_samples()]] - `references` [EXTRACTED]
+- [[map_pack()]] - `references` [EXTRACTED]
+- [[singles()]] - `references` [EXTRACTED]
+- [[slice_pack()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

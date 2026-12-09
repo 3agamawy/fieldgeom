@@ -34,7 +34,7 @@ class Registry {
 - [[Benchmark]] - `references` [EXTRACTED]
 - [[benchmarks_]] - `defines` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
-- [[run()_5]] - `references` [EXTRACTED]
+- [[run()_4]] - `references` [EXTRACTED]
 - [[run_benchmarks()]] - `references` [EXTRACTED]
 - [[vector_68]] - `references` [EXTRACTED]
 

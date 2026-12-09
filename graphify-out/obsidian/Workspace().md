@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
-location: "L106"
+community: "Community 252"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_252
 ---
 
 # Workspace()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:106](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:106)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:124](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:124)
 
 ```text
 export function Workspace({ model, addMap, fail }: {
@@ -65,6 +65,14 @@ export function Workspace({ model, addMap, fail }: {
   const draw = async () => {
     const d = drawingOf(model);
     d.watch = setDrawing;
+    // The triangles so far, while the drawing goes on.
+    d.show = (r) => {
+      if (!port.current) return;
+      port.current.setSolid(r);
+      setTimes(timings.mark(model, 'picture', performance.now()));
+      void learn();
+    };
+    if (d.picture && d.done === undefined) d.show(d.picture);
     if (!d.done) setDrawing(d.progress);
     try {
       const r = await d.solid;
@@ -89,16 +97,8 @@ export function Workspace({ model, addMap, fail }: {
     } catch (e) {
       fail('This browser cannot draw in 3D (WebGL 2): ' + (e as Error).message);
       return;
-    }
-    api.view(model).then((v) => {
-      if (gone) return;
-      const b = v.field.box ?? (v.report.summary.box_mm ? [v.report.summary.box_mm.min, v.report.summary.box_mm.max] as [Vec, Vec] : null);
-      if (b) port.current!.setBox(b);
-      if (was?.camera) port.current!.setCamera(was.camera);
-      framed = true;
-      port.current!.setOutline(v.outline.parts, v.outline.instances);
 ```
-*… 242 more lines: [apps/web/src/workspace.tsx:106-427](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:106)*
+*… 251 more lines: [apps/web/src/workspace.tsx:124-454](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:124)*
 <!-- context:end -->
 
 ## Connections
@@ -106,7 +106,7 @@ export function Workspace({ model, addMap, fail }: {
 - [[dot-setRange()]] - `calls` [EXTRACTED]
 - [[App()]] - `calls` [EXTRACTED]
 - [[Readout()_1]] - `calls` [EXTRACTED]
-- [[Report()]] - `calls` [EXTRACTED]
+- [[Report()_1]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Swatch()]] - `calls` [EXTRACTED]
 - [[Tree()_1]] - `calls` [EXTRACTED]
@@ -124,10 +124,11 @@ export function Workspace({ model, addMap, fail }: {
 - [[plane()]] - `calls` [EXTRACTED]
 - [[point()_2]] - `calls` [EXTRACTED]
 - [[readPoint()]] - `calls` [EXTRACTED]
+- [[reason()]] - `calls` [EXTRACTED]
 - [[say()]] - `contains` [EXTRACTED]
 - [[seconds()]] - `contains` [EXTRACTED]
 - [[turnCut()]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 - [[wrong()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_252

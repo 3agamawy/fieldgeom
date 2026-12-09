@@ -25,6 +25,7 @@ tags:
 - [[dot-open()]] - `references` [EXTRACTED]
 - [[dot-patches()_2]] - `references` [EXTRACTED]
 - [[dot-pick()]] - `references` [EXTRACTED]
+- [[dot-picture()_2]] - `references` [EXTRACTED]
 - [[dot-probe()_3]] - `references` [EXTRACTED]
 - [[dot-result()_3]] - `references` [EXTRACTED]
 - [[dot-slice()]] - `references` [EXTRACTED]

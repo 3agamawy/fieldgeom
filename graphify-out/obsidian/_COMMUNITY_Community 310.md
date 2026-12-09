@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[bytes_of()]] - code - tests/core_test.cpp
-- [[span_27]] - code
-- [[string_69]] - code
-- [[uint8_t_6]] - code
+- [[span_26]] - code
+- [[string_65]] - code
+- [[uint8_t_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +28,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[bytes_of()]] - degree 5, connects to 2 communities

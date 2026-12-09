@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp) · 318 lines
+File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp) · 325 lines
 
 Recent commits:
 
+- 2026-12-09 · `265921981` · Share the processor's points over its threads a few at a time
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-06 · `54f041186` · eval: a witness completes a value only on a known side
 - 2026-12-05 · `2a1153101` · eval: the reference evaluator (P2 criteria 3 to 6)
@@ -45,7 +46,7 @@ Opening comment:
 // (docs/ARCHITECTURE.md, section 6.2) can then supply the missing side.
 ```
 
-> [!abstract]- Full source (318 lines)
+> [!abstract]- Full source (325 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -66,6 +67,7 @@ Opening comment:
 > // both facts hold and the value is exact, inside it only upper_ok survives. The witness check
 > // (docs/ARCHITECTURE.md, section 6.2) can then supply the missing side.
 > #include <algorithm>
+> #include <atomic>
 > #include <cmath>
 > #include <limits>
 > #include <thread>
@@ -307,20 +309,26 @@ Opening comment:
 >   void eval(std::span<const Vec3> points, const EvalOptions& options,
 >             std::span<Sample> out) const override {
 >     const std::size_t n = std::min(points.size(), out.size());
->     // Each thread takes one stretch of the batch. A point's result depends on nothing but the
->     // point, so how the batch is split cannot change it.
->     const std::size_t parts = std::min<std::size_t>(threads_, std::max<std::size_t>(n, 1));
->     const auto work = [&](std::size_t part) {
+>     // The threads take a few points at a time until none are left, so that one that met slow
+>     // points does not keep the others waiting. A point's result depends on nothing but the point,
+>     // so how the batch is shared cannot change it.
+>     constexpr std::size_t kFew = 16;
+>     const std::size_t parts =
+>         std::min<std::size_t>(threads_, std::max<std::size_t>((n + kFew - 1) / kFew, 1));
+>     std::atomic<std::size_t> next{0};
+>     const auto work = [&] {
 >       Scratch scratch;
->       for (std::size_t i = n * part / parts; i < n * (part + 1) / parts; ++i) {
->         out[i] = evaluate_with(*program_, points[i], options, false, scratch).sample;
+>       for (std::size_t from = next.fetch_add(kFew); from < n; from = next.fetch_add(kFew)) {
+>         for (std::size_t i = from; i < std::min(n, from + kFew); ++i) {
+>           out[i] = evaluate_with(*program_, points[i], options, false, scratch).sample;
+>         }
 >       }
 >     };
 >     std::vector<std::thread> pool;
 >     for (std::size_t part = 1; part < parts; ++part) {
->       pool.emplace_back(work, part);
+>       pool.emplace_back(work);
 >     }
->     work(0);
+>     work();
 >     for (std::thread& t : pool) {
 >       t.join();
 >     }
@@ -373,6 +381,7 @@ Opening comment:
 - [[Scratch]] - `contains` [EXTRACTED]
 - [[Slot_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[atomic_1]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[evaluate()_4]] - `contains` [EXTRACTED]
 - [[evaluate_with()]] - `contains` [EXTRACTED]
@@ -384,9 +393,9 @@ Opening comment:
 - [[min_of()_1]] - `contains` [EXTRACTED]
 - [[neg_of()]] - `contains` [EXTRACTED]
 - [[offset_of()]] - `contains` [EXTRACTED]
-- [[run()_6]] - `contains` [EXTRACTED]
+- [[run()_7]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[witness()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

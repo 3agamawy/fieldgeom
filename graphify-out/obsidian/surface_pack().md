@@ -47,6 +47,17 @@ std::string surface_pack(const mesh::Surface& s, const api::GpuUse& use, Model& 
   w.key("suspect").count(s.suspect);
   w.key("limited").flag(s.limited);
   gpu_json(w, use);
+  // Where the drawing's time went, seconds.
+  const mesh::SurfaceTimes& t = s.times;
+  w.key("times").begin_object(true);
+  w.key("rounds").count(static_cast<std::uint64_t>(t.rounds));
+  for (const auto& [name, v] :
+       {std::pair{"grow", t.grow}, std::pair{"crossings", t.crossings},
+        std::pair{"corners", t.corners}, std::pair{"triangles", t.triangles},
+        std::pair{"check", t.check}, std::pair{"write", t.write}, std::pair{"field", t.field}}) {
+    w.key(name).number(v);
+  }
+  w.end_object();
   w.end_object();
   return pack.take(w.take());
 }
@@ -55,12 +66,13 @@ std::string surface_pack(const mesh::Surface& s, const api::GpuUse& use, Model& 
 
 ## Connections
 - [[dot-add()_16]] - `calls` [INFERRED]
+- [[dot-picture()_2]] - `calls` [EXTRACTED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-take()_5]] - `calls` [INFERRED]
-- [[GpuUse_4]] - `references` [EXTRACTED]
+- [[GpuUse_2]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
-- [[Surface_9]] - `references` [EXTRACTED]
+- [[Surface_10]] - `references` [EXTRACTED]
 - [[gpu_json()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[singles()]] - `calls` [EXTRACTED]

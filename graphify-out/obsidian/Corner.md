@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 320"
+community: "Community 44"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_44
 ---
 
 # Corner
@@ -25,10 +25,10 @@ struct Corner {
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[p_5]] - `defines` [EXTRACTED]
+- [[p_8]] - `defines` [EXTRACTED]
 - [[slope_1]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -54,6 +54,6 @@ Standing stand(const Group& group, std::uint64_t seed, int count) {
 - [[frame()]] - `calls` [EXTRACTED]
 - [[placed_7]] - `calls` [EXTRACTED]
 - [[points_of()_1]] - `calls` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
+- [[uint64_t_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

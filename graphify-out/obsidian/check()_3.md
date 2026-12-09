@@ -33,7 +33,7 @@ std::vector<Status> check(const graph::Shape& shape, const compile::Program* pro
 - [[dot-of()_1]] - `calls` [EXTRACTED]
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_20]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 - [[Status_9]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[vector_85]] - `references` [EXTRACTED]

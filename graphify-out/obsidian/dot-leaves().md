@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[dot-size()_1]] - `calls` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
+- [[size_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
-location: "L334"
+community: "Community 252"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_252
 ---
 
 # seconds()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:334](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:334)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:360](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:360)
 
 ```text
   const seconds = (ms: number) => (ms / 1000).toFixed(ms < 10000 ? 2 : 0) + ' s';
@@ -24,4 +24,4 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:334](vscode://file/C:/Users/
 ## Connections
 - [[Workspace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_252

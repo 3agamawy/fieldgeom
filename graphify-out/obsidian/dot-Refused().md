@@ -27,6 +27,7 @@ in [[service.cpp]] · [apps/service/service.cpp:46](vscode://file/C:/Users/3agam
 - [[dot-find()_8]] - `calls` [EXTRACTED]
 - [[dot-open()]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
+- [[dot-picture()_2]] - `calls` [EXTRACTED]
 - [[dot-probe()_3]] - `calls` [EXTRACTED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-scene()_1]] - `calls` [EXTRACTED]

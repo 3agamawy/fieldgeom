@@ -49,9 +49,9 @@ Where its members come from:
 - [[data()_2]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
 - [[some_points()]] - code - tests/api_test.cpp
-- [[string_99]] - code
-- [[uint64_t_36]] - code
-- [[vector_107]] - code
+- [[string_96]] - code
+- [[uint64_t_39]] - code
+- [[vector_108]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,11 +62,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 222]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 274]]
+- 1 edge to [[_COMMUNITY_Community 266]]
 
 ## Top bridge nodes
 - [[TEST()_28]] - degree 35, connects to 4 communities

@@ -47,7 +47,7 @@ struct PatchFoot {
 - [[normal]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[side_7]] - `defines` [EXTRACTED]
-- [[u_2]] - `defines` [EXTRACTED]
-- [[v_4]] - `defines` [EXTRACTED]
+- [[u_3]] - `defines` [EXTRACTED]
+- [[v_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

@@ -48,7 +48,7 @@ double distance_to(const Surface& s, Vec3 p) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_5]] - `references` [EXTRACTED]
+- [[Surface_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]

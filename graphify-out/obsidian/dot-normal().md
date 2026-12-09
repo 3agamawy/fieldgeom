@@ -47,7 +47,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:434](vscode://file/C:
 ## Connections
 - [[dot-corner()_1]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
-- [[Surface_2]] - `references` [EXTRACTED]
+- [[Surface_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

@@ -18,8 +18,8 @@ Where its members come from:
 - [[State]] - code - bench/freeform_trial.cu
 - [[best]] - code - bench/freeform_trial.cu
 - [[count_12]] - code - bench/freeform_trial.cu
-- [[hi_20]] - code - bench/freeform_trial.cu
-- [[lo_21]] - code - bench/freeform_trial.cu
+- [[hi_19]] - code - bench/freeform_trial.cu
+- [[lo_20]] - code - bench/freeform_trial.cu
 - [[open_6]] - code - bench/freeform_trial.cu
 - [[side_17]] - code - bench/freeform_trial.cu
 

@@ -18,14 +18,14 @@ Where its members come from:
 - [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
 - [[bound_only_1]] - code - include/fieldgeom/brep/face_set.h
 - [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
-- [[closed_2]] - code - include/fieldgeom/brep/face_set.h
+- [[closed_3]] - code - include/fieldgeom/brep/face_set.h
 - [[crossing_2]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_3]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_2]] - code - include/fieldgeom/brep/face_set.h
 - [[faces_7]] - code - include/fieldgeom/brep/face_set.h
 - [[freeform]] - code - include/fieldgeom/brep/face_set.h
 - [[id_9]] - code - include/fieldgeom/brep/face_set.h
 - [[inside_out]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_4]] - code - include/fieldgeom/brep/face_set.h
+- [[tolerance_3]] - code - include/fieldgeom/brep/face_set.h
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)

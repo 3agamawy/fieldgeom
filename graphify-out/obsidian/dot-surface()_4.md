@@ -111,7 +111,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:93](vscode://file/C:/Use
 - [[dot-two_way()]] - `calls` [EXTRACTED]
 - [[dot-weights()]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Surface_21]] - `references` [EXTRACTED]
+- [[Surface_23]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[has_data()]] - `calls` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 137"
-location: "L45"
+community: "Community 46"
+location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_46
 ---
 
 # .cancelled()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:45)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:314](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:314)
 
 ```cpp
-  bool cancelled() const override { return whole_.cancelled(); }
+  bool cancelled() const override { return false; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Share]] - `method` [EXTRACTED]
+- [[Watched]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_46

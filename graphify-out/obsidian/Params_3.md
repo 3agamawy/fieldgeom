@@ -38,7 +38,7 @@ using Params = std::array<double, 8>;
 - [[cone_foot()]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[eval()]] - `references` [EXTRACTED]
-- [[foot()_2]] - `references` [EXTRACTED]
+- [[foot()_3]] - `references` [EXTRACTED]
 - [[kernel_sizes()]] - `references` [EXTRACTED]
 - [[plain_value()]] - `references` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]

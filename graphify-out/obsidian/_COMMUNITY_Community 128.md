@@ -22,14 +22,14 @@ Where its members come from:
 - [[Reader_2]] - code
 - [[Surface_7]] - code
 - [[SweptSurfacesAreReadWithTheirCurveAndWay]] - code
-- [[TEST()]] - code - tests/reader_test.cpp
+- [[TEST()_1]] - code - tests/reader_test.cpp
 - [[TestParamInfo]] - code
 - [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
 - [[UnitVariantsAreTheSamePart]] - code
 - [[file_label()]] - code - tests/reader_test.cpp
 - [[import()]] - code - tests/reader_test.cpp
 - [[read_file()]] - code - tests/reader_test.cpp
-- [[size_t_8]] - code
+- [[size_t_7]] - code
 - [[spline_surface()]] - code - tests/reader_test.cpp
 - [[string_8]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
@@ -42,15 +42,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 187]]
+- 6 edges to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes
-- [[TEST()]] - degree 16, connects to 3 communities
-- [[import()]] - degree 6, connects to 2 communities
+- [[TEST()_1]] - degree 16, connects to 3 communities
+- [[import()]] - degree 6, connects to 3 communities
 - [[file_label()]] - degree 5, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
 - [[string_8]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 218"
-location: "L33"
+community: "Community 21"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_21
 ---
 
 # closed
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:33)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:178](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:178)
 
 ```cpp
-  std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
-  std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
-  bool closed = false;           // every shell is closed, so inside and outside exist
+  bool closed = false;   // set by the topology check
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetInfo]] - `defines` [EXTRACTED]
+- [[Shell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_21

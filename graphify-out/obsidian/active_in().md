@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 253"
+community: "Community 211"
 location: "L666"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Community_211
 ---
 
 # active_in()
@@ -78,7 +78,7 @@ FG_HOT Active active_in(const View& v, const Point& p, float radius, const Activ
 
 ## Connections
 - [[Active]] - `references` [EXTRACTED]
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Plain]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -90,4 +90,4 @@ FG_HOT Active active_in(const View& v, const Point& p, float radius, const Activ
 - [[read()]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_253
+#graphify/code #graphify/EXTRACTED #community/Community_211

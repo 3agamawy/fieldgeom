@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 320"
+community: "Community 44"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_44
 ---
 
 # Seen
@@ -33,8 +33,8 @@ struct Seen {
 - [[distance_6]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
 - [[normal_6]] - `defines` [EXTRACTED]
-- [[point_9]] - `defines` [EXTRACTED]
+- [[point_11]] - `defines` [EXTRACTED]
 - [[radius_7]] - `defines` [EXTRACTED]
 - [[toward]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 328"
-location: "L39"
+community: "Community 355"
+location: "L610"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_328
+  - community/Community_355
 ---
 
 # dz
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:39)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:610](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:610)
 
 ```cpp
-  double p = 0.0, z = 0.0;    // a point of the line, or the centre
-  double dp = 0.0, dz = 0.0;  // line: its direction, length 1
+    double r, z;    // a point of the line, or the centre
+    double dr, dz;  // the line's direction
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Outline]] - `defines` [EXTRACTED]
+- [[Trace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_328
+#graphify/code #graphify/EXTRACTED #community/Community_355

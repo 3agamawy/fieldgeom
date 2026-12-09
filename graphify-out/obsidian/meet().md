@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 272"
-location: "L178"
+community: "Community 294"
+location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_294
 ---
 
 # meet()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:178](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:178)
+in [[surface.cpp]] · [src/mesh/surface.cpp:203](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:203)
 
 ```cpp
 // The point nearest to m that lies on all the sheets, or as near to all of them as can be.
@@ -76,6 +76,6 @@ Vec3 meet(const std::vector<Sheet>& sheets, const Vec3& m) {
 - [[Sheet]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[vector_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_294

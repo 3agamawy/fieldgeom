@@ -25,15 +25,16 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`Mesh.TheSameWhateverTheNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:278)
 - [`Mesh.AHopelessShapeEndsAndClaimsNothingWrong`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:288): A shape 123 km long with a ball of 1.3 mm in it: what cannot be resolved must not hang, and must not be claimed.
 - [`Mesh.AShapeWithoutAnEndHasNoSurfaceAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:295)
+- [`Mesh.TheBarNeverGoesBackAndPicturesChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:317)
 <!-- context:end -->
 
 ## Connections
 - [[AHopelessShapeEndsAndClaimsNothingWrong]] - `references` [EXTRACTED]
 - [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - `references` [EXTRACTED]
 - [[ATriangleCarriesTheFaceItLiesOn]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [INFERRED]
 - [[Mesh_1]] - `references` [EXTRACTED]
 - [[NormalsPointOutOfTheMaterial]] - `references` [EXTRACTED]
+- [[TheBarNeverGoesBackAndPicturesChangeNothing]] - `references` [EXTRACTED]
 - [[TheDemoBlockEnclosesItsVolume]] - `references` [EXTRACTED]
 - [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - `references` [EXTRACTED]
 - [[TheSameWhateverTheNumberOfThreads]] - `references` [EXTRACTED]
@@ -42,6 +43,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[farthest_true_point()]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[open_sides()]] - `calls` [EXTRACTED]
+- [[scene_23]] - `calls` [EXTRACTED]
 - [[shape()_2]] - `calls` [EXTRACTED]
 - [[triangle()_1]] - `calls` [EXTRACTED]
 - [[volume()]] - `calls` [EXTRACTED]

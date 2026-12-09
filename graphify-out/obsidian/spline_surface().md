@@ -44,7 +44,7 @@ const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[Surface_7]] - `references` [EXTRACTED]
-- [[TEST()]] - `calls` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_128

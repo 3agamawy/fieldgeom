@@ -28,10 +28,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:817](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-hold_against_the_formula()]] - `calls` [EXTRACTED]
 - [[dot-origin()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[Side_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[value()_1]] - `calls` [INFERRED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

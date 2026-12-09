@@ -48,7 +48,7 @@ struct Level {
 
 ## Connections
 - [[dot-Level()]] - `method` [EXTRACTED]
-- [[Array_12]] - `references` [EXTRACTED]
+- [[Array_13]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
 - [[block_1]] - `defines` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
@@ -60,7 +60,7 @@ struct Level {
 - [[place_5]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[upper_2]] - `defines` [EXTRACTED]
-- [[use_3]] - `defines` [EXTRACTED]
+- [[use_1]] - `defines` [EXTRACTED]
 - [[use0]] - `defines` [EXTRACTED]
 - [[vote_1]] - `defines` [EXTRACTED]
 - [[vote0]] - `defines` [EXTRACTED]

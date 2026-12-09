@@ -27,10 +27,10 @@ std::string read_file(const fs::path& path) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[path_5]] - `references` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[without_a_box()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_15

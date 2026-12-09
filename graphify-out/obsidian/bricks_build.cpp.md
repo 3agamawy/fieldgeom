@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 345"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_345
 ---
 
 # bricks_build.cpp
@@ -1094,7 +1094,7 @@ Opening comment:
 - [[Link]] - `contains` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[atomic_2]] - `imports` [EXTRACTED]
+- [[atomic_1]] - `imports` [EXTRACTED]
 - [[bend()]] - `contains` [EXTRACTED]
 - [[brick_tables()]] - `contains` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
@@ -1107,7 +1107,7 @@ Opening comment:
 - [[corners_of()]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `contains` [EXTRACTED]
 - [[entry_of()]] - `contains` [EXTRACTED]
-- [[evaluate()_2]] - `contains` [EXTRACTED]
+- [[evaluate()_3]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[flat()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -1123,8 +1123,8 @@ Opening comment:
 - [[split_bricks()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[unit()_1]] - `contains` [EXTRACTED]
-- [[unordered_map_6]] - `imports` [EXTRACTED]
+- [[unit()]] - `contains` [EXTRACTED]
+- [[unordered_map_5]] - `imports` [EXTRACTED]
 - [[word_ends()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_345

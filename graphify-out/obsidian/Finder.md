@@ -131,10 +131,10 @@ class Finder {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Formula_2]] - `references` [EXTRACTED]
 - [[Piece_4]] - `contains` [EXTRACTED]
-- [[Surface_2]] - `references` [EXTRACTED]
+- [[Surface_1]] - `references` [EXTRACTED]
 - [[Trace]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[View_14]] - `references` [EXTRACTED]
+- [[View_13]] - `references` [EXTRACTED]
 - [[all_]] - `defines` [EXTRACTED]
 - [[box__1]] - `defines` [EXTRACTED]
 - [[formula_edges.cpp]] - `contains` [EXTRACTED]
@@ -142,7 +142,7 @@ class Finder {
 - [[near__2]] - `defines` [EXTRACTED]
 - [[size__4]] - `defines` [EXTRACTED]
 - [[surfaces_]] - `defines` [EXTRACTED]
-- [[vector_72]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 - [[view__1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

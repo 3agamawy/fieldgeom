@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 83"
-location: "L150"
+community: "Community 109"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_109
 ---
 
 # .result()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SimulateJob::result` · in [[engine.h]] · [include/fieldgeom/api/engine.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:150)
+`fg::api::SimulateJob::result` · in [[engine.h]] · [include/fieldgeom/api/engine.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:153)
 
 ```cpp
   const SimulationResult& result() const;  // after wait(). Empty unless the job succeeded
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[SimulateJob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_109

@@ -22,7 +22,7 @@ Where its members come from:
 - [[kind_7]] - code - tests/reader_test.cpp
 - [[o_2]] - code - tests/reader_test.cpp
 - [[params]] - code - tests/reader_test.cpp
-- [[part_7]] - code - tests/reader_test.cpp
+- [[part_9]] - code - tests/reader_test.cpp
 - [[path_4]] - code - tests/reader_test.cpp
 - [[x_6]] - code - tests/reader_test.cpp
 - [[y_5]] - code - tests/reader_test.cpp
@@ -36,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 102]]

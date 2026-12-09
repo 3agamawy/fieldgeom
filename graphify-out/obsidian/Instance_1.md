@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 44"
-location: "L36"
+community: "Community 4"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # Instance
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:36](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:36)
+in [[data.ts]] · [apps/web/src/data.ts:37](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:37)
 
 ```text
 export interface Instance { part: number; path: string; matrix: number[] }
@@ -27,4 +27,4 @@ export interface Instance { part: number; path: string; matrix: number[] }
 - [[look.ts]] - `imports` [EXTRACTED]
 - [[viewport.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -27,11 +27,11 @@ struct Piece {
 ## Connections
 - [[dot-in_piece()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 - [[Side_2]] - `references` [EXTRACTED]
 - [[any]] - `defines` [EXTRACTED]
-- [[box_11]] - `defines` [EXTRACTED]
+- [[box_10]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

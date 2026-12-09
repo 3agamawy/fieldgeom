@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 119"
-location: "L258"
+community: "Community 114"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_114
 ---
 
 # .eval()
@@ -14,26 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:258](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:258)
+in [[reference.cpp]] · [src/eval/reference.cpp:259](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:259)
 
 ```cpp
   void eval(std::span<const Vec3> points, const EvalOptions& options,
             std::span<Sample> out) const override {
     const std::size_t n = std::min(points.size(), out.size());
-    // Each thread takes one stretch of the batch. A point's result depends on nothing but the
-    // point, so how the batch is split cannot change it.
-    const std::size_t parts = std::min<std::size_t>(threads_, std::max<std::size_t>(n, 1));
-    const auto work = [&](std::size_t part) {
+    // The threads take a few points at a time until none are left, so that one that met slow
+    // points does not keep the others waiting. A point's result depends on nothing but the point,
+    // so how the batch is shared cannot change it.
+    constexpr std::size_t kFew = 16;
+    const std::size_t parts =
+        std::min<std::size_t>(threads_, std::max<std::size_t>((n + kFew - 1) / kFew, 1));
+    std::atomic<std::size_t> next{0};
+    const auto work = [&] {
       Scratch scratch;
-      for (std::size_t i = n * part / parts; i < n * (part + 1) / parts; ++i) {
-        out[i] = evaluate_with(*program_, points[i], options, false, scratch).sample;
+      for (std::size_t from = next.fetch_add(kFew); from < n; from = next.fetch_add(kFew)) {
+        for (std::size_t i = from; i < std::min(n, from + kFew); ++i) {
+          out[i] = evaluate_with(*program_, points[i], options, false, scratch).sample;
+        }
       }
     };
     std::vector<std::thread> pool;
     for (std::size_t part = 1; part < parts; ++part) {
-      pool.emplace_back(work, part);
+      pool.emplace_back(work);
     }
-    work(0);
+    work();
     for (std::thread& t : pool) {
       t.join();
     }
@@ -44,9 +50,9 @@ in [[reference.cpp]] · [src/eval/reference.cpp:258](vscode://file/C:/Users/3aga
 ## Connections
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
-- [[Sample_5]] - `references` [EXTRACTED]
+- [[Sample_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `calls` [EXTRACTED]
 - [[span_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_114

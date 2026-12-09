@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L644"
+location: "L669"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::routes` · in [[service.cpp]] · [apps/service/service.cpp:644](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:644)
+`fg::service::Service::Impl::routes` · in [[service.cpp]] · [apps/service/service.cpp:669](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:669)
 
 ```cpp
   // ------------------------------------------------------------------ the table of requests
@@ -81,6 +81,9 @@ tags:
     server.Get(job + "/result", [this](const Request& q, Response& r) {
       r.set_content(result(*find(works, q)), "application/octet-stream");
     });
+    server.Get(job + "/picture", [this](const Request& q, Response& r) {
+      r.set_content(picture(*find(works, q)), "application/octet-stream");
+    });
     server.Delete(job, json([this](const Request& q) { return drop(find(works, q)); }));
     if (!config.web.empty()) server.set_mount_point("/", config.web);
   }
@@ -96,6 +99,7 @@ tags:
 - [[dot-guard()]] - `calls` [EXTRACTED]
 - [[dot-patches()_2]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
+- [[dot-picture()_2]] - `calls` [EXTRACTED]
 - [[dot-probe()_3]] - `calls` [EXTRACTED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-slice()]] - `calls` [EXTRACTED]

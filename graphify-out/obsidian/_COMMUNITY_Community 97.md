@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 32
 ---
 
 # Community 97
 
-**Members:** 38 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,16 +15,10 @@ Where its members come from:
 
 ## Members
 - [[dot-get()]] - code - include/fieldgeom/core/json_value.h
-- [[Array_13]] - code - include/fieldgeom/core/json_value.h
-- [[Bool]] - code - include/fieldgeom/core/json_value.h
+- [[dot-meta()]] - code - tests/service_test.cpp
 - [[JsonValue]] - code - include/fieldgeom/core/json_value.h
 - [[Motions_6]] - code
-- [[Null]] - code - include/fieldgeom/core/json_value.h
-- [[Number_4]] - code - include/fieldgeom/core/json_value.h
-- [[Object]] - code - include/fieldgeom/core/json_value.h
 - [[Place_2]] - code - apps/fg/simulate.cpp
-- [[String_113]] - code - include/fieldgeom/core/json_value.h
-- [[Type]] - code - include/fieldgeom/core/json_value.h
 - [[Wrong]] - code - apps/fg/simulate.cpp
 - [[add_motion()]] - code - apps/fg/simulate.cpp
 - [[at_31]] - code - apps/fg/simulate.cpp
@@ -36,7 +30,7 @@ Where its members come from:
 - [[line_8]] - code - include/fieldgeom/core/json_value.h
 - [[list()]] - code - apps/fg/simulate.cpp
 - [[members]] - code - include/fieldgeom/core/json_value.h
-- [[number_3]] - code - include/fieldgeom/core/json_value.h
+- [[number_4]] - code - include/fieldgeom/core/json_value.h
 - [[number()_8]] - code - apps/fg/simulate.cpp
 - [[number_or()]] - code - apps/fg/simulate.cpp
 - [[numbers()]] - code - apps/fg/simulate.cpp
@@ -48,9 +42,9 @@ Where its members come from:
 - [[text_4]] - code - include/fieldgeom/core/json_value.h
 - [[text_of()_4]] - code - apps/fg/simulate.cpp
 - [[uint32_t_85]] - code
-- [[uint64_t_47]] - code
-- [[vector_120]] - code
+- [[uint64_t_48]] - code
 - [[vector_121]] - code
+- [[vector_122]] - code
 - [[why_7]] - code - apps/fg/simulate.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -61,22 +55,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 18]]
-- 11 edges to [[_COMMUNITY_Community 225]]
-- 10 edges to [[_COMMUNITY_Community 110]]
+- 12 edges to [[_COMMUNITY_Community 225]]
+- 10 edges to [[_COMMUNITY_Community 18]]
 - 7 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 293]]
+- 5 edges to [[_COMMUNITY_Community 110]]
 - 4 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 352]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 276]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 311]]
 
 ## Top bridge nodes
-- [[JsonValue]] - degree 52, connects to 6 communities
+- [[JsonValue]] - degree 52, connects to 8 communities
 - [[simulate()_1]] - degree 15, connects to 5 communities
 - [[pose_of()]] - degree 5, connects to 3 communities
 - [[Place_2]] - degree 5, connects to 2 communities
-- [[Type]] - degree 9, connects to 1 community
+- [[add_motion()]] - degree 7, connects to 1 community

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 339 lines
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 340 lines
 
 Recent commits:
 
+- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
@@ -34,7 +35,7 @@ Opening comment:
 //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
 ```
 
-> [!abstract]- Full source (339 lines)
+> [!abstract]- Full source (340 lines)
 > ```text
 > // The viewer as a person uses it: starts the service, opens the page in a real browser without a
 > // window, does everything the page offers and checks what it says. Pictures go to the output folder.
@@ -163,7 +164,7 @@ Opening comment:
 >       await pause(200);
 >       solid = await run(has('solid after'));
 >     }
->     console.log(/Outline after [0-9.]+ s(, solid after [0-9.]+ s)?/.exec(await run('document.body.innerText'))?.[0] ?? 'no outline',
+>     console.log(/Outline after [0-9.]+ s(, first picture after [0-9.]+ s)?(, solid after [0-9.]+ s)?/.exec(await run('document.body.innerText'))?.[0] ?? 'no outline',
 >                 solid ? '' : '(no solid within 120 s)');
 >   } else {
 >     await until(has('Drop a STEP file here'));
@@ -282,9 +283,10 @@ Opening comment:
 >     assert.match(seams[0], /: 0\.01 mm$/, 'the loosest first');
 >     for (const line of seams) assert.match(line, /^edge #\d+ between faces #\d+ and #\d+: 0\.0\d+ mm$/);
 >     await picture('9_seams');
->     // Its solid is drawn first (a fine one: the corner is far off the tolerance of the drawing).
->     await pause(2000);
->     await until(`${has('solid after')} || ${has('The solid is not drawn')}`, 'the loose box drawn');
+>     // Its drawing is a long one (the corner is far off the tolerance of the drawing), and it fills
+>     // more memory than this test may have: a first picture comes early, then the tab is closed and
+>     // the drawing stops (plans/VIEWER_FIXES.md, item 8).
+>     await until(has('first picture after'), 'a picture of the loose box');
 >     console.log('loose box:', await times());
 >     await run(`document.querySelector('[aria-label="Close box_displaced_vertex.stp"]').click()`);
 >     await until(`!${has('box_displaced_vertex.stp', 'nav')}`, 'the loose box closed');

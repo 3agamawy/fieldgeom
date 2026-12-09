@@ -68,11 +68,11 @@ std::vector<Touching> touching() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[Touching]] - `references` [EXTRACTED]
 - [[in_box()]] - `calls` [EXTRACTED]
 - [[in_disc()]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

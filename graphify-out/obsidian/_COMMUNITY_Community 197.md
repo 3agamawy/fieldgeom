@@ -30,13 +30,13 @@ Where its members come from:
 - [[asking]] - code - include/fieldgeom/api/engine.h
 - [[device_1]] - code - include/fieldgeom/api/engine.h
 - [[groups]] - code - include/fieldgeom/api/engine.h
-- [[left_2]] - code - include/fieldgeom/api/engine.h
+- [[left_1]] - code - include/fieldgeom/api/engine.h
 - [[memory_4]] - code - include/fieldgeom/api/engine.h
-- [[points_8]] - code - include/fieldgeom/api/engine.h
+- [[points_5]] - code - include/fieldgeom/api/engine.h
 - [[preparing_1]] - code - include/fieldgeom/api/engine.h
 - [[uint32_t_35]] - code
 - [[used_1]] - code - include/fieldgeom/api/engine.h
-- [[why_3]] - code - include/fieldgeom/api/engine.h
+- [[why_4]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,13 +47,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 357]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
 - [[GpuUse]] - degree 17, connects to 4 communities

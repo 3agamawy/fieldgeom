@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 147"
-location: "L288"
+community: "Community 141"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_141
 ---
 
 # foot()
@@ -14,109 +14,101 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:288](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:288)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:408)
 
 ```cpp
-FG_HOT Foot foot(const Step& l, V q) {
-  const float* k = l.k;
-  const float rho = length(q.x, q.y);
-  const float ux = rho > 0.0F ? q.x / rho : 1.0F;
-  const float uy = rho > 0.0F ? q.y / rho : 0.0F;
-  // In the half-plane through the axis: (r, z) of the foot and of its normal.
-  const auto around = [&](float r, float z, float nr, float nz, std::uint32_t face) {
-    return Foot{{r * ux, r * uy, z}, {nr * ux, nr * uy, nz}, face};
-  };
-  switch (l.shape) {
-    case 0: {
-      const float d = k[0] * q.x + k[1] * q.y + k[2] * q.z - k[3];
-      return {{q.x - d * k[0], q.y - d * k[1], q.z - d * k[2]}, {k[0], k[1], k[2]}, 0U};
+Foot foot(const SurfaceGeom& g, const Vec3& p) {
+  const IVec3 l = local(g.frame, IVec3(p));
+  const Interval r(g.r);
+  Foot out;
+  IVec3 q;           // the point, in the frame
+  IVec3 n;           // the normal there, in the frame
+  Interval formula;  // the distance to the whole surface, in closed form
+  switch (g.kind) {
+    case SurfaceKind::Plane:
+      q = {l.x, l.y, 0.0};
+      n = IVec3(Vec3{0.0, 0.0, 1.0});
+      out.side = l.z;
+      formula = abs(l.z);
+      break;
+    case SurfaceKind::Sphere: {
+      const IVec3 u = aim(l.x, l.y, l.z);
+      q = r * u;
+      n = u;
+      out.side = norm(l) - r;
+      formula = abs(out.side);
+      break;
     }
-    case 1:
-    case 4: {
-      const float h = l.shape == 1U ? 0.0F : k[1];
-      const float zc = min_of(max_of(q.z, -h), h);
-      const float n = length({q.x, q.y, q.z - zc});
-      const V u = n > 0.0F ? V{q.x / n, q.y / n, (q.z - zc) / n} : V{1.0F, 0.0F, 0.0F};
-      const std::uint32_t face = l.shape == 1U ? 0U : (q.z < -h ? 1U : (q.z > h ? 2U : 0U));
-      return {{k[0] * u.x, k[0] * u.y, zc + k[0] * u.z}, u, face};
+    case SurfaceKind::Cylinder: {
+      const IVec3 u = aim_radial(l);
+      q = {r * u.x, r * u.y, l.z};
+      n = u;
+      out.side = sqrt(sqr(l.x) + sqr(l.y)) - r;
+      formula = abs(out.side);
+      break;
     }
-    case 2: {
-      // Written so that the GPU needs no memory for it: no index that depends on q.
-      const float c[3] = {q.x, q.y, q.z};
-      float g[3];
-      float ex[3];
-      int axis = 0;
-      float most = -kFar;
-      bool outside = false;
-      for (int i = 0; i < 3; ++i) {
-        const auto low = static_cast<std::uint32_t>(2 * i);
-        ex[i] = max_of(beyond(l, -c[i], k[i], low), beyond(l, c[i], k[i], low + 1U));
-        g[i] = within(l, c[i], k[i], low, low + 1U);
-        if (!outside && (i == 0 || ex[i] > 0.0F || ex[i] > most)) {
-          axis = i;
-          most = ex[i];
-        }
-        outside = outside || ex[i] > 0.0F;
+    case SurfaceKind::Cone: {
+      // In the half plane through the axis and p the cone is a straight line from its apex.
+      const Interval k(g.k);
+      const Interval c1 = Interval(1.0) / sqrt(Interval(1.0) + sqr(k));  // cosine of the half angle
+      const Interval s1 = k * c1;
+      const Interval apex = -r / k;
+      const Interval up = l.z - apex;
+      const Interval rho = sqrt(sqr(l.x) + sqr(l.y));
+      const Interval along = rho * s1 + up * c1;   // along that line, from the apex
+      const Interval across = rho * c1 - up * s1;  // off it, away from the axis
+      const IVec3 u = aim_radial(l);
+      if (along.lo() > 0.0) {
+        q = {along * s1 * u.x, along * s1 * u.y, apex + along * c1};
+        n = {c1 * u.x, c1 * u.y, -s1};
+        out.side = across;
+        formula = abs(across);
+      } else {
+        // Behind the apex, or too close to that to tell: the apex itself.
+        const Interval tip = sqrt(sqr(rho) + sqr(up));
+        q = {0.0, 0.0, apex};
+        n = IVec3(Vec3{0.0, 0.0, -1.0});
+        out.apex = true;
+        out.side = along.hi() < 0.0 ? tip : hull(across, tip);
+        formula = along.hi() < 0.0 ? tip : hull(abs(across), tip);
       }
-      float out[3];
-      float side = 0.0F;
-      for (int i = 0; i < 3; ++i) {
-        const auto low = static_cast<std::uint32_t>(2 * i);
-        if (!outside && i == axis) {
-          g[i] = beyond(l, c[i], k[i], low + 1U) > beyond(l, -c[i], k[i], low) ? k[i] : -k[i];
-        }
-        out[i] = i == axis || ex[i] > 0.0F ? (g[i] < 0.0F ? -1.0F : 1.0F) : 0.0F;
-        side = i == axis ? out[i] : side;
-      }
-      return {{g[0], g[1], g[2]},
-              {out[0], out[1], out[2]},
-              static_cast<std::uint32_t>(2 * axis) + (side > 0.0F ? 1U : 0U)};
+      break;
     }
-    case 3: {
-      const float dr = rho - k[0];
-      const float high = beyond(l, q.z, k[1], 2U);
-      const float dz = max_of(beyond(l, -q.z, k[1], 1U), high);
-      if (dr >= 0.0F || dr >= dz) {
-        const float z = within(l, q.z, k[1], 1U, 2U);
-        return around(k[0], z, 1.0F, dz > 0.0F ? (z < 0.0F ? -1.0F : 1.0F) : 0.0F, 0U);
-      }
-      const bool top = high == dz;
-      return around(rho, top ? k[1] : -k[1], 0.0F, top ? 1.0F : -1.0F, top ? 2U : 1U);
+    default: {  // Torus
+      const IVec3 u = aim_radial(l);
+      const Interval m1 = sqrt(sqr(l.x) + sqr(l.y)) - Interval(g.big);
+      // From the tube's centre circle towards p: (away from the axis, along the axis).
+      const IVec3 w = aim(m1, l.z, Interval(0.0));
+      const Interval ring = Interval(g.big) + r * w.x;
+      q = {ring * u.x, ring * u.y, r * w.y};
+      n = {w.x * u.x, w.x * u.y, w.y};
+      out.side = sqrt(sqr(m1) + sqr(l.z)) - r;
+      formula = abs(out.side);
+      break;
     }
-    case 5: {
-      const float run = k[1] - k[0];
-      const float rise = 2.0F * k[2];
-      const float a = rho - k[0];
-      const float b = q.z + k[2];
-      const float slope = length(run, rise);
-      const float t = along_cone(l, (a * run + b * rise) / (run * run + rise * rise));
-      const float side = length(a - t * run, b - t * rise);
-      const float bottom = (l.open & 2U) != 0U ? kFar : length(max_of(a, 0.0F), b);
-      const float top = (l.open & 4U) != 0U ? kFar : length(max_of(rho - k[1], 0.0F), q.z - k[2]);
-      if (side <= bottom && side <= top) {
-        const float end = t == 0.0F ? -1.0F : (t == 1.0F ? 1.0F : 0.0F);
-        return around(k[0] + t * run, t * rise - k[2], rise / slope, end - run / slope, 0U);
-      }
+  }
+  out.point = from_frame(g.frame, q);
+  out.normal = turned(g.frame, n);
+  // The closed form is the distance. The upper end also covers the point that is returned,
+  // which matters where a stand-in direction was used.
+  out.distance = Interval(formula.lo(), std::max(formula.hi(), norm(l - q).hi()));
+  return out;
+}
 ```
-*… 58 more lines: [include/fieldgeom/prim/formula.h:288-425](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:288)*
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
-- [[Step]] - `references` [EXTRACTED]
-- [[V]] - `references` [EXTRACTED]
-- [[abs_of()]] - `calls` [EXTRACTED]
-- [[along_cone()]] - `calls` [EXTRACTED]
-- [[around_low_end()]] - `calls` [EXTRACTED]
-- [[beyond()]] - `calls` [EXTRACTED]
-- [[foot_on()]] - `calls` [INFERRED]
-- [[length()_1]] - `calls` [EXTRACTED]
-- [[max_of()]] - `calls` [EXTRACTED]
-- [[min_of()]] - `calls` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
-- [[outline()]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
-- [[within()]] - `calls` [EXTRACTED]
+- [[dot-hi()]] - `calls` [INFERRED]
+- [[dot-lo()]] - `calls` [INFERRED]
+- [[SurfaceGeom]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[aim()]] - `calls` [EXTRACTED]
+- [[aim_radial()]] - `calls` [EXTRACTED]
+- [[from_frame()]] - `calls` [EXTRACTED]
+- [[kernel.cpp]] - `contains` [EXTRACTED]
+- [[local()]] - `calls` [EXTRACTED]
+- [[sqr()]] - `calls` [INFERRED]
+- [[sqrt()]] - `calls` [INFERRED]
+- [[turned()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_141

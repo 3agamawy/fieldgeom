@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 36
 ---
 
 # Community 43
 
-**Members:** 37 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,7 +20,6 @@ Where its members come from:
 - [[dot-get()_6]] - code - tests/service_test.cpp
 - [[dot-id_of()]] - code - tests/service_test.cpp
 - [[dot-load()_2]] - code - tests/service_test.cpp
-- [[dot-meta()]] - code - tests/service_test.cpp
 - [[dot-post()]] - code - tests/service_test.cpp
 - [[dot-result()_2]] - code - tests/service_test.cpp
 - [[AClickFindsTheFaceAndRespectsTheCut]] - code
@@ -45,10 +44,10 @@ Where its members come from:
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_89]] - code
+- [[string_85]] - code
 - [[testingTest]] - code
-- [[uint64_t_29]] - code
-- [[unique_ptr_17]] - code
+- [[uint64_t_32]] - code
+- [[unique_ptr_16]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
 - [[vector_92]] - code
 
@@ -60,10 +59,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 225]]
+- 10 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 97]]
 - 3 edges to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
 - [[TEST_F()]] - degree 23, connects to 2 communities

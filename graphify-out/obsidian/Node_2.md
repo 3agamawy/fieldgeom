@@ -26,10 +26,10 @@ struct Node {
 
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
-- [[child_3]] - `defines` [EXTRACTED]
+- [[child_2]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[hi_10]] - `defines` [EXTRACTED]
-- [[lo_10]] - `defines` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[hi_11]] - `defines` [EXTRACTED]
+- [[lo_11]] - `defines` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

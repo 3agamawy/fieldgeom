@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 44"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # look.ts
@@ -148,7 +148,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_3]] - `contains` [EXTRACTED]
+- [[BOUND_2]] - `contains` [EXTRACTED]
 - [[Branch]] - `contains` [EXTRACTED]
 - [[CAP]] - `contains` [EXTRACTED]
 - [[HUE_GLSL]] - `contains` [EXTRACTED]
@@ -182,4 +182,4 @@ Opening comment:
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

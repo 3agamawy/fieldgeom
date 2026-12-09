@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_40
 ---
 
 # service_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 422 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 427 lines
 
 Recent commits:
 
+- 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
@@ -28,7 +29,7 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (422 lines)
+> [!abstract]- Full source (427 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
@@ -257,9 +258,11 @@ Opening comment:
 >
 > TEST_F(ServiceTest, ACutAndTheSolidComeAsPacks) {
 >   const std::string id = load("box.stp");
->   const Unpacked cut = result(id_of(post("/models/" + id + "/slice",
+>   const std::string cut_job = id_of(post("/models/" + id + "/slice",
 >                                          R"({"origin":[20,15,5],"u":[1,0,0],"v":[0,1,0],
->                                              "width":60,"height":40,"nx":61,"ny":41})")));
+>                                              "width":60,"height":40,"nx":61,"ny":41})"));
+>   const Unpacked cut = result(cut_job);
+>   get("/jobs/" + cut_job + "/picture", 409);  // only a drawing has pictures
 >   const std::vector<double> value = cut.array<double>("value");
 >   const std::vector<float> bound = cut.array<float>("bound");
 >   ASSERT_EQ(value.size(), 61u * 41u);
@@ -269,7 +272,10 @@ Opening comment:
 >   EXPECT_NEAR(value[20 * 61 + 0], 10.0, 1e-9);       // 10 mm beside it
 >   for (const float b : bound) ASSERT_LE(b, 0.001F);  // what a cut may be off by
 >
->   const Unpacked solid = result(id_of(post("/models/" + id + "/surface", "{}")));
+>   const std::string solid_job = id_of(post("/models/" + id + "/surface", "{}"));
+>   const Unpacked solid = result(solid_job);
+>   get("/jobs/" + solid_job + "/picture", 409);  // the drawing is over: the solid is there
+>   EXPECT_GE(solid.meta("times").get("rounds")->count, 1u);
 >   const std::vector<float> points = solid.array<float>("points");
 >   const std::vector<std::uint32_t> triangles = solid.array<std::uint32_t>("triangles");
 >   EXPECT_GE(triangles.size(), 36u);
@@ -488,6 +494,6 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[unpack()_1]] - `contains` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_40

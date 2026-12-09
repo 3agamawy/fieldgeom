@@ -20,7 +20,7 @@ Where its members come from:
 - [[formula_6]] - code - include/fieldgeom/graph/fingerprint.h
 - [[missing]] - code - include/fieldgeom/graph/fingerprint.h
 - [[place_8]] - code - include/fieldgeom/graph/fingerprint.h
-- [[string_44]] - code
+- [[string_41]] - code
 
 ## Live Query (requires Dataview plugin)
 

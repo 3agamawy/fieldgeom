@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 149"
-location: "L69"
+community: "Community 161"
+location: "L451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_161
 ---
 
 # line
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:69)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:451](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:451)
 
 ```cpp
-  std::uint32_t line = 0;          // the line its "#id" stands on, from 1
+  const char* data;                   // goes between the standard head and tail
+  const char* code;                   // the diagnostic expected
+  std::uint32_t line;                 // its line
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instance]] - `defines` [EXTRACTED]
+- [[Damage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_161

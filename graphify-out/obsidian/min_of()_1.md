@@ -2,7 +2,7 @@
 source_file: "src/eval/reference.cpp"
 type: "code"
 community: "Community 51"
-location: "L48"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:48)
+in [[reference.cpp]] · [src/eval/reference.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:49)
 
 ```cpp
 // A later operand wins only when it is certainly smaller (for max: larger). Values that the
@@ -38,6 +38,6 @@ Slot min_of(const Slot& a, const Slot& b) {
 ## Connections
 - [[Slot_2]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

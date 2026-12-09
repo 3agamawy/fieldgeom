@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 207"
+community: "Community 372"
 location: "L749"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_372
 ---
 
 # Turn
@@ -29,10 +29,10 @@ struct Turn {
 
 ## Connections
 - [[Stretch]] - `references` [EXTRACTED]
-- [[angle_1]] - `defines` [EXTRACTED]
+- [[angle_2]] - `defines` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[random_turn()]] - `references` [EXTRACTED]
-- [[st_1]] - `defines` [EXTRACTED]
-- [[u0_2]] - `defines` [EXTRACTED]
+- [[st_2]] - `defines` [EXTRACTED]
+- [[u0_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_372

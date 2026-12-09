@@ -369,7 +369,7 @@ Opening comment:
 - [[patch_json()]] - `contains` [EXTRACTED]
 - [[plan_slices()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
-- [[put()_1]] - `contains` [EXTRACTED]
+- [[put()_2]] - `contains` [EXTRACTED]
 - [[put_f32()]] - `contains` [EXTRACTED]
 - [[put_f32_up()]] - `contains` [EXTRACTED]
 - [[put_f64()]] - `contains` [EXTRACTED]

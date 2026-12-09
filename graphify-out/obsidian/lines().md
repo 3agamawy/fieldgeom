@@ -35,7 +35,7 @@ std::vector<std::string> lines(const char* text) {
 - [[fg_changed()]] - `calls` [EXTRACTED]
 - [[fg_simulate()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[string_104]] - `references` [EXTRACTED]
-- [[vector_115]] - `references` [EXTRACTED]
+- [[string_107]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

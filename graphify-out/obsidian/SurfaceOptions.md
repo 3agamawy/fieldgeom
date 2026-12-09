@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 145"
-location: "L26"
+community: "Community 123"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_123
 ---
 
 # SurfaceOptions
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::mesh::SurfaceOptions` · in [[surface.h]] · [include/fieldgeom/mesh/surface.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:26)
+`fg::mesh::SurfaceOptions` · in [[surface.h]] · [include/fieldgeom/mesh/surface.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:29)
 
 ```cpp
 struct SurfaceOptions {
@@ -23,19 +23,29 @@ struct SurfaceOptions {
   double tolerance = 0.0;
   // The octree stops growing at this many cells. The surface then says so.
   std::uint32_t max_cells = 2'000'000;
+  // Given, it receives a picture after a round of a drawing that takes long enough to need one:
+  // the first after `first_picture` seconds or more, the next ones at least `picture_every` apart.
+  // The last round gives none: the finished surface follows. It does not depend on the pictures.
+  std::function<void(Surface)> on_round;
+  double first_picture = 1.0;
+  double picture_every = 3.0;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_1]] - `references` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
+- [[dot-Builder()_2]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
 - [[Enginesurface()]] - `references` [EXTRACTED]
 - [[SurfaceJobImpl]] - `references` [EXTRACTED]
 - [[extract()]] - `references` [EXTRACTED]
+- [[first_picture]] - `defines` [EXTRACTED]
+- [[function]] - `references` [EXTRACTED]
 - [[max_cells]] - `defines` [EXTRACTED]
+- [[on_round]] - `defines` [EXTRACTED]
+- [[picture_every]] - `defines` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]
 - [[tolerance_2]] - `defines` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_123

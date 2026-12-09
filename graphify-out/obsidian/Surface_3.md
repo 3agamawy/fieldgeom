@@ -18,6 +18,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[SurfaceJobImpl]] - `references` [EXTRACTED]
+- [[SurfaceJobpicture()]] - `references` [EXTRACTED]
 - [[SurfaceJobsurface()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

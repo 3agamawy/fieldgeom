@@ -102,7 +102,7 @@ class Builder {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_2]] - `method` [EXTRACTED]
+- [[dot-Builder()_1]] - `method` [EXTRACTED]
 - [[dot-at()_1]] - `method` [EXTRACTED]
 - [[dot-component()]] - `method` [EXTRACTED]
 - [[dot-count()_3]] - `method` [EXTRACTED]
@@ -114,14 +114,14 @@ class Builder {
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_27]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
 - [[placed__1]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_77]] - `references` [EXTRACTED]
-- [[uint64_t_37]] - `references` [EXTRACTED]
-- [[vector_113]] - `references` [EXTRACTED]
+- [[uint32_t_78]] - `references` [EXTRACTED]
+- [[uint64_t_40]] - `references` [EXTRACTED]
+- [[vector_114]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

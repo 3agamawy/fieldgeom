@@ -813,7 +813,7 @@ Opening comment:
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[bricks_of()]] - `contains` [EXTRACTED]
-- [[check_3]] - `imports` [EXTRACTED]
+- [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compare()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -826,11 +826,11 @@ Opening comment:
 - [[motion_of()]] - `contains` [EXTRACTED]
 - [[points_of()_1]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[report()_1]] - `contains` [EXTRACTED]
+- [[report()]] - `contains` [EXTRACTED]
 - [[stand()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[tool()]] - `contains` [EXTRACTED]
-- [[vector_122]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

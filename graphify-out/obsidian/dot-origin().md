@@ -36,7 +36,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:806](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-finish()_2]] - `calls` [EXTRACTED]
 - [[dot-on_face()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[Face_1]] - `references` [EXTRACTED]
 - [[FaceFrom]] - `references` [EXTRACTED]
 

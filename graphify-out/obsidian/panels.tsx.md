@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/panels.tsx"
 type: "code"
-community: "Community 107"
+community: "Community 317"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_317
 ---
 
 # panels.tsx
@@ -187,7 +187,7 @@ Opening comment:
 - [[Patch_1]] - `imports` [EXTRACTED]
 - [[Places()]] - `contains` [EXTRACTED]
 - [[Print()]] - `contains` [EXTRACTED]
-- [[Report()]] - `contains` [EXTRACTED]
+- [[Report()_1]] - `contains` [EXTRACTED]
 - [[Tree()_1]] - `contains` [EXTRACTED]
 - [[View_3]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
@@ -199,4 +199,4 @@ Opening comment:
 - [[tree()]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_317

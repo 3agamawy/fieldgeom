@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
-location: "L277"
+community: "Community 252"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_252
 ---
 
 # dropMap()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:277](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:277)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:303](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:303)
 
 ```text
   const dropMap = () => { port.current?.setMap(null); setMap(null); };
@@ -24,4 +24,4 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:277](vscode://file/C:/Users/
 ## Connections
 - [[Workspace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_252

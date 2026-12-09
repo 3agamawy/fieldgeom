@@ -22,7 +22,7 @@ FG_HOT float dot(V a, V b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[from_afar()]] - `calls` [EXTRACTED]

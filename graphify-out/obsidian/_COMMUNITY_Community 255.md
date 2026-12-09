@@ -18,9 +18,9 @@ Where its members come from:
 - [[ASolidWithAWavyTopAgreesWithBruteForce]] - code
 - [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - code
 - [[ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide]] - code
-- [[Patch_6]] - code
+- [[Patch_5]] - code
 - [[PiecesThatOverlapAreOneBody]] - code
-- [[TEST()_13]] - code - tests/patch_test.cpp
+- [[TEST()_15]] - code - tests/patch_test.cpp
 - [[TheCrossingsOfARayAreCountedAndCertain]] - code
 - [[TheNearestPointOfASheetAgreesWithBruteForce]] - code
 - [[TheTopOfADomeDoesNotGuessASide]] - code
@@ -35,13 +35,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 175]]
 - 3 edges to [[_COMMUNITY_Community 354]]
+- 2 edges to [[_COMMUNITY_Community 141]]
 - 2 edges to [[_COMMUNITY_Community 256]]
 - 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 267]]
 - 1 edge to [[_COMMUNITY_Community 180]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 23, connects to 9 communities
+- [[TEST()_15]] - degree 23, connects to 8 communities

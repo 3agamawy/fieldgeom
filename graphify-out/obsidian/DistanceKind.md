@@ -30,7 +30,7 @@ enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
 - [[distance_class.h]] - `contains` [EXTRACTED]
 - [[kinds()]] - `references` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
-- [[to_string()_3]] - `references` [EXTRACTED]
+- [[to_string()_5]] - `references` [EXTRACTED]
 - [[weaker()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

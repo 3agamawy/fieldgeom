@@ -19,7 +19,7 @@ Where its members come from:
 - [[open_4]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[seconds_1]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[settling]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[size_t_37]] - code
+- [[size_t_38]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 
 ## Top bridge nodes
 - [[ScoreReport]] - degree 7, connects to 2 communities

@@ -22,7 +22,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:29](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[Surface_2]] - `defines` [EXTRACTED]
+- [[Surface_1]] - `defines` [EXTRACTED]
 - [[kBall]] - `case_of` [EXTRACTED]
 - [[kCone_1]] - `case_of` [EXTRACTED]
 - [[kCylinder_1]] - `case_of` [EXTRACTED]
