@@ -68,8 +68,8 @@ struct Anchors {
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[count_1]] - `defines` [EXTRACTED]
 - [[err_1]] - `defines` [EXTRACTED]
-- [[far]] - `defines` [EXTRACTED]
+- [[far_1]] - `defines` [EXTRACTED]
 - [[kMost_1]] - `defines` [EXTRACTED]
-- [[x_3]] - `defines` [EXTRACTED]
+- [[x_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

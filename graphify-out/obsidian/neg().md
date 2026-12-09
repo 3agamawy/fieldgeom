@@ -38,6 +38,6 @@ def neg(a):
 - [[torus_piece_solid()]] - `calls` [EXTRACTED]
 - [[torus_solid()]] - `calls` [EXTRACTED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

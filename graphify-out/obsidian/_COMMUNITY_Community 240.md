@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[dot-place()_2]] - code - bench/freeform_trial.cpp
 - [[Spot]] - code - bench/freeform_trial.cu
-- [[at_21]] - code - bench/freeform_trial.cu
+- [[at_19]] - code - bench/freeform_trial.cu
 - [[cross()_2]] - code - bench/freeform_trial.cu
 - [[float3]] - code
 - [[operator-()]] - code - bench/freeform_trial.cu
@@ -34,17 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 140]]
+- 4 edges to [[_COMMUNITY_Community 286]]
+- 2 edges to [[_COMMUNITY_Community 95]]
 - 2 edges to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 286]]
 
 ## Top bridge nodes
 - [[dot-place()_2]] - degree 5, connects to 4 communities
-- [[cross()_2]] - degree 5, connects to 3 communities
+- [[cross()_2]] - degree 5, connects to 2 communities
 - [[float3]] - degree 5, connects to 2 communities
 - [[Spot]] - degree 8, connects to 1 community
 - [[operator-()]] - degree 2, connects to 1 community

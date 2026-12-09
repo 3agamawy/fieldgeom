@@ -36,9 +36,9 @@ struct EngineConfig {
 - [[EngineEngine()]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[gpu]] - `defines` [EXTRACTED]
+- [[gpu_1]] - `defines` [EXTRACTED]
 - [[gpu_memory]] - `defines` [EXTRACTED]
-- [[threads_1]] - `defines` [EXTRACTED]
+- [[threads_2]] - `defines` [EXTRACTED]
 - [[uint64_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_197

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 95"
+community: "Community 39"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_39
 ---
 
 # centre_of()
@@ -30,11 +30,11 @@ FG_HD P<double> centre_of(const Plan& plan, const Place& at) {
 - [[dot-centre()_1]] - `calls` [EXTRACTED]
 - [[dot-pieces_of()]] - `calls` [EXTRACTED]
 - [[dot-write()_3]] - `calls` [EXTRACTED]
-- [[FG_HD_7]] - `references` [EXTRACTED]
-- [[FG_HD_8]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[grow()_3]] - `calls` [EXTRACTED]
+- [[grow()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_39

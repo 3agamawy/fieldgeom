@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L35"
+community: "Community 59"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_59
 ---
 
 # TEST()
@@ -14,45 +14,74 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
-- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
-- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
-- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
-- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
-- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
-- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
-- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
-- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
-- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
+- [`Part21.MinimalFileAndHeader`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
+- [`Part21.EveryParameterKind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:117)
+- [`Part21.Strings`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:162)
+- [`Part21.ComplexInstances`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:210)
+- [`Part21.ReferencesForwardBackwardAndUndefined`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:234)
+- [`Part21.CommentsAnywhereBetweenTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:252)
+- [`Part21.LineBreaksAreNotSignificantEvenInsideTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:265)
+- [`Part21.LineNumbersWithEveryLineEnding`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:278)
+- [`Part21.SeveralDataSectionsAndTheParameterForm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:298)
+- [`Part21.SectionsOfTheThirdEditionAreSkippedAndReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:307)
+- [`Part21.SignatureSections`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:327)
+- [`Part21.UserDefinedKeyword`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:358)
+- [`Part21.NonStandardFormsAreAcceptedAndCounted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:364)
+- [`Part21.ByteOrderMark`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:378)
+- [`Part21.Numbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:385)
+- [`Part21.TextFormIsAFixedPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:430)
+- [`Part21.DamagedInstancesAreReportedAndTheRestIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:456)
+- [`Part21.TheEffectNamesTheLinesThatWereSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:515)
+- [`Part21.TruncatedFiles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:522)
+- [`Part21.NotAStepFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:554)
+- [`Part21.DuplicateInstanceNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:566)
+- [`Part21.NestingIsLimited`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:582)
+- [`Part21.DamagedStructure`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:615)
+- [`Part21.ManyErrorsAreCountedAndCapped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:681)
+- [`Part21.ProgressIsReportedAndCancellationStopsTheWork`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:720)
+- [`Part21.LargeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:747)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
-- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
-- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
-- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
-- [[JsonReader]] - `references` [EXTRACTED]
-- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_24]] - `references` [EXTRACTED]
-- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
-- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
-- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
-- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
-- [[bits()_1]] - `calls` [EXTRACTED]
-- [[block_with_hole()_2]] - `calls` [EXTRACTED]
-- [[edited()_1]] - `calls` [EXTRACTED]
-- [[one_of_everything()]] - `calls` [EXTRACTED]
-- [[points()]] - `calls` [EXTRACTED]
-- [[same_bits()_1]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[stored()_1]] - `calls` [EXTRACTED]
+- [[dot-items()]] - `calls` [INFERRED]
+- [[ByteOrderMark]] - `references` [EXTRACTED]
+- [[CommentsAnywhereBetweenTokens]] - `references` [EXTRACTED]
+- [[ComplexInstances]] - `references` [EXTRACTED]
+- [[DamagedInstancesAreReportedAndTheRestIsRead]] - `references` [EXTRACTED]
+- [[DamagedStructure]] - `references` [EXTRACTED]
+- [[DuplicateInstanceNames]] - `references` [EXTRACTED]
+- [[EveryParameterKind]] - `references` [EXTRACTED]
+- [[LargeFile]] - `references` [EXTRACTED]
+- [[LineBreaksAreNotSignificantEvenInsideTokens]] - `references` [EXTRACTED]
+- [[LineNumbersWithEveryLineEnding]] - `references` [EXTRACTED]
+- [[ManyErrorsAreCountedAndCapped]] - `references` [EXTRACTED]
+- [[MinimalFileAndHeader]] - `references` [EXTRACTED]
+- [[NestingIsLimited]] - `references` [EXTRACTED]
+- [[NonStandardFormsAreAcceptedAndCounted]] - `references` [EXTRACTED]
+- [[NotAStepFile]] - `references` [EXTRACTED]
+- [[Numbers_2]] - `references` [EXTRACTED]
+- [[Part21]] - `references` [EXTRACTED]
+- [[ProgressIsReportedAndCancellationStopsTheWork]] - `references` [EXTRACTED]
+- [[ReferencesForwardBackwardAndUndefined]] - `references` [EXTRACTED]
+- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - `references` [EXTRACTED]
+- [[SeveralDataSectionsAndTheParameterForm]] - `references` [EXTRACTED]
+- [[SignatureSections]] - `references` [EXTRACTED]
+- [[Strings]] - `references` [EXTRACTED]
+- [[TextFormIsAFixedPoint]] - `references` [EXTRACTED]
+- [[TheEffectNamesTheLinesThatWereSkipped]] - `references` [EXTRACTED]
+- [[TruncatedFiles]] - `references` [EXTRACTED]
+- [[UserDefinedKeyword]] - `references` [EXTRACTED]
+- [[all_messages()]] - `calls` [EXTRACTED]
+- [[codes()_2]] - `calls` [EXTRACTED]
+- [[dump()]] - `calls` [EXTRACTED]
+- [[first()]] - `calls` [EXTRACTED]
+- [[many_instances()]] - `calls` [EXTRACTED]
+- [[parse()_1]] - `calls` [EXTRACTED]
+- [[part21_test.cpp]] - `contains` [EXTRACTED]
+- [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_59

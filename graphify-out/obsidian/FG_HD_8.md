@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 95"
+community: "Community 86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_86
 ---
 
 # FG_HD
@@ -17,29 +17,23 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-H()]] - `references` [EXTRACTED]
-- [[dot-centre()_1]] - `references` [EXTRACTED]
-- [[dot-corners()_4]] - `references` [EXTRACTED]
-- [[dot-decide()]] - `references` [EXTRACTED]
-- [[dot-face_of()]] - `references` [EXTRACTED]
-- [[dot-faces_from()]] - `references` [EXTRACTED]
-- [[dot-feet()]] - `references` [EXTRACTED]
-- [[dot-is_open()]] - `references` [EXTRACTED]
-- [[dot-on_patch()]] - `references` [EXTRACTED]
-- [[dot-pad()]] - `references` [EXTRACTED]
-- [[dot-parent_of()]] - `references` [EXTRACTED]
-- [[dot-patch_near()]] - `references` [EXTRACTED]
-- [[dot-pieces_of()]] - `references` [EXTRACTED]
-- [[dot-ref_of()]] - `references` [EXTRACTED]
-- [[dot-use_stays()]] - `references` [EXTRACTED]
-- [[dot-uses_from()]] - `references` [EXTRACTED]
-- [[dot-vote_stays()]] - `references` [EXTRACTED]
-- [[dot-votes_from()]] - `references` [EXTRACTED]
-- [[dot-write()_3]] - `references` [EXTRACTED]
-- [[centre_of()]] - `references` [EXTRACTED]
-- [[chunks()]] - `references` [EXTRACTED]
-- [[corner_of()]] - `references` [EXTRACTED]
-- [[half_of()]] - `references` [EXTRACTED]
-- [[low()_2]] - `references` [EXTRACTED]
+- [[dot-operator()()_7]] - `references` [EXTRACTED]
+- [[along()_2]] - `references` [EXTRACTED]
+- [[evaluate()_5]] - `references` [EXTRACTED]
+- [[finish_radial()]] - `references` [EXTRACTED]
+- [[foot_of()]] - `references` [EXTRACTED]
+- [[lookup()_1]] - `references` [EXTRACTED]
+- [[loosened()]] - `references` [EXTRACTED]
+- [[nearby()]] - `references` [EXTRACTED]
+- [[past()]] - `references` [EXTRACTED]
+- [[radial()_1]] - `references` [EXTRACTED]
+- [[settle_side()]] - `references` [EXTRACTED]
+- [[side_of()_1]] - `references` [EXTRACTED]
+- [[size_of()_1]] - `references` [EXTRACTED]
+- [[size_of_face()]] - `references` [EXTRACTED]
+- [[stduint32_t cell_at()]] - `references` [EXTRACTED]
+- [[stduint32_t cell_of()]] - `references` [EXTRACTED]
+- [[unit_of()]] - `references` [EXTRACTED]
+- [[vote()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_86

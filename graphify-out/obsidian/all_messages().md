@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 32"
+community: "Community 59"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_59
 ---
 
 # all_messages()
@@ -31,8 +31,8 @@ std::string all_messages(const fg::Diagnostics& d) {
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[TEST()_27]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_72]] - `references` [EXTRACTED]
+- [[string_93]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_59

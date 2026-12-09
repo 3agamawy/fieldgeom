@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 247"
+community: "Community 236"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_236
 ---
 
 # .Quick()
@@ -36,4 +36,4 @@ in [[boundary_test.cpp]] · [tests/boundary_test.cpp:61](vscode://file/C:/Users/
 - [[Quick]] - `method` [EXTRACTED]
 - [[map_cell()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_236

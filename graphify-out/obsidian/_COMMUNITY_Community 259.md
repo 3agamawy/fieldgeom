@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 4
 ---
 
 # Community 259
 
-**Members:** 16 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-gpu()]] - code - include/fieldgeom/api/engine.h
-- [[dot-samples()]] - code - include/fieldgeom/api/engine.h
-- [[dot-scene()]] - code - include/fieldgeom/api/engine.h
-- [[As built in step 2 the facade is interface 0.2.0 and there is no Project yet]] - concept - docs/ARCHITECTURE.md
-- [[Engine_9]] - code
-- [[EvalJob]] - code - include/fieldgeom/api/engine.h
-- [[EvalJobgpu()]] - code - src/api/engine.cpp
-- [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
-- [[LoadJob]] - code - include/fieldgeom/api/engine.h
-- [[LoadJobscene()]] - code - src/api/engine.cpp
-- [[Model_19]] - code
-- [[edited()]] - code - apps/fg/model.cpp
-- [[load_model()]] - code - apps/fg/model.cpp
-- [[string_57]] - code
-- [[text_of()_2]] - code - apps/fg/model.cpp
-- [[vector_66]] - code
+- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
+- [[version()]] - code - src/version.cpp
+- [[version.cpp]] - code - src/version.cpp
+- [[version_string()]] - code - src/version.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,24 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 249]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 251]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[load_model()]] - degree 12, connects to 6 communities
-- [[LoadJob]] - degree 9, connects to 5 communities
-- [[EvalJob]] - degree 9, connects to 5 communities
-- [[edited()]] - degree 7, connects to 3 communities
-- [[LoadJobscene()]] - degree 4, connects to 3 communities
+- [[version.cpp]] - degree 5, connects to 2 communities
+- [[version_string()]] - degree 3, connects to 2 communities
+- [[Project version 0.0.1, passed to the library as definitions]] - degree 3, connects to 2 communities

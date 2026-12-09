@@ -63,8 +63,8 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:767](vscode://file/C:/
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[Face_6]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

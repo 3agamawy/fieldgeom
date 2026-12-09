@@ -44,8 +44,8 @@ struct Pose {
 - [[score_pose()]] - `references` [EXTRACTED]
 - [[turn_1]] - `defines` [EXTRACTED]
 - [[turn_of()]] - `references` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
-- [[x_1]] - `defines` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[x_2]] - `defines` [EXTRACTED]
 - [[y_1]] - `defines` [EXTRACTED]
 - [[z_2]] - `defines` [EXTRACTED]
 

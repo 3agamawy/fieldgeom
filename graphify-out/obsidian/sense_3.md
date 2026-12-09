@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 60"
-location: "L34"
+community: "Community 86"
+location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_86
 ---
 
 # sense
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:34)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:258](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:258)
 
 ```cpp
-  float stretch;       // a step of 1 in the plane of the parameters is at most this long
-  float sense;         // +1: the cross product of the derivatives points out of the solid
+  V3 n;           // the unit normal of the surface's own side
+  float off;      // the distance along n
+  float sense;    // +1: n points out of the solid. -1: into it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_2]] - `defines` [EXTRACTED]
+- [[FootF]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_86

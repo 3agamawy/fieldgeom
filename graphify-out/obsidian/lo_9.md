@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 190"
-location: "L285"
+community: "Community 245"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_245
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:285)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:39)
 
 ```cpp
-  double lo = kInf;
+  float lo[2][3], hi[2][3];  // the boxes of its two children, relative to the centre of the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range_1]] - `defines` [EXTRACTED]
+- [[Node_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_245

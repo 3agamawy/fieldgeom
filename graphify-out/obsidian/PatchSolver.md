@@ -121,12 +121,12 @@ class PatchSolver {
 - [[budget_]] - `defines` [EXTRACTED]
 - [[err_]] - `defines` [EXTRACTED]
 - [[kBudget]] - `defines` [EXTRACTED]
-- [[kDeepest_1]] - `defines` [EXTRACTED]
+- [[kDeepest]] - `defines` [EXTRACTED]
 - [[kMostParts]] - `defines` [EXTRACTED]
 - [[p__1]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[size_]] - `defines` [EXTRACTED]
-- [[size_t_15]] - `references` [EXTRACTED]
+- [[size__1]] - `defines` [EXTRACTED]
+- [[size_t_20]] - `references` [EXTRACTED]
 - [[trimmed_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

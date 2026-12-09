@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 74"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_74
 ---
 
 # add_round()
@@ -31,7 +31,7 @@ void add_round(CurveKind kind, const Frame3& f, double a, double b, const Box3& 
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[Curve_18]] - `references` [EXTRACTED]
+- [[Curve_19]] - `references` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
@@ -41,6 +41,6 @@ void add_round(CurveKind kind, const Frame3& f, double a, double b, const Box3& 
 - [[meet()_1]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[vector_109]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_74

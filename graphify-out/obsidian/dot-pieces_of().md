@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 95"
+community: "Community 39"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_39
 ---
 
 # .pieces_of()
@@ -31,11 +31,11 @@ tags:
 - [[dot-on_patch()]] - `calls` [EXTRACTED]
 - [[dot-patch_near()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_7]] - `references` [EXTRACTED]
-- [[FG_HD_8]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[each_piece()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_39

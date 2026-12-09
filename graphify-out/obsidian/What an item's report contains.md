@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Community 16"
+community: "Community 109"
 location: "L95"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_109
 ---
 
 # What an item's report contains
@@ -34,4 +34,4 @@ Groups it belongs to:
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_109

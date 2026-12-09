@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 144"
-location: "L445"
+community: "Community 165"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_165
 ---
 
 # curve
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:445](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:445)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:48)
 
 ```cpp
-  std::uint64_t curve = 0;  // the id of that curve
+  std::uint64_t id, curve, v0, v1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box]] - `defines` [EXTRACTED]
+- [[XEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_165

@@ -111,13 +111,13 @@ class Checker {
 - [[Program]] - `references` [EXTRACTED]
 - [[Shape_18]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[leaves_]] - `defines` [EXTRACTED]
-- [[map_7]] - `references` [EXTRACTED]
+- [[leaves__1]] - `defines` [EXTRACTED]
+- [[map_8]] - `references` [EXTRACTED]
 - [[options__1]] - `defines` [EXTRACTED]
-- [[program__1]] - `defines` [EXTRACTED]
+- [[program__2]] - `defines` [EXTRACTED]
 - [[tallies_]] - `defines` [EXTRACTED]
 - [[uint32_t_63]] - `references` [EXTRACTED]
-- [[uint64_t_28]] - `references` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

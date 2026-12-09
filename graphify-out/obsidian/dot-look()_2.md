@@ -37,7 +37,7 @@ tags:
 - [[Vec3]] - `references` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

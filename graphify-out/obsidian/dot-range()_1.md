@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 337"
+community: "Community 310"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/Community_310
 ---
 
 # .range()
@@ -32,8 +32,8 @@ void GpuEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Range_7]] - `references` [EXTRACTED]
+- [[Range_6]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[span_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_337
+#graphify/code #graphify/EXTRACTED #community/Community_310

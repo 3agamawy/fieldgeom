@@ -17,11 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[RecordingJob]] - `references` [EXTRACTED]
-- [[all_messages()]] - `references` [EXTRACTED]
-- [[codes()_2]] - `references` [EXTRACTED]
-- [[dump()]] - `references` [EXTRACTED]
-- [[many_instances()]] - `references` [EXTRACTED]
-- [[wrap()]] - `references` [EXTRACTED]
+- [[Diagnosticsadd()]] - `references` [EXTRACTED]
+- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

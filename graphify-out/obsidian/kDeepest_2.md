@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_ray.cpp"
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 158"
-location: "L85"
+community: "Community 26"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_26
 ---
 
 # kDeepest
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_ray.cpp]] · [src/brep/patch_ray.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_ray.cpp:85)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:142)
 
 ```cpp
-  static constexpr int kDeepest = 44;
+  static constexpr int kDeepest = 14;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchRay]] - `defines` [EXTRACTED]
+- [[PatchExport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -122,9 +122,9 @@ tags:
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
 - [[since()_1]] - `calls` [EXTRACTED]
-- [[span_2]] - `references` [EXTRACTED]
-- [[string_98]] - `references` [EXTRACTED]
+- [[span_3]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

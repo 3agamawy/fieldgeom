@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 344"
+community: "Community 143"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_143
 ---
 
 # Result
@@ -72,10 +72,10 @@ class Result:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_9]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `method` [EXTRACTED]
 - [[dot-clear()]] - `method` [EXTRACTED]
 - [[dot-simulate()_2]] - `calls` [EXTRACTED]
 - [[Scores of simulated motions. Every array is (versions, motions). clearance the…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_143

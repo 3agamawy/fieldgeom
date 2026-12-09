@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 11
 ---
 
 # Community 210
 
-**Members:** 3 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Reason]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[kTooCoarse]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[kTooLong]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[Status_5]] - code
+- [[closest_point()]] - code - src/query/query.cpp
+- [[distance]] - code - include/fieldgeom/query/query.h
+- [[error_bound_1]] - code - include/fieldgeom/query/query.h
+- [[found_4]] - code - include/fieldgeom/query/query.h
+- [[patch_6]] - code - include/fieldgeom/query/query.h
+- [[point_5]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[status_4]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[Reason]] - degree 3, connects to 1 community
+- [[Closest]] - degree 14, connects to 4 communities
+- [[closest_point()]] - degree 6, connects to 4 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 278"
+community: "Community 55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_55
 ---
 
 # Curve
@@ -17,10 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()_1]] - `references` [EXTRACTED]
-- [[dot-meeting()]] - `references` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
-- [[MemoryImpl]] - `references` [EXTRACTED]
-- [[key_of()]] - `references` [EXTRACTED]
+- [[conic_polyline()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Community_55

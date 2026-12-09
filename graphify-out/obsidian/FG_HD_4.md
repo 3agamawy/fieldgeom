@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 324"
+community: "Community 39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_39
 ---
 
 # FG_HD
@@ -17,15 +17,29 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[cross()_4]] - `references` [EXTRACTED]
-- [[dot()_5]] - `references` [EXTRACTED]
-- [[larger()]] - `references` [EXTRACTED]
-- [[norm()_3]] - `references` [EXTRACTED]
-- [[operator+()_3]] - `references` [EXTRACTED]
-- [[root()_1]] - `references` [EXTRACTED]
-- [[size()]] - `references` [EXTRACTED]
-- [[smaller()]] - `references` [EXTRACTED]
-- [[stduint32_t word()]] - `references` [EXTRACTED]
-- [[v3()]] - `references` [EXTRACTED]
+- [[dot-H()]] - `references` [EXTRACTED]
+- [[dot-centre()_1]] - `references` [EXTRACTED]
+- [[dot-corners()_4]] - `references` [EXTRACTED]
+- [[dot-decide()]] - `references` [EXTRACTED]
+- [[dot-face_of()]] - `references` [EXTRACTED]
+- [[dot-faces_from()]] - `references` [EXTRACTED]
+- [[dot-feet()]] - `references` [EXTRACTED]
+- [[dot-is_open()]] - `references` [EXTRACTED]
+- [[dot-on_patch()]] - `references` [EXTRACTED]
+- [[dot-pad()]] - `references` [EXTRACTED]
+- [[dot-parent_of()]] - `references` [EXTRACTED]
+- [[dot-patch_near()]] - `references` [EXTRACTED]
+- [[dot-pieces_of()]] - `references` [EXTRACTED]
+- [[dot-ref_of()]] - `references` [EXTRACTED]
+- [[dot-use_stays()]] - `references` [EXTRACTED]
+- [[dot-uses_from()]] - `references` [EXTRACTED]
+- [[dot-vote_stays()]] - `references` [EXTRACTED]
+- [[dot-votes_from()]] - `references` [EXTRACTED]
+- [[dot-write()_3]] - `references` [EXTRACTED]
+- [[centre_of()]] - `references` [EXTRACTED]
+- [[chunks()]] - `references` [EXTRACTED]
+- [[corner_of()]] - `references` [EXTRACTED]
+- [[half_of()]] - `references` [EXTRACTED]
+- [[low()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_39

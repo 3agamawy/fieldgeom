@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[load()_3]] - `references` [EXTRACTED]
+- [[load()_2]] - `references` [EXTRACTED]
 - [[on_gpu()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

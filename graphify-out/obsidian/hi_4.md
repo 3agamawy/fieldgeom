@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 153"
-location: "L671"
+community: "Community 163"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_163
 ---
 
 # hi
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:671](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:671)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:140)
 
 ```cpp
-    double hi;
+struct Point {  // the sum of the two, from the centre
+  V hi, lo;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[Point]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_163

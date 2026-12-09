@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 19
 ---
 
 # Community 124
 
-**Members:** 22 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-centre()]] - code - src/mesh/surface.cpp
-- [[dot-check_triangles()]] - code - src/mesh/surface.cpp
-- [[dot-find_crossings()]] - code - src/mesh/surface.cpp
-- [[dot-grow()_1]] - code - src/mesh/surface.cpp
-- [[dot-locate()_1]] - code - src/mesh/surface.cpp
-- [[dot-look()_1]] - code - src/mesh/surface.cpp
-- [[dot-make_triangles()]] - code - src/mesh/surface.cpp
-- [[dot-picture()_1]] - code - src/mesh/surface.cpp
-- [[dot-place()_1]] - code - src/mesh/surface.cpp
-- [[dot-place_corners()]] - code - src/mesh/surface.cpp
-- [[dot-run()_5]] - code - src/mesh/surface.cpp
-- [[dot-split()]] - code - src/mesh/surface.cpp
-- [[dot-step()]] - code - src/mesh/surface.cpp
-- [[dot-write()_2]] - code - src/mesh/surface.cpp
-- [[Surface_5]] - code
-- [[int64_t_1]] - code
-- [[meet()]] - code - src/mesh/surface.cpp
-- [[part_of()]] - code - src/brep/bricks_build.cpp
-- [[size_2]] - code - src/mesh/surface.cpp
-- [[uint32_t_9]] - code
-- [[unit()]] - code - src/mesh/surface.cpp
-- [[vector_13]] - code
+- [[AModelWithoutSolidsHasNoBox]] - code
+- [[Box_1]] - code - tests/report_test.cpp
+- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - code
+- [[NamesTheFileWithoutItsFolders]] - code
+- [[NothingInAStringCanEndAScriptBlock]] - code
+- [[NumbersAreShortAndReadBackExactly]] - code
+- [[StringsAreEscaped]] - code
+- [[TEST()_2]] - code - tests/report_test.cpp
+- [[TextThatIsNotUtf8IsReplaced]] - code
+- [[TheLayoutIsFixed]] - code
+- [[TheTextFormSaysTheSame]] - code
+- [[TheTotalBoxHoldsEveryPlacedPart]] - code
+- [[Transform_1]] - code
+- [[max]] - code - tests/report_test.cpp
+- [[min]] - code - tests/report_test.cpp
+- [[placed_4]] - code - tests/report_test.cpp
+- [[uint32_t_11]] - code
+- [[uint64_t_5]] - code
+- [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,20 +42,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 179]]
-- 6 edges to [[_COMMUNITY_Community 263]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 298]]
-- 2 edges to [[_COMMUNITY_Community 217]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[uint32_t_9]] - degree 12, connects to 5 communities
-- [[meet()]] - degree 5, connects to 3 communities
-- [[dot-run()_5]] - degree 12, connects to 2 communities
-- [[vector_13]] - degree 10, connects to 2 communities
-- [[dot-place_corners()]] - degree 7, connects to 2 communities
+- [[TEST()_2]] - degree 16, connects to 3 communities
+- [[walk()]] - degree 8, connects to 2 communities
+- [[Box_1]] - degree 7, connects to 2 communities

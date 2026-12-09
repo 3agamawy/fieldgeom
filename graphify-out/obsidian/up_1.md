@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 324"
+community: "Community 86"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_86
 ---
 
 # up
@@ -24,4 +24,4 @@ in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:135](vscode://fi
 ## Connections
 - [[Radial]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_86

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 323"
+community: "Community 354"
 location: "L1113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/Community_354
 ---
 
 # TEST_P()
@@ -40,4 +40,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[rewrite()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_323
+#graphify/code #graphify/EXTRACTED #community/Community_354

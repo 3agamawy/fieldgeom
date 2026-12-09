@@ -26,7 +26,7 @@ inline Interval sqr_norm(const IVec3& a) { return sqr(a.x) + sqr(a.y) + sqr(a.z)
 - [[Interval]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[nearest_on()_2]] - `calls` [INFERRED]
+- [[nearest_on()_1]] - `calls` [INFERRED]
 - [[norm()_2]] - `calls` [EXTRACTED]
 - [[on_path()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]

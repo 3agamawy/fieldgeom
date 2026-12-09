@@ -34,9 +34,9 @@ struct Param {
 - [[Graphrestore()]] - `references` [EXTRACTED]
 - [[ParamId]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
-- [[id_11]] - `defines` [EXTRACTED]
-- [[name_22]] - `defines` [EXTRACTED]
-- [[string_44]] - `references` [EXTRACTED]
+- [[id_9]] - `defines` [EXTRACTED]
+- [[name_20]] - `defines` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 - [[value_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

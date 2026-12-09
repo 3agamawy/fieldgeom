@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/stl.cpp"
 type: "code"
-community: "Community 353"
+community: "Community 104"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/Community_104
 ---
 
 # .add()
@@ -29,6 +29,6 @@ in [[stl.cpp]] · [src/io/stl.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/
 ## Connections
 - [[Corners_1]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_65]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_353
+#graphify/code #graphify/EXTRACTED #community/Community_104

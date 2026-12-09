@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[model_names()]] - `references` [EXTRACTED]
-- [[read_file()_5]] - `references` [EXTRACTED]
-- [[read_model()]] - `references` [EXTRACTED]
+- [[corrupt()]] - `references` [EXTRACTED]
+- [[read_file()_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

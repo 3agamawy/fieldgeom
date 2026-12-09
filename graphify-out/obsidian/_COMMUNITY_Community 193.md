@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 13
 ---
 
 # Community 193
 
-**Members:** 20 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_2]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_3]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_parts()]] - code - tools/gen_step_fixtures.py
+- [[Edge_3]] - code - src/boundary/table.cpp
+- [[Use]] - code - src/boundary/table.cpp
+- [[array_7]] - code
+- [[c0]] - code - src/boundary/table.cpp
+- [[c1]] - code - src/boundary/table.cpp
+- [[carrier_1]] - code - src/boundary/table.cpp
+- [[curve_6]] - code - src/boundary/table.cpp
+- [[forward_1]] - code - src/boundary/table.cpp
+- [[out_4]] - code - src/boundary/table.cpp
+- [[probe_1]] - code - src/boundary/table.cpp
+- [[t0_3]] - code - src/boundary/table.cpp
+- [[t1_3]] - code - src/boundary/table.cpp
+- [[use_2]] - code - src/boundary/table.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 176]]
-- 5 edges to [[_COMMUNITY_Community 256]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[write_parts()]] - degree 46, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_3]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
-- [[Units_1]] - degree 6, connects to 1 community
+- [[Use]] - degree 9, connects to 3 communities
+- [[Edge_3]] - degree 11, connects to 2 communities

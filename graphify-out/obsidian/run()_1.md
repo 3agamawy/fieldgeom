@@ -89,9 +89,9 @@ bool run(const std::string& file, const Settings& settings) {
 - [[Settings_1]] - `references` [EXTRACTED]
 - [[edge()]] - `calls` [EXTRACTED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
+- [[main()]] - `calls` [EXTRACTED]
 - [[measure()]] - `calls` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_140

@@ -27,7 +27,7 @@ FG_HOT void read(Slot& out, const Step& l, std::uint32_t step, const Point& p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Hint]] - `references` [EXTRACTED]
 - [[Plain]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
@@ -43,7 +43,7 @@ FG_HOT void read(Slot& out, const Step& l, std::uint32_t step, const Point& p) {
 - [[off_at()]] - `calls` [EXTRACTED]
 - [[out_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[run()_4]] - `calls` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_214

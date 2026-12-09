@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 66"
+community: "Community 39"
 location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_39
 ---
 
 # scan()
@@ -51,9 +51,9 @@ u32 scan(Exec& run, u32* v, u32 n) {
 
 ## Connections
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[grow()_3]] - `calls` [EXTRACTED]
+- [[grow()_2]] - `calls` [EXTRACTED]
 - [[scan()]] - `calls` [EXTRACTED]
 - [[sides()_1]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_39

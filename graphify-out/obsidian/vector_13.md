@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 124"
+community: "Community 119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_119
 ---
 
 # vector
@@ -17,15 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-ask()]] - `references` [EXTRACTED]
-- [[dot-check_triangles()]] - `references` [EXTRACTED]
-- [[dot-grow()_1]] - `references` [EXTRACTED]
-- [[dot-project()]] - `references` [EXTRACTED]
-- [[dot-split()]] - `references` [EXTRACTED]
-- [[dot-upper()]] - `references` [EXTRACTED]
-- [[dot-write()_2]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
-- [[Memory_3]] - `references` [EXTRACTED]
-- [[meet()]] - `references` [EXTRACTED]
+- [[slice_points()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_119

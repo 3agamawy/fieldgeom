@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 38"
-location: "L247"
+community: "Community 4"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_4
 ---
 
 # closed
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:247](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:247)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:35)
 
-```cpp
-  bool closed = false;
+```text
+// Models being closed: their jobs go with them.
+const closed = new Set<number>();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Walk]] - `defines` [EXTRACTED]
+- [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/feature_test.cpp"
+source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 13"
-location: "L130"
+community: "Community 124"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_124
 ---
 
 # TEST()
@@ -14,48 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature_test.cpp]] · [tests/feature_test.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130)
+in [[report_test.cpp]] · [tests/report_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Features.TheCatalogueHasEveryStandardKindOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130): ------------------------------------------------------------------------------ the catalogue
-- [`Features.SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:180): ---------------------------------------------------------------------------- the shape file
-- [`Features.RecordsThatAreNotInOrderAreRefusedWithTheirReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:222)
-- [`History.ARefusedCommandChangesNothingAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:260): ----------------------------------------------------------------------- commands and history
-- [`History.UndoAndRedoGiveEveryRevisionBackByteForByte`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:303)
-- [`FeatureLayer.TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:343): ------------------------------------------------------------------- criterion 25: the hole test
-- [`FeatureLayer.AHoleThatBreaksOutOfTheBlockIsNeverCalledOk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:468): --------------------------------------------------- criterion 26: the hole that is too wide
-- [`FeatureLayer.AReferenceIsFoundByItsNameOrReportedNeverGuessed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:552)
-- [`FeatureLayer.EverySurfaceIsInAFeatureOrListedAsUnrecognised`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:679)
-- [`FeatureLayer.AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:762): A feature declared by hand on faces of an imported solid: the names resolve, a flat face is looked at with the field, and what cannot be looked at is said, not passed.
+- [`Json.StringsAreEscaped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67): ------------------------------------------------------------------------------------ the writer
+- [`Json.NothingInAStringCanEndAScriptBlock`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:75)
+- [`Json.TextThatIsNotUtf8IsReplaced`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:83)
+- [`Json.NumbersAreShortAndReadBackExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:94)
+- [`Json.TheLayoutIsFixed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:120)
+- [`StoredReport.IsWhatInspectPrints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:149): `fg inspect --json` gives, byte for byte, the report that is stored for the file. To store the reports again after a deliberate change, run the tests once with FG_UPDATE_REPORTS=1 and read the differences before committing them.
+- [`Report.EveryModelHasAStoredReportAndNoReportIsLeftOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:193)
+- [`Report.NamesTheFileWithoutItsFolders`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:206)
+- [`Report.TheTextFormSaysTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:216)
+- [`Report.TheTotalBoxHoldsEveryPlacedPart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:262)
+- [`Report.AModelWithoutSolidsHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:287)
 <!-- context:end -->
 
 ## Connections
-- [[AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows]] - `references` [EXTRACTED]
-- [[AHoleThatBreaksOutOfTheBlockIsNeverCalledOk]] - `references` [EXTRACTED]
-- [[AReferenceIsFoundByItsNameOrReportedNeverGuessed]] - `references` [EXTRACTED]
-- [[ARefusedCommandChangesNothingAndSaysWhy]] - `references` [EXTRACTED]
-- [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - `references` [EXTRACTED]
-- [[FeatureLayer]] - `references` [EXTRACTED]
-- [[Features_1]] - `references` [EXTRACTED]
-- [[History]] - `references` [EXTRACTED]
-- [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[TheCatalogueHasEveryStandardKindOnce]] - `references` [EXTRACTED]
-- [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - `references` [EXTRACTED]
-- [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - `references` [EXTRACTED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
-- [[compiled()]] - `calls` [EXTRACTED]
-- [[count()]] - `calls` [INFERRED]
-- [[data()]] - `calls` [EXTRACTED]
-- [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[how]] - `calls` [INFERRED]
-- [[must()]] - `calls` [EXTRACTED]
-- [[plate_with_two_holes()]] - `calls` [EXTRACTED]
-- [[same_bits()]] - `calls` [EXTRACTED]
-- [[status_of()]] - `calls` [EXTRACTED]
-- [[stored()]] - `calls` [EXTRACTED]
-- [[text_of()]] - `calls` [EXTRACTED]
+- [[AModelWithoutSolidsHasNoBox]] - `references` [EXTRACTED]
+- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - `references` [EXTRACTED]
+- [[Json]] - `references` [EXTRACTED]
+- [[NamesTheFileWithoutItsFolders]] - `references` [EXTRACTED]
+- [[NothingInAStringCanEndAScriptBlock]] - `references` [EXTRACTED]
+- [[NumbersAreShortAndReadBackExactly]] - `references` [EXTRACTED]
+- [[Report]] - `references` [EXTRACTED]
+- [[StringsAreEscaped]] - `references` [EXTRACTED]
+- [[TextThatIsNotUtf8IsReplaced]] - `references` [EXTRACTED]
+- [[TheLayoutIsFixed]] - `references` [EXTRACTED]
+- [[TheTextFormSaysTheSame]] - `references` [EXTRACTED]
+- [[TheTotalBoxHoldsEveryPlacedPart]] - `references` [EXTRACTED]
+- [[model_names()]] - `calls` [EXTRACTED]
+- [[read_model()]] - `calls` [EXTRACTED]
+- [[report_test.cpp]] - `contains` [EXTRACTED]
+- [[walk()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_124

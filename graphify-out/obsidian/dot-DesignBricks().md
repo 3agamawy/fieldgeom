@@ -24,7 +24,7 @@ tags:
 
 ## Connections
 - [[DesignBricks]] - `method` [EXTRACTED]
-- [[Scene_5]] - `references` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
+- [[Scene_4]] - `references` [EXTRACTED]
+- [[shared_ptr_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 326"
+community: "Community 354"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_326
+  - community/Community_354
 ---
 
 # by_definition()
@@ -37,9 +37,9 @@ Vec3 by_definition(const BSplineSurface& s, double u, double v) {
 
 ## Connections
 - [[BSplineSurface]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_22]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[basis()_1]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_326
+#graphify/code #graphify/EXTRACTED #community/Community_354

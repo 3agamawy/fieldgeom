@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 170"
+community: "Community 86"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_86
 ---
 
 # View
@@ -39,26 +39,26 @@ struct View {
 - [[Cell]] - `references` [EXTRACTED]
 - [[Fine_1]] - `references` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
-- [[allow]] - `defines` [EXTRACTED]
+- [[allow_1]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[cells_1]] - `defines` [EXTRACTED]
+- [[cells_5]] - `defines` [EXTRACTED]
 - [[evaluate()_5]] - `references` [EXTRACTED]
-- [[fine_3]] - `defines` [EXTRACTED]
-- [[grid]] - `defines` [EXTRACTED]
-- [[grid_level]] - `defines` [EXTRACTED]
+- [[fine_7]] - `defines` [EXTRACTED]
+- [[grid_2]] - `defines` [EXTRACTED]
+- [[grid_level_1]] - `defines` [EXTRACTED]
 - [[lookup()_1]] - `references` [EXTRACTED]
-- [[nodes_1]] - `defines` [EXTRACTED]
-- [[patches_2]] - `defines` [EXTRACTED]
-- [[scale_1]] - `defines` [EXTRACTED]
+- [[nodes_7]] - `defines` [EXTRACTED]
+- [[patches_3]] - `defines` [EXTRACTED]
+- [[scale_4]] - `defines` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[slack_1]] - `defines` [EXTRACTED]
+- [[slack_6]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
 - [[uint32_t_81]] - `references` [EXTRACTED]
-- [[words]] - `defines` [EXTRACTED]
-- [[x_11]] - `defines` [EXTRACTED]
-- [[y_8]] - `defines` [EXTRACTED]
-- [[z_9]] - `defines` [EXTRACTED]
+- [[words_3]] - `defines` [EXTRACTED]
+- [[x_21]] - `defines` [EXTRACTED]
+- [[y_17]] - `defines` [EXTRACTED]
+- [[z_20]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_86

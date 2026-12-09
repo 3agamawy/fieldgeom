@@ -45,7 +45,7 @@ struct Pieces {
 - [[parts_3]] - `defines` [EXTRACTED]
 - [[patch_pieces.h]] - `contains` [EXTRACTED]
 - [[rest_3]] - `defines` [EXTRACTED]
-- [[sides_1]] - `defines` [EXTRACTED]
+- [[sides_2]] - `defines` [EXTRACTED]
 - [[tree_2]] - `defines` [EXTRACTED]
 - [[vector_68]] - `references` [EXTRACTED]
 

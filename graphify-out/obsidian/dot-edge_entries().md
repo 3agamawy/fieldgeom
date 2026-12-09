@@ -65,8 +65,8 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:450](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[Points]] - `references` [EXTRACTED]
 - [[face_normal()]] - `calls` [INFERRED]
-- [[plain()]] - `calls` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[plain()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

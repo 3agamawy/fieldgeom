@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L190"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:190](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:190)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:193](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:193)
 
 ```cpp
 // The side of the solid p is on when its nearest surface point lies inside this edge: the sum of

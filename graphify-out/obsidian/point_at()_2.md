@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 190"
-location: "L610"
+community: "Community 322"
+location: "L268"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_190
+  - graphify/INFERRED
+  - community/Community_322
 ---
 
 # point_at()
@@ -14,29 +14,36 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:610](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:610)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:268)
 
 ```cpp
-SurfacePoint point_at(const PatchSurface& s, double u, double v) {
-  double a = 0.0;
-  double b = 0.0;
-  const std::size_t i = patch::cell(s.ku, u, a);
-  const std::size_t j = patch::cell(s.kv, v, b);
-  const std::size_t at = (i * (s.kv.size() - 1) + j) * static_cast<std::size_t>(s.size());
-  const SurfacePoint q = patch::divided(patch::evaluate(&s.points[at], s.du, s.dv, a, b));
-  const double pu = 1.0 / (s.ku[i + 1] - s.ku[i]);
-  const double pv = 1.0 / (s.kv[j + 1] - s.kv[j]);
-  return {q.at, pu * q.u, pv * q.v, (pu * pu) * q.uu, (pu * pv) * q.uv, (pv * pv) * q.vv};
+IVec3 point_at(const Stretch& st, const Interval& t) {
+  return IVec3(st.frame.origin) + t * IVec3(st.frame.x);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_1]] - `calls` [INFERRED]
-- [[PatchFacemiddle()]] - `calls` [EXTRACTED]
-- [[PatchFacenormal_near()]] - `calls` [EXTRACTED]
-- [[PatchSurface]] - `references` [EXTRACTED]
-- [[SurfacePoint]] - `references` [EXTRACTED]
-- [[patch.cpp]] - `contains` [EXTRACTED]
+- [[dot-at_side()]] - `calls` [INFERRED]
+- [[dot-join()_3]] - `calls` [INFERRED]
+- [[dot-lo()]] - `calls` [INFERRED]
+- [[dot-place()_2]] - `calls` [INFERRED]
+- [[dot-settle()_2]] - `calls` [INFERRED]
+- [[dot-walk()_2]] - `calls` [INFERRED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[PatchFacebuild()]] - `calls` [INFERRED]
+- [[Stretch]] - `references` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
+- [[cross_edge()]] - `calls` [INFERRED]
+- [[cross_pieces()]] - `calls` [INFERRED]
+- [[end_of()]] - `calls` [EXTRACTED]
+- [[from_frame()]] - `calls` [EXTRACTED]
+- [[intersect()]] - `calls` [EXTRACTED]
+- [[kernel.cpp]] - `contains` [EXTRACTED]
+- [[nearest_on_line()]] - `calls` [EXTRACTED]
+- [[sqr()]] - `calls` [INFERRED]
+- [[sqrt()]] - `calls` [INFERRED]
+- [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/INFERRED #community/Community_322

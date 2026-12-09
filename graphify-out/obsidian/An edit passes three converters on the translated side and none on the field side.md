@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w11-whole-stack.html"
 type: "rationale"
-community: "Community 5"
+community: "Community 3"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_3
 ---
 
 # An edit passes three converters on the translated side and none on the field side
@@ -36,4 +36,4 @@ build();
 - [[The field graph is the design model parametric, editable, serializable, diffable]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/Community_3

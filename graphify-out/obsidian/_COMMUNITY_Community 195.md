@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Community 195
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FootT]] - code - include/fieldgeom/brep/brick_parts.h
-- [[dist]] - code - include/fieldgeom/brep/brick_parts.h
-- [[ok_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[q_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[rho]] - code - include/fieldgeom/brep/brick_parts.h
-- [[stretch_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[Formula_5]] - code
+- [[Quick]] - code - tests/boundary_test.cpp
+- [[asked]] - code - tests/boundary_test.cpp
+- [[exact_2]] - code - tests/boundary_test.cpp
+- [[exact_by_edges]] - code - tests/boundary_test.cpp
+- [[formula_6]] - code - tests/boundary_test.cpp
+- [[map_10]] - code - tests/boundary_test.cpp
+- [[most]] - code - tests/boundary_test.cpp
+- [[other_bits]] - code - tests/boundary_test.cpp
+- [[side_11]] - code - tests/boundary_test.cpp
+- [[size_t_22]] - code
+- [[with_edges]] - code - tests/boundary_test.cpp
+- [[wrong_1]] - code - tests/boundary_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[FootT]] - degree 8, connects to 1 community
+- [[Quick]] - degree 17, connects to 4 communities

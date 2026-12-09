@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 24"
+community: "Community 224"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_224
 ---
 
 # inside()
@@ -32,4 +32,4 @@ Frame3 inside(const Frame3& outer, double scale, const Frame3& f) {
 - [[to_world()]] - `calls` [INFERRED]
 - [[turned()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_224

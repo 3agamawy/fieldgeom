@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 254"
-location: "L191"
+community: "Community 177"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_177
 ---
 
 # TEST()
@@ -14,32 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ShapeFingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
-- [`ShapeFingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:215)
-- [`ShapeFingerprint.EveryNumberCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:233): Every number of every piece, 0.001 mm larger and smaller.
-- [`ShapeFingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:258)
-- [`ShapeFingerprint.TheFormulaHasTheSurfaceOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:273): The text alone against the engine: which side a point is on, also 0.001 mm from the surface, and never a longer distance than the true one.
-- [`ShapeFingerprint.WhatHasNoFormulaSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:308)
+- [`Shell.ASolidThatTouchesItselfAlongAnEdgeIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
+- [`Shell.ASlitInsideAFaceBoundsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:335): The line where the two touch may end inside a face. That face then has it as a loop of its own, there and back, which bounds nothing.
+- [`Shell.ACornerWrittenTwiceIsOneCorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:371): Where a solid touches itself a file may write one corner twice, as two vertices at one place. The loops then go from the one to the other. It is the same solid.
+- [`Shell.AnEdgeWhoseUsesDoNotPairUpIsStillRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:422): Four uses that do not pair up, or three, are no touching surface: something is wrong there.
+- [`Shell.ALoopThatRunsAgainstAllItsNeighboursIsTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:467): A loop on a ring or a ball bounds two pieces of it, and only its direction says which of them is the face. When every face around it says the other direction, they are believed.
+- [`Shell.ALoopOnAPlaneOrACylinderIsNeverTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:506): On a plane, a cylinder or a cone only one side of a loop is a face. A loop there that disagrees with its neighbours says that something else is wrong, and nothing is changed.
+- [`Shell.ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:530): Where the faces on both sides of the disagreement could be the wrong one, nobody can tell.
 <!-- context:end -->
 
 ## Connections
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - `references` [EXTRACTED]
-- [[AMovedOrTurnedPartKeepsIt_1]] - `references` [EXTRACTED]
-- [[EveryNumberCounts]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[ShapeFingerprint]] - `references` [EXTRACTED]
-- [[TheFormulaHasTheSurfaceOfTheEngine]] - `references` [EXTRACTED]
-- [[TheWayOfWritingDoesNotMatter_1]] - `references` [EXTRACTED]
-- [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
-- [[any_place()_2]] - `calls` [EXTRACTED]
-- [[everything()]] - `calls` [EXTRACTED]
-- [[part_of()_1]] - `calls` [EXTRACTED]
-- [[parts()]] - `calls` [EXTRACTED]
-- [[placed()_1]] - `calls` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[ACornerWrittenTwiceIsOneCorner]] - `references` [EXTRACTED]
+- [[ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone]] - `references` [EXTRACTED]
+- [[ALoopOnAPlaneOrACylinderIsNeverTurned]] - `references` [EXTRACTED]
+- [[ALoopThatRunsAgainstAllItsNeighboursIsTurned]] - `references` [EXTRACTED]
+- [[ASlitInsideAFaceBoundsNothing]] - `references` [EXTRACTED]
+- [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - `references` [EXTRACTED]
+- [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - `references` [EXTRACTED]
+- [[Shell]] - `references` [EXTRACTED]
+- [[draw_out()]] - `calls` [EXTRACTED]
+- [[drawn_out()]] - `calls` [EXTRACTED]
+- [[expect_distance()]] - `calls` [EXTRACTED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[in_box()]] - `calls` [EXTRACTED]
+- [[in_disc()]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
+- [[shell_test.cpp]] - `contains` [EXTRACTED]
+- [[touching()]] - `calls` [EXTRACTED]
+- [[turn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_177

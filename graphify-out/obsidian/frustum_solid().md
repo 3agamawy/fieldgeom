@@ -47,7 +47,7 @@ def frustum_solid(name, c0, r0, r1, h):
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

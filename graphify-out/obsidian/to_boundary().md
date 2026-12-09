@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 175"
+community: "Community 24"
 location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_24
 ---
 
 # to_boundary()
@@ -35,14 +35,14 @@ inline double to_boundary(const LoopPoints& loops, Vec3 q) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_10]] - `references` [EXTRACTED]
+- [[Face_18]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
-- [[TEST()_19]] - `calls` [INFERRED]
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[Model_16]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_loops()]] - `calls` [EXTRACTED]
 - [[to_boundary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_24

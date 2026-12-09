@@ -31,6 +31,6 @@ const std::string& Service::key() const { return impl_->key; }
 - [[dot-SetUp()]] - `calls` [INFERRED]
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

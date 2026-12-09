@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "src/brep/bezier.cpp"
 type: "code"
 community: "Community 6"
-location: "L37"
+location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:37)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:467](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:467)
 
 ```cpp
-  Box3 box;  // contains all of it
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PieceCurve]] - `defines` [EXTRACTED]
+- [[Undo]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

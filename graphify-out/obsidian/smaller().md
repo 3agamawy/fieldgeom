@@ -22,10 +22,10 @@ FG_HD float smaller(float a, float b) { return a < b ? a : b; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[brick_math.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [INFERRED]
-- [[grow()_3]] - `calls` [INFERRED]
+- [[grow()_2]] - `calls` [INFERRED]
 - [[in_piece()]] - `calls` [INFERRED]
 - [[inside_trim()]] - `calls` [INFERRED]
 - [[patch_foot()]] - `calls` [INFERRED]

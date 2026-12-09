@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 323"
+community: "Community 354"
 location: "L1057"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/Community_354
 ---
 
 # expect_bricks()
@@ -78,13 +78,13 @@ void expect_bricks(const std::string& name, const std::shared_ptr<const FaceSet>
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[FaceSet_18]] - `references` [EXTRACTED]
+- [[FaceSet_20]] - `references` [EXTRACTED]
 - [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_26]] - `references` [EXTRACTED]
-- [[string_74]] - `references` [EXTRACTED]
-- [[vector_90]] - `references` [EXTRACTED]
+- [[shared_ptr_31]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
+- [[vector_83]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_323
+#graphify/code #graphify/EXTRACTED #community/Community_354

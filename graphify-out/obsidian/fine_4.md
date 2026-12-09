@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_fine.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 182"
-location: "L32"
+community: "Community 217"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/Community_217
 ---
 
 # fine
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_fine.h]] · [include/fieldgeom/brep/brick_fine.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h:32)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:59)
 
 ```cpp
-  const Fine* fine;
+  std::shared_ptr<const brick::Fine> fine;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FineVote]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_182
+#graphify/code #graphify/EXTRACTED #community/Community_217

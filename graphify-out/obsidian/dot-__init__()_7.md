@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/__init__.py"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 222"
-location: "L89"
+community: "Community 176"
+location: "L961"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_176
 ---
 
 # .__init__()
@@ -14,26 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:89](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:89)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:961](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:961)
 
 ```python
-    def __init__(self, handle):
-        self._handle = handle
-        box = np.zeros(6)
-        text = c.create_string_buffer(_ROOM)
-        length = _lib.fg_scene_about(handle, box.ctypes.data, text, _ROOM)
-        if length >= _ROOM:
-            text = c.create_string_buffer(length + 1)
-            _lib.fg_scene_about(handle, box.ctypes.data, text, length + 1)
-        about = json.loads(_said(text))
-        self.box = box.reshape(2, 3)
-        self.is_design = about["design"]
-        self.sizes = about["sizes"]
+    def __init__(self, title, ap='AP214'):
+        self.title, self.ap = title, ap
+        self.items = []
+        self.next = 10
+        self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
+                     "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
+                     "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
+                     "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
+        app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
+        self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
+        if ap == 'AP203':
+            self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
+            self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
+        else:
+            self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
+            self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene_2]] - `method` [EXTRACTED]
-- [[_said()]] - `calls` [EXTRACTED]
+- [[dot-add()_18]] - `calls` [EXTRACTED]
+- [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_176

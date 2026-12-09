@@ -41,7 +41,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:397](vscode://file/C:/Users/3agam
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Placement_5]] - `references` [EXTRACTED]
+- [[Placement_3]] - `references` [EXTRACTED]
 - [[to_world()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

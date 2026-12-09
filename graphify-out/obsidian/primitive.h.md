@@ -96,8 +96,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
-- [[Params_1]] - `contains` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
+- [[Params_3]] - `contains` [EXTRACTED]
 - [[Sample]] - `contains` [EXTRACTED]
 - [[Shape_2]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]

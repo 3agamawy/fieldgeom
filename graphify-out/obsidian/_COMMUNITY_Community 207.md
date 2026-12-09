@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 11
 ---
 
 # Community 207
 
-**Members:** 18 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Brute_1]] - code - tests/bezier_test.cpp
-- [[Ref]] - code - tests/bezier_test.cpp
-- [[at_16]] - code - tests/bezier_test.cpp
-- [[brute_nearest()]] - code - tests/bezier_test.cpp
-- [[distance_2]] - code - tests/bezier_test.cpp
-- [[first_6]] - code - tests/bezier_test.cpp
-- [[function_5]] - code
-- [[pair_4]] - code
-- [[pieces_2]] - code - tests/bezier_test.cpp
-- [[pts]] - code - tests/bezier_test.cpp
-- [[size_t_19]] - code
-- [[spans]] - code - tests/bezier_test.cpp
-- [[string_38]] - code
-- [[t_3]] - code - tests/bezier_test.cpp
-- [[to_ref]] - code - tests/bezier_test.cpp
-- [[ts]] - code - tests/bezier_test.cpp
-- [[vector_50]] - code
-- [[what_2]] - code - tests/bezier_test.cpp
+- [[Sample_13]] - code
+- [[Slice]] - code - apps/fg/view.h
+- [[SliceRequest_3]] - code
+- [[Slices]] - code - apps/fg/view.h
+- [[at_14]] - code - apps/fg/view.h
+- [[axis_2]] - code - apps/fg/view.h
+- [[list]] - code - apps/fg/view.h
+- [[note_1]] - code - apps/fg/view.h
+- [[request_1]] - code - apps/fg/view.h
+- [[samples_2]] - code - apps/fg/view.h
+- [[string_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,13 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 236]]
-- 3 edges to [[_COMMUNITY_Community 258]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 250]]
 
 ## Top bridge nodes
-- [[Ref]] - degree 24, connects to 4 communities
-- [[brute_nearest()]] - degree 5, connects to 3 communities
-- [[Brute_1]] - degree 4, connects to 1 community
-- [[at_16]] - degree 2, connects to 1 community
+- [[Slices]] - degree 10, connects to 5 communities
+- [[Slice]] - degree 9, connects to 2 communities

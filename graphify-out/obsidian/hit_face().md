@@ -53,7 +53,6 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 <!-- context:end -->
 
 ## Connections
-- [[dot-in_trim()]] - `calls` [INFERRED]
 - [[dot-surface()_5]] - `calls` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
@@ -65,6 +64,6 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 - [[foot_6]] - `calls` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[try_edges()]] - `calls` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

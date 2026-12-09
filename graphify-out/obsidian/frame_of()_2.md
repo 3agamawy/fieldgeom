@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 35"
-location: "L55"
+community: "Community 176"
+location: "L1113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_176
 ---
 
 # frame_of()
@@ -14,26 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:55)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1113](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1113)
 
-```cpp
-// The frame a Transform node places its input in.
-inline Frame3 frame_of(const Graph& g, const Node& n) {
-  double v[12] = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1};
-  for (std::size_t i = 0; i < n.args.size(); ++i) {
-    v[i] = g.value(n.args[i]);
-  }
-  return {{v[0], v[1], v[2]}, {v[3], v[4], v[5]}, {v[6], v[7], v[8]}, {v[9], v[10], v[11]}};
-}
+```python
+    def frame_of(g):
+        axis = Z if g.omit == 'both' else g.axis
+        ref = X if g.omit in ('both', 'ref') else g.ref
+        return make_frame(conv(g.o), axis, ref)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[Node_15]] - `references` [EXTRACTED]
-- [[collect()_1]] - `calls` [EXTRACTED]
-- [[plain_field()]] - `calls` [EXTRACTED]
-- [[scene_support.h]] - `contains` [EXTRACTED]
+- [[emit_solid()]] - `contains` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_176

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 337"
+community: "Community 310"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/Community_310
 ---
 
 # .eval()
@@ -110,10 +110,10 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Sample_18]] - `references` [EXTRACTED]
+- [[Sample_19]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[count_left()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[span_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_337
+#graphify/code #graphify/EXTRACTED #community/Community_310

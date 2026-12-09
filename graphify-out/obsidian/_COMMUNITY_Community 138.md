@@ -21,11 +21,11 @@ Where its members come from:
 - [[expect_part()]] - code - tests/reader_test.cpp
 - [[expect_vec()]] - code - tests/reader_test.cpp
 - [[is_zero()]] - code - tests/reader_test.cpp
-- [[map_2]] - code
+- [[map_3]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_15]] - code
+- [[uint32_t_17]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x_5]] - code - tests/reader_test.cpp
+- [[x_6]] - code - tests/reader_test.cpp
 - [[y_4]] - code - tests/reader_test.cpp
 - [[z_5]] - code - tests/reader_test.cpp
 

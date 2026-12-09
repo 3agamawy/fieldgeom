@@ -23,17 +23,17 @@ Where its members come from:
 - [[IdsGoUpAndAreNeverReused]] - code
 - [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
 - [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_3]] - code - tests/graph_test.cpp
+- [[TEST()_6]] - code - tests/graph_test.cpp
 - [[ValidateNamesWhatCannotBeBuilt]] - code
-- [[box()]] - code - tests/graph_test.cpp
+- [[box()_1]] - code - tests/graph_test.cpp
 - [[codes()_1]] - code - tests/graph_test.cpp
 - [[has()_1]] - code - tests/graph_test.cpp
 - [[kinds()]] - code - tests/graph_test.cpp
 - [[pair_2]] - code
 - [[sides()]] - code - tests/graph_test.cpp
 - [[sphere()]] - code - tests/graph_test.cpp
-- [[string_13]] - code
-- [[vector_22]] - code
+- [[string_15]] - code
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,14 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 219]]
-- 7 edges to [[_COMMUNITY_Community 169]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 219]]
+- 4 edges to [[_COMMUNITY_Community 115]]
 - 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[TEST()_3]] - degree 19, connects to 3 communities
-- [[sides()]] - degree 6, connects to 3 communities
-- [[codes()_1]] - degree 6, connects to 2 communities
-- [[box()]] - degree 4, connects to 2 communities
-- [[kinds()]] - degree 4, connects to 2 communities
+- [[sides()]] - degree 6, connects to 4 communities
+- [[codes()_1]] - degree 6, connects to 3 communities
+- [[box()_1]] - degree 4, connects to 3 communities
+- [[sphere()]] - degree 4, connects to 3 communities
+- [[TEST()_6]] - degree 19, connects to 2 communities

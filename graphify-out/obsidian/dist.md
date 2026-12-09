@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 195"
+community: "Community 11"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_11
 ---
 
 # dist
@@ -24,4 +24,4 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:188](vscode://file
 ## Connections
 - [[FootT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_11

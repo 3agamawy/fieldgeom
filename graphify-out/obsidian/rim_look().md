@@ -57,7 +57,7 @@ FG_HOT void rim_look(const View& v, const Point& p, float e, Answer& a, V& to) {
 
 ## Connections
 - [[Answer_1]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -68,10 +68,10 @@ FG_HOT void rim_look(const View& v, const Point& p, float e, Answer& a, V& to) {
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
-- [[moved()_1]] - `calls` [EXTRACTED]
+- [[moved()]] - `calls` [EXTRACTED]
 - [[near_of()_1]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_4]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
 - [[times()_3]] - `calls` [EXTRACTED]
 

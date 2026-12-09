@@ -34,6 +34,6 @@ void set_origin(OwnVectors& o, std::span<const Vec3> points, double radius) {
 - [[fingerprint()_1]] - `calls` [INFERRED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[pointers_of()]] - `calls` [INFERRED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

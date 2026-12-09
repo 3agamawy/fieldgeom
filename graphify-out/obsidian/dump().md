@@ -30,8 +30,8 @@ std::string dump(const ExchangeFile& f) {
 
 ## Connections
 - [[ExchangeFile]] - `references` [EXTRACTED]
-- [[TEST()_27]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_72]] - `references` [EXTRACTED]
+- [[string_93]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/DESIGNS.md"
 type: "document"
-community: "Community 355"
+community: "Community 58"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/Community_58
 ---
 
 # What it does not do
@@ -36,4 +36,4 @@ Open in VS Code: [docs/reports/DESIGNS.md:40](vscode://file/C:/Users/3agamawy/fi
 - [[Parts designed here exact distances, on the GPU]] - `contains` [EXTRACTED]
 - [[one_of_everything()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_355
+#graphify/document #graphify/EXTRACTED #community/Community_58

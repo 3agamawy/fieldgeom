@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "tests/prim_test.cpp"
 type: "code"
-community: "Community 35"
-location: "L98"
+community: "Community 365"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_365
 ---
 
 # shape
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:98)
+in [[prim_test.cpp]] · [tests/prim_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:32)
 
 ```cpp
   Shape shape;
@@ -22,6 +22,6 @@ in [[scene_support.h]] · [tests/scene_support.h:98](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[Placed_1]] - `defines` [EXTRACTED]
+- [[Hand]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_365

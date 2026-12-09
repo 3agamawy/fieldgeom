@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 175"
+community: "Community 24"
 location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_24
 ---
 
 # on_edge
@@ -26,4 +26,4 @@ in [[brep_support.h]] · [tests/brep_support.h:305](vscode://file/C:/Users/3agam
 ## Connections
 - [[FacePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_24

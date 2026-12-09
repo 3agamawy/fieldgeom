@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 122"
-location: "L135"
+community: "Community 278"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_278
 ---
 
 # mutex
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:135)
+in [[table.cpp]] · [src/boundary/table.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:56)
 
 ```cpp
-  io::TriangleMesh mesh;               // of a map
-  std::string name;                    // of its file
   std::mutex mutex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Work]] - `defines` [EXTRACTED]
+- [[MemoryImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_278

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 69"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_69
 ---
 
 # design_speed.cpp
@@ -648,7 +648,7 @@ Opening comment:
 
 ## Connections
 - [[Case_2]] - `contains` [EXTRACTED]
-- [[Clock_5]] - `contains` [EXTRACTED]
+- [[Clock_8]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
@@ -665,7 +665,7 @@ Opening comment:
 - [[fstream]] - `imports` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
-- [[load()_3]] - `contains` [EXTRACTED]
+- [[load()_2]] - `contains` [EXTRACTED]
 - [[main()_10]] - `contains` [EXTRACTED]
 - [[on_gpu()]] - `contains` [EXTRACTED]
 - [[passes()]] - `contains` [EXTRACTED]
@@ -681,4 +681,4 @@ Opening comment:
 - [[versions()]] - `contains` [EXTRACTED]
 - [[whole()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_69

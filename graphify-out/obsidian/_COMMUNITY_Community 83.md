@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 25
 ---
 
 # Community 83
 
-**Members:** 14 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Job()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-cancel()]] - code - include/fieldgeom/api/engine.h
-- [[dot-failure()]] - code - include/fieldgeom/api/engine.h
-- [[dot-job()]] - code - apps/service/service.cpp
-- [[dot-operator=()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-progress()]] - code - include/fieldgeom/api/engine.h
-- [[dot-result()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-wait()]] - code - include/fieldgeom/api/engine.h
-- [[Core_1]] - code
-- [[Job]] - code - include/fieldgeom/api/engine.h
-- [[Jobcancel()]] - code - src/api/engine.cpp
-- [[SimulateJob]] - code - include/fieldgeom/api/engine.h
-- [[SimulateJobresult()]] - code - src/api/engine.cpp
-- [[core_]] - code - include/fieldgeom/api/engine.h
+- [[AShearedPlacementIsRefused]] - code
+- [[ASolidThatIsNotExactMustSaySo]] - code
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
+- [[AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown]] - code
+- [[AloneItAnswersAsItsFaceSet]] - code
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
+- [[CompileSaysWhatIsWrongWithAResource]] - code
+- [[InsideBooleansItBehavesLikeItsTwin]] - code
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
+- [[SolidLeaf]] - code
+- [[TEST()_32]] - code - tests/solid_leaf_test.cpp
+- [[box_between()]] - code - tests/brep_support.h
+- [[cylinder_at()]] - code - tests/brep_support.h
+- [[half_space()]] - code - tests/brep_support.h
+- [[import_step()]] - code - tests/brep_support.h
+- [[load()_3]] - code - tests/solid_leaf_test.cpp
+- [[loaded()_1]] - code - tests/face_set_test.cpp
+- [[moved()_2]] - code - tests/brep_support.h
+- [[part_twin()]] - code - tests/assembly_test.cpp
+- [[place()_4]] - code - tests/solid_leaf_test.cpp
+- [[placed()_2]] - code - tests/solid_leaf_test.cpp
+- [[reference()]] - code - tests/assembly_test.cpp
+- [[string_103]] - code
+- [[twin_of()]] - code - tests/brep_support.h
+- [[unique_ptr_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +48,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 259]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 196]]
+- 13 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Community 115]]
+- 6 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 6 edges to [[_COMMUNITY_Community 219]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 175]]
+- 4 edges to [[_COMMUNITY_Community 178]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 258]]
+- 2 edges to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[Job]] - degree 22, connects to 8 communities
-- [[SimulateJob]] - degree 5, connects to 2 communities
-- [[SimulateJobresult()]] - degree 3, connects to 2 communities
-- [[dot-job()]] - degree 2, connects to 1 community
-- [[Jobcancel()]] - degree 2, connects to 1 community
+- [[import_step()]] - degree 17, connects to 9 communities
+- [[TEST()_32]] - degree 26, connects to 7 communities
+- [[twin_of()]] - degree 14, connects to 6 communities
+- [[moved()_2]] - degree 9, connects to 5 communities
+- [[cylinder_at()]] - degree 8, connects to 5 communities

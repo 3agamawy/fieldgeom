@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_trim.cpp"
+source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 87"
-location: "L30"
+community: "Community 60"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_60
 ---
 
 # cross2()
@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:30)
+in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:94)
 
 ```cpp
-double cross2(const double* a, const double* b, const double* p) {
+FG_HD float cross2(const float* a, const float* b, const float* p) {
   return (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFaceinside()]] - `calls` [EXTRACTED]
-- [[patch_trim.cpp]] - `contains` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
+- [[brick_patch.h]] - `contains` [EXTRACTED]
+- [[inside_trim()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_60

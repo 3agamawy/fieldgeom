@@ -23,7 +23,7 @@ FG_HD float past(float x, float lo, float hi) { return x < lo ? x - lo : (x > hi
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]

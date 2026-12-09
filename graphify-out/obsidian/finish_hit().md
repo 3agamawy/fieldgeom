@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L154"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,17 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:154](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:154)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:155)
 
 ```cpp
 // Collects the edges of a face that are within reach of the final `best`, says whether the
 // nearest point may lie inside the face, and returns a lower bound of the distance to the face
 // (which counts only as far as it is below `best`).
-double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best, Hit& h) {
+// `side_reach` (at least `best`): edges this near are collected too, for the side.
+double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best,
+                  double side_reach, Hit& h) {
   const PFace& f = d.faces[h.face];
   const bool near_surface = h.foot.distance.lo() <= best;
   const bool freeform = f.free != nullptr;
-  const double reach = near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best;
+  const double reach = std::max(
+      side_reach, near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best);
   h.first = static_cast<std::uint32_t>(s.uses.size());
   for_edges(
       d.edges, f, [&](const Box3& box) { return box_distance(box, p) > reach; },

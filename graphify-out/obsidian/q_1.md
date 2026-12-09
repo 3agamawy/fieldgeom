@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 160"
-location: "L132"
+community: "Community 12"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Community_12
 ---
 
 # q
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:132)
+in [[trim.cpp]] · [src/brep/trim.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:26)
 
 ```cpp
-  P<float> q;    // the foot of the centre
+  IVec3 a;           // a point of the plane the path lies in
+  IVec3 m;           // the normal of that plane
+  IVec3 q;           // where the path starts
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSum]] - `defines` [EXTRACTED]
+- [[Path]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_160
+#graphify/code #graphify/EXTRACTED #community/Community_12

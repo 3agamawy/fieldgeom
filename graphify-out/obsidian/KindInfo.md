@@ -33,8 +33,8 @@ struct KindInfo {
 - [[info()]] - `references` [EXTRACTED]
 - [[max_inputs]] - `defines` [EXTRACTED]
 - [[min_inputs]] - `defines` [EXTRACTED]
-- [[name_23]] - `defines` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[name_21]] - `defines` [EXTRACTED]
+- [[string_view_16]] - `references` [EXTRACTED]
 - [[supported]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

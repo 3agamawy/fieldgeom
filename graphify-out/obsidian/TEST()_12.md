@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Community 258"
-location: "L326"
+community: "Community 178"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_178
 ---
 
 # TEST()
@@ -14,48 +14,53 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326)
+in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Bezier.ThePiecesAreTheCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326): --------------------------------------------------------------------------------- the pieces
-- [`Bezier.TheDistanceIntervalContainsTheSlowSearch`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:384): --------------------------------------------------------------- criterion 30, nearest point
-- [`Bezier.CrossingsOfAPlaneAreTheSignChanges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:443): ------------------------------------------------------------ criterion 30, crossing a plane
-- [`Bezier.PointsWhereEveryPlaceIsAsNear`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:586)
-- [`Bezier.PointsOnTheCurveAtItsEndsAndAtACorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:620)
-- [`Bezier.CurvesThatCannotBeReadAreRefusedWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:681): --------------------------------------------------------------------------- what is refused
-- [`Bezier.AnEllipseInPiecesIsTheEllipse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:790)
-- [`Bezier.AShortArcStaysWithinItsBound`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:871): Every point of a part of a curve is within the stated distance of the segment or arc that stands in for it, and every point of that is as near to the part.
+- [`Fingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75): Mark 1. The code never changes. The text has six digits after the point, and the last of them may change when a number lies right between two.
+- [`Fingerprint.ItHoldsForMostPartsWhoseNumbersWereRounded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:98): A part that another program moved and saved again: its numbers are rounded. The code holds only while no number lies that close to the middle between two steps, so it is a share and no promise.
+- [`Fingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:128): The same part in another unit, in another order or with its seam elsewhere.
+- [`Fingerprint.DifferentPartsHaveDifferentOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:145)
+- [`Fingerprint.APartThatIsAThousandthLongerHasAnotherOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:165): Mark 2, as a whole: a dimension of the part is 0.001 mm larger or smaller.
+- [`Fingerprint.EveryNumberOfThePartCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:199): Mark 2, number by number: every radius, every distance, every direction, every corner.
+- [`Fingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:302)
+- [`Fingerprint.TheEquationGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:333): Mark 3. Nothing but the text goes into the second solid.
+- [`Fingerprint.APartThatIsNotAllThereSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:373): Mark 4. A B-spline curve without its points, one with a negative weight, a face that is not there.
+- [`Fingerprint.APartWithFreeformFacesHasAFullOneThatMovesWithIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:394)
+- [`Fingerprint.EveryControlPointOfAFreeformFaceCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:410): One control point of a freeform surface or of the curve it sweeps, 0.001 mm away.
+- [`Fingerprint.WhereASweptCurveIsWrittenDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:471): Where round its axis the curve of a revolution lies, and where along its way the curve of an extrusion lies, says nothing about the shape.
+- [`Fingerprint.TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:506): Mark 3 for freeform faces. The text gives every place to 0.000001 mm, so the solid it describes lies that close to the engine's: the two answers, each with its stated bound and that much more, must overlap.
+- [`Fingerprint.ADamagedTextDoesNoHarm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:551): A damaged text is refused or gives some other solid. It never does anything worse.
 <!-- context:end -->
 
 ## Connections
-- [[AShortArcStaysWithinItsBound]] - `references` [EXTRACTED]
-- [[AnEllipseInPiecesIsTheEllipse]] - `references` [EXTRACTED]
-- [[Bezier]] - `references` [EXTRACTED]
-- [[CrossingsOfAPlaneAreTheSignChanges]] - `references` [EXTRACTED]
-- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - `references` [EXTRACTED]
-- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - `references` [EXTRACTED]
-- [[PointsWhereEveryPlaceIsAsNear]] - `references` [EXTRACTED]
-- [[TheDistanceIntervalContainsTheSlowSearch]] - `references` [EXTRACTED]
-- [[ThePiecesAreTheCurve]] - `references` [EXTRACTED]
-- [[at_16]] - `calls` [EXTRACTED]
-- [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[brute_nearest()]] - `calls` [EXTRACTED]
-- [[circle_spline()]] - `calls` [EXTRACTED]
-- [[curve()_1]] - `calls` [EXTRACTED]
+- [[ADamagedTextDoesNoHarm]] - `references` [EXTRACTED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
+- [[APartThatIsAThousandthLongerHasAnotherOne]] - `references` [EXTRACTED]
+- [[APartThatIsNotAllThereSaysSo]] - `references` [EXTRACTED]
+- [[APartWithFreeformFacesHasAFullOneThatMovesWithIt]] - `references` [EXTRACTED]
+- [[DifferentPartsHaveDifferentOnes]] - `references` [EXTRACTED]
+- [[EveryControlPointOfAFreeformFaceCounts]] - `references` [EXTRACTED]
+- [[EveryNumberOfThePartCounts]] - `references` [EXTRACTED]
+- [[Fingerprint_4]] - `references` [EXTRACTED]
+- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - `references` [EXTRACTED]
+- [[TheEquationGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
+- [[WhereASweptCurveIsWrittenDoesNotMatter]] - `references` [EXTRACTED]
+- [[any_place()_2]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [EXTRACTED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
+- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[inflate()]] - `calls` [INFERRED]
-- [[on_stand_in()]] - `calls` [EXTRACTED]
-- [[query_point()]] - `calls` [EXTRACTED]
-- [[random_direction()]] - `calls` [EXTRACTED]
-- [[random_frame()_1]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[random_spline()]] - `calls` [EXTRACTED]
-- [[random_turn()]] - `calls` [EXTRACTED]
-- [[short_arc()]] - `calls` [INFERRED]
-- [[size_6]] - `calls` [EXTRACTED]
-- [[to_segment()]] - `calls` [EXTRACTED]
-- [[to_stand_in()]] - `calls` [EXTRACTED]
-- [[travel_at()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[in_frame()]] - `calls` [INFERRED]
+- [[mirrored()]] - `calls` [EXTRACTED]
+- [[model_of()]] - `calls` [EXTRACTED]
+- [[moved()_2]] - `calls` [INFERRED]
+- [[read_equation()]] - `calls` [INFERRED]
+- [[stretched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_178

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 322"
-location: "L39"
+community: "Community 320"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_320
 ---
 
 # frame
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:39)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:55)
 
 ```cpp
-  CurveKind kind = CurveKind::Line;  // Line, Circle or Ellipse
-  Frame3 frame;                      // line: origin + t * x
+  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
+    Frame3 frame;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stretch]] - `defines` [EXTRACTED]
+- [[Arc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_320

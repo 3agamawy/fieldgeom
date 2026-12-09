@@ -41,17 +41,17 @@ Where its members come from:
 - [[header_3]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
 - [[number()_7]] - code - tests/service_test.cpp
-- [[parse()_1]] - code - tests/service_test.cpp
+- [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_84]] - code
+- [[string_80]] - code
 - [[testingTest]] - code
-- [[uint64_t_31]] - code
+- [[uint64_t_29]] - code
 - [[unique_ptr_14]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_94]] - code
+- [[vector_86]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,5 +71,5 @@ SORT file.name ASC
 - [[TEST_F()]] - degree 25, connects to 2 communities
 - [[ServiceTest]] - degree 16, connects to 2 communities
 - [[Unpacked]] - degree 9, connects to 2 communities
-- [[parse()_1]] - degree 7, connects to 2 communities
+- [[parse()]] - degree 7, connects to 2 communities
 - [[number()_7]] - degree 3, connects to 2 communities

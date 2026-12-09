@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 224"
-location: "L153"
+community: "Community 139"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_139
 ---
 
 # frame
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:153)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:93)
 
 ```cpp
-  const Frame3* frame = nullptr;
+  std::array<double, 12> frame;  // origin, x, y, z
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Counter_1]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_139

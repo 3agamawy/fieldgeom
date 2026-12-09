@@ -33,7 +33,7 @@ FG_HD Answer lookup(const View& view, double px, double py, double pz) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 29"
 location: "L420"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_29
 ---
 
 # keep_nearest()
@@ -37,4 +37,4 @@ __global__ void keep_nearest(Poses poses, unsigned base, unsigned n, Board board
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[key()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_29

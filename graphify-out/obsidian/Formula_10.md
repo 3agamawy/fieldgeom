@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 28"
+community: "Community 25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_25
 ---
 
 # Formula
@@ -17,8 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-Finder()]] - `references` [EXTRACTED]
-- [[Finder]] - `references` [EXTRACTED]
-- [[make_edges()]] - `references` [EXTRACTED]
+- [[dot-Maker()]] - `references` [EXTRACTED]
+- [[Maker]] - `references` [EXTRACTED]
+- [[make_formula()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_25

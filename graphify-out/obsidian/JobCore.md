@@ -100,10 +100,10 @@ struct Job::Core : JobContext {
 - [[cancel]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[failure]] - `defines` [EXTRACTED]
-- [[mutex_15]] - `defines` [EXTRACTED]
-- [[mutex_4]] - `references` [EXTRACTED]
+- [[mutex_13]] - `defines` [EXTRACTED]
+- [[mutex_3]] - `references` [EXTRACTED]
 - [[progress_1]] - `defines` [EXTRACTED]
-- [[string_92]] - `references` [EXTRACTED]
+- [[string_89]] - `references` [EXTRACTED]
 - [[thread_4]] - `defines` [EXTRACTED]
 - [[thread_1]] - `references` [EXTRACTED]
 

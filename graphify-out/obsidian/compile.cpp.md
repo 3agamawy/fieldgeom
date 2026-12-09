@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 330"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_330
+  - community/Community_27
 ---
 
 # compile.cpp
@@ -587,11 +587,11 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compile()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
-- [[describe()_2]] - `contains` [EXTRACTED]
+- [[describe()_3]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[finish_placement()]] - `contains` [EXTRACTED]
 - [[intersection()]] - `contains` [EXTRACTED]
-- [[is_primitive()]] - `contains` [EXTRACTED]
+- [[is_primitive()_1]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
@@ -604,4 +604,4 @@ Opening comment:
 - [[to_own()]] - `contains` [EXTRACTED]
 - [[to_world()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_330
+#graphify/code #graphify/EXTRACTED #community/Community_27

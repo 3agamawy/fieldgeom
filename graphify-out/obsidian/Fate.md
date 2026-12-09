@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 336"
+community: "Community 39"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/Community_39
 ---
 
 # Fate
@@ -28,11 +28,11 @@ struct Fate {
 ## Connections
 - [[Batch]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[count_13]] - `defines` [EXTRACTED]
-- [[error_6]] - `defines` [EXTRACTED]
-- [[side_19]] - `defines` [EXTRACTED]
+- [[count_11]] - `defines` [EXTRACTED]
+- [[error_5]] - `defines` [EXTRACTED]
+- [[side_18]] - `defines` [EXTRACTED]
 - [[split_1]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[words_2]] - `defines` [EXTRACTED]
+- [[words_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/Community_39

@@ -26,7 +26,7 @@ FG_HD V3 along(V3 g) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [EXTRACTED]

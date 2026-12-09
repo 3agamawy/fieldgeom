@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 296"
+community: "Community 8"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_8
 ---
 
 # Unseen
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:70](vscode://file/C:/Users/3agam
 ## Connections
 - [[State_4]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/Community_8

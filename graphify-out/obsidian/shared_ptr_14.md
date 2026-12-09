@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 196"
+community: "Community 162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Community_162
 ---
 
 # shared_ptr
@@ -17,16 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Chosen()]] - `references` [EXTRACTED]
-- [[Chosen]] - `references` [EXTRACTED]
-- [[DesignEvaluator]] - `references` [EXTRACTED]
-- [[Engineevaluate()]] - `references` [EXTRACTED]
-- [[Enginesurface()]] - `references` [EXTRACTED]
-- [[EvalJobImpl]] - `references` [EXTRACTED]
-- [[LoadJobImpl]] - `references` [EXTRACTED]
-- [[LoadJobscene()]] - `references` [EXTRACTED]
-- [[SimulateJobImpl]] - `references` [EXTRACTED]
-- [[SurfaceJobImpl]] - `references` [EXTRACTED]
-- [[SurfaceJobpicture()]] - `references` [EXTRACTED]
+- [[simulate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_196
+#graphify/code #graphify/EXTRACTED #community/Community_162

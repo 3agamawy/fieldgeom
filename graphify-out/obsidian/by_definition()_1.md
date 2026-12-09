@@ -35,11 +35,11 @@ Vec3 by_definition(const BSplineCurve& c, double t) {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_30]] - `calls` [EXTRACTED]
+- [[TEST()_29]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[basis()]] - `calls` [EXTRACTED]
 - [[high()_1]] - `calls` [EXTRACTED]
-- [[low()_1]] - `calls` [EXTRACTED]
+- [[low()_2]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_70

@@ -66,7 +66,7 @@ struct FineVote {
 - [[Fine]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[brick_fine.h]] - `contains` [EXTRACTED]
-- [[fine_4]] - `defines` [EXTRACTED]
-- [[p_2]] - `defines` [EXTRACTED]
+- [[fine_3]] - `defines` [EXTRACTED]
+- [[p_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_182

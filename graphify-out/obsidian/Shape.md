@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/shape.h"
 type: "code"
-community: "Community 219"
+community: "Community 255"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_255
 ---
 
 # Shape
@@ -33,8 +33,8 @@ struct Shape {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - `implements` [INFERRED]
 - [[features_3]] - `defines` [EXTRACTED]
-- [[graph_2]] - `defines` [EXTRACTED]
-- [[root_4]] - `defines` [EXTRACTED]
+- [[graph_3]] - `defines` [EXTRACTED]
+- [[root_6]] - `defines` [EXTRACTED]
 - [[shape.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_255

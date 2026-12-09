@@ -30,6 +30,6 @@ struct Dir2 {
 - [[arc_between()]] - `references` [EXTRACTED]
 - [[c_6]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[s_2]] - `defines` [EXTRACTED]
+- [[s_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

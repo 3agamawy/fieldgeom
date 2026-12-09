@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 28"
-location: "L84"
+community: "Community 67"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_67
 ---
 
 # load
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:84)
+in [[service.cpp]] · [apps/service/service.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:108)
 
 ```cpp
-  std::uint64_t load;
+  std::unique_ptr<api::LoadJob> load;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Active]] - `defines` [EXTRACTED]
+- [[Model_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_67

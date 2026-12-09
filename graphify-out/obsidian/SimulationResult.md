@@ -57,12 +57,12 @@ struct SimulationResult {
 - [[runs_2]] - `defines` [EXTRACTED]
 - [[scores_1]] - `defines` [EXTRACTED]
 - [[scoring]] - `defines` [EXTRACTED]
-- [[size_t_16]] - `references` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
 - [[solids_4]] - `defines` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 - [[versions]] - `defines` [EXTRACTED]
-- [[why_3]] - `defines` [EXTRACTED]
+- [[why_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_194

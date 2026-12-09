@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 157"
-location: "L82"
+community: "Community 243"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_243
 ---
 
 # plain()
@@ -14,19 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:82)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:67)
 
 ```cpp
-bool plain(const PEdge& e) { return e.pieces == kNoIndex && e.st.kind != CurveKind::Ellipse; }
+// Knots, weights and parameters: they do not change when the part moves.
+std::string plain(const std::vector<double>& list) {
+  std::string t = "(";
+  for (const double v : list) t += (t.size() == 1 ? "" : ", ") + number(v, 1e12);
+  return t + ")";
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_3]] - `calls` [EXTRACTED]
-- [[PEdge]] - `references` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[corners_of()]] - `calls` [EXTRACTED]
+- [[dot-number()_2]] - `calls` [EXTRACTED]
+- [[edge_text()]] - `calls` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[spline_numbers()]] - `calls` [EXTRACTED]
+- [[string_55]] - `references` [EXTRACTED]
+- [[surface_text()]] - `calls` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_243

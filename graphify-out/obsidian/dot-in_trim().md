@@ -5,7 +5,7 @@ community: "Community 17"
 location: "L125"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_17
 ---
 
@@ -25,7 +25,5 @@ tags:
 
 ## Connections
 - [[FaceSet_1]] - `method` [EXTRACTED]
-- [[follow_ray()]] - `calls` [INFERRED]
-- [[hit_face()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_17

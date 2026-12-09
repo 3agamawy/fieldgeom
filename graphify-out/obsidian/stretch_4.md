@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 232"
-location: "L49"
+community: "Community 60"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_60
 ---
 
 # stretch
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:49)
+in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:33)
 
 ```cpp
-  bool identity = true;   // no transform above the leaf: the two frames are the same
-  IAffine to_local;       // world -> the leaf's own frame
-  Interval stretch{1.0};  // a world distance is an own-frame distance times a factor in here
+  float stretch;       // a step of 1 in the plane of the parameters is at most this long
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placement]] - `defines` [EXTRACTED]
+- [[Piece_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_60

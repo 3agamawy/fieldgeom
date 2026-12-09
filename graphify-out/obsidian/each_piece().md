@@ -78,13 +78,13 @@ FG_HD bool each_piece(const Patches& all, std::uint32_t from, double x, double y
 
 ## Connections
 - [[dot-pieces_of()]] - `calls` [INFERRED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [INFERRED]
 - [[larger()]] - `calls` [INFERRED]
 - [[patch_foot()]] - `calls` [EXTRACTED]
-- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

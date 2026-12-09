@@ -106,10 +106,10 @@ int fingerprint(const std::vector<std::string>& args, std::string& out, std::str
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()]] - `calls` [EXTRACTED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[run()_8]] - `calls` [INFERRED]
-- [[shape()]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [INFERRED]
+- [[shape()_1]] - `calls` [EXTRACTED]
 - [[short_number()]] - `calls` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

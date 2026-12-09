@@ -16,10 +16,10 @@ Where its members come from:
 ## Members
 - [[Sample]] - code - include/fieldgeom/prim/primitive.h
 - [[closest_2]] - code - include/fieldgeom/prim/primitive.h
-- [[face_29]] - code - include/fieldgeom/prim/primitive.h
+- [[face_27]] - code - include/fieldgeom/prim/primitive.h
 - [[gradient_3]] - code - include/fieldgeom/prim/primitive.h
 - [[uint32_t_58]] - code
-- [[value_7]] - code - include/fieldgeom/prim/primitive.h
+- [[value_6]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 

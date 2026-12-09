@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 55"
 location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_55
 ---
 
 # edge_polyline()
@@ -55,16 +55,16 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
 <!-- context:end -->
 
 ## Connections
-- [[Edge_9]] - `references` [EXTRACTED]
-- [[Model_30]] - `references` [EXTRACTED]
+- [[Edge_17]] - `references` [EXTRACTED]
+- [[Model_27]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[conic_polyline()]] - `calls` [EXTRACTED]
 - [[holds_apex()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
 - [[reach_of()_1]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_55

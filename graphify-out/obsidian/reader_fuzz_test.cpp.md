@@ -166,7 +166,7 @@ Opening comment:
 - [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - `implements` [INFERRED]
 - [[P1.3 damaged-input and random-corruption tests]] - `implements` [INFERRED]
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `implements` [INFERRED]
-- [[TEST()_34]] - `contains` [EXTRACTED]
+- [[TEST()_35]] - `contains` [EXTRACTED]
 - [[below()]] - `contains` [EXTRACTED]
 - [[corrupt()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]

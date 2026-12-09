@@ -104,7 +104,7 @@ FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask =
 ## Connections
 - [[dot-word()_1]] - `calls` [INFERRED]
 - [[Cell]] - `references` [EXTRACTED]
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[along()_2]] - `calls` [EXTRACTED]

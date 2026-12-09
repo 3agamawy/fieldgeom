@@ -1,11 +1,11 @@
 ---
 type: community
-members: 70
+members: 66
 ---
 
 # Community 26
 
-**Members:** 70 nodes
+**Members:** 66 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-PatchExport()]] - code - src/brep/patch_pieces.cpp
 - [[dot-across()_2]] - code - src/brep/patch_pieces.cpp
 - [[dot-around()_2]] - code - src/brep/patch_pieces.cpp
 - [[dot-cut()_1]] - code - src/brep/patch_pieces.cpp
@@ -25,15 +24,13 @@ Where its members come from:
 - [[dot-flat()]] - code - src/brep/patch_pieces.cpp
 - [[dot-grow()_4]] - code - src/brep/patch_pieces.cpp
 - [[dot-product()_2]] - code - src/brep/patch_pieces.cpp
-- [[dot-raise()]] - code - src/brep/patch_pieces.cpp
 - [[dot-run()_12]] - code - src/brep/patch_pieces.cpp
 - [[dot-spread()_1]] - code - src/brep/patch_pieces.cpp
 - [[dot-trim()]] - code - src/brep/patch_pieces.cpp
 - [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
 - [[dot-up()]] - code - src/brep/patch_pieces.cpp
-- [[dot-values()]] - code - src/brep/patch_pieces.cpp
-- [[Cubic_1]] - code - src/brep/patch_pieces.cpp
-- [[Leaf_13]] - code
+- [[Cubic]] - code - src/brep/patch_pieces.cpp
+- [[Leaf_12]] - code
 - [[PatchExport]] - code - src/brep/patch_pieces.cpp
 - [[Range_3]] - code - src/brep/patch_pieces.cpp
 - [[Stretch2]] - code - src/brep/patch_pieces.cpp
@@ -44,13 +41,12 @@ Where its members come from:
 - [[budget__2]] - code - src/brep/patch_pieces.cpp
 - [[c_3]] - code - src/brep/patch_pieces.cpp
 - [[control_]] - code - src/brep/patch_pieces.cpp
-- [[cut_into_pieces()]] - code - src/brep/patch_pieces.cpp
 - [[errors_]] - code - src/brep/patch_pieces.cpp
 - [[first__1]] - code - src/brep/patch_pieces.cpp
 - [[kAt]] - code - src/brep/patch_pieces.cpp
-- [[kDeepest_3]] - code - src/brep/patch_pieces.cpp
+- [[kDeepest_2]] - code - src/brep/patch_pieces.cpp
 - [[kFewest]] - code - src/brep/patch_pieces.cpp
-- [[kFit_1]] - code - src/brep/patch_pieces.cpp
+- [[kFit]] - code - src/brep/patch_pieces.cpp
 - [[kInPart]] - code - src/brep/patch_pieces.cpp
 - [[kInf]] - code - src/brep/patch_pieces.cpp
 - [[kLooseUneven]] - code - src/brep/patch_pieces.cpp
@@ -58,11 +54,11 @@ Where its members come from:
 - [[kMostPieces]] - code - src/brep/patch_pieces.cpp
 - [[kMostUneven]] - code - src/brep/patch_pieces.cpp
 - [[kStill]] - code - src/brep/patch_pieces.cpp
-- [[kUneven_1]] - code - src/brep/patch_pieces.cpp
+- [[kUneven]] - code - src/brep/patch_pieces.cpp
 - [[leaf_]] - code - src/brep/patch_pieces.cpp
 - [[mid__1]] - code - src/brep/patch_pieces.cpp
-- [[middle_1]] - code - src/brep/patch_pieces.cpp
-- [[off_6]] - code - src/brep/patch_pieces.cpp
+- [[middle]] - code - src/brep/patch_pieces.cpp
+- [[off_4]] - code - src/brep/patch_pieces.cpp
 - [[over_]] - code - src/brep/patch_pieces.cpp
 - [[poles_]] - code - src/brep/patch_pieces.cpp
 - [[power_]] - code - src/brep/patch_pieces.cpp
@@ -70,20 +66,20 @@ Where its members come from:
 - [[raise_v_]] - code - src/brep/patch_pieces.cpp
 - [[root_]] - code - src/brep/patch_pieces.cpp
 - [[sense__1]] - code - src/brep/patch_pieces.cpp
-- [[size__2]] - code - src/brep/patch_pieces.cpp
+- [[size__3]] - code - src/brep/patch_pieces.cpp
 - [[size_of_face_]] - code - src/brep/patch_pieces.cpp
-- [[size_t_28]] - code
+- [[size_t_31]] - code
 - [[solid_]] - code - src/brep/patch_pieces.cpp
-- [[span_17]] - code
+- [[span_19]] - code
 - [[steepest_]] - code - src/brep/patch_pieces.cpp
-- [[u0_2]] - code - src/brep/patch_pieces.cpp
+- [[u0_3]] - code - src/brep/patch_pieces.cpp
 - [[u1_2]] - code - src/brep/patch_pieces.cpp
-- [[uint32_t_48]] - code
+- [[uint32_t_49]] - code
 - [[uneven_]] - code - src/brep/patch_pieces.cpp
-- [[v0_6]] - code - src/brep/patch_pieces.cpp
-- [[v1_6]] - code - src/brep/patch_pieces.cpp
+- [[v0_5]] - code - src/brep/patch_pieces.cpp
+- [[v1_5]] - code - src/brep/patch_pieces.cpp
 - [[vector_67]] - code
-- [[with_1]] - code - src/brep/patch_pieces.cpp
+- [[with]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,17 +89,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 260]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 260]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[PatchExport]] - degree 64, connects to 5 communities
-- [[cut_into_pieces()]] - degree 6, connects to 5 communities
-- [[dot-PatchExport()]] - degree 7, connects to 3 communities
 - [[dot-cut()_1]] - degree 16, connects to 2 communities
 - [[dot-fit()_1]] - degree 6, connects to 2 communities
+- [[Cubic]] - degree 8, connects to 1 community
+- [[dot-around()_2]] - degree 5, connects to 1 community

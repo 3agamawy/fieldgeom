@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 325"
-location: "L42"
+community: "Community 67"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_67
 ---
 
 # mutex
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:42)
+in [[service.cpp]] · [apps/service/service.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:109)
 
 ```cpp
-  mutable std::mutex mutex;
+  std::mutex mutex;  // for what follows, and for waiting on the job
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[Model_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_325
+#graphify/code #graphify/EXTRACTED #community/Community_67

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 155"
+community: "Community 56"
 location: "L883"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_56
 ---
 
 # PatchFace::boxes()
@@ -52,7 +52,7 @@ std::vector<Box3> PatchFace::boxes(std::size_t most) const {
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[size_t_47]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 188"
-location: "L160"
+community: "Community 223"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_223
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:160](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:160)
+in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h:27)
 
 ```cpp
-    double lo[2];
+  double lo[3], hi[3];  // the solid's box, in its own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node2]] - `defines` [EXTRACTED]
+- [[Placed_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_223

@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[NoVote]] - `method` [EXTRACTED]
 - [[uint32_t_81]] - `references` [EXTRACTED]
 

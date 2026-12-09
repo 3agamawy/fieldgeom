@@ -58,7 +58,7 @@ struct CurveT {
 - [[off]] - `defines` [EXTRACTED]
 - [[radius]] - `defines` [EXTRACTED]
 - [[span()]] - `references` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 - [[v0]] - `defines` [EXTRACTED]
 - [[v1]] - `defines` [EXTRACTED]
 - [[z]] - `defines` [EXTRACTED]

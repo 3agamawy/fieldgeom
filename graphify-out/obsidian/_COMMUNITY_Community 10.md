@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 53
 ---
 
 # Community 10
 
-**Members:** 52 nodes
+**Members:** 53 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -43,6 +43,7 @@ Where its members come from:
 - [[attrs_2]] - code - src/step/schema.cpp
 - [[by_name_]] - code - src/step/schema.h
 - [[entities_]] - code - src/step/schema.h
+- [[entity_table.inc]] - code - src/step/entity_table.inc
 - [[label]] - code - src/step/schema.h
 - [[label_1]] - code - src/step/schema.cpp
 - [[layout]] - code - src/step/schema.h
@@ -76,12 +77,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 149]]
-- 7 edges to [[_COMMUNITY_Community 284]]
+- 6 edges to [[_COMMUNITY_Community 284]]
 - 5 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Schema]] - degree 19, connects to 4 communities

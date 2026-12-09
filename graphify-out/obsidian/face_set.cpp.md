@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 717 lines
+File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 723 lines
 
 Recent commits:
 
+- 2026-12-09 · `0f3edd92c` · face set: ask every face and edge within the gaps for the side
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
@@ -43,7 +44,7 @@ Opening comment:
 // from the feature the nearest point lies on.
 ```
 
-> [!abstract]- Full source (717 lines)
+> [!abstract]- Full source (723 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -198,11 +199,14 @@ Opening comment:
 > // Collects the edges of a face that are within reach of the final `best`, says whether the
 > // nearest point may lie inside the face, and returns a lower bound of the distance to the face
 > // (which counts only as far as it is below `best`).
-> double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best, Hit& h) {
+> // `side_reach` (at least `best`): edges this near are collected too, for the side.
+> double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best,
+>                   double side_reach, Hit& h) {
 >   const PFace& f = d.faces[h.face];
 >   const bool near_surface = h.foot.distance.lo() <= best;
 >   const bool freeform = f.free != nullptr;
->   const double reach = near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best;
+>   const double reach = std::max(
+>       side_reach, near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best);
 >   h.first = static_cast<std::uint32_t>(s.uses.size());
 >   for_edges(
 >       d.edges, f, [&](const Box3& box) { return box_distance(box, p) > reach; },
@@ -531,11 +535,14 @@ Opening comment:
 >   }
 >   Scratch& s = scratch_for(d);
 >
->   // Every face that may hold the nearest point.
+>   // Every face that may hold the nearest point. The file's gaps can hide which of two features is
+>   // the nearer by up to twice what they add to each distance: every face and edge within that of
+>   // the nearest is asked for the side, so that two that disagree leave it to the rays.
+>   const double band = 2.0 * (d.slack + 64.0 * 2.3e-16 * norm(p));
 >   double best = kInf;
 >   const auto visit = [&](std::uint32_t index, bool prune) {
 >     const double reach = box_distance(d.faces[index].box, p);
->     if (prune && reach > best) {
+>     if (prune && reach > best + band) {
 >       return;
 >     }
 >     Hit h = hit_face(d, s, index, p, best);
@@ -547,7 +554,7 @@ Opening comment:
 >     while (!s.stack.empty()) {
 >       const Node& node = d.nodes[s.stack.back()];
 >       s.stack.pop_back();
->       if (box_distance(node.box, p) > best) {
+>       if (box_distance(node.box, p) > best + band) {
 >         continue;
 >       }
 >       if (node.child[0] == kNoIndex) {
@@ -574,7 +581,7 @@ Opening comment:
 >   // the order of the faces. Which faces were looked at beyond those does not matter, so the
 >   // hierarchy cannot change a single bit of the answer.
 >   s.hits.erase(
->       std::remove_if(s.hits.begin(), s.hits.end(), [&](const Hit& h) { return h.reach > best; }),
+>       std::remove_if(s.hits.begin(), s.hits.end(), [&](const Hit& h) { return h.reach > best + band; }),
 >       s.hits.end());
 >   std::sort(s.hits.begin(), s.hits.end(),
 >             [](const Hit& a, const Hit& b) { return a.face < b.face; });
@@ -584,7 +591,7 @@ Opening comment:
 >   const Hit* winner = nullptr;
 >   std::uint32_t winning_edge = kNoIndex;
 >   for (Hit& h : s.hits) {
->     lo = std::min(lo, finish_hit(d, s, p, best, h));
+>     lo = std::min(lo, finish_hit(d, s, p, best, best + band, h));
 >     if (h.in == Tri::Yes && h.foot.distance.hi() < won) {
 >       won = h.foot.distance.hi();
 >       winner = &h;
@@ -640,7 +647,7 @@ Opening comment:
 >       };
 >       for (const Hit& h : s.hits) {
 >         const PFace& f = d.faces[h.face];
->         if (h.interior && h.foot.distance.lo() <= best) {
+>         if (h.interior && h.foot.distance.lo() <= best + band) {
 >           offer(sign_of(Interval(f.sense) * h.foot.side));
 >         }
 >         for (std::uint32_t i = 0; i < h.count; ++i) {
@@ -650,7 +657,7 @@ Opening comment:
 >           }
 >           s.sign_stamp[use.edge] = s.stamp;
 >           const Nearest& n = near_of(d, s, use.edge, p);
->           if (n.distance.lo() > best) {
+>           if (n.distance.lo() > best + band) {
 >             continue;
 >           }
 >           const PEdge& e = d.edges[use.edge];

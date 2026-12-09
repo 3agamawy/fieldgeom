@@ -33,10 +33,10 @@ void note(Status& s, State state, std::string what, std::string where, std::stri
 ## Connections
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[dot-of()_1]] - `calls` [EXTRACTED]
-- [[State_8]] - `references` [EXTRACTED]
+- [[State_7]] - `references` [EXTRACTED]
 - [[Status_8]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[rank()]] - `calls` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[string_74]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

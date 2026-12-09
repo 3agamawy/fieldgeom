@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 144"
+community: "Community 70"
 location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_70
 ---
 
 # .Box()
@@ -36,6 +36,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:448](vscode://file/C:/Users/3ag
 
 ## Connections
 - [[Box]] - `method` [EXTRACTED]
-- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[read_file()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_70

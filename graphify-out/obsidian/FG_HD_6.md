@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 86"
+community: "Community 60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_60
 ---
 
 # FG_HD
@@ -17,23 +17,15 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_7]] - `references` [EXTRACTED]
-- [[along()_2]] - `references` [EXTRACTED]
-- [[evaluate()_5]] - `references` [EXTRACTED]
-- [[finish_radial()]] - `references` [EXTRACTED]
-- [[foot_of()]] - `references` [EXTRACTED]
-- [[lookup()_1]] - `references` [EXTRACTED]
-- [[loosened()]] - `references` [EXTRACTED]
-- [[nearby()]] - `references` [EXTRACTED]
-- [[past()]] - `references` [EXTRACTED]
-- [[radial()_1]] - `references` [EXTRACTED]
-- [[settle_side()]] - `references` [EXTRACTED]
-- [[side_of()_1]] - `references` [EXTRACTED]
-- [[size_of()_1]] - `references` [EXTRACTED]
-- [[size_of_face()]] - `references` [EXTRACTED]
-- [[stduint32_t cell_at()]] - `references` [EXTRACTED]
-- [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[unit_of()]] - `references` [EXTRACTED]
-- [[vote()]] - `references` [EXTRACTED]
+- [[cross()_5]] - `references` [EXTRACTED]
+- [[dot()_5]] - `references` [EXTRACTED]
+- [[larger()]] - `references` [EXTRACTED]
+- [[norm()_4]] - `references` [EXTRACTED]
+- [[operator+()_3]] - `references` [EXTRACTED]
+- [[root()_1]] - `references` [EXTRACTED]
+- [[size()]] - `references` [EXTRACTED]
+- [[smaller()]] - `references` [EXTRACTED]
+- [[stduint32_t word()]] - `references` [EXTRACTED]
+- [[v3()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_60

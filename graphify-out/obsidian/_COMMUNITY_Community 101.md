@@ -57,11 +57,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 219]]
-- 3 edges to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[ResourceId]] - degree 9, connects to 4 communities

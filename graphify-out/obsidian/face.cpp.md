@@ -331,7 +331,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Model_9]] - `imports` [EXTRACTED]
+- [[Model_16]] - `imports` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[ToModel]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -344,7 +344,7 @@ Opening comment:
 - [[face_json()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[put()_2]] - `contains` [EXTRACTED]
+- [[put()_1]] - `contains` [EXTRACTED]
 - [[set_9]] - `imports` [EXTRACTED]
 - [[surface_json()]] - `contains` [EXTRACTED]
 - [[sweep()]] - `contains` [EXTRACTED]

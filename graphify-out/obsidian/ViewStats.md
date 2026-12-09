@@ -36,7 +36,7 @@ struct ViewStats {
 - [[instances_4]] - `defines` [EXTRACTED]
 - [[instances_complete]] - `defines` [EXTRACTED]
 - [[segments]] - `defines` [EXTRACTED]
-- [[uint64_t_40]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]

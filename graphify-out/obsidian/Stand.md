@@ -30,7 +30,7 @@ struct Stand {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
 - [[ask()_3]] - `references` [EXTRACTED]
-- [[at_25]] - `defines` [EXTRACTED]
+- [[at_24]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
 - [[set_6]] - `defines` [EXTRACTED]

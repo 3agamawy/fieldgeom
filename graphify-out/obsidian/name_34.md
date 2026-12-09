@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 45"
-location: "L73"
+community: "Community 67"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_67
 ---
 
 # name
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:73)
+in [[service.cpp]] · [apps/service/service.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:134)
 
 ```cpp
-  std::string name;             // for people: "H1"
+  std::unique_ptr<api::EvalJob> eval;  // a cut or a map
+  io::TriangleMesh mesh;               // of a map
+  std::string name;                    // of its file
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Feature]] - `defines` [EXTRACTED]
+- [[Work]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_67

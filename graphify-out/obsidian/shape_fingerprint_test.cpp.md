@@ -366,10 +366,10 @@ Opening comment:
 ## Connections
 - [[Formula_1]] - `contains` [EXTRACTED]
 - [[Part_4]] - `contains` [EXTRACTED]
-- [[TEST()_11]] - `contains` [EXTRACTED]
+- [[TEST()_15]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any()_1]] - `contains` [EXTRACTED]
-- [[any_place()_2]] - `contains` [EXTRACTED]
+- [[any()]] - `contains` [EXTRACTED]
+- [[any_place()_1]] - `contains` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]

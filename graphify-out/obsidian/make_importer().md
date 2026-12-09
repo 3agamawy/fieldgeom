@@ -24,6 +24,6 @@ std::unique_ptr<io::Importer> make_importer() { return std::make_unique<StepImpo
 ## Connections
 - [[Importer]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_5]] - `references` [EXTRACTED]
+- [[unique_ptr_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

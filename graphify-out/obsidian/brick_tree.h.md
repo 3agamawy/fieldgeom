@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 66"
+community: "Community 39"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_39
 ---
 
 # brick_tree.h
@@ -1193,10 +1193,10 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[fine_of()]] - `contains` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
-- [[grow()_3]] - `contains` [EXTRACTED]
+- [[grow()_2]] - `contains` [EXTRACTED]
 - [[half_of()]] - `contains` [EXTRACTED]
 - [[lay_out()]] - `contains` [EXTRACTED]
-- [[low()_2]] - `contains` [EXTRACTED]
+- [[low()]] - `contains` [EXTRACTED]
 - [[owners()]] - `contains` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[scan()]] - `contains` [EXTRACTED]
@@ -1206,4 +1206,4 @@ Opening comment:
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_39

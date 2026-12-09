@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 260"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_260
 ---
 
 # .PatchExport()
@@ -31,4 +31,4 @@ tags:
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cut_into_pieces()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_260

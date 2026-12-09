@@ -1,12 +1,12 @@
 ---
-source_file: "tools/express_attrs.py"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 109"
-location: "L216"
+community: "Community 140"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_140
 ---
 
 # main()
@@ -14,20 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[express_attrs.py]] · [tools/express_attrs.py:216](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:216)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:584](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:584)
 
-```python
-def main():
-    if len(sys.argv) < 3 or sys.argv[1] not in ('show', 'check'):
-        print(__doc__)
-        return 2
-    return cmd_show(sys.argv[2:]) if sys.argv[1] == 'show' else cmd_check(sys.argv[2:])
+```cpp
+int main(int argc, char** argv) {
+  Settings settings;
+  bool good = true;
+  for (int i = 1; i < argc; ++i) {
+    const std::string arg = argv[i];
+    if (arg == "--points" && i + 1 < argc) {
+      settings.points = std::strtoull(argv[++i], nullptr, 10);
+    } else if (arg == "--check" && i + 1 < argc) {
+      settings.check = std::strtoull(argv[++i], nullptr, 10);
+    } else {
+      good = run(arg, settings) && good;
+    }
+  }
+  return good ? 0 : 1;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[cmd_check()]] - `calls` [EXTRACTED]
-- [[cmd_show()]] - `calls` [EXTRACTED]
-- [[express_attrs.py]] - `contains` [EXTRACTED]
+- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_140

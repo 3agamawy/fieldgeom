@@ -19,7 +19,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[Spot]] - `references` [EXTRACTED]
 - [[cross()_2]] - `references` [EXTRACTED]
-- [[dot()_1]] - `references` [EXTRACTED]
+- [[dot()_6]] - `references` [EXTRACTED]
 - [[evaluate()_1]] - `references` [EXTRACTED]
 - [[operator-()]] - `references` [EXTRACTED]
 

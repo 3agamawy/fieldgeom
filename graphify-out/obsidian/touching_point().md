@@ -68,6 +68,6 @@ bool touching_point(const Carrier& a, const Carrier& b, Vec3& p) {
 - [[normal()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
-- [[value()]] - `calls` [EXTRACTED]
+- [[value()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 196"
-location: "L346"
+community: "Community 193"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Community_193
 ---
 
 # use
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:346)
+in [[table.cpp]] · [src/boundary/table.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:137)
 
 ```cpp
-  GpuUse use;
+  std::array<Use, 2> use;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Chosen()]] - `calls` [EXTRACTED]
-- [[dot-report()_1]] - `calls` [EXTRACTED]
-- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
+- [[Edge_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_196
+#graphify/code #graphify/EXTRACTED #community/Community_193

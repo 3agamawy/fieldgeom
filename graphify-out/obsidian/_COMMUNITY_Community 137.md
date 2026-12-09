@@ -28,20 +28,20 @@ Where its members come from:
 - [[gpu_]] - code - src/api/simulator.h
 - [[leaf_3]] - code - src/api/simulator.h
 - [[lost_]] - code - src/api/simulator.h
-- [[map_1]] - code
+- [[map_2]] - code
 - [[motions_]] - code - src/api/simulator.h
-- [[mutex_1]] - code
+- [[mutex]] - code
 - [[mutex_]] - code - src/api/simulator.h
 - [[program_2]] - code - src/api/simulator.h
 - [[set_1]] - code - src/api/simulator.h
 - [[set_2]] - code - src/api/simulator.h
-- [[shared_ptr_4]] - code
+- [[shared_ptr_6]] - code
 - [[slack]] - code - src/api/simulator.h
 - [[solids_]] - code - src/api/simulator.h
 - [[standing_]] - code - src/api/simulator.h
-- [[uint32_t_14]] - code
-- [[unique_ptr_1]] - code
-- [[vector_19]] - code
+- [[uint32_t_16]] - code
+- [[unique_ptr_2]] - code
+- [[vector_20]] - code
 - [[what]] - code - src/api/simulator.h
 
 ## Live Query (requires Dataview plugin)

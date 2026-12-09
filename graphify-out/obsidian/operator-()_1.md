@@ -30,6 +30,6 @@ constexpr Interval operator-(const Interval& a) { return {-a.hi(), -a.lo()}; }
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[is()]] - `calls` [EXTRACTED]
 - [[product()]] - `calls` [EXTRACTED]
-- [[up()]] - `calls` [EXTRACTED]
+- [[up()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

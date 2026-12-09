@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 255"
+community: "Community 211"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_211
 ---
 
 # grown
@@ -25,4 +25,4 @@ in [[primformula.h]] · [include/fieldgeom/prim/formula.h:95](vscode://file/C:/U
 ## Connections
 - [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_211

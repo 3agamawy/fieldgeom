@@ -59,7 +59,7 @@ class TestImporter final : public fg::io::Importer {
 - [[Seen_1]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
 - [[ioImporter]] - `inherits` [EXTRACTED]
-- [[seen_]] - `defines` [EXTRACTED]
-- [[shared_ptr_23]] - `references` [EXTRACTED]
+- [[seen__1]] - `defines` [EXTRACTED]
+- [[shared_ptr_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_262

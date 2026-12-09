@@ -32,7 +32,6 @@ const Nearest& near_of(const FaceSet::Data& d, Scratch& s, std::uint32_t edge, c
 - [[Nearest_3]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[finish_hit()]] - `calls` [EXTRACTED]
-- [[nearest_on()]] - `calls` [INFERRED]
 - [[try_edges()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

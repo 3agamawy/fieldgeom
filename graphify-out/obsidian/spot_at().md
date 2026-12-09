@@ -40,7 +40,7 @@ FG_HD PatchSpot spot_at(const Piece& piece, float s, float t) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
 - [[Piece_2]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[patch_foot()]] - `calls` [EXTRACTED]

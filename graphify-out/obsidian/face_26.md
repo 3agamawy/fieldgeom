@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 301"
-location: "L107"
+community: "Community 311"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_311
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:107)
+in [[probe.cpp]] · [apps/fg/probe.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:102)
 
 ```cpp
-  std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
+  const brep::Face* face = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_311

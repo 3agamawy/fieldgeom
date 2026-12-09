@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 211"
+community: "Community 20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_20
 ---
 
 # uint32_t
@@ -17,20 +17,20 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Answer_1]] - `references` [EXTRACTED]
-- [[Foot_1]] - `references` [EXTRACTED]
-- [[Near_1]] - `references` [EXTRACTED]
-- [[Plain]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
-- [[Step]] - `references` [EXTRACTED]
-- [[View_1]] - `references` [EXTRACTED]
-- [[beside()]] - `references` [EXTRACTED]
-- [[beyond()]] - `references` [EXTRACTED]
-- [[in_space()]] - `references` [EXTRACTED]
-- [[map_cell()]] - `references` [EXTRACTED]
-- [[map_end()]] - `references` [EXTRACTED]
-- [[read()_1]] - `references` [EXTRACTED]
-- [[step_at()]] - `references` [EXTRACTED]
-- [[within()]] - `references` [EXTRACTED]
+- [[dot-corner()]] - `references` [EXTRACTED]
+- [[dot-from()]] - `references` [EXTRACTED]
+- [[dot-join()_2]] - `references` [EXTRACTED]
+- [[dot-keep()_1]] - `references` [EXTRACTED]
+- [[dot-matters()]] - `references` [EXTRACTED]
+- [[dot-side()]] - `references` [EXTRACTED]
+- [[dot-split()_1]] - `references` [EXTRACTED]
+- [[dot-stretch()]] - `references` [EXTRACTED]
+- [[dot-to()]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
+- [[Edge_3]] - `references` [EXTRACTED]
+- [[Face_1]] - `references` [EXTRACTED]
+- [[Half]] - `references` [EXTRACTED]
+- [[Side_2]] - `references` [EXTRACTED]
+- [[Use]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_20

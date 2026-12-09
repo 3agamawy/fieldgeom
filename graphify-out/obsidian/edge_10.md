@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 20"
-location: "L140"
+community: "Community 21"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_21
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:140)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:156)
 
 ```cpp
-  std::uint32_t edge = 0;
+  std::uint32_t edge = kNoIndex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Half]] - `defines` [EXTRACTED]
+- [[CoEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_21

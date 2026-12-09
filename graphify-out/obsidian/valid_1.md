@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 52"
-location: "L109"
+community: "Community 55"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_55
 ---
 
 # valid
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:109)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:42)
 
 ```cpp
-    bool valid = false;
+  bool valid = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Usage]] - `defines` [EXTRACTED]
+- [[Extent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_55

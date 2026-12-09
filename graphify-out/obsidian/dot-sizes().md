@@ -67,9 +67,9 @@ in [[compile.cpp]] · [src/compile/compile.cpp:277](vscode://file/C:/Users/3agam
 - [[dot-error()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_9]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
-- [[describe()_2]] - `calls` [EXTRACTED]
+- [[Node_11]] - `references` [EXTRACTED]
+- [[Params_3]] - `references` [EXTRACTED]
+- [[describe()_3]] - `calls` [EXTRACTED]
 - [[number()_6]] - `calls` [EXTRACTED]
 - [[sizes_of()]] - `calls` [EXTRACTED]
 

@@ -375,11 +375,11 @@ middle one of three, except the distances, which are timed once. Results: <folde
 - [[parts_of()]] - `contains` [EXTRACTED]
 - [[prep()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
+- [[run()_8]] - `contains` [EXTRACTED]
 - [[struct]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 - [[time]] - `imports` [EXTRACTED]
-- [[walk()_1]] - `contains` [EXTRACTED]
+- [[walk()_2]] - `contains` [EXTRACTED]
 - [[worker()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

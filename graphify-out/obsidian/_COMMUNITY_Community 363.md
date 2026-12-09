@@ -17,7 +17,7 @@ Where its members come from:
 - [[Seen]] - code - src/mesh/elements.h
 - [[distance_6]] - code - src/mesh/elements.h
 - [[normal_6]] - code - src/mesh/elements.h
-- [[point_11]] - code - src/mesh/elements.h
+- [[point_10]] - code - src/mesh/elements.h
 - [[radius_7]] - code - src/mesh/elements.h
 - [[toward]] - code - src/mesh/elements.h
 

@@ -37,11 +37,11 @@ struct Tally {
 - [[points_9]] - `defines` [EXTRACTED]
 - [[redone]] - `defines` [EXTRACTED]
 - [[report()_1]] - `references` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
+- [[size_t_44]] - `references` [EXTRACTED]
 - [[unknown_4]] - `defines` [EXTRACTED]
 - [[used_1]] - `defines` [EXTRACTED]
 - [[worst_bound]] - `defines` [EXTRACTED]
 - [[worst_error]] - `defines` [EXTRACTED]
-- [[wrong_1]] - `defines` [EXTRACTED]
+- [[wrong_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

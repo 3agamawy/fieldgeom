@@ -65,7 +65,7 @@ FG_HD R spread(const FaceT<R>& f, const P<R>& c, R H, bool& round) {
 - [[axial()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
-- [[grow()_3]] - `calls` [INFERRED]
+- [[grow()_2]] - `calls` [INFERRED]
 - [[least()]] - `calls` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]
 - [[most()]] - `calls` [EXTRACTED]

@@ -32,7 +32,7 @@ tags:
 
 ## Connections
 - [[dot-cut()_1]] - `calls` [EXTRACTED]
-- [[Cubic_1]] - `references` [EXTRACTED]
+- [[Cubic]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

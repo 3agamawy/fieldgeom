@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 301"
-location: "L106"
+community: "Community 222"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_222
 ---
 
 # gy
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:106)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:130)
 
 ```cpp
-  float bound = 0.0F;  // of the arithmetic. The gaps of the file come on top
-  float gx = 0.0F, gy = 0.0F, gz = 0.0F;
+  float gx, gy, gz;    // the way in which the distance grows
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `defines` [EXTRACTED]
+- [[Answer_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_222

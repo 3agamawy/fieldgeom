@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 193"
+community: "Community 176"
 location: "L1448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_176
 ---
 
 # write_parts()
@@ -112,7 +112,7 @@ def write_parts(out):
 - [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
-- [[cross()_5]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [EXTRACTED]
 - [[cross_hole_solid()]] - `calls` [EXTRACTED]
 - [[cut_cone_solid()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
@@ -149,4 +149,4 @@ def write_parts(out):
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 - [[write_spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_176

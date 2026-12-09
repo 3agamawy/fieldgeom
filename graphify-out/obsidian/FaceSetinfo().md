@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 297"
-location: "L371"
+community: "Community 264"
+location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_264
 ---
 
 # FaceSet::info()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::info` · in [[face_set.cpp]] · [src/brep/face_set.cpp:371](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:371)
+`fg::brep::FaceSet::info` · in [[face_set.cpp]] · [src/brep/face_set.cpp:374](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:374)
 
 ```cpp
 const FaceSetInfo& FaceSet::info() const { return data_->info; }
@@ -26,4 +26,4 @@ const FaceSetInfo& FaceSet::info() const { return data_->info; }
 - [[FaceSetInfo]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_297
+#graphify/code #graphify/EXTRACTED #community/Community_264

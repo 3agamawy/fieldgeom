@@ -35,6 +35,6 @@ struct Profile {
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[points_7]] - `defines` [EXTRACTED]
 - [[profile_of()]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

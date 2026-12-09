@@ -25,9 +25,9 @@ struct Triangle {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[a_8]] - `defines` [EXTRACTED]
-- [[b_6]] - `defines` [EXTRACTED]
-- [[c_8]] - `defines` [EXTRACTED]
+- [[a_6]] - `defines` [EXTRACTED]
+- [[b_5]] - `defines` [EXTRACTED]
+- [[c_7]] - `defines` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[triangle()_1]] - `references` [EXTRACTED]
 

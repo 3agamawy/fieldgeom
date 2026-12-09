@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 54"
-location: "L91"
+community: "Community 86"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_86
 ---
 
 # state
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:91)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:108)
 
 ```cpp
-  JobState state = JobState::Queued;
+  std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
+  std::uint32_t state = kAskReference;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JobProgress]] - `defines` [EXTRACTED]
+- [[Answer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_86

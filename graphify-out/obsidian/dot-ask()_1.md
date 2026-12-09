@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 247"
+community: "Community 236"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_236
 ---
 
 # .ask()
@@ -52,8 +52,8 @@ in [[boundary_test.cpp]] · [tests/boundary_test.cpp:71](vscode://file/C:/Users/
 ## Connections
 - [[dot-view()_1]] - `calls` [INFERRED]
 - [[Quick]] - `method` [EXTRACTED]
-- [[Sample_15]] - `references` [EXTRACTED]
+- [[Sample_16]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[string_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_236

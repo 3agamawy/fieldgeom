@@ -1,11 +1,11 @@
 ---
 type: community
-members: 61
+members: 71
 ---
 
 # Community 131
 
-**Members:** 61 nodes
+**Members:** 71 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -34,6 +34,7 @@ Where its members come from:
 - [[dot-live()]] - code - src/gpu/brick_engine.cu
 - [[dot-load()_3]] - code - src/gpu/brick_engine.cu
 - [[dot-make()]] - code - src/gpu/brick_engine.cu
+- [[dot-no_solids()]] - code - src/gpu/brick_engine.cu
 - [[dot-none_again()]] - code - src/gpu/brick_engine.cu
 - [[dot-ok()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-operator=()_3]] - code - src/gpu/brick_engine.cu
@@ -53,28 +54,37 @@ Where its members come from:
 - [[dot-take()_3]] - code - src/gpu/brick_engine.cu
 - [[dot-take()_4]] - code - src/gpu/brick_engine.cu
 - [[dot-use()_5]] - code - src/gpu/brick_engine.cu
+- [[dot-why()]] - code - src/gpu/brick_engine.cu
 - [[dot-why()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-~Array()]] - code - src/gpu/brick_engine.cu
 - [[dot-~OnCard()]] - code - src/gpu/brick_engine.cu
 - [[Array]] - code - src/gpu/brick_engine.cu
+- [[BrickEnginebuild()_1]] - code - src/gpu/brick_engine.cu
+- [[BrickEnginecreate()_1]] - code - src/gpu/brick_engine.cu
+- [[BrickEngineempty()_1]] - code - src/gpu/brick_engine.cu
+- [[BrickEnginejoin()_1]] - code - src/gpu/brick_engine.cu
 - [[OnCard]] - code - src/gpu/brick_engine.cu
+- [[Place_6]] - code
 - [[Tables_2]] - code
 - [[TakePoses]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[card_there()]] - code - src/gpu/brick_engine.cu
 - [[cudaError_t]] - code
+- [[devices()]] - code - src/gpu/brick_engine.cu
 - [[follow()]] - code - src/gpu/brick_engine.cu
-- [[free_memory()]] - code - src/gpu/brick_engine.cu
 - [[in_portions]] - code - src/gpu/brick_engine.cu
 - [[kKept]] - code - src/gpu/brick_engine.cu
 - [[kUsedUp]] - code - src/gpu/brick_engine.cu
 - [[kept_]] - code - src/gpu/brick_engine.cu
 - [[multimap]] - code
-- [[pinned()]] - code - src/gpu/brick_engine.cu
 - [[run_]] - code - src/gpu/brick_engine.cu
+- [[shared_ptr_5]] - code
 - [[since()_1]] - code - src/gpu/brick_engine.cu
-- [[size_t_7]] - code
-- [[span_2]] - code
-- [[uint32_t_11]] - code
-- [[vector_17]] - code
+- [[size_t_9]] - code
+- [[span_3]] - code
+- [[string_11]] - code
+- [[uint32_t_13]] - code
+- [[unique_ptr_1]] - code
+- [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -84,24 +94,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 74]]
-- 23 edges to [[_COMMUNITY_Community 132]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 217]]
+- 28 edges to [[_COMMUNITY_Community 132]]
+- 19 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 217]]
 - 3 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 309]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[dot-score()_1]] - degree 24, connects to 5 communities
 - [[dot-evaluate()_2]] - degree 19, connects to 4 communities
-- [[dot-keep()_2]] - degree 12, connects to 4 communities
-- [[dot-ready()]] - degree 12, connects to 3 communities
-- [[dot-make()]] - degree 10, connects to 3 communities
+- [[dot-keep()_2]] - degree 12, connects to 3 communities
+- [[BrickEnginecreate()_1]] - degree 9, connects to 3 communities
+- [[OnCard]] - degree 28, connects to 2 communities

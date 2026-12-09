@@ -17,24 +17,24 @@ Where its members come from:
 - [[Accounting]] - code - include/fieldgeom/io/importer.h
 - [[CensusEntry]] - code - include/fieldgeom/io/importer.h
 - [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_3]] - code - include/fieldgeom/io/importer.h
 - [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
 - [[Read]] - code - include/fieldgeom/io/importer.h
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
 - [[Unknown_6]] - code - include/fieldgeom/io/importer.h
 - [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
-- [[count_14]] - code - include/fieldgeom/io/importer.h
+- [[count_13]] - code - include/fieldgeom/io/importer.h
+- [[ignored_1]] - code - include/fieldgeom/io/importer.h
 - [[ignored_2]] - code - include/fieldgeom/io/importer.h
-- [[ignored_3]] - code - include/fieldgeom/io/importer.h
 - [[instances_3]] - code - include/fieldgeom/io/importer.h
-- [[kind_28]] - code - include/fieldgeom/io/importer.h
+- [[kind_26]] - code - include/fieldgeom/io/importer.h
+- [[reported]] - code - include/fieldgeom/io/importer.h
 - [[reported_1]] - code - include/fieldgeom/io/importer.h
-- [[reported_2]] - code - include/fieldgeom/io/importer.h
 - [[treatment_1]] - code - include/fieldgeom/io/importer.h
 - [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_38]] - code
+- [[uint64_t_36]] - code
+- [[used_3]] - code - include/fieldgeom/io/importer.h
 - [[used_4]] - code - include/fieldgeom/io/importer.h
-- [[used_5]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,10 +45,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 135]]
 - 2 edges to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 108]]
 
@@ -56,5 +56,5 @@ SORT file.name ASC
 - [[CensusEntry]] - degree 14, connects to 4 communities
 - [[Accounting]] - degree 9, connects to 3 communities
 - [[Treatment]] - degree 8, connects to 2 communities
-- [[uint64_t_38]] - degree 4, connects to 2 communities
+- [[uint64_t_36]] - degree 4, connects to 2 communities
 - [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities

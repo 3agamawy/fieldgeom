@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 228"
+community: "Community 243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/Community_243
 ---
 
 # vector
@@ -17,7 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[make_points()_1]] - `references` [EXTRACTED]
-- [[read_points()_1]] - `references` [EXTRACTED]
+- [[dot-list()_2]] - `references` [EXTRACTED]
+- [[knots_ok()]] - `references` [EXTRACTED]
+- [[plain()]] - `references` [EXTRACTED]
+- [[points_text()]] - `references` [EXTRACTED]
+- [[spline_numbers()]] - `references` [EXTRACTED]
+- [[weights_ok()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_228
+#graphify/code #graphify/EXTRACTED #community/Community_243

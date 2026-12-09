@@ -27,13 +27,13 @@ struct Query {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_28]] - `references` [EXTRACTED]
+- [[TEST()_27]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_6]] - `defines` [EXTRACTED]
 - [[edge_6]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
-- [[nearest()_1]] - `references` [EXTRACTED]
+- [[nearest()_2]] - `references` [EXTRACTED]
 - [[search()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_140

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 255"
-location: "L149"
+community: "Community 23"
+location: "L830"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_23
 ---
 
 # point()
@@ -14,24 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:149)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:830](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:830)
 
-```cpp
-FG_HOT Point point(const View& v, double x, double y, double z) {
-  const double d[3] = {x - v.centre[0], y - v.centre[1], z - v.centre[2]};
-  Point p;
-  p.hi = {static_cast<float>(d[0]), static_cast<float>(d[1]), static_cast<float>(d[2])};
-  p.lo = {static_cast<float>(d[0] - static_cast<double>(p.hi.x)),
-          static_cast<float>(d[1] - static_cast<double>(p.hi.y)),
-          static_cast<float>(d[2] - static_cast<double>(p.hi.z))};
-  return p;
-}
+```python
+        def point(a, side=side):
+            c, sn = math.cos(2 * PI * a), math.sin(2 * PI * a)
+            return (side * math.sqrt(big * big - small * small * c * c), small * c, small * sn)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
-- [[View_1]] - `references` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
+- [[cross_hole_solid()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_23

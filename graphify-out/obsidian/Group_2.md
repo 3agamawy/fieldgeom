@@ -38,9 +38,9 @@ struct Group {
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[groups()]] - `references` [EXTRACTED]
 - [[most_left]] - `defines` [EXTRACTED]
-- [[name_35]] - `defines` [EXTRACTED]
+- [[name_32]] - `defines` [EXTRACTED]
 - [[solids_9]] - `defines` [EXTRACTED]
 - [[stand()]] - `references` [EXTRACTED]
-- [[vector_97]] - `references` [EXTRACTED]
+- [[vector_89]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

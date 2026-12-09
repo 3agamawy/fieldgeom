@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "B-spline Forms"
-location: "L21"
+community: "Community 74"
+location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_74
 ---
 
 # unit()
@@ -14,20 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:21)
+in [[curves.cpp]] · [src/boundary/curves.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:484)
 
 ```cpp
-double unit(std::mt19937_64& rng) {
-  // 53 random bits: the same sequence on every compiler, unlike the standard distributions.
-  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
-}
+Vec3 unit(const Vec3& v) { return v / norm(v); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_11]] - `references` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[random_value()]] - `calls` [EXTRACTED]
+- [[dot-faces()]] - `calls` [INFERRED]
+- [[dot-leaving()]] - `calls` [INFERRED]
+- [[dot-stretch()]] - `calls` [INFERRED]
+- [[dot-take_apart()]] - `calls` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[follow()_1]] - `calls` [EXTRACTED]
+- [[frame_about()]] - `calls` [EXTRACTED]
+- [[meet()_1]] - `calls` [EXTRACTED]
+- [[normal()]] - `calls` [EXTRACTED]
+- [[pipe_and_bend()]] - `calls` [EXTRACTED]
+- [[plane_cylinder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_74

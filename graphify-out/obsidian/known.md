@@ -29,7 +29,7 @@ struct Known {
 ## Connections
 - [[Formula_11]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[centre_6]] - `defines` [EXTRACTED]
+- [[centre_7]] - `defines` [EXTRACTED]
 - [[file_2]] - `defines` [EXTRACTED]
 - [[formula_12]] - `defines` [EXTRACTED]
 - [[known()]] - `references` [EXTRACTED]

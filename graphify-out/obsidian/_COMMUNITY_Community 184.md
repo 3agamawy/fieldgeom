@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 13
 ---
 
 # Community 184
 
-**Members:** 24 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-component_for_product()]] - code - src/step/reader_impl.h
-- [[dot-context_of()]] - code - src/step/reader_impl.h
-- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
-- [[dot-placement_frame()]] - code - src/step/reader_impl.h
-- [[dot-product_name()]] - code - src/step/reader_impl.h
-- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-use()_6]] - code - src/step/reader_impl.h
-- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
-- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
-- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
-- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_usage()]] - code - src/step/reader_assembly.cpp
-- [[Transform_2]] - code
-- [[inverse()]] - code - include/fieldgeom/core/vec.h
-- [[pair_key()]] - code - src/step/reader_assembly.cpp
-- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_28]] - code
-- [[uint32_t_29]] - code
-- [[uint64_t_15]] - code
+- [[dot-Impl()_1]] - code - apps/service/service.cpp
+- [[dot-stop()]] - code - apps/service/service.h
+- [[dot-stop()_1]] - code - apps/service/service.cpp
+- [[Config]] - code - apps/service/service.h
+- [[ServiceService()]] - code - apps/service/service.cpp
+- [[gpu]] - code - apps/service/service.h
+- [[listen]] - code - apps/service/service.h
+- [[most_bytes]] - code - apps/service/service.h
+- [[port_1]] - code - apps/service/service.h
+- [[size_t_18]] - code
+- [[string_32]] - code
+- [[threads]] - code - apps/service/service.h
+- [[web_1]] - code - apps/service/service.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,23 +36,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 7]]
-- 24 edges to [[_COMMUNITY_Community 284]]
-- 21 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 371]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 230]]
 
 ## Top bridge nodes
-- [[reader_assembly.cpp]] - degree 25, connects to 9 communities
-- [[Readerplacement_from_relationship()]] - degree 18, connects to 4 communities
-- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
-- [[dot-use()_6]] - degree 25, connects to 3 communities
-- [[Readerresolve_usage()]] - degree 11, connects to 3 communities
+- [[Config]] - degree 12, connects to 2 communities
+- [[dot-stop()]] - degree 3, connects to 2 communities
+- [[dot-Impl()_1]] - degree 3, connects to 1 community
+- [[dot-stop()_1]] - degree 3, connects to 1 community
+- [[ServiceService()]] - degree 3, connects to 1 community

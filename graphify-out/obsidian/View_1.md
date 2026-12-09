@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 255"
+community: "Community 211"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_211
 ---
 
 # View
@@ -37,26 +37,26 @@ struct View {
 - [[Step]] - `references` [EXTRACTED]
 - [[active_in()]] - `references` [EXTRACTED]
 - [[all_steps()]] - `references` [EXTRACTED]
-- [[cell_4]] - `defines` [EXTRACTED]
-- [[centre_2]] - `defines` [EXTRACTED]
+- [[cell_2]] - `defines` [EXTRACTED]
+- [[centre_1]] - `defines` [EXTRACTED]
 - [[close_look()]] - `references` [EXTRACTED]
 - [[count_7]] - `defines` [EXTRACTED]
 - [[edge_count]] - `defines` [EXTRACTED]
-- [[edges_4]] - `defines` [EXTRACTED]
+- [[edges_3]] - `defines` [EXTRACTED]
 - [[evaluate()_2]] - `references` [EXTRACTED]
 - [[finish()]] - `references` [EXTRACTED]
 - [[grown_1]] - `defines` [EXTRACTED]
 - [[in_space()]] - `references` [EXTRACTED]
 - [[map_11]] - `defines` [EXTRACTED]
 - [[map_cell()]] - `references` [EXTRACTED]
-- [[point()_1]] - `references` [EXTRACTED]
+- [[point()]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `references` [EXTRACTED]
-- [[run()_3]] - `references` [EXTRACTED]
-- [[spaces_1]] - `defines` [EXTRACTED]
+- [[run()_4]] - `references` [EXTRACTED]
+- [[spaces]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_of()_1]] - `references` [EXTRACTED]
 - [[step_at()]] - `references` [EXTRACTED]
-- [[steps_3]] - `defines` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[steps_2]] - `defines` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_211

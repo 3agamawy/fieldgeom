@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 34"
-location: "L113"
+community: "Community 48"
+location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_48
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:113)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:369](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:369)
 
 ```cpp
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[Group_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_48

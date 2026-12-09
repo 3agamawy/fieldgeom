@@ -20,7 +20,7 @@ Where its members come from:
 - [[r_2]] - code - src/compile/formula_edges.cpp
 - [[radius_5]] - code - src/compile/formula_edges.cpp
 - [[round_2]] - code - src/compile/formula_edges.cpp
-- [[z_14]] - code - src/compile/formula_edges.cpp
+- [[z_12]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 

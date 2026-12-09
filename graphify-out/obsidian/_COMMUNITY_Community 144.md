@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 15
 ---
 
 # Community 144
 
-**Members:** 22 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Box()_1]] - code - tests/spline_test.cpp
-- [[dot-Ring()]] - code - tests/spline_test.cpp
-- [[dot-with()]] - code - tests/spline_test.cpp
-- [[Box]] - code - tests/spline_test.cpp
-- [[Ring]] - code - tests/spline_test.cpp
-- [[a_1]] - code - tests/spline_test.cpp
-- [[all_diagnostics()]] - code - tests/spline_test.cpp
-- [[b]] - code - tests/spline_test.cpp
-- [[circle()]] - code - tests/spline_test.cpp
-- [[count_at()]] - code - tests/spline_test.cpp
-- [[curve_4]] - code - tests/spline_test.cpp
-- [[curve_5]] - code - tests/spline_test.cpp
-- [[find_curve()]] - code - tests/spline_test.cpp
-- [[import_text()]] - code - tests/spline_test.cpp
-- [[read_file()_1]] - code - tests/spline_test.cpp
-- [[replace_all()]] - code - tests/spline_test.cpp
-- [[string_15]] - code
-- [[text_1]] - code - tests/spline_test.cpp
-- [[text_2]] - code - tests/spline_test.cpp
+- [[dot-index()]] - code - apps/fg/view.h
+- [[dot-list()_3]] - code - apps/fg/view.h
+- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
+- [[PatchTable]] - code - apps/fg/view.h
+- [[PatchTableindex()]] - code - apps/fg/view_slices.cpp
+- [[face_5]] - code - include/fieldgeom/eval/evaluator.h
+- [[instance_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[map_4]] - code
+- [[node_6]] - code - include/fieldgeom/eval/evaluator.h
+- [[tuple]] - code
+- [[uint32_t_19]] - code
+- [[uint32_t_20]] - code
 - [[uint64_t_8]] - code
-- [[vertex_2]] - code - tests/spline_test.cpp
-- [[was]] - code - tests/spline_test.cpp
+- [[uint64_t_9]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,17 +38,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 291]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 359]]
+- 4 edges to [[_COMMUNITY_Community 199]]
+- 2 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 210]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[count_at()]] - degree 6, connects to 4 communities
-- [[all_diagnostics()]] - degree 5, connects to 4 communities
-- [[find_curve()]] - degree 5, connects to 4 communities
-- [[Ring]] - degree 10, connects to 3 communities
-- [[circle()]] - degree 5, connects to 3 communities
+- [[PatchId]] - degree 21, connects to 13 communities
+- [[PatchTable]] - degree 12, connects to 3 communities
+- [[PatchTableindex()]] - degree 4, connects to 1 community
+- [[dot-list()_3]] - degree 4, connects to 1 community
+- [[vector_24]] - degree 4, connects to 1 community

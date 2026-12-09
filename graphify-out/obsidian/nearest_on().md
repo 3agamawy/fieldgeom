@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 17"
-location: "L182"
+community: "Community 322"
+location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_322
 ---
 
 # nearest_on()
@@ -14,24 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:182](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:182)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:370](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:370)
 
 ```cpp
-// The point of an edge nearest to p, whatever the edge's curve.
-inline Nearest nearest_on(const FaceSet::Data& d, const PEdge& e, const Vec3& p) {
-  return e.pieces == kNoIndex ? nearest_on(e.st, p) : nearest_on(d.curves[e.pieces], p);
+Nearest nearest_on(const Stretch& st, const Vec3& p) {
+  switch (st.kind) {
+    case CurveKind::Line:
+      return nearest_on_line(st, IVec3(p));
+    case CurveKind::Circle:
+      return nearest_on_circle(st, IVec3(p));
+    default:
+      return nearest_on_ellipse(st, IVec3(p));
+  }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
 - [[Nearest_4]] - `references` [EXTRACTED]
-- [[PEdge]] - `references` [EXTRACTED]
+- [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[follow_ray()]] - `calls` [INFERRED]
-- [[near_of()]] - `calls` [INFERRED]
-- [[nearest_on()]] - `calls` [EXTRACTED]
+- [[edge()]] - `calls` [INFERRED]
+- [[expect_nearest()]] - `calls` [INFERRED]
+- [[kernel.cpp]] - `contains` [EXTRACTED]
+- [[nearest_on_circle()]] - `calls` [EXTRACTED]
+- [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
+- [[nearest_on_line()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_322

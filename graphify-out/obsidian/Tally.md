@@ -42,6 +42,6 @@ struct Tally {
 - [[uint32_t_63]] - `references` [EXTRACTED]
 - [[uint8_t_6]] - `references` [EXTRACTED]
 - [[unknown_5]] - `defines` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_342

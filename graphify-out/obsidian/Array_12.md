@@ -1,12 +1,11 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: ""
 type: "code"
-community: "Community 352"
-location: "L19"
+community: "Community 225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_352
+  - community/Community_225
 ---
 
 # Array
@@ -14,14 +13,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:19)
-
-```cpp
-  enum class Type : std::uint8_t { Null, Bool, Number, String, Array, Object };
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Type]] - `case_of` [EXTRACTED]
+- [[Level]] - `references` [EXTRACTED]
+- [[Tree]] - `references` [EXTRACTED]
+- [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[brepfingerprint.cpp]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
+- [[curves.cpp]] - `imports` [EXTRACTED]
+- [[engine_race.cpp]] - `imports` [EXTRACTED]
+- [[faces.cpp]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
+- [[graph.h]] - `imports` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `imports` [EXTRACTED]
+- [[mesh_test.cpp]] - `imports` [EXTRACTED]
+- [[own_frame.cpp]] - `imports` [EXTRACTED]
+- [[primitive.h]] - `imports` [EXTRACTED]
+- [[reader_test.cpp]] - `imports` [EXTRACTED]
+- [[schema.h]] - `imports` [EXTRACTED]
+- [[sha256.h]] - `imports` [EXTRACTED]
+- [[shape.cpp]] - `imports` [EXTRACTED]
+- [[stl.cpp]] - `imports` [EXTRACTED]
+- [[surface.cpp]] - `imports` [EXTRACTED]
+- [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_352
+#graphify/code #graphify/EXTRACTED #community/Community_225

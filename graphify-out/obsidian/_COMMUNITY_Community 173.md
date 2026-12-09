@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 14
 ---
 
 # Community 173
 
-**Members:** 18 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_8]] - code
-- [[Edge_9]] - code
-- [[conic_polyline()]] - code - src/brep/tessellate.cpp
-- [[cut()]] - code - src/brep/tessellate.cpp
-- [[distance_to_chord()]] - code - src/brep/tessellate.cpp
-- [[edge_polyline()]] - code - src/brep/tessellate.cpp
-- [[high()]] - code - src/brep/tessellate.cpp
-- [[is_closed()]] - code - src/brep/tessellate.cpp
-- [[low()]] - code - src/brep/tessellate.cpp
-- [[parameter_of()_1]] - code - src/brep/tessellate.cpp
-- [[point_at()_1]] - code - src/brep/tessellate.cpp
-- [[point_on()]] - code - src/brep/tessellate.cpp
-- [[spline_polyline()]] - code - src/brep/tessellate.cpp
-- [[steps_along()]] - code - src/brep/tessellate.cpp
-- [[stretch()]] - code - src/brep/tessellate.cpp
-- [[tessellate.cpp]] - code - src/brep/tessellate.cpp
-- [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_36]] - code
+- [[dot-__init__()_5]] - code - tools/express_attrs.py
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()]] - code - tools/express_attrs.py
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()_2]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,22 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 55]]
-- 8 edges to [[_COMMUNITY_Community 70]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 190]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 347]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[point_on()]] - degree 14, connects to 7 communities
-- [[tessellate.cpp]] - degree 25, connects to 5 communities
-- [[steps_along()]] - degree 9, connects to 5 communities
-- [[point_at()_1]] - degree 13, connects to 2 communities
-- [[edge_polyline()]] - degree 11, connects to 2 communities
+- [[express_attrs.py]] - degree 14, connects to 3 communities

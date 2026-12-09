@@ -37,7 +37,7 @@ std::size_t settle(const FaceSet& set, std::span<const Ball> body, const Poses& 
 - [[on_threads()]] - `calls` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
-- [[size_t_35]] - `references` [EXTRACTED]
-- [[span_20]] - `references` [EXTRACTED]
+- [[size_t_36]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

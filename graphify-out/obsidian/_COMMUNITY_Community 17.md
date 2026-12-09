@@ -1,11 +1,11 @@
 ---
 type: community
-members: 69
+members: 76
 ---
 
 # Community 17
 
-**Members:** 69 nodes
+**Members:** 76 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -39,14 +39,16 @@ Where its members come from:
 - [[FaceSetQuery]] - code - include/fieldgeom/brep/face_set.h
 - [[Foot_5]] - code
 - [[Hit]] - code - src/brep/face_set.cpp
+- [[NearEdges]] - code - src/brep/face_set_build.cpp
 - [[Nearest_3]] - code
-- [[Nearest_4]] - code
+- [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
 - [[Scratch_1]] - code - src/brep/face_set.cpp
 - [[beside()_1]] - code - src/brep/face_set.cpp
 - [[boundary_at()]] - code - src/brep/face_set.cpp
 - [[box_distance()]] - code - src/brep/face_set.cpp
 - [[by_rays()]] - code - src/brep/face_set.cpp
 - [[count_3]] - code - src/brep/face_set.cpp
+- [[edge()]] - code - bench/freeform_trial.cpp
 - [[edge_sign()]] - code - src/brep/face_set.cpp
 - [[edge_stack]] - code - src/brep/face_set.cpp
 - [[face_8]] - code - src/brep/face_set.cpp
@@ -56,6 +58,7 @@ Where its members come from:
 - [[first_1]] - code - src/brep/face_set.cpp
 - [[follow_ray()]] - code - src/brep/face_set.cpp
 - [[foot_6]] - code - src/brep/face_set.cpp
+- [[for_edges()]] - code - src/brep/face_set_data.h
 - [[gaps_here]] - code - include/fieldgeom/brep/face_set.h
 - [[hierarchy]] - code - include/fieldgeom/brep/face_set.h
 - [[hit_face()]] - code - src/brep/face_set.cpp
@@ -63,10 +66,12 @@ Where its members come from:
 - [[in_4]] - code - src/brep/face_set.cpp
 - [[interior]] - code - src/brep/face_set.cpp
 - [[met]] - code - src/brep/face_set.cpp
-- [[near_4]] - code - src/brep/face_set.cpp
+- [[near_4]] - code - src/brep/face_set_build.cpp
+- [[near_5]] - code - src/brep/face_set.cpp
 - [[near_of()]] - code - src/brep/face_set.cpp
 - [[near_stamp]] - code - src/brep/face_set.cpp
-- [[nearest_on()]] - code - src/brep/face_set_data.h
+- [[only]] - code - include/fieldgeom/brep/bezier.h
+- [[pair_4]] - code
 - [[ray]] - code - src/brep/face_set.cpp
 - [[rays_only]] - code - include/fieldgeom/brep/face_set.h
 - [[reach_2]] - code - src/brep/face_set.cpp
@@ -77,12 +82,14 @@ Where its members come from:
 - [[stamp]] - code - src/brep/face_set.cpp
 - [[through]] - code - src/brep/face_set.cpp
 - [[try_edges()]] - code - src/brep/face_set.cpp
-- [[uint32_t_24]] - code
-- [[unique_ptr_3]] - code
-- [[uses_3]] - code - src/brep/face_set.cpp
-- [[vector_34]] - code
+- [[uint32_t_28]] - code
+- [[unique_ptr_5]] - code
+- [[uses_2]] - code - src/brep/face_set.cpp
+- [[vector_37]] - code
 - [[vertex_sign()]] - code - src/brep/face_set.cpp
 - [[walk_1]] - code - include/fieldgeom/brep/face_set.h
+- [[way_1]] - code - include/fieldgeom/brep/bezier.h
+- [[ways]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -92,21 +99,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 12]]
+- 20 edges to [[_COMMUNITY_Community 12]]
 - 16 edges to [[_COMMUNITY_Community 28]]
-- 11 edges to [[_COMMUNITY_Community 322]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 151]]
+- 12 edges to [[_COMMUNITY_Community 322]]
+- 9 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 151]]
 - 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 264]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 140]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 264]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 297]]
-- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 158]]
 - 2 edges to [[_COMMUNITY_Community 20]]
 - 2 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 69]]
@@ -114,14 +122,13 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 77]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 238]]
 
 ## Top bridge nodes
 - [[FaceSet_1]] - degree 36, connects to 14 communities
 - [[face_normal()]] - degree 11, connects to 7 communities
 - [[FaceSeteval()]] - degree 26, connects to 6 communities
-- [[follow_ray()]] - degree 20, connects to 6 communities
-- [[face_set.cpp]] - degree 29, connects to 4 communities
+- [[follow_ray()]] - degree 18, connects to 6 communities
+- [[edge()]] - degree 6, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 210"
+community: "Community 86"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/Community_86
 ---
 
 # kTooLong
@@ -24,4 +24,4 @@ enum Reason : std::uint32_t { kTooLong = 1, kTooCoarse = 2 };  // the list, the 
 ## Connections
 - [[Reason]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_210
+#graphify/code #graphify/EXTRACTED #community/Community_86

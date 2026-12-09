@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L399"
+location: "L402"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::gaps_near` · in [[face_set.cpp]] · [src/brep/face_set.cpp:399](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:399)
+`fg::brep::FaceSet::gaps_near` · in [[face_set.cpp]] · [src/brep/face_set.cpp:402](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:402)
 
 ```cpp
 double FaceSet::gaps_near(const Vec3& p, double upper) const {

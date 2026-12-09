@@ -48,15 +48,16 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 128]]
 - 3 edges to [[_COMMUNITY_Community 138]]
 - 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 172]]
 - 1 edge to [[_COMMUNITY_Community 237]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
 - [[XFile]] - degree 18, connects to 5 communities
 - [[vector_4]] - degree 10, connects to 5 communities
+- [[expect_diagnostics()]] - degree 6, connects to 4 communities
 - [[TEST_P()]] - degree 9, connects to 3 communities
-- [[expect_diagnostics()]] - degree 6, connects to 3 communities
 - [[expect_accounting()]] - degree 4, connects to 3 communities

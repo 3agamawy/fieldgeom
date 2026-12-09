@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 140"
+community: "Community 95"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_95
 ---
 
 # PatchExport
@@ -116,13 +116,13 @@ class PatchExport {
 - [[dot-spread()]] - `method` [EXTRACTED]
 - [[dot-up()_1]] - `method` [EXTRACTED]
 - [[Box_2]] - `contains` [EXTRACTED]
-- [[Cubic]] - `contains` [EXTRACTED]
+- [[Cubic_1]] - `contains` [EXTRACTED]
 - [[Range_2]] - `contains` [EXTRACTED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[kDeepest]] - `defines` [EXTRACTED]
-- [[kFit]] - `defines` [EXTRACTED]
+- [[kDeepest_3]] - `defines` [EXTRACTED]
+- [[kFit_1]] - `defines` [EXTRACTED]
 - [[kMost_2]] - `defines` [EXTRACTED]
-- [[kUneven]] - `defines` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[kUneven_1]] - `defines` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_95

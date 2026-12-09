@@ -37,7 +37,7 @@ tags:
 
 ## Connections
 - [[dot-cut()_1]] - `calls` [EXTRACTED]
-- [[Cubic_1]] - `references` [EXTRACTED]
+- [[Cubic]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[Range_3]] - `references` [EXTRACTED]
 

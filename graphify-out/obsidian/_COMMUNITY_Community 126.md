@@ -19,11 +19,11 @@ Where its members come from:
 - [[angle]] - code - tests/reader_test.cpp
 - [[curves_1]] - code - tests/reader_test.cpp
 - [[edges_1]] - code - tests/reader_test.cpp
-- [[faces_2]] - code - tests/reader_test.cpp
-- [[id_4]] - code - tests/reader_test.cpp
+- [[faces_3]] - code - tests/reader_test.cpp
+- [[id_2]] - code - tests/reader_test.cpp
 - [[length]] - code - tests/reader_test.cpp
 - [[measured]] - code - tests/reader_test.cpp
-- [[name_8]] - code - tests/reader_test.cpp
+- [[name_6]] - code - tests/reader_test.cpp
 - [[p_1]] - code - tests/reader_test.cpp
 - [[solids_2]] - code - tests/reader_test.cpp
 - [[stated]] - code - tests/reader_test.cpp

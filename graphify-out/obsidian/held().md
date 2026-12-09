@@ -29,7 +29,7 @@ FG_HD R held(R v, R lo, R hi) {
 - [[dot-beats_box()]] - `calls` [EXTRACTED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[grow()_3]] - `calls` [INFERRED]
+- [[grow()_2]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

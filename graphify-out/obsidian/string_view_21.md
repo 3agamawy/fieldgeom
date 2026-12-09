@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[lower()]] - `references` [EXTRACTED]
-- [[si_exponent()]] - `references` [EXTRACTED]
+- [[Readerknots_of()]] - `references` [EXTRACTED]
+- [[Readersurface_box()]] - `references` [EXTRACTED]
+- [[Readerswept()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

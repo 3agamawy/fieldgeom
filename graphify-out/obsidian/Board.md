@@ -40,7 +40,7 @@ struct Board {
 - [[keep_nearest()]] - `references` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
 - [[low_1]] - `defines` [EXTRACTED]
-- [[nearest_9]] - `defines` [EXTRACTED]
+- [[nearest_7]] - `defines` [EXTRACTED]
 - [[open_9]] - `defines` [EXTRACTED]
 - [[open_count]] - `defines` [EXTRACTED]
 - [[open_room]] - `defines` [EXTRACTED]

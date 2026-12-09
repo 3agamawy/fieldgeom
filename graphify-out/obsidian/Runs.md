@@ -32,11 +32,11 @@ struct Runs {
 - [[Ball]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
-- [[body_1]] - `defines` [EXTRACTED]
+- [[body_2]] - `defines` [EXTRACTED]
 - [[make_runs()]] - `references` [EXTRACTED]
-- [[poses]] - `defines` [EXTRACTED]
+- [[poses_1]] - `defines` [EXTRACTED]
 - [[scores]] - `defines` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

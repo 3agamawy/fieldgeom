@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 30"
-location: "L179"
+community: "Community 247"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_247
 ---
 
 # TEST()
@@ -14,50 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:179](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:172](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:172)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Kernel.NearestPointOfASegmentAnArcAndAnEllipticalArc`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
-- [`Kernel.NearestPointAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:195)
-- [`Kernel.TheBoxOfAStretchHoldsItAndIsNoBoxOfTheWholeCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:225)
-- [`Kernel.ADirectionIsOnAStretchOrNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:245)
-- [`Kernel.RootsOfAPolynomialAreAllEnclosed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:281)
-- [`Kernel.FootPointsOfTheFiveSurfaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:443)
-- [`Kernel.FootPointsAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:461)
-- [`Kernel.NormalsAtSurfacePoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:495)
-- [`Kernel.RaysCrossSurfacesWhereTheImplicitFunctionChangesSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:525)
-- [`Kernel.ARayMayStartOnASurfaceWhenTheCallerAsks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:589): A ray that starts on a surface is refused, unless the caller asks to be told: then the crossing at the start is reported and left out of the list, and what it means is the caller's to decide (the face set looks at the face there).
+- [`Boundary.EveryDesignAgreesWithItsFormula`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:172)
+- [`Boundary.APocketDrawnInPiecesBecomesOneShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:191): Pockets that are drawn as boxes, cylinders, rings and balls become one shape in the formula, in whatever direction they go, and its answers are those of the table. With one piece a little off they stay as they are drawn, and are right too.
+- [`Boundary.ManyDesignsAreScoredByTheirFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:328): Designs on the GPU by their formulas alone, many at once, with a solid beside them whose bricks were made before: the GPU gives the bits of the processor, and the true least clearance of every motion is where its score says.
+- [`Boundary.AChangedSizeGivesTheSameTableAsStartingOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:521): A design with one size changed, again and again: with what is remembered from the version before, and on several threads, the table is the one that a fresh start gives, to the last bit.
+- [`Boundary.EdgesWithoutAClosedFormAreFitted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:580): Edges that are no line, circle or ellipse: two holes of different size that cross, a hole beside a ball, and a wall that cuts a ring.
+- [`Boundary.ADesignGivesTheDistancesOfItsStepVersion`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:603): The pass mark of the item: no wrong answer against the STEP version of the same part, which Open CASCADE wrote, and a distance within 0.001 mm at 99% of the points or more.
+- [`Boundary.ATableOfARandomDesignIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:693): A design may be refused, but a table that is given must be right.
+- [`Boundary.AFaceThatCannotBeEvaluatedLeavesTheRest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:782): Number 332 of them has a face that cannot be evaluated. The table is kept, and near that face the engine says no less than the formula does. The picture has no hole there.
+- [`Boundary.ADesignWithoutATableSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:833)
 <!-- context:end -->
 
 ## Connections
-- [[ADirectionIsOnAStretchOrNot]] - `references` [EXTRACTED]
-- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - `references` [EXTRACTED]
-- [[FootPointsAtSpecialPositions]] - `references` [EXTRACTED]
-- [[FootPointsOfTheFiveSurfaces]] - `references` [EXTRACTED]
-- [[Kernel]] - `references` [EXTRACTED]
-- [[NearestPointAtSpecialPositions]] - `references` [EXTRACTED]
-- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - `references` [EXTRACTED]
-- [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]
-- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
-- [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
-- [[TheBoxOfAStretchHoldsItAndIsNoBoxOfTheWholeCurve]] - `references` [EXTRACTED]
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[dot-plate()]] - `calls` [INFERRED]
+- [[AChangedSizeGivesTheSameTableAsStartingOver]] - `references` [EXTRACTED]
+- [[ADesignGivesTheDistancesOfItsStepVersion]] - `references` [EXTRACTED]
+- [[ADesignWithoutATableSaysWhy]] - `references` [EXTRACTED]
+- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - `references` [EXTRACTED]
+- [[APocketDrawnInPiecesBecomesOneShape]] - `references` [EXTRACTED]
+- [[ATableOfARandomDesignIsRight]] - `references` [EXTRACTED]
+- [[Boundary_1]] - `references` [EXTRACTED]
+- [[EdgesWithoutAClosedFormAreFitted]] - `references` [EXTRACTED]
+- [[EveryDesignAgreesWithItsFormula]] - `references` [EXTRACTED]
+- [[ManyDesignsAreScoredByTheirFormulas]] - `references` [EXTRACTED]
+- [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[expect_foot()]] - `calls` [EXTRACTED]
-- [[expect_nearest()]] - `calls` [EXTRACTED]
-- [[implicit()]] - `calls` [EXTRACTED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [EXTRACTED]
-- [[normal_at()]] - `calls` [INFERRED]
-- [[on_stretch()]] - `calls` [INFERRED]
-- [[poly()]] - `calls` [EXTRACTED]
-- [[prepare()]] - `calls` [INFERRED]
-- [[random_case()]] - `calls` [EXTRACTED]
-- [[random_direction()_1]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[random_surface()]] - `calls` [EXTRACTED]
-- [[ray_hits()]] - `calls` [INFERRED]
-- [[roots()]] - `calls` [INFERRED]
+- [[boundary_test.cpp]] - `contains` [EXTRACTED]
+- [[design()]] - `calls` [EXTRACTED]
+- [[points_around()]] - `calls` [EXTRACTED]
+- [[put()_2]] - `calls` [INFERRED]
+- [[random_design()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_247

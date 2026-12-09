@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 230 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 233 lines
 
 Recent commits:
 
+- 2026-12-09 · `6b8eab316` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
 - 2026-12-09 · `85b5dd79b` · Docs: the viewer fixes' report, task list, runbook and P4 spec
 - 2026-12-08 · `bfaa854ab` · docs: P4 web viewer, what it must do and its pass marks
 - 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `fa6715c34` · Race again with designs answered by their formulas
-- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
-- and 33 earlier
+- and 34 earlier
 
 ### Full text
 
@@ -238,6 +238,9 @@ None of these blocks P1 or P2.
   to $45 together
 - [x] P5. Freeform faces, on the processor (`reports/FREEFORM.md`). Open: the search on the GPU itself
 - [ ] P6. Hardening on real files
+  - [ ] Memory for large parts: the bricks of a large part are built whole before they are split
+    (item 4), so their peak does not fit beside other programs; build them part by part, with finer
+    cells and buffers that grow only as needed. Agreed on 2026-12-09 to leave this for P6
 - [ ] GATE 1. Stop for your review of Phase 1
 
 ##### Phase 2: cuts (only after you approve Phase 1)

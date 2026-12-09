@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L477"
+location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:477)
+`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:480](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:480)
 
 ```cpp
 FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
@@ -27,11 +27,14 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   }
   Scratch& s = scratch_for(d);
 
-  // Every face that may hold the nearest point.
+  // Every face that may hold the nearest point. The file's gaps can hide which of two features is
+  // the nearer by up to twice what they add to each distance: every face and edge within that of
+  // the nearest is asked for the side, so that two that disagree leave it to the rays.
+  const double band = 2.0 * (d.slack + 64.0 * 2.3e-16 * norm(p));
   double best = kInf;
   const auto visit = [&](std::uint32_t index, bool prune) {
     const double reach = box_distance(d.faces[index].box, p);
-    if (prune && reach > best) {
+    if (prune && reach > best + band) {
       return;
     }
     Hit h = hit_face(d, s, index, p, best);
@@ -43,7 +46,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
     while (!s.stack.empty()) {
       const Node& node = d.nodes[s.stack.back()];
       s.stack.pop_back();
-      if (box_distance(node.box, p) > best) {
+      if (box_distance(node.box, p) > best + band) {
         continue;
       }
       if (node.child[0] == kNoIndex) {
@@ -70,7 +73,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   // the order of the faces. Which faces were looked at beyond those does not matter, so the
   // hierarchy cannot change a single bit of the answer.
   s.hits.erase(
-      std::remove_if(s.hits.begin(), s.hits.end(), [&](const Hit& h) { return h.reach > best; }),
+      std::remove_if(s.hits.begin(), s.hits.end(), [&](const Hit& h) { return h.reach > best + band; }),
       s.hits.end());
   std::sort(s.hits.begin(), s.hits.end(),
             [](const Hit& a, const Hit& b) { return a.face < b.face; });
@@ -80,7 +83,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   const Hit* winner = nullptr;
   std::uint32_t winning_edge = kNoIndex;
   for (Hit& h : s.hits) {
-    lo = std::min(lo, finish_hit(d, s, p, best, h));
+    lo = std::min(lo, finish_hit(d, s, p, best, best + band, h));
     if (h.in == Tri::Yes && h.foot.distance.hi() < won) {
       won = h.foot.distance.hi();
       winner = &h;
@@ -94,11 +97,8 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
         winner = &h;
         winning_edge = edge;
       }
-    }
-  }
-  if (winner == nullptr) {
 ```
-*… 159 more lines: [src/brep/face_set.cpp:477-715](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:477)*
+*… 162 more lines: [src/brep/face_set.cpp:480-721](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:480)*
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 308"
+community: "Community 286"
 location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/Community_286
 ---
 
 # search()
@@ -71,8 +71,8 @@ bool search(const Part& part, const std::vector<Query>& points, std::vector<Answ
 - [[Query]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[since()_4]] - `calls` [EXTRACTED]
-- [[string_67]] - `references` [EXTRACTED]
-- [[vector_81]] - `references` [EXTRACTED]
+- [[since()_5]] - `calls` [EXTRACTED]
+- [[string_65]] - `references` [EXTRACTED]
+- [[vector_73]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_308
+#graphify/code #graphify/EXTRACTED #community/Community_286

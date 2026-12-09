@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 13
 ---
 
 # Community 187
 
-**Members:** 17 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_6]] - code
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_11]] - code
-- [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_7]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[path_6]] - code
-- [[read_file()_2]] - code - tests/cli_test.cpp
-- [[scene_12]] - code - tests/cli_test.cpp
-- [[shape()_1]] - code - tests/cli_test.cpp
-- [[shared_ptr_12]] - code
-- [[string_30]] - code
-- [[unique_ptr_6]] - code
-- [[without_a_box()]] - code - tests/cli_test.cpp
+- [[Score]] - code - include/fieldgeom/brep/brick_score.h
+- [[at_least]] - code - include/fieldgeom/brep/brick_score.h
+- [[ball_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[bound_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[clearance]] - code - include/fieldgeom/brep/brick_score.h
+- [[face_9]] - code - include/fieldgeom/brep/brick_score.h
+- [[gouging]] - code - include/fieldgeom/brep/brick_score.h
+- [[gx]] - code - include/fieldgeom/brep/brick_score.h
+- [[gy]] - code - include/fieldgeom/brep/brick_score.h
+- [[gz]] - code - include/fieldgeom/brep/brick_score.h
+- [[pose_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[solid_5]] - code - include/fieldgeom/brep/brick_score.h
+- [[unsure_1]] - code - include/fieldgeom/brep/brick_score.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +36,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 225]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 261]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 111]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 131]]
 
 ## Top bridge nodes
-- [[json_number()]] - degree 4, connects to 3 communities
-- [[load()]] - degree 6, connects to 2 communities
-- [[load_path()]] - degree 6, connects to 2 communities
-- [[without_a_box()]] - degree 6, connects to 2 communities
-- [[data()_1]] - degree 5, connects to 2 communities
+- [[Score]] - degree 29, connects to 8 communities

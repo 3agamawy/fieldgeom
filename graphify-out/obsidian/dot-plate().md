@@ -65,9 +65,9 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:135](vscode://file/C:
 ## Connections
 - [[dot-add()_10]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
-- [[Shape_16]] - `references` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[uint32_t_54]] - `references` [EXTRACTED]
 

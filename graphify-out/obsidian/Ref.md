@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 207"
+community: "Community 258"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_258
 ---
 
 # Ref
@@ -38,27 +38,27 @@ struct Ref {
 ## Connections
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_16]] - `defines` [EXTRACTED]
+- [[at_21]] - `defines` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
 - [[curve()_1]] - `references` [EXTRACTED]
 - [[first_6]] - `defines` [EXTRACTED]
-- [[function_5]] - `references` [EXTRACTED]
+- [[function_7]] - `references` [EXTRACTED]
 - [[hyperbola_ref()]] - `references` [EXTRACTED]
-- [[pair_4]] - `references` [EXTRACTED]
+- [[pair_6]] - `references` [EXTRACTED]
 - [[parabola_ref()]] - `references` [EXTRACTED]
-- [[pieces_2]] - `defines` [EXTRACTED]
+- [[pieces_3]] - `defines` [EXTRACTED]
 - [[pts]] - `defines` [EXTRACTED]
 - [[query_point()]] - `references` [EXTRACTED]
 - [[sample()]] - `references` [EXTRACTED]
 - [[size_6]] - `defines` [EXTRACTED]
-- [[size_t_19]] - `references` [EXTRACTED]
+- [[size_t_30]] - `references` [EXTRACTED]
 - [[spans]] - `defines` [EXTRACTED]
 - [[spline_ref()]] - `references` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
 - [[to_ref]] - `defines` [EXTRACTED]
 - [[ts]] - `defines` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 - [[what_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_258

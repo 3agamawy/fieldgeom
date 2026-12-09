@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 95"
+community: "Community 39"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_39
 ---
 
 # chunks()
@@ -23,10 +23,10 @@ FG_HD u32 chunks(u32 n) { return (n + kChunk - 1) / kChunk; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_7]] - `references` [EXTRACTED]
-- [[FG_HD_8]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[grow()_3]] - `calls` [EXTRACTED]
+- [[grow()_2]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_39

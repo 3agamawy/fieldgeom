@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L350"
+location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:350](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:350)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:353)
 
 ```cpp
 // Looks for a place next to q, the place of the surface nearest to p, that is on the other side of

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 308"
+community: "Community 286"
 location: "L392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/Community_286
 ---
 
 # .room()
@@ -30,6 +30,6 @@ in [[freeform_trial.cu]] · [bench/freeform_trial.cu:392](vscode://file/C:/Users
 ## Connections
 - [[dot-copy()_1]] - `calls` [EXTRACTED]
 - [[Memory_2]] - `method` [EXTRACTED]
-- [[size_t_38]] - `references` [EXTRACTED]
+- [[size_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_308
+#graphify/code #graphify/EXTRACTED #community/Community_286

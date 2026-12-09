@@ -18,6 +18,7 @@ File [tools/gentle.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gentle.p
 
 Recent commits:
 
+- 2026-12-09 · `6b8eab316` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
 - 2026-12-07 · `826e5e19a` · tools: gentle.ps1 takes 8 processors and leaves whole cores free
 - 2026-12-07 · `1540b687a` · tools: gentle.ps1 runs a command with few processors and a memory cap
 
@@ -38,7 +39,7 @@ Recent commits:
 > $ErrorActionPreference = 'Stop'
 > if ($args.Count -eq 0) { throw 'Give a command to run.' }
 > $processors = $env:FG_GENTLE_PROCESSORS ? [int]$env:FG_GENTLE_PROCESSORS : 8
-> $gigabytes = $env:FG_GENTLE_GB ? [double]$env:FG_GENTLE_GB : 5
+> $gigabytes = $env:FG_GENTLE_GB ? [double]$env:FG_GENTLE_GB : 10
 >
 > # Always leave 3 GB for everything else.
 > $free = (Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1MB

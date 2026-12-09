@@ -25,7 +25,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:978](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_3]] - `calls` [EXTRACTED]
+- [[dot-__init__()_7]] - `calls` [EXTRACTED]
 - [[dot-context()]] - `calls` [EXTRACTED]
 - [[dot-direction()_1]] - `calls` [EXTRACTED]
 - [[dot-placement()]] - `calls` [EXTRACTED]

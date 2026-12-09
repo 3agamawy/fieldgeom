@@ -28,9 +28,9 @@ Where its members come from:
 - [[dot-vector()]] - code - src/brep/fingerprint_text.cpp
 - [[Line]] - code - src/brep/fingerprint_text.cpp
 - [[s_]] - code - src/brep/fingerprint_text.cpp
-- [[size_t_8]] - code
+- [[size_t_10]] - code
 - [[string_view_5]] - code
-- [[uint32_t_13]] - code
+- [[uint32_t_15]] - code
 
 ## Live Query (requires Dataview plugin)
 

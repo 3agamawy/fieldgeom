@@ -1,12 +1,12 @@
 ---
-source_file: "tests/determinism_test.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 44"
-location: "L80"
+community: "Community 67"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_67
 ---
 
 # put()
@@ -14,30 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[determinism_test.cpp]] · [tests/determinism_test.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:80)
+in [[service.cpp]] · [apps/service/service.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:99)
 
 ```cpp
-// Numbers go into the digest byte by byte, lowest first, so that it does not depend on how the
-// machine stores them.
-void put(fg::Sha256& h, std::uint64_t v) {
-  std::uint8_t bytes[8];
-  for (int i = 0; i < 8; ++i) {
-    bytes[i] = static_cast<std::uint8_t>(v >> (8 * i));
-  }
-  h.update(bytes);
+void put(JsonWriter& w, const Vec3& v) {
+  w.begin_array(true).exact(v.x).exact(v.y).exact(v.z).end_array();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `references` [EXTRACTED]
-- [[Sha256]] - `references` [EXTRACTED]
-- [[Status_10]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[JsonWriter]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[determinism_test.cpp]] - `contains` [EXTRACTED]
-- [[digest_of()]] - `calls` [EXTRACTED]
-- [[put()_3]] - `calls` [EXTRACTED]
-- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[map_pack()]] - `calls` [EXTRACTED]
+- [[service.cpp]] - `contains` [EXTRACTED]
+- [[view_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_67

@@ -17,13 +17,13 @@ Where its members come from:
 - [[AXES]] - code - apps/web/src/workspace.tsx
 - [[BOUND_2]] - code - apps/web/src/look.ts
 - [[CAP]] - code - apps/web/src/look.ts
-- [[CLOSED_5]] - code - apps/web/src/data.ts
+- [[CLOSED_3]] - code - apps/web/src/data.ts
 - [[Camera]] - code - apps/web/src/viewport.ts
 - [[Chosen_1]] - code - apps/web/src/viewport.ts
 - [[Cut]] - code - apps/web/src/viewport.ts
 - [[FaceNumbers]] - code - apps/web/src/data.ts
 - [[HUE_GLSL]] - code - apps/web/src/look.ts
-- [[INSIDE_2]] - code - apps/web/src/look.ts
+- [[INSIDE_1]] - code - apps/web/src/look.ts
 - [[Instance_1]] - code - apps/web/src/data.ts
 - [[Kept_2]] - code - apps/web/src/workspace.tsx
 - [[LAYERS]] - code - apps/web/src/viewport.ts
@@ -42,7 +42,7 @@ Where its members come from:
 - [[Sample_3]] - code - apps/web/src/data.ts
 - [[Spot_1]] - code - apps/web/src/workspace.tsx
 - [[bound()]] - code - apps/web/src/look.ts
-- [[closed_6]] - code - apps/web/src/workspace.tsx
+- [[closed_4]] - code - apps/web/src/workspace.tsx
 - [[drawings]] - code - apps/web/src/workspace.tsx
 - [[f()]] - code - apps/web/src/look.ts
 - [[faceLines()]] - code - apps/web/src/look.ts
@@ -56,7 +56,7 @@ Where its members come from:
 - [[plane()]] - code - apps/web/src/look.ts
 - [[point()_2]] - code - apps/web/src/look.ts
 - [[timings_1]] - code - apps/web/src/workspace.tsx
-- [[unit()_6]] - code - apps/web/src/look.ts
+- [[unit()_5]] - code - apps/web/src/look.ts
 - [[viewport.ts]] - code - apps/web/src/viewport.ts
 - [[workspace.tsx]] - code - apps/web/src/workspace.tsx
 

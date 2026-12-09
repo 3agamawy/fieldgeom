@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 39"
-location: "L216"
+community: "Community 60"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_60
 ---
 
 # far
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:216](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:216)
+in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:89)
 
 ```cpp
-    float far;
+  V3 y;       // from the nearest place to the point
+  V3 n;       // the unit normal there that points out of the solid, or zero
+  float far;  // the distance
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OnPatch]] - `defines` [EXTRACTED]
+- [[PatchFootF]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_60

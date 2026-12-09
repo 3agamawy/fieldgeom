@@ -34,7 +34,7 @@ class Tool:
 
 ## Connections
 - [[dot-__init__()_1]] - `references` [EXTRACTED]
-- [[dot-__init__()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
 - [[A tool as balls x, y, z and radius, with the tip at 0 and the axis along z.…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 - [[ball_nose()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 175"
-location: "L99"
+community: "Community 15"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_15
 ---
 
 # TEST()
@@ -14,74 +14,81 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:99)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:70)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FaceSet.EveryTestModelIsPreparedInFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:99): ------------------------------------------------------------------------- preparation
-- [`FaceSet.DistanceSignAndFaceAgreeWithTheReferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:124): ---------------------------------------------------- criteria 7, 8, 9, 10 and 12, in one sweep
-- [`FaceSet.InTrimAgreesWithTheSlowTest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:233): ----------------------------------------------------------------------------- criterion 11
-- [`FaceSet.SpecialPositionsKeepEveryPromise`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:316): ----------------------------------------------------------------------------- criterion 13 Points where a formula could divide by zero or a rule could fail to choose: every vertex, the middle of every edge, points of every face, and the centres, axes and apexes of the surfaces and curves.
-- [`FaceSet.RaysAgreeWithTheNearestFeatureAndWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:413): ----------------------------------------------------------------------------- criterion 14
-- [`FaceSet.TheFoldOfTheWedgeFallsBackToRays`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:454): Where two faces fold onto each other the nearest edge has no side of its own. The wedge has such an edge along the y axis, and the points here are the ones nearest to it.
-- [`FaceSet.AFileWithGapsGetsAWiderBoundThatHolds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:510): Every edge curve is moved 3 microns off its place. The surfaces and the vertices stay. The solid the file then states is each surface trimmed by its own, displaced, curves.
-- [`FaceSet.ALooseSeamWidensTheBoundOnlyNearIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:584): plans/VIEWER_FIXES.md, item 5 (E1 to E3): the curve of one edge of the box is moved 3 microns off its place. That seam is loose and every other one is tight. A bound adds the gap only where the faces at that seam could be the nearest (docs/specs/P2.md, section 14).
-- [`FaceSet.ARayNeverSlipsThroughTheStepBetweenTwoFaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:738): Every plane of the box is moved 0.3 mm along its own normal. The edges and the vertices stay, so each face now ends in a step of that height. A ray can pass through such a step and meet neither of the two faces, or both: it must be given up, never counted.
-- [`FaceSet.AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:864): The bracket with one straight edge given a curve the kernel does not evaluate: the same straight stretch as a B-spline curve of degree 17, one above the highest that is. The two faces that use the edge are then known only as boxes.
-- [`FaceSet.ABSplineFaceOfTooHighADegreeIsKeptAsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:938): The same from a file: the bracket with the end face of one leg on a B-spline surface, whose degree is raised here above the highest that is evaluated. What is left is the box of the surface's control points, which the test knows from the fixture (tools/gen_step_fixtures.py).
-- [`FaceSet.BSplineEdgesAndSurfacesAllGetBoxes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:962): The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational. The rational curve is a quarter circle that leaves the box sideways, off both of its faces: that is measured as a gap of several millimetres, and the solid is known no better than that.
-- [`FaceSet.AFaceWithoutABoxMakesTheWholeSolidUnknown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:993): A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
-- [`FaceSet.AnOpenShellIsNeverCertified`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1022): An open shell has no inside: distances are given without a promise.
-- [`FaceSet.TheHierarchyChangesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1040): ----------------------------------------------------------------------------- criterion 17
-- [`FaceSet.AFaceWithManyEdgesGivesTheSameAnswers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1222)
-- [`FaceSet.TheContentIdNamesTheSolidAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1270): ------------------------------------------------------------------------- the content id The id names what the answers depend on: the solid's geometry, its face numbers and the tolerance. Where the file kept its entities does not matter.
-- [`FaceSet.TheBoxOfASolidReachesNoFartherThanTheSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1546)
+- [`Cli.SaysHowItIsUsed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:70)
+- [`Cli.WrongUsageIsAnErrorWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:84)
+- [`Cli.InspectSaysWhatIsInAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:101)
+- [`Cli.TheExitCodeSaysWhetherTheModelHasErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:113)
+- [`Cli.FingerprintPrintsTheCodeAndTheEquation`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:132)
+- [`Cli.ProbeSaysWhatTheFieldIsAtAPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:154)
+- [`Cli.ProbeNamesTheOccurrenceAndWritesJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:175)
+- [`Cli.ProbeReadsManyPointsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:195)
+- [`Cli.ProbeRefusesWhatItCannotAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:239)
+- [`Cli.ProbeAnswersForAShapeFileAndNamesTheNode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:269): A shape file is probed like a STEP file. It has no part and no face of a file to name: the answer names the node of the graph whose surface is nearest.
+- [`Cli.ViewCutsAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:311): `fg view` cuts a shape file like any other model. There are no edges to draw, and that is not called "no solid": the shape has a field.
+- [`Cli.FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:341): `fg features`: what the shape is as a design. Every feature with its state, every surface accounted for, every reference counted by how it was resolved.
+- [`Cli.FeaturesSaysWhatAnEditDidToAFeature`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:387): An edit from the command line: a parameter is set by a command before the field is built. The hole that is too wide (criterion 26) says what happened, where, and what to do.
+- [`Cli.ViewWritesOnePagePerModelAndAnIndex`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:437)
+- [`Cli.ViewCallsAFileWithoutASolidNoSolidAndNotFailed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:476)
+- [`Slices.ThePlanesCutAcrossEachAxisAndReachBeyondTheModel`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:565): The planes cut the box of the field across each axis and reach beyond it on every side.
+- [`Slices.EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:609): What the picture shows is what the probe says: every sample of every slice is the probe at its point, bit for bit, and the page carries those very bits. The same holds for a shape file, which has no imported solid at all.
+- [`Slices.AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:671)
+- [`Cli.ViewTakesTheNumberOfSlices`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:693)
+- [`Cli.ViewDrawsTheSurfaceOfAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:722): A shape file is drawn as a shaded surface (docs/specs/P2.md, criterion 39). The page holds the very triangles that the engine made, and says what they are for.
+- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:774)
+- [`View.ThePageHoldsTheFingerprintOfEverySolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:805)
+- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:818)
+- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:837)
+- [`Cli.SimulateTriesAToolInVersionsOfADesign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:863)
 <!-- context:end -->
 
 ## Connections
-- [[dot-id_of()]] - `calls` [INFERRED]
-- [[dot-items()]] - `calls` [INFERRED]
-- [[ABSplineFaceOfTooHighADegreeIsKeptAsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - `references` [EXTRACTED]
-- [[AFaceWithManyEdgesGivesTheSameAnswers]] - `references` [EXTRACTED]
-- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - `references` [EXTRACTED]
-- [[AFileWithGapsGetsAWiderBoundThatHolds]] - `references` [EXTRACTED]
-- [[ALooseSeamWidensTheBoundOnlyNearIt]] - `references` [EXTRACTED]
-- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - `references` [EXTRACTED]
-- [[AnOpenShellIsNeverCertified]] - `references` [EXTRACTED]
-- [[BSplineEdgesAndSurfacesAllGetBoxes]] - `references` [EXTRACTED]
-- [[DistanceSignAndFaceAgreeWithTheReferences]] - `references` [EXTRACTED]
-- [[EveryTestModelIsPreparedInFull]] - `references` [EXTRACTED]
-- [[FaceSet_7]] - `references` [EXTRACTED]
-- [[InTrimAgreesWithTheSlowTest]] - `references` [EXTRACTED]
-- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - `references` [EXTRACTED]
-- [[SpecialPositionsKeepEveryPromise]] - `references` [EXTRACTED]
-- [[TheBoxOfASolidReachesNoFartherThanTheSolid]] - `references` [EXTRACTED]
-- [[TheContentIdNamesTheSolidAndNothingElse]] - `references` [EXTRACTED]
-- [[TheFoldOfTheWedgeFallsBackToRays]] - `references` [EXTRACTED]
-- [[TheHierarchyChangesNothing]] - `references` [EXTRACTED]
-- [[at()_1]] - `calls` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[changed()]] - `calls` [INFERRED]
-- [[expect_honest()]] - `calls` [EXTRACTED]
-- [[face_cloud()]] - `calls` [INFERRED]
-- [[face_set_test.cpp]] - `contains` [EXTRACTED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[half_width()]] - `calls` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[loaded()_1]] - `calls` [EXTRACTED]
-- [[loop_points()]] - `calls` [INFERRED]
-- [[magnitude()]] - `calls` [EXTRACTED]
-- [[nearest_face()]] - `calls` [INFERRED]
-- [[on_twin_surface()]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[refit_edges()]] - `calls` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[surface_point()]] - `calls` [INFERRED]
-- [[to_boundary()]] - `calls` [INFERRED]
-- [[twin_of()]] - `calls` [INFERRED]
-- [[winding()]] - `calls` [INFERRED]
-- [[with_unevaluated_splines()]] - `calls` [INFERRED]
+- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - `references` [EXTRACTED]
+- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - `references` [EXTRACTED]
+- [[Cli]] - `references` [EXTRACTED]
+- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - `references` [EXTRACTED]
+- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - `references` [EXTRACTED]
+- [[FeaturesSaysWhatAnEditDidToAFeature]] - `references` [EXTRACTED]
+- [[FingerprintPrintsTheCodeAndTheEquation]] - `references` [EXTRACTED]
+- [[InspectSaysWhatIsInAFile]] - `references` [EXTRACTED]
+- [[JsonValue]] - `references` [INFERRED]
+- [[NamesFromAFileCannotBreakThePage]] - `references` [EXTRACTED]
+- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - `references` [EXTRACTED]
+- [[ProbeNamesTheOccurrenceAndWritesJson]] - `references` [EXTRACTED]
+- [[ProbeReadsManyPointsFromAFile]] - `references` [EXTRACTED]
+- [[ProbeRefusesWhatItCannotAnswer]] - `references` [EXTRACTED]
+- [[ProbeSaysWhatTheFieldIsAtAPoint]] - `references` [EXTRACTED]
+- [[SaysHowItIsUsed]] - `references` [EXTRACTED]
+- [[SimulateTriesAToolInVersionsOfADesign]] - `references` [EXTRACTED]
+- [[Slices]] - `references` [EXTRACTED]
+- [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
+- [[ThePageHoldsTheFingerprintOfEverySolid]] - `references` [EXTRACTED]
+- [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
+- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - `references` [EXTRACTED]
+- [[View_5]] - `references` [EXTRACTED]
+- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
+- [[ViewCutsAShapeFile]] - `references` [EXTRACTED]
+- [[ViewDrawsTheSurfaceOfAShapeFile]] - `references` [EXTRACTED]
+- [[ViewTakesTheNumberOfSlices]] - `references` [EXTRACTED]
+- [[ViewWritesOnePagePerModelAndAnIndex]] - `references` [EXTRACTED]
+- [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[count()]] - `calls` [EXTRACTED]
+- [[data()_1]] - `calls` [EXTRACTED]
+- [[fresh_folder()]] - `calls` [EXTRACTED]
+- [[json_number()]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
+- [[load_path()]] - `calls` [EXTRACTED]
+- [[next_text()]] - `calls` [EXTRACTED]
+- [[number_at()]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
+- [[scene_8]] - `calls` [EXTRACTED]
+- [[shape()]] - `calls` [EXTRACTED]
+- [[unbase64()]] - `calls` [EXTRACTED]
+- [[without_a_box()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_15

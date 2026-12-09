@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 175"
-location: "L60"
+community: "Community 188"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_188
 ---
 
 # box
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:60)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:143](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:143)
 
 ```cpp
-  Box3 box;
+    bool cut = true;  // the face's boundary passes through it
+    Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[Leaf_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_188

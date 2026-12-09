@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 236"
+community: "Community 258"
 location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_258
 ---
 
 # parabola_ref()
@@ -44,4 +44,4 @@ Ref parabola_ref(std::mt19937_64& rng) {
 - [[random_frame()_1]] - `calls` [EXTRACTED]
 - [[sample()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Community_258

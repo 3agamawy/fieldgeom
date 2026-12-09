@@ -17,9 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-list()_3]] - `references` [EXTRACTED]
-- [[PatchTable]] - `references` [EXTRACTED]
-- [[Slice]] - `references` [EXTRACTED]
-- [[Slices]] - `references` [EXTRACTED]
+- [[base64()]] - `references` [EXTRACTED]
+- [[put()]] - `references` [EXTRACTED]
+- [[put_f32()]] - `references` [EXTRACTED]
+- [[put_f32_up()]] - `references` [EXTRACTED]
+- [[put_f64()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_199

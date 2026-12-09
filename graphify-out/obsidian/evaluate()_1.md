@@ -43,6 +43,6 @@ __device__ Spot evaluate(const float3 (&c)[4][4], float s, float t) {
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[look()]] - `calls` [EXTRACTED]
 - [[near_points()]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [INFERRED]
+- [[run()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

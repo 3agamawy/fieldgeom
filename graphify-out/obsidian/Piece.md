@@ -30,9 +30,9 @@ struct Piece {
 - [[Box3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[box_16]] - `defines` [EXTRACTED]
+- [[box_15]] - `defines` [EXTRACTED]
 - [[degree_2]] - `defines` [EXTRACTED]
-- [[first_10]] - `defines` [EXTRACTED]
+- [[first_8]] - `defines` [EXTRACTED]
 - [[rational]] - `defines` [EXTRACTED]
 - [[uint32_t_55]] - `references` [EXTRACTED]
 

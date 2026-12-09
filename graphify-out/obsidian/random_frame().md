@@ -42,7 +42,7 @@ inline Frame3 random_frame(std::mt19937_64& rng, double reach) {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[mt19937_64]] - `references` [EXTRACTED]
+- [[mt19937_64_1]] - `references` [EXTRACTED]
 - [[random_part()]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 - [[scene_support.h]] - `contains` [EXTRACTED]

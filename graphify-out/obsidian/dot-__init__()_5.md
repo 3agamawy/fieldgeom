@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 193"
-location: "L952"
+community: "Community 173"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_173
 ---
 
 # .__init__()
@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:952](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:952)
+in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
 
 ```python
-    def __init__(self, length='mm', angle='rad'):
-        self.length, self.angle = length, angle
-        self.len = {'mm': 1.0, 'inch': 25.4, 'm': 1000.0}[length]
-        self.ang = {'rad': 1.0, 'deg': 0.017453292519943295}[angle]
+    def __init__(self, name):
+        self.name = name
+        self.supertypes = []
+        self.own = []        # (attribute name, optional flag, type text)
+        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Units_1]] - `method` [EXTRACTED]
+- [[Entity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_173

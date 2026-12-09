@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/shape.h"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 219"
-location: "L60"
+community: "Community 254"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_254
 ---
 
 # graph
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.h]] · [include/fieldgeom/graph/shape.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h:60)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:37)
 
 ```cpp
   Graph graph;
@@ -22,6 +22,6 @@ in [[shape.h]] · [include/fieldgeom/graph/shape.h:60](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `defines` [EXTRACTED]
+- [[Part_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_254

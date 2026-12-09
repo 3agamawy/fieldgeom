@@ -29,7 +29,7 @@ FG_HD Near loosened(std::uint32_t flags, Near o) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[Near]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]

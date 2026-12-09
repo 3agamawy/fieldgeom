@@ -28,9 +28,9 @@ in [[service_test.cpp]] · [tests/service_test.cpp:107](vscode://file/C:/Users/3
 ## Connections
 - [[dot-load()_2]] - `calls` [EXTRACTED]
 - [[ServiceTest]] - `method` [EXTRACTED]
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
-- [[parse()_1]] - `calls` [EXTRACTED]
-- [[string_84]] - `references` [EXTRACTED]
+- [[parse()]] - `calls` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 195"
-location: "L191"
+community: "Community 160"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_160
 ---
 
 # ok
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:191](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:191)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:139)
 
 ```cpp
-  R rho;      // from the axis, or from the centre of a sphere
-  R stretch;  // how much an error across the axis grows on the way to the surface
-  bool ok;    // the foot is one point
+  float limit;   // no piece of the boundary farther from q than this counts
+  float lowest;  // the boundary is at least this far from q
+  u32 ok;        // q is the one foot of the centre
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FootT]] - `defines` [EXTRACTED]
+- [[FaceSum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_160

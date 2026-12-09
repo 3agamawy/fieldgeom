@@ -104,10 +104,10 @@ tags:
 - [[dot-look()]] - `calls` [INFERRED]
 - [[dot-room()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_13]] - `calls` [EXTRACTED]
-- [[Leaf_6]] - `references` [EXTRACTED]
+- [[Leaf_5]] - `references` [EXTRACTED]
 - [[PatchCrossing]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchRay]] - `method` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

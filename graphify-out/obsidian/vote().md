@@ -60,7 +60,7 @@ FG_HD int vote(std::uint32_t head, const float* v, V3 p, const FootF& f, float a
 
 ## Connections
 - [[dot-word()_1]] - `calls` [INFERRED]
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[FootF]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]

@@ -145,7 +145,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_20]] - `contains` [EXTRACTED]
+- [[TEST()]] - `contains` [EXTRACTED]
 - [[area()]] - `contains` [EXTRACTED]
 - [[binary()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]

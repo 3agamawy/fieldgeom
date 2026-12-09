@@ -51,7 +51,7 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
 
 ## Connections
 - [[Answer]] - `references` [EXTRACTED]
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [EXTRACTED]

@@ -18,14 +18,14 @@ Where its members come from:
 - [[dot-linear()]] - code - apps/service/face.cpp
 - [[dot-point()]] - code - apps/service/face.cpp
 - [[dot-way()]] - code - apps/service/face.cpp
-- [[Curve_15]] - code
-- [[Edge_16]] - code
+- [[Curve_12]] - code
+- [[Edge_15]] - code
 - [[Face_24]] - code
-- [[Model_20]] - code
-- [[Scene_20]] - code
+- [[Model_18]] - code
+- [[Scene_21]] - code
 - [[Surface_16]] - code
 - [[ToModel]] - code - apps/service/face.cpp
-- [[a_5]] - code - apps/service/face.cpp
+- [[a_3]] - code - apps/service/face.cpp
 - [[axis_json()]] - code - apps/service/face.cpp
 - [[cone_ends()]] - code - apps/service/face.cpp
 - [[curve_of()]] - code - apps/service/face.cpp
@@ -33,7 +33,7 @@ Where its members come from:
 - [[face.cpp]] - code - apps/service/face.cpp
 - [[face_json()]] - code - apps/service/face.cpp
 - [[identity_2]] - code - apps/service/face.cpp
-- [[put()_2]] - code - apps/service/face.cpp
+- [[put()_1]] - code - apps/service/face.cpp
 - [[scale_3]] - code - apps/service/face.cpp
 - [[surface_json()]] - code - apps/service/face.cpp
 - [[sweep()]] - code - apps/service/face.cpp
@@ -50,16 +50,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 19]]
 - 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 199]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
 - [[face.cpp]] - degree 20, connects to 4 communities
 - [[face_json()]] - degree 8, connects to 3 communities
-- [[put()_2]] - degree 5, connects to 2 communities
+- [[put()_1]] - degree 5, connects to 2 communities
 - [[ToModel]] - degree 14, connects to 1 community
 - [[surface_json()]] - degree 9, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 9"
+community: "Community 183"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_183
 ---
 
 # index_page()
@@ -55,9 +55,9 @@ std::string index_page(const std::vector<Viewed>& rows) {
 - [[U17 the view index calls a file without a solid no solid, not failed]] - `rationale_for` [INFERRED]
 - [[Viewed]] - `references` [EXTRACTED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[html_text()_1]] - `calls` [EXTRACTED]
-- [[string_106]] - `references` [EXTRACTED]
-- [[vector_118]] - `references` [EXTRACTED]
+- [[html_text()]] - `calls` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_183

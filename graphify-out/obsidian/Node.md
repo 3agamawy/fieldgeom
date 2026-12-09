@@ -46,7 +46,7 @@ struct Node {
 - [[kind_5]] - `defines` [EXTRACTED]
 - [[name_3]] - `defines` [EXTRACTED]
 - [[resources]] - `defines` [EXTRACTED]
-- [[string_44]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
 - [[vector_3]] - `references` [EXTRACTED]
 
