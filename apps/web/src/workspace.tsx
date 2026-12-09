@@ -9,11 +9,42 @@ import { Report, Tree } from './panels.tsx';
 import { Viewport } from './viewport.ts';
 import type { Chosen, Layer } from './viewport.ts';
 
-// What stays when another file is shown and this one comes back.
-const solids = new Map<number, Unpacked>();
+// What stays when another file is shown and this one comes back. A drawing goes on meanwhile.
+interface Drawing {
+  stop: AbortController;
+  solid: Promise<Unpacked | null>;
+  progress: Progress;
+  done?: number;  // when
+  watch?: (p: Progress) => void;
+}
+const drawings = new Map<number, Drawing>();
 const openedAt = new Map<number, number>();
 export const opened = (model: number, at: number) => { openedAt.set(model, at); };
-export const forget = (model: number) => { solids.delete(model); openedAt.delete(model); };
+export const forget = (model: number) => {
+  drawings.get(model)?.stop.abort();
+  drawings.delete(model);
+  openedAt.delete(model);
+};
+
+function drawingOf(model: number): Drawing {
+  const there = drawings.get(model);
+  if (there) return there;
+  // After a reload the service may still be at it.
+  const job = async () =>
+    (await api.state()).jobs.find((j) => j.model === model && j.kind === 'surface' && j.state !== 'failed' && j.state !== 'cancelled')
+    ?? api.surface(model);
+  const stop = new AbortController();
+  const d: Drawing = {
+    stop, progress: { state: 'running', stage: 'starting', fraction: 0, failure: '' },
+    solid: finished(job(), stop.signal, (p) => { d.progress = p; d.watch?.(p); }).then(
+      (r) => { d.done = performance.now(); return r; }),
+  };
+  drawings.set(model, d);
+  // One that was cancelled or failed starts anew when it is asked for again.
+  const drop = () => { if (drawings.get(model) === d) drawings.delete(model); };
+  d.solid.then((r) => { if (!r) drop(); }, drop);
+  return d;
+}
 
 const AXES = ['x', 'y', 'z'] as const;
 const LAYER_NAMES: Record<Layer, string> = {
@@ -88,7 +119,6 @@ export function Workspace({ model, addMap, fail }: {
   const [mapping, setMapping] = useState<Progress | null>(null);
   const [range, setRange] = useState(0.1);
   const [typed, setTyped] = useState('');
-  const stopSolid = useRef<AbortController>(null);
   const stopMap = useRef<AbortController>(null);
   const known = useRef(1);  // faces asked for so far, and one
 
@@ -105,23 +135,22 @@ export function Workspace({ model, addMap, fail }: {
   const wrong = (e: unknown) => fail((e as Error).message);
 
   const draw = async () => {
-    stopSolid.current?.abort();
-    const stop = (stopSolid.current = new AbortController());
-    setDrawing({ state: 'running', stage: 'starting', fraction: 0, failure: '' });
+    const d = drawingOf(model);
+    d.watch = setDrawing;
+    if (!d.done) setDrawing(d.progress);
     try {
-      const r = solids.get(model) ?? (await finished(api.surface(model), stop.signal, setDrawing));
-      if (r && !stop.signal.aborted) {
-        solids.set(model, r);
-        port.current?.setSolid(r);
+      const r = await d.solid;
+      if (r && port.current) {
+        port.current.setSolid(r);
         setSolid(r);
         const at = openedAt.get(model);
-        if (at !== undefined) requestAnimationFrame(() => setTimes((t) => (t.solid ? t : { ...t, solid: performance.now() - at })));
+        if (at !== undefined) setTimes((t) => ({ ...t, solid: d.done! - at }));
         await learn();
       }
     } catch (e) {
-      if (!stop.signal.aborted) wrong(e);
+      if (port.current && !d.stop.signal.aborted) wrong(e);
     } finally {
-      if (stopSolid.current === stop) setDrawing(null);
+      if (port.current) setDrawing(null);
     }
   };
 
@@ -145,7 +174,8 @@ export function Workspace({ model, addMap, fail }: {
     }, wrong);
     return () => {
       gone = true;
-      stopSolid.current?.abort();
+      const d = drawings.get(model);
+      if (d) d.watch = undefined;
       stopMap.current?.abort();
       port.current?.dispose();
       port.current = null;
@@ -324,7 +354,7 @@ export function Workspace({ model, addMap, fail }: {
         <div className="foot">
           <div className="card">
             {drawing && <div className="work"><span>Drawing the solid: {drawing.stage}</span><progress value={drawing.fraction} max={1} />
-              <button onClick={() => { stopSolid.current?.abort(); setDrawing(null); }}>Cancel</button></div>}
+              <button onClick={() => { drawings.get(model)?.stop.abort(); setDrawing(null); }}>Cancel</button></div>}
             {!drawing && view?.field.solid && !solid && <div className="work">The solid is not drawn. <button onClick={() => void draw()}>Draw it</button></div>}
             {mapping && <div className="work"><span>Comparing: {mapping.stage}</span><progress value={mapping.fraction} max={1} />
               <button onClick={() => { stopMap.current?.abort(); setMapping(null); }}>Cancel</button></div>}
