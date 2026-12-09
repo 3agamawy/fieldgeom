@@ -133,9 +133,9 @@ Opening comment:
 - [[query.cpp]] - `imports` [EXTRACTED]
 - [[ray_test.cpp]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
-- [[span_32]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

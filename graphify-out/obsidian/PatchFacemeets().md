@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
 community: "Community 56"
-location: "L831"
+location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::meets` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:831](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:831)
+`fg::brep::PatchFace::meets` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:833](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:833)
 
 ```cpp
 bool PatchFace::meets(double u0, double u1, double v0, double v1) const {

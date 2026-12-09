@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 222"
-location: "L137"
+community: "Community 39"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_39
 ---
 
 # use
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:137)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:163](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:163)
 
 ```cpp
-  std::array<Use, 2> use;
+  const u32* use;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge_3]] - `defines` [EXTRACTED]
+- [[Batch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_39

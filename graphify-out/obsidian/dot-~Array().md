@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 234"
-location: "L55"
+community: "Community 131"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_131
 ---
 
 # .~Array()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::~Array` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:55)
+`fg::gpu::OnCard::Array::~Array` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:65)
 
 ```text
     ~Array() { run_->give_back(data_, room_ * sizeof(T)); }
@@ -25,4 +25,4 @@ tags:
 - [[dot-give_back()]] - `calls` [INFERRED]
 - [[Array]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_131

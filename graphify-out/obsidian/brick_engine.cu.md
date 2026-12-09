@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_82
 ---
 
 # brick_engine.cu
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 867 lines
+File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 924 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
@@ -36,7 +37,7 @@ Opening comment:
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
 ```
 
-> [!abstract]- Full source (867 lines)
+> [!abstract]- Full source (924 lines)
 > ```text
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -75,10 +76,20 @@ Opening comment:
 > }
 >
 > template <class F>
-> __global__ void step(F f, unsigned n) {
+> __global__ void step(F f, unsigned from, unsigned n) {
 >   const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
 >   if (i < n) {
->     f(i);
+>     f(from + i);
+>   }
+> }
+>
+> // Windows stops a card that is busy for two seconds. How long a freeform face takes cannot be told
+> // beforehand, so the portions follow what the last one took.
+> void follow(std::size_t& portion, double seconds) {
+>   if (seconds < 0.05) {
+>     portion *= 2;
+>   } else if (seconds > 0.3) {
+>     portion = std::max<std::size_t>(portion / 4, 256);
 >   }
 > }
 >
@@ -137,11 +148,20 @@ Opening comment:
 >
 >   template <class F>
 >   void operator()(unsigned n, const F& f) {
->     if (n != 0 && ok()) {
->       step<<<(n + 255U) / 256U, 256>>>(f, n);
+>     std::size_t portion = in_portions ? std::size_t{1} << 14 : n;
+>     for (unsigned from = 0; from < n && ok();) {
+>       const unsigned some = static_cast<unsigned>(std::min<std::size_t>(portion, n - from));
+>       const Clock::time_point start = Clock::now();
+>       step<<<(some + 255U) / 256U, 256>>>(f, from, some);
 >       check(cudaGetLastError());
+>       if (in_portions) {
+>         check(cudaDeviceSynchronize());
+>         follow(portion, since(start));
+>       }
+>       from += some;
 >     }
 >   }
+>   bool in_portions = false;  // for solids with freeform faces
 >   template <class T>
 >   std::vector<T> copy(const T* at, std::size_t n) {
 >     std::vector<T> out(n);
@@ -436,6 +456,10 @@ Opening comment:
 >         uses_(run_),
 >         face_at_(run_),
 >         fine_(run_),
+>         pieces_(run_),
+>         piece_tree_(run_),
+>         trim_sides_(run_),
+>         trim_nodes_(run_),
 >         again_(run_),
 >         again_count_(run_),
 >         saved_(run_),
@@ -466,7 +490,9 @@ Opening comment:
 >     view_.cells = run_.put(tree_.cells, b.cells);
 >     view_.words = run_.put(tree_.words, b.words);
 >     view_.fine = nullptr;
+>     view_.patches = {};
 >     if (b.tables != nullptr) {
+>       view_.patches = patches(*b.tables);
 >       keep(*b.tables);
 >     }
 >     tree_.blocks = static_cast<unsigned>(b.nodes.size() / 8);
@@ -477,7 +503,9 @@ Opening comment:
 >   bool make(const brep::brick::Tables& tables, double& seconds) {
 >     run_.check(cudaDeviceSynchronize());
 >     const Clock::time_point start = Clock::now();
->     build_all(run_, tables, tree_, view_);
+>     run_.in_portions = !tables.pieces.empty();
+>     build_all(run_, tables, patches(tables), tree_, view_);
+>     run_.in_portions = false;
 >     run_.check(cudaDeviceSynchronize());
 >     seconds = since(start);
 >     keep(tables);
@@ -494,6 +522,7 @@ Opening comment:
 >         run_.fail("a place without a solid of this card");
 >         return false;
 >       }
+>       freeform_ = freeform_ || from->freeform_;
 >       all.push_back(brep::brick::placed(from->view_, p.at, p.box));
 >     }
 >     if (all.empty()) {
@@ -615,8 +644,8 @@ Opening comment:
 >     const std::size_t most = kBatch / (1 + places_ / 4);
 >     points_.resize(std::min(most, n));
 >     answers_.resize(std::min(most, n));
->     for (std::size_t at = 0; at < n && run_.ok(); at += most) {
->       const std::size_t count = std::min(most, n - at);
+>     for (std::size_t at = 0, count = 0; at < n && run_.ok(); at += count) {
+>       count = std::min({most, n - at, freeform_ ? points_at_once_ : most});
 >       run_.check(cudaMemcpy(points_.data(), points.data() + at, count * sizeof(Vec3),
 >                             cudaMemcpyHostToDevice));
 >       run_.check(cudaDeviceSynchronize());
@@ -631,6 +660,12 @@ Opening comment:
 >       in_pieces(again.count, 1U << 18, [&](unsigned from, unsigned some) {
 >         fine<<<(some + 255U) / 256U, 256>>>(solids(), at_points, answers_.data(), again, from, some);
 >       });
+>       if (freeform_) {
+>         run_.check(cudaDeviceSynchronize());
+>         if (count == points_at_once_ || since(kernel) > 0.3) {
+>           follow(points_at_once_, since(kernel));
+>         }
+>       }
 >       times.kernel += since(kernel);
 >       run_.check(cudaMemcpy(out.data() + at, answers_.data(), count * sizeof(Answer),
 >                             cudaMemcpyDeviceToHost));
@@ -683,8 +718,11 @@ Opening comment:
 >     std::size_t first = 0;
 >     std::size_t count = 0;
 >     while (run_.ok() && take(first, count)) {
->       for (const std::size_t end = first + count; first < end && run_.ok(); first += most) {
->         const auto some = static_cast<unsigned>(std::min(most, end - first));
+>       std::size_t done = 0;
+>       for (const std::size_t end = first + count; first < end && run_.ok(); first += done) {
+>         done = std::min({most, end - first, freeform_ ? poses_at_once_ : most});
+>         const auto some = static_cast<unsigned>(done);
+>         const Clock::time_point start = Clock::now();
 >         unsigned base = static_cast<unsigned>(first);
 >         there.at = kept_poses_.data();
 >         if (!here) {
@@ -733,6 +771,9 @@ Opening comment:
 >         keep_nearest<<<(some + 127U) / 128U, 128>>>(there, base, some, board, said_.data());
 >         run_.check(cudaGetLastError());
 >         run_.check(cudaDeviceSynchronize());
+>         if (freeform_ && (done == poses_at_once_ || since(start) > 0.3)) {
+>           follow(poses_at_once_, since(start));
+>         }
 >       }
 >     }
 >     counts = run_.copy(counts_.data(), counts.size());
@@ -778,6 +819,16 @@ Opening comment:
 >   // The card of this engine, for the thread that asks.
 >   void use() { run_.check(cudaSetDevice(device_)); }
 >
+>   // The pieces of the freeform faces.
+>   brep::brick::Patches patches(const brep::brick::Tables& t) {
+>     brep::brick::Patches o = t.view.patches;
+>     o.pieces = run_.put(pieces_, t.pieces);
+>     o.tree = run_.put(piece_tree_, t.piece_tree);
+>     o.sides = run_.put(trim_sides_, t.trim_sides);
+>     o.nodes = run_.put(trim_nodes_, t.trim_nodes);
+>     freeform_ = !t.pieces.empty();
+>     return o;
+>   }
 >   // The tables, for the second look.
 >   void keep(const brep::brick::Tables& t) {
 >     const brep::brick::PartsT<double> parts{run_.put(faces_, t.faces),
@@ -812,6 +863,10 @@ Opening comment:
 >   OnCard::Array<brep::brick::UseT<double>> uses_;
 >   OnCard::Array<unsigned> face_at_;
 >   OnCard::Array<brep::brick::Fine> fine_;
+>   OnCard::Array<brep::brick::Piece> pieces_;
+>   OnCard::Array<brep::brick::PieceNode> piece_tree_;
+>   OnCard::Array<brep::brick::TrimSide> trim_sides_;
+>   OnCard::Array<brep::brick::TrimNode> trim_nodes_;
 >   OnCard::Array<unsigned> again_;
 >   OnCard::Array<unsigned> again_count_;
 >   OnCard::Array<Saved> saved_;
@@ -819,6 +874,9 @@ Opening comment:
 >   unsigned places_ = 0;
 >   bool rims_ = false;  // there is a design whose edges are not all known
 >   bool alone_ = false;  // one solid, where it was read
+>   bool freeform_ = false;  // a solid with freeform faces
+>   std::size_t points_at_once_ = std::size_t{1} << 16;  // if so
+>   std::size_t poses_at_once_ = std::size_t{1} << 10;
 >   std::vector<std::shared_ptr<BrickEngine>> solids_;
 >   OnCard::Array<Vec3> points_;
 >   OnCard::Array<Answer> answers_;
@@ -915,16 +973,16 @@ Opening comment:
 - [[BrickEnginecreate()_1]] - `contains` [EXTRACTED]
 - [[BrickEngineempty()_1]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
-- [[Clock]] - `contains` [EXTRACTED]
+- [[Clock_9]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[Field_1]] - `contains` [EXTRACTED]
-- [[Formula_2]] - `contains` [EXTRACTED]
+- [[Formula_16]] - `contains` [EXTRACTED]
 - [[Looks]] - `contains` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
 - [[Saved]] - `contains` [EXTRACTED]
 - [[Solids]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[ask()_4]] - `contains` [EXTRACTED]
+- [[ask()_5]] - `contains` [EXTRACTED]
 - [[ask_design()]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
@@ -932,7 +990,8 @@ Opening comment:
 - [[card_there()]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cuda_runtime]] - `imports` [EXTRACTED]
-- [[devices()]] - `contains` [EXTRACTED]
+- [[devices()_1]] - `contains` [EXTRACTED]
+- [[follow()]] - `contains` [EXTRACTED]
 - [[keep_nearest()]] - `contains` [EXTRACTED]
 - [[key()]] - `contains` [EXTRACTED]
 - [[look_at_designs()]] - `contains` [EXTRACTED]
@@ -944,10 +1003,10 @@ Opening comment:
 - [[post()_2]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
-- [[step()]] - `contains` [EXTRACTED]
-- [[string_111]] - `imports` [EXTRACTED]
+- [[step()_1]] - `contains` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
-- [[unpin()]] - `contains` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[unpin()_1]] - `contains` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_82

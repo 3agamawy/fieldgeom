@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L81"
+community: "Community 157"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # plain()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:81)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:82)
 
 ```cpp
 bool plain(const PEdge& e) { return e.pieces == kNoIndex && e.st.kind != CurveKind::Ellipse; }
@@ -29,4 +29,4 @@ bool plain(const PEdge& e) { return e.pieces == kNoIndex && e.st.kind != CurveKi
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 286"
+community: "Community 115"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_115
 ---
 
 # Later the same day
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FREEFORM_1|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
+> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
 > **Later the same day**
 >
 > You decided both, and they are built (`DECISIONS.md`, G44 to G48). All 1,493 files of the set were
@@ -53,4 +53,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:30](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_286
+#graphify/document #graphify/EXTRACTED #community/Community_115

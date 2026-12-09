@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 24"
-location: "L23"
+community: "Community 274"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_274
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:23)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:113)
 
 ```cpp
-  Kind kind = Kind::Union;
+  CurveKind kind = CurveKind::Unsupported;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Term]] - `defines` [EXTRACTED]
+- [[Curve_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_274

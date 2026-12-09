@@ -60,14 +60,14 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
 - [[Sample_9]] - `references` [EXTRACTED]
-- [[Scene_7]] - `references` [EXTRACTED]
+- [[Scene_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[name()]] - `calls` [EXTRACTED]
 - [[optional]] - `references` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[side_of()]] - `calls` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[text_of()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

@@ -36,11 +36,11 @@ struct Occurrence {
 - [[Transform_1]] - `references` [EXTRACTED]
 - [[component_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[name_12]] - `defines` [EXTRACTED]
+- [[name_10]] - `defines` [EXTRACTED]
 - [[names()]] - `references` [EXTRACTED]
 - [[source_3]] - `defines` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[to_parent]] - `defines` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

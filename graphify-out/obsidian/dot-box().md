@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L326"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:326)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:329](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:329)
 
 ```cpp
   std::uint32_t box(std::uint32_t kind, const Box3& b) {
@@ -26,12 +26,13 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:326](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_7]] - `calls` [EXTRACTED]
+- [[dot-add()_8]] - `calls` [EXTRACTED]
 - [[dot-all()_1]] - `calls` [EXTRACTED]
+- [[dot-freeform()]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]
 - [[dot-tip()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

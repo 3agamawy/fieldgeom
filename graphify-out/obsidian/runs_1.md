@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L323"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:323](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:323)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:344](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:344)
 
 ```cpp
   std::size_t runs = 0;  // more than none: only simulations

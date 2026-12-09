@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 67"
+community: "Fixture Part Writers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Fixture_Part_Writers
 ---
 
 # string
@@ -17,13 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-with()]] - `references` [EXTRACTED]
-- [[Box]] - `references` [EXTRACTED]
-- [[Ring]] - `references` [EXTRACTED]
-- [[all_diagnostics()]] - `references` [EXTRACTED]
-- [[count_at()]] - `references` [EXTRACTED]
-- [[import_text()]] - `references` [EXTRACTED]
-- [[read_file()_2]] - `references` [EXTRACTED]
-- [[replace_all()]] - `references` [EXTRACTED]
+- [[error()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

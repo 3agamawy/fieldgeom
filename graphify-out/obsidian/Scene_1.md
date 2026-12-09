@@ -29,7 +29,7 @@ struct Scene {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph_4]] - `defines` [EXTRACTED]
 - [[random_scene()]] - `references` [EXTRACTED]
-- [[root_6]] - `defines` [EXTRACTED]
+- [[root_7]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

@@ -36,6 +36,6 @@ class Memory {
 - [[dot-impl()]] - `method` [EXTRACTED]
 - [[Impl_3]] - `references` [EXTRACTED]
 - [[table.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_13]] - `references` [EXTRACTED]
+- [[unique_ptr_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_292

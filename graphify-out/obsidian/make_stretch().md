@@ -80,11 +80,9 @@ bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
 - [[dot-edge()_4]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Edge_8]] - `references` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Edge_7]] - `references` [EXTRACTED]
+- [[Model_5]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[is_exact()_1]] - `calls` [INFERRED]
-- [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

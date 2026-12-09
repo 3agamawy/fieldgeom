@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 66"
-location: "L983"
+community: "Community 193"
+location: "L1050"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_193
 ---
 
 # Tables
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Tables` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:983](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:983)
+`fg::brep::brick::Tables` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1050](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1050)
 
 ```cpp
 // A solid as tables, ready to be cut into bricks.
@@ -30,7 +30,12 @@ struct Tables {
   std::vector<UseT<float>> uses32;
   std::vector<u32> entries;  // the uses that a cell may list
   std::vector<u32> face_at;  // by a face's name, for Fine (brick_fine.h)
-  View view{};               // all but the four arrays and the grid's level
+  // The freeform faces (brick_patch.h).
+  std::vector<Piece> pieces;
+  std::vector<PieceNode> piece_tree;
+  std::vector<TrimSide> trim_sides;
+  std::vector<TrimNode> trim_nodes;
+  View view{};  // all but the four arrays and the grid's level
 };
 ```
 <!-- context:end -->
@@ -38,24 +43,32 @@ struct Tables {
 ## Connections
 - [[CurveT]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
+- [[Piece_6]] - `references` [EXTRACTED]
+- [[PieceNode]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
+- [[TrimNode]] - `references` [EXTRACTED]
+- [[TrimSide]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
-- [[View_15]] - `references` [EXTRACTED]
+- [[View_17]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `references` [EXTRACTED]
 - [[curves_4]] - `defines` [EXTRACTED]
 - [[curves32]] - `defines` [EXTRACTED]
 - [[ends_3]] - `defines` [EXTRACTED]
-- [[entries_2]] - `defines` [EXTRACTED]
+- [[entries]] - `defines` [EXTRACTED]
 - [[face_at_1]] - `defines` [EXTRACTED]
-- [[faces_15]] - `defines` [EXTRACTED]
+- [[faces_7]] - `defines` [EXTRACTED]
 - [[faces32]] - `defines` [EXTRACTED]
 - [[fine_of()]] - `references` [EXTRACTED]
-- [[plan_2]] - `defines` [EXTRACTED]
+- [[piece_tree]] - `defines` [EXTRACTED]
+- [[pieces_4]] - `defines` [EXTRACTED]
+- [[plan_1]] - `defines` [EXTRACTED]
+- [[trim_nodes]] - `defines` [EXTRACTED]
+- [[trim_sides]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_4]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_101]] - `references` [EXTRACTED]
-- [[view_16]] - `defines` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
+- [[view_7]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_193

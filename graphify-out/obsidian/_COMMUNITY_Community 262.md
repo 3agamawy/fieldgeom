@@ -22,10 +22,10 @@ Where its members come from:
 - [[body_3]] - code - bench/harness.h
 - [[function_6]] - code
 - [[is_selected()]] - code - bench/harness.cpp
-- [[name_26]] - code - bench/harness.h
+- [[name_21]] - code - bench/harness.h
 - [[run()_4]] - code - bench/harness.cpp
 - [[run_benchmarks()]] - code - bench/harness.cpp
-- [[vector_61]] - code
+- [[vector_65]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +36,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 251]]
+- 5 edges to [[_COMMUNITY_Community 327]]
 - 4 edges to [[_COMMUNITY_Community 280]]
 - 3 edges to [[_COMMUNITY_Community 268]]
 - 3 edges to [[_COMMUNITY_Community 238]]
-- 3 edges to [[_COMMUNITY_Community 327]]
-- 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 291]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 12"
+community: "Community 322"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_322
 ---
 
 # Ends
@@ -40,4 +40,4 @@ struct Ends {
 - [[settle()]] - `references` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_322

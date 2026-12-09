@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 26"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_40
 ---
 
 # future
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_26
+#graphify/concept #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 148"
-location: "L50"
+community: "Community 194"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_194
 ---
 
 # why
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:50)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:70)
 
 ```cpp
-  std::string why;           // not used, or it failed on the way: why
+  std::string device;        // empty: the processor did it
+  std::string why;           // and why
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse]] - `defines` [EXTRACTED]
+- [[SimulationResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_194

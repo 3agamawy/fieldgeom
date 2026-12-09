@@ -23,13 +23,16 @@ struct UseT {
   P<R> n;               // Line, Point: the stored normal. Circle: NR NZ
   std::uint32_t curve;  // in PartsT::curves
   std::uint32_t name;   // the face a cell's entry names
-  std::uint32_t by;     // a point: the curves that end there, in PartsT::ends
+  std::uint32_t by;     // a point: the curves that end there, in PartsT::ends. Patch: its tree
   std::uint32_t by_count;
 };
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-on_patch()]] - `references` [EXTRACTED]
+- [[dot-patch_near()]] - `references` [EXTRACTED]
+- [[dot-pieces_of()]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
@@ -41,7 +44,7 @@ struct UseT {
 - [[curve_2]] - `defines` [EXTRACTED]
 - [[curve()]] - `references` [EXTRACTED]
 - [[n]] - `defines` [EXTRACTED]
-- [[name_6]] - `defines` [EXTRACTED]
+- [[name_4]] - `defines` [EXTRACTED]
 - [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

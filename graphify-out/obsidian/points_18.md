@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 6"
-location: "L465"
+community: "Community 56"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_56
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:465](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:465)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:49)
 
 ```cpp
-  std::size_t points;
+  std::vector<Control> points;  // patch by patch, each one row after row: [a * (dv + 1) + b]
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Undo]] - `defines` [EXTRACTED]
+- [[PatchSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_56

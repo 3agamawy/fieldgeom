@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 173"
+community: "Community 40"
 location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_40
 ---
 
 # least()
@@ -80,4 +80,4 @@ struct DesignScorer {
 - [[Slot_3]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_40

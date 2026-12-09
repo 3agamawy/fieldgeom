@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.cpp"
 type: "code"
-community: "Community 148"
+community: "Community 72"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_72
 ---
 
 # FormulaEvaluator::use()
@@ -29,4 +29,4 @@ GpuUse FormulaEvaluator::use() const {
 - [[GpuUse]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/patch.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h) · 192 lines
+File [include/fieldgeom/brep/patch.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h) · 193 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 
@@ -40,7 +41,7 @@ Opening comment:
 // an interval that contains the exact distance.
 ```
 
-> [!abstract]- Full source (192 lines)
+> [!abstract]- Full source (193 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -208,6 +209,7 @@ Opening comment:
 >     std::uint32_t first = 0;
 >     std::uint32_t count = 0;
 >   };
+>   friend class PatchExport;
 >   friend class PatchRay;
 >   friend class PatchSolver;
 >   friend class PatchTracer;
@@ -246,20 +248,22 @@ Opening comment:
 - [[PatchSurface]] - `contains` [EXTRACTED]
 - [[SurfacePoint]] - `contains` [EXTRACTED]
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
+- [[freeform_trial.cpp]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
+- [[model_31]] - `imports` [EXTRACTED]
 - [[patch.cpp]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
+- [[patch_pieces.h]] - `imports` [EXTRACTED]
 - [[patch_ray.cpp]] - `imports` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[patch_trim.cpp]] - `imports` [EXTRACTED]
-- [[span_32]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

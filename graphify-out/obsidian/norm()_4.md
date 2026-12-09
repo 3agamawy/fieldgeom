@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 86"
-location: "L145"
+community: "Diagnostics Test Helpers"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Diagnostics_Test_Helpers
 ---
 
 # norm()
@@ -14,23 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:145)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:54](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:54)
 
-```cpp
-FG_HD float norm(V3 a) { return root(dot(a, a)); }
+```python
+def norm(a):
+    return math.sqrt(dot(a, a))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
-- [[V3]] - `references` [EXTRACTED]
-- [[along()_2]] - `calls` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[dot()_5]] - `calls` [EXTRACTED]
-- [[evaluate()_4]] - `calls` [EXTRACTED]
-- [[finish_radial()]] - `calls` [EXTRACTED]
-- [[nearby()]] - `calls` [EXTRACTED]
-- [[root()_1]] - `calls` [EXTRACTED]
-- [[vote()]] - `calls` [EXTRACTED]
+- [[check_solid()]] - `calls` [EXTRACTED]
+- [[dot()_6]] - `calls` [EXTRACTED]
+- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[math]] - `calls` [EXTRACTED]
+- [[point_line_distance()]] - `calls` [EXTRACTED]
+- [[surf_project()]] - `calls` [EXTRACTED]
+- [[tw()]] - `calls` [EXTRACTED]
+- [[unit()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

@@ -21,13 +21,15 @@ tags:
 void PatchFace::finish() {
   const auto size = static_cast<std::size_t>(surface_.size());
   // Beyond the sides, on each of their four sides, the surface is all inside the face or all
-  // outside. What is outside is cut off, a little beyond the sides.
+  // outside. What is outside is cut off, a little beyond the sides: so far that float32 can tell
+  // the end from the sides (the bricks, patch_pieces.cpp).
   const double ends_lo[2] = {surface_.ku.front(), surface_.kv.front()};
   const double ends_hi[2] = {surface_.ku.back(), surface_.kv.back()};
   double lo[2] = {-kInf, -kInf};
   double hi[2] = {kInf, kInf};
+  const double span = scale_[0] * (ends_hi[0] - ends_lo[0]) + scale_[1] * (ends_hi[1] - ends_lo[1]);
   for (int k = 0; k < 2 && !sides_.empty(); ++k) {
-    const double more = 4.0 * side_nodes_[0].band / scale_[k] + 1e-9 * (ends_hi[k] - ends_lo[k]);
+    const double more = (4.0 * side_nodes_[0].band + 2.5e-7 * span) / scale_[k];
     const double from = side_nodes_[0].lo[k] - more;
     const double to = side_nodes_[0].hi[k] + more;
     const double other = 0.5 * (ends_lo[1 - k] + ends_hi[1 - k]);

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 48"
+community: "Community 224"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_224
 ---
 
 # Bricks
@@ -37,25 +37,25 @@ struct Bricks {
 
 ## Connections
 - [[dot-bytes()]] - `method` [EXTRACTED]
-- [[dot-copy()_2]] - `references` [EXTRACTED]
+- [[dot-copy()_3]] - `references` [EXTRACTED]
 - [[dot-load()_3]] - `references` [EXTRACTED]
 - [[dot-view()]] - `method` [EXTRACTED]
 - [[BrickEnginecreate()_1]] - `references` [EXTRACTED]
 - [[BrickEnginecreate()]] - `references` [EXTRACTED]
 - [[Bricksbytes()]] - `method` [EXTRACTED]
 - [[Bricksview()]] - `method` [EXTRACTED]
-- [[Cell_5]] - `references` [EXTRACTED]
-- [[FaceSet_18]] - `references` [EXTRACTED]
+- [[Cell_3]] - `references` [EXTRACTED]
+- [[FaceSet_10]] - `references` [EXTRACTED]
 - [[Fine_7]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `references` [EXTRACTED]
+- [[TEST()_25]] - `references` [EXTRACTED]
 - [[Tables_1]] - `references` [EXTRACTED]
-- [[View_14]] - `references` [EXTRACTED]
+- [[View_11]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 - [[bricks_of()]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
-- [[cells_4]] - `defines` [EXTRACTED]
+- [[cells_2]] - `defines` [EXTRACTED]
 - [[compare()_1]] - `references` [EXTRACTED]
 - [[dump()]] - `references` [EXTRACTED]
 - [[evaluate()_2]] - `references` [EXTRACTED]
@@ -63,19 +63,20 @@ struct Bricks {
 - [[grid_1]] - `defines` [EXTRACTED]
 - [[make_runs()]] - `references` [EXTRACTED]
 - [[motion_of()]] - `references` [EXTRACTED]
+- [[near_points()]] - `references` [EXTRACTED]
 - [[nodes_3]] - `defines` [EXTRACTED]
 - [[passes()]] - `references` [EXTRACTED]
 - [[points_of()_1]] - `references` [EXTRACTED]
 - [[report()_1]] - `references` [EXTRACTED]
-- [[run()_2]] - `references` [INFERRED]
+- [[run()_1]] - `references` [INFERRED]
 - [[score()]] - `references` [EXTRACTED]
-- [[set_7]] - `defines` [EXTRACTED]
-- [[shape_22]] - `defines` [EXTRACTED]
-- [[shared_ptr_30]] - `references` [EXTRACTED]
-- [[slack_5]] - `defines` [EXTRACTED]
-- [[tables_5]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
-- [[vector_86]] - `references` [EXTRACTED]
-- [[words_2]] - `defines` [EXTRACTED]
+- [[set_3]] - `defines` [EXTRACTED]
+- [[shape_11]] - `defines` [EXTRACTED]
+- [[shared_ptr_13]] - `references` [EXTRACTED]
+- [[slack_3]] - `defines` [EXTRACTED]
+- [[tables_4]] - `defines` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
+- [[words_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_224

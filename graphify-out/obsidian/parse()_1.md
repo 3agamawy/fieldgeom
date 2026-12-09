@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 59"
+community: "Community 84"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_84
 ---
 
 # parse()
@@ -27,8 +27,8 @@ Parsed parse(std::string_view text) {
 
 ## Connections
 - [[Parsed]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_29]] - `references` [EXTRACTED]
+- [[string_view_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_84

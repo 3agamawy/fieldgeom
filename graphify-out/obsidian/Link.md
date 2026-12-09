@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 300"
-location: "L56"
+community: "Community 157"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_157
 ---
 
 # Link
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:56)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:57)
 
 ```cpp
 // One short piece of an edge that is no line and no circle.
@@ -34,13 +34,13 @@ struct Link {
 - [[Filler]] - `references` [EXTRACTED]
 - [[ShortArc]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[arc_1]] - `defines` [EXTRACTED]
+- [[arc_2]] - `defines` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `references` [EXTRACTED]
 - [[fat_1]] - `defines` [EXTRACTED]
-- [[middle]] - `defines` [EXTRACTED]
+- [[middle_1]] - `defines` [EXTRACTED]
 - [[past_end]] - `defines` [EXTRACTED]
 - [[past_start]] - `defines` [EXTRACTED]
 - [[way_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/Community_157

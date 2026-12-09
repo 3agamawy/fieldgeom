@@ -54,16 +54,16 @@ std::string surface_pack(const mesh::Surface& s, const api::GpuUse& use, Model& 
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `calls` [INFERRED]
+- [[dot-add()_16]] - `calls` [INFERRED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-take()_5]] - `calls` [INFERRED]
 - [[GpuUse]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
-- [[Surface_9]] - `references` [EXTRACTED]
+- [[Surface_7]] - `references` [EXTRACTED]
 - [[gpu_json()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[singles()]] - `calls` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

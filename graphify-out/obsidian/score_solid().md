@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 301"
+community: "Community 111"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_111
 ---
 
 # score_solid()
@@ -100,13 +100,11 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 - [[Placed_3]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[larger()]] - `calls` [INFERRED]
 - [[may_look_again()]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
 - [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [INFERRED]
-- [[smaller()]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [INFERRED]
 - [[uint32_t_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_111

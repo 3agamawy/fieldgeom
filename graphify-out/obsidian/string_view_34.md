@@ -17,8 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnosticsadd()]] - `references` [EXTRACTED]
-- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
-- [[Diagnosticscount()]] - `references` [EXTRACTED]
+- [[dot-report()_3]] - `references` [EXTRACTED]
+- [[first()]] - `references` [EXTRACTED]
+- [[parse()_1]] - `references` [EXTRACTED]
+- [[wrap()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_84

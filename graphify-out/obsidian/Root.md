@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
 community: "Community 322"
-location: "L103"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Root` · in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:103)
+`fg::brep::Root` · in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:106)
 
 ```cpp
 struct Root {

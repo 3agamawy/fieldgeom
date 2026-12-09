@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/boundary/table.h"
+source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 282"
-location: "L29"
+community: "Community 44"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_44
 ---
 
 # why
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.h]] · [include/fieldgeom/boundary/table.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:29)
+in [[simulator.cpp]] · [src/api/simulator.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:35)
 
 ```cpp
-  std::shared_ptr<const brep::Model> model;         // its faces, edges and corners
-  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
-  std::string why;                                  // why there is no table
+  std::string why;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Table]] - `defines` [EXTRACTED]
+- [[Version_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_282
+#graphify/code #graphify/EXTRACTED #community/Community_44

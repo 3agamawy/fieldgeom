@@ -26,7 +26,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_8]] - `calls` [INFERRED]
+- [[dot-add()_9]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [EXTRACTED]
 - [[Interval]] - `method` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `calls` [INFERRED]

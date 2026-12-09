@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 170"
-location: "L126"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:126)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:124)
 
 ```cpp
   double x, y, z;  // the low corner of the whole cube

@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L294"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:294](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:294)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:297)
 
 ```cpp
   // The end of an edge, and the curves that end there (curve << 1 | which end).
@@ -28,17 +28,17 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:294](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_7]] - `calls` [EXTRACTED]
+- [[dot-add()_8]] - `calls` [EXTRACTED]
 - [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Points]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[by_1]] - `defines` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[name_15]] - `defines` [EXTRACTED]
+- [[name_11]] - `defines` [EXTRACTED]
 - [[normal_2]] - `defines` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 - [[x_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

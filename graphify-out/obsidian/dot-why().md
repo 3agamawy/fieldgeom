@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L554"
+community: "Community 318"
+location: "L582"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_318
 ---
 
 # .why()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::why` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:554](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:554)
+`fg::gpu::Engine::why` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:582](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:582)
 
 ```text
   const std::string& why() const { return run_.why(); }
@@ -28,6 +28,6 @@ tags:
 - [[BrickEngineempty()_1]] - `calls` [EXTRACTED]
 - [[BrickEnginejoin()_1]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_318

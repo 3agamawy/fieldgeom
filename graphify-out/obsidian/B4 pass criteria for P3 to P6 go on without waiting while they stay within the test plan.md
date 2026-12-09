@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 242"
+community: "Community 133"
 location: "L136"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_133
 ---
 
 # B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan
@@ -27,4 +27,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:224](vscode://file/C:/Users/3agamawy/fi
 - [[Outline of the checks for P3 to P6 (not criteria yet)]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_242
+#graphify/concept #graphify/EXTRACTED #community/Community_133

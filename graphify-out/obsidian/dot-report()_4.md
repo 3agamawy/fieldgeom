@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/job.cpp"
 type: "code"
-community: "Community 150"
+community: "Community 348"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_348
 ---
 
 # .report()
@@ -23,6 +23,6 @@ in [[job.cpp]] · [src/core/job.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom
 
 ## Connections
 - [[NullJobContext]] - `method` [EXTRACTED]
-- [[string_view_11]] - `references` [EXTRACTED]
+- [[string_view_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_348

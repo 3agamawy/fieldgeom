@@ -449,7 +449,7 @@ Opening comment:
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_111]] - `imports` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

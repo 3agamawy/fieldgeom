@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 320"
-location: "L15"
+community: "Community 179"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_179
 ---
 
 # unit()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.cpp]] · [src/mesh/elements.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.cpp:15)
+in [[surface.cpp]] · [src/mesh/surface.cpp:172](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:172)
 
 ```cpp
 Vec3 unit(const Vec3& v, const Vec3& otherwise) {
@@ -25,8 +25,9 @@ Vec3 unit(const Vec3& v, const Vec3& otherwise) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-see()]] - `calls` [EXTRACTED]
+- [[dot-find_crossings()]] - `calls` [EXTRACTED]
+- [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[elements.cpp]] - `contains` [EXTRACTED]
+- [[surface.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_179

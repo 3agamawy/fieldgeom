@@ -339,9 +339,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Drawn]] - `contains` [EXTRACTED]
-- [[TEST()_21]] - `contains` [EXTRACTED]
+- [[TEST()_24]] - `contains` [EXTRACTED]
 - [[Triangle]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -357,18 +357,18 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[memory_5]] - `imports` [EXTRACTED]
+- [[memory_6]] - `imports` [EXTRACTED]
 - [[open_sides()]] - `contains` [EXTRACTED]
 - [[print()_1]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape()_2]] - `contains` [EXTRACTED]
-- [[string_111]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[triangle()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 - [[volume()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

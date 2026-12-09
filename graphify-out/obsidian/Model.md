@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
+community: "Community 189"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_189
 ---
 
 # Model
@@ -45,13 +45,13 @@ struct Model {
 - [[Vertex]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[curves_3]] - `defines` [EXTRACTED]
-- [[edges_5]] - `defines` [EXTRACTED]
+- [[edges_4]] - `defines` [EXTRACTED]
 - [[faces_6]] - `defines` [EXTRACTED]
-- [[solids_6]] - `defines` [EXTRACTED]
+- [[solids_5]] - `defines` [EXTRACTED]
 - [[spline_surfaces]] - `defines` [EXTRACTED]
 - [[splines_1]] - `defines` [EXTRACTED]
 - [[surfaces_1]] - `defines` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 - [[vertices_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_189

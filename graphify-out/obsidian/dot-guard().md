@@ -46,7 +46,7 @@ tags:
 - [[Request_1]] - `references` [EXTRACTED]
 - [[Response]] - `references` [EXTRACTED]
 - [[cookie()]] - `calls` [EXTRACTED]
-- [[impl__1]] - `method` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
 - [[same()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_305

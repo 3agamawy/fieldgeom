@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L191"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:191)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:212](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:212)
 
 ```cpp
 Runs make_runs(const fg::brep::Bricks& bricks, std::size_t runs, std::size_t raster,
@@ -85,8 +85,9 @@ Runs make_runs(const fg::brep::Bricks& bricks, std::size_t runs, std::size_t ras
 - [[Bricks]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Runs]] - `references` [EXTRACTED]
+- [[cross()_2]] - `calls` [INFERRED]
 - [[simulate()]] - `calls` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 12"
-location: "L315"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:315)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:297)
 
 ```cpp
 // Is the point c of the face's surface inside the face (+1) or outside it (-1)? Told by the
@@ -88,6 +88,7 @@ int side_by_nearest(const FaceSet::Data& d, const PFace& f, const Vec3& c, doubl
 - [[PFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[nearest_on()]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]

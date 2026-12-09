@@ -29,9 +29,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:817](vscode://file/C:/Users/3agamawy
 - [[dot-hold_against_the_formula()]] - `calls` [EXTRACTED]
 - [[dot-origin()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[Side_1]] - `references` [EXTRACTED]
+- [[Side_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[value()_1]] - `calls` [INFERRED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[value()]] - `calls` [INFERRED]
+- [[vector_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

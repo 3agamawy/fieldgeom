@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 41"
+community: "Community 212"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_212
 ---
 
 # .Counter()
@@ -24,7 +24,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:45](vscode://file/C:/Use
 
 ## Connections
 - [[Counter]] - `method` [EXTRACTED]
-- [[Model_22]] - `references` [EXTRACTED]
-- [[vector_83]] - `references` [EXTRACTED]
+- [[Model_11]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_212

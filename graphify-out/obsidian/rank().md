@@ -39,7 +39,7 @@ int rank(State s) {
 
 ## Connections
 - [[dot-of()_1]] - `calls` [EXTRACTED]
-- [[State_5]] - `references` [EXTRACTED]
+- [[State_6]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[note()]] - `calls` [EXTRACTED]
 

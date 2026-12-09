@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 208"
-location: "L63"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Flag` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:63)
+`fg::brep::brick::Flag` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:61)
 
 ```cpp
 enum Flag : std::uint32_t {

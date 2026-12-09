@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 175"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_40
 ---
 
 # patch_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/patch_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp) · 1,082 lines
+File [tests/patch_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp) · 1,191 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `f60007bb9` · Freeform faces: no side from a normal that is only rounding
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
@@ -32,7 +33,7 @@ Opening comment:
 //   the same solids with their planes, cylinders, cones, spheres and tori, which are exact.
 ```
 
-> [!abstract]- Full source (1,082 lines)
+> [!abstract]- Full source (1,191 lines)
 > ```cpp
 > // Freeform faces (brep/patch.h). Three references, none of which shares anything with the code
 > // under test:
@@ -46,16 +47,25 @@ Opening comment:
 > #include <algorithm>
 > #include <cmath>
 > #include <cstdio>
+> #include <cstring>
 > #include <functional>
+> #include <iostream>
+> #include <memory>
 > #include <random>
 > #include <string>
+> #include <thread>
 > #include <vector>
 >
 > #include "brep_support.h"
+> #include "fieldgeom/brep/brick_tree.h"
+> #include "fieldgeom/brep/bricks.h"
 > #include "fieldgeom/brep/face_set.h"
+> #include "fieldgeom/gpu/brick_engine.h"
+> #include "patch_pieces.h"
 >
 > namespace {
 >
+> namespace brick = fg::brep::brick;
 > using namespace fg::test;
 > using fg::Vec3;
 > using fg::brep::BSplineSurface;
@@ -288,6 +298,49 @@ Opening comment:
 >       asked, sheets, widest, worst, stuck);
 >   EXPECT_LE(widest, 1e-4);
 >   EXPECT_LE(1000 * stuck, asked);
+> }
+>
+> // A face whose parameter crawls at one end and races at the other, as on a blend, wants many pieces
+> // before their second derivatives change little. When it is small against its solid it gets about
+> // as many as its share, and those still make up all of it.
+> TEST(Patch, ASmallFaceGetsFewPiecesHoweverItsParameterRuns) {
+>   BSplineSurface s;
+>   s.degree_u = 3;
+>   s.degree_v = 3;
+>   s.rows = 4;
+>   const double along[4] = {0.0, 0.002, 0.004, 4.0};
+>   for (int i = 0; i < 4; ++i) {
+>     for (int j = 0; j < 4; ++j) {
+>       const bool inner = (i == 1 || i == 2) && (j == 1 || j == 2);
+>       s.points.push_back({along[i], 4.0 * j / 3.0, inner ? 1.5 : 0.0});
+>     }
+>   }
+>   s.knots_u = {0, 0, 0, 0, 1, 1, 1, 1};
+>   s.knots_v = {0, 0, 0, 0, 1, 1, 1, 1};
+>   const Model m = alone(s);
+>   PatchSurface patches;
+>   ASSERT_EQ(fg::brep::patches_of(m, m.faces[0], patches), nullptr);
+>   PatchFace face;
+>   ASSERT_EQ(face.build(patches, 1.0, {}, 0.0), nullptr);
+>   const double size = std::hypot(4.0, 4.0, 1.5);
+>   fg::brep::Pieces large;
+>   fg::brep::Pieces small;
+>   fg::brep::cut_into_pieces(face, 1.0, {}, size, large);
+>   fg::brep::cut_into_pieces(face, 1.0, {}, 1000.0 * size, small);
+>   const auto area = [](const fg::brep::Pieces& p) {
+>     double sum = 0.0;
+>     for (const auto& one : p.all) {
+>       sum += static_cast<double>(one.uv[1]) * static_cast<double>(one.uv[3]);
+>     }
+>     return sum;
+>   };
+>   std::printf("[ measured ] the face alone: %zu pieces; in a solid 1000 times its size: %zu\n",
+>               large.all.size(), small.all.size());
+>   EXPECT_TRUE(large.rest.empty());
+>   EXPECT_TRUE(small.rest.empty());
+>   EXPECT_LE(small.all.size(), 1025U);
+>   EXPECT_GT(large.all.size(), small.all.size());
+>   EXPECT_NEAR(area(small), area(large), 1e-5 * area(large));
 > }
 >
 > // ----------------------------------------------------------------- a solid without an exact twin
@@ -1036,6 +1089,60 @@ Opening comment:
 >   m.surfaces.back() = spline;
 > }
 >
+> // The bricks of a solid with freeform faces, held against its exact twin: every answer they certify
+> // is within its bound of the twin's. The GPU builds the same bricks and gives the same bits.
+> void expect_bricks(const std::string& name, const std::shared_ptr<const FaceSet>& set,
+>                    const FaceSet& exact, const std::vector<Vec3>& points) {
+>   fg::brep::BrickOptions options;
+>   options.threads = std::max(1U, std::thread::hardware_concurrency());
+>   const auto bricks = build_bricks(set, options);
+>   ASSERT_NE(bricks, nullptr);
+>   std::vector<brick::Answer> got(points.size());
+>   evaluate(*bricks, points, got, options.threads);
+>   std::size_t left = 0;
+>   std::size_t beyond = 0;  // outside the cube of the bricks
+>   std::size_t wrong = 0;
+>   double used = 0.0;
+>   double widest = 0.0;
+>   for (std::size_t i = 0; i < points.size(); ++i) {
+>     const brick::Answer& a = got[i];
+>     if (a.state != brick::kCertified) {
+>       ++(a.state == brick::kAskReference && a.face == brick::kOutsideCube ? beyond : left);
+>       continue;
+>     }
+>     const fg::Interval d = exact.eval(points[i]).value;
+>     const double value = a.value;
+>     const double off = std::max({0.0, d.lo() - value, value - d.hi()});
+>     widest = std::max(widest, static_cast<double>(a.bound));
+>     used = std::max(used, off / (a.bound + bricks->slack));
+>     if (off > a.bound + bricks->slack && ++wrong <= 5) {
+>       ADD_FAILURE() << "at " << points[i].x << " " << points[i].y << " " << points[i].z
+>                     << ": bricks " << value << " +- " << a.bound << ", exact " << d.mid();
+>     }
+>   }
+>   EXPECT_LE(widest, 1e-3);
+>   std::cout << "[ measured ] bricks of " << name << ": " << bricks->tables->pieces.size()
+>             << " pieces, " << bricks->cells.size() << " cells, "
+>             << 100.0 * static_cast<double>(left) / static_cast<double>(points.size() - beyond)
+>             << "% left to the reference, used " << used << " of the bound\n";
+>   std::string why;
+>   double seconds = 0.0;
+>   const auto card = fg::gpu::BrickEngine::build(*bricks->tables, seconds, why);
+>   if (card == nullptr) {
+>     return;  // no GPU here
+>   }
+>   fg::brep::Bricks there;
+>   ASSERT_TRUE(card->copy(there, why)) << why;
+>   const auto same = [](const auto& a, const auto& b) {
+>     return a.size() == b.size() && std::memcmp(a.data(), b.data(), a.size() * sizeof(a[0])) == 0;
+>   };
+>   EXPECT_TRUE(same(bricks->cells, there.cells) && same(bricks->words, there.words));
+>   std::vector<brick::Answer> back(points.size());
+>   fg::gpu::BrickTimes times;
+>   ASSERT_TRUE(card->evaluate(points, back, times, why)) << why;
+>   EXPECT_TRUE(same(got, back));
+> }
+>
 > class FreeformTwin : public testing::TestWithParam<const char*> {};
 >
 > // A solid is written again with freeform surfaces, all of them or half of them, and must give the
@@ -1069,6 +1176,7 @@ Opening comment:
 >       int open = 0;
 >       int other_bits = 0;
 >       double widest = 0.0;
+>       std::vector<Vec3> asked;
 >       for (int i = 0; i < points; ++i) {
 >         Vec3 p{draw(rng, bounds.lo.x - 0.3 * size.x, bounds.hi.x + 0.3 * size.x),
 >                draw(rng, bounds.lo.y - 0.3 * size.y, bounds.hi.y + 0.3 * size.y),
@@ -1077,6 +1185,7 @@ Opening comment:
 >           const FaceSetSample s = exact->eval(p);
 >           p = s.closest.mid() + draw(rng, -0.02, 0.02) * s.gradient;
 >         }
+>         asked.push_back(p);
 >         const FaceSetSample a = exact->eval(p);
 >         const FaceSetSample b = set->eval(p);
 >         ASSERT_TRUE(b.lower_ok && b.upper_ok);
@@ -1098,6 +1207,7 @@ Opening comment:
 >       EXPECT_EQ(open, 0);
 >       EXPECT_EQ(other_bits, 0);
 >       EXPECT_LE(widest, 1e-3);
+>       expect_bricks(GetParam(), set, *exact, asked);
 >     }
 >   }
 > }
@@ -1129,23 +1239,32 @@ Opening comment:
 - [[alone()]] - `contains` [EXTRACTED]
 - [[basis()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[brick_engine.h]] - `imports` [EXTRACTED]
+- [[brick_tree.h]] - `imports` [EXTRACTED]
+- [[bricks.h]] - `imports` [EXTRACTED]
 - [[brute()]] - `contains` [EXTRACTED]
 - [[by_definition()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
+- [[cstring]] - `imports` [EXTRACTED]
 - [[draw()]] - `contains` [EXTRACTED]
 - [[expect_body()]] - `contains` [EXTRACTED]
+- [[expect_bricks()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
+- [[iostream]] - `imports` [EXTRACTED]
+- [[memory_6]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
+- [[patch_pieces.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[rewrite()]] - `contains` [EXTRACTED]
 - [[sheet()]] - `contains` [EXTRACTED]
 - [[some_knots()]] - `contains` [EXTRACTED]
-- [[string_111]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[to_points()]] - `contains` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 - [[wavy_block()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_40

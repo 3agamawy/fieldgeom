@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L96"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::~OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:96](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:96)
+`fg::gpu::OnCard::~OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:106](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:106)
 
 ```text
   ~OnCard() { empty(); }

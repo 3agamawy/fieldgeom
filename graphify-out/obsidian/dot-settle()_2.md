@@ -77,5 +77,7 @@ tags:
 - [[PatchTracer]] - `method` [EXTRACTED]
 - [[Sample_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[point_at()]] - `calls` [INFERRED]
+- [[simulate()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

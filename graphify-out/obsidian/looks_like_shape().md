@@ -34,6 +34,6 @@ bool looks_like_shape(std::string_view text) {
 ## Connections
 - [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - `rationale_for` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

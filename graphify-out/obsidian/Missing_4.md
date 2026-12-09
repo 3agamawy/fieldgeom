@@ -24,6 +24,6 @@ in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:36](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[State_1]] - `case_of` [EXTRACTED]
+- [[State_2]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_90

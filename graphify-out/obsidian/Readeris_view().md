@@ -36,7 +36,7 @@ bool Reader::is_view(Inst i) const {
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-role()]] - `calls` [EXTRACTED]
 - [[dot-type_name()]] - `calls` [INFERRED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 34"
-location: "L122"
+community: "Community 283"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_283
 ---
 
 # box
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:122)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:29)
 
 ```cpp
-  Box3 box;
+  bool rational = false;  // false: every weight is exactly 1
+  Box3 box;               // contains the piece
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[Piece]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_283

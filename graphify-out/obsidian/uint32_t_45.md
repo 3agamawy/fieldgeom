@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 21"
+community: "Community 216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_216
 ---
 
 # uint32_t
@@ -17,14 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[BSplineSurface]] - `references` [EXTRACTED]
-- [[CoEdge]] - `references` [EXTRACTED]
-- [[Curve_1]] - `references` [EXTRACTED]
-- [[Edge_1]] - `references` [EXTRACTED]
-- [[Face]] - `references` [EXTRACTED]
-- [[Loop]] - `references` [EXTRACTED]
-- [[Shell]] - `references` [EXTRACTED]
-- [[Surface]] - `references` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
+- [[Tally]] - `references` [EXTRACTED]
+- [[face_count()]] - `references` [EXTRACTED]
+- [[face_exists()]] - `references` [EXTRACTED]
+- [[sample_leaf()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_216

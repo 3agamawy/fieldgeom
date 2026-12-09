@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 30
 ---
 
 # Community 150
 
-**Members:** 47 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,53 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()_1]] - code - src/mesh/surface.cpp
-- [[dot-Cutter()]] - code - src/mesh/faces.cpp
 - [[dot-Share()]] - code - src/api/engine.cpp
-- [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
 - [[dot-cancelled()_1]] - code - src/api/engine.cpp
-- [[dot-cancelled()_3]] - code - src/core/job.cpp
 - [[dot-import()_2]] - code - tests/api_test.cpp
 - [[dot-lose()]] - code - src/api/simulator.h
+- [[dot-place()]] - code - src/api/simulator.h
 - [[dot-prepare()]] - code - src/api/simulator.h
 - [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-report()_4]] - code - src/core/job.cpp
 - [[dot-run()_1]] - code - src/api/simulator.h
 - [[dot-simulate()_1]] - code - src/api/simulator.h
-- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[Formula_5]] - code
+- [[Clock]] - code - src/api/simulator.cpp
 - [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
 - [[JobContext]] - code - include/fieldgeom/core/job.h
-- [[NullJobContext]] - code - src/core/job.cpp
+- [[Placement_2]] - code
+- [[Scene_9]] - code
 - [[Share]] - code - src/api/engine.cpp
-- [[Surface_7]] - code
-- [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
-- [[Version_1]] - code - src/api/simulator.cpp
-- [[cut_at_faces()]] - code - src/mesh/faces.cpp
-- [[extract()]] - code - src/mesh/surface.cpp
-- [[formula_6]] - code - src/api/simulator.cpp
+- [[balls()]] - code - src/api/simulator.cpp
+- [[fill()]] - code - src/api/simulator.cpp
+- [[frame_of()]] - code - src/api/simulator.cpp
 - [[from_]] - code - src/api/engine.cpp
-- [[job.cpp]] - code - src/core/job.cpp
-- [[make_version()]] - code - src/api/simulator.cpp
-- [[max_cells]] - code - include/fieldgeom/mesh/surface.h
-- [[null_job_context()]] - code - src/core/job.cpp
-- [[program_4]] - code - src/api/simulator.cpp
 - [[shape_scene()]] - code - src/api/scene.cpp
-- [[shared_ptr_11]] - code
-- [[since()_2]] - code - src/api/simulator.cpp
-- [[size_t_11]] - code
-- [[size_t_12]] - code
-- [[string_19]] - code
-- [[string_view_10]] - code
-- [[string_view_11]] - code
-- [[time_point_2]] - code
+- [[simulator.cpp]] - code - src/api/simulator.cpp
+- [[since()_1]] - code - src/api/simulator.cpp
+- [[string_15]] - code
+- [[string_view_7]] - code
+- [[time_point_1]] - code
 - [[to_]] - code - src/api/engine.cpp
-- [[tolerance_1]] - code - include/fieldgeom/mesh/surface.h
-- [[uint32_t_21]] - code
-- [[why_3]] - code - src/api/simulator.cpp
+- [[uint32_t_19]] - code
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,44 +53,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 194]]
-- 5 edges to [[_COMMUNITY_Community 114]]
-- 5 edges to [[_COMMUNITY_Community 137]]
-- 5 edges to [[_COMMUNITY_Community 266]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 145]]
-- 4 edges to [[_COMMUNITY_Community 263]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 179]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 137]]
+- 6 edges to [[_COMMUNITY_Community 266]]
+- 6 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 194]]
+- 3 edges to [[_COMMUNITY_Community 187]]
+- 3 edges to [[_COMMUNITY_Community 77]]
 - 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 248]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 296]]
+- 2 edges to [[_COMMUNITY_Community 290]]
+- 2 edges to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 348]]
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 263]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 293]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 337]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 38, connects to 17 communities
-- [[Evaluator]] - degree 19, connects to 9 communities
+- [[JobContext]] - degree 38, connects to 19 communities
+- [[simulator.cpp]] - degree 22, connects to 6 communities
+- [[shape_scene()]] - degree 10, connects to 5 communities
 - [[dot-simulate()_1]] - degree 14, connects to 4 communities
-- [[dot-prepare()]] - degree 11, connects to 4 communities
-- [[shape_scene()]] - degree 10, connects to 4 communities
+- [[dot-import()_2]] - degree 9, connects to 4 communities

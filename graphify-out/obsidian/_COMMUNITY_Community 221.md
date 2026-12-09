@@ -20,15 +20,15 @@ Where its members come from:
 - [[dot-range()_4]] - code - src/api/engine.cpp
 - [[DesignEvaluator]] - code - src/api/engine.cpp
 - [[EvalJobsamples()]] - code - src/api/engine.cpp
-- [[Range_4]] - code
+- [[Range_6]] - code
 - [[Sample_17]] - code
 - [[boxes_]] - code - src/api/engine.cpp
 - [[design_]] - code - src/api/engine.cpp
-- [[faces__2]] - code - src/api/engine.cpp
+- [[faces__3]] - code - src/api/engine.cpp
 - [[formula__1]] - code - src/api/engine.cpp
-- [[mutex_4]] - code
+- [[mutex_3]] - code
 - [[mutex__4]] - code - src/api/engine.cpp
-- [[span_14]] - code
+- [[span_17]] - code
 - [[threads__4]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -40,10 +40,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 

@@ -1,0 +1,42 @@
+---
+type: community
+members: 5
+---
+
+# Community 350
+
+**Members:** 5 nodes
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+Where its members come from:
+<!-- context:end -->
+
+## Members
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - concept - README.md
+- [[fcntl]] - concept
+- [[fgmain.cpp]] - code - apps/fg/main.cpp
+- [[io]] - concept
+- [[main()_8]] - code - apps/fg/main.cpp
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_350
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+
+## Top bridge nodes
+- [[fgmain.cpp]] - degree 11, connects to 6 communities
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - degree 3, connects to 2 communities

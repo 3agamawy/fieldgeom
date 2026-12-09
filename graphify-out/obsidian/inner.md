@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L622"
+location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:622](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:622)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:674](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:674)
 
 ```cpp
   double cover = 0.0;       // every place of the boundary has one of the points within this

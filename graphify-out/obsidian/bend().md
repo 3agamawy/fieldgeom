@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 320"
-location: "L156"
+community: "Community 157"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_157
 ---
 
 # bend()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:156)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:157)
 
 ```cpp
 // How fast the normal of a surface may turn within L of a point of it, in radians per mm.
@@ -40,6 +40,5 @@ double bend(const SurfaceGeom& g, const Vec3& x, double L) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_157

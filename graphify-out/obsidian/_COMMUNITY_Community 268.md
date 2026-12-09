@@ -17,7 +17,7 @@ Where its members come from:
 - [[Options]] - code - bench/harness.h
 - [[ParseOutcome]] - code - bench/harness.cpp
 - [[commit]] - code - bench/harness.h
-- [[error_3]] - code - bench/harness.cpp
+- [[error_4]] - code - bench/harness.cpp
 - [[filter]] - code - bench/harness.h
 - [[help]] - code - bench/harness.cpp
 - [[list_2]] - code - bench/harness.h
@@ -35,10 +35,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 262]]
+- 3 edges to [[_COMMUNITY_Community 327]]
 - 2 edges to [[_COMMUNITY_Community 280]]
-- 2 edges to [[_COMMUNITY_Community 327]]
 - 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
 - [[Options]] - degree 11, connects to 4 communities

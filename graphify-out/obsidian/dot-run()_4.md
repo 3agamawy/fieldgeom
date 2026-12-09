@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L795"
+location: "L777"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:795](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:795)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:777](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:777)
 
 ```cpp
   void run(std::uint32_t solid_index) {
@@ -98,27 +98,26 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:795](vscode://file/C:/
       }
       // A freeform face has its box already. One that cannot be evaluated may have a smaller one.
 ```
-*… 97 more lines: [src/brep/face_set_build.cpp:795-971](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:795)*
+*… 97 more lines: [src/brep/face_set_build.cpp:777-953](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:777)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-bound_only()]] - `calls` [EXTRACTED]
 - [[dot-corners()_3]] - `calls` [EXTRACTED]
 - [[dot-everything()]] - `calls` [EXTRACTED]
-- [[dot-freeform()]] - `calls` [EXTRACTED]
+- [[dot-freeform()_1]] - `calls` [EXTRACTED]
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
 - [[dot-inner_uses()]] - `calls` [EXTRACTED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
-- [[in_trim()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

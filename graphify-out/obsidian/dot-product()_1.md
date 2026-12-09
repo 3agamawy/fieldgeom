@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 232"
-location: "L1049"
+community: "Community 140"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_140
 ---
 
 # .product()
@@ -14,27 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1049](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1049)
+`fg::brep::PatchExport::product` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:130)
 
-```python
-    def product(self, name):
-        """PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape)."""
-        prod = self.add("PRODUCT('%s','%s','',(#%d))" % (name, name, self.pctx))
-        if self.ap == 'AP203':
-            form = self.add("PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE('','',#%d,"
-                            ".NOT_KNOWN.)" % prod)
-        else:
-            form = self.add("PRODUCT_DEFINITION_FORMATION('','',#%d)" % prod)
-        pd = self.add("PRODUCT_DEFINITION('design','',#%d,#%d)" % (form, self.dctx))
-        pds = self.add("PRODUCT_DEFINITION_SHAPE('','',#%d)" % pd)
-        self.add("PRODUCT_RELATED_PRODUCT_CATEGORY('part',$,(#%d))" % prod)
-        return pd, pds
+```cpp
+  static Range product(const Cubic& f, const Cubic& g) {
+    double sum[7][7] = {};
+    for (int k = 0; k < 256; ++k) {
+      sum[k / 64 + k / 4 % 4][k / 16 % 4 + k % 4] +=
+          dot(f.c[k / 64][k / 16 % 4], g.c[k / 4 % 4][k % 4]);
+    }
+    Range out{sum[0][0], 0.0, {}};
+    for (int k = 1; k < 49; ++k) {
+      const double one = std::ldexp(std::fabs(sum[k / 7][k % 7]), -(k / 7) - k % 7);
+      out.off += one;
+      out.with[0] += k / 7 > 0 ? one : 0.0;
+      out.with[1] += k % 7 > 0 ? one : 0.0;
+    }
+    return out;
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `calls` [EXTRACTED]
-- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - `rationale_for` [EXTRACTED]
-- [[Writer_1]] - `method` [EXTRACTED]
+- [[dot-cut()]] - `calls` [EXTRACTED]
+- [[Cubic]] - `references` [EXTRACTED]
+- [[PatchExport_1]] - `method` [EXTRACTED]
+- [[Range_2]] - `references` [EXTRACTED]
+- [[dot()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_140

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 162"
-location: "L732"
+community: "Community 234"
+location: "L762"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_234
 ---
 
 # brick_tables()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:732](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:732)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:762](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:762)
 
 ```cpp
 std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const BrickOptions& options) {
@@ -49,6 +49,8 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
   v.scale = static_cast<double>(1U << brick::kLevels) / side;
   v.allow = static_cast<float>(options.allow);
   v.slack = static_cast<float>(d.slack);
+  v.patches = {nullptr, nullptr, nullptr, nullptr,
+               mid.x,   mid.y,   mid.z,   static_cast<float>(1e-6 * side)};
   return out;
 }
 ```
@@ -58,13 +60,13 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
 - [[dot-Filler()]] - `calls` [EXTRACTED]
 - [[dot-data()_1]] - `calls` [INFERRED]
 - [[BrickOptions]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [INFERRED]
-- [[Tables_3]] - `references` [EXTRACTED]
+- [[FaceSet_11]] - `references` [EXTRACTED]
+- [[TEST()_25]] - `calls` [INFERRED]
+- [[Tables_5]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [INFERRED]
+- [[run()_1]] - `calls` [INFERRED]
 - [[shared_ptr_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_234

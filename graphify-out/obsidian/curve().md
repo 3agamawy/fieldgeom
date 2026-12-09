@@ -98,13 +98,12 @@ struct Writer {
       out.put(n);
     } else {
 ```
-*… 87 more lines: [include/fieldgeom/brep/brick_parts.h:571-737](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:571)*
+*… 90 more lines: [include/fieldgeom/brep/brick_parts.h:571-740](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:571)*
 <!-- context:end -->
 
 ## Connections
 - [[P]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
-- [[axis_1]] - `calls` [INFERRED]
 - [[beaten()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]

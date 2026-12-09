@@ -17,15 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-all()]] - `references` [EXTRACTED]
-- [[dot-copy()_1]] - `references` [EXTRACTED]
-- [[dot-put()_1]] - `references` [EXTRACTED]
-- [[Array_1]] - `references` [EXTRACTED]
-- [[Filler]] - `references` [EXTRACTED]
-- [[OnThreads]] - `references` [EXTRACTED]
-- [[Point_1]] - `references` [EXTRACTED]
-- [[Points]] - `references` [EXTRACTED]
-- [[chain_of()]] - `references` [EXTRACTED]
-- [[corners_of()]] - `references` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_224

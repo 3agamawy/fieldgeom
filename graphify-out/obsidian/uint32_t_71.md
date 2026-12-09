@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 8"
+community: "Community 56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_56
 ---
 
 # uint32_t
@@ -17,11 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readercurve()]] - `references` [EXTRACTED]
-- [[Readercurve_at()]] - `references` [EXTRACTED]
-- [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
-- [[Readerplaceholder_surface()]] - `references` [EXTRACTED]
-- [[Readerspline()]] - `references` [EXTRACTED]
-- [[Readersurface()]] - `references` [EXTRACTED]
+- [[PatchFacegrow()]] - `references` [EXTRACTED]
+- [[PatchFacegrow_sides()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_56

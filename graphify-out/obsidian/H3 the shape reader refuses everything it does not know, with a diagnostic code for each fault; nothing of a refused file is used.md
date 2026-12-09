@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 18"
+community: "Community 84"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_18
+  - community/Community_84
 ---
 
 # H3: the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:170](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader_1]] - `rationale_for` [INFERRED]
 - [[from_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_18
+#graphify/rationale #graphify/INFERRED #community/Community_84

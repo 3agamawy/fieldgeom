@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/compile_test.cpp"
 type: "code"
-community: "Community 30"
-location: "L179"
+community: "Community 271"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_271
 ---
 
 # TEST()
@@ -14,46 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:179](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
+in [[compile_test.cpp]] · [tests/compile_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Kernel.NearestPointOfASegmentAnArcAndAnEllipticalArc`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
-- [`Kernel.NearestPointAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:195)
-- [`Kernel.ADirectionIsOnAStretchOrNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:225)
-- [`Kernel.RootsOfAPolynomialAreAllEnclosed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:261)
-- [`Kernel.FootPointsOfTheFiveSurfaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:423)
-- [`Kernel.FootPointsAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:441)
-- [`Kernel.NormalsAtSurfacePoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:475)
-- [`Kernel.RaysCrossSurfacesWhereTheImplicitFunctionChangesSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:505)
-- [`Kernel.ARayMayStartOnASurfaceWhenTheCallerAsks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:569): A ray that starts on a surface is refused, unless the caller asks to be told: then the crossing at the start is reported and left out of the list, and what it means is the caller's to decide (the face set looks at the face there).
+- [`Compile.TheBlockWithAHoleBecomesTwoLeavesAndAShortTape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
+- [`Compile.RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:89)
+- [`Compile.RefusesAFrameThatIsNotRigid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:118)
+- [`Compile.AMovedSphereAnswersInWorldCoordinates`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:132)
+- [`Compile.LeavesUnderTheSameTransformsShareAnInstance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:150)
+- [`Compile.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:169)
+- [`Compile.AScaleAboveAnOffsetScalesItsDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:182)
+- [`Compile.PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:198): One randomly placed and scaled part per scene, so that leaf 0 is the whole shape.
+- [`Compile.LeafRangesContainEveryValueAndNarrowWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:235)
 <!-- context:end -->
 
 ## Connections
-- [[ADirectionIsOnAStretchOrNot]] - `references` [EXTRACTED]
-- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - `references` [EXTRACTED]
-- [[FootPointsAtSpecialPositions]] - `references` [EXTRACTED]
-- [[FootPointsOfTheFiveSurfaces]] - `references` [EXTRACTED]
-- [[Kernel_1]] - `references` [EXTRACTED]
-- [[NearestPointAtSpecialPositions]] - `references` [EXTRACTED]
-- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - `references` [EXTRACTED]
-- [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]
-- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
-- [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
-- [[at()_1]] - `calls` [EXTRACTED]
+- [[AMovedSphereAnswersInWorldCoordinates]] - `references` [EXTRACTED]
+- [[AScaleAboveAnOffsetScalesItsDistance]] - `references` [EXTRACTED]
+- [[Compile]] - `references` [EXTRACTED]
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - `references` [EXTRACTED]
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - `references` [EXTRACTED]
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
+- [[RefusesAFrameThatIsNotRigid]] - `references` [EXTRACTED]
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - `references` [EXTRACTED]
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[expect_foot()]] - `calls` [EXTRACTED]
-- [[expect_nearest()]] - `calls` [EXTRACTED]
-- [[implicit()]] - `calls` [EXTRACTED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [EXTRACTED]
-- [[normal_at()]] - `calls` [INFERRED]
-- [[on_stretch()]] - `calls` [INFERRED]
-- [[poly()]] - `calls` [EXTRACTED]
-- [[random_case()]] - `calls` [EXTRACTED]
-- [[random_direction()_1]] - `calls` [EXTRACTED]
+- [[codes()]] - `calls` [EXTRACTED]
+- [[compile()]] - `calls` [INFERRED]
+- [[compile_test.cpp]] - `contains` [EXTRACTED]
+- [[ops()]] - `calls` [EXTRACTED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_part()]] - `calls` [INFERRED]
 - [[random_point()]] - `calls` [INFERRED]
-- [[random_surface()]] - `calls` [EXTRACTED]
-- [[ray_hits()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_271

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 106"
-location: "L115"
+community: "Community 12"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_12
 ---
 
 # sense
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:115](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:115)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:95)
 
 ```cpp
-                  // plane of the tip, times c1
-  R sense;
+  std::vector<Box3> parts;  // freeform: boxes that together hold the face
+  double sense = 1.0;       // +1: the face's normal is its surface's normal. -1: the opposite
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceT]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_12

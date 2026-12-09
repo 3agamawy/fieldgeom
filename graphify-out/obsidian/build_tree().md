@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 66"
-location: "L949"
+location: "L1015"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:949](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:949)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1015](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1015)
 
 ```cpp
 // `root`: one cell, the whole cube, with everything in its lists.
 template <class Exec>
 void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
-                const PartsT<double>& exact, Level<Exec>& root, Tree<Exec>& tree) {
+                const PartsT<double>& exact, const Patches& patches, Level<Exec>& root,
+                Tree<Exec>& tree) {
   // How much may be in hand at once: candidate faces, and candidates of every other kind.
   constexpr std::uint64_t kFaces = 1U << 20;
   constexpr std::uint64_t kOthers = 1U << 24;
@@ -42,7 +43,7 @@ void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
                  kOthers) {
         ++p1;
       }
-      grow(run, plan, parts, exact, *from, p0, p1, *next, tree);
+      grow(run, plan, parts, exact, patches, *from, p0, p1, *next, tree);
       p0 = p1;
     }
     std::swap(from, next);
@@ -57,6 +58,7 @@ void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
 ## Connections
 - [[Level]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
+- [[Patches]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]

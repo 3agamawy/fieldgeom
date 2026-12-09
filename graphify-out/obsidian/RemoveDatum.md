@@ -28,6 +28,6 @@ struct RemoveDatum {  // "datum.remove"
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[DatumId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[id_15]] - `defines` [EXTRACTED]
+- [[id_16]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

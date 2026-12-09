@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 168"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_40
 ---
 
 # formula.cpp
@@ -581,8 +581,8 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compileformula.h]] - `imports` [EXTRACTED]
 - [[make_formula()]] - `contains` [EXTRACTED]
-- [[shape_of()]] - `contains` [EXTRACTED]
+- [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[step_of()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_168
+#graphify/code #graphify/EXTRACTED #community/Community_40

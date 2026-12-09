@@ -18,34 +18,34 @@ Where its members come from:
 - [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - code
 - [[ATriangleCarriesTheFaceItLiesOn]] - code
 - [[Drawn]] - code - tests/mesh_test.cpp
-- [[Engine_10]] - code
+- [[Engine_11]] - code
 - [[Mesh_1]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
-- [[Scene_23]] - code
-- [[Surface_19]] - code
-- [[TEST()_21]] - code - tests/mesh_test.cpp
+- [[Scene_22]] - code
+- [[Surface_17]] - code
+- [[TEST()_24]] - code - tests/mesh_test.cpp
 - [[TheDemoBlockEnclosesItsVolume]] - code
 - [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - code
 - [[TheSameWhateverTheNumberOfThreads]] - code
 - [[Triangle]] - code - tests/mesh_test.cpp
-- [[a_5]] - code - tests/mesh_test.cpp
-- [[b_5]] - code - tests/mesh_test.cpp
-- [[c_5]] - code - tests/mesh_test.cpp
+- [[a_6]] - code - tests/mesh_test.cpp
+- [[b_6]] - code - tests/mesh_test.cpp
+- [[c_8]] - code - tests/mesh_test.cpp
 - [[distance_to_triangle()]] - code - tests/mesh_test.cpp
 - [[distance_to_true()]] - code - tests/mesh_test.cpp
 - [[draw()_2]] - code - tests/mesh_test.cpp
-- [[engine_11]] - code - tests/mesh_test.cpp
+- [[engine_12]] - code - tests/mesh_test.cpp
 - [[farthest_drawn_point()]] - code - tests/mesh_test.cpp
 - [[farthest_true_point()]] - code - tests/mesh_test.cpp
 - [[mesh_test.cpp]] - code - tests/mesh_test.cpp
 - [[open_sides()]] - code - tests/mesh_test.cpp
 - [[print()_1]] - code - tests/mesh_test.cpp
-- [[scene_24]] - code - tests/mesh_test.cpp
+- [[scene_23]] - code - tests/mesh_test.cpp
 - [[shape()_2]] - code - tests/mesh_test.cpp
-- [[shared_ptr_29]] - code
-- [[size_t_37]] - code
-- [[string_77]] - code
-- [[surface_20]] - code - tests/mesh_test.cpp
+- [[shared_ptr_31]] - code
+- [[size_t_41]] - code
+- [[string_86]] - code
+- [[surface_18]] - code - tests/mesh_test.cpp
 - [[triangle()_1]] - code - tests/mesh_test.cpp
 - [[unique_ptr_17]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
@@ -58,18 +58,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 6 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 284]]
 - 3 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[mesh_test.cpp]] - degree 31, connects to 5 communities
+- [[mesh_test.cpp]] - degree 31, connects to 4 communities
 - [[distance_to_true()]] - degree 4, connects to 2 communities
-- [[TEST()_21]] - degree 17, connects to 1 community
+- [[TEST()_24]] - degree 17, connects to 1 community
 - [[Triangle]] - degree 6, connects to 1 community
 - [[distance_to_triangle()]] - degree 3, connects to 1 community

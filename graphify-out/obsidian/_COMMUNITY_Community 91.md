@@ -17,7 +17,7 @@ Where its members come from:
 - [[NearEdges]] - code - src/brep/face_set_build.cpp
 - [[Nearest_9]] - code
 - [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
-- [[near_6]] - code - src/brep/face_set_build.cpp
+- [[near_7]] - code - src/brep/face_set_build.cpp
 - [[only]] - code - include/fieldgeom/brep/bezier.h
 - [[way_2]] - code - include/fieldgeom/brep/bezier.h
 - [[ways_1]] - code - src/brep/face_set_build.cpp
@@ -30,12 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[NearEdges]] - degree 7, connects to 3 communities

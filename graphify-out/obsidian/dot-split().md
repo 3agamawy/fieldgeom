@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 9"
+community: "Community 179"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_179
 ---
 
 # .split()
@@ -45,8 +45,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:287](vscode://file/C:/Users/3agamawy
 - [[dot-grow()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[size_6]] - `calls` [EXTRACTED]
-- [[uint32_t_76]] - `references` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[size_3]] - `calls` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_179

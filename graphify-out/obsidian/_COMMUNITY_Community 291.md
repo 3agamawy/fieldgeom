@@ -21,7 +21,7 @@ Where its members come from:
 - [[function_7]] - code
 - [[main()_5]] - code - bench/main.cpp
 - [[probe_model()]] - code - bench/main.cpp
-- [[string_view_20]] - code
+- [[string_view_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 327]]
+- 5 edges to [[_COMMUNITY_Community 327]]
 - 3 edges to [[_COMMUNITY_Community 280]]
 - 2 edges to [[_COMMUNITY_Community 251]]
-- 2 edges to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 262]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 
@@ -43,4 +42,4 @@ SORT file.name ASC
 - [[probe_model()]] - degree 6, connects to 2 communities
 - [[dot-metric()]] - degree 4, connects to 2 communities
 - [[dot-no_accuracy()]] - degree 4, connects to 2 communities
-- [[string_view_20]] - degree 4, connects to 1 community
+- [[string_view_19]] - degree 4, connects to 1 community

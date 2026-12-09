@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # Community 234
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Array()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-give_back()]] - code - src/gpu/brick_engine.cu
-- [[dot-grow()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-operator=()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-resize()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-room()_2]] - code - src/gpu/brick_engine.cu
-- [[dot-rounded()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-~Array()]] - code - src/gpu/brick_engine.cu
-- [[Array]] - code - src/gpu/brick_engine.cu
-- [[pinned()_1]] - code - src/gpu/brick_engine.cu
-- [[run__1]] - code - src/gpu/brick_engine.cu
-- [[size_t_26]] - code
+- [[dot-Filler()]] - code - src/brep/bricks_build.cpp
+- [[BrickOptions]] - code - include/fieldgeom/brep/bricks.h
+- [[FaceSet_11]] - code
+- [[Tables_5]] - code
+- [[allow_1]] - code - include/fieldgeom/brep/bricks.h
+- [[brick_tables()]] - code - src/brep/bricks_build.cpp
+- [[build_bricks()]] - code - src/brep/bricks_build.cpp
+- [[cells_3]] - code - include/fieldgeom/brep/bricks.h
+- [[deepest]] - code - include/fieldgeom/brep/bricks.h
+- [[entries_1]] - code - include/fieldgeom/brep/bricks.h
+- [[far_error]] - code - include/fieldgeom/brep/bricks.h
+- [[margin]] - code - include/fieldgeom/brep/bricks.h
+- [[most_error]] - code - include/fieldgeom/brep/bricks.h
+- [[motion_options()]] - code - include/fieldgeom/brep/bricks.h
+- [[patches_of()_1]] - code - src/brep/bricks_build.cpp
+- [[shared_ptr_14]] - code
+- [[threads_3]] - code - include/fieldgeom/brep/bricks.h
+- [[uint32_t_49]] - code
+- [[worth]] - code - include/fieldgeom/brep/bricks.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +42,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 6 edges to [[_COMMUNITY_Community 157]]
+- 5 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 224]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[size_t_26]] - degree 14, connects to 3 communities
-- [[Array]] - degree 13, connects to 2 communities
-- [[dot-take()_4]] - degree 7, connects to 1 community
-- [[dot-grow()_3]] - degree 6, connects to 1 community
-- [[dot-give_back()]] - degree 6, connects to 1 community
+- [[build_bricks()]] - degree 13, connects to 7 communities
+- [[brick_tables()]] - degree 11, connects to 4 communities
+- [[patches_of()_1]] - degree 6, connects to 4 communities
+- [[dot-Filler()]] - degree 5, connects to 3 communities
+- [[BrickOptions]] - degree 16, connects to 2 communities

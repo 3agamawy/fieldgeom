@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 207
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,14 +15,15 @@ Where its members come from:
 
 ## Members
 - [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
-- [[box_11]] - code - include/fieldgeom/brep/bezier.h
-- [[centre_2]] - code - include/fieldgeom/brep/bezier.h
+- [[axis_3]] - code - include/fieldgeom/brep/bezier.h
+- [[box_12]] - code - include/fieldgeom/brep/bezier.h
+- [[centre_1]] - code - include/fieldgeom/brep/bezier.h
 - [[from_2]] - code - include/fieldgeom/brep/bezier.h
-- [[off_3]] - code - include/fieldgeom/brep/bezier.h
+- [[off_4]] - code - include/fieldgeom/brep/bezier.h
 - [[on_stand_in()]] - code - tests/bezier_test.cpp
 - [[radius_4]] - code - include/fieldgeom/brep/bezier.h
 - [[to_2]] - code - include/fieldgeom/brep/bezier.h
-- [[turn_4]] - code - include/fieldgeom/brep/bezier.h
+- [[turn_3]] - code - include/fieldgeom/brep/bezier.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,10 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 320]]
 - 3 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 300]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 

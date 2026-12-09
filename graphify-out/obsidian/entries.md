@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 162"
-location: "L33"
+community: "Community 193"
+location: "L1060"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_193
 ---
 
 # entries
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:33)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1060](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1060)
 
 ```cpp
-  double allow = 1e-4;        // what a decision right beside a face's boundary may add, in mm
-  std::uint32_t entries = 8;  // a cell with more work than this is split,
+  std::vector<u32> entries;  // the uses that a cell may list
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickOptions]] - `defines` [EXTRACTED]
+- [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_193

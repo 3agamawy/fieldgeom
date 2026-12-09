@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 296"
-location: "L675"
+community: "Community 222"
+location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_222
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:675](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:675)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:411](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:411)
 
 ```cpp
-    int side;
+  int side = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[Foot_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/Community_222

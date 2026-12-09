@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 9"
-location: "L149"
+community: "Community 24"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_24
 ---
 
 # size
@@ -14,20 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:149)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:26)
 
 ```cpp
-  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
+  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
+  std::array<double, 3> size{};  // radii and half lengths
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check_triangles()]] - `calls` [EXTRACTED]
-- [[dot-find_crossings()]] - `calls` [EXTRACTED]
-- [[dot-grow()_1]] - `calls` [EXTRACTED]
-- [[dot-make_triangles()]] - `calls` [EXTRACTED]
-- [[dot-place_corners()]] - `calls` [EXTRACTED]
-- [[dot-split()]] - `calls` [EXTRACTED]
-- [[Cell_1]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_24

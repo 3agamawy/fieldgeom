@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 90"
-location: "L30"
+community: "Community 231"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_231
 ---
 
 # State
@@ -14,28 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::feature::State` · in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:30)
+`fg::brep::brick::State` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:87)
 
 ```cpp
-enum class State : std::uint8_t {
-  Ok,          // every rule of its kind was checked and holds
-  Changed,     // it is there, but no longer what it was declared as
-  Broken,      // a face it needs is not on the part, or a name leads nowhere
-  NotChecked,  // nothing wrong was found, but not every rule could be checked
-  Waiting,     // its maker is suppressed
-  Missing,     // its maker was deleted
-};
+enum State : std::uint32_t { kCertified = 0, kUnknown = 1, kAskReference = 2, kSideOpen = 3 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Broken]] - `case_of` [EXTRACTED]
-- [[Changed]] - `case_of` [EXTRACTED]
-- [[Missing_4]] - `case_of` [EXTRACTED]
-- [[NotChecked]] - `case_of` [EXTRACTED]
-- [[Ok_3]] - `case_of` [EXTRACTED]
-- [[Status]] - `references` [EXTRACTED]
-- [[Waiting_3]] - `case_of` [EXTRACTED]
-- [[featurecheck.h]] - `contains` [EXTRACTED]
+- [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[kAskReference]] - `case_of` [EXTRACTED]
+- [[kCertified]] - `case_of` [EXTRACTED]
+- [[kSideOpen]] - `case_of` [EXTRACTED]
+- [[kUnknown]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_231

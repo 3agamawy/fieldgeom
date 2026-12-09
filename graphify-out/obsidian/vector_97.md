@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 6"
+community: "Community 55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_55
 ---
 
 # vector
@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[PieceCurve]] - `references` [EXTRACTED]
+- [[conic_polyline()]] - `references` [EXTRACTED]
+- [[cut()]] - `references` [EXTRACTED]
+- [[edge_polyline()]] - `references` [EXTRACTED]
+- [[spline_polyline()]] - `references` [EXTRACTED]
+- [[stretch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_55

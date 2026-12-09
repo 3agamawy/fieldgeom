@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 162"
-location: "L767"
+community: "Community 234"
+location: "L799"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_234
 ---
 
 # build_bricks()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:767](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:767)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:799](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:799)
 
 ```cpp
 std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
@@ -26,7 +26,7 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
   OnThreads run(std::max(1U, options.threads));
   brick::Tree<OnThreads> tree(run);
   auto out = std::make_shared<Bricks>();
-  build_all(run, *tables, tree, out->shape);
+  build_all(run, *tables, patches_of(*tables), tree, out->shape);
   if (!run.ok()) {
     return nullptr;
   }
@@ -49,14 +49,16 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[FaceSet_11]] - `references` [EXTRACTED]
 - [[brick_tables()]] - `calls` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[bricks_of()]] - `calls` [INFERRED]
 - [[build_all()]] - `calls` [INFERRED]
+- [[expect_bricks()]] - `calls` [INFERRED]
 - [[fine_of()]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [INFERRED]
+- [[patches_of()_1]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [INFERRED]
 - [[shared_ptr_14]] - `references` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_234

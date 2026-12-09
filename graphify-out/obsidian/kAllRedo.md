@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 226"
-location: "L78"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:78)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:76)
 
 ```cpp
 // What a brick says about the sign. Open: the surface may pass through it.
@@ -24,6 +24,6 @@ enum Side : std::uint32_t { kOpen = 0, kOutside = 1, kInside = 2, kAllRedo = 3 }
 <!-- context:end -->
 
 ## Connections
-- [[Side_3]] - `case_of` [EXTRACTED]
+- [[Side_4]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_226

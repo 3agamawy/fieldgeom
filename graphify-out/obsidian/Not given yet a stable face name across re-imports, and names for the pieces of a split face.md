@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 242"
+community: "Community 133"
 location: "L910"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_133
 ---
 
 # Not given yet: a stable face name across re-imports, and names for the pieces of a split face
@@ -32,4 +32,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:910](vscode://file/C:/Users/3agamawy/fiel
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_242
+#graphify/concept #graphify/EXTRACTED #community/Community_133

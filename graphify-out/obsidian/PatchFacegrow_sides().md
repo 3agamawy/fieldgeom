@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
 community: "Community 56"
-location: "L725"
+location: "L727"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::grow_sides` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:725](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:725)
+`fg::brep::PatchFace::grow_sides` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:727](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:727)
 
 ```cpp
 // The same over the sides, in scaled parameters left as they are: the boxes are in (u, v).
@@ -58,6 +58,6 @@ void PatchFace::grow_sides(std::uint32_t first, std::uint32_t count) {
 - [[dot-grow_sides()]] - `calls` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint32_t_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

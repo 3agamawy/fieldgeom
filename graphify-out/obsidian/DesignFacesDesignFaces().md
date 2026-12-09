@@ -24,9 +24,9 @@ DesignFaces::DesignFaces(std::shared_ptr<const compile::Program> design, unsigne
 <!-- context:end -->
 
 ## Connections
-- [[Memory_4]] - `references` [EXTRACTED]
+- [[Memory_5]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_28]] - `references` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

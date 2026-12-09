@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L265"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Board` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:265](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:265)
+`fg::gpu::Board` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:284](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:284)
 
 ```text
 // The scores of all runs while they are being worked out.
@@ -34,14 +34,14 @@ struct Board {
 ## Connections
 - [[Open]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
-- [[best]] - `defines` [EXTRACTED]
+- [[best_1]] - `defines` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[gouging_2]] - `defines` [EXTRACTED]
 - [[keep_nearest()]] - `references` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
-- [[low]] - `defines` [EXTRACTED]
+- [[low_1]] - `defines` [EXTRACTED]
 - [[nearest_8]] - `defines` [EXTRACTED]
-- [[open_7]] - `defines` [EXTRACTED]
+- [[open_9]] - `defines` [EXTRACTED]
 - [[open_count]] - `defines` [EXTRACTED]
 - [[open_room]] - `defines` [EXTRACTED]
 - [[post()_2]] - `references` [EXTRACTED]

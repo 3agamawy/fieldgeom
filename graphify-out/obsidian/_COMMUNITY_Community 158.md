@@ -16,14 +16,14 @@ Where its members come from:
 ## Members
 - [[dot-PatchRay()]] - code - src/brep/patch_ray.cpp
 - [[dot-leaf()_3]] - code - src/brep/patch_ray.cpp
-- [[dot-room()]] - code - src/brep/patch_ray.cpp
-- [[dot-run()_12]] - code - src/brep/patch_ray.cpp
+- [[dot-room()_1]] - code - src/brep/patch_ray.cpp
+- [[dot-run()_13]] - code - src/brep/patch_ray.cpp
 - [[Cut_2]] - code - src/brep/patch_ray.cpp
-- [[Found_3]] - code - src/brep/patch_ray.cpp
-- [[Leaf_7]] - code
+- [[Found_4]] - code - src/brep/patch_ray.cpp
+- [[Leaf_6]] - code
 - [[Look]] - code - src/brep/patch_ray.cpp
 - [[Nothing]] - code - src/brep/patch_ray.cpp
-- [[Part_2]] - code - src/brep/patch_ray.cpp
+- [[Part_3]] - code - src/brep/patch_ray.cpp
 - [[PatchCrossing]] - code - include/fieldgeom/brep/patch.h
 - [[PatchFacecrossings()]] - code - src/brep/patch_ray.cpp
 - [[PatchRay]] - code - src/brep/patch_ray.cpp
@@ -32,22 +32,22 @@ Where its members come from:
 - [[budget__1]] - code - src/brep/patch_ray.cpp
 - [[depth_1]] - code - src/brep/patch_ray.cpp
 - [[err__1]] - code - src/brep/patch_ray.cpp
-- [[in_1]] - code - include/fieldgeom/brep/patch.h
-- [[kDeepest_1]] - code - src/brep/patch_ray.cpp
+- [[in_2]] - code - include/fieldgeom/brep/patch.h
+- [[kDeepest_2]] - code - src/brep/patch_ray.cpp
 - [[kMostParts_1]] - code - src/brep/patch_ray.cpp
 - [[margin_]] - code - src/brep/patch_ray.cpp
 - [[p__3]] - code - src/brep/patch_ray.cpp
 - [[right_]] - code - src/brep/patch_ray.cpp
 - [[s0]] - code - src/brep/patch_ray.cpp
-- [[s1_1]] - code - src/brep/patch_ray.cpp
-- [[side_7]] - code - include/fieldgeom/brep/patch.h
-- [[size__1]] - code - src/brep/patch_ray.cpp
-- [[size_t_13]] - code
+- [[s1]] - code - src/brep/patch_ray.cpp
+- [[side_8]] - code - include/fieldgeom/brep/patch.h
+- [[size__2]] - code - src/brep/patch_ray.cpp
+- [[size_t_12]] - code
 - [[t_2]] - code - include/fieldgeom/brep/patch.h
 - [[t0_2]] - code - src/brep/patch_ray.cpp
 - [[t1_2]] - code - src/brep/patch_ray.cpp
 - [[up_]] - code - src/brep/patch_ray.cpp
-- [[vector_34]] - code
+- [[vector_30]] - code
 - [[way_]] - code - src/brep/patch_ray.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -64,7 +64,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 276]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
 - [[PatchCrossing]] - degree 12, connects to 4 communities

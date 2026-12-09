@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 194"
+community: "Community 196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_196
 ---
 
 # vector
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Motions]] - `references` [EXTRACTED]
-- [[Simulation]] - `references` [EXTRACTED]
-- [[SimulationResult]] - `references` [EXTRACTED]
-- [[ToolBalls]] - `references` [EXTRACTED]
+- [[Profile]] - `references` [EXTRACTED]
+- [[touching()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_196

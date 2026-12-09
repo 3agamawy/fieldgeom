@@ -29,7 +29,7 @@ bool holds(const Box3& b, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[follow()]] - `calls` [EXTRACTED]
+- [[follow()_1]] - `calls` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

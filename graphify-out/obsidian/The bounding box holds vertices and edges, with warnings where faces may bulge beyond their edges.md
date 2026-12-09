@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 144"
+community: "Community 67"
 location: "L490"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_67
 ---
 
 # The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges
@@ -49,4 +49,4 @@ function setupSurface() {
 - [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `semantically_similar_to` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Community_67

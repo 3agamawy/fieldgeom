@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 245"
+community: "Community 318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_318
 ---
 
 # unique_ptr
@@ -17,6 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Service]] - `references` [EXTRACTED]
+- [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
+- [[BrickEnginecreate()_1]] - `references` [EXTRACTED]
+- [[BrickEngineempty()_1]] - `references` [EXTRACTED]
+- [[BrickEnginejoin()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_318

@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[State]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[State_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kAskReference]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kCertified]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kSideOpen]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -31,4 +31,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[State]] - degree 5, connects to 1 community
+- [[State_1]] - degree 5, connects to 1 community

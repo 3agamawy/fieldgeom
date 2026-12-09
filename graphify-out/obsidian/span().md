@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 95"
+community: "Community 11"
 location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_11
 ---
 
 # span()
@@ -51,4 +51,4 @@ FG_HD int span(const CurveT<R>& k, const P<R>& c, R X) {
 - [[curve()]] - `calls` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_11

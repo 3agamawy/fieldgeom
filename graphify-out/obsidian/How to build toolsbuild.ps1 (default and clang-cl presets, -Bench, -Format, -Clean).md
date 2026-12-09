@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Community 47"
+community: "Community 293"
 location: "L93"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_293
 ---
 
 # How to build: tools/build.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)
@@ -42,4 +42,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:94](vscode://file/C:/Users/3agamawy/fieldg
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_293

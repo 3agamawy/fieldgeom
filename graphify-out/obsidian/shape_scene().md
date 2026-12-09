@@ -50,10 +50,10 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
 - [[Engineload()]] - `calls` [INFERRED]
 - [[H9 a shape file that cannot be read loads as a scene without a field]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Scene_20]] - `references` [EXTRACTED]
+- [[Scene_27]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_28]] - `references` [EXTRACTED]
-- [[string_75]] - `references` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
+- [[string_view_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

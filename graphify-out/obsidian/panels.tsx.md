@@ -182,7 +182,7 @@ Opening comment:
 - [[Print()]] - `contains` [EXTRACTED]
 - [[Report()]] - `contains` [EXTRACTED]
 - [[Tree()_1]] - `contains` [EXTRACTED]
-- [[View_2]] - `imports` [EXTRACTED]
+- [[View_3]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]

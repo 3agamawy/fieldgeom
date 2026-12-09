@@ -103,11 +103,11 @@ class PatchTracer {
 
 ## Connections
 - [[dot-PatchTracer()]] - `method` [EXTRACTED]
-- [[dot-add()_12]] - `method` [EXTRACTED]
+- [[dot-add()_14]] - `method` [EXTRACTED]
 - [[dot-at_side()]] - `method` [EXTRACTED]
 - [[dot-follow()_1]] - `method` [EXTRACTED]
 - [[dot-join()_3]] - `method` [EXTRACTED]
-- [[dot-run()_14]] - `method` [EXTRACTED]
+- [[dot-run()_15]] - `method` [EXTRACTED]
 - [[dot-scaled()]] - `method` [EXTRACTED]
 - [[dot-settle()_2]] - `method` [EXTRACTED]
 - [[dot-simplify()]] - `method` [EXTRACTED]
@@ -123,11 +123,11 @@ class PatchTracer {
 - [[lo_]] - `defines` [EXTRACTED]
 - [[near_]] - `defines` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[pieces_]] - `defines` [EXTRACTED]
+- [[pieces__1]] - `defines` [EXTRACTED]
 - [[point_]] - `defines` [EXTRACTED]
 - [[samples_]] - `defines` [EXTRACTED]
 - [[sense_]] - `defines` [EXTRACTED]
-- [[size_t_40]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

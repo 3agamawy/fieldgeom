@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 50
 ---
 
 # Community 19
 
-**Members:** 49 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -49,20 +49,21 @@ Where its members come from:
 - [[JsonWritersingle()]] - code - src/core/json.cpp
 - [[JsonWritertake()]] - code - src/core/json.cpp
 - [[JsonWritertext()]] - code - src/core/json.cpp
-- [[Transform_3]] - code
+- [[Level_1]] - code - include/fieldgeom/core/json.h
 - [[after_key_]] - code - include/fieldgeom/core/json.h
 - [[append_string()]] - code - src/core/json.cpp
+- [[empty]] - code - include/fieldgeom/core/json.h
 - [[json.cpp]] - code - src/core/json.cpp
 - [[json_string()]] - code - src/core/json.cpp
 - [[levels_]] - code - include/fieldgeom/core/json.h
-- [[matrix()]] - code - apps/fg/view.cpp
+- [[one_line]] - code - include/fieldgeom/core/json.h
 - [[out__1]] - code - include/fieldgeom/core/json.h
-- [[size_t_20]] - code
-- [[string_34]] - code
-- [[string_35]] - code
-- [[string_view_14]] - code
+- [[size_t_18]] - code
+- [[string_29]] - code
+- [[string_30]] - code
+- [[string_view_10]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_43]] - code
+- [[vector_41]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,23 +75,20 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 50]]
 - 8 edges to [[_COMMUNITY_Community 171]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 7 edges to [[_COMMUNITY_Community 32]]
 - 3 edges to [[_COMMUNITY_Community 130]]
 - 3 edges to [[_COMMUNITY_Community 272]]
-- 2 edges to [[_COMMUNITY_Community 215]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 326]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 240]]
 - 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
-- [[JsonWriter]] - degree 81, connects to 14 communities
+- [[JsonWriter]] - degree 81, connects to 12 communities
 - [[json.cpp]] - degree 24, connects to 3 communities
-- [[matrix()]] - degree 4, connects to 2 communities
 - [[json_string()]] - degree 5, connects to 1 community

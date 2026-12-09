@@ -451,7 +451,7 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[memory_5]] - `imports` [EXTRACTED]
+- [[memory_6]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
@@ -459,11 +459,11 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_111]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[top_folder()]] - `contains` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

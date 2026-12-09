@@ -46,7 +46,7 @@ export async function finished(started: Promise<{ id: number }>, signal: AbortSi
 - [[Workspace()]] - `calls` [EXTRACTED]
 - [[ask()]] - `calls` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
-- [[draw()_1]] - `calls` [EXTRACTED]
+- [[drawingOf()]] - `calls` [EXTRACTED]
 - [[pause()]] - `calls` [EXTRACTED]
 - [[unpack()]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]

@@ -94,7 +94,7 @@ tags:
 - [[dot-drop()_1]] - `calls` [EXTRACTED]
 - [[dot-find()_8]] - `calls` [EXTRACTED]
 - [[dot-guard()]] - `calls` [EXTRACTED]
-- [[dot-patches()_1]] - `calls` [EXTRACTED]
+- [[dot-patches()_2]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
 - [[dot-probe()_3]] - `calls` [EXTRACTED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
@@ -102,7 +102,7 @@ tags:
 - [[dot-state()]] - `calls` [EXTRACTED]
 - [[dot-surface()_6]] - `calls` [EXTRACTED]
 - [[dot-view()_2]] - `calls` [EXTRACTED]
-- [[impl__1]] - `method` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
 - [[json_string()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

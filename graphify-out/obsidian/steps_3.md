@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 211"
-location: "L89"
+community: "Community 25"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_25
 ---
 
 # steps
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:89)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:30)
 
 ```cpp
-  const Step* steps = nullptr;
+  std::vector<prim::formula::Step> steps;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_1]] - `defines` [EXTRACTED]
+- [[Formula]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_25

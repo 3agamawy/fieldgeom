@@ -98,13 +98,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_11]] - `calls` [EXTRACTED]
+- [[dot-add()_13]] - `calls` [EXTRACTED]
 - [[dot-along()_3]] - `calls` [EXTRACTED]
 - [[dot-away()]] - `calls` [EXTRACTED]
 - [[dot-gap()]] - `calls` [EXTRACTED]
 - [[dot-leaf()_4]] - `calls` [EXTRACTED]
 - [[Control]] - `references` [EXTRACTED]
-- [[Part_1]] - `references` [EXTRACTED]
+- [[Part_2]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 

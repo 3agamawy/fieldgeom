@@ -257,11 +257,12 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_build.cpp]] - `imports` [EXTRACTED]
 - [[for_edges()]] - `contains` [EXTRACTED]
+- [[freeform_trial.cpp]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[memory_5]] - `imports` [EXTRACTED]
+- [[memory_6]] - `imports` [EXTRACTED]
 - [[nearest_on()_1]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[positive()]] - `contains` [EXTRACTED]
@@ -269,6 +270,6 @@ Opening comment:
 - [[trim.cpp]] - `imports` [EXTRACTED]
 - [[turn()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

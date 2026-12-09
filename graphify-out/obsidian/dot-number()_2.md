@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 78"
+community: "Community 243"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_243
 ---
 
 # .number()
@@ -35,6 +35,6 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:137](vscode://file
 - [[fine()]] - `calls` [EXTRACTED]
 - [[mm()]] - `calls` [EXTRACTED]
 - [[plain()_1]] - `calls` [EXTRACTED]
-- [[string_view_33]] - `references` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_243

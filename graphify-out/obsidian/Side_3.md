@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 226"
-location: "L78"
+community: "Community 196"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/Community_196
 ---
 
 # Side
@@ -14,20 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Side` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:78)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:39)
 
 ```cpp
-// What a brick says about the sign. Open: the surface may pass through it.
-// AllRedo: the brick has no list, `first` is the reason and `count` the level of the octree.
-enum Side : std::uint32_t { kOpen = 0, kOutside = 1, kInside = 2, kAllRedo = 3 };
+// One side of a profile in the xy plane, from corner to corner, with the solid on its left.
+struct Side {
+  std::uint32_t from = 0;
+  std::uint32_t to = 0;
+  double radius = 0.0;  // 0: straight
+  Vec3 centre{};
+  bool left = true;  // an arc turns left, around the solid, or right, around a hollow
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[kAllRedo]] - `case_of` [EXTRACTED]
-- [[kInside]] - `case_of` [EXTRACTED]
-- [[kOpen]] - `case_of` [EXTRACTED]
-- [[kOutside]] - `case_of` [EXTRACTED]
+- [[Profile]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[arc_frame()]] - `references` [EXTRACTED]
+- [[centre]] - `defines` [EXTRACTED]
+- [[from_1]] - `defines` [EXTRACTED]
+- [[left_1]] - `defines` [EXTRACTED]
+- [[radius_3]] - `defines` [EXTRACTED]
+- [[shell_test.cpp]] - `contains` [EXTRACTED]
+- [[sweep_of()]] - `references` [EXTRACTED]
+- [[to_1]] - `defines` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_226
+#graphify/code #graphify/EXTRACTED #community/Community_196

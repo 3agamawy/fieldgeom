@@ -23,8 +23,8 @@ Where its members come from:
 - [[Shape_4]] - code
 - [[apply()]] - code - src/graph/history.cpp
 - [[history.cpp]] - code - src/graph/history.cpp
-- [[span_3]] - code
-- [[string_view_4]] - code
+- [[span_4]] - code
+- [[string_view_3]] - code
 - [[type_of()]] - code - src/graph/history.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,13 +38,13 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 279]]
 - 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
 - [[history.cpp]] - degree 15, connects to 6 communities

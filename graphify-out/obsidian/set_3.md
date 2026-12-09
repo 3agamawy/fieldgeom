@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 261"
-location: "L44"
+community: "Community 224"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_224
 ---
 
 # set
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:44)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:56)
 
 ```cpp
-  std::uint32_t solid = 0;  // index into the part's Model::solids
-  graph::NodeId node;       // its FaceSet node
-  std::shared_ptr<const brep::FaceSet> set;
+  brick::View shape{};  // all but the four arrays
+  double slack = 0.0;   // the part of every bound that comes from the gaps of the file
+  std::shared_ptr<const FaceSet> set;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SceneSolid]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_224

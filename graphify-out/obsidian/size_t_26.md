@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 234"
+community: "Community 243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_243
 ---
 
 # size_t
@@ -17,19 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-copy()_3]] - `references` [EXTRACTED]
-- [[dot-designs()_1]] - `references` [EXTRACTED]
-- [[dot-give_back()]] - `references` [EXTRACTED]
-- [[dot-grow()_3]] - `references` [EXTRACTED]
-- [[dot-none_again()]] - `references` [EXTRACTED]
-- [[dot-resize()_1]] - `references` [EXTRACTED]
-- [[dot-room()_2]] - `references` [EXTRACTED]
-- [[dot-rounded()_1]] - `references` [EXTRACTED]
-- [[dot-take()_3]] - `references` [EXTRACTED]
-- [[dot-take()_4]] - `references` [EXTRACTED]
-- [[Array]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[OnCard]] - `references` [EXTRACTED]
-- [[pinned()_1]] - `references` [EXTRACTED]
+- [[dot-index()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_243

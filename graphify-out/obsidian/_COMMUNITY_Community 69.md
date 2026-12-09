@@ -24,30 +24,30 @@ Where its members come from:
 - [[dot-~BrickEngine()]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[BrickEngine]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[Case_2]] - code - bench/design_speed.cpp
-- [[Formula_16]] - code
+- [[Formula_14]] - code
 - [[Shape_26]] - code
 - [[check()_4]] - code - bench/design_speed.cpp
 - [[compare()_2]] - code - bench/design_speed.cpp
 - [[fail()]] - code - bench/design_speed.cpp
-- [[formula_15]] - code - bench/design_speed.cpp
+- [[formula_13]] - code - bench/design_speed.cpp
 - [[load()_3]] - code - bench/design_speed.cpp
-- [[main()_10]] - code - bench/design_speed.cpp
-- [[name_35]] - code - bench/design_speed.cpp
+- [[main()_11]] - code - bench/design_speed.cpp
+- [[name_34]] - code - bench/design_speed.cpp
 - [[on_gpu()]] - code - bench/design_speed.cpp
 - [[passes()]] - code - bench/design_speed.cpp
 - [[poses_5]] - code - bench/design_speed.cpp
 - [[prepare()_1]] - code - bench/design_speed.cpp
 - [[shape_25]] - code - bench/design_speed.cpp
-- [[since()_4]] - code - bench/design_speed.cpp
-- [[size_t_42]] - code
-- [[span_28]] - code
+- [[since()_5]] - code - bench/design_speed.cpp
+- [[size_t_47]] - code
+- [[span_31]] - code
 - [[steady()]] - code - bench/design_speed.cpp
-- [[string_89]] - code
+- [[string_97]] - code
 - [[table_2]] - code - bench/design_speed.cpp
-- [[time_point_4]] - code
+- [[time_point_5]] - code
 - [[tool()_1]] - code - bench/design_speed.cpp
 - [[unique_ptr_18]] - code
-- [[vector_102]] - code
+- [[vector_106]] - code
 - [[versions()]] - code - bench/design_speed.cpp
 - [[whole()]] - code - bench/design_speed.cpp
 
@@ -59,26 +59,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 173]]
+- 15 edges to [[_COMMUNITY_Community 40]]
 - 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 131]]
+- 5 edges to [[_COMMUNITY_Community 318]]
 - 4 edges to [[_COMMUNITY_Community 202]]
 - 3 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 282]]
-- 2 edges to [[_COMMUNITY_Community 124]]
 - 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 224]]
 - 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 325]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[BrickEngine]] - degree 34, connects to 9 communities
+- [[BrickEngine]] - degree 34, connects to 10 communities
 - [[check()_4]] - degree 13, connects to 4 communities
 - [[passes()]] - degree 8, connects to 4 communities
 - [[Case_2]] - degree 17, connects to 3 communities

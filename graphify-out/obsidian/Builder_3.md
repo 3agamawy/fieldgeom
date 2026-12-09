@@ -91,8 +91,8 @@ struct Builder {
 - [[dot-build()_3]] - `method` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[pieces_2]] - `defines` [EXTRACTED]
-- [[size_t_19]] - `references` [EXTRACTED]
+- [[pieces_3]] - `defines` [EXTRACTED]
+- [[size_t_17]] - `references` [EXTRACTED]
 - [[solids_4]] - `defines` [EXTRACTED]
 - [[too_many]] - `defines` [EXTRACTED]
 

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h) · 121 lines
+File [include/fieldgeom/brep/kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h) · 124 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-05 · `70277d37d` · brep kernel: a ray may start on a surface when the caller asks
 - 2026-12-05 · `1e17a5f8c` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
@@ -36,7 +37,7 @@ Opening comment:
 // same on every platform: only add, subtract, multiply, divide and square root are used.
 ```
 
-> [!abstract]- Full source (121 lines)
+> [!abstract]- Full source (124 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -96,8 +97,11 @@ Opening comment:
 > // The two ends of the stretch. Of a full circle or ellipse: the point in the direction d0, twice.
 > IVec3 start_of(const Stretch& st);
 > IVec3 end_of(const Stretch& st);
-> // A box that contains the whole stretch.
+> // A box that contains the whole curve of a stretch.
 > Box3 box_of(const Stretch& st);
+> // A box that contains the stretch. Less than half a turn of a large circle or ellipse gets a much
+> // smaller one than the whole curve.
+> Box3 stretch_box(const Stretch& st);
 >
 > // Where on a stretch its nearest point may lie.
 > inline constexpr std::uint8_t kInside = 1;  // strictly between the ends
@@ -172,7 +176,6 @@ Opening comment:
 - [[Sweep]] - `contains` [EXTRACTED]
 - [[Tri]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
@@ -180,9 +183,10 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
+- [[model_31]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
-- [[span_32]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

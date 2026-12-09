@@ -18,7 +18,7 @@ Where its members come from:
 - [[Parts designed here one formula]] - document - docs/reports/FINGERPRINT.md
 - [[The fingerprint of a part]] - document - docs/reports/FINGERPRINT.md
 - [[The four marks]] - document - docs/reports/FINGERPRINT.md
-- [[What it does not do_2]] - document - docs/reports/FINGERPRINT.md
+- [[What it does not do_1]] - document - docs/reports/FINGERPRINT.md
 
 ## Live Query (requires Dataview plugin)
 

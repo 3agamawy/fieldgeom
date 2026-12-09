@@ -29,6 +29,6 @@ std::string new_key() {
 
 ## Connections
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 46"
+community: "Community 308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_308
 ---
 
 # size_t
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[farthest_drawn_point()]] - `references` [EXTRACTED]
-- [[farthest_true_point()]] - `references` [EXTRACTED]
-- [[open_sides()]] - `references` [EXTRACTED]
-- [[triangle()_1]] - `references` [EXTRACTED]
+- [[dot-room()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_308

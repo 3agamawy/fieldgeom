@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 322"
+community: "Community 108"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_108
 ---
 
 # horner_slope()
@@ -32,6 +32,6 @@ Interval horner_slope(std::span<const Interval> c, const Interval& x) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
-- [[span_20]] - `references` [EXTRACTED]
+- [[span_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_108

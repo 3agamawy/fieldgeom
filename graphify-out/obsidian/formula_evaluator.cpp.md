@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_40
 ---
 
 # formula_evaluator.cpp
@@ -191,14 +191,14 @@ Opening comment:
 - [[dot-eval()]] - `contains` [EXTRACTED]
 - [[dot-load()_1]] - `contains` [EXTRACTED]
 - [[dot-range()]] - `contains` [EXTRACTED]
-- [[Clock_5]] - `contains` [EXTRACTED]
+- [[Clock_7]] - `contains` [EXTRACTED]
 - [[FormulaEvaluatoruse()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
-- [[since()_1]] - `contains` [EXTRACTED]
+- [[since()_4]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_40

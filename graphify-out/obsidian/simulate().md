@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L253"
+location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:253](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:253)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:274](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:274)
 
 ```cpp
 bool simulate(const std::shared_ptr<const FaceSet>& set, fg::brep::BrickOptions options,
@@ -89,14 +89,16 @@ bool simulate(const std::shared_ptr<const FaceSet>& set, fg::brep::BrickOptions 
 <!-- context:end -->
 
 ## Connections
+- [[dot-score()_1]] - `calls` [INFERRED]
+- [[dot-settle()_2]] - `calls` [INFERRED]
 - [[BrickOptions]] - `references` [EXTRACTED]
-- [[FaceSet_4]] - `references` [EXTRACTED]
+- [[FaceSet_6]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[make_runs()]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
-- [[shared_ptr_13]] - `references` [EXTRACTED]
-- [[since()_3]] - `calls` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[since()_2]] - `calls` [EXTRACTED]
+- [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 

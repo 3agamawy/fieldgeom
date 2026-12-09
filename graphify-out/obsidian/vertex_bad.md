@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L580"
+location: "L562"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:580](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:580)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:562](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:562)
 
 ```cpp
   std::vector<char> vertex_bad;  // by vertex: a face around it gives no normal

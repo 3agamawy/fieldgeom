@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L625"
+location: "L677"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:625](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:625)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:677](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:677)
 
 ```cpp
 double to_points(const std::vector<Vec3>& points, Vec3 p) {
@@ -31,6 +31,6 @@ double to_points(const std::vector<Vec3>& points, Vec3 p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[expect_body()]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

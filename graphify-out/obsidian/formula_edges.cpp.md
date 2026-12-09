@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_40
 ---
 
 # formula_edges.cpp
@@ -763,7 +763,7 @@ Opening comment:
 
 ## Connections
 - [[Finder]] - `contains` [EXTRACTED]
-- [[Numbers_2]] - `imports` [EXTRACTED]
+- [[Numbers_3]] - `imports` [EXTRACTED]
 - [[Surface_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -771,4 +771,4 @@ Opening comment:
 - [[make_edges()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -28,6 +28,6 @@ in [[service_test.cpp]] · [tests/service_test.cpp:102](vscode://file/C:/Users/3
 ## Connections
 - [[ServiceTest]] - `method` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
-- [[string_73]] - `references` [EXTRACTED]
+- [[string_83]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -113,7 +113,7 @@ Nearest nearest_on(const PieceCurve& c, const Vec3& p, PieceTangent* tangent) {
 - [[divide()]] - `calls` [EXTRACTED]
 - [[end_of()_1]] - `calls` [EXTRACTED]
 - [[isolate()]] - `calls` [EXTRACTED]
-- [[point_at()_3]] - `calls` [EXTRACTED]
+- [[point_at()_4]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqr_norm()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]

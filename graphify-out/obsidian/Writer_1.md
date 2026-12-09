@@ -102,15 +102,15 @@ class Writer:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_3]] - `method` [EXTRACTED]
-- [[dot-add()_16]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
+- [[dot-add()_18]] - `method` [EXTRACTED]
 - [[dot-context()]] - `method` [EXTRACTED]
 - [[dot-data_lines()]] - `method` [EXTRACTED]
 - [[dot-direction()_1]] - `method` [EXTRACTED]
 - [[dot-line_of()]] - `method` [EXTRACTED]
 - [[dot-placement()]] - `method` [EXTRACTED]
 - [[dot-point()_2]] - `method` [EXTRACTED]
-- [[dot-product()_1]] - `method` [EXTRACTED]
+- [[dot-product()_3]] - `method` [EXTRACTED]
 - [[dot-reserve()]] - `method` [EXTRACTED]
 - [[dot-set()_2]] - `method` [EXTRACTED]
 - [[dot-text()_2]] - `method` [EXTRACTED]
@@ -118,6 +118,6 @@ class Writer:
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_assembly()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_232

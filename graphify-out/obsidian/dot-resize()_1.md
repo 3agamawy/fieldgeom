@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 234"
-location: "L59"
+community: "Community 131"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_131
 ---
 
 # .resize()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::resize` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:59)
+`fg::gpu::OnCard::Array::resize` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:69](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:69)
 
 ```text
     T* resize(std::size_t n) {
@@ -33,6 +33,6 @@ tags:
 - [[dot-give_back()]] - `calls` [INFERRED]
 - [[dot-take()_3]] - `calls` [EXTRACTED]
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_131

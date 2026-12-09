@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 20"
-location: "L110"
+community: "Community 188"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_188
 ---
 
 # Side
@@ -14,29 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:110)
+`fg::brep::PatchFace::Side` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:146](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:146)
 
 ```cpp
-// A piece of the design is inside where, for one of its groups, every surface has the point on
-// its inner side: sign * value < 0.
-struct Side {
-  std::uint32_t carrier = 0;
-  double sign = 1.0;
-  std::uint32_t face = 0;  // the face of the piece that lies on the surface
-  bool shows = true;       // false: the cut between the parts of a capsule, which is no face
-};
+  // A straight piece of the boundary in the plane of the parameters, the face on its left.
+  struct Side {
+    double a[2];
+    double b[2];
+    double band = 0.0;  // the true boundary is within this of it
+    std::uint32_t before = kNoIndex;
+    std::uint32_t after = kNoIndex;
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-on_face()]] - `references` [EXTRACTED]
-- [[dot-side()]] - `references` [EXTRACTED]
-- [[Piece_1]] - `references` [EXTRACTED]
-- [[carrier_2]] - `defines` [EXTRACTED]
-- [[face_19]] - `defines` [EXTRACTED]
-- [[shows]] - `defines` [EXTRACTED]
-- [[sign]] - `defines` [EXTRACTED]
-- [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[PatchFace]] - `contains` [EXTRACTED]
+- [[a_3]] - `defines` [EXTRACTED]
+- [[after]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
+- [[band_1]] - `defines` [EXTRACTED]
+- [[before]] - `defines` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_188

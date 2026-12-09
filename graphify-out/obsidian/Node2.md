@@ -36,6 +36,6 @@ tags:
 - [[first_6]] - `defines` [EXTRACTED]
 - [[hi_4]] - `defines` [EXTRACTED]
 - [[lo_4]] - `defines` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

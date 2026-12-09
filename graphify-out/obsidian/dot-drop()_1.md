@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 240"
+community: "Community 32"
 location: "L605"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_32
 ---
 
 # .drop()
@@ -29,8 +29,8 @@ tags:
 ## Connections
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
-- [[impl__1]] - `method` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_32

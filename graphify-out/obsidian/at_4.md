@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 140"
-location: "L24"
+community: "Community 137"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_137
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:24)
+in [[simulator.h]] · [src/api/simulator.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:43)
 
 ```cpp
-    double at[3] = {0.0, 0.0, 0.0};
+    Frame3 at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `defines` [EXTRACTED]
+- [[Stands]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_137

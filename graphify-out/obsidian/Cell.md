@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 277"
-location: "L81"
+community: "Community 170"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_170
 ---
 
 # Cell
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Cell` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:81)
+`fg::brep::brick::Cell` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:79)
 
 ```cpp
 struct Cell {
@@ -30,14 +30,14 @@ struct Cell {
 ## Connections
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[count_9]] - `defines` [EXTRACTED]
-- [[error_4]] - `defines` [EXTRACTED]
-- [[evaluate()_4]] - `references` [EXTRACTED]
-- [[first_8]] - `defines` [EXTRACTED]
-- [[side_10]] - `defines` [EXTRACTED]
-- [[uint32_t_75]] - `references` [EXTRACTED]
-- [[x_15]] - `defines` [EXTRACTED]
-- [[y_11]] - `defines` [EXTRACTED]
-- [[z_14]] - `defines` [EXTRACTED]
+- [[count_5]] - `defines` [EXTRACTED]
+- [[error_1]] - `defines` [EXTRACTED]
+- [[evaluate()_5]] - `references` [EXTRACTED]
+- [[first_4]] - `defines` [EXTRACTED]
+- [[side_9]] - `defines` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
+- [[x_10]] - `defines` [EXTRACTED]
+- [[y_7]] - `defines` [EXTRACTED]
+- [[z_8]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_170

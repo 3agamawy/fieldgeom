@@ -26,7 +26,7 @@ struct Place {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_28]] - `defines` [EXTRACTED]
+- [[at_31]] - `defines` [EXTRACTED]
 - [[axis_5]] - `defines` [EXTRACTED]
 - [[place_of()]] - `references` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]

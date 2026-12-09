@@ -35,7 +35,7 @@ struct Twin {
 - [[face_cloud()]] - `references` [EXTRACTED]
 - [[g_4]] - `defines` [EXTRACTED]
 - [[on_twin_surface()]] - `references` [EXTRACTED]
-- [[root_4]] - `defines` [EXTRACTED]
+- [[root_6]] - `defines` [EXTRACTED]
 - [[twin_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

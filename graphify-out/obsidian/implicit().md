@@ -2,7 +2,7 @@
 source_file: "tests/kernel_test.cpp"
 type: "code"
 community: "Community 30"
-location: "L355"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:355](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:355)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:375](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:375)
 
 ```cpp
 // An implicit function of the surface: zero on it, positive on the side the normal points to.
@@ -39,7 +39,7 @@ double implicit(const SurfaceGeom& g, const Vec3& p) {
 
 ## Connections
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[expect_foot()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]

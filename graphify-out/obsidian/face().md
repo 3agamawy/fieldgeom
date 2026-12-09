@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
 community: "Community 11"
-location: "L670"
+location: "L673"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:670](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:670)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:673](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:673)
 
 ```cpp
   // `votes`: the pieces of its boundary that can be nearest to a foot point of the cell. `limit`:
@@ -92,7 +92,6 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:670](vscode://file
 ## Connections
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
-- [[axis_1]] - `calls` [INFERRED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
 - [[distance_error()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L199"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:199](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:199)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:174](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:174)
 
 ```cpp
 FG_HD int size_of(std::uint32_t head) {
@@ -31,10 +31,10 @@ FG_HD int size_of(std::uint32_t head) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_4]] - `calls` [EXTRACTED]
-- [[uint32_t_75]] - `references` [EXTRACTED]
+- [[evaluate()_5]] - `calls` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[vote()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L739"
+location: "L779"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::use` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:739](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:739)
+`fg::gpu::Engine::use` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:779](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:779)
 
 ```text
   // The card of this engine, for the thread that asks.
@@ -25,7 +25,7 @@ tags:
 ## Connections
 - [[dot-Engine()]] - `calls` [EXTRACTED]
 - [[dot-check()]] - `calls` [INFERRED]
-- [[dot-copy()_2]] - `calls` [EXTRACTED]
+- [[dot-copy()_3]] - `calls` [EXTRACTED]
 - [[dot-designs()_1]] - `calls` [EXTRACTED]
 - [[dot-evaluate()_2]] - `calls` [EXTRACTED]
 - [[dot-keep()_2]] - `calls` [EXTRACTED]

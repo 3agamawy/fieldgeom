@@ -35,14 +35,14 @@ Where its members come from:
 - [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
 - [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
 - [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces_5]] - code - include/fieldgeom/brep/check.h
+- [[pieces_10]] - code - include/fieldgeom/brep/check.h
 - [[shared_edges]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
-- [[solids_12]] - code - include/fieldgeom/brep/check.h
+- [[solids_11]] - code - include/fieldgeom/brep/check.h
 - [[turned_loops]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_66]] - code
+- [[uint32_t_74]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_99]] - code
+- [[vector_103]] - code
 - [[vertices_4]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
@@ -56,9 +56,9 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 300]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 293]]
+- 1 edge to [[_COMMUNITY_Community 204]]
 
 ## Top bridge nodes
 - [[ModelCheck]] - degree 11, connects to 4 communities

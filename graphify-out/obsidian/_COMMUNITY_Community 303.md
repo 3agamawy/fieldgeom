@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_5]] - code - src/brep/patch.cpp
+- [[dot-add()_6]] - code - src/brep/patch.cpp
 - [[Range_1]] - code - src/brep/patch.cpp
-- [[hi_12]] - code - src/brep/patch.cpp
-- [[lo_13]] - code - src/brep/patch.cpp
+- [[hi_14]] - code - src/brep/patch.cpp
+- [[lo_15]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
 

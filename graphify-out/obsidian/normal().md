@@ -49,11 +49,11 @@ Vec3 normal(const Carrier& c, const Vec3& p) {
 - [[common_point()]] - `calls` [EXTRACTED]
 - [[crossings()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[follow()]] - `calls` [EXTRACTED]
+- [[follow()_1]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
 - [[touching_point()]] - `calls` [EXTRACTED]
-- [[unit()_4]] - `calls` [EXTRACTED]
+- [[unit()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

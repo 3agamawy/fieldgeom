@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 253"
-location: "L500"
+community: "Community 245"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Community_245
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:500](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:500)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:39)
 
 ```cpp
-  float lo;
+  float lo[2][3], hi[2][3];  // the boxes of its two children, relative to the centre of the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hint]] - `defines` [EXTRACTED]
+- [[Node_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_253
+#graphify/code #graphify/EXTRACTED #community/Community_245

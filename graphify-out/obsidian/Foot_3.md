@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 147"
+community: "Community 222"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_222
 ---
 
 # Foot
@@ -13,10 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:408)
+
+```cpp
+struct Foot {
+  double lo = kInf;
+  double hi = kInf;
+  int side = 0;
+};
+```
 <!-- context:end -->
 
 ## Connections
-- [[foot_on()]] - `references` [EXTRACTED]
+- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
+- [[hi_5]] - `defines` [EXTRACTED]
+- [[lo_5]] - `defines` [EXTRACTED]
+- [[nearest()_1]] - `references` [EXTRACTED]
+- [[side_11]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_222

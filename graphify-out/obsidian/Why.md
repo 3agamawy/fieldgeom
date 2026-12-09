@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 209"
-location: "L91"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Why` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:91)
+`fg::brep::brick::Why` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:89)
 
 ```cpp
 // Why a point is left to the reference.

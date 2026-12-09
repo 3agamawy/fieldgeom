@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L44"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:44)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:53)
 
 ```cpp
 // The basis function number i of degree p, by its definition.
@@ -38,8 +38,8 @@ double basis(const std::vector<double>& k, std::size_t i, std::uint32_t p, doubl
 - [[basis()_1]] - `calls` [EXTRACTED]
 - [[by_definition()]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[size_t_15]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 35"
+community: "Community 78"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_78
 ---
 
 # NodeId
@@ -48,7 +48,7 @@ struct NodeId {
 - [[Leaf]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
 - [[Pair]] - `references` [EXTRACTED]
-- [[Part_3]] - `references` [EXTRACTED]
+- [[Part_4]] - `references` [EXTRACTED]
 - [[Placed_1]] - `references` [EXTRACTED]
 - [[RemoveNode]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
@@ -60,9 +60,9 @@ struct NodeId {
 - [[Shape]] - `references` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[box()]] - `references` [EXTRACTED]
-- [[box()_2]] - `references` [EXTRACTED]
+- [[box()_3]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
-- [[build()]] - `references` [EXTRACTED]
+- [[build()_2]] - `references` [EXTRACTED]
 - [[changes_sign_near()]] - `references` [EXTRACTED]
 - [[codes()_1]] - `references` [EXTRACTED]
 - [[collect()_1]] - `references` [EXTRACTED]
@@ -71,7 +71,7 @@ struct NodeId {
 - [[cone()]] - `references` [EXTRACTED]
 - [[cylinder()]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
-- [[fingerprint()_1]] - `references` [EXTRACTED]
+- [[fingerprint()]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[has_kind()]] - `references` [EXTRACTED]
@@ -80,7 +80,7 @@ struct NodeId {
 - [[node_text()]] - `references` [EXTRACTED]
 - [[nodes_under()]] - `references` [EXTRACTED]
 - [[part_twin()]] - `references` [EXTRACTED]
-- [[place()_4]] - `references` [EXTRACTED]
+- [[place()_3]] - `references` [EXTRACTED]
 - [[placed()_1]] - `references` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
 - [[plain_field()]] - `references` [EXTRACTED]
@@ -91,7 +91,7 @@ struct NodeId {
 - [[sides()]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_24]] - `references` [EXTRACTED]
-- [[v_9]] - `defines` [EXTRACTED]
+- [[uint64_t_38]] - `references` [EXTRACTED]
+- [[v_12]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_78

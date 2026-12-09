@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 55"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_55
 ---
 
 # cut()
@@ -65,6 +65,6 @@ bool cut(const At& at, bool straight, double s0, double s1, double tol, std::vec
 - [[distance_to_chord()]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_55

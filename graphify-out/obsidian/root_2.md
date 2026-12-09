@@ -22,6 +22,6 @@ in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:38](vscod
 <!-- context:end -->
 
 ## Connections
-- [[Part_3]] - `defines` [EXTRACTED]
+- [[Part_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_254

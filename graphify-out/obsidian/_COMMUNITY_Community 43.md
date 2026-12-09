@@ -41,14 +41,14 @@ Where its members come from:
 - [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
 - [[slurp()]] - code - tests/service_test.cpp
-- [[step()_1]] - code - tests/service_test.cpp
+- [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_73]] - code
+- [[string_83]] - code
 - [[testingTest]] - code
-- [[uint64_t_25]] - code
+- [[uint64_t_26]] - code
 - [[unique_ptr_16]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_85]] - code
+- [[vector_89]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,9 +58,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 225]]
+- 10 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 245]]
+- 3 edges to [[_COMMUNITY_Community 239]]
 
 ## Top bridge nodes
 - [[TEST_F()]] - degree 22, connects to 2 communities

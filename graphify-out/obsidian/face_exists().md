@@ -30,9 +30,9 @@ bool face_exists(const compile::Leaf& leaf, std::uint32_t face) {
 
 ## Connections
 - [[dot-face()_2]] - `calls` [EXTRACTED]
-- [[Leaf_11]] - `references` [EXTRACTED]
+- [[Leaf_7]] - `references` [EXTRACTED]
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

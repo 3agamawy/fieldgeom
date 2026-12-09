@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L132"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:132](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:132)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:153)
 
 ```cpp
 int why_unsure(const brick::View& view, const Vec3& at) {
@@ -32,7 +32,7 @@ int why_unsure(const brick::View& view, const Vec3& at) {
     const std::uint32_t head = brick::word(v);
     const std::uint32_t kind = head & 15U;
     if (kind > brick::kTorus) {
-      v += 2 + brick::size_of(head);
+      v += kind == brick::kPatch ? 9 : 2 + brick::size_of(head);
       continue;
     }
     const std::uint32_t voting = brick::word(v + 2);
@@ -72,8 +72,8 @@ int why_unsure(const brick::View& view, const Vec3& at) {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[View_5]] - `references` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[View_6]] - `references` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L56"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::data` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:56](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:56)
+`fg::gpu::OnCard::Array::data` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:66)
 
 ```text
     T* data() { return data_; }
@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-copy()_3]] - `calls` [EXTRACTED]
+- [[dot-copy()_4]] - `calls` [EXTRACTED]
 - [[dot-evaluate()_2]] - `calls` [EXTRACTED]
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[Array]] - `method` [EXTRACTED]

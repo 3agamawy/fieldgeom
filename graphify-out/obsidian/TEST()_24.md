@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 59"
-location: "L77"
+community: "Community 46"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_46
 ---
 
 # TEST()
@@ -14,74 +14,36 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Part21.MinimalFileAndHeader`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
-- [`Part21.EveryParameterKind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:117)
-- [`Part21.Strings`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:162)
-- [`Part21.ComplexInstances`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:210)
-- [`Part21.ReferencesForwardBackwardAndUndefined`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:234)
-- [`Part21.CommentsAnywhereBetweenTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:252)
-- [`Part21.LineBreaksAreNotSignificantEvenInsideTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:265)
-- [`Part21.LineNumbersWithEveryLineEnding`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:278)
-- [`Part21.SeveralDataSectionsAndTheParameterForm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:298)
-- [`Part21.SectionsOfTheThirdEditionAreSkippedAndReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:307)
-- [`Part21.SignatureSections`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:327)
-- [`Part21.UserDefinedKeyword`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:358)
-- [`Part21.NonStandardFormsAreAcceptedAndCounted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:364)
-- [`Part21.ByteOrderMark`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:378)
-- [`Part21.Numbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:385)
-- [`Part21.TextFormIsAFixedPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:430)
-- [`Part21.DamagedInstancesAreReportedAndTheRestIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:456)
-- [`Part21.TheEffectNamesTheLinesThatWereSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:515)
-- [`Part21.TruncatedFiles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:522)
-- [`Part21.NotAStepFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:554)
-- [`Part21.DuplicateInstanceNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:566)
-- [`Part21.NestingIsLimited`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:582)
-- [`Part21.DamagedStructure`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:615)
-- [`Part21.ManyErrorsAreCountedAndCapped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:681)
-- [`Part21.ProgressIsReportedAndCancellationStopsTheWork`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:720)
-- [`Part21.LargeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:747)
+- [`Mesh.TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194): Criterion 39, on the two shapes it names and on the smallest one.
+- [`Mesh.TheDemoBlockEnclosesItsVolume`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:224): Sizes that can be worked out by hand: 60 x 40 x 20, two holes of 8, a pocket 30 x 16 x 4.
+- [`Mesh.NormalsPointOutOfTheMaterial`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:232): Normals point out of the material: a short step along one is outside, against it inside.
+- [`Mesh.ATriangleCarriesTheFaceItLiesOn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:247): Where one face runs smoothly into the next there is no edge for the triangles to follow. They are cut there, so that a face has its own colour up to its end and not beyond.
+- [`Mesh.TheSameWhateverTheNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:278)
+- [`Mesh.AHopelessShapeEndsAndClaimsNothingWrong`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:288): A shape 123 km long with a ball of 1.3 mm in it: what cannot be resolved must not hang, and must not be claimed.
+- [`Mesh.AShapeWithoutAnEndHasNoSurfaceAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:295)
 <!-- context:end -->
 
 ## Connections
-- [[dot-items()]] - `calls` [INFERRED]
-- [[ByteOrderMark]] - `references` [EXTRACTED]
-- [[CommentsAnywhereBetweenTokens]] - `references` [EXTRACTED]
-- [[ComplexInstances]] - `references` [EXTRACTED]
-- [[DamagedInstancesAreReportedAndTheRestIsRead]] - `references` [EXTRACTED]
-- [[DamagedStructure]] - `references` [EXTRACTED]
-- [[DuplicateInstanceNames]] - `references` [EXTRACTED]
-- [[EveryParameterKind]] - `references` [EXTRACTED]
-- [[LargeFile]] - `references` [EXTRACTED]
-- [[LineBreaksAreNotSignificantEvenInsideTokens]] - `references` [EXTRACTED]
-- [[LineNumbersWithEveryLineEnding]] - `references` [EXTRACTED]
-- [[ManyErrorsAreCountedAndCapped]] - `references` [EXTRACTED]
-- [[MinimalFileAndHeader]] - `references` [EXTRACTED]
-- [[NestingIsLimited]] - `references` [EXTRACTED]
-- [[NonStandardFormsAreAcceptedAndCounted]] - `references` [EXTRACTED]
-- [[NotAStepFile]] - `references` [EXTRACTED]
-- [[Numbers_2]] - `references` [EXTRACTED]
-- [[Part21]] - `references` [EXTRACTED]
-- [[ProgressIsReportedAndCancellationStopsTheWork]] - `references` [EXTRACTED]
-- [[ReferencesForwardBackwardAndUndefined]] - `references` [EXTRACTED]
-- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - `references` [EXTRACTED]
-- [[SeveralDataSectionsAndTheParameterForm]] - `references` [EXTRACTED]
-- [[SignatureSections]] - `references` [EXTRACTED]
-- [[Strings]] - `references` [EXTRACTED]
-- [[TextFormIsAFixedPoint]] - `references` [EXTRACTED]
-- [[TheEffectNamesTheLinesThatWereSkipped]] - `references` [EXTRACTED]
-- [[TruncatedFiles]] - `references` [EXTRACTED]
-- [[UserDefinedKeyword]] - `references` [EXTRACTED]
-- [[all_messages()]] - `calls` [EXTRACTED]
-- [[codes()_2]] - `calls` [EXTRACTED]
-- [[dump()_1]] - `calls` [EXTRACTED]
-- [[first()]] - `calls` [EXTRACTED]
-- [[many_instances()]] - `calls` [EXTRACTED]
-- [[parse()_1]] - `calls` [EXTRACTED]
-- [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[wrap()]] - `calls` [EXTRACTED]
+- [[AHopelessShapeEndsAndClaimsNothingWrong]] - `references` [EXTRACTED]
+- [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - `references` [EXTRACTED]
+- [[ATriangleCarriesTheFaceItLiesOn]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [INFERRED]
+- [[Mesh_1]] - `references` [EXTRACTED]
+- [[NormalsPointOutOfTheMaterial]] - `references` [EXTRACTED]
+- [[TheDemoBlockEnclosesItsVolume]] - `references` [EXTRACTED]
+- [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - `references` [EXTRACTED]
+- [[TheSameWhateverTheNumberOfThreads]] - `references` [EXTRACTED]
+- [[draw()_2]] - `calls` [EXTRACTED]
+- [[farthest_drawn_point()]] - `calls` [EXTRACTED]
+- [[farthest_true_point()]] - `calls` [EXTRACTED]
+- [[mesh_test.cpp]] - `contains` [EXTRACTED]
+- [[open_sides()]] - `calls` [EXTRACTED]
+- [[shape()_2]] - `calls` [EXTRACTED]
+- [[triangle()_1]] - `calls` [EXTRACTED]
+- [[volume()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_46

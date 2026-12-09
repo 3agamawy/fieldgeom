@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 182"
+community: "Community 11"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/Community_11
 ---
 
 # .operator()()
@@ -59,7 +59,8 @@ tags:
 - [[FG_HD_2]] - `references` [EXTRACTED]
 - [[FineVote]] - `method` [EXTRACTED]
 - [[foot()_1]] - `calls` [INFERRED]
+- [[least()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_182
+#graphify/code #graphify/EXTRACTED #community/Community_11

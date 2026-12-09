@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 60"
-location: "L86"
+community: "Community 322"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_322
 ---
 
 # Foot
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Foot` · in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:86)
+`fg::brep::Foot` · in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:89)
 
 ```cpp
 struct Foot {
@@ -31,10 +31,10 @@ struct Foot {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[apex]] - `defines` [EXTRACTED]
-- [[distance_7]] - `defines` [EXTRACTED]
+- [[distance_5]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[normal_7]] - `defines` [EXTRACTED]
-- [[point_13]] - `defines` [EXTRACTED]
-- [[side_13]] - `defines` [EXTRACTED]
+- [[normal_6]] - `defines` [EXTRACTED]
+- [[point_11]] - `defines` [EXTRACTED]
+- [[side_14]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_322

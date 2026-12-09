@@ -17,19 +17,19 @@ Where its members come from:
 - [[Anchors]] - code - include/fieldgeom/brep/brick_parts.h
 - [[CellSum]] - code - include/fieldgeom/brep/brick_tree.h
 - [[VoteSum]] - code - include/fieldgeom/brep/brick_tree.h
-- [[count_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[count_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[far]] - code - include/fieldgeom/brep/brick_parts.h
-- [[in]] - code - include/fieldgeom/brep/brick_tree.h
+- [[in_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[kMost_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[lowest]] - code - include/fieldgeom/brep/brick_tree.h
 - [[near_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[near_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[nearest_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[nearest_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[out_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tau]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x_3]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

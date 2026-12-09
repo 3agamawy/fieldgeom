@@ -28,7 +28,7 @@ IVec3 divide(const IVec3& v, const Interval& by) { return {v.x / by, v.y / by, v
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[end_of()_1]] - `calls` [EXTRACTED]
 - [[nearest_on()_2]] - `calls` [EXTRACTED]
-- [[point_at()_3]] - `calls` [EXTRACTED]
+- [[point_at()_4]] - `calls` [EXTRACTED]
 - [[short_arc()]] - `calls` [EXTRACTED]
 - [[start_of()_1]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [EXTRACTED]

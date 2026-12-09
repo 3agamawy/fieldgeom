@@ -28,7 +28,7 @@ Where its members come from:
 - [[Prim_1]] - code
 - [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
 - [[Sample_14]] - code
-- [[Shape_9]] - code
+- [[Shape_7]] - code
 - [[SignAgreesWithTheDefinitionOfEachShape]] - code
 - [[SizesAreChecked]] - code
 - [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
@@ -39,24 +39,24 @@ Where its members come from:
 - [[ball()]] - code - tests/prim_support.h
 - [[cases()]] - code - tests/prim_support.h
 - [[cover_2]] - code - tests/prim_support.h
-- [[function_3]] - code
-- [[inside()_1]] - code - tests/prim_support.h
-- [[k_1]] - code - tests/prim_support.h
+- [[function_5]] - code
+- [[inside()_2]] - code - tests/prim_support.h
+- [[k]] - code - tests/prim_support.h
 - [[label()]] - code - tests/prim_support.h
 - [[lu]] - code - tests/prim_support.h
 - [[lv]] - code - tests/prim_support.h
 - [[nearest()]] - code - tests/prim_support.h
 - [[patches()]] - code - tests/prim_support.h
-- [[points_9]] - code - tests/prim_support.h
+- [[points_8]] - code - tests/prim_support.h
+- [[prim_support.h]] - code - tests/prim_support.h
 - [[query_points()]] - code - tests/prim_support.h
 - [[rect()]] - code - tests/prim_support.h
 - [[sample_surface()]] - code - tests/prim_support.h
-- [[shape_8]] - code - tests/prim_support.h
-- [[size_3]] - code - tests/prim_support.h
-- [[string_32]] - code
-- [[surface_cloud()]] - code - tests/scene_support.h
-- [[turned()_1]] - code - tests/prim_support.h
-- [[vector_41]] - code
+- [[shape_6]] - code - tests/prim_support.h
+- [[size_4]] - code - tests/prim_support.h
+- [[string_27]] - code
+- [[turned()_2]] - code - tests/prim_support.h
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,20 +66,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Community 320]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 141]]
+- 7 edges to [[_COMMUNITY_Community 320]]
+- 7 edges to [[_COMMUNITY_Community 141]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[surface_cloud()]] - degree 13, connects to 6 communities
+- [[prim_support.h]] - degree 30, connects to 7 communities
 - [[TEST()_9]] - degree 22, connects to 4 communities
-- [[query_points()]] - degree 8, connects to 3 communities
-- [[Case]] - degree 13, connects to 2 communities
-- [[Patch]] - degree 10, connects to 2 communities
+- [[query_points()]] - degree 8, connects to 2 communities
+- [[rect()]] - degree 5, connects to 2 communities
+- [[Case]] - degree 13, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
 community: "Community 56"
-location: "L686"
+location: "L688"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::grow` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:686](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:686)
+`fg::brep::PatchFace::grow` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:688](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:688)
 
 ```cpp
 // The hierarchy over the leaves, halving at the longest side of each box. The leaves are put in
@@ -65,6 +65,6 @@ void PatchFace::grow(std::uint32_t first, std::uint32_t count) {
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint32_t_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

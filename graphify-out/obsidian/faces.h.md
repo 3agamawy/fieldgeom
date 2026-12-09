@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/faces.h"
 type: "code"
-community: "Community 26"
+community: "Community 284"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_284
 ---
 
 # faces.h
@@ -52,4 +52,4 @@ Opening comment:
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_284

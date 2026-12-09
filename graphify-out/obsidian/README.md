@@ -46,7 +46,7 @@ part is what gets machined, simulated and measured.
 **Status:** early development. The engine reads STEP files and its own shape files, turns each part
 into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
 `fg probe` at any point, slices and surfaces in `fg view`. Freeform faces (B-spline surfaces and
-surfaces of revolution and extrusion) are [[FREEFORM_1|read too]]. So are solids that
+surfaces of revolution and extrusion) are read too (`docs/reports/FREEFORM.md`). So are solids that
 touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
 `fg simulate` and a Python package [[SIMULATE|run many toolpaths]] against a part and
 its fixture.
@@ -240,7 +240,7 @@ at each step, it is being built in this order (details in
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
 | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
+| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_10\|formula]], [[SIMULATE\|simulations]], freeform faces (`docs/reports/FREEFORM.md`)) |
 
 Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
 
@@ -255,7 +255,7 @@ Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
 | P2 | B-rep to field: the CPU float64 reference with error bounds | done in its slimmed form, as step 2 ([[reportsP2\|report]]) |
 | P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | done ([[STEP5\|report]]) |
 | P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | |
-| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done on the CPU ([[FREEFORM_1\|report]]); near such faces the GPU asks the CPU |
+| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done on the CPU (report (`docs/reports/FREEFORM.md`)); near such faces the GPU asks the CPU |
 | P6 | Hardening on real files and larger assemblies | |
 | Gate 1 | Review of Phase 1 | |
 
@@ -357,8 +357,8 @@ errors, and 1 when it could not be read at all.
 - [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - `references` [EXTRACTED]
 - [[Building on Windows with toolsbuild.ps1]] - `references` [EXTRACTED]
 - [[Design principles]] - `references` [EXTRACTED]
-- [[FORMULA_3]] - `references` [EXTRACTED]
-- [[FREEFORM_1]] - `references` [EXTRACTED]
+- [[FORMULA_10]] - `references` [EXTRACTED]
+- [[FREEFORM]] - `references` [EXTRACTED]
 - [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - `references` [EXTRACTED]
 - [[RACE]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]

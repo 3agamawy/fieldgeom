@@ -92,8 +92,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_14]] - `calls` [EXTRACTED]
+- [[dot-run()_15]] - `calls` [EXTRACTED]
 - [[dot-scaled()]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
+- [[point_at()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

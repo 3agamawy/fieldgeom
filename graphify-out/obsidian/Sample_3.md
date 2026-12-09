@@ -36,7 +36,7 @@ export interface Sample {
 <!-- context:end -->
 
 ## Connections
-- [[Spot]] - `references` [EXTRACTED]
+- [[Spot_1]] - `references` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 

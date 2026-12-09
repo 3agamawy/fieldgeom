@@ -21,7 +21,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-find()_8]] - `references` [EXTRACTED]
 - [[dot-guard()]] - `references` [EXTRACTED]
 - [[dot-open()]] - `references` [EXTRACTED]
-- [[dot-patches()_1]] - `references` [EXTRACTED]
+- [[dot-patches()_2]] - `references` [EXTRACTED]
 - [[dot-pick()]] - `references` [EXTRACTED]
 - [[dot-probe()_3]] - `references` [EXTRACTED]
 - [[dot-slice()]] - `references` [EXTRACTED]

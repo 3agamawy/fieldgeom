@@ -87,8 +87,10 @@ class FaceSet {
 - [[check()_1]] - `references` [INFERRED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `references` [INFERRED]
+- [[measure()]] - `references` [INFERRED]
 - [[passes()]] - `references` [INFERRED]
 - [[points_around()]] - `references` [INFERRED]
-- [[unique_ptr_7]] - `references` [EXTRACTED]
+- [[run()_3]] - `references` [INFERRED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

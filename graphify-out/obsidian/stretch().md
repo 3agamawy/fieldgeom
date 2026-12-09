@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 55"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_55
 ---
 
 # stretch()
@@ -46,11 +46,11 @@ bool stretch(const BSplineCurve& c, double a, double b, double tol, std::vector<
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cut()]] - `calls` [EXTRACTED]
-- [[high()_1]] - `calls` [EXTRACTED]
-- [[low()_1]] - `calls` [EXTRACTED]
-- [[point_at()_4]] - `calls` [EXTRACTED]
+- [[high()]] - `calls` [EXTRACTED]
+- [[low()]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_55

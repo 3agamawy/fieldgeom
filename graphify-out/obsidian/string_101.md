@@ -1,0 +1,23 @@
+---
+source_file: ""
+type: "code"
+community: "Community 74"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_74
+---
+
+# string
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`std::string` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+<!-- context:end -->
+
+## Connections
+- [[Loaded]] - `references` [EXTRACTED]
+- [[at()_4]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_74

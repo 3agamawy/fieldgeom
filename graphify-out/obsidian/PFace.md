@@ -48,6 +48,7 @@ struct PFace {
 - [[dot-corners()_3]] - `references` [EXTRACTED]
 - [[dot-face()_3]] - `references` [EXTRACTED]
 - [[dot-freeform()]] - `references` [EXTRACTED]
+- [[dot-freeform()_1]] - `references` [EXTRACTED]
 - [[dot-tip()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
@@ -62,7 +63,7 @@ struct PFace {
 - [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
-- [[exact_2]] - `defines` [EXTRACTED]
+- [[exact_1]] - `defines` [EXTRACTED]
 - [[face_normal()]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
@@ -84,7 +85,7 @@ struct PFace {
 - [[prepare_torus()]] - `references` [EXTRACTED]
 - [[prepare_torus_rings()]] - `references` [EXTRACTED]
 - [[round_edges()]] - `references` [EXTRACTED]
-- [[sense_1]] - `defines` [EXTRACTED]
+- [[sense]] - `defines` [EXTRACTED]
 - [[shared_ptr_3]] - `references` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
 - [[torus_along_ring()]] - `references` [EXTRACTED]
@@ -93,6 +94,6 @@ struct PFace {
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
 - [[uint32_t_10]] - `references` [EXTRACTED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 260"
-location: "L481"
+community: "Community 253"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_253
 ---
 
 # to
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:481](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:481)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:502](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:502)
 
 ```cpp
-  V to;    // there
+  V to;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Near_1]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_253

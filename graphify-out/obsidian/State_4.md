@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/data.ts"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 107"
-location: "L13"
+community: "Community 185"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_185
 ---
 
 # State
@@ -14,14 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:13)
+`fg::step::Reader::State` · in [[reader_impl.h]] · [src/step/reader_impl.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:70)
 
-```text
-export interface State { models: ModelState[]; jobs: JobStatus[] }
+```cpp
+  enum class State : std::uint8_t { Unseen, Used, Reported, Ignored };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[data.ts]] - `contains` [EXTRACTED]
+- [[Ignored_1]] - `case_of` [EXTRACTED]
+- [[Reader]] - `defines` [EXTRACTED]
+- [[Reported]] - `case_of` [EXTRACTED]
+- [[Unseen]] - `case_of` [EXTRACTED]
+- [[Used]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_185

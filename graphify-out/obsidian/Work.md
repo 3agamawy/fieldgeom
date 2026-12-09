@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 240"
+community: "Community 32"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_32
 ---
 
 # Work
@@ -36,7 +36,7 @@ struct Work {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_15]] - `references` [EXTRACTED]
+- [[dot-add()_17]] - `references` [EXTRACTED]
 - [[dot-drop()_1]] - `references` [EXTRACTED]
 - [[dot-job()]] - `method` [EXTRACTED]
 - [[dot-look()_2]] - `references` [EXTRACTED]
@@ -46,20 +46,20 @@ struct Work {
 - [[SurfaceJob]] - `references` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
 - [[eval_1]] - `defines` [EXTRACTED]
-- [[id_11]] - `defines` [EXTRACTED]
-- [[impl__1]] - `references` [EXTRACTED]
-- [[kind_17]] - `defines` [EXTRACTED]
+- [[id_13]] - `defines` [EXTRACTED]
+- [[impl_]] - `references` [EXTRACTED]
+- [[kind_21]] - `defines` [EXTRACTED]
 - [[map_pack()]] - `references` [EXTRACTED]
 - [[mesh]] - `defines` [EXTRACTED]
-- [[model_13]] - `defines` [EXTRACTED]
-- [[mutex_12]] - `defines` [EXTRACTED]
-- [[mutex_5]] - `references` [EXTRACTED]
-- [[name_23]] - `defines` [EXTRACTED]
+- [[model_18]] - `defines` [EXTRACTED]
+- [[mutex_13]] - `defines` [EXTRACTED]
+- [[mutex_6]] - `references` [EXTRACTED]
+- [[name_27]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
-- [[surface_13]] - `defines` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
-- [[unique_ptr_9]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
+- [[surface_14]] - `defines` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[unique_ptr_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_32

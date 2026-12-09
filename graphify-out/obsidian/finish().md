@@ -78,11 +78,11 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
 - [[moved()_1]] - `calls` [EXTRACTED]
-- [[near_of()]] - `calls` [EXTRACTED]
+- [[near_of()_1]] - `calls` [EXTRACTED]
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
 - [[times()_3]] - `calls` [EXTRACTED]
 

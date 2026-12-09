@@ -87,6 +87,6 @@ Open in VS Code: [docs/reports/SIMULATE.md:1](vscode://file/C:/Users/3agamawy/fi
 - [[SIMULATE]] - `contains` [EXTRACTED]
 - [[Three ways in]] - `contains` [EXTRACTED]
 - [[Versions and simulations a second]] - `contains` [EXTRACTED]
-- [[What it does not do_1]] - `contains` [EXTRACTED]
+- [[What it does not do]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_133

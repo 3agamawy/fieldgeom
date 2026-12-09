@@ -104,7 +104,7 @@ int main(int argc, char** argv) {
 ## Connections
 - [[DesignFaces]] - `references` [INFERRED]
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
-- [[make_points()]] - `calls` [EXTRACTED]
+- [[make_points()_1]] - `calls` [EXTRACTED]
 - [[middle_of_three()]] - `calls` [EXTRACTED]
 - [[once()]] - `calls` [EXTRACTED]
 - [[processor()]] - `calls` [EXTRACTED]

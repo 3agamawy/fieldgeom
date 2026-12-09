@@ -25,6 +25,7 @@ export interface Unpacked { meta: Record<string, unknown>; arrays: Record<string
 - [[dot-setMap()]] - `references` [EXTRACTED]
 - [[dot-setSlice()]] - `references` [EXTRACTED]
 - [[dot-setSolid()]] - `references` [EXTRACTED]
+- [[Drawing]] - `references` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]

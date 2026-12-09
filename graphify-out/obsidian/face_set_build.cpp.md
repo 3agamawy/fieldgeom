@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # face_set_build.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,350 lines
+File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,332 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `dd8be2a65` · brep: a face set carries the content id of its solid
 - 2026-12-05 · `e9e2cf010` · brep: a face on a B-spline surface is bounded by the surface's box
-- 2026-12-05 · `72ee32b51` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- and 1 earlier
 
 Opening comment:
 
@@ -37,7 +38,7 @@ Opening comment:
 // Preparing a solid: everything a query needs that does not depend on the query point.
 ```
 
-> [!abstract]- Full source (1,350 lines)
+> [!abstract]- Full source (1,332 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -185,24 +186,6 @@ Opening comment:
 >     default:
 >       return false;
 >   }
-> }
->
-> // A box around the stretch an edge covers. An arc of less than half a turn stays within its
-> // height of the straight line between its ends, which is a much smaller box than its circle's.
-> Box3 stretch_box(const Stretch& st) {
->   const Box3 whole = box_of(st);
->   if (st.kind != CurveKind::Circle || st.sweep != Sweep::Minor) {
->     return whole;
->   }
->   const IVec3 a = start_of(st);
->   const IVec3 b = end_of(st);
->   const Interval half = Interval(0.5) * norm(b - a);
->   const Interval rest = max(sqr(Interval(st.a)) - sqr(half), Interval(0.0));
->   const Box3 arc = inflate(hull(a, b), (Interval(st.a) - sqrt(rest)).hi()).box();
->   return {{std::max(whole.lo.x, arc.lo.x), std::max(whole.lo.y, arc.lo.y),
->            std::max(whole.lo.z, arc.lo.z)},
->           {std::min(whole.hi.x, arc.hi.x), std::min(whole.hi.y, arc.hi.y),
->            std::min(whole.hi.z, arc.hi.z)}};
 > }
 >
 > // Builds the hierarchy over order[first .. first+count), halving at the longest side of each box.
@@ -1422,11 +1405,10 @@ Opening comment:
 - [[ref()_1]] - `contains` [EXTRACTED]
 - [[round_edges()]] - `contains` [EXTRACTED]
 - [[side_by_nearest()]] - `contains` [EXTRACTED]
-- [[stretch_box()]] - `contains` [EXTRACTED]
-- [[string_111]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[string_view_37]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

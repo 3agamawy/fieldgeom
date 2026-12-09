@@ -53,6 +53,6 @@ struct Ball {
 - [[whole()]] - `references` [EXTRACTED]
 - [[x_16]] - `defines` [EXTRACTED]
 - [[y_12]] - `defines` [EXTRACTED]
-- [[z_15]] - `defines` [EXTRACTED]
+- [[z_16]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

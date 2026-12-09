@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 78"
+community: "Community 243"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_243
 ---
 
 # .fail()
@@ -24,4 +24,4 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:125](vscode://file
 ## Connections
 - [[Line]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_243

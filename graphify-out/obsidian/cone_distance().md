@@ -2,7 +2,7 @@
 source_file: "tests/kernel_test.cpp"
 type: "code"
 community: "Community 30"
-location: "L375"
+location: "L395"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:375](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:375)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:395](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:395)
 
 ```cpp
 // The distance to the half of a cone that widens along its axis: in the half plane through the

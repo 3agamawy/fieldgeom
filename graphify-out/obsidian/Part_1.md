@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 153"
-location: "L663"
+community: "Community 245"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_245
 ---
 
 # Part
@@ -14,25 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::Part` · in [[patch.cpp]] · [src/brep/patch.cpp:663](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:663)
+`fg::trial::Part` · in [[freeform_trial.h]] · [bench/freeform_trial.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:57)
 
 ```cpp
-  struct Part {
-    double u0, u1, v0, v1;
-    bool cut;
-    int depth;
-  };
+struct Part {
+  double centre[3];
+  std::vector<Piece> pieces;
+  std::vector<Node> nodes;
+  std::vector<Side> sides;
+  std::vector<SideNode> side_nodes;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-settle()_1]] - `references` [EXTRACTED]
-- [[PatchSolver]] - `contains` [EXTRACTED]
-- [[cut_1]] - `defines` [EXTRACTED]
-- [[depth]] - `defines` [EXTRACTED]
-- [[u0_1]] - `defines` [EXTRACTED]
-- [[u1]] - `defines` [EXTRACTED]
-- [[v0_1]] - `defines` [EXTRACTED]
-- [[v1_1]] - `defines` [EXTRACTED]
+- [[Node_2]] - `references` [EXTRACTED]
+- [[Piece_1]] - `references` [EXTRACTED]
+- [[Side]] - `references` [EXTRACTED]
+- [[SideNode]] - `references` [EXTRACTED]
+- [[centre_3]] - `defines` [EXTRACTED]
+- [[freeform_trial.h]] - `contains` [EXTRACTED]
+- [[nodes_4]] - `defines` [EXTRACTED]
+- [[pieces_5]] - `defines` [EXTRACTED]
+- [[side_nodes]] - `defines` [EXTRACTED]
+- [[sides_1]] - `defines` [EXTRACTED]
+- [[vector_58]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_245

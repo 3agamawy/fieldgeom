@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 14
 ---
 
 # Community 300
 
-**Members:** 7 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Link]] - code - src/brep/bricks_build.cpp
-- [[arc_1]] - code - src/brep/bricks_build.cpp
-- [[fat_1]] - code - src/brep/bricks_build.cpp
-- [[middle]] - code - src/brep/bricks_build.cpp
-- [[past_end]] - code - src/brep/bricks_build.cpp
-- [[past_start]] - code - src/brep/bricks_build.cpp
-- [[way_1]] - code - src/brep/bricks_build.cpp
+- [[Model_16]] - code
+- [[Part]] - code - include/fieldgeom/io/importer.h
+- [[Units]] - code - include/fieldgeom/io/importer.h
+- [[angle_name]] - code - include/fieldgeom/io/importer.h
+- [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
+- [[check_2]] - code - include/fieldgeom/io/importer.h
+- [[length_name]] - code - include/fieldgeom/io/importer.h
+- [[length_to_mm]] - code - include/fieldgeom/io/importer.h
+- [[model_17]] - code - include/fieldgeom/io/importer.h
+- [[name_24]] - code - include/fieldgeom/io/importer.h
+- [[source_11]] - code - include/fieldgeom/io/importer.h
+- [[stated_1]] - code - include/fieldgeom/io/importer.h
+- [[stated_tolerance]] - code - include/fieldgeom/io/importer.h
+- [[units_3]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +37,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[Link]] - degree 12, connects to 6 communities
+- [[Part]] - degree 13, connects to 5 communities
+- [[Units]] - degree 8, connects to 2 communities

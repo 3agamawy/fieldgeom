@@ -21,12 +21,12 @@ Where its members come from:
 - [[XLoop]] - code - tests/reader_test.cpp
 - [[coedges]] - code - tests/reader_test.cpp
 - [[edge_5]] - code - tests/reader_test.cpp
-- [[id_1]] - code - tests/reader_test.cpp
+- [[id]] - code - tests/reader_test.cpp
 - [[loops]] - code - tests/reader_test.cpp
 - [[reversed]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
 - [[same_cycle()]] - code - tests/reader_test.cpp
-- [[surface_5]] - code - tests/reader_test.cpp
+- [[surface_4]] - code - tests/reader_test.cpp
 - [[uint64_t_5]] - code
 - [[vertex_1]] - code - tests/reader_test.cpp
 

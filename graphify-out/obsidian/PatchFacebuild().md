@@ -80,6 +80,7 @@ const char* PatchFace::build(PatchSurface surface, double sense, std::span<const
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[span_27]] - `references` [EXTRACTED]
+- [[point_at()]] - `calls` [INFERRED]
+- [[span_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

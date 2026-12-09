@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 183"
-location: "L282"
+community: "Community 140"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_140
 ---
 
 # off
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:282](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:282)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:83)
 
 ```cpp
-  float s;        // the signed distance to the surface, positive outside the solid
-  V3 n;           // the unit normal of the surface's own side
-  float off;      // the distance along n
+    double off = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FootF]] - `defines` [EXTRACTED]
+- [[Range_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_140

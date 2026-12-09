@@ -28,7 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 324]]
 
 ## Top bridge nodes
-- [[Radial]] - degree 7, connects to 1 community
+- [[Radial]] - degree 7, connects to 2 communities

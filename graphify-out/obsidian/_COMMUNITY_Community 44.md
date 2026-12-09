@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 20
 ---
 
 # Community 44
 
-**Members:** 28 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-asked()]] - code - include/fieldgeom/api/scene.h
-- [[dot-failed()]] - code - include/fieldgeom/api/scene.h
-- [[dot-get()_2]] - code - include/fieldgeom/api/scene.h
-- [[dot-memory()]] - code - include/fieldgeom/api/scene.h
 - [[dot-threads()]] - code - include/fieldgeom/api/scene.h
-- [[DesignFaces]] - code - include/fieldgeom/api/scene.h
 - [[DesignFacesDesignFaces()]] - code - src/api/scene.cpp
-- [[DesignFacesasked()]] - code - src/api/scene.cpp
-- [[DesignFacesfailed()]] - code - src/api/scene.cpp
 - [[DesignFacesget()]] - code - src/api/scene.cpp
-- [[DesignFaceswhole()]] - code - src/api/scene.cpp
-- [[Memory_1]] - code - include/fieldgeom/api/scene.h
-- [[Memory_4]] - code
+- [[Formula_11]] - code
+- [[Memory_5]] - code
 - [[NewSize]] - code - include/fieldgeom/api/scene.h
+- [[Version_1]] - code - src/api/simulator.cpp
 - [[build_scene()]] - code - src/api/scene.cpp
 - [[changed()]] - code - src/api/scene.cpp
-- [[design__1]] - code - include/fieldgeom/api/scene.h
-- [[made_]] - code - include/fieldgeom/api/scene.h
-- [[mutex_7]] - code
-- [[mutex__5]] - code - include/fieldgeom/api/scene.h
-- [[name_32]] - code - include/fieldgeom/api/scene.h
-- [[shared_ptr_28]] - code
-- [[span_23]] - code
-- [[string_74]] - code
-- [[string_75]] - code
-- [[tried__1]] - code - include/fieldgeom/api/scene.h
+- [[formula_12]] - code - src/api/simulator.cpp
+- [[make_version()]] - code - src/api/simulator.cpp
+- [[name_31]] - code - include/fieldgeom/api/scene.h
+- [[program_7]] - code - src/api/simulator.cpp
+- [[shared_ptr_29]] - code
+- [[shared_ptr_30]] - code
+- [[size_t_40]] - code
+- [[span_30]] - code
+- [[string_84]] - code
 - [[value_9]] - code - include/fieldgeom/api/scene.h
-- [[why__1]] - code - include/fieldgeom/api/scene.h
+- [[why_5]] - code - src/api/simulator.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,24 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 173]]
-- 6 edges to [[_COMMUNITY_Community 290]]
-- 4 edges to [[_COMMUNITY_Community 150]]
+- 6 edges to [[_COMMUNITY_Community 150]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 290]]
 - 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 248]]
 - 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 77]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 296]]
 - 1 edge to [[_COMMUNITY_Community 266]]
 - 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 248]]
 
 ## Top bridge nodes
-- [[DesignFaces]] - degree 26, connects to 6 communities
-- [[changed()]] - degree 12, connects to 5 communities
+- [[changed()]] - degree 12, connects to 6 communities
 - [[build_scene()]] - degree 6, connects to 5 communities
-- [[string_75]] - degree 5, connects to 3 communities
-- [[DesignFacesDesignFaces()]] - degree 4, connects to 2 communities
+- [[DesignFacesget()]] - degree 4, connects to 3 communities
+- [[Version_1]] - degree 9, connects to 2 communities
+- [[make_version()]] - degree 6, connects to 2 communities

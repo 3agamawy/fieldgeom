@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 322"
-location: "L269"
+community: "Community 26"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_26
 ---
 
 # budget_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:269](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:269)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:536](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:536)
 
 ```cpp
-  int budget_ = kBudget;
+  std::size_t budget_ = kMostPieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Isolator]] - `defines` [EXTRACTED]
+- [[PatchExport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_26

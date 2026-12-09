@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
 community: "Community 56"
-location: "L881"
+location: "L883"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::boxes` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:881](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:881)
+`fg::brep::PatchFace::boxes` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:883](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:883)
 
 ```cpp
 std::vector<Box3> PatchFace::boxes(std::size_t most) const {
@@ -52,7 +52,7 @@ std::vector<Box3> PatchFace::boxes(std::size_t most) const {
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[size_t_40]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

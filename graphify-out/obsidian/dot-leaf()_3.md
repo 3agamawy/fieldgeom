@@ -102,12 +102,12 @@ tags:
 
 ## Connections
 - [[dot-look()]] - `calls` [INFERRED]
-- [[dot-room()]] - `calls` [EXTRACTED]
-- [[dot-run()_12]] - `calls` [EXTRACTED]
-- [[Leaf_7]] - `references` [EXTRACTED]
+- [[dot-room()_1]] - `calls` [EXTRACTED]
+- [[dot-run()_13]] - `calls` [EXTRACTED]
+- [[Leaf_6]] - `references` [EXTRACTED]
 - [[PatchCrossing]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchRay]] - `method` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[vector_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

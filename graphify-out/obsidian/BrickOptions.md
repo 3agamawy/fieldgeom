@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 162"
+community: "Community 234"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_234
 ---
 
 # BrickOptions
@@ -36,20 +36,20 @@ struct BrickOptions {
 
 ## Connections
 - [[Settings]] - `references` [EXTRACTED]
-- [[allow]] - `defines` [EXTRACTED]
+- [[allow_1]] - `defines` [EXTRACTED]
 - [[brick_tables()]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
-- [[cells_1]] - `defines` [EXTRACTED]
+- [[cells_3]] - `defines` [EXTRACTED]
 - [[deepest]] - `defines` [EXTRACTED]
-- [[entries]] - `defines` [EXTRACTED]
+- [[entries_1]] - `defines` [EXTRACTED]
 - [[far_error]] - `defines` [EXTRACTED]
 - [[margin]] - `defines` [EXTRACTED]
 - [[most_error]] - `defines` [EXTRACTED]
 - [[motion_options()]] - `references` [EXTRACTED]
 - [[simulate()]] - `references` [EXTRACTED]
-- [[threads_2]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 - [[worth]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_234

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L47"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:47)
+`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:57)
 
 ```text
 // Runs the steps of brick_tree.h on the graphics card. Remembers the first thing that failed, and
@@ -72,11 +72,20 @@ class OnCard {
 
   template <class F>
   void operator()(unsigned n, const F& f) {
-    if (n != 0 && ok()) {
-      step<<<(n + 255U) / 256U, 256>>>(f, n);
+    std::size_t portion = in_portions ? std::size_t{1} << 14 : n;
+    for (unsigned from = 0; from < n && ok();) {
+      const unsigned some = static_cast<unsigned>(std::min<std::size_t>(portion, n - from));
+      const Clock::time_point start = Clock::now();
+      step<<<(some + 255U) / 256U, 256>>>(f, from, some);
       check(cudaGetLastError());
+      if (in_portions) {
+        check(cudaDeviceSynchronize());
+        follow(portion, since(start));
+      }
+      from += some;
     }
   }
+  bool in_portions = false;  // for solids with freeform faces
   template <class T>
   std::vector<T> copy(const T* at, std::size_t n) {
     std::vector<T> out(n);
@@ -88,24 +97,15 @@ class OnCard {
   template <class T>
   T read(const T* at) {
     return copy(at, 1)[0];
-  }
-  template <class T>
-  const T* put(Array<T>& to, const std::vector<T>& from) {
-    T* at = to.resize(std::max<std::size_t>(1, from.size()));
-    if (!from.empty() && ok()) {
-      check(cudaMemcpy(at, from.data(), from.size() * sizeof(T), cudaMemcpyHostToDevice));
-    }
-    return at;
-  }
 ```
-*… 68 more lines: [src/gpu/brick_engine.cu:45-192](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:45)*
+*… 77 more lines: [src/gpu/brick_engine.cu:55-211](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:55)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Array()_3]] - `references` [EXTRACTED]
 - [[dot-OnCard()]] - `method` [EXTRACTED]
 - [[dot-check()]] - `method` [EXTRACTED]
-- [[dot-copy()_3]] - `method` [EXTRACTED]
+- [[dot-copy()_4]] - `method` [EXTRACTED]
 - [[dot-empty()_1]] - `method` [EXTRACTED]
 - [[dot-fail()_6]] - `method` [EXTRACTED]
 - [[dot-give_back()]] - `method` [EXTRACTED]
@@ -120,10 +120,11 @@ class OnCard {
 - [[Array]] - `contains` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[in_portions]] - `defines` [EXTRACTED]
 - [[kKept]] - `defines` [EXTRACTED]
 - [[kept_]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

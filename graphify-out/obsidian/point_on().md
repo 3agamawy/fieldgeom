@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 55"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_55
 ---
 
 # point_on()
@@ -39,19 +39,19 @@ bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[dot-freeform()]] - `calls` [INFERRED]
-- [[Edge_18]] - `references` [EXTRACTED]
-- [[Model_26]] - `references` [EXTRACTED]
+- [[dot-freeform()_1]] - `calls` [INFERRED]
+- [[Edge_15]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_points()]] - `calls` [INFERRED]
 - [[check()]] - `calls` [INFERRED]
-- [[high()_1]] - `calls` [EXTRACTED]
+- [[high()]] - `calls` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]
-- [[low()_1]] - `calls` [EXTRACTED]
+- [[low()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [INFERRED]
-- [[point_at()_4]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
 - [[rewrite()]] - `calls` [INFERRED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_55

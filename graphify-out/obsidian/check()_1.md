@@ -55,16 +55,16 @@ std::string check(const brep::Model& model, std::uint32_t solid, const brep::Fac
 
 ## Connections
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[FaceSet_7]] - `references` [EXTRACTED]
+- [[FaceSet_8]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Fingerprint_3]] - `references` [EXTRACTED]
-- [[Model_10]] - `references` [EXTRACTED]
+- [[Model_8]] - `references` [EXTRACTED]
 - [[any_place()]] - `calls` [EXTRACTED]
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
 - [[short_number()]] - `calls` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

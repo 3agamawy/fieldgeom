@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/data.ts"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 107"
-location: "L37"
+community: "Community 314"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_314
 ---
 
 # View
@@ -14,37 +14,33 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:37](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:37)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:21](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:21)
 
 ```text
-export interface View {
-  report: {
-    file: { name: string; format: string; application_protocol?: string; complete: boolean };
-    summary: {
-      parts: number; solids: number; solids_closed: number; faces: number; edges: number;
-      faces_not_exact: number; errors: number; warnings: number; infos: number;
-      faces_by_kind: Record<string, number>;
-      box_mm: { min: Vec; max: Vec; size: Vec } | null;
-    };
-    parts: {
-      name: string; measured_tolerance_mm: number; stated_tolerance_mm: number | null;
-      units: { length: string; length_to_mm: number; stated: boolean };
-    }[];
-    census: { type: string; count: number; treatment: string; kind?: string; reported: number }[];
-    diagnostics: { items: Issue[] };
-  };
-  outline: { parts: OutlinePart[]; instances: Instance[]; instances_complete: boolean };
-  field: {
-    solid: boolean; design: boolean; box?: [Vec, Vec]; fingerprint?: Fingerprint;
-    diagnostics: Issue[];
-  };
-}
+struct View {
+  double centre[3];
+  const Piece* pieces;
+  const Node* nodes;
+  const Side* sides;
+  const SideNode* side_nodes;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[data.ts]] - `contains` [EXTRACTED]
-- [[panels.tsx]] - `imports` [EXTRACTED]
-- [[workspace.tsx]] - `imports` [EXTRACTED]
+- [[Node_11]] - `references` [EXTRACTED]
+- [[Piece_9]] - `references` [EXTRACTED]
+- [[Side_13]] - `references` [EXTRACTED]
+- [[SideNode]] - `references` [EXTRACTED]
+- [[answer()]] - `references` [EXTRACTED]
+- [[ask()_3]] - `references` [EXTRACTED]
+- [[centre_5]] - `defines` [EXTRACTED]
+- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[inside()_3]] - `references` [EXTRACTED]
+- [[look()_1]] - `references` [EXTRACTED]
+- [[nodes_6]] - `defines` [EXTRACTED]
+- [[pieces_6]] - `defines` [EXTRACTED]
+- [[side_nodes_1]] - `defines` [EXTRACTED]
+- [[sides_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_314

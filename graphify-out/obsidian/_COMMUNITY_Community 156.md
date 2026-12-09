@@ -21,9 +21,9 @@ Where its members come from:
 - [[WholeImport]] - code
 - [[path_5]] - code
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_22]] - code
+- [[string_18]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_33]] - code
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +34,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[TEST()_5]] - degree 10, connects to 3 communities
+- [[TEST()_5]] - degree 10, connects to 4 communities
 - [[sample_files()]] - degree 5, connects to 1 community
 - [[top_folder()]] - degree 5, connects to 1 community

@@ -28,7 +28,7 @@ fg::Frame3 arc_frame(const Profile& profile, const Side& s) {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Profile]] - `references` [EXTRACTED]
-- [[Side_2]] - `references` [EXTRACTED]
+- [[Side_3]] - `references` [EXTRACTED]
 - [[along()_1]] - `calls` [EXTRACTED]
 - [[draw_out()]] - `calls` [EXTRACTED]
 - [[in_plane()_1]] - `calls` [EXTRACTED]

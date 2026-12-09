@@ -56,7 +56,7 @@ void write_summary(JsonWriter& j, const ImportResult& r, const ModelExtent& x, c
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[ModelExtent]] - `references` [EXTRACTED]
 - [[Totals]] - `references` [EXTRACTED]
-- [[box()_3]] - `calls` [EXTRACTED]
+- [[box()_2]] - `calls` [EXTRACTED]
 - [[edges_by_kind()]] - `calls` [EXTRACTED]
 - [[faces_by_kind()]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]

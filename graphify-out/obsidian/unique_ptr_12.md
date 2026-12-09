@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 266"
+community: "Community 32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_266
+  - community/Community_32
 ---
 
 # unique_ptr
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[make_importer()]] - `references` [EXTRACTED]
+- [[Model_2]] - `references` [EXTRACTED]
+- [[Work]] - `references` [EXTRACTED]
+- [[impl_]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_266
+#graphify/code #graphify/EXTRACTED #community/Community_32

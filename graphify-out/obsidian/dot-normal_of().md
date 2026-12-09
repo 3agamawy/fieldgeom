@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L428"
+community: "Community 157"
+location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # .normal_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:428](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:428)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:431](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:431)
 
 ```cpp
   // The stored normal of a line or circle, from what `across` says at a point of it.
@@ -47,4 +47,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:428](vscode://file/C:/User
 - [[Vec3]] - `references` [EXTRACTED]
 - [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

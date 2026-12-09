@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L358"
+location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:358](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:358)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:333](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:333)
 
 ```cpp
 // Is the foot point inside the face? The boundary point nearest to it tells: between the two lies
@@ -60,17 +60,15 @@ FG_HD int vote(std::uint32_t head, const float* v, V3 p, const FootF& f, float a
 
 ## Connections
 - [[dot-word()_1]] - `calls` [INFERRED]
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[FootF]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_4]] - `calls` [EXTRACTED]
+- [[evaluate()_5]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
-- [[size()]] - `calls` [EXTRACTED]
 - [[size_of()_1]] - `calls` [EXTRACTED]
-- [[smaller()]] - `calls` [EXTRACTED]
-- [[uint32_t_75]] - `references` [EXTRACTED]
-- [[v3()]] - `calls` [EXTRACTED]
+- [[smaller()]] - `calls` [INFERRED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
+- [[v3()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

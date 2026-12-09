@@ -22,6 +22,6 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:70](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[State_3]] - `case_of` [EXTRACTED]
+- [[State_4]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

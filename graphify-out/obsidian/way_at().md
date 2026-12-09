@@ -49,7 +49,7 @@ IVec3 way_at(const PieceCurve& c, const Piece& piece, double t0, double t1) {
 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Piece_4]] - `references` [EXTRACTED]
+- [[Piece_10]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[hull_of()]] - `calls` [EXTRACTED]

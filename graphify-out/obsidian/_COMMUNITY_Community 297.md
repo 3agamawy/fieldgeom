@@ -23,9 +23,9 @@ Where its members come from:
 - [[out_7]] - code - tests/cli_test.cpp
 - [[run()_5]] - code - tests/cli_test.cpp
 - [[size_t_36]] - code
-- [[string_view_21]] - code
+- [[string_view_20]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_72]] - code
+- [[vector_76]] - code
 
 ## Live Query (requires Dataview plugin)
 

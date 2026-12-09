@@ -27,7 +27,7 @@ bool same_bits(const fg::eval::Sample& a, const fg::eval::Sample& b) {
 
 ## Connections
 - [[Sample_21]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[bits()_1]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 

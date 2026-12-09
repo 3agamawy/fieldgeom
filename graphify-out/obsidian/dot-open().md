@@ -36,7 +36,7 @@ tags:
 - [[dot-Refused()]] - `calls` [EXTRACTED]
 - [[Request_1]] - `references` [EXTRACTED]
 - [[id_json()]] - `calls` [EXTRACTED]
-- [[impl__1]] - `method` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

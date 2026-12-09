@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 82"
-location: "L266"
+community: "Community 335"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_335
 ---
 
 # best
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:266](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:266)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:133](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:133)
 
 ```text
-  unsigned long long* best;  // key() of the nearest pose of each run
+  float best = kFar;  // a place this near is certain
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Board]] - `defines` [EXTRACTED]
+- [[State]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_335

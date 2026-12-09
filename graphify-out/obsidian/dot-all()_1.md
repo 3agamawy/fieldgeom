@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L250"
+community: "Community 157"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # .all()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:250](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:250)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:251](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:251)
 
 ```cpp
   void all() {
@@ -41,12 +41,14 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:250](vscode://file/C:/User
       if (f.free == nullptr) {
         face(f);
       }
-      // A freeform face is a set of boxes: where one of them may be nearest, the reference is
-      // asked.
-      for (const Box3& part : f.parts) {
-        t_.entries.push_back(use(box(brick::kRedo, part), {}, f.model_face));
+      if (f.free != nullptr) {
+        freeform(f);
       }
     }
+    t_.pieces = std::move(pieces_.all);
+    t_.piece_tree = std::move(pieces_.tree);
+    t_.trim_sides = std::move(pieces_.sides);
+    t_.trim_nodes = std::move(pieces_.nodes);
     for (const std::uint32_t index : d_.boxes) {
       t_.entries.push_back(
           use(box(brick::kDark, d_.faces[index].box), {}, d_.faces[index].model_face));
@@ -67,8 +69,9 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:250](vscode://file/C:/User
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
 - [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[dot-for_float32()]] - `calls` [EXTRACTED]
+- [[dot-freeform()]] - `calls` [EXTRACTED]
 - [[dot-resize()]] - `calls` [EXTRACTED]
 - [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

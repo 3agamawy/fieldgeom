@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 104
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[dot-Corners()_1]] - code - src/io/stl.cpp
-- [[dot-add()_4]] - code - src/io/stl.cpp
+- [[dot-add()_5]] - code - src/io/stl.cpp
 - [[Corners_1]] - code - src/io/stl.cpp
 - [[CuttingTrianglesKeepsTheSurface]] - code
 - [[ReadsTextAndBinaryTheSame]] - code
@@ -24,7 +24,7 @@ Where its members come from:
 - [[TEST()]] - code - tests/stl_test.cpp
 - [[TriangleMesh]] - code - include/fieldgeom/io/stl.h
 - [[area()]] - code - tests/stl_test.cpp
-- [[array_4]] - code
+- [[array_3]] - code
 - [[binary()]] - code - tests/stl_test.cpp
 - [[finite()]] - code - src/io/stl.cpp
 - [[map]] - code
@@ -35,14 +35,17 @@ Where its members come from:
 - [[refine()]] - code - src/io/stl.cpp
 - [[seen_]] - code - src/io/stl.cpp
 - [[size_t_2]] - code
+- [[stl.cpp]] - code - src/io/stl.cpp
+- [[stl.h]] - code - include/fieldgeom/io/stl.h
+- [[stl_test.cpp]] - code - tests/stl_test.cpp
+- [[string]] - code
 - [[string_1]] - code
-- [[string_2]] - code
-- [[string_view_3]] - code
+- [[string_view_2]] - code
 - [[triangle()]] - code - src/io/stl.cpp
 - [[triangles]] - code - include/fieldgeom/io/stl.h
 - [[uint32_t_2]] - code
 - [[uint32_t_3]] - code
-- [[vector_6]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,14 +55,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 225]]
+- 7 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 240]]
+- 4 edges to [[_COMMUNITY_Community 284]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[TriangleMesh]] - degree 16, connects to 3 communities
-- [[triangle()]] - degree 6, connects to 2 communities
-- [[finite()]] - degree 3, connects to 2 communities
-- [[Corners_1]] - degree 9, connects to 1 community
-- [[read_binary()]] - degree 8, connects to 1 community
+- [[stl.h]] - degree 9, connects to 4 communities
+- [[stl.cpp]] - degree 15, connects to 3 communities
+- [[stl_test.cpp]] - degree 9, connects to 3 communities
+- [[TriangleMesh]] - degree 16, connects to 2 communities
+- [[triangle()]] - degree 6, connects to 1 community

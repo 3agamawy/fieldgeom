@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 170"
-location: "L119"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::View` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:119)
+`fg::brep::brick::View` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:117)
 
 ```cpp
 inline constexpr int kLevels = 20;  // a coordinate is a whole number below 2^kLevels
@@ -30,6 +30,7 @@ struct View {
   float allow;       // how much a decision beside a boundary may add to an error, in mm
   float slack;       // how far off the file's own gaps may make a distance, in mm
   const Fine* fine;  // for a second look in float64. Null: there is none
+  Patches patches;   // the pieces of the freeform faces
 };
 ```
 <!-- context:end -->
@@ -37,24 +38,27 @@ struct View {
 ## Connections
 - [[Cell]] - `references` [EXTRACTED]
 - [[Fine_1]] - `references` [EXTRACTED]
-- [[allow_1]] - `defines` [EXTRACTED]
+- [[Patches]] - `references` [EXTRACTED]
+- [[allow]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[cells_2]] - `defines` [EXTRACTED]
-- [[fine_4]] - `defines` [EXTRACTED]
+- [[cells_1]] - `defines` [EXTRACTED]
+- [[evaluate()_5]] - `references` [EXTRACTED]
+- [[fine_3]] - `defines` [EXTRACTED]
 - [[grid]] - `defines` [EXTRACTED]
 - [[grid_level]] - `defines` [EXTRACTED]
 - [[lookup()_1]] - `references` [EXTRACTED]
 - [[nodes_2]] - `defines` [EXTRACTED]
+- [[patches_2]] - `defines` [EXTRACTED]
 - [[scale_1]] - `defines` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[slack_3]] - `defines` [EXTRACTED]
+- [[slack_2]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[uint32_t_75]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[words]] - `defines` [EXTRACTED]
-- [[x_10]] - `defines` [EXTRACTED]
-- [[y_7]] - `defines` [EXTRACTED]
-- [[z_8]] - `defines` [EXTRACTED]
+- [[x_11]] - `defines` [EXTRACTED]
+- [[y_8]] - `defines` [EXTRACTED]
+- [[z_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_170

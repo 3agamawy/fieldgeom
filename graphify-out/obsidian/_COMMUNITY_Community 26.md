@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 66
 ---
 
 # Community 26
 
-**Members:** 37 nodes
+**Members:** 66 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,43 +14,72 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Clock_4]] - code - bench/speed_check.cpp
-- [[Clock_5]] - code - src/api/formula_evaluator.cpp
-- [[Clock_6]] - code - src/api/gpu_evaluator.cpp
-- [[Clock_7]] - code - src/api/simulator.cpp
-- [[GpuEvaluatorGpuEvaluator()]] - code - src/api/gpu_evaluator.cpp
-- [[Numbers_2]] - code
-- [[Range]] - code - include/fieldgeom/eval/evaluator.h
-- [[apisimulate.h]] - code - include/fieldgeom/api/simulate.h
-- [[api_test.cpp]] - code - tests/api_test.cpp
-- [[atomic_2]] - concept
-- [[benchmain.cpp]] - code - bench/main.cpp
-- [[brick_engine.h]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[bricks.h]] - code - include/fieldgeom/brep/bricks.h
-- [[chrono]] - concept
-- [[compileformula.h]] - code - include/fieldgeom/compile/formula.h
-- [[engine.h]] - code - include/fieldgeom/api/engine.h
-- [[evaluator.h]] - code - include/fieldgeom/eval/evaluator.h
-- [[faces.h]] - code - src/mesh/faces.h
-- [[fgmodel.h]] - code - apps/fg/model.h
-- [[formula_edges.cpp]] - code - src/compile/formula_edges.cpp
-- [[formula_evaluator.cpp]] - code - src/api/formula_evaluator.cpp
-- [[formula_evaluator.h]] - code - src/api/formula_evaluator.h
-- [[future]] - concept
-- [[gpu_evaluator.cpp]] - code - src/api/gpu_evaluator.cpp
-- [[gpu_evaluator.h]] - code - src/api/gpu_evaluator.h
-- [[hi_8]] - code - include/fieldgeom/eval/evaluator.h
-- [[lo_9]] - code - include/fieldgeom/eval/evaluator.h
-- [[memory_5]] - concept
-- [[mutex_16]] - concept
-- [[new]] - concept
-- [[scene.h]] - code - include/fieldgeom/api/scene.h
-- [[score.cpp]] - code - src/gpu/score.cpp
-- [[simulator.cpp]] - code - src/api/simulator.cpp
-- [[simulator.h]] - code - src/api/simulator.h
-- [[speed_check.cpp]] - code - bench/speed_check.cpp
-- [[stdexcept]] - concept
-- [[surface.h]] - code - include/fieldgeom/mesh/surface.h
+- [[dot-across()_2]] - code - src/brep/patch_pieces.cpp
+- [[dot-around()_2]] - code - src/brep/patch_pieces.cpp
+- [[dot-cut()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-derived()]] - code - src/brep/patch_pieces.cpp
+- [[dot-down()]] - code - src/brep/patch_pieces.cpp
+- [[dot-find_poles()]] - code - src/brep/patch_pieces.cpp
+- [[dot-fit()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-flat()]] - code - src/brep/patch_pieces.cpp
+- [[dot-grow()_4]] - code - src/brep/patch_pieces.cpp
+- [[dot-product()_2]] - code - src/brep/patch_pieces.cpp
+- [[dot-run()_12]] - code - src/brep/patch_pieces.cpp
+- [[dot-spread()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-trim()]] - code - src/brep/patch_pieces.cpp
+- [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
+- [[dot-up()]] - code - src/brep/patch_pieces.cpp
+- [[Cubic_1]] - code - src/brep/patch_pieces.cpp
+- [[Leaf_12]] - code
+- [[PatchExport]] - code - src/brep/patch_pieces.cpp
+- [[Range_3]] - code - src/brep/patch_pieces.cpp
+- [[Stretch2]] - code - src/brep/patch_pieces.cpp
+- [[at_side_]] - code - src/brep/patch_pieces.cpp
+- [[at_u_]] - code - src/brep/patch_pieces.cpp
+- [[at_v_]] - code - src/brep/patch_pieces.cpp
+- [[boxes__1]] - code - src/brep/patch_pieces.cpp
+- [[budget__2]] - code - src/brep/patch_pieces.cpp
+- [[c_4]] - code - src/brep/patch_pieces.cpp
+- [[control_]] - code - src/brep/patch_pieces.cpp
+- [[errors_]] - code - src/brep/patch_pieces.cpp
+- [[first__1]] - code - src/brep/patch_pieces.cpp
+- [[kAt]] - code - src/brep/patch_pieces.cpp
+- [[kDeepest_3]] - code - src/brep/patch_pieces.cpp
+- [[kFewest]] - code - src/brep/patch_pieces.cpp
+- [[kFit_1]] - code - src/brep/patch_pieces.cpp
+- [[kInPart]] - code - src/brep/patch_pieces.cpp
+- [[kInf]] - code - src/brep/patch_pieces.cpp
+- [[kLooseUneven]] - code - src/brep/patch_pieces.cpp
+- [[kMostParts_2]] - code - src/brep/patch_pieces.cpp
+- [[kMostPieces]] - code - src/brep/patch_pieces.cpp
+- [[kMostUneven]] - code - src/brep/patch_pieces.cpp
+- [[kStill]] - code - src/brep/patch_pieces.cpp
+- [[kUneven_1]] - code - src/brep/patch_pieces.cpp
+- [[leaf_]] - code - src/brep/patch_pieces.cpp
+- [[mid__1]] - code - src/brep/patch_pieces.cpp
+- [[middle_2]] - code - src/brep/patch_pieces.cpp
+- [[off_6]] - code - src/brep/patch_pieces.cpp
+- [[over_]] - code - src/brep/patch_pieces.cpp
+- [[poles_]] - code - src/brep/patch_pieces.cpp
+- [[power_]] - code - src/brep/patch_pieces.cpp
+- [[raise_u_]] - code - src/brep/patch_pieces.cpp
+- [[raise_v_]] - code - src/brep/patch_pieces.cpp
+- [[root_]] - code - src/brep/patch_pieces.cpp
+- [[sense__1]] - code - src/brep/patch_pieces.cpp
+- [[size__3]] - code - src/brep/patch_pieces.cpp
+- [[size_of_face_]] - code - src/brep/patch_pieces.cpp
+- [[size_t_29]] - code
+- [[solid_]] - code - src/brep/patch_pieces.cpp
+- [[span_20]] - code
+- [[steepest_]] - code - src/brep/patch_pieces.cpp
+- [[u0_3]] - code - src/brep/patch_pieces.cpp
+- [[u1_2]] - code - src/brep/patch_pieces.cpp
+- [[uint32_t_54]] - code
+- [[uneven_]] - code - src/brep/patch_pieces.cpp
+- [[v0_6]] - code - src/brep/patch_pieces.cpp
+- [[v1_6]] - code - src/brep/patch_pieces.cpp
+- [[vector_63]] - code
+- [[with_1]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,63 +89,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 57 edges to [[_COMMUNITY_Community 225]]
-- 53 edges to [[_COMMUNITY_Community 173]]
-- 48 edges to [[_COMMUNITY_Community 40]]
-- 29 edges to [[_COMMUNITY_Community 284]]
-- 22 edges to [[_COMMUNITY_Community 87]]
-- 12 edges to [[_COMMUNITY_Community 162]]
-- 12 edges to [[_COMMUNITY_Community 124]]
-- 9 edges to [[_COMMUNITY_Community 109]]
-- 8 edges to [[_COMMUNITY_Community 150]]
-- 6 edges to [[_COMMUNITY_Community 146]]
-- 6 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 5 edges to [[_COMMUNITY_Community 194]]
-- 5 edges to [[_COMMUNITY_Community 142]]
-- 5 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 148]]
-- 4 edges to [[_COMMUNITY_Community 131]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 327]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 228]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 261]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 291]]
-- 2 edges to [[_COMMUNITY_Community 163]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 216]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 166]]
-- 1 edge to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 266]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 213]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 202]]
-- 1 edge to [[_COMMUNITY_Community 197]]
+- 4 edges to [[_COMMUNITY_Community 260]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[engine.h]] - degree 52, connects to 16 communities
-- [[scene.h]] - degree 40, connects to 11 communities
-- [[evaluator.h]] - degree 38, connects to 11 communities
-- [[brick_engine.h]] - degree 27, connects to 10 communities
-- [[gpu_evaluator.h]] - degree 20, connects to 8 communities
+- [[PatchExport]] - degree 64, connects to 5 communities
+- [[dot-cut()_1]] - degree 16, connects to 2 communities
+- [[dot-fit()_1]] - degree 6, connects to 2 communities
+- [[Cubic_1]] - degree 8, connects to 1 community
+- [[dot-around()_2]] - degree 5, connects to 1 community

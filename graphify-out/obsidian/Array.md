@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 234"
-location: "L50"
+community: "Community 131"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_131
 ---
 
 # Array
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:50)
+`fg::gpu::OnCard::Array` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:60)
 
 ```text
   template <class T>
@@ -66,16 +66,16 @@ tags:
 ## Connections
 - [[dot-Array()_3]] - `method` [EXTRACTED]
 - [[dot-data()_2]] - `method` [EXTRACTED]
-- [[dot-grow()_3]] - `method` [EXTRACTED]
+- [[dot-grow()_5]] - `method` [EXTRACTED]
 - [[dot-operator=()_3]] - `method` [EXTRACTED]
 - [[dot-put()_4]] - `references` [EXTRACTED]
 - [[dot-resize()_1]] - `method` [EXTRACTED]
-- [[dot-room()_2]] - `method` [EXTRACTED]
+- [[dot-room()_3]] - `method` [EXTRACTED]
 - [[dot-take()_3]] - `method` [EXTRACTED]
 - [[dot-~Array()]] - `method` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
-- [[run__1]] - `defines` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
+- [[run_]] - `defines` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_131

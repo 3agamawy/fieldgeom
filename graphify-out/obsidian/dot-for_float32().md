@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 299"
-location: "L586"
+community: "Community 157"
+location: "L606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_157
 ---
 
 # .for_float32()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:586](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:586)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:606](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:606)
 
 ```cpp
   void for_float32() {
@@ -46,4 +46,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:586](vscode://file/C:/User
 - [[dot-low()]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_157

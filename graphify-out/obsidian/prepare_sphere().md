@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 12"
-location: "L388"
+location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:388](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:388)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:370](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:370)
 
 ```cpp
 // Sphere: finds directions from the centre whose side of the face is certain.
@@ -49,6 +49,5 @@ bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[round_edges()]] - `calls` [EXTRACTED]
 - [[side_by_nearest()]] - `calls` [EXTRACTED]
-- [[to_world()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

@@ -36,7 +36,7 @@ void collect(const Term& t, OwnVectors& own, std::vector<Vec3>& points, double& 
 - [[Term]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[fingerprint()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[points_of()]] - `calls` [EXTRACTED]
 - [[vector_55]] - `references` [EXTRACTED]

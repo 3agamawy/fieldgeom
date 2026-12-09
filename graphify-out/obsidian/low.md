@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 82"
-location: "L267"
+community: "Community 345"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_345
 ---
 
 # low
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:267](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:267)
+in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:90)
 
-```text
-  unsigned* low;             // Score::at_least, as ordered()
+```cpp
+  V3 n;       // the unit normal there that points out of the solid, or zero
+  float far;  // the distance
+  float low;  // no place of the piece is nearer than this
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Board]] - `defines` [EXTRACTED]
+- [[PatchFootF]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_345

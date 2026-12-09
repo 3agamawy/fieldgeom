@@ -42,8 +42,8 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Resources_1]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
-- [[build()]] - `calls` [INFERRED]
+- [[TEST()_17]] - `calls` [INFERRED]
+- [[build()_2]] - `calls` [INFERRED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

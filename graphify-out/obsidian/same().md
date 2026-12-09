@@ -35,7 +35,7 @@ bool same(const Model& a, const Model& b) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_12]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
 - [[TEST()_10]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 

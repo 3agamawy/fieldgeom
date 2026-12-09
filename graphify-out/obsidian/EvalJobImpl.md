@@ -72,7 +72,7 @@ struct EvalJob::Impl final : Job::Core {
 - [[keeper]] - `defines` [EXTRACTED]
 - [[options_1]] - `defines` [EXTRACTED]
 - [[points_2]] - `defines` [EXTRACTED]
-- [[samples_1]] - `defines` [EXTRACTED]
+- [[samples_2]] - `defines` [EXTRACTED]
 - [[scene_4]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[threads_1]] - `defines` [EXTRACTED]

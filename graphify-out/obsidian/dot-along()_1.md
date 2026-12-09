@@ -26,7 +26,7 @@ in [[faces.cpp]] · [src/mesh/faces.cpp:120](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[dot-run()_8]] - `calls` [EXTRACTED]
 - [[Cutter]] - `method` [EXTRACTED]
-- [[Side_5]] - `references` [EXTRACTED]
+- [[Side_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

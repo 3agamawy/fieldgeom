@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L92"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:92)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:110)
 
 ```cpp
 // Everything the brick of a point lists, and what each entry says about the point.
@@ -46,6 +46,9 @@ void dump(const fg::brep::Bricks& bricks, const Vec3& at) {
       const int told = voting != 0U ? brick::vote(head, votes, p, f, view.allow) : -1;
       std::printf("        face %u kind %u: off %.6f valid %d, %u votes say %d\n", face, kind,
                   static_cast<double>(f.off), f.valid ? 1 : 0, head >> 16, told);
+    } else if (kind == brick::kPatch) {
+      v += 9;
+      std::printf("        face %u: a part of a freeform face\n", face);
     } else {
       const brick::Near n = brick::nearby(head, v + 2, p);
       v += 2 + brick::size_of(head);
@@ -60,7 +63,7 @@ void dump(const fg::brep::Bricks& bricks, const Vec3& at) {
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

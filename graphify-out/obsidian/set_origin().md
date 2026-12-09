@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 176"
+community: "Community 212"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_212
 ---
 
 # set_origin()
@@ -31,9 +31,9 @@ void set_origin(OwnVectors& o, std::span<const Vec3> points, double radius) {
 ## Connections
 - [[OwnVectors]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[fingerprint()]] - `calls` [INFERRED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[pointers_of()]] - `calls` [INFERRED]
-- [[span_11]] - `references` [EXTRACTED]
+- [[span_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_212

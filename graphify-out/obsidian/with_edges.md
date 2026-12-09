@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 140"
-location: "L33"
+community: "Community 247"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_247
 ---
 
 # with_edges
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:33)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:51)
 
 ```cpp
-  std::vector<Shape> shapes;               // per step
-  std::vector<prim::formula::Edge> edges;  // once make_edges() was asked for them
-  bool with_edges = false;
+  fg::compile::Formula with_edges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_247

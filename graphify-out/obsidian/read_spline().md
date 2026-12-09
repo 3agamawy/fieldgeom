@@ -50,7 +50,7 @@ void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
 - [[Curve_11]] - `references` [EXTRACTED]
 - [[Edge_11]] - `references` [EXTRACTED]
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]
 

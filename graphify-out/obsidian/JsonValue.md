@@ -63,7 +63,7 @@ struct JsonValue {
 - [[Unpacked]] - `references` [EXTRACTED]
 - [[add_motion()]] - `references` [EXTRACTED]
 - [[body_of()]] - `references` [EXTRACTED]
-- [[count_16]] - `defines` [EXTRACTED]
+- [[count_19]] - `defines` [EXTRACTED]
 - [[flag_1]] - `defines` [EXTRACTED]
 - [[is_count]] - `defines` [EXTRACTED]
 - [[items]] - `defines` [EXTRACTED]
@@ -82,11 +82,11 @@ struct JsonValue {
 - [[parse_json()]] - `references` [EXTRACTED]
 - [[place_of()]] - `references` [EXTRACTED]
 - [[simulate()_1]] - `references` [INFERRED]
-- [[string_107]] - `references` [EXTRACTED]
+- [[string_110]] - `references` [EXTRACTED]
 - [[text_4]] - `defines` [EXTRACTED]
-- [[uint32_t_78]] - `references` [EXTRACTED]
+- [[uint32_t_84]] - `references` [EXTRACTED]
 - [[uint64_t_46]] - `references` [EXTRACTED]
 - [[vec()]] - `references` [EXTRACTED]
-- [[vector_116]] - `references` [EXTRACTED]
+- [[vector_121]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 320"
+community: "Community 38"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_38
 ---
 
 # Box3
@@ -40,7 +40,8 @@ struct Box3 {
 
 ## Connections
 - [[dot-IVec3()]] - `references` [EXTRACTED]
-- [[dot-add()_7]] - `references` [EXTRACTED]
+- [[dot-add()_8]] - `references` [EXTRACTED]
+- [[dot-around()_2]] - `references` [EXTRACTED]
 - [[dot-away()]] - `references` [EXTRACTED]
 - [[dot-box()]] - `references` [EXTRACTED]
 - [[dot-box()_3]] - `references` [EXTRACTED]
@@ -62,15 +63,18 @@ struct Box3 {
 - [[Leaf_1]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
-- [[Node_2]] - `references` [EXTRACTED]
+- [[Node_3]] - `references` [EXTRACTED]
 - [[Node_1]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
+- [[PartOfFace]] - `references` [EXTRACTED]
+- [[PatchExport]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[PatchFaceboxes()]] - `references` [EXTRACTED]
 - [[Piece]] - `references` [EXTRACTED]
-- [[Piece_1]] - `references` [EXTRACTED]
+- [[Piece_3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
+- [[Pieces]] - `references` [EXTRACTED]
 - [[Place]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Readersurface_box()]] - `references` [EXTRACTED]
@@ -91,21 +95,22 @@ struct Box3 {
 - [[expect_honest()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[finite()_1]] - `references` [EXTRACTED]
-- [[follow()]] - `references` [EXTRACTED]
+- [[follow()_1]] - `references` [EXTRACTED]
 - [[followed()]] - `references` [EXTRACTED]
+- [[grown()_2]] - `references` [EXTRACTED]
 - [[grown()_3]] - `references` [EXTRACTED]
-- [[grown()_1]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
-- [[hi_13]] - `defines` [EXTRACTED]
+- [[hi_20]] - `defines` [EXTRACTED]
 - [[holds()_1]] - `references` [EXTRACTED]
 - [[holds()]] - `references` [EXTRACTED]
-- [[hull()]] - `references` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[lo_14]] - `defines` [EXTRACTED]
-- [[make_points()]] - `references` [EXTRACTED]
+- [[lo_21]] - `defines` [EXTRACTED]
 - [[make_points()_1]] - `references` [EXTRACTED]
-- [[meet()]] - `references` [EXTRACTED]
+- [[make_points()]] - `references` [EXTRACTED]
+- [[meet()_1]] - `references` [EXTRACTED]
+- [[near_points()]] - `references` [EXTRACTED]
 - [[overlap()]] - `references` [EXTRACTED]
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
 - [[placed()]] - `references` [EXTRACTED]
@@ -116,4 +121,4 @@ struct Box3 {
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_38

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L572"
+location: "L554"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:572](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:572)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:554](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:554)
 
 ```cpp
 struct Builder {
@@ -98,14 +98,14 @@ struct Builder {
     }
     return why;
 ```
-*… 320 more lines: [src/brep/face_set_build.cpp:572-971](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:572)*
+*… 320 more lines: [src/brep/face_set_build.cpp:554-953](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:554)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-bound_only()]] - `method` [EXTRACTED]
 - [[dot-corners()_3]] - `method` [EXTRACTED]
 - [[dot-edge()_4]] - `method` [EXTRACTED]
-- [[dot-freeform()]] - `method` [EXTRACTED]
+- [[dot-freeform()_1]] - `method` [EXTRACTED]
 - [[dot-hierarchies()]] - `method` [EXTRACTED]
 - [[dot-inner_uses()]] - `method` [EXTRACTED]
 - [[dot-read_loops()]] - `method` [EXTRACTED]
@@ -113,12 +113,12 @@ struct Builder {
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_5]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

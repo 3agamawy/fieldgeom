@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 196"
-location: "L39"
+community: "Community 20"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Community_20
 ---
 
 # Side
@@ -14,31 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:39)
+in [[table.cpp]] · [src/boundary/table.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:110)
 
 ```cpp
-// One side of a profile in the xy plane, from corner to corner, with the solid on its left.
+// A piece of the design is inside where, for one of its groups, every surface has the point on
+// its inner side: sign * value < 0.
 struct Side {
-  std::uint32_t from = 0;
-  std::uint32_t to = 0;
-  double radius = 0.0;  // 0: straight
-  Vec3 centre{};
-  bool left = true;  // an arc turns left, around the solid, or right, around a hollow
+  std::uint32_t carrier = 0;
+  double sign = 1.0;
+  std::uint32_t face = 0;  // the face of the piece that lies on the surface
+  bool shows = true;       // false: the cut between the parts of a capsule, which is no face
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Profile]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[arc_frame()]] - `references` [EXTRACTED]
-- [[centre_1]] - `defines` [EXTRACTED]
-- [[from_1]] - `defines` [EXTRACTED]
-- [[left_1]] - `defines` [EXTRACTED]
-- [[radius_3]] - `defines` [EXTRACTED]
-- [[shell_test.cpp]] - `contains` [EXTRACTED]
-- [[sweep_of()]] - `references` [EXTRACTED]
-- [[to_1]] - `defines` [EXTRACTED]
+- [[dot-on_face()]] - `references` [EXTRACTED]
+- [[dot-side()]] - `references` [EXTRACTED]
+- [[Piece_3]] - `references` [EXTRACTED]
+- [[carrier_2]] - `defines` [EXTRACTED]
+- [[face_15]] - `defines` [EXTRACTED]
+- [[shows]] - `defines` [EXTRACTED]
+- [[sign]] - `defines` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_196
+#graphify/code #graphify/EXTRACTED #community/Community_20

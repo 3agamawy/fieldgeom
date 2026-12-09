@@ -17,6 +17,7 @@ tags:
 From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-80](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
 
 ```cmake
+  src/mesh/faces.cpp
   src/mesh/surface.cpp
   src/boundary/curves.cpp
   src/boundary/table.cpp
@@ -41,7 +42,6 @@ target_include_directories(fieldgeom PUBLIC include)
 set_target_properties(fieldgeom PROPERTIES POSITION_INDEPENDENT_CODE ON) # for python/
 target_compile_definitions(
   fieldgeom
-  PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
 ```
 <!-- context:end -->
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 276"
-location: "L1174"
+community: "Community 151"
+location: "L1156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_151
 ---
 
 # CrossingSearch
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1174](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1174)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1156](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1156)
 
 ```cpp
 // Does the surface of a solid pass through itself? Moves away from the surface, from places on both
@@ -98,7 +98,7 @@ class CrossingSearch {
     return walk(at + off * way, where) || walk(at - off * way, where);
   }
 ```
-*… 43 more lines: [src/brep/face_set_build.cpp:1169-1291](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1169)*
+*… 43 more lines: [src/brep/face_set_build.cpp:1151-1273](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1151)*
 <!-- context:end -->
 
 ## Connections
@@ -107,15 +107,15 @@ class CrossingSearch {
 - [[dot-look()]] - `method` [EXTRACTED]
 - [[dot-walk()]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[FaceSet_12]] - `references` [EXTRACTED]
+- [[FaceSet_5]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[box_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[faces__3]] - `defines` [EXTRACTED]
-- [[leaves__1]] - `defines` [EXTRACTED]
+- [[faces__2]] - `defines` [EXTRACTED]
+- [[leaves_]] - `defines` [EXTRACTED]
 - [[on_faces_]] - `defines` [EXTRACTED]
-- [[size__2]] - `defines` [EXTRACTED]
-- [[size_t_32]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[size_]] - `defines` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/Community_151

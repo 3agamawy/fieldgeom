@@ -20,7 +20,7 @@ Where its members come from:
 - [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
 - [[ARationalBSplineSurfaceIsReadWithItsWeights]] - code
 - [[Reader_2]] - code
-- [[Surface_6]] - code
+- [[Surface_5]] - code
 - [[SweptSurfacesAreReadWithTheirCurveAndWay]] - code
 - [[TEST()_1]] - code - tests/reader_test.cpp
 - [[TestParamInfo]] - code
@@ -29,9 +29,9 @@ Where its members come from:
 - [[file_label()]] - code - tests/reader_test.cpp
 - [[import()]] - code - tests/reader_test.cpp
 - [[read_file()]] - code - tests/reader_test.cpp
-- [[size_t_7]] - code
+- [[size_t_6]] - code
 - [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_8]] - code
+- [[string_6]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -53,4 +53,4 @@ SORT file.name ASC
 - [[import()]] - degree 6, connects to 3 communities
 - [[file_label()]] - degree 5, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
-- [[string_8]] - degree 6, connects to 1 community
+- [[string_6]] - degree 6, connects to 1 community

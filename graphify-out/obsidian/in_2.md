@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 17"
-location: "L37"
+community: "Community 158"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_158
 ---
 
 # in
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:37)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:97)
 
 ```cpp
-  double reach = 0.0;      // a lower bound of the distance to the face's box
-  Foot foot;               // the nearest point of the whole surface
-  Tri in = Tri::No;        // is it inside the face. Not asked when the surface is out of reach
+                     // from there
+  Tri in = Tri::No;  // is the place inside the face
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[PatchCrossing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_158

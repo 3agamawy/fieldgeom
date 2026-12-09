@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L99"
+community: "Community 157"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # corners_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:99)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:100)
 
 ```cpp
 std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
@@ -87,6 +87,6 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 - [[plain()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]
 - [[unit()_1]] - `calls` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

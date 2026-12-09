@@ -25,6 +25,7 @@ FG_HD R least(R a, R b) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-operator()()_6]] - `calls` [INFERRED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]

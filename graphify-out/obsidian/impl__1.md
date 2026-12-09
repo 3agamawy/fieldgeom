@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 32"
-location: "L58"
+community: "Community 325"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_325
 ---
 
 # impl_
@@ -14,142 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:58)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:46)
 
 ```cpp
   std::unique_ptr<Impl> impl_;
 ```
 
-Defined at [apps/service/service.cpp:299](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:299):
+Defined at [src/api/gpu_evaluator.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:32):
 
 ```cpp
-struct Service::Impl {
-  explicit Impl(const Config& c) : config(c), key(new_key()) {
-    api::EngineConfig e;
-    e.threads = std::max(1U, c.threads);
-    e.gpu = c.gpu;
-    engine = api::Engine::create(e);
-    routes();
-  }
-
-  // ------------------------------------------------------------------ who may ask
-  static bool refuse(Response& r) {
-    r.status = 403;
-    r.set_header("Connection", "close");  // what else was sent is not read
-    r.set_content("{\"error\":\"open the viewer with its start link\"}", "application/json");
-    return true;
-  }
-  // True: the answer is ready.
-  bool guard(const Request& q, Response& r) const {
-    const std::string at = ":" + std::to_string(port);
-    const std::string host = q.get_header_value("Host");
-    if (host != "127.0.0.1" + at && host != "localhost" + at) return refuse(r);
-    if (q.has_header("Origin") && q.get_header_value("Origin") != "http://" + host) {
-      return refuse(r);
-    }
-    const std::string name = "fg_key_" + std::to_string(port);
-    if (q.method == "GET" && q.path == "/" && q.has_param("key")) {
-      if (!same(q.get_param_value("key"), key)) return refuse(r);
-      r.set_header("Set-Cookie", name + "=" + key + "; Path=/; HttpOnly; SameSite=Strict");
-      r.set_redirect("/", 303);
-      return true;
-    }
-    const std::string header = q.get_header_value("X-FG-Key");
-    const std::string cookies = q.get_header_value("Cookie");
-    if (same(header, key) || same(cookie(cookies, name), key)) return false;
-    return refuse(r);
-  }
-
-  // ------------------------------------------------------------------ models and jobs
-  template <typename T>
-  std::shared_ptr<T> find(const std::map<std::uint64_t, std::shared_ptr<T>>& in, const Request& q) {
-    const std::string text = q.matches[1];
-    std::uint64_t id = 0;
-    std::from_chars(text.data(), text.data() + text.size(), id);
-    const std::lock_guard<std::mutex> lock(mutex);
-    const auto it = in.find(id);
-    if (it == in.end()) throw Refused(404, "there is no such model or job");
-    return it->second;
-  }
-
-  std::string add(std::shared_ptr<Work> work) {
-    const std::lock_guard<std::mutex> lock(mutex);
-    if (models.find(work->model->id) == models.end()) throw Refused(404, "the model was closed");
-    if (works.size() >= kMostJobs) throw Refused(429, "too many jobs are open");
-    work->id = next++;
-    const std::uint64_t id = work->id;
-    works.emplace(id, std::move(work));
-    return id_json(id);
-  }
-
-  std::string state() {
-    const std::lock_guard<std::mutex> lock(mutex);
-    JsonWriter w;
-    const auto progress = [&](const api::Job& job) {
-      const api::JobProgress p = job.progress();
-      w.key("state").text(api::to_string(p.state));
-      w.key("stage").text(p.stage);
-      w.key("fraction").number(p.fraction);
-      w.key("failure").text(p.state == api::JobState::Failed ? job.failure() : "");
-      w.end_object();
-    };
-    w.begin_object();
-    w.key("models").begin_array();
-    for (const auto& [id, m] : models) {
-      w.begin_object(true);
-      w.key("id").count(id);
-      w.key("name").text(m->name);
-      w.key("bytes").count(m->bytes);
-      progress(*m->load);
-    }
-    w.end_array();
+struct GpuEvaluator::Impl {
+  std::shared_ptr<const compile::Program> program;
+  std::unique_ptr<eval::Evaluator> reference;
+  std::unique_ptr<gpu::BrickEngine> card;
+  std::vector<std::uint32_t> leaf;  // of each place
+  double slack = 0.0;               // what the gaps of the files add to every bound
+  mutable std::mutex mutex;
+  mutable GpuUse use;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Impl()_1]] - `method` [EXTRACTED]
-- [[dot-add()_15]] - `method` [EXTRACTED]
-- [[dot-close()_1]] - `method` [EXTRACTED]
-- [[dot-deviation()]] - `method` [EXTRACTED]
-- [[dot-drop()_1]] - `method` [EXTRACTED]
-- [[dot-find()_8]] - `method` [EXTRACTED]
-- [[dot-guard()]] - `method` [EXTRACTED]
-- [[dot-look()_2]] - `method` [EXTRACTED]
-- [[dot-open()]] - `method` [EXTRACTED]
-- [[dot-patches()_1]] - `method` [EXTRACTED]
-- [[dot-pick()]] - `method` [EXTRACTED]
-- [[dot-probe()_3]] - `method` [EXTRACTED]
-- [[dot-refuse()]] - `method` [EXTRACTED]
-- [[dot-result()_3]] - `method` [EXTRACTED]
-- [[dot-routes()]] - `method` [EXTRACTED]
-- [[dot-slice()]] - `method` [EXTRACTED]
-- [[dot-state()]] - `method` [EXTRACTED]
-- [[dot-stop()_1]] - `method` [EXTRACTED]
-- [[dot-surface()_6]] - `method` [EXTRACTED]
-- [[dot-view()_2]] - `method` [EXTRACTED]
-- [[Config]] - `references` [EXTRACTED]
-- [[Engine_8]] - `references` [EXTRACTED]
-- [[Model_2]] - `references` [EXTRACTED]
-- [[Server_1]] - `references` [EXTRACTED]
-- [[Service]] - `defines` [EXTRACTED]
-- [[Work]] - `references` [EXTRACTED]
-- [[config_1]] - `defines` [EXTRACTED]
-- [[engine_9]] - `defines` [EXTRACTED]
-- [[key_1]] - `defines` [EXTRACTED]
-- [[map_7]] - `references` [EXTRACTED]
-- [[models]] - `defines` [EXTRACTED]
+- [[BrickEngine]] - `references` [EXTRACTED]
+- [[Evaluator]] - `references` [EXTRACTED]
+- [[GpuEvaluator]] - `defines` [EXTRACTED]
+- [[GpuUse]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[card]] - `defines` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[leaf_14]] - `defines` [EXTRACTED]
 - [[mutex_14]] - `defines` [EXTRACTED]
-- [[mutex_5]] - `references` [EXTRACTED]
-- [[next_1]] - `defines` [EXTRACTED]
-- [[port_1]] - `defines` [EXTRACTED]
-- [[server]] - `defines` [EXTRACTED]
-- [[service.cpp]] - `contains` [EXTRACTED]
+- [[mutex_7]] - `references` [EXTRACTED]
+- [[program_5]] - `defines` [EXTRACTED]
+- [[reference_2]] - `defines` [EXTRACTED]
 - [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
-- [[thread_3]] - `defines` [EXTRACTED]
-- [[thread]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
-- [[unique_ptr_9]] - `references` [EXTRACTED]
-- [[works]] - `defines` [EXTRACTED]
+- [[slack_5]] - `defines` [EXTRACTED]
+- [[uint32_t_65]] - `references` [EXTRACTED]
+- [[unique_ptr_13]] - `references` [EXTRACTED]
+- [[use_4]] - `defines` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_325

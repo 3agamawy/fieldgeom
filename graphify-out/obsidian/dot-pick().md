@@ -77,8 +77,8 @@ tags:
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Request_1]] - `references` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
-- [[impl__1]] - `method` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

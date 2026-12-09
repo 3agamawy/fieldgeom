@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 301"
-location: "L110"
+community: "Community 288"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_288
 ---
 
 # state
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:110)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:133](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:133)
 
 ```cpp
-  std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
-  std::uint32_t state = kAskReference;
+  std::uint32_t state;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `defines` [EXTRACTED]
+- [[Answer_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_288

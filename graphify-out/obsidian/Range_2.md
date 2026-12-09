@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 124"
+community: "Community 140"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_140
 ---
 
 # Range
@@ -13,10 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+`fg::brep::PatchExport::Range` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:81)
+
+```cpp
+  // A product of two derivatives: its value in the middle, the most it can differ from that, and
+  // how much of that goes with s and with t.
+  struct Range {
+    double middle = 0.0;
+    double off = 0.0;
+    double with[2] = {0.0, 0.0};
+  };
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-range()_1]] - `references` [EXTRACTED]
+- [[dot-product()_1]] - `references` [EXTRACTED]
+- [[PatchExport_1]] - `contains` [EXTRACTED]
+- [[middle]] - `defines` [EXTRACTED]
+- [[off_1]] - `defines` [EXTRACTED]
+- [[with]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_140

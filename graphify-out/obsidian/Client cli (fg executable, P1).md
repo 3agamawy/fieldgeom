@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 197"
+community: "Community 3"
 location: "L105"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_3
 ---
 
 # Client cli (fg executable, P1)
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:105](vscode://file/C:/Users/3agamawy/fiel
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [INFERRED]
 - [[fgmain.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_197
+#graphify/concept #graphify/EXTRACTED #community/Community_3

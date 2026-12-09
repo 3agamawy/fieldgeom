@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 100 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 101 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
 - 2026-12-08 · `0845ddc94` · io: read STL scans, text and binary
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
-- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
-- and 23 earlier
+- and 24 earlier
 
-> [!abstract]- Full source (100 lines)
+> [!abstract]- Full source (101 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -69,6 +69,7 @@ Recent commits:
 >   src/brep/kernel.cpp
 >   src/brep/patch.cpp
 >   src/brep/patch_ray.cpp
+>   src/brep/patch_pieces.cpp
 >   src/brep/patch_trim.cpp
 >   src/brep/bezier.cpp
 >   src/brep/trim.cpp

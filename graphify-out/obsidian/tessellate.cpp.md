@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 55"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_55
 ---
 
 # tessellate.cpp
@@ -481,13 +481,13 @@ Recent commits:
 - [[edge_polyline()]] - `contains` [EXTRACTED]
 - [[extent_of()]] - `contains` [EXTRACTED]
 - [[grow()_2]] - `contains` [EXTRACTED]
-- [[high()_1]] - `contains` [EXTRACTED]
+- [[high()]] - `contains` [EXTRACTED]
 - [[holds_apex()]] - `contains` [EXTRACTED]
 - [[is_closed()]] - `contains` [EXTRACTED]
-- [[low()_1]] - `contains` [EXTRACTED]
-- [[merge()]] - `contains` [EXTRACTED]
+- [[low()]] - `contains` [EXTRACTED]
+- [[merge()_1]] - `contains` [EXTRACTED]
 - [[parameter_of()_1]] - `contains` [EXTRACTED]
-- [[point_at()_4]] - `contains` [EXTRACTED]
+- [[point_at()_3]] - `contains` [EXTRACTED]
 - [[point_on()]] - `contains` [EXTRACTED]
 - [[reach_of()_1]] - `contains` [EXTRACTED]
 - [[spline_polyline()]] - `contains` [EXTRACTED]
@@ -496,4 +496,4 @@ Recent commits:
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[usable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_55

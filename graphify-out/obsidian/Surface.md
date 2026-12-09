@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
+community: "Community 274"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_274
 ---
 
 # Surface
@@ -45,16 +45,16 @@ struct Surface {
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[array_8]] - `references` [EXTRACTED]
-- [[box_12]] - `defines` [EXTRACTED]
+- [[array_10]] - `references` [EXTRACTED]
+- [[box_15]] - `defines` [EXTRACTED]
 - [[boxed_1]] - `defines` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[curve_9]] - `defines` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
-- [[kind_14]] - `defines` [EXTRACTED]
-- [[params_2]] - `defines` [EXTRACTED]
+- [[curve_12]] - `defines` [EXTRACTED]
+- [[frame_5]] - `defines` [EXTRACTED]
+- [[kind_17]] - `defines` [EXTRACTED]
+- [[params_3]] - `defines` [EXTRACTED]
 - [[source_10]] - `defines` [EXTRACTED]
 - [[spline_1]] - `defines` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_274

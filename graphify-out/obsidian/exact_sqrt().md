@@ -26,7 +26,7 @@ Exact exact_sqrt(double x) {
 
 ## Connections
 - [[Exact]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_29]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 - [[sign()]] - `calls` [EXTRACTED]
 

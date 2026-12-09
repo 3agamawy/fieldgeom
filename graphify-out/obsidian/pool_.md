@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 89"
-location: "L719"
+location: "L740"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:719](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:719)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:740](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:740)
 
 ```cpp
   std::vector<std::thread> pool_;

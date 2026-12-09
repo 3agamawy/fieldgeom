@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 217
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-edge_entries()]] - code - src/brep/bricks_build.cpp
-- [[dot-end_point()]] - code - src/brep/bricks_build.cpp
-- [[dot-face()_3]] - code - src/brep/bricks_build.cpp
-- [[dot-has_ends()]] - code - src/brep/bricks_build.cpp
-- [[dot-normal_of()]] - code - src/brep/bricks_build.cpp
-- [[dot-tip()]] - code - src/brep/bricks_build.cpp
-- [[dot-use()_4]] - code - src/brep/bricks_build.cpp
-- [[Corner_1]] - code - src/brep/bricks_build.cpp
-- [[corners_of()]] - code - src/brep/bricks_build.cpp
-- [[grows_at()]] - code - src/brep/bricks_build.cpp
-- [[left_2]] - code - src/brep/bricks_build.cpp
-- [[left_of()]] - code - src/brep/bricks_build.cpp
-- [[plain()]] - code - src/brep/bricks_build.cpp
-- [[unit()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-at_end()]] - code - src/step/part21.cpp
+- [[dot-bump()]] - code - src/step/part21.cpp
+- [[dot-cur()]] - code - src/step/part21.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-fail_eof()]] - code - src/step/part21.cpp
+- [[dot-fail_expected()]] - code - src/step/part21.cpp
+- [[dot-parse_data_section()]] - code - src/step/part21.cpp
+- [[dot-parse_header()]] - code - src/step/part21.cpp
+- [[dot-parse_instance()]] - code - src/step/part21.cpp
+- [[dot-parse_list_body()]] - code - src/step/part21.cpp
+- [[dot-parse_record()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-report_failure()]] - code - src/step/part21.cpp
+- [[dot-resync()]] - code - src/step/part21.cpp
+- [[dot-run()]] - code - src/step/part21.cpp
+- [[dot-shown()]] - code - src/step/part21.cpp
+- [[dot-skip_comment()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
+- [[dot-skip_signature()]] - code - src/step/part21.cpp
+- [[dot-skip_space()]] - code - src/step/part21.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,20 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 157]]
-- 11 edges to [[_COMMUNITY_Community 12]]
-- 9 edges to [[_COMMUNITY_Community 299]]
-- 7 edges to [[_COMMUNITY_Community 320]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 62 edges to [[_COMMUNITY_Community 177]]
+- 32 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 342]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[left_of()]] - degree 8, connects to 5 communities
-- [[dot-edge_entries()]] - degree 12, connects to 4 communities
-- [[corners_of()]] - degree 12, connects to 4 communities
-- [[unit()_1]] - degree 11, connects to 4 communities
-- [[dot-tip()]] - degree 7, connects to 4 communities
+- [[dot-run()]] - degree 20, connects to 3 communities
+- [[dot-resync()]] - degree 14, connects to 3 communities
+- [[dot-read_word()]] - degree 12, connects to 3 communities
+- [[dot-skip_section()]] - degree 11, connects to 3 communities
+- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities

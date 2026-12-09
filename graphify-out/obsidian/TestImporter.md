@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 317"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_317
 ---
 
 # TestImporter
@@ -60,6 +60,6 @@ class TestImporter final : public fg::io::Importer {
 - [[api_test.cpp]] - `contains` [EXTRACTED]
 - [[ioImporter]] - `inherits` [EXTRACTED]
 - [[seen__1]] - `defines` [EXTRACTED]
-- [[shared_ptr_32]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_317

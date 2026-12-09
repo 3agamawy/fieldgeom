@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 231"
-location: "L89"
+community: "Community 335"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_231
+  - community/Community_335
 ---
 
 # State
@@ -14,18 +14,56 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::State` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:89)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:132](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:132)
 
-```cpp
-enum State : std::uint32_t { kCertified = 0, kUnknown = 1, kAskReference = 2, kSideOpen = 3 };
+```text
+// What is known about a point so far.
+struct State {
+  float best = kFar;  // a place this near is certain
+  int count = 0;
+  float lo[kPlaces];
+  float hi[kPlaces];
+  int side[kPlaces];
+  bool open = false;
+
+  __device__ void add(float l, float h, int s) {
+    if (l > best) {
+      return;
+    }
+    if (count == kPlaces) {
+      int kept = 0;
+      for (int i = 0; i < count; ++i) {
+        if (!(lo[i] > best)) {
+          lo[kept] = lo[i];
+          hi[kept] = hi[i];
+          side[kept++] = side[i];
+        }
+      }
+      count = kept;
+      if (count == kPlaces) {  // join the new one to the last
+        lo[count - 1] = fminf(lo[count - 1], l);
+        hi[count - 1] = fminf(hi[count - 1], h);
+        side[count - 1] = side[count - 1] == s ? s : 0;
+        return;
+      }
+    }
+    lo[count] = l;
+    hi[count] = h;
+    side[count++] = s;
+  }
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[kAskReference]] - `case_of` [EXTRACTED]
-- [[kCertified]] - `case_of` [EXTRACTED]
-- [[kSideOpen]] - `case_of` [EXTRACTED]
-- [[kUnknown]] - `case_of` [EXTRACTED]
+- [[dot-add()_4]] - `method` [EXTRACTED]
+- [[best]] - `defines` [EXTRACTED]
+- [[count_11]] - `defines` [EXTRACTED]
+- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[hi_18]] - `defines` [EXTRACTED]
+- [[lo_19]] - `defines` [EXTRACTED]
+- [[look()_1]] - `references` [EXTRACTED]
+- [[open_6]] - `defines` [EXTRACTED]
+- [[side_17]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_231
+#graphify/code #graphify/EXTRACTED #community/Community_335

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L205"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::use_stays` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:205](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:205)
+`fg::brep::brick::Batch::use_stays` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:243](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:243)
 
 ```cpp
   FG_HD bool use_stays(u32 child, const P<float>& c, float h, const Corners<float>& at,
@@ -26,17 +26,23 @@ tags:
     if (k.kind == kDark) {
       return n.dist - k.err <= T + static_cast<float>(plan.slack) + 0.01F;
     }
-    return !(n.dist - k.err - k.off > T + pad(k.err)) && span(k, c, h) != kNone &&
-           !(k.kind == kPoint && beaten(parts, u, c, h)) && !at.beats(c, k, n.x, pad(k.err));
+    if (n.dist - k.err - k.off > T + pad(k.err) || span(k, c, h) == kNone ||
+        (k.kind == kPoint && beaten(parts, u, c, h)) || at.beats(c, k, n.x, pad(k.err))) {
+      return false;
+    }
+    // A slanted face fills little of its box.
+    const float reach = T + pad(k.err) + k.err + k.off;
+    return k.kind != kPatch || patch_near(u, child, reach);
   }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[dot-pad()]] - `calls` [EXTRACTED]
+- [[dot-patch_near()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[Corners_3]] - `references` [EXTRACTED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]

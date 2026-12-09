@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L75"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:75)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:84)
 
 ```cpp
 // Knots that start and end `degree + 1` deep, or that run on past the range.
@@ -37,11 +37,11 @@ std::vector<double> some_knots(std::mt19937_64& rng, std::size_t count, std::uin
 
 ## Connections
 - [[draw()]] - `calls` [EXTRACTED]
-- [[mt19937_64_3]] - `references` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[sheet()]] - `calls` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[size_t_15]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

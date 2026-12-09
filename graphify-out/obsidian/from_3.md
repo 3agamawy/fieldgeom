@@ -22,6 +22,6 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:304](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Piece_2]] - `defines` [EXTRACTED]
+- [[Piece_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

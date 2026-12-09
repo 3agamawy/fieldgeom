@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 140"
-location: "L28"
+community: "Community 159"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_159
 ---
 
 # kind
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:28)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:30)
 
 ```cpp
-    double round = 0.0;  // of a plate
-    std::uint32_t kind = 0;
+  float rest[3];  // what float32 leaves of `at`
+  std::uint32_t kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `defines` [EXTRACTED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_159

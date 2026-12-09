@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 245"
+community: "Community 239"
 location: "L698"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_239
 ---
 
 # thread
@@ -23,6 +23,6 @@ in [[service.cpp]] · [apps/service/service.cpp:698](vscode://file/C:/Users/3aga
 
 ## Connections
 - [[dot-start()]] - `calls` [EXTRACTED]
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[impl_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_239

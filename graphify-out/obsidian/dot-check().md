@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L133"
+location: "L152"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::check` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:133)
+`fg::gpu::OnCard::check` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:152)
 
 ```text
   void check(cudaError_t e) {
@@ -26,11 +26,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-copy()_3]] - `calls` [EXTRACTED]
+- [[dot-copy()_4]] - `calls` [EXTRACTED]
 - [[dot-designs()_1]] - `calls` [INFERRED]
 - [[dot-evaluate()_2]] - `calls` [INFERRED]
 - [[dot-fail()_6]] - `calls` [EXTRACTED]
-- [[dot-grow()_3]] - `calls` [INFERRED]
+- [[dot-grow()_5]] - `calls` [INFERRED]
 - [[dot-in_pieces()]] - `calls` [INFERRED]
 - [[dot-make()]] - `calls` [INFERRED]
 - [[dot-operator=()_4]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 224"
-location: "L688"
+community: "Community 308"
+location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_308
 ---
 
 # .copy()
@@ -14,19 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:688](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:688)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:399](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:399)
 
-```cpp
+```text
   template <class T>
-  std::vector<T> copy(const T* at, std::size_t n) const {
-    return std::vector<T>(at, at + n);
+  const T* copy(const std::vector<T>& from) {
+    T* to = room<T>(from.size());
+    if (!bad && !from.empty()) {
+      bad = cudaMemcpy(to, from.data(), from.size() * sizeof(T), cudaMemcpyHostToDevice) !=
+            cudaSuccess;
+    }
+    return to;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OnThreads]] - `method` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[dot-room()]] - `calls` [EXTRACTED]
+- [[Memory_2]] - `method` [EXTRACTED]
+- [[search()]] - `calls` [EXTRACTED]
+- [[vector_78]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_308

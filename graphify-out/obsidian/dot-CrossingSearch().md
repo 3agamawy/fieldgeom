@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 276"
-location: "L1176"
+community: "Community 151"
+location: "L1158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_151
 ---
 
 # .CrossingSearch()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1176](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1176)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1158](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1158)
 
 ```cpp
   explicit CrossingSearch(const FaceSet& set) : set_(set), box_(set.info().bounds) {
@@ -25,7 +25,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1176](vscode://file/C:
 
 ## Connections
 - [[CrossingSearch]] - `method` [EXTRACTED]
-- [[FaceSet_12]] - `references` [EXTRACTED]
+- [[FaceSet_5]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/Community_151

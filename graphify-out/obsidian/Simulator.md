@@ -81,13 +81,13 @@ class Simulator {
 - [[lost_]] - `defines` [EXTRACTED]
 - [[map_1]] - `references` [EXTRACTED]
 - [[motions_]] - `defines` [EXTRACTED]
-- [[mutex_1]] - `references` [EXTRACTED]
+- [[mutex]] - `references` [EXTRACTED]
 - [[mutex_]] - `defines` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[shared_ptr_5]] - `references` [EXTRACTED]
 - [[simulator.h]] - `contains` [EXTRACTED]
 - [[solids_]] - `defines` [EXTRACTED]
 - [[standing_]] - `defines` [EXTRACTED]
-- [[unique_ptr_5]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

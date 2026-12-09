@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 49
 ---
 
 # Community 132
 
-**Members:** 41 nodes
+**Members:** 49 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Engine()]] - code - src/gpu/brick_engine.cu
 - [[dot-card()]] - code - src/gpu/brick_engine.cu
-- [[dot-device()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-~Engine()]] - code - src/gpu/brick_engine.cu
 - [[Edge_6]] - code
 - [[Engine]] - code - src/gpu/brick_engine.cu
-- [[Fine_3]] - code
+- [[Fine_2]] - code
+- [[Piece_5]] - code
 - [[again_]] - code - src/gpu/brick_engine.cu
 - [[again_count_]] - code - src/gpu/brick_engine.cu
 - [[alone_]] - code - src/gpu/brick_engine.cu
@@ -32,6 +34,7 @@ Where its members come from:
 - [[face_at_]] - code - src/gpu/brick_engine.cu
 - [[faces_]] - code - src/gpu/brick_engine.cu
 - [[fine_]] - code - src/gpu/brick_engine.cu
+- [[freeform_]] - code - src/gpu/brick_engine.cu
 - [[kBatch]] - code - src/gpu/brick_engine.cu
 - [[kOpenRoom]] - code - src/gpu/brick_engine.cu
 - [[kept__1]] - code - src/gpu/brick_engine.cu
@@ -41,18 +44,23 @@ Where its members come from:
 - [[name_]] - code - src/gpu/brick_engine.cu
 - [[nearest_]] - code - src/gpu/brick_engine.cu
 - [[open_]] - code - src/gpu/brick_engine.cu
+- [[piece_tree_]] - code - src/gpu/brick_engine.cu
+- [[pieces_]] - code - src/gpu/brick_engine.cu
 - [[placed_]] - code - src/gpu/brick_engine.cu
 - [[places__1]] - code - src/gpu/brick_engine.cu
 - [[points_]] - code - src/gpu/brick_engine.cu
+- [[points_at_once_]] - code - src/gpu/brick_engine.cu
 - [[poses_]] - code - src/gpu/brick_engine.cu
+- [[poses_at_once_]] - code - src/gpu/brick_engine.cu
 - [[rims_]] - code - src/gpu/brick_engine.cu
-- [[run_]] - code - src/gpu/brick_engine.cu
+- [[run__1]] - code - src/gpu/brick_engine.cu
 - [[said_]] - code - src/gpu/brick_engine.cu
 - [[said_design_]] - code - src/gpu/brick_engine.cu
 - [[saved_]] - code - src/gpu/brick_engine.cu
-- [[step()]] - code - src/gpu/brick_engine.cu
 - [[steps_]] - code - src/gpu/brick_engine.cu
 - [[tree_]] - code - src/gpu/brick_engine.cu
+- [[trim_nodes_]] - code - src/gpu/brick_engine.cu
+- [[trim_sides_]] - code - src/gpu/brick_engine.cu
 - [[uses_]] - code - src/gpu/brick_engine.cu
 - [[view_]] - code - src/gpu/brick_engine.cu
 
@@ -64,19 +72,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 131]]
-- 4 edges to [[_COMMUNITY_Community 82]]
+- 21 edges to [[_COMMUNITY_Community 131]]
+- 6 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 318]]
+- 3 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 234]]
 - 2 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 269]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 81, connects to 11 communities
-- [[dot-device()_1]] - degree 2, connects to 1 community
-- [[step()]] - degree 2, connects to 1 community
+- [[Engine]] - degree 93, connects to 13 communities
+- [[dot-Engine()]] - degree 2, connects to 1 community
+- [[dot-~Engine()]] - degree 2, connects to 1 community

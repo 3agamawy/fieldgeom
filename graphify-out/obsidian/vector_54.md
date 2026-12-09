@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[make_points()]] - `references` [EXTRACTED]
+- [[make_points()_1]] - `references` [EXTRACTED]
 - [[read_points()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_228

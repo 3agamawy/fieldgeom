@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 18
 ---
 
 # Community 245
 
-**Members:** 12 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Service()]] - code - apps/service/service.h
-- [[dot-SetUp()]] - code - tests/service_test.cpp
-- [[dot-key()_1]] - code - apps/service/service.h
-- [[dot-operator=()_6]] - code - apps/service/service.h
-- [[dot-port()]] - code - apps/service/service.h
-- [[dot-start()]] - code - apps/service/service.h
-- [[dot-url()]] - code - apps/service/service.h
-- [[dot-wait()_1]] - code - apps/service/service.h
-- [[Impl_2]] - code
-- [[Service]] - code - apps/service/service.h
-- [[thread_3]] - code - apps/service/service.cpp
-- [[unique_ptr_11]] - code
+- [[Node_2]] - code - bench/freeform_trial.h
+- [[Part_1]] - code - bench/freeform_trial.h
+- [[Side]] - code - bench/freeform_trial.h
+- [[a_4]] - code - bench/freeform_trial.h
+- [[after_1]] - code - bench/freeform_trial.h
+- [[b_3]] - code - bench/freeform_trial.h
+- [[band_2]] - code - bench/freeform_trial.h
+- [[before_1]] - code - bench/freeform_trial.h
+- [[centre_3]] - code - bench/freeform_trial.h
+- [[child_3]] - code - bench/freeform_trial.h
+- [[hi_7]] - code - bench/freeform_trial.h
+- [[lo_7]] - code - bench/freeform_trial.h
+- [[nodes_4]] - code - bench/freeform_trial.h
+- [[pieces_5]] - code - bench/freeform_trial.h
+- [[side_nodes]] - code - bench/freeform_trial.h
+- [[sides_1]] - code - bench/freeform_trial.h
+- [[uint32_t_51]] - code
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +41,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 239]]
+- 3 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 339]]
+- 2 edges to [[_COMMUNITY_Community 332]]
 
 ## Top bridge nodes
-- [[Service]] - degree 13, connects to 4 communities
-- [[dot-key()_1]] - degree 5, connects to 3 communities
-- [[dot-url()]] - degree 3, connects to 2 communities
-- [[dot-start()]] - degree 4, connects to 1 community
-- [[dot-SetUp()]] - degree 4, connects to 1 community
+- [[Part_1]] - degree 11, connects to 3 communities
+- [[uint32_t_51]] - degree 4, connects to 2 communities
+- [[Side]] - degree 8, connects to 1 community
+- [[Node_2]] - degree 6, connects to 1 community

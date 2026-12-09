@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 151"
-location: "L1014"
+community: "Community 187"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_187
 ---
 
 # .frame()
@@ -14,23 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1014](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1014)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:167)
 
 ```cpp
-  void frame(const Frame3& f) {
-    vec(f.origin);
-    vec(f.x);
-    vec(f.y);
-    vec(f.z);
+  Frame3 frame(Vec3 origin, Vec3 z, Vec3 x) {
+    Frame3 f;
+    double skew = 0.0;
+    good_ = good_ && norm(z) > 0.5 && make_frame(origin, z, x, f, skew);
+    return f;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-curve()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_3]] - `calls` [EXTRACTED]
-- [[dot-vec()]] - `calls` [EXTRACTED]
-- [[Dump]] - `method` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
+- [[Line]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[any_perpendicular()]] - `calls` [INFERRED]
+- [[make_frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_187

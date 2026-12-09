@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 60"
-location: "L91"
+community: "Community 322"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_322
 ---
 
 # apex
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:91)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:94)
 
 ```cpp
   bool apex = false;  // the point is the apex of a cone. There the normal is minus the axis
@@ -24,4 +24,4 @@ in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:91](vscode://file/C:/Users/3
 ## Connections
 - [[Foot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_322

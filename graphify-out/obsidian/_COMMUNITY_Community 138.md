@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Part_5]] - code
+- [[Part_6]] - code
 - [[XV3]] - code - tests/reader_test.cpp
 - [[by_entity()]] - code - tests/reader_test.cpp
 - [[expect_geometry()]] - code - tests/reader_test.cpp
@@ -23,11 +23,11 @@ Where its members come from:
 - [[is_zero()]] - code - tests/reader_test.cpp
 - [[map_2]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_16]] - code
+- [[uint32_t_15]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x_6]] - code - tests/reader_test.cpp
-- [[y_5]] - code - tests/reader_test.cpp
-- [[z_6]] - code - tests/reader_test.cpp
+- [[x_5]] - code - tests/reader_test.cpp
+- [[y_4]] - code - tests/reader_test.cpp
+- [[z_5]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

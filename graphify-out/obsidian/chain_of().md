@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 12"
-location: "L177"
+community: "Community 157"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_157
 ---
 
 # chain_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:177](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:177)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:178](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:178)
 
 ```cpp
 std::vector<Link> chain_of(const FaceSet::Data& d, const PEdge& e) {
@@ -95,6 +95,6 @@ std::vector<Link> chain_of(const FaceSet::Data& d, const PEdge& e) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[short_arc()]] - `calls` [INFERRED]
 - [[unit()_1]] - `calls` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_157

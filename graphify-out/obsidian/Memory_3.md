@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 292"
+community: "Community 263"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/Community_263
 ---
 
 # Memory
@@ -13,10 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[surface.cpp]] · [src/mesh/surface.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:136)
+
+```cpp
+  struct Memory {
+    std::unordered_map<Vec3, std::uint32_t, Hash> index;
+    std::vector<eval::Sample> samples;
+  };
+```
 <!-- context:end -->
 
 ## Connections
-- [[build()_1]] - `references` [EXTRACTED]
+- [[Field]] - `contains` [EXTRACTED]
+- [[Hash]] - `references` [EXTRACTED]
+- [[Sample_19]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[index_1]] - `defines` [EXTRACTED]
+- [[samples_4]] - `defines` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[unordered_map_3]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/Community_263

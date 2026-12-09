@@ -25,7 +25,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-freeform()]] - `calls` [INFERRED]
+- [[dot-freeform()_1]] - `calls` [INFERRED]
 - [[dot-world_box()]] - `calls` [INFERRED]
 - [[Box3]] - `method` [EXTRACTED]
 - [[digest_of()]] - `calls` [INFERRED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
 community: "Community 322"
-location: "L67"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Nearest` · in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:67)
+`fg::brep::Nearest` · in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:70)
 
 ```cpp
 struct Nearest {
@@ -28,10 +28,10 @@ struct Nearest {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[distance_5]] - `defines` [EXTRACTED]
+- [[distance_6]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[point_11]] - `defines` [EXTRACTED]
-- [[uint8_t_8]] - `references` [EXTRACTED]
+- [[point_12]] - `defines` [EXTRACTED]
+- [[uint8_t_6]] - `references` [EXTRACTED]
 - [[where]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

@@ -1,0 +1,27 @@
+---
+source_file: "src/api/engine.cpp"
+type: "code"
+community: "Community 343"
+location: "L359"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_343
+---
+
+# result
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[engine.cpp]] · [src/api/engine.cpp:359](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:359)
+
+```cpp
+  SimulationResult result;
+```
+<!-- context:end -->
+
+## Connections
+- [[SimulateJobImpl]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_343

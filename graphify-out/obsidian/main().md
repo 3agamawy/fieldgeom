@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L607"
+location: "L638"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:607](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:607)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:638](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:638)
 
 ```cpp
 int main(int argc, char** argv) {
@@ -35,6 +35,12 @@ int main(int argc, char** argv) {
       settings.bricks.entries = static_cast<std::uint32_t>(number());
     } else if (arg == "--only-build") {
       settings.only_build = true;
+    } else if (arg == "--reference") {
+      settings.reference = std::max<std::size_t>(10, number());
+    } else if (arg == "--threads") {
+      settings.threads = std::max(1U, static_cast<unsigned>(number()));
+    } else if (arg == "--near") {
+      settings.near = true;
     } else if (arg == "--show-gaps") {
       settings.show_gaps = true;
     } else if (arg == "--margin") {
@@ -54,7 +60,7 @@ int main(int argc, char** argv) {
 <!-- context:end -->
 
 ## Connections
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

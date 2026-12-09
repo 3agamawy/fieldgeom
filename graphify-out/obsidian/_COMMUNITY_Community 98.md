@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_17]] - code - apps/web/src/viewport.ts
+- [[dot-add()_19]] - code - apps/web/src/viewport.ts
 - [[dot-choose()]] - code - apps/web/src/viewport.ts
 - [[dot-clear()_1]] - code - apps/web/src/viewport.ts
 - [[dot-click()]] - code - apps/web/src/viewport.ts
@@ -54,12 +54,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 107]]
+- 5 edges to [[_COMMUNITY_Community 107]]
 - 3 edges to [[_COMMUNITY_Community 259]]
 
 ## Top bridge nodes
 - [[Viewport]] - degree 30, connects to 2 communities
 - [[Vec]] - degree 11, connects to 2 communities
+- [[Unpacked_1]] - degree 7, connects to 2 communities
 - [[dot-setOutline()]] - degree 7, connects to 2 communities
-- [[Unpacked_1]] - degree 6, connects to 2 communities
 - [[dot-paint()]] - degree 8, connects to 1 community

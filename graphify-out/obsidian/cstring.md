@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 173"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_40
 ---
 
 # cstring
@@ -20,6 +20,7 @@ tags:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
+- [[brick_math.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
@@ -29,6 +30,7 @@ tags:
 - [[native.cpp]] - `imports` [EXTRACTED]
 - [[pack.h]] - `imports` [EXTRACTED]
 - [[part21.cpp]] - `imports` [EXTRACTED]
+- [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]
 - [[source.cpp]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
@@ -37,4 +39,4 @@ tags:
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/concept #graphify/EXTRACTED #community/Community_40

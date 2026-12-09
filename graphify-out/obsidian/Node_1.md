@@ -33,9 +33,9 @@ struct Node {
 - [[PFace]] - `references` [EXTRACTED]
 - [[box_5]] - `defines` [EXTRACTED]
 - [[child]] - `defines` [EXTRACTED]
-- [[count_3]] - `defines` [EXTRACTED]
+- [[count_2]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[first_1]] - `defines` [EXTRACTED]
+- [[first]] - `defines` [EXTRACTED]
 - [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

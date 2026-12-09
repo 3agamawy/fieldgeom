@@ -78,6 +78,7 @@ class PatchFace {
     std::uint32_t first = 0;
     std::uint32_t count = 0;
   };
+  friend class PatchExport;
   friend class PatchRay;
   friend class PatchSolver;
   friend class PatchTracer;
@@ -96,19 +97,22 @@ class PatchFace {
   std::vector<Node> nodes_;
   std::vector<Side> sides_;
   std::vector<Node2> side_nodes_;
-  std::vector<std::uint32_t> side_order_;
 ```
-*… 5 more lines: [include/fieldgeom/brep/patch.h:106-190](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:106)*
+*… 6 more lines: [include/fieldgeom/brep/patch.h:106-191](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:106)*
 <!-- context:end -->
 
 ## Connections
+- [[dot-PatchExport()]] - `references` [EXTRACTED]
 - [[dot-PatchRay()]] - `references` [EXTRACTED]
 - [[dot-PatchSolver()]] - `references` [EXTRACTED]
 - [[dot-PatchTracer()]] - `references` [EXTRACTED]
+- [[dot-add()_12]] - `references` [EXTRACTED]
 - [[dot-box()_3]] - `method` [EXTRACTED]
 - [[dot-boxes()]] - `method` [EXTRACTED]
 - [[dot-build()_1]] - `method` [EXTRACTED]
 - [[dot-crossings()]] - `method` [EXTRACTED]
+- [[dot-cut()]] - `references` [EXTRACTED]
+- [[dot-cut()_1]] - `references` [INFERRED]
 - [[dot-cut_into_leaves()]] - `method` [EXTRACTED]
 - [[dot-finish()_1]] - `method` [EXTRACTED]
 - [[dot-follow()_1]] - `references` [INFERRED]
@@ -123,6 +127,8 @@ class PatchFace {
 - [[dot-nearest()]] - `method` [EXTRACTED]
 - [[dot-nearest_untrimmed()]] - `method` [EXTRACTED]
 - [[dot-normal_near()]] - `method` [EXTRACTED]
+- [[dot-part()]] - `references` [EXTRACTED]
+- [[dot-place()_2]] - `references` [EXTRACTED]
 - [[dot-settle()_1]] - `references` [INFERRED]
 - [[dot-surface()_5]] - `method` [EXTRACTED]
 - [[dot-walk()_2]] - `references` [INFERRED]
@@ -131,9 +137,10 @@ class PatchFace {
 - [[CrossingSearch]] - `references` [EXTRACTED]
 - [[FaceSetin_trim()]] - `references` [INFERRED]
 - [[Leaf_1]] - `contains` [EXTRACTED]
-- [[Node_2]] - `contains` [EXTRACTED]
+- [[Node_3]] - `contains` [EXTRACTED]
 - [[Node2]] - `contains` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
+- [[PatchExport]] - `references` [EXTRACTED]
 - [[PatchFaceboxes()]] - `method` [EXTRACTED]
 - [[PatchFacebuild()]] - `method` [EXTRACTED]
 - [[PatchFacecrossings()]] - `method` [EXTRACTED]
@@ -151,12 +158,15 @@ class PatchFace {
 - [[PatchSolver]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[PatchTracer]] - `references` [EXTRACTED]
-- [[Side]] - `contains` [EXTRACTED]
+- [[Side_1]] - `contains` [EXTRACTED]
 - [[check()]] - `references` [INFERRED]
+- [[cut_into_pieces()]] - `references` [EXTRACTED]
 - [[ends_]] - `defines` [EXTRACTED]
 - [[face_normal()]] - `references` [INFERRED]
 - [[follow_ray()]] - `references` [INFERRED]
 - [[hit_face()]] - `references` [INFERRED]
+- [[measure()]] - `references` [EXTRACTED]
+- [[nearest()_1]] - `references` [EXTRACTED]
 - [[nodes_]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[points__1]] - `defines` [EXTRACTED]
@@ -165,8 +175,8 @@ class PatchFace {
 - [[side_nodes_]] - `defines` [EXTRACTED]
 - [[side_order_]] - `defines` [EXTRACTED]
 - [[sides_]] - `defines` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint8_t_9]] - `references` [EXTRACTED]
+- [[vector_98]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

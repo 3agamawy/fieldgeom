@@ -31,14 +31,14 @@ struct Status {
 ## Connections
 - [[FaceCheck]] - `references` [EXTRACTED]
 - [[FeatureId]] - `references` [EXTRACTED]
-- [[State_1]] - `references` [EXTRACTED]
+- [[State_2]] - `references` [EXTRACTED]
 - [[faces_17]] - `defines` [EXTRACTED]
 - [[feature_6]] - `defines` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[remedy]] - `defines` [EXTRACTED]
-- [[state_9]] - `defines` [EXTRACTED]
-- [[string_105]] - `references` [EXTRACTED]
-- [[vector_113]] - `references` [EXTRACTED]
+- [[state_10]] - `defines` [EXTRACTED]
+- [[string_108]] - `references` [EXTRACTED]
+- [[vector_118]] - `references` [EXTRACTED]
 - [[what_3]] - `defines` [EXTRACTED]
 - [[where_1]] - `defines` [EXTRACTED]
 

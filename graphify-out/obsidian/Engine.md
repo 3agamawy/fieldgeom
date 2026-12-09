@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L389"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:389](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:389)
+`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:408](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:408)
 
 ```text
 class Engine final : public BrickEngine {
@@ -27,6 +27,10 @@ class Engine final : public BrickEngine {
         uses_(run_),
         face_at_(run_),
         fine_(run_),
+        pieces_(run_),
+        piece_tree_(run_),
+        trim_sides_(run_),
+        trim_nodes_(run_),
         again_(run_),
         again_count_(run_),
         saved_(run_),
@@ -57,7 +61,9 @@ class Engine final : public BrickEngine {
     view_.cells = run_.put(tree_.cells, b.cells);
     view_.words = run_.put(tree_.words, b.words);
     view_.fine = nullptr;
+    view_.patches = {};
     if (b.tables != nullptr) {
+      view_.patches = patches(*b.tables);
       keep(*b.tables);
     }
     tree_.blocks = static_cast<unsigned>(b.nodes.size() / 8);
@@ -68,7 +74,9 @@ class Engine final : public BrickEngine {
   bool make(const brep::brick::Tables& tables, double& seconds) {
     run_.check(cudaDeviceSynchronize());
     const Clock::time_point start = Clock::now();
-    build_all(run_, tables, tree_, view_);
+    run_.in_portions = !tables.pieces.empty();
+    build_all(run_, tables, patches(tables), tree_, view_);
+    run_.in_portions = false;
     run_.check(cudaDeviceSynchronize());
     seconds = since(start);
     keep(tables);
@@ -85,26 +93,18 @@ class Engine final : public BrickEngine {
         run_.fail("a place without a solid of this card");
         return false;
       }
+      freeform_ = freeform_ || from->freeform_;
       all.push_back(brep::brick::placed(from->view_, p.at, p.box));
     }
     if (all.empty()) {
-      run_.fail("there is no solid");
-      return false;
-    }
-    if (all.size() == 1 && all[0].still != 0) {
-      alone_ = true;
-      view_ = all[0].view;
-    }
-    solids_ = std::move(solids);
-    return ready(all);
 ```
-*… 320 more lines: [src/gpu/brick_engine.cu:389-788](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:389)*
+*… 320 more lines: [src/gpu/brick_engine.cu:408-807](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:408)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Engine()]] - `method` [EXTRACTED]
 - [[dot-card()]] - `method` [EXTRACTED]
-- [[dot-copy()_2]] - `method` [EXTRACTED]
+- [[dot-copy()_3]] - `method` [EXTRACTED]
 - [[dot-designs()_1]] - `method` [EXTRACTED]
 - [[dot-device()_1]] - `method` [EXTRACTED]
 - [[dot-evaluate()_2]] - `method` [EXTRACTED]
@@ -114,6 +114,7 @@ class Engine final : public BrickEngine {
 - [[dot-make()]] - `method` [EXTRACTED]
 - [[dot-no_solids()]] - `method` [EXTRACTED]
 - [[dot-none_again()]] - `method` [EXTRACTED]
+- [[dot-patches()_1]] - `method` [EXTRACTED]
 - [[dot-ready()]] - `method` [EXTRACTED]
 - [[dot-score()_1]] - `method` [EXTRACTED]
 - [[dot-solids()_1]] - `method` [EXTRACTED]
@@ -122,25 +123,29 @@ class Engine final : public BrickEngine {
 - [[dot-why()]] - `method` [EXTRACTED]
 - [[dot-~Engine()]] - `method` [EXTRACTED]
 - [[Active]] - `references` [EXTRACTED]
-- [[Answer_2]] - `references` [EXTRACTED]
+- [[Answer_7]] - `references` [EXTRACTED]
 - [[Array]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[BrickEngine]] - `inherits` [EXTRACTED]
 - [[CurveT]] - `references` [EXTRACTED]
 - [[Edge_6]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
-- [[Fine_3]] - `references` [EXTRACTED]
-- [[Formula_2]] - `references` [EXTRACTED]
+- [[Fine_2]] - `references` [EXTRACTED]
+- [[Formula_16]] - `references` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Placed_4]] - `references` [EXTRACTED]
+- [[Piece_5]] - `references` [EXTRACTED]
+- [[PieceNode]] - `references` [EXTRACTED]
+- [[Placed_9]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[Saved]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
+- [[TrimNode]] - `references` [EXTRACTED]
+- [[TrimSide]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[View_17]] - `references` [EXTRACTED]
+- [[View_18]] - `references` [EXTRACTED]
 - [[again_]] - `defines` [EXTRACTED]
 - [[again_count_]] - `defines` [EXTRACTED]
 - [[alone_]] - `defines` [EXTRACTED]
@@ -155,6 +160,7 @@ class Engine final : public BrickEngine {
 - [[face_at_]] - `defines` [EXTRACTED]
 - [[faces_]] - `defines` [EXTRACTED]
 - [[fine_]] - `defines` [EXTRACTED]
+- [[freeform_]] - `defines` [EXTRACTED]
 - [[kBatch]] - `defines` [EXTRACTED]
 - [[kOpenRoom]] - `defines` [EXTRACTED]
 - [[kept__1]] - `defines` [EXTRACTED]
@@ -164,24 +170,30 @@ class Engine final : public BrickEngine {
 - [[name_]] - `defines` [EXTRACTED]
 - [[nearest_]] - `defines` [EXTRACTED]
 - [[open_]] - `defines` [EXTRACTED]
+- [[piece_tree_]] - `defines` [EXTRACTED]
+- [[pieces_]] - `defines` [EXTRACTED]
 - [[placed_]] - `defines` [EXTRACTED]
 - [[places__1]] - `defines` [EXTRACTED]
 - [[points_]] - `defines` [EXTRACTED]
+- [[points_at_once_]] - `defines` [EXTRACTED]
 - [[poses_]] - `defines` [EXTRACTED]
+- [[poses_at_once_]] - `defines` [EXTRACTED]
 - [[rims_]] - `defines` [EXTRACTED]
-- [[run_]] - `defines` [EXTRACTED]
+- [[run__1]] - `defines` [EXTRACTED]
 - [[said_]] - `defines` [EXTRACTED]
 - [[said_design_]] - `defines` [EXTRACTED]
 - [[saved_]] - `defines` [EXTRACTED]
-- [[shared_ptr_6]] - `references` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
-- [[step()]] - `references` [EXTRACTED]
+- [[shared_ptr_23]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
+- [[step()_1]] - `references` [EXTRACTED]
 - [[steps_]] - `defines` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
 - [[tree_]] - `defines` [EXTRACTED]
+- [[trim_nodes_]] - `defines` [EXTRACTED]
+- [[trim_sides_]] - `defines` [EXTRACTED]
 - [[uses_]] - `defines` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 - [[view_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

@@ -26,7 +26,7 @@ std::string slurp(const std::string& path) {
 
 ## Connections
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[step()_1]] - `calls` [EXTRACTED]
-- [[string_73]] - `references` [EXTRACTED]
+- [[step()]] - `calls` [EXTRACTED]
+- [[string_83]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

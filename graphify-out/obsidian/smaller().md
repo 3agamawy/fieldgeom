@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/brick_math.h"
 type: "code"
-community: "Community 86"
-location: "L147"
+community: "Community 60"
+location: "L34"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_86
+  - community/Community_60
 ---
 
 # smaller()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:147)
+in [[brick_math.h]] · [include/fieldgeom/brep/brick_math.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_math.h:34)
 
 ```cpp
 FG_HD float smaller(float a, float b) { return a < b ? a : b; }
@@ -22,19 +22,13 @@ FG_HD float smaller(float a, float b) { return a < b ? a : b; }
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_10]] - `calls` [INFERRED]
 - [[FG_HD_4]] - `references` [EXTRACTED]
-- [[add_pose()]] - `calls` [INFERRED]
-- [[ask()_1]] - `calls` [INFERRED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_4]] - `calls` [EXTRACTED]
+- [[brick_math.h]] - `contains` [EXTRACTED]
+- [[evaluate()_5]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]
-- [[look_closer()]] - `calls` [INFERRED]
-- [[lookup()]] - `calls` [INFERRED]
-- [[merge()_1]] - `calls` [INFERRED]
-- [[score_design()]] - `calls` [INFERRED]
-- [[score_pose()]] - `calls` [INFERRED]
-- [[score_solid()]] - `calls` [INFERRED]
-- [[vote()]] - `calls` [EXTRACTED]
+- [[in_piece()]] - `calls` [INFERRED]
+- [[inside_trim()]] - `calls` [INFERRED]
+- [[patch_foot()]] - `calls` [INFERRED]
+- [[vote()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_86
+#graphify/code #graphify/INFERRED #community/Community_60

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 106"
-location: "L112"
+community: "Community 249"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_249
 ---
 
 # r
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:112)
+in [[curves.cpp]] · [src/boundary/curves.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:40)
 
 ```cpp
-  P<R> lo, hi;  // a box around it
-  R r, big;
+  double p = 0.0, z = 0.0;    // a point of the line, or the centre
+  double dp = 0.0, dz = 0.0;  // line: its direction, length 1
+  double r = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceT]] - `defines` [EXTRACTED]
+- [[Outline]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_249

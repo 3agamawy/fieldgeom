@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 66"
-location: "L988"
+community: "Community 193"
+location: "L1055"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_193
 ---
 
 # ends
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:988](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:988)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1055](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1055)
 
 ```cpp
   std::vector<u32> ends;
@@ -24,4 +24,4 @@ in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:988](vscode://file/C
 ## Connections
 - [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_193

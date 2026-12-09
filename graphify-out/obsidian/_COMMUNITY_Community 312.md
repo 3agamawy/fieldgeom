@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Community 312
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
-- [[at_25]] - code - include/fieldgeom/brep/patch.h
-- [[u_4]] - code - include/fieldgeom/brep/patch.h
-- [[uu_1]] - code - include/fieldgeom/brep/patch.h
-- [[uv_1]] - code - include/fieldgeom/brep/patch.h
-- [[v_7]] - code - include/fieldgeom/brep/patch.h
-- [[vv_1]] - code - include/fieldgeom/brep/patch.h
+- [[Header]] - code - include/fieldgeom/step/part21.h
+- [[author]] - code - include/fieldgeom/step/part21.h
+- [[authorization]] - code - include/fieldgeom/step/part21.h
+- [[description]] - code - include/fieldgeom/step/part21.h
+- [[implementation_level]] - code - include/fieldgeom/step/part21.h
+- [[name_25]] - code - include/fieldgeom/step/part21.h
+- [[organization]] - code - include/fieldgeom/step/part21.h
+- [[originating_system_1]] - code - include/fieldgeom/step/part21.h
+- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
+- [[schemas_1]] - code - include/fieldgeom/step/part21.h
+- [[string_66]] - code
+- [[time_stamp_1]] - code - include/fieldgeom/step/part21.h
+- [[vector_79]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[SurfacePoint]] - degree 10, connects to 4 communities
+- [[Header]] - degree 14, connects to 2 communities
+- [[string_66]] - degree 2, connects to 1 community
+- [[vector_79]] - degree 2, connects to 1 community

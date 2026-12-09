@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 158"
-location: "L97"
+community: "Community 120"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_120
 ---
 
 # in
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:97)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:127)
 
 ```cpp
-                     // from there
-  Tri in = Tri::No;  // is the place inside the face
+  float lowest, nearest, in, out, tau;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchCrossing]] - `defines` [EXTRACTED]
+- [[VoteSum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_120

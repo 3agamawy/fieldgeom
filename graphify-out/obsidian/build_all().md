@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 66"
-location: "L1006"
+location: "L1079"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1006](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1006)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1079](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1079)
 
 ```cpp
-// Everything, from the tables to the sides. `view` is then complete, but for View::fine.
+// Everything, from the tables to the sides. `patches`: the pieces, where `run` can read them.
+// `view` is then complete, but for View::fine.
 template <class Exec>
-void build_all(Exec& run, const Tables& t, Tree<Exec>& tree, View& view) {
+void build_all(Exec& run, const Tables& t, const Patches& patches, Tree<Exec>& tree, View& view) {
   typename Exec::template Array<FaceT<float>> faces32(run);
   typename Exec::template Array<CurveT<float>> curves32(run);
   typename Exec::template Array<UseT<float>> uses32(run);
@@ -52,16 +53,17 @@ void build_all(Exec& run, const Tables& t, Tree<Exec>& tree, View& view) {
   run.put(root.use, t.entries);
   root.cells = 1;
   if (run.ok()) {
-    build_tree(run, t.plan, parts, exact, root, tree);
+    build_tree(run, t.plan, parts, exact, patches, root, tree);
   }
   view = t.view;
+  view.patches = patches;
   view.grid = tree.grid.data();
   view.nodes = tree.nodes.data();
   view.cells = tree.cells.data();
   view.words = tree.words.data();
   view.grid_level = tree.grid_level;
   if (run.ok()) {
-    sides(run, t.plan, view, tree);
+    sides(run, t.plan, view, tree, !t.pieces.empty());
   }
 }
 ```
@@ -69,9 +71,10 @@ void build_all(Exec& run, const Tables& t, Tree<Exec>& tree, View& view) {
 
 ## Connections
 - [[dot-make()]] - `calls` [INFERRED]
+- [[Patches]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
-- [[View_15]] - `references` [EXTRACTED]
+- [[View_17]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[build_tree()]] - `calls` [EXTRACTED]

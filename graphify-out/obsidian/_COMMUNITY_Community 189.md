@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 21
 ---
 
 # Community 189
 
-**Members:** 12 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_15]] - code
-- [[Named]] - code - apps/fg/probe.cpp
-- [[Node_6]] - code
-- [[Part_7]] - code
-- [[face_16]] - code - apps/fg/probe.cpp
-- [[feature_1]] - code - apps/fg/probe.cpp
-- [[info_1]] - code - apps/fg/probe.cpp
-- [[node_7]] - code - apps/fg/probe.cpp
-- [[occurrence_1]] - code - apps/fg/probe.cpp
-- [[owner_2]] - code - apps/fg/probe.cpp
-- [[part_8]] - code - apps/fg/probe.cpp
-- [[surface_10]] - code - apps/fg/probe.cpp
+- [[Edge_1]] - code - include/fieldgeom/brep/model.h
+- [[Model]] - code - include/fieldgeom/brep/model.h
+- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
+- [[Vertex]] - code - include/fieldgeom/brep/model.h
+- [[curve_6]] - code - include/fieldgeom/brep/model.h
+- [[curves_3]] - code - include/fieldgeom/brep/model.h
+- [[edges_4]] - code - include/fieldgeom/brep/model.h
+- [[faces_6]] - code - include/fieldgeom/brep/model.h
+- [[point_8]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
+- [[solids_5]] - code - include/fieldgeom/brep/model.h
+- [[source_4]] - code - include/fieldgeom/brep/model.h
+- [[source_5]] - code - include/fieldgeom/brep/model.h
+- [[spline_surfaces]] - code - include/fieldgeom/brep/model.h
+- [[splines_1]] - code - include/fieldgeom/brep/model.h
+- [[surfaces_1]] - code - include/fieldgeom/brep/model.h
+- [[t0_5]] - code - include/fieldgeom/brep/model.h
+- [[t1_5]] - code - include/fieldgeom/brep/model.h
+- [[v0_5]] - code - include/fieldgeom/brep/model.h
+- [[v1_5]] - code - include/fieldgeom/brep/model.h
+- [[vertices_3]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 274]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 266]]
 
 ## Top bridge nodes
-- [[Named]] - degree 17, connects to 4 communities
+- [[Model]] - degree 21, connects to 7 communities
+- [[Vertex]] - degree 6, connects to 3 communities
+- [[P1.1 core additions, B-rep data model, byte sources]] - degree 4, connects to 3 communities
+- [[Edge_1]] - degree 11, connects to 2 communities

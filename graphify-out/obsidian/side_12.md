@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 39"
-location: "L144"
+community: "Community 247"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_247
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:144)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:56)
 
 ```cpp
-  u32 split, words, count, side;
+  std::size_t side = 0;  // of the others, those that know the side
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fate]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_247

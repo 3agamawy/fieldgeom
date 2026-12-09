@@ -17,6 +17,7 @@ File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMak
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-08 · `0845ddc94` · io: read STL scans, text and binary
 - 2026-12-08 · `6461e93ee` · query: ray_cast, marching by the proven lower bound
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 - 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
-- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- and 23 earlier
+- and 24 earlier
 
 Opening comment:
 
@@ -89,7 +89,7 @@ Opening comment:
 >   oracle_test.cpp
 >   cli_test.cpp)
 > target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
-> target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
+> target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data ${PROJECT_SOURCE_DIR}/src/brep)
 > target_compile_definitions(
 >   fg_tests
 >   PRIVATE FG_EXPECTED_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}

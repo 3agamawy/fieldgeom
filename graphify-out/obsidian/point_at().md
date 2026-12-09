@@ -5,7 +5,7 @@ community: "Community 108"
 location: "L268"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_108
 ---
 
@@ -24,18 +24,27 @@ IVec3 point_at(const Stretch& st, const Interval& t) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-at_side()]] - `calls` [INFERRED]
+- [[dot-join()_3]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
+- [[dot-place()_2]] - `calls` [INFERRED]
+- [[dot-settle()_2]] - `calls` [INFERRED]
+- [[dot-walk()_2]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
+- [[PatchFacebuild()]] - `calls` [INFERRED]
 - [[Stretch]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [EXTRACTED]
+- [[brute()]] - `calls` [INFERRED]
 - [[end_of()]] - `calls` [EXTRACTED]
 - [[from_frame()]] - `calls` [EXTRACTED]
 - [[intersect()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
+- [[middle_of()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/INFERRED #community/Community_108

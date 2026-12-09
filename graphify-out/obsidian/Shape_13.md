@@ -31,7 +31,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-turned()]] - `references` [EXTRACTED]
 - [[Group_1]] - `references` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
-- [[shape_of()]] - `references` [EXTRACTED]
+- [[shape_of()_1]] - `references` [EXTRACTED]
 - [[step_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

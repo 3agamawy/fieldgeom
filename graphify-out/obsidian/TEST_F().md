@@ -48,7 +48,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[number()_7]] - `calls` [EXTRACTED]
 - [[parse()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[step()_1]] - `calls` [EXTRACTED]
+- [[step()]] - `calls` [EXTRACTED]
 - [[stl()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

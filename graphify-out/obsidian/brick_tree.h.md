@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_tree.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h) · 1,052 lines
+File [include/fieldgeom/brep/brick_tree.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h) · 1,126 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
@@ -36,7 +37,7 @@ Opening comment:
 // many threads busy as the later ones.
 ```
 
-> [!abstract]- Full source (1,052 lines)
+> [!abstract]- Full source (1,126 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -190,6 +191,7 @@ Opening comment:
 >   Plan plan;
 >   PartsT<float> parts;
 >   PartsT<double> exact;
+>   Patches patches;
 >   // The parents.
 >   const Place* parent;
 >   const float* parent_upper;
@@ -242,6 +244,43 @@ Opening comment:
 >     o.start(centre(child), static_cast<float>(half_of(plan, place[child].level) * (1.0 + 1e-6)));
 >   }
 >
+>   template <class Limit, class See>
+>   FG_HD bool pieces_of(const UseT<float>& u, u32 child, int tries, const Limit& limit,
+>                        const See& see) const {
+>     const P<double> c = centre_of(plan, place[child]);
+>     return each_piece(patches, u.by, plan.mid.x + c.x, plan.mid.y + c.y, plan.mid.z + c.z,
+>                       {0.0F, 0.0F, 0.0F}, 0.0F, tries, limit, see);
+>   }
+>   // A place of a part of a freeform face, nearer than `reach` to the centre of a child and about
+>   // the nearest. A little nearer is not worth a longer search. Without one, far is `reach`.
+>   struct OnPatch {
+>     float far;
+>     P<float> x;
+>   };
+>   FG_HD OnPatch on_patch(const UseT<float>& u, u32 child, float reach) const {
+>     const P<float> at = centre(child);
+>     const float little = 0.25F * H(child);
+>     OnPatch o{reach, at};
+>     float limit = reach;
+>     pieces_of(
+>         u, child, kTriesToFind, [&limit] { return limit; },
+>         [&](const PatchFootF& f) {
+>           if (f.told == kHere && f.far < o.far) {
+>             o.far = f.far;
+>             o.x = {at.x - f.y.x, at.y - f.y.y, at.z - f.y.z};
+>             limit = f.far - little;
+>           }
+>         });
+>     return o;
+>   }
+>   // May the part be nearer than `reach` to the centre of a child?
+>   FG_HD bool patch_near(const UseT<float>& u, u32 child, float reach) const {
+>     float limit = reach;
+>     const bool all = pieces_of(
+>         u, child, kTriesToTell, [&limit] { return limit; },
+>         [&limit](const PatchFootF&) { limit = -kOff; });  // one is enough
+>     return !all || limit < reach;
+>   }
 >   FG_HD bool use_stays(u32 child, const P<float>& c, float h, const Corners<float>& at,
 >                        u32 id) const {
 >     const UseT<float>& u = parts.uses[id];
@@ -251,8 +290,13 @@ Opening comment:
 >     if (k.kind == kDark) {
 >       return n.dist - k.err <= T + static_cast<float>(plan.slack) + 0.01F;
 >     }
->     return !(n.dist - k.err - k.off > T + pad(k.err)) && span(k, c, h) != kNone &&
->            !(k.kind == kPoint && beaten(parts, u, c, h)) && !at.beats(c, k, n.x, pad(k.err));
+>     if (n.dist - k.err - k.off > T + pad(k.err) || span(k, c, h) == kNone ||
+>         (k.kind == kPoint && beaten(parts, u, c, h)) || at.beats(c, k, n.x, pad(k.err))) {
+>       return false;
+>     }
+>     // A slanted face fills little of its box.
+>     const float reach = T + pad(k.err) + k.err + k.off;
+>     return k.kind != kPatch || patch_near(u, child, reach);
 >   }
 >   FG_HD void feet(u32 s, const FaceT<float>& f, Corners<float>& o) const {
 >     Corners<float> at;
@@ -430,13 +474,15 @@ Opening comment:
 > // into `next`.
 > template <class Exec>
 > void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<double>& exact,
->           const Level<Exec>& from, u32 p0, u32 p1, Level<Exec>& next, Tree<Exec>& tree) {
+>           const Patches& patches, const Level<Exec>& from, u32 p0, u32 p1, Level<Exec>& next,
+>           Tree<Exec>& tree) {
 >   using Counts = typename Exec::template Array<u32>;
 >   const u32 children = 8 * (p1 - p0);
 >   Batch b{};
 >   b.plan = plan;
 >   b.parts = parts;
 >   b.exact = exact;
+>   b.patches = patches;
 >   b.parent = from.place.data();
 >   b.parent_upper = from.upper.data();
 >   b.parent_block = from.block.data();
@@ -502,6 +548,18 @@ Opening comment:
 >       }
 >       const NearT<float> n = near_to(curve, u.n, c);
 >       const float err = curve.err + curve.off;
+>       if (curve.kind == kPatch) {
+>         const float reach = smaller(s.upper, b.parent_upper[p] + 2.0F * b.H(child)) + b.pad(err);
+>         if (n.dist > reach) {
+>           continue;
+>         }
+>         const auto f = b.on_patch(u, child, reach);
+>         if (f.far < reach) {
+>           s.upper = smaller(s.upper, f.far + err);
+>           s.near.offer(f.far + err, f.x, err, b.plan.same);
+>         }
+>         continue;
+>       }
 >       s.upper = smaller(s.upper, n.dist + err);
 >       s.near.offer(n.dist + err, n.x, err, b.plan.same);
 >     }
@@ -914,9 +972,10 @@ Opening comment:
 >
 > // The side of every cell that the surface does not enter. First the cell is asked itself, at up to
 > // 27 points. A cell that cannot tell takes the side of a neighbour: no surface lies between two
-> // such cells that touch.
+> // such cells that touch. Beside freeform faces asking is slow, so there a cell is asked at its
+> // centre only, and at all the points if its neighbours cannot tell either.
 > template <class Exec>
-> void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree) {
+> void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool freeform) {
 >   const u32 n = tree.cell_count;
 >   typename Exec::template Array<u32> one(run), two(run), changed_(run);
 >   u32* now = one.resize(n);
@@ -928,53 +987,61 @@ Opening comment:
 >   if (!run.ok()) {
 >     return;
 >   }
->   run(n, [=] FG_STEP(u32 i) {
->     now[i] = 0;
->     if (open[i] != 0U || cells[i].side == kAllRedo) {
->       return;
+>   for (const bool first : {true, false}) {
+>     if (!first && !freeform) {
+>       break;
 >     }
->     const float half = 0.99F * static_cast<float>(half_of(plan, places[i].level));
->     u32 told = 0;
->     for (int k = 0; k < 27 && told == 0U; ++k) {
->       const V3 p{half * static_cast<float>((k + 1) % 3 - 1),
->                  half * static_cast<float>((k / 3 + 1) % 3 - 1),
->                  half * static_cast<float>((k / 9 + 1) % 3 - 1)};
->       const Answer a = evaluate(cells[i], view.words, p, view.allow, view.slack);
->       if (a.state == kCertified && size(a.value) > a.bound + view.slack) {
->         told = a.value > 0.0F ? 1U * kOutside : 1U * kInside;
->       }
->     }
->     now[i] = told;
->   });
->   for (int round = 0; round < 64; ++round) {
+>     const int most = first && freeform ? 1 : 27;
 >     run(n, [=] FG_STEP(u32 i) {
->       then[i] = now[i];
->       changed[i] = 0;
->       if (open[i] != 0U || now[i] != 0U) {
+>       if (first) {
+>         now[i] = 0;
+>       }
+>       if (open[i] != 0U || cells[i].side == kAllRedo || now[i] != 0U) {
 >         return;
 >       }
->       const Place& p = places[i];
->       const u32 wide = 1U << (static_cast<u32>(kLevels) - p.level);
+>       const float half = 0.99F * static_cast<float>(half_of(plan, places[i].level));
 >       u32 told = 0;
->       for (u32 k = 0; k < 24; ++k) {
->         u32 at[3] = {p.x * wide, p.y * wide, p.z * wide};
->         const u32 along = k / 8;
->         at[along] += (k & 4U) != 0U ? wide : 0xFFFFFFFFU;
->         at[(along + 1) % 3] += wide / 4 + ((k & 1U) != 0U ? wide / 2 : 0U);
->         at[(along + 2) % 3] += wide / 4 + ((k & 2U) != 0U ? wide / 2 : 0U);
->         if (at[along] < (1U << kLevels)) {
->           const u32 other = cell_of(view, at[0], at[1], at[2]);
->           told |= open[other] == 0U ? now[other] : 0U;
+>       for (int k = 0; k < most && told == 0U; ++k) {
+>         const V3 p{half * static_cast<float>((k + 1) % 3 - 1),
+>                    half * static_cast<float>((k / 3 + 1) % 3 - 1),
+>                    half * static_cast<float>((k / 9 + 1) % 3 - 1)};
+>         const Answer a = evaluate(view, cells[i], p);
+>         if (a.state == kCertified && size(a.value) > a.bound + view.slack) {
+>           told = a.value > 0.0F ? 1U * kOutside : 1U * kInside;
 >         }
 >       }
->       if (told == kOutside || told == kInside) {
->         then[i] = told;
->         changed[i] = 1;
->       }
+>       now[i] = told;
 >     });
->     std::swap(now, then);
->     if (scan(run, changed, n) == 0U) {
->       break;
+>     for (int round = 0; round < 64; ++round) {
+>       run(n, [=] FG_STEP(u32 i) {
+>         then[i] = now[i];
+>         changed[i] = 0;
+>         if (open[i] != 0U || now[i] != 0U) {
+>           return;
+>         }
+>         const Place& p = places[i];
+>         const u32 wide = 1U << (static_cast<u32>(kLevels) - p.level);
+>         u32 told = 0;
+>         for (u32 k = 0; k < 24; ++k) {
+>           u32 at[3] = {p.x * wide, p.y * wide, p.z * wide};
+>           const u32 along = k / 8;
+>           at[along] += (k & 4U) != 0U ? wide : 0xFFFFFFFFU;
+>           at[(along + 1) % 3] += wide / 4 + ((k & 1U) != 0U ? wide / 2 : 0U);
+>           at[(along + 2) % 3] += wide / 4 + ((k & 2U) != 0U ? wide / 2 : 0U);
+>           if (at[along] < (1U << kLevels)) {
+>             const u32 other = cell_of(view, at[0], at[1], at[2]);
+>             told |= open[other] == 0U ? now[other] : 0U;
+>           }
+>         }
+>         if (told == kOutside || told == kInside) {
+>           then[i] = told;
+>           changed[i] = 1;
+>         }
+>       });
+>       std::swap(now, then);
+>       if (scan(run, changed, n) == 0U) {
+>         break;
+>       }
 >     }
 >   }
 >   run(n, [=] FG_STEP(u32 i) {
@@ -987,7 +1054,8 @@ Opening comment:
 > // `root`: one cell, the whole cube, with everything in its lists.
 > template <class Exec>
 > void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
->                 const PartsT<double>& exact, Level<Exec>& root, Tree<Exec>& tree) {
+>                 const PartsT<double>& exact, const Patches& patches, Level<Exec>& root,
+>                 Tree<Exec>& tree) {
 >   // How much may be in hand at once: candidate faces, and candidates of every other kind.
 >   constexpr std::uint64_t kFaces = 1U << 20;
 >   constexpr std::uint64_t kOthers = 1U << 24;
@@ -1009,7 +1077,7 @@ Opening comment:
 >                  kOthers) {
 >         ++p1;
 >       }
->       grow(run, plan, parts, exact, *from, p0, p1, *next, tree);
+>       grow(run, plan, parts, exact, patches, *from, p0, p1, *next, tree);
 >       p0 = p1;
 >     }
 >     std::swap(from, next);
@@ -1032,7 +1100,12 @@ Opening comment:
 >   std::vector<UseT<float>> uses32;
 >   std::vector<u32> entries;  // the uses that a cell may list
 >   std::vector<u32> face_at;  // by a face's name, for Fine (brick_fine.h)
->   View view{};               // all but the four arrays and the grid's level
+>   // The freeform faces (brick_patch.h).
+>   std::vector<Piece> pieces;
+>   std::vector<PieceNode> piece_tree;
+>   std::vector<TrimSide> trim_sides;
+>   std::vector<TrimNode> trim_nodes;
+>   View view{};  // all but the four arrays and the grid's level
 > };
 >
 > // What the second look needs, with the tables wherever they were put.
@@ -1041,9 +1114,10 @@ Opening comment:
 >           2.0 * (kSame + t.plan.tolerance) + t.plan.eps};
 > }
 >
-> // Everything, from the tables to the sides. `view` is then complete, but for View::fine.
+> // Everything, from the tables to the sides. `patches`: the pieces, where `run` can read them.
+> // `view` is then complete, but for View::fine.
 > template <class Exec>
-> void build_all(Exec& run, const Tables& t, Tree<Exec>& tree, View& view) {
+> void build_all(Exec& run, const Tables& t, const Patches& patches, Tree<Exec>& tree, View& view) {
 >   typename Exec::template Array<FaceT<float>> faces32(run);
 >   typename Exec::template Array<CurveT<float>> curves32(run);
 >   typename Exec::template Array<UseT<float>> uses32(run);
@@ -1076,16 +1150,17 @@ Opening comment:
 >   run.put(root.use, t.entries);
 >   root.cells = 1;
 >   if (run.ok()) {
->     build_tree(run, t.plan, parts, exact, root, tree);
+>     build_tree(run, t.plan, parts, exact, patches, root, tree);
 >   }
 >   view = t.view;
+>   view.patches = patches;
 >   view.grid = tree.grid.data();
 >   view.nodes = tree.nodes.data();
 >   view.cells = tree.cells.data();
 >   view.words = tree.words.data();
 >   view.grid_level = tree.grid_level;
 >   if (run.ok()) {
->     sides(run, t.plan, view, tree);
+>     sides(run, t.plan, view, tree, !t.pieces.empty());
 >   }
 > }
 >
@@ -1123,11 +1198,12 @@ Opening comment:
 - [[lay_out()]] - `contains` [EXTRACTED]
 - [[low()_2]] - `contains` [EXTRACTED]
 - [[owners()]] - `contains` [EXTRACTED]
+- [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[scan()]] - `contains` [EXTRACTED]
 - [[sides()_1]] - `contains` [EXTRACTED]
 - [[simulator.cpp]] - `imports` [EXTRACTED]
 - [[u32]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

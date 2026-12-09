@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 215"
+community: "Community 32"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_32
 ---
 
 # .view()
@@ -30,8 +30,8 @@ tags:
 ## Connections
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
-- [[impl__1]] - `method` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
 - [[view_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/Community_32

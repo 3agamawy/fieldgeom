@@ -33,7 +33,7 @@ Where its members come from:
 - [[line__1]] - code - src/core/json_value.cpp
 - [[line_start__1]] - code - src/core/json_value.cpp
 - [[size_t_3]] - code
-- [[string_3]] - code
+- [[string_2]] - code
 - [[text_]] - code - src/core/json_value.cpp
 - [[uint32_t_5]] - code
 

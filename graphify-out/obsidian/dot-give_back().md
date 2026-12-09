@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 234"
-location: "L161"
+community: "Community 131"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_131
 ---
 
 # .give_back()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::give_back` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:161](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:161)
+`fg::gpu::OnCard::give_back` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:180](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:180)
 
 ```text
   void give_back(void* p, std::size_t bytes) {
@@ -31,11 +31,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-grow()_3]] - `calls` [INFERRED]
+- [[dot-grow()_5]] - `calls` [INFERRED]
 - [[dot-resize()_1]] - `calls` [INFERRED]
 - [[dot-rounded()_1]] - `calls` [EXTRACTED]
 - [[dot-~Array()]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_131

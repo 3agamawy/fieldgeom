@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L614"
+location: "L648"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:614](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:614)
+`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:648](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:648)
 
 ```text
   bool score(std::span<const Ball> body, const Poses& poses, float tolerance,
@@ -49,8 +49,11 @@ tags:
     std::size_t first = 0;
     std::size_t count = 0;
     while (run_.ok() && take(first, count)) {
-      for (const std::size_t end = first + count; first < end && run_.ok(); first += most) {
-        const auto some = static_cast<unsigned>(std::min(most, end - first));
+      std::size_t done = 0;
+      for (const std::size_t end = first + count; first < end && run_.ok(); first += done) {
+        done = std::min({most, end - first, freeform_ ? poses_at_once_ : most});
+        const auto some = static_cast<unsigned>(done);
+        const Clock::time_point start = Clock::now();
         unsigned base = static_cast<unsigned>(first);
         there.at = kept_poses_.data();
         if (!here) {
@@ -94,16 +97,13 @@ tags:
           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
                                                  again, looks, from, n_again,
                                                  static_cast<unsigned>(first), tolerance, board,
-                                                 said_.data());
-        });
-        keep_nearest<<<(some + 127U) / 128U, 128>>>(there, base, some, board, said_.data());
 ```
-*… 22 more lines: [src/gpu/brick_engine.cu:614-715](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:614)*
+*… 28 more lines: [src/gpu/brick_engine.cu:648-755](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:648)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-check()]] - `calls` [INFERRED]
-- [[dot-copy()_3]] - `calls` [INFERRED]
+- [[dot-copy()_4]] - `calls` [INFERRED]
 - [[dot-data()_2]] - `calls` [EXTRACTED]
 - [[dot-in_pieces()]] - `calls` [EXTRACTED]
 - [[dot-none_again()]] - `calls` [EXTRACTED]
@@ -118,10 +118,13 @@ tags:
 - [[Poses_6]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[TakePoses]] - `references` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
 - [[ordered()]] - `calls` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[simulate()]] - `calls` [INFERRED]
+- [[since()]] - `calls` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

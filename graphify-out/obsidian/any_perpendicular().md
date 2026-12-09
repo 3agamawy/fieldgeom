@@ -37,13 +37,13 @@ Vec3 any_perpendicular(Vec3 d) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-frame()_2]] - `calls` [INFERRED]
+- [[dot-frame()_1]] - `calls` [INFERRED]
 - [[Readercurve_at()]] - `calls` [INFERRED]
 - [[Readerswept()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
-- [[random_frame()_2]] - `calls` [INFERRED]
+- [[random_frame()_1]] - `calls` [INFERRED]
 - [[read_edge()]] - `calls` [INFERRED]
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]

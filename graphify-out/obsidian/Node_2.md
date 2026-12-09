@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 188"
-location: "L153"
+community: "Community 245"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_245
 ---
 
 # Node
@@ -14,25 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::Node` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:153)
+`fg::trial::Node` · in [[freeform_trial.h]] · [bench/freeform_trial.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:38)
 
 ```cpp
-  struct Node {
-    Box3 box;
-    std::uint32_t child[2] = {kNoIndex, kNoIndex};
-    std::uint32_t first = 0;
-    std::uint32_t count = 0;
-  };
+struct Node {
+  float lo[2][3], hi[2][3];  // the boxes of its two children, relative to the centre of the part
+  std::uint32_t child[2];    // with the top bit: a piece
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box3]] - `references` [EXTRACTED]
-- [[PatchFace]] - `contains` [EXTRACTED]
-- [[box_9]] - `defines` [EXTRACTED]
-- [[child_2]] - `defines` [EXTRACTED]
-- [[count_7]] - `defines` [EXTRACTED]
-- [[first_7]] - `defines` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[Part_1]] - `references` [EXTRACTED]
+- [[child_3]] - `defines` [EXTRACTED]
+- [[freeform_trial.h]] - `contains` [EXTRACTED]
+- [[hi_7]] - `defines` [EXTRACTED]
+- [[lo_7]] - `defines` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_245

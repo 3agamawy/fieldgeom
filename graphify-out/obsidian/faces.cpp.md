@@ -276,9 +276,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Cutter]] - `contains` [EXTRACTED]
-- [[Side_5]] - `contains` [EXTRACTED]
+- [[Side_6]] - `contains` [EXTRACTED]
 - [[Triangle_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]

@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[read_binary()]] - `references` [EXTRACTED]
-- [[read_stl()]] - `references` [EXTRACTED]
-- [[read_text()]] - `references` [EXTRACTED]
+- [[binary()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

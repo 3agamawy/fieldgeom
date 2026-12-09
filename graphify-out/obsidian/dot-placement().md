@@ -26,7 +26,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1013](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `calls` [EXTRACTED]
+- [[dot-add()_18]] - `calls` [EXTRACTED]
 - [[dot-direction()_1]] - `calls` [EXTRACTED]
 - [[dot-point()_2]] - `calls` [EXTRACTED]
 - [[Writer_1]] - `method` [EXTRACTED]

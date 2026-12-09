@@ -37,7 +37,7 @@ struct Options {
 - [[out_path]] - `defines` [EXTRACTED]
 - [[repetitions_1]] - `defines` [EXTRACTED]
 - [[run_benchmarks()]] - `references` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
-- [[to_json()]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_268

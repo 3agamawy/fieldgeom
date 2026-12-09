@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/brick_math.h"
 type: "code"
-community: "Community 86"
-location: "L150"
+community: "Community 324"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_324
 ---
 
 # std::uint32_t word()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::std::uint32_t word` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:150)
+`fg::brep::brick::std::uint32_t word` · in [[brick_math.h]] · [include/fieldgeom/brep/brick_math.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_math.h:37)
 
 ```cpp
 FG_HD std::uint32_t word(const float* v) {
@@ -27,6 +27,6 @@ FG_HD std::uint32_t word(const float* v) {
 
 ## Connections
 - [[FG_HD_4]] - `references` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[brick_math.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_324

@@ -30,6 +30,6 @@ tags:
 ## Connections
 - [[dot-guard()]] - `calls` [EXTRACTED]
 - [[Response]] - `references` [EXTRACTED]
-- [[impl__1]] - `method` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_305

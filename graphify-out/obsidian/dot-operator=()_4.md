@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L95"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:95](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:95)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:105](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:105)
 
 ```text
   OnCard& operator=(const OnCard&) = delete;
@@ -25,5 +25,7 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:95](vscode://file/C:/Users/3a
 - [[dot-check()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[since()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

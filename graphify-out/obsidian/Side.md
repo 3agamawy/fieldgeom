@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 188"
-location: "L146"
+community: "Community 245"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_245
 ---
 
 # Side
@@ -14,27 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::Side` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:146](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:146)
+`fg::trial::Side` · in [[freeform_trial.h]] · [bench/freeform_trial.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:45)
 
 ```cpp
-  // A straight piece of the boundary in the plane of the parameters, the face on its left.
-  struct Side {
-    double a[2];
-    double b[2];
-    double band = 0.0;  // the true boundary is within this of it
-    std::uint32_t before = kNoIndex;
-    std::uint32_t after = kNoIndex;
-  };
+// A straight bit of the boundary in the plane of the parameters, in millimetres.
+struct Side {
+  float a[2], b[2];
+  float band;
+  std::uint32_t before, after;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFace]] - `contains` [EXTRACTED]
-- [[a_2]] - `defines` [EXTRACTED]
-- [[after]] - `defines` [EXTRACTED]
-- [[b_2]] - `defines` [EXTRACTED]
-- [[band_1]] - `defines` [EXTRACTED]
+- [[Part_1]] - `references` [EXTRACTED]
+- [[a_4]] - `defines` [EXTRACTED]
+- [[after_1]] - `defines` [EXTRACTED]
+- [[b_3]] - `defines` [EXTRACTED]
+- [[band_2]] - `defines` [EXTRACTED]
 - [[before_1]] - `defines` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[freeform_trial.h]] - `contains` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_245

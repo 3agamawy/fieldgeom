@@ -1,0 +1,37 @@
+---
+type: community
+members: 8
+---
+
+# Community 335
+
+**Members:** 8 nodes
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+Where its members come from:
+<!-- context:end -->
+
+## Members
+- [[dot-add()_4]] - code - bench/freeform_trial.cu
+- [[State]] - code - bench/freeform_trial.cu
+- [[best]] - code - bench/freeform_trial.cu
+- [[count_11]] - code - bench/freeform_trial.cu
+- [[hi_18]] - code - bench/freeform_trial.cu
+- [[lo_19]] - code - bench/freeform_trial.cu
+- [[open_6]] - code - bench/freeform_trial.cu
+- [[side_17]] - code - bench/freeform_trial.cu
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_335
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 286]]
+
+## Top bridge nodes
+- [[State]] - degree 9, connects to 1 community

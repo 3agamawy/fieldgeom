@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 299"
-location: "L246"
+community: "Community 157"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_157
 ---
 
 # Filler
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:246)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:247](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:247)
 
 ```cpp
 // Fills the tables. Everything in them is relative to the centre of the cube.
@@ -46,12 +46,14 @@ class Filler {
       if (f.free == nullptr) {
         face(f);
       }
-      // A freeform face is a set of boxes: where one of them may be nearest, the reference is
-      // asked.
-      for (const Box3& part : f.parts) {
-        t_.entries.push_back(use(box(brick::kRedo, part), {}, f.model_face));
+      if (f.free != nullptr) {
+        freeform(f);
       }
     }
+    t_.pieces = std::move(pieces_.all);
+    t_.piece_tree = std::move(pieces_.tree);
+    t_.trim_sides = std::move(pieces_.sides);
+    t_.trim_nodes = std::move(pieces_.nodes);
     for (const std::uint32_t index : d_.boxes) {
       t_.entries.push_back(
           use(box(brick::kDark, d_.faces[index].box), {}, d_.faces[index].model_face));
@@ -95,15 +97,13 @@ class Filler {
   std::uint32_t add(brick::CurveT<double> k, const Box3& b) {
     k.lo = flat(b.lo - mid_);
     k.hi = flat(b.hi - mid_);
-    t_.curves.push_back(k);
-    return static_cast<std::uint32_t>(t_.curves.size() - 1);
 ```
-*… 288 more lines: [src/brep/bricks_build.cpp:245-612](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:245)*
+*… 308 more lines: [src/brep/bricks_build.cpp:246-633](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:246)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Filler()]] - `method` [EXTRACTED]
-- [[dot-add()_7]] - `method` [EXTRACTED]
+- [[dot-add()_8]] - `method` [EXTRACTED]
 - [[dot-all()_1]] - `method` [EXTRACTED]
 - [[dot-box()]] - `method` [EXTRACTED]
 - [[dot-edge()_3]] - `method` [EXTRACTED]
@@ -112,6 +112,7 @@ class Filler {
 - [[dot-error()_1]] - `method` [EXTRACTED]
 - [[dot-face()_3]] - `method` [EXTRACTED]
 - [[dot-for_float32()]] - `method` [EXTRACTED]
+- [[dot-freeform()]] - `method` [EXTRACTED]
 - [[dot-has_ends()]] - `method` [EXTRACTED]
 - [[dot-link()_1]] - `method` [EXTRACTED]
 - [[dot-low()]] - `method` [EXTRACTED]
@@ -120,15 +121,17 @@ class Filler {
 - [[dot-use()_4]] - `method` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
+- [[Pieces]] - `references` [EXTRACTED]
 - [[Point_1]] - `method` [EXTRACTED]
 - [[Points]] - `contains` [EXTRACTED]
-- [[Tables_3]] - `references` [EXTRACTED]
+- [[Tables_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[chains_]] - `defines` [EXTRACTED]
 - [[first_]] - `defines` [EXTRACTED]
 - [[mid_]] - `defines` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[pieces__2]] - `defines` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_157

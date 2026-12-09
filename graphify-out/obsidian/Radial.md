@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 321"
-location: "L158"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Radial` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:158](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:158)
+`fg::brep::brick::Radial` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:133](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:133)
 
 ```cpp
 // Where a point is in the frame of an axis: r points from the axis to it, rho is the length of r

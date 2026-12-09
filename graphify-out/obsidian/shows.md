@@ -23,6 +23,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:114](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[Side_1]] - `defines` [EXTRACTED]
+- [[Side_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

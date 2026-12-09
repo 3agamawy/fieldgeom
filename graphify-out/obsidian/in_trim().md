@@ -46,13 +46,10 @@ Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[dot-run()_4]] - `calls` [INFERRED]
-- [[dot-tip()]] - `calls` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cusp_side()]] - `calls` [INFERRED]
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]
 - [[in_plane()]] - `calls` [EXTRACTED]

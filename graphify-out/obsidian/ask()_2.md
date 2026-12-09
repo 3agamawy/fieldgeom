@@ -81,7 +81,7 @@ Score ask(std::span<const Stand> solids, std::span<const Ball> body, const Pose&
 - [[Stand]] - `references` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
-- [[span_18]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

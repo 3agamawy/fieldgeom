@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_parts.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h) · 739 lines
+File [include/fieldgeom/brep/brick_parts.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h) · 742 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
 
@@ -36,7 +37,7 @@ Opening comment:
 // of the octree's cube.
 ```
 
-> [!abstract]- Full source (739 lines)
+> [!abstract]- Full source (742 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -142,7 +143,7 @@ Opening comment:
 >   P<R> n;               // Line, Point: the stored normal. Circle: NR NZ
 >   std::uint32_t curve;  // in PartsT::curves
 >   std::uint32_t name;   // the face a cell's entry names
->   std::uint32_t by;     // a point: the curves that end there, in PartsT::ends
+>   std::uint32_t by;     // a point: the curves that end there, in PartsT::ends. Patch: its tree
 >   std::uint32_t by_count;
 > };
 > template <class R>
@@ -688,6 +689,9 @@ Opening comment:
 >       out.put(k.o - from);
 >       out.put(n);
 >     } else {
+>       if (k.kind == kPatch) {
+>         out.put_word(u.by);
+>       }
 >       out.put(k.lo - from);
 >       out.put(k.hi - from);
 >     }
@@ -801,7 +805,7 @@ Opening comment:
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()_1]] - `contains` [EXTRACTED]
+- [[cross()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curve()]] - `contains` [EXTRACTED]
 - [[distance_error()]] - `contains` [EXTRACTED]

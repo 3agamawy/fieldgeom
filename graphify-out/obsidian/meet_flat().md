@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 249"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_249
 ---
 
 # meet_flat()
@@ -68,8 +68,8 @@ void meet_flat(const Outline& a, const Outline& b, std::vector<Flat>& out) {
 - [[Flat]] - `references` [EXTRACTED]
 - [[Outline]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()]] - `calls` [EXTRACTED]
+- [[meet()_1]] - `calls` [EXTRACTED]
 - [[meet_flat()]] - `calls` [EXTRACTED]
-- [[vector_82]] - `references` [EXTRACTED]
+- [[vector_87]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_249

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 74"
-location: "L52"
+community: "Community 9"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_9
 ---
 
 # tolerance
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:52)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:29)
 
 ```cpp
+  // How far the drawn surface may be from the true one, mm. 0: a four-thousandth of the diagonal
+  // of the shape's box, as for the curved edges that `fg view` draws.
   double tolerance = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[SurfaceOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_9

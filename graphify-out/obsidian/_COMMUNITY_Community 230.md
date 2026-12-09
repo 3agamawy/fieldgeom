@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 230
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,7 +21,7 @@ Where its members come from:
 - [[Eval]] - code
 - [[OffsetsScaleAndComplement]] - code
 - [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_12]] - code - tests/eval_test.cpp
+- [[TEST()_13]] - code - tests/eval_test.cpp
 - [[TheBlockWithAHole]] - code
 - [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
 - [[TouchingPartsReportABoundOnly]] - code
@@ -29,11 +29,9 @@ Where its members come from:
 - [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
 - [[block_2]] - code - tests/eval_test.cpp
 - [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[build()]] - code - tests/eval_test.cpp
 - [[g_2]] - code - tests/eval_test.cpp
 - [[hole]] - code - tests/eval_test.cpp
-- [[part_10]] - code - tests/eval_test.cpp
-- [[shared_ptr_18]] - code
+- [[part_9]] - code - tests/eval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,15 +42,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 271]]
 
 ## Top bridge nodes
-- [[TEST()_12]] - degree 20, connects to 5 communities
-- [[build()]] - degree 7, connects to 4 communities
-- [[Block]] - degree 8, connects to 3 communities
+- [[TEST()_13]] - degree 20, connects to 4 communities
+- [[Block]] - degree 8, connects to 2 communities
 - [[block_with_hole()_1]] - degree 3, connects to 1 community

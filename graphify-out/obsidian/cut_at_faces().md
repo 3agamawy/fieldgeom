@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 150"
+community: "Community 9"
 location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_9
 ---
 
 # cut_at_faces()
@@ -27,8 +27,8 @@ void cut_at_faces(Surface& surface, const eval::Evaluator& evaluator, JobContext
 - [[dot-Cutter()]] - `calls` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Surface_7]] - `references` [EXTRACTED]
+- [[Surface_23]] - `references` [EXTRACTED]
 - [[extract()]] - `calls` [INFERRED]
 - [[faces.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_9

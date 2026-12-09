@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 170"
-location: "L579"
+community: "Community 86"
+location: "L601"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_86
 ---
 
 # std::uint32_t cell_at()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::std::uint32_t cell_at` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:579](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:579)
+`fg::brep::brick::std::uint32_t cell_at` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:601](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:601)
 
 ```cpp
 FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
@@ -32,8 +32,8 @@ FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_86

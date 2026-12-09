@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 106"
+community: "Community 269"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_269
 ---
 
 # FaceT
@@ -41,25 +41,25 @@ struct FaceT {
 - [[P]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
-- [[big]] - `defines` [EXTRACTED]
+- [[big_1]] - `defines` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[c1]] - `defines` [EXTRACTED]
-- [[count]] - `defines` [EXTRACTED]
-- [[err]] - `defines` [EXTRACTED]
+- [[c1_1]] - `defines` [EXTRACTED]
+- [[count_9]] - `defines` [EXTRACTED]
+- [[err_2]] - `defines` [EXTRACTED]
 - [[feet_of()]] - `references` [EXTRACTED]
-- [[first]] - `defines` [EXTRACTED]
+- [[first_8]] - `defines` [EXTRACTED]
 - [[foot()_1]] - `references` [EXTRACTED]
-- [[hi]] - `defines` [EXTRACTED]
-- [[kind_6]] - `defines` [EXTRACTED]
-- [[lo]] - `defines` [EXTRACTED]
-- [[name_5]] - `defines` [EXTRACTED]
-- [[o]] - `defines` [EXTRACTED]
-- [[r]] - `defines` [EXTRACTED]
-- [[s1]] - `defines` [EXTRACTED]
-- [[sense]] - `defines` [EXTRACTED]
+- [[hi_10]] - `defines` [EXTRACTED]
+- [[kind_14]] - `defines` [EXTRACTED]
+- [[lo_11]] - `defines` [EXTRACTED]
+- [[name_22]] - `defines` [EXTRACTED]
+- [[o_4]] - `defines` [EXTRACTED]
+- [[r_1]] - `defines` [EXTRACTED]
+- [[s1_1]] - `defines` [EXTRACTED]
+- [[sense_2]] - `defines` [EXTRACTED]
 - [[spread()]] - `references` [EXTRACTED]
 - [[tip]] - `defines` [EXTRACTED]
 - [[uint32_t_4]] - `references` [EXTRACTED]
-- [[z]] - `defines` [EXTRACTED]
+- [[z_15]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_269

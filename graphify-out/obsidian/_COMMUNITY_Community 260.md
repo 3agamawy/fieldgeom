@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 260
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Foot_1]] - code - include/fieldgeom/prim/formula.h
-- [[Near_1]] - code - include/fieldgeom/prim/formula.h
-- [[V]] - code - include/fieldgeom/prim/formula.h
-- [[at_19]] - code - include/fieldgeom/prim/formula.h
-- [[e_3]] - code - include/fieldgeom/prim/formula.h
-- [[face_23]] - code - include/fieldgeom/prim/formula.h
-- [[face_24]] - code - include/fieldgeom/prim/formula.h
-- [[hair]] - code - include/fieldgeom/prim/formula.h
-- [[out_6]] - code - include/fieldgeom/prim/formula.h
-- [[sum()]] - code - include/fieldgeom/prim/formula.h
-- [[to_4]] - code - include/fieldgeom/prim/formula.h
-- [[x_14]] - code - include/fieldgeom/prim/formula.h
-- [[y_10]] - code - include/fieldgeom/prim/formula.h
-- [[z_13]] - code - include/fieldgeom/prim/formula.h
+- [[dot-PatchExport()]] - code - src/brep/patch_pieces.cpp
+- [[dot-raise()]] - code - src/brep/patch_pieces.cpp
+- [[dot-values()]] - code - src/brep/patch_pieces.cpp
+- [[PartOfFace]] - code - src/brep/patch_pieces.h
+- [[Piece_7]] - code
+- [[Pieces]] - code - src/brep/patch_pieces.h
+- [[all_1]] - code - src/brep/patch_pieces.h
+- [[box_13]] - code - src/brep/patch_pieces.h
+- [[cut_into_pieces()]] - code - src/brep/patch_pieces.cpp
+- [[error_3]] - code - src/brep/patch_pieces.h
+- [[nodes_5]] - code - src/brep/patch_pieces.h
+- [[parts_4]] - code - src/brep/patch_pieces.h
+- [[rest_3]] - code - src/brep/patch_pieces.h
+- [[sides_2]] - code - src/brep/patch_pieces.h
+- [[tree_1]] - code - src/brep/patch_pieces.h
+- [[tree_2]] - code - src/brep/patch_pieces.h
+- [[uint32_t_55]] - code
+- [[vector_64]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,14 +41,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 163]]
-- 10 edges to [[_COMMUNITY_Community 147]]
-- 4 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 253]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[V]] - degree 29, connects to 4 communities
-- [[Near_1]] - degree 7, connects to 2 communities
-- [[Foot_1]] - degree 6, connects to 2 communities
-- [[sum()]] - degree 3, connects to 2 communities
+- [[Pieces]] - degree 18, connects to 5 communities
+- [[cut_into_pieces()]] - degree 6, connects to 4 communities
+- [[dot-PatchExport()]] - degree 7, connects to 3 communities
+- [[PartOfFace]] - degree 7, connects to 2 communities
+- [[dot-raise()]] - degree 2, connects to 1 community

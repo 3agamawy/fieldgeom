@@ -57,10 +57,10 @@ struct ShellCheck {
 - [[misoriented_edges]] - `defines` [EXTRACTED]
 - [[nonmanifold_edges]] - `defines` [EXTRACTED]
 - [[open_loops_1]] - `defines` [EXTRACTED]
-- [[pieces_5]] - `defines` [EXTRACTED]
+- [[pieces_10]] - `defines` [EXTRACTED]
 - [[shared_edges]] - `defines` [EXTRACTED]
 - [[turned_loops]] - `defines` [EXTRACTED]
-- [[uint32_t_66]] - `references` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
 - [[vertices_4]] - `defines` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 

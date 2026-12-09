@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/brep/patch_ray.cpp"
 type: "code"
-community: "Community 153"
-location: "L636"
+community: "Community 158"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_158
 ---
 
 # .run()
@@ -14,43 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::run` · in [[patch.cpp]] · [src/brep/patch.cpp:636](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:636)
+`fg::brep::PatchRay::run` · in [[patch_ray.cpp]] · [src/brep/patch_ray.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_ray.cpp:51)
 
 ```cpp
-  PatchFoot run() {
-    found().clear();
-    if (f_.nodes_.empty()) {
-      return {};
-    }
+  bool run(std::vector<PatchCrossing>& out) {
+    out.clear();
     std::uint32_t stack[64];
     int depth = 0;
-    stack[depth++] = 0;
+    if (!f_.nodes_.empty()) {
+      stack[depth++] = 0;
+    }
     while (depth > 0) {
       const PatchFace::Node& node = f_.nodes_[stack[--depth]];
-      if (away(node.box) > best_) {
+      if (!ray_may_meet(node.box, p_, way_, margin_)) {
         continue;
       }
       if (node.child[0] == kNoIndex) {
         for (std::uint32_t i = 0; i < node.count; ++i) {
-          leaf(f_.leaves_[node.first + i]);
+          const PatchFace::Leaf& l = f_.leaves_[node.first + i];
+          if (ray_may_meet(l.box, p_, way_, margin_) && !leaf(l, out)) {
+            return false;
+          }
         }
         continue;
       }
-      const bool left = away(f_.nodes_[node.child[0]].box) <= away(f_.nodes_[node.child[1]].box);
-      stack[depth++] = node.child[left ? 1 : 0];
-      stack[depth++] = node.child[left ? 0 : 1];
+      stack[depth++] = node.child[1];
+      stack[depth++] = node.child[0];
     }
-    return answer();
+    return true;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-answer()]] - `calls` [EXTRACTED]
-- [[dot-away()]] - `calls` [EXTRACTED]
-- [[dot-found()]] - `calls` [INFERRED]
-- [[dot-leaf()_4]] - `calls` [EXTRACTED]
-- [[PatchFoot]] - `references` [EXTRACTED]
-- [[PatchSolver]] - `method` [EXTRACTED]
+- [[dot-leaf()_3]] - `calls` [EXTRACTED]
+- [[PatchCrossing]] - `references` [EXTRACTED]
+- [[PatchRay]] - `method` [EXTRACTED]
+- [[ray_may_meet()]] - `calls` [INFERRED]
+- [[vector_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_158

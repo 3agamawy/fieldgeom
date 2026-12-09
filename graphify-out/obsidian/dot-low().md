@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 299"
-location: "L578"
+community: "Community 157"
+location: "L598"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_157
 ---
 
 # .low()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:578](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:578)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:598](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:598)
 
 ```cpp
   static brick::P<float> low(const brick::P<double>& v) { return brick::low(v); }
@@ -27,4 +27,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:578](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_157

@@ -17,6 +17,7 @@ tags:
 From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:44)
 
 ```cmake
+  src/brep/fingerprint.cpp
   src/brep/fingerprint_text.cpp
   src/brep/face_set.cpp
   src/brep/bricks_build.cpp
@@ -41,7 +42,6 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/step/reader.cpp
   src/step/reader_units.cpp
   src/step/reader_geometry.cpp
-  src/step/reader_topology.cpp
 ```
 <!-- context:end -->
 

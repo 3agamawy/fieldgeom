@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 322"
-location: "L503"
+community: "Community 108"
+location: "L541"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_108
 ---
 
 # roots()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:503](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:503)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:541](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:541)
 
 ```cpp
 void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>& out) {
@@ -97,13 +97,14 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Root]] - `references` [EXTRACTED]
+- [[TEST()_18]] - `calls` [INFERRED]
 - [[horner()]] - `calls` [EXTRACTED]
 - [[horner_slope()]] - `calls` [EXTRACTED]
 - [[intersect()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[ray_hits()]] - `calls` [EXTRACTED]
-- [[span_20]] - `references` [EXTRACTED]
-- [[vector_77]] - `references` [EXTRACTED]
+- [[span_1]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_108

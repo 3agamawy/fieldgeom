@@ -1,12 +1,12 @@
 ---
 source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_40
 ---
 
 # speed_check.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp) · 639 lines
+File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp) · 676 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `77440ce1b` · bench: fg_speed_check times the build on both, and compares the bits
@@ -39,10 +40,11 @@ Opening comment:
 // and that time counts against them.
 //
 //   fg_speed_check [--points n] [--check n] [--entries n] [--worth x] [--deepest n]
-//                  [--only-build] [--show-gaps] <file.stp> ...
+//                  [--only-build] [--show-gaps] [--near] [--threads n] [--reference n] <file.stp>
+//                  ...
 ```
 
-> [!abstract]- Full source (639 lines)
+> [!abstract]- Full source (676 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -57,7 +59,8 @@ Opening comment:
 > // and that time counts against them.
 > //
 > //   fg_speed_check [--points n] [--check n] [--entries n] [--worth x] [--deepest n]
-> //                  [--only-build] [--show-gaps] <file.stp> ...
+> //                  [--only-build] [--show-gaps] [--near] [--threads n] [--reference n] <file.stp>
+> //                  ...
 > #include <algorithm>
 > #include <chrono>
 > #include <cmath>
@@ -134,6 +137,23 @@ Opening comment:
 >   return out;
 > }
 >
+> // Points within 1 mm of the faces, on both sides.
+> std::vector<Vec3> near_points(const fg::brep::Bricks& bricks, const fg::Box3& box, std::size_t n,
+>                               unsigned threads) {
+>   std::vector<Vec3> out = make_points(box, n, false);
+>   std::vector<brick::Answer> at(n);
+>   evaluate(bricks, out, at, threads);
+>   std::mt19937_64 rng(0x5eed'0005);
+>   for (std::size_t i = 0; i < n; ++i) {
+>     const brick::Answer& a = at[i];
+>     if (a.state == brick::kCertified) {
+>       const double to = static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0 - a.value;
+>       out[i] = out[i] + to * Vec3{a.gx, a.gy, a.gz};
+>     }
+>   }
+>   return out;
+> }
+>
 > // Everything the brick of a point lists, and what each entry says about the point.
 > void dump(const fg::brep::Bricks& bricks, const Vec3& at) {
 >   const brick::View view = bricks.view();
@@ -163,6 +183,9 @@ Opening comment:
 >       const int told = voting != 0U ? brick::vote(head, votes, p, f, view.allow) : -1;
 >       std::printf("        face %u kind %u: off %.6f valid %d, %u votes say %d\n", face, kind,
 >                   static_cast<double>(f.off), f.valid ? 1 : 0, head >> 16, told);
+>     } else if (kind == brick::kPatch) {
+>       v += 9;
+>       std::printf("        face %u: a part of a freeform face\n", face);
 >     } else {
 >       const brick::Near n = brick::nearby(head, v + 2, p);
 >       v += 2 + brick::size_of(head);
@@ -190,7 +213,7 @@ Opening comment:
 >     const std::uint32_t head = brick::word(v);
 >     const std::uint32_t kind = head & 15U;
 >     if (kind > brick::kTorus) {
->       v += 2 + brick::size_of(head);
+>       v += kind == brick::kPatch ? 9 : 2 + brick::size_of(head);
 >       continue;
 >     }
 >     const std::uint32_t voting = brick::word(v + 2);
@@ -370,13 +393,16 @@ Opening comment:
 >   std::size_t raster = 32;
 >   std::size_t points = 16'000'000;
 >   std::size_t check = 1'000'000;
+>   std::size_t reference = 200'000;  // points that time the reference
+>   unsigned threads = std::max(1U, std::thread::hardware_concurrency());
+>   bool near = false;  // also points near the faces
 >   bool only_build = false;
 >   bool show_gaps = false;  // also print the points that are right only within the file's gaps
 >   fg::brep::BrickOptions bricks;
 > };
 >
 > bool run(const std::string& file, const Settings& settings) {
->   const unsigned threads = std::max(1U, std::thread::hardware_concurrency());
+>   const unsigned threads = settings.threads;
 >   const auto engine = fg::api::Engine::create();
 >   const Clock::time_point opened = Clock::now();
 >   const auto load = engine->load_file(file);
@@ -456,9 +482,13 @@ Opening comment:
 >   }
 >
 >   bool good = true;
->   for (const bool slices : {false, true}) {
+>   for (const int where : {0, 1, 2}) {
+>     if (where == 2 && !settings.near) {
+>       break;
+>     }
 >     const std::size_t n = settings.points;
->     const std::vector<Vec3> made = make_points(info.bounds, n, slices);
+>     const std::vector<Vec3> made = where == 2 ? near_points(*bricks, info.bounds, n, threads)
+>                                               : make_points(info.bounds, n, where == 1);
 >     void* in = fg::gpu::pinned(n * sizeof(Vec3));
 >     void* back = fg::gpu::pinned(n * sizeof(brick::Answer));
 >     std::vector<Vec3> own_in;
@@ -474,12 +504,12 @@ Opening comment:
 >     std::vector<brick::Answer> from_cpu(n);
 >
 >     // The reference, on as many points as it takes to be measured well.
->     const std::size_t some = std::min<std::size_t>(n, 20'000);
+>     const std::size_t some = std::min(n, settings.reference / 10);
 >     const std::size_t step = n / some;
 >     std::vector<double> sink(threads * 64, 0.0);
 >     const double ref1 =
 >         timed(1, some, [&](std::size_t i) { sink[0] += set->eval(made[i * step]).value.lo(); });
->     const std::size_t many = std::min<std::size_t>(n, 200'000);
+>     const std::size_t many = std::min(n, settings.reference);
 >     const double ref_all = timed(threads, many, [&](std::size_t i) {
 >       sink[(i % threads) * 64] += set->eval(made[i * (n / many)]).value.lo();
 >     });
@@ -566,7 +596,8 @@ Opening comment:
 >
 >     const double count = static_cast<double>(n);
 >     const double million = 1e-6;
->     std::printf("  %s, %zu million points\n", slices ? "slices" : "anywhere", n / 1'000'000);
+>     static const char* const kWhere[3] = {"anywhere", "slices", "near the faces"};
+>     std::printf("  %s, %.1f million points\n", kWhere[where], count * million);
 >     std::printf(
 >         "    wrong %zu of %zu checked, right only within the file's gaps %zu, largest "
 >         "difference %.2e mm, largest bound %.2e mm, file gaps %.2e mm\n",
@@ -641,6 +672,8 @@ Opening comment:
 >           "everything. Different bits: %zu\n",
 >           cpu_all / times.kernel, cpu_all / times.total,
 >           (cpu_all + redone) / (times.total + redone), different);
+>       std::printf("      card with everything against the reference: %.1fx\n",
+>                   count / (times.total + redone) / (static_cast<double>(many) / ref_all));
 >     }
 >     fg::gpu::unpin(in);
 >     fg::gpu::unpin(back);
@@ -668,6 +701,12 @@ Opening comment:
 >       settings.bricks.entries = static_cast<std::uint32_t>(number());
 >     } else if (arg == "--only-build") {
 >       settings.only_build = true;
+>     } else if (arg == "--reference") {
+>       settings.reference = std::max<std::size_t>(10, number());
+>     } else if (arg == "--threads") {
+>       settings.threads = std::max(1U, static_cast<unsigned>(number()));
+>     } else if (arg == "--near") {
+>       settings.near = true;
 >     } else if (arg == "--show-gaps") {
 >       settings.show_gaps = true;
 >     } else if (arg == "--margin") {
@@ -687,7 +726,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_4]] - `contains` [EXTRACTED]
+- [[Clock_6]] - `contains` [EXTRACTED]
 - [[Runs]] - `contains` [EXTRACTED]
 - [[Settings]] - `contains` [EXTRACTED]
 - [[VoteWhy]] - `contains` [EXTRACTED]
@@ -702,18 +741,19 @@ Opening comment:
 - [[dump()]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[main()]] - `contains` [EXTRACTED]
-- [[make_points()_1]] - `contains` [EXTRACTED]
+- [[make_points()]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `contains` [EXTRACTED]
-- [[memory_5]] - `imports` [EXTRACTED]
+- [[memory_6]] - `imports` [EXTRACTED]
+- [[near_points()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
+- [[run()_1]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate()]] - `contains` [EXTRACTED]
-- [[since()_3]] - `contains` [EXTRACTED]
-- [[string_111]] - `imports` [EXTRACTED]
+- [[since()_2]] - `contains` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]
-- [[vector_117]] - `imports` [EXTRACTED]
+- [[vector_122]] - `imports` [EXTRACTED]
 - [[why_unsure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_40

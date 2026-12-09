@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 83
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,6 +21,7 @@ Where its members come from:
 - [[dot-job()]] - code - apps/service/service.cpp
 - [[dot-operator=()_1]] - code - include/fieldgeom/api/engine.h
 - [[dot-progress()]] - code - include/fieldgeom/api/engine.h
+- [[dot-result()_1]] - code - include/fieldgeom/api/engine.h
 - [[dot-samples()]] - code - include/fieldgeom/api/engine.h
 - [[dot-scene()]] - code - include/fieldgeom/api/engine.h
 - [[dot-wait()]] - code - include/fieldgeom/api/engine.h
@@ -31,10 +32,10 @@ Where its members come from:
 - [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
 - [[Job]] - code - include/fieldgeom/api/engine.h
 - [[Jobcancel()]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
 - [[LoadJob]] - code - include/fieldgeom/api/engine.h
+- [[SimulateJob]] - code - include/fieldgeom/api/engine.h
+- [[SimulateJobresult()]] - code - src/api/engine.cpp
 - [[core_]] - code - include/fieldgeom/api/engine.h
-- [[unique_ptr_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,22 +45,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 88]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 72]]
 - 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 266]]
-- 2 edges to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 215]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 266]]
+- 1 edge to [[_COMMUNITY_Community 338]]
 - 1 edge to [[_COMMUNITY_Community 221]]
 
 ## Top bridge nodes
 - [[Job]] - degree 22, connects to 6 communities
 - [[LoadJob]] - degree 9, connects to 6 communities
 - [[EvalJob]] - degree 9, connects to 4 communities
+- [[SimulateJob]] - degree 5, connects to 2 communities
 - [[EvalJobgpu()]] - degree 3, connects to 2 communities
-- [[Jobfailure()]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 12"
-location: "L87"
+community: "Community 157"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_157
 ---
 
 # cusp_side()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:87)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:88)
 
 ```cpp
 // A corner x where both edges run off the same way, as where a rounding runs out. It is the nearest
@@ -41,6 +41,6 @@ Vec3 cusp_side(const FaceSet::Data& d, const PFace& f, const Vec3& x, const Vec3
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
-- [[in_trim()]] - `calls` [INFERRED]
+- [[foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_157

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L305"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:305](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:305)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:324](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:324)
 
 ```text
 __device__ inline void post(const PoseScore& o, unsigned i, unsigned pose, unsigned run,
@@ -44,6 +44,7 @@ __device__ inline void post(const PoseScore& o, unsigned i, unsigned pose, unsig
 <!-- context:end -->
 
 ## Connections
+- [[dot-is_open()]] - `calls` [INFERRED]
 - [[Board]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]

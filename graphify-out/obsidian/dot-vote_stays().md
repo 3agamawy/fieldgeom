@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L223"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::vote_stays` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:223](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:223)
+`fg::brep::brick::Batch::vote_stays` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:266](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:266)
 
 ```cpp
   FG_HD bool vote_stays(u32 s, const Corners<float>& at, u32 id) const {
@@ -33,7 +33,7 @@ tags:
 - [[dot-pad()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[Corners_3]] - `references` [EXTRACTED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]

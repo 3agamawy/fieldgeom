@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 296"
+community: "Community 153"
 location: "L669"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_153
 ---
 
 # Found
@@ -30,16 +30,16 @@ in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_11]] - `references` [EXTRACTED]
+- [[dot-add()_13]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_23]] - `defines` [EXTRACTED]
-- [[hi_11]] - `defines` [EXTRACTED]
-- [[lo_12]] - `defines` [EXTRACTED]
-- [[normal_4]] - `defines` [EXTRACTED]
-- [[side_11]] - `defines` [EXTRACTED]
+- [[at_6]] - `defines` [EXTRACTED]
+- [[hi_2]] - `defines` [EXTRACTED]
+- [[lo_2]] - `defines` [EXTRACTED]
+- [[normal_1]] - `defines` [EXTRACTED]
+- [[side_7]] - `defines` [EXTRACTED]
 - [[u_3]] - `defines` [EXTRACTED]
-- [[v_6]] - `defines` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[v_5]] - `defines` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/Community_153

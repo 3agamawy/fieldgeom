@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 56"
-location: "L761"
+community: "Community 284"
+location: "L763"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_284
 ---
 
 # PatchFace::inside()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::inside` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:761](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:761)
+`fg::brep::PatchFace::inside` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:763](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:763)
 
 ```cpp
 Tri PatchFace::inside(double u, double v) const {
@@ -95,4 +95,4 @@ Tri PatchFace::inside(double u, double v) const {
 - [[cross2()]] - `calls` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_284

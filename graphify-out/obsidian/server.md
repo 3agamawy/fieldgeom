@@ -22,6 +22,6 @@ in [[service.cpp]] · [apps/service/service.cpp:697](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[impl_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 153"
-location: "L769"
+community: "Community 111"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_111
 ---
 
 # .add()
@@ -14,22 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::add` · in [[patch.cpp]] · [src/brep/patch.cpp:769](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:769)
+`fg::brep::Later::add` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:213](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:213)
 
 ```cpp
-  void add(const Found& f) {
-    if (!(f.lo > best_)) {
-      found().push_back(f);
+  FG_HD_MEMBER void add(std::uint32_t i, float clearance) {
+    floor = smaller(floor, clearance);
+    for (std::uint32_t k = 0; k < kMost; ++k) {  // no index that the GPU would need memory for
+      if (k == count) {
+        ball[k] = i;
+        least[k] = clearance;
+      }
     }
+    ++count;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-found()]] - `calls` [INFERRED]
-- [[dot-leaf()_4]] - `calls` [EXTRACTED]
-- [[dot-settle()_1]] - `calls` [EXTRACTED]
-- [[Found]] - `references` [EXTRACTED]
-- [[PatchSolver]] - `method` [EXTRACTED]
+- [[FG_HD_MEMBER]] - `references` [EXTRACTED]
+- [[Later]] - `method` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_111

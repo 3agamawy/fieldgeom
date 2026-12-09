@@ -22,6 +22,6 @@ in [[patch.h]] · [include/fieldgeom/brep/patch.h:157](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[Node_2]] - `defines` [EXTRACTED]
+- [[Node_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

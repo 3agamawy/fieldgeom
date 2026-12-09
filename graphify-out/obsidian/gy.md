@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 288"
-location: "L130"
+community: "Community 277"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Community_277
 ---
 
 # gy
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:130)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:97)
 
 ```cpp
-  float gx, gy, gz;    // the way in which the distance grows
+  std::uint32_t solid = 0;                // and of which solid. Their count: of the design
+  float gx = 0.0F, gy = 0.0F, gz = 0.0F;  // the way out from there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_1]] - `defines` [EXTRACTED]
+- [[Score]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_288
+#graphify/code #graphify/EXTRACTED #community/Community_277

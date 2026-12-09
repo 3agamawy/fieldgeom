@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L74"
+community: "Community 157"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # left_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:74)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:75)
 
 ```cpp
 // The way into the face from a point of its boundary.
@@ -38,4 +38,4 @@ Vec3 left_of(const PFace& f, bool along, const Vec3& x, const Vec3& grows) {
 - [[normal_at()]] - `calls` [INFERRED]
 - [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

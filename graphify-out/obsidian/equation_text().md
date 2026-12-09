@@ -53,7 +53,7 @@ std::string equation_text(const Model& m, const Fingerprint& print) {
 
 ## Connections
 - [[Fingerprint_5]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint()_2]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]

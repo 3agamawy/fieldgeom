@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 259"
-location: "L107"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,27 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:107)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:137](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:137)
 
 ```text
   const draw = async () => {
-    stopSolid.current?.abort();
-    const stop = (stopSolid.current = new AbortController());
-    setDrawing({ state: 'running', stage: 'starting', fraction: 0, failure: '' });
+    const d = drawingOf(model);
+    d.watch = setDrawing;
+    if (!d.done) setDrawing(d.progress);
     try {
-      const r = solids.get(model) ?? (await finished(api.surface(model), stop.signal, setDrawing));
-      if (r && !stop.signal.aborted) {
-        solids.set(model, r);
-        port.current?.setSolid(r);
+      const r = await d.solid;
+      if (r && port.current) {
+        port.current.setSolid(r);
         setSolid(r);
         const at = openedAt.get(model);
-        if (at !== undefined) requestAnimationFrame(() => setTimes((t) => (t.solid ? t : { ...t, solid: performance.now() - at })));
+        if (at !== undefined) setTimes((t) => ({ ...t, solid: d.done! - at }));
         await learn();
       }
     } catch (e) {
-      if (!stop.signal.aborted) wrong(e);
+      if (port.current && !d.stop.signal.aborted) wrong(e);
     } finally {
-      if (stopSolid.current === stop) setDrawing(null);
+      if (port.current) setDrawing(null);
     }
   };
 ```
@@ -42,7 +41,7 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:107](vscode://file/C:/Users/
 
 ## Connections
 - [[Workspace()]] - `contains` [EXTRACTED]
-- [[finished()]] - `calls` [EXTRACTED]
+- [[drawingOf()]] - `calls` [EXTRACTED]
 - [[learn()]] - `calls` [EXTRACTED]
 - [[wrong()]] - `calls` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L618"
+location: "L670"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:618](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:618)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:670](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:670)
 
 ```cpp
 // What a solid is compared with when its surface passes through itself: how many times the surface
@@ -35,9 +35,9 @@ struct Body {
 - [[boundary_1]] - `defines` [EXTRACTED]
 - [[cover_1]] - `defines` [EXTRACTED]
 - [[expect_body()]] - `references` [EXTRACTED]
-- [[function_2]] - `references` [EXTRACTED]
+- [[function_4]] - `references` [EXTRACTED]
 - [[inner]] - `defines` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

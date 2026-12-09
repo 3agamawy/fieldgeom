@@ -2,7 +2,7 @@
 source_file: "src/brep/kernel.cpp"
 type: "code"
 community: "Community 320"
-location: "L675"
+location: "L713"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:675](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:675)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:713](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:713)
 
 ```cpp
 bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& d, double pad) {
@@ -41,7 +41,7 @@ bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& d, double pad) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_12]] - `calls` [INFERRED]
+- [[dot-run()_13]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[follow_ray()]] - `calls` [INFERRED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
 community: "Community 322"
-location: "L105"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:105)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:108)
 
 ```cpp
   bool simple = false;  // exactly one root lies in x, and the polynomial changes sign there

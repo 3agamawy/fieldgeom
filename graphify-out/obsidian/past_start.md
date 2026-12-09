@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 300"
-location: "L58"
+community: "Community 157"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_157
 ---
 
 # past_start
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:58)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:59)
 
 ```cpp
   ShortArc arc;  // arc.off infinite: nothing stands in for it, and points near its box are redone
@@ -25,4 +25,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:58](vscode://file/C:/Users
 ## Connections
 - [[Link]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/Community_157

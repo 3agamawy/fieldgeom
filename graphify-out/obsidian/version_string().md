@@ -22,7 +22,7 @@ const char* version_string() noexcept { return FG_VERSION_STRING; }
 <!-- context:end -->
 
 ## Connections
-- [[run()_1]] - `calls` [INFERRED]
+- [[run()_7]] - `calls` [INFERRED]
 - [[run()_4]] - `calls` [INFERRED]
 - [[version.cpp]] - `contains` [EXTRACTED]
 

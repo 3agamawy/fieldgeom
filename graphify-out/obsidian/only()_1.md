@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L202"
+location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:202](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:202)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:221](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:221)
 
 ```text
 __device__ inline Placed only(const Solids& solids) {
@@ -28,7 +28,7 @@ __device__ inline Placed only(const Solids& solids) {
 
 ## Connections
 - [[Solids]] - `references` [EXTRACTED]
-- [[ask()_4]] - `calls` [EXTRACTED]
+- [[ask()_5]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `calls` [EXTRACTED]
 

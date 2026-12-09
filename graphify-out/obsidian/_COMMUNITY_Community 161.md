@@ -17,11 +17,11 @@ Where its members come from:
 - [[Damage]] - code - tests/part21_test.cpp
 - [[code]] - code - tests/part21_test.cpp
 - [[data_2]] - code - tests/part21_test.cpp
-- [[id_6]] - code - tests/part21_test.cpp
+- [[id_5]] - code - tests/part21_test.cpp
 - [[line_2]] - code - tests/part21_test.cpp
-- [[name_16]] - code - tests/part21_test.cpp
+- [[name_12]] - code - tests/part21_test.cpp
 - [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_26]] - code
+- [[uint32_t_24]] - code
 - [[uint64_t_11]] - code
 
 ## Live Query (requires Dataview plugin)

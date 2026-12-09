@@ -30,9 +30,9 @@ struct Half {
 - [[dot-leaving()]] - `references` [EXTRACTED]
 - [[dot-to()]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
-- [[edge_9]] - `defines` [EXTRACTED]
-- [[side_8]] - `defines` [EXTRACTED]
+- [[edge_8]] - `defines` [EXTRACTED]
+- [[side_10]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

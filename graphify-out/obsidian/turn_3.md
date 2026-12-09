@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 140"
-location: "L25"
+community: "Community 207"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_207
 ---
 
 # turn
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:25)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:96)
 
 ```cpp
-    double turn[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
+  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_207

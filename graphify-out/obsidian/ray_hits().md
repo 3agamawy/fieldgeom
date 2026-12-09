@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 322"
-location: "L575"
+community: "Community 108"
+location: "L613"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_108
 ---
 
 # ray_hits()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:575](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:575)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:613](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:613)
 
 ```cpp
 bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<Interval>& t,
@@ -98,7 +98,7 @@ bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<In
       }
       const double reach = 1.01 * std::sqrt(half) + 1e-6;
 ```
-*… 19 more lines: [src/brep/kernel.cpp:575-673](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:575)*
+*… 19 more lines: [src/brep/kernel.cpp:613-711](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:613)*
 <!-- context:end -->
 
 ## Connections
@@ -106,7 +106,7 @@ bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<In
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_18]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
@@ -115,6 +115,6 @@ bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<In
 - [[roots()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqr_norm()]] - `calls` [INFERRED]
-- [[vector_77]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_108

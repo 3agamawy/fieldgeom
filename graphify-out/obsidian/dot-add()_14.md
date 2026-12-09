@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/pack.h"
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 171"
-location: "L35"
+community: "Community 155"
+location: "L353"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_171
+  - graphify/EXTRACTED
+  - community/Community_155
 ---
 
 # .add()
@@ -14,31 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Pack::add` · in [[pack.h]] · [apps/service/pack.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/pack.h:35)
+`fg::brep::PatchTracer::add` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:353)
 
 ```cpp
-  template <typename T>
-  void add(std::string_view name, std::string_view type, std::span<const T> values) {
-    arrays_.key(name).begin_object(true);
-    arrays_.key("type").text(type);
-    arrays_.key("offset").count(data_.size());
-    arrays_.key("count").count(values.size());
-    arrays_.end_object();
-    if (!values.empty()) {
-      data_.append(reinterpret_cast<const char*>(values.data()), values.size_bytes());
+  // Turns the samples of a piece into straight sides, as few as stay within kStray of them.
+  void add(std::vector<Sample>& piece) {
+    if (sense_ < 0.0) {
+      std::reverse(piece.begin(), piece.end());
+      for (std::size_t k = 0; k + 1 < piece.size(); ++k) {
+        piece[k].off = piece[k + 1].off;
+      }
     }
-    data_.resize((data_.size() + 7) / 8 * 8);
+    to_its_side(piece);
+    const auto first = static_cast<std::uint32_t>(f_.sides_.size());
+    simplify(piece, 0, piece.size() - 1);
+    const auto last = static_cast<std::uint32_t>(f_.sides_.size());
+    for (std::uint32_t i = first; i + 1 < last; ++i) {
+      f_.sides_[i].after = i + 1;
+      f_.sides_[i + 1].before = i;
+    }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonWriter]] - `references` [INFERRED]
-- [[Pack]] - `method` [EXTRACTED]
-- [[add_samples()]] - `calls` [INFERRED]
-- [[map_pack()]] - `calls` [INFERRED]
-- [[span_9]] - `references` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
-- [[surface_pack()]] - `calls` [INFERRED]
+- [[dot-run()_15]] - `calls` [EXTRACTED]
+- [[dot-simplify()]] - `calls` [EXTRACTED]
+- [[dot-to_its_side()]] - `calls` [EXTRACTED]
+- [[PatchTracer]] - `method` [EXTRACTED]
+- [[Sample_2]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_155

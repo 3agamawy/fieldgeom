@@ -5,7 +5,7 @@ community: "Community 94"
 location: "L65"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_94
 ---
 
@@ -40,8 +40,6 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_4]] - `calls` [INFERRED]
-- [[dot-surface()_3]] - `calls` [INFERRED]
 - [[dot-surface()_4]] - `calls` [INFERRED]
 - [[Face_36]] - `references` [EXTRACTED]
 - [[Model_30]] - `references` [EXTRACTED]
@@ -51,6 +49,5 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 - [[is_conic()]] - `calls` [INFERRED]
 - [[is_exact()_1]] - `calls` [EXTRACTED]
 - [[is_freeform()]] - `calls` [EXTRACTED]
-- [[make_stretch()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_94

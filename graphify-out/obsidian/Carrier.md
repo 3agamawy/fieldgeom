@@ -41,11 +41,11 @@ struct Carrier {
 - [[curves.h]] - `contains` [EXTRACTED]
 - [[f_3]] - `defines` [EXTRACTED]
 - [[fit()]] - `references` [EXTRACTED]
-- [[follow()]] - `references` [EXTRACTED]
+- [[follow()_1]] - `references` [EXTRACTED]
 - [[followed()]] - `references` [EXTRACTED]
 - [[k_6]] - `defines` [EXTRACTED]
 - [[kind_24]] - `defines` [EXTRACTED]
-- [[meet()]] - `references` [EXTRACTED]
+- [[meet()_1]] - `references` [EXTRACTED]
 - [[normal()]] - `references` [EXTRACTED]
 - [[outline()_1]] - `references` [EXTRACTED]
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
@@ -55,6 +55,6 @@ struct Carrier {
 - [[same()_2]] - `references` [EXTRACTED]
 - [[settle()_2]] - `references` [EXTRACTED]
 - [[touching_point()]] - `references` [EXTRACTED]
-- [[value()_1]] - `references` [EXTRACTED]
+- [[value()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

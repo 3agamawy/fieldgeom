@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 44 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 62 lines
 
 Recent commits:
 
+- 2026-12-08 · `2e9e35cc4` · bench: the freeform trial as it passed, and its result
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
@@ -30,7 +31,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (44 lines)
+> [!abstract]- Full source (62 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -76,6 +77,24 @@ Opening comment:
 >     -DFG_OUT=${CMAKE_CURRENT_BINARY_DIR}/empty_harness.json -P
 >     ${CMAKE_CURRENT_SOURCE_DIR}/check_empty_harness.cmake)
 > set_tests_properties(bench.empty_harness PROPERTIES LABELS unit)
+>
+> # The trial of docs/specs/FREEFORM_GPU.md. Built only when it is asked for by name.
+> if(FG_CUDA_ROOT AND FG_NVCC AND MSVC AND NOT CMAKE_CXX_COMPILER_ID STREQUAL "Clang")
+>   set(trial "${CMAKE_CURRENT_BINARY_DIR}/freeform_trial.cu.obj")
+>   add_custom_command(
+>     OUTPUT "${trial}"
+>     COMMAND
+>       "${FG_NVCC}" -c -std=c++20 -arch=${FG_CUDA_ARCH} -O3 -fmad=false -ftz=false -prec-div=true
+>       -prec-sqrt=true -Xcompiler "/MD,/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
+>       "${PROJECT_SOURCE_DIR}/include" -o "${trial}" "${CMAKE_CURRENT_SOURCE_DIR}/freeform_trial.cu"
+>     DEPENDS freeform_trial.cu freeform_trial.h
+>     COMMENT "Building the freeform trial"
+>     VERBATIM)
+>   add_executable(fg_freeform_trial EXCLUDE_FROM_ALL freeform_trial.cpp "${trial}")
+>   set_source_files_properties("${trial}" PROPERTIES EXTERNAL_OBJECT TRUE GENERATED TRUE)
+>   target_link_libraries(fg_freeform_trial PRIVATE fieldgeom::fieldgeom)
+>   fg_set_compiler_flags(fg_freeform_trial)
+> endif()
 > ```
 <!-- context:end -->
 

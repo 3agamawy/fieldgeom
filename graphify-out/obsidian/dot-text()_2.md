@@ -27,6 +27,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1003](vscode://file/C
 - [[Writer_1]] - `method` [EXTRACTED]
 - [[single()]] - `calls` [INFERRED]
 - [[single_unbalanced()]] - `calls` [INFERRED]
-- [[write_assembly()]] - `calls` [INFERRED]
+- [[write_assembly()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_232

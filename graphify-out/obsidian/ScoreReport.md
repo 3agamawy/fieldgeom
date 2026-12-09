@@ -29,7 +29,7 @@ struct ScoreReport {
 ## Connections
 - [[asked_1]] - `defines` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
-- [[open_5]] - `defines` [EXTRACTED]
+- [[open_4]] - `defines` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
 - [[seconds_1]] - `defines` [EXTRACTED]
 - [[settling]] - `defines` [EXTRACTED]

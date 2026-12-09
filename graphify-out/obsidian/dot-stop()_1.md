@@ -31,6 +31,6 @@ tags:
 ## Connections
 - [[dot-stop()]] - `calls` [EXTRACTED]
 - [[ServiceService()]] - `calls` [EXTRACTED]
-- [[impl__1]] - `method` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

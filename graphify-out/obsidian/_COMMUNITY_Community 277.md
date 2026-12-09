@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 15
 ---
 
 # Community 277
 
-**Members:** 8 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Cell]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[count_9]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[error_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[first_8]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[side_10]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_15]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_11]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_14]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[Score]] - code - include/fieldgeom/brep/brick_score.h
+- [[at_least]] - code - include/fieldgeom/brep/brick_score.h
+- [[ball_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[bound_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[clearance]] - code - include/fieldgeom/brep/brick_score.h
+- [[face_23]] - code - include/fieldgeom/brep/brick_score.h
+- [[gouging]] - code - include/fieldgeom/brep/brick_score.h
+- [[gx]] - code - include/fieldgeom/brep/brick_score.h
+- [[gy]] - code - include/fieldgeom/brep/brick_score.h
+- [[gz]] - code - include/fieldgeom/brep/brick_score.h
+- [[merge()]] - code - include/fieldgeom/brep/brick_score.h
+- [[nearer()]] - code - include/fieldgeom/brep/brick_score.h
+- [[pose_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[solid_9]] - code - include/fieldgeom/brep/brick_score.h
+- [[unsure_1]] - code - include/fieldgeom/brep/brick_score.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 6 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[Cell]] - degree 11, connects to 2 communities
+- [[Score]] - degree 29, connects to 9 communities
+- [[merge()]] - degree 4, connects to 2 communities
+- [[nearer()]] - degree 4, connects to 2 communities

@@ -1,0 +1,48 @@
+---
+source_file: "src/io/stl.cpp"
+type: "code"
+community: "Community 104"
+location: "L14"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_104
+---
+
+# Corners
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[stl.cpp]] · [src/io/stl.cpp:14](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/stl.cpp:14)
+
+```cpp
+class Corners {
+ public:
+  explicit Corners(TriangleMesh& mesh) : mesh_(mesh) {}
+  std::uint32_t add(const Vec3& p) {
+    const auto [it, fresh] =
+        seen_.try_emplace({p.x, p.y, p.z}, static_cast<std::uint32_t>(mesh_.points.size()));
+    if (fresh) mesh_.points.push_back(p);
+    return it->second;
+  }
+
+ private:
+  TriangleMesh& mesh_;
+  std::map<std::array<double, 3>, std::uint32_t> seen_;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-Corners()_1]] - `method` [EXTRACTED]
+- [[dot-add()_5]] - `method` [EXTRACTED]
+- [[TriangleMesh]] - `references` [EXTRACTED]
+- [[array_3]] - `references` [EXTRACTED]
+- [[map]] - `references` [EXTRACTED]
+- [[seen_]] - `defines` [EXTRACTED]
+- [[stl.cpp]] - `contains` [EXTRACTED]
+- [[triangle()]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_104

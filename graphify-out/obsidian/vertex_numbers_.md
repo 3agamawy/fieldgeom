@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1163"
+community: "Community 176"
+location: "L1145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_176
 ---
 
 # vertex_numbers_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1163](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1163)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1145](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1145)
 
 ```cpp
   std::vector<std::uint32_t> vertex_numbers_;
@@ -24,4 +24,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1163](vscode://file/C:
 ## Connections
 - [[Dump]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_176

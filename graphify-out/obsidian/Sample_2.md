@@ -27,7 +27,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_12]] - `references` [EXTRACTED]
+- [[dot-add()_14]] - `references` [EXTRACTED]
 - [[dot-settle()_2]] - `references` [EXTRACTED]
 - [[dot-simplify()]] - `references` [EXTRACTED]
 - [[dot-stray()]] - `references` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[e_1]] - `defines` [EXTRACTED]
 - [[f_1]] - `defines` [EXTRACTED]
 - [[g_1]] - `defines` [EXTRACTED]
-- [[off]] - `defines` [EXTRACTED]
+- [[off_2]] - `defines` [EXTRACTED]
 - [[t_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

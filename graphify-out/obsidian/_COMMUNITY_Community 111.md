@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 46
 ---
 
 # Community 111
 
-**Members:** 45 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_10]] - code - include/fieldgeom/brep/brick_score.h
+- [[dot-add()_11]] - code - include/fieldgeom/brep/brick_score.h
 - [[DesignScorer]] - code
 - [[FG_HD_1]] - code
 - [[FG_HD_MEMBER]] - code
@@ -24,12 +24,12 @@ Where its members come from:
 - [[PoseScore]] - code - include/fieldgeom/brep/brick_score.h
 - [[QuickPlace]] - code - include/fieldgeom/brep/brick_score.h
 - [[Saved]] - code - src/gpu/brick_engine.cu
-- [[View_3]] - code
+- [[View_4]] - code
 - [[add_pose()]] - code - include/fieldgeom/brep/brick_score.h
 - [[ask()_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[at_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[ball_1]] - code - include/fieldgeom/brep/brick_score.h
-- [[count_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[count]] - code - include/fieldgeom/brep/brick_score.h
 - [[design]] - code - include/fieldgeom/brep/brick_score.h
 - [[floor]] - code - include/fieldgeom/brep/brick_score.h
 - [[full_score()]] - code - include/fieldgeom/brep/brick_score.h
@@ -50,15 +50,16 @@ Where its members come from:
 - [[run]] - code - include/fieldgeom/brep/brick_score.h
 - [[score_design()]] - code - include/fieldgeom/brep/brick_score.h
 - [[score_pose()]] - code - include/fieldgeom/brep/brick_score.h
+- [[score_solid()]] - code - include/fieldgeom/brep/brick_score.h
 - [[turn_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[turn_2]] - code - include/fieldgeom/brep/brick_score.h
 - [[turn_of()]] - code - include/fieldgeom/brep/brick_score.h
 - [[uint32_t_6]] - code
 - [[uint32_t_7]] - code
 - [[vague]] - code - include/fieldgeom/brep/brick_score.h
-- [[x_2]] - code - include/fieldgeom/brep/brick_score.h
-- [[y_2]] - code - include/fieldgeom/brep/brick_score.h
-- [[z_3]] - code - include/fieldgeom/brep/brick_score.h
+- [[x_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[y_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[z_2]] - code - include/fieldgeom/brep/brick_score.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,25 +69,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 173]]
-- 8 edges to [[_COMMUNITY_Community 82]]
-- 7 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 86]]
-- 5 edges to [[_COMMUNITY_Community 301]]
+- 14 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 277]]
+- 4 edges to [[_COMMUNITY_Community 223]]
 - 3 edges to [[_COMMUNITY_Community 69]]
 - 3 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 223]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
 - [[Pose]] - degree 21, connects to 8 communities
-- [[score_pose()]] - degree 15, connects to 5 communities
-- [[add_pose()]] - degree 8, connects to 5 communities
 - [[full_score()]] - degree 14, connects to 4 communities
-- [[PoseScore]] - degree 13, connects to 3 communities
+- [[score_solid()]] - degree 11, connects to 4 communities
+- [[add_pose()]] - degree 7, connects to 4 communities
+- [[score_pose()]] - degree 14, connects to 3 communities

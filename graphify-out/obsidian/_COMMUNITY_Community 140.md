@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 31
 ---
 
 # Community 140
 
-**Members:** 24 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-source()]] - code - include/fieldgeom/compile/formula.h
-- [[Edge_7]] - code
-- [[Formula]] - code - include/fieldgeom/compile/formula.h
-- [[From]] - code - include/fieldgeom/compile/formula.h
-- [[Shape_1]] - code - include/fieldgeom/compile/formula.h
-- [[at_4]] - code - include/fieldgeom/compile/formula.h
-- [[cell_2]] - code - include/fieldgeom/compile/formula.h
-- [[centre]] - code - include/fieldgeom/compile/formula.h
-- [[edges_4]] - code - include/fieldgeom/compile/formula.h
-- [[face_6]] - code - include/fieldgeom/compile/formula.h
-- [[grown]] - code - include/fieldgeom/compile/formula.h
-- [[k]] - code - include/fieldgeom/compile/formula.h
-- [[kPlateFrom]] - code - include/fieldgeom/compile/formula.h
-- [[kind_9]] - code - include/fieldgeom/compile/formula.h
-- [[leaf_5]] - code - include/fieldgeom/compile/formula.h
-- [[plates_1]] - code - include/fieldgeom/compile/formula.h
-- [[round]] - code - include/fieldgeom/compile/formula.h
-- [[shapes]] - code - include/fieldgeom/compile/formula.h
-- [[spaces]] - code - include/fieldgeom/compile/formula.h
-- [[steps]] - code - include/fieldgeom/compile/formula.h
-- [[turn_3]] - code - include/fieldgeom/compile/formula.h
-- [[uint32_t_17]] - code
-- [[vector_24]] - code
-- [[with_edges]] - code - include/fieldgeom/compile/formula.h
+- [[dot-across()_1]] - code - bench/freeform_trial.cpp
+- [[dot-add()_12]] - code - bench/freeform_trial.cpp
+- [[dot-around()_1]] - code - bench/freeform_trial.cpp
+- [[dot-cut()]] - code - bench/freeform_trial.cpp
+- [[dot-derived()_1]] - code - bench/freeform_trial.cpp
+- [[dot-down()_1]] - code - bench/freeform_trial.cpp
+- [[dot-fit()]] - code - bench/freeform_trial.cpp
+- [[dot-grow()_3]] - code - bench/freeform_trial.cpp
+- [[dot-part()]] - code - bench/freeform_trial.cpp
+- [[dot-product()_1]] - code - bench/freeform_trial.cpp
+- [[dot-spread()]] - code - bench/freeform_trial.cpp
+- [[dot-up()_1]] - code - bench/freeform_trial.cpp
+- [[Box_2]] - code - bench/freeform_trial.cpp
+- [[Cubic]] - code - bench/freeform_trial.cpp
+- [[Leaf_4]] - code
+- [[Part_8]] - code
+- [[PatchExport_1]] - code - bench/freeform_trial.cpp
+- [[Range_2]] - code - bench/freeform_trial.cpp
+- [[c_2]] - code - bench/freeform_trial.cpp
+- [[hi_1]] - code - bench/freeform_trial.cpp
+- [[kDeepest]] - code - bench/freeform_trial.cpp
+- [[kFit]] - code - bench/freeform_trial.cpp
+- [[kMost_2]] - code - bench/freeform_trial.cpp
+- [[kUneven]] - code - bench/freeform_trial.cpp
+- [[lo_1]] - code - bench/freeform_trial.cpp
+- [[middle]] - code - bench/freeform_trial.cpp
+- [[off_1]] - code - bench/freeform_trial.cpp
+- [[span_8]] - code
+- [[uint32_t_16]] - code
+- [[vector_20]] - code
+- [[with]] - code - bench/freeform_trial.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,13 +54,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 214]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 222]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 286]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[Formula]] - degree 19, connects to 3 communities
-- [[From]] - degree 7, connects to 1 community
-- [[dot-source()]] - degree 4, connects to 1 community
+- [[PatchExport_1]] - degree 22, connects to 3 communities
+- [[dot-cut()]] - degree 18, connects to 2 communities
+- [[dot-add()_12]] - degree 10, connects to 2 communities
+- [[dot-part()]] - degree 7, connects to 2 communities
+- [[dot-fit()]] - degree 5, connects to 2 communities

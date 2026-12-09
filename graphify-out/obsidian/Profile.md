@@ -28,21 +28,21 @@ struct Profile {
 <!-- context:end -->
 
 ## Connections
-- [[Side_2]] - `references` [EXTRACTED]
+- [[Side_3]] - `references` [EXTRACTED]
 - [[Touching]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[arc_frame()]] - `references` [EXTRACTED]
 - [[corners_2]] - `defines` [EXTRACTED]
 - [[draw_out()]] - `references` [EXTRACTED]
 - [[drawn_out()]] - `references` [EXTRACTED]
-- [[function_5]] - `references` [EXTRACTED]
+- [[function_1]] - `references` [EXTRACTED]
 - [[in_plane()_1]] - `references` [EXTRACTED]
 - [[inside_1]] - `defines` [EXTRACTED]
 - [[regions]] - `defines` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sides]] - `defines` [EXTRACTED]
 - [[sweep_of()]] - `references` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_196

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 320"
 location: "L452"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_320
 ---
 
 # ring_point()
@@ -44,7 +44,7 @@ Vec3 ring_point(const SurfaceGeom& g, const Vec3& p, int ring, int sixths) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [INFERRED]
 - [[to_local_1]] - `calls` [INFERRED]
-- [[to_world()]] - `calls` [INFERRED]
+- [[to_world()_1]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_320

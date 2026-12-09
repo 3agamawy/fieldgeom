@@ -42,11 +42,11 @@ struct Later {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_10]] - `method` [EXTRACTED]
+- [[dot-add()_11]] - `method` [EXTRACTED]
 - [[Saved]] - `references` [EXTRACTED]
 - [[ball_1]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[count_1]] - `defines` [EXTRACTED]
+- [[count]] - `defines` [EXTRACTED]
 - [[floor]] - `defines` [EXTRACTED]
 - [[kMost]] - `defines` [EXTRACTED]
 - [[least]] - `defines` [EXTRACTED]

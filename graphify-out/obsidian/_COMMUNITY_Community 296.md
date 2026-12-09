@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Community 296
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Found]] - code - src/brep/patch.cpp
-- [[at_23]] - code - src/brep/patch.cpp
-- [[hi_11]] - code - src/brep/patch.cpp
-- [[lo_12]] - code - src/brep/patch.cpp
-- [[normal_4]] - code - src/brep/patch.cpp
-- [[side_11]] - code - src/brep/patch.cpp
-- [[u_3]] - code - src/brep/patch.cpp
-- [[v_6]] - code - src/brep/patch.cpp
+- [[PlacedScene]] - code - include/fieldgeom/api/simulate.h
+- [[Scene_16]] - code
+- [[Simulation]] - code - include/fieldgeom/api/simulate.h
+- [[around_2]] - code - include/fieldgeom/api/simulate.h
+- [[at_24]] - code - include/fieldgeom/api/simulate.h
+- [[by_faces]] - code - include/fieldgeom/api/simulate.h
+- [[motions_3]] - code - include/fieldgeom/api/simulate.h
+- [[part_12]] - code - include/fieldgeom/api/simulate.h
+- [[scene_17]] - code - include/fieldgeom/api/simulate.h
+- [[shared_ptr_20]] - code
+- [[sizes]] - code - include/fieldgeom/api/simulate.h
+- [[string_63]] - code
+- [[tolerance_2]] - code - include/fieldgeom/api/simulate.h
+- [[values_1]] - code - include/fieldgeom/api/simulate.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 190]]
+- 3 edges to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 343]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[Found]] - degree 11, connects to 3 communities
+- [[Simulation]] - degree 19, connects to 6 communities
+- [[PlacedScene]] - degree 7, connects to 2 communities
+- [[string_63]] - degree 2, connects to 1 community

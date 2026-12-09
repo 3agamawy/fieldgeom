@@ -20,27 +20,27 @@ Where its members come from:
 - [[Simulator]] - code - src/api/simulator.h
 - [[Solid_1]] - code - src/api/simulator.h
 - [[Stands]] - code - src/api/simulator.h
-- [[at_3]] - code - src/api/simulator.h
+- [[at_4]] - code - src/api/simulator.h
 - [[bricks_1]] - code - src/api/simulator.h
 - [[cards]] - code - src/api/simulator.h
 - [[cards_]] - code - src/api/simulator.h
 - [[gpu_]] - code - src/api/simulator.h
-- [[leaf_4]] - code - src/api/simulator.h
+- [[leaf_3]] - code - src/api/simulator.h
 - [[lost_]] - code - src/api/simulator.h
 - [[map_1]] - code
 - [[motions_]] - code - src/api/simulator.h
-- [[mutex_1]] - code
+- [[mutex]] - code
 - [[mutex_]] - code - src/api/simulator.h
-- [[program_3]] - code - src/api/simulator.h
+- [[program_2]] - code - src/api/simulator.h
 - [[set_1]] - code - src/api/simulator.h
 - [[set_2]] - code - src/api/simulator.h
-- [[shared_ptr_7]] - code
-- [[slack_2]] - code - src/api/simulator.h
+- [[shared_ptr_5]] - code
+- [[slack_1]] - code - src/api/simulator.h
 - [[solids_]] - code - src/api/simulator.h
 - [[standing_]] - code - src/api/simulator.h
-- [[uint32_t_15]] - code
-- [[unique_ptr_5]] - code
-- [[vector_22]] - code
+- [[uint32_t_14]] - code
+- [[unique_ptr_3]] - code
+- [[vector_19]] - code
 - [[what]] - code - src/api/simulator.h
 
 ## Live Query (requires Dataview plugin)
@@ -51,15 +51,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 150]]
+- 7 edges to [[_COMMUNITY_Community 150]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 224]]
 - 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[Simulator]] - degree 24, connects to 4 communities
-- [[Stands]] - degree 13, connects to 4 communities
+- [[Simulator]] - degree 24, connects to 3 communities
+- [[Stands]] - degree 13, connects to 3 communities
 - [[Solid_1]] - degree 10, connects to 2 communities

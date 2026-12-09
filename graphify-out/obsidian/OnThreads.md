@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 89"
-location: "L615"
+location: "L636"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:615](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:615)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:636](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:636)
 
 ```cpp
 // Runs the steps of brick_tree.h on the processor's threads.
@@ -98,13 +98,13 @@ class OnThreads {
   const T* put(Array<T>& to, const std::vector<T>& from) const {
     to.all() = from;
 ```
-*… 35 more lines: [src/brep/bricks_build.cpp:614-728](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:614)*
+*… 35 more lines: [src/brep/bricks_build.cpp:635-749](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:635)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Array()_2]] - `references` [EXTRACTED]
 - [[dot-OnThreads()]] - `method` [EXTRACTED]
-- [[dot-copy()_1]] - `method` [EXTRACTED]
+- [[dot-copy()_2]] - `method` [EXTRACTED]
 - [[dot-fail()_3]] - `method` [EXTRACTED]
 - [[dot-ok()]] - `method` [EXTRACTED]
 - [[dot-operator=()]] - `method` [EXTRACTED]
@@ -123,13 +123,13 @@ class OnThreads {
 - [[mutex__6]] - `defines` [EXTRACTED]
 - [[pool_]] - `defines` [EXTRACTED]
 - [[round_]] - `defines` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
+- [[size_t_52]] - `references` [EXTRACTED]
 - [[start_]] - `defines` [EXTRACTED]
 - [[stop_]] - `defines` [EXTRACTED]
-- [[string_104]] - `references` [EXTRACTED]
+- [[string_107]] - `references` [EXTRACTED]
 - [[thread_2]] - `references` [EXTRACTED]
 - [[uint64_t_44]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 - [[why__2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

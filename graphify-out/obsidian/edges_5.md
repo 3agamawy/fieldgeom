@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 21"
-location: "L196"
+community: "Community 211"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_211
 ---
 
 # edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:196](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:196)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:92)
 
 ```cpp
-  std::vector<Edge> edges;
+  const Edge* edges = nullptr;  // null: they are not known (formula_edges.h)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_211

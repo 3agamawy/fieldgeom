@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 144"
+community: "Community 67"
 location: "L87"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_144
+  - community/Community_67
 ---
 
 # S8: an importer cannot skip an entity silently: used + ignored + reported must add up
@@ -36,4 +36,4 @@ Groups it belongs to:
 - [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - `semantically_similar_to` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_144
+#graphify/rationale #graphify/INFERRED #community/Community_67

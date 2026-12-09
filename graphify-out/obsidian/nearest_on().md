@@ -2,7 +2,7 @@
 source_file: "src/brep/kernel.cpp"
 type: "code"
 community: "Community 108"
-location: "L306"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:306](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:306)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:344](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:344)
 
 ```cpp
 Nearest nearest_on(const Stretch& st, const Vec3& p) {
@@ -34,9 +34,12 @@ Nearest nearest_on(const Stretch& st, const Vec3& p) {
 - [[Nearest_2]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[edge()]] - `calls` [INFERRED]
+- [[expect_nearest()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[nearest_on_line()]] - `calls` [EXTRACTED]
+- [[side_by_nearest()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

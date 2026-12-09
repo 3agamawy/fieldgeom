@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 101"
-location: "L67"
+community: "Community 140"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_140
 ---
 
 # Box
@@ -14,14 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:67)
+`fg::brep::PatchExport::Box` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:72)
 
 ```cpp
-  Box,
+  struct Box {
+    float lo[3], hi[3];
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_3]] - `case_of` [EXTRACTED]
+- [[dot-add()_12]] - `references` [EXTRACTED]
+- [[dot-around()_1]] - `references` [EXTRACTED]
+- [[dot-cut()]] - `references` [EXTRACTED]
+- [[dot-grow()_3]] - `references` [EXTRACTED]
+- [[PatchExport_1]] - `contains` [EXTRACTED]
+- [[hi_1]] - `defines` [EXTRACTED]
+- [[lo_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_140

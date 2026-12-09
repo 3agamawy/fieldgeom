@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 56"
+community: "Community 284"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_284
 ---
 
 # numeric
@@ -18,8 +18,10 @@ tags:
 
 ## Connections
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
+- [[freeform_trial.cpp]] - `imports` [EXTRACTED]
+- [[patch_pieces.cpp]] - `imports` [EXTRACTED]
 - [[patch_trim.cpp]] - `imports` [EXTRACTED]
 - [[reader_assembly.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_56
+#graphify/concept #graphify/EXTRACTED #community/Community_284

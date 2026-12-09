@@ -19,7 +19,7 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:105](vscode://file
 ```cpp
   std::uint32_t curve;  // in PartsT::curves
   std::uint32_t name;   // the face a cell's entry names
-  std::uint32_t by;     // a point: the curves that end there, in PartsT::ends
+  std::uint32_t by;     // a point: the curves that end there, in PartsT::ends. Patch: its tree
 ```
 <!-- context:end -->
 

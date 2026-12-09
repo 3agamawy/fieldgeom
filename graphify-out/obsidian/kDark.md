@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 203"
-location: "L61"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:61)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:58)
 
 ```cpp
   kRedo,  // a box with something in it that float32 cannot answer: near it the point is redone
-  kDark   // a box around a face that nobody can evaluate: near it nothing is known
-};
+  kDark,  // a box around a face that nobody can evaluate: near it nothing is known
 ```
 <!-- context:end -->
 

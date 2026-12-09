@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[State_2]] - code - include/fieldgeom/prim/formula.h
+- [[State_3]] - code - include/fieldgeom/prim/formula.h
 - [[kExact]] - code - include/fieldgeom/prim/formula.h
 - [[kNothing_1]] - code - include/fieldgeom/prim/formula.h
 - [[kSide]] - code - include/fieldgeom/prim/formula.h
@@ -30,4 +30,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 163]]
 
 ## Top bridge nodes
-- [[State_2]] - degree 4, connects to 1 community
+- [[State_3]] - degree 4, connects to 1 community

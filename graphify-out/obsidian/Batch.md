@@ -22,6 +22,7 @@ struct Batch {
   Plan plan;
   PartsT<float> parts;
   PartsT<double> exact;
+  Patches patches;
   // The parents.
   const Place* parent;
   const float* parent_upper;
@@ -74,31 +75,30 @@ struct Batch {
     o.start(centre(child), static_cast<float>(half_of(plan, place[child].level) * (1.0 + 1e-6)));
   }
 
-  FG_HD bool use_stays(u32 child, const P<float>& c, float h, const Corners<float>& at,
-                       u32 id) const {
-    const UseT<float>& u = parts.uses[id];
-    const CurveT<float>& k = parts.curves[u.curve];
-    const float T = cell[child].upper + 2.0F * h;
-    const NearT<float> n = near_to(k, u.n, c);
-    if (k.kind == kDark) {
-      return n.dist - k.err <= T + static_cast<float>(plan.slack) + 0.01F;
-    }
-    return !(n.dist - k.err - k.off > T + pad(k.err)) && span(k, c, h) != kNone &&
-           !(k.kind == kPoint && beaten(parts, u, c, h)) && !at.beats(c, k, n.x, pad(k.err));
+  template <class Limit, class See>
+  FG_HD bool pieces_of(const UseT<float>& u, u32 child, int tries, const Limit& limit,
+                       const See& see) const {
+    const P<double> c = centre_of(plan, place[child]);
+    return each_piece(patches, u.by, plan.mid.x + c.x, plan.mid.y + c.y, plan.mid.z + c.z,
+                      {0.0F, 0.0F, 0.0F}, 0.0F, tries, limit, see);
   }
-  FG_HD void feet(u32 s, const FaceT<float>& f, Corners<float>& o) const {
-    Corners<float> at;
-    corners(seg_of[s], at);
-    feet_of(f, at, seg[s].q, H(seg_of[s]), seg[s].wide, o);
-    o.measure(rim[s]);
-  }
-  FG_HD bool vote_stays(u32 s, const Corners<float>& at, u32 id) const {
-    const FaceSum& f = seg[s];
-    const UseT<float>& u = parts.uses[id];
-    const CurveT<float>& k = parts.curves[u.curve];
-    const NearT<float> n = near_to(k, u.n, f.q);
+  // A place of a part of a freeform face, nearer than `reach` to the centre of a child and about
+  // the nearest. A little nearer is not worth a longer search. Without one, far is `reach`.
+  struct OnPatch {
+    float far;
+    P<float> x;
+  };
+  FG_HD OnPatch on_patch(const UseT<float>& u, u32 child, float reach) const {
+    const P<float> at = centre(child);
+    const float little = 0.25F * H(child);
+    OnPatch o{reach, at};
+    float limit = reach;
+    pieces_of(
+        u, child, kTriesToFind, [&limit] { return limit; },
+        [&](const PatchFootF& f) {
+          if (f.told == kHere && f.far < o.far) {
 ```
-*… 120 more lines: [include/fieldgeom/brep/brick_tree.h:148-347](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:148)*
+*… 163 more lines: [include/fieldgeom/brep/brick_tree.h:148-390](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:148)*
 <!-- context:end -->
 
 ## Connections
@@ -110,8 +110,11 @@ struct Batch {
 - [[dot-faces_from()]] - `method` [EXTRACTED]
 - [[dot-feet()]] - `method` [EXTRACTED]
 - [[dot-is_open()]] - `method` [EXTRACTED]
+- [[dot-on_patch()]] - `method` [EXTRACTED]
 - [[dot-pad()]] - `method` [EXTRACTED]
 - [[dot-parent_of()]] - `method` [EXTRACTED]
+- [[dot-patch_near()]] - `method` [EXTRACTED]
+- [[dot-pieces_of()]] - `method` [EXTRACTED]
 - [[dot-ref_of()]] - `method` [EXTRACTED]
 - [[dot-use_stays()]] - `method` [EXTRACTED]
 - [[dot-uses_from()]] - `method` [EXTRACTED]
@@ -122,21 +125,23 @@ struct Batch {
 - [[CellSum]] - `references` [EXTRACTED]
 - [[FaceSum]] - `references` [EXTRACTED]
 - [[Fate]] - `references` [EXTRACTED]
+- [[OnPatch]] - `contains` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
+- [[Patches]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[VoteSum]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[cell_4]] - `defines` [EXTRACTED]
+- [[cell_5]] - `defines` [EXTRACTED]
 - [[exact_6]] - `defines` [EXTRACTED]
-- [[face_29]] - `defines` [EXTRACTED]
+- [[face_28]] - `defines` [EXTRACTED]
 - [[face0_1]] - `defines` [EXTRACTED]
 - [[fate_1]] - `defines` [EXTRACTED]
 - [[item]] - `defines` [EXTRACTED]
 - [[item0]] - `defines` [EXTRACTED]
 - [[item_of]] - `defines` [EXTRACTED]
 - [[keep]] - `defines` [EXTRACTED]
-- [[left_3]] - `defines` [EXTRACTED]
+- [[left_2]] - `defines` [EXTRACTED]
 - [[new_face]] - `defines` [EXTRACTED]
 - [[new_limit]] - `defines` [EXTRACTED]
 - [[new_lower]] - `defines` [EXTRACTED]
@@ -147,19 +152,20 @@ struct Batch {
 - [[parent_2]] - `defines` [EXTRACTED]
 - [[parent_block]] - `defines` [EXTRACTED]
 - [[parent_upper]] - `defines` [EXTRACTED]
-- [[part_13]] - `defines` [EXTRACTED]
+- [[part_14]] - `defines` [EXTRACTED]
 - [[part0]] - `defines` [EXTRACTED]
 - [[part_of]] - `defines` [EXTRACTED]
-- [[parts_4]] - `defines` [EXTRACTED]
+- [[parts_5]] - `defines` [EXTRACTED]
+- [[patches_3]] - `defines` [EXTRACTED]
 - [[place_9]] - `defines` [EXTRACTED]
-- [[plan_1]] - `defines` [EXTRACTED]
+- [[plan_2]] - `defines` [EXTRACTED]
 - [[rim_1]] - `defines` [EXTRACTED]
 - [[seg]] - `defines` [EXTRACTED]
 - [[seg0]] - `defines` [EXTRACTED]
 - [[seg_of]] - `defines` [EXTRACTED]
 - [[stay]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[use_6]] - `defines` [EXTRACTED]
+- [[use_5]] - `defines` [EXTRACTED]
 - [[use0_1]] - `defines` [EXTRACTED]
 - [[vote_2]] - `defines` [EXTRACTED]
 - [[vote0_1]] - `defines` [EXTRACTED]

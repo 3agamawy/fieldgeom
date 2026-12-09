@@ -31,7 +31,7 @@ double sweep_of(const Profile& profile, const Side& s) {
 
 ## Connections
 - [[Profile]] - `references` [EXTRACTED]
-- [[Side_2]] - `references` [EXTRACTED]
+- [[Side_3]] - `references` [EXTRACTED]
 - [[arc_frame()]] - `calls` [EXTRACTED]
 - [[draw_out()]] - `calls` [EXTRACTED]
 - [[in_plane()_1]] - `calls` [EXTRACTED]

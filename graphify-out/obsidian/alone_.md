@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L781"
+location: "L835"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:781](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:781)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:835](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:835)
 
 ```text
   bool alone_ = false;  // one solid, where it was read

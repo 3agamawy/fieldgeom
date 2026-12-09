@@ -22,6 +22,6 @@ in [[shell_test.cpp]] · [tests/shell_test.cpp:40](vscode://file/C:/Users/3agama
 <!-- context:end -->
 
 ## Connections
-- [[Side_2]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_196

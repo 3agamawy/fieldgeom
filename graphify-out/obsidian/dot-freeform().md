@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 72"
-location: "L684"
+community: "Community 157"
+location: "L570"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_157
 ---
 
 # .freeform()
@@ -14,61 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:684](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:684)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:570](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:570)
 
 ```cpp
-  // Prepares a freeform face. Returns why it cannot be evaluated, or nothing. The box is set as
-  // soon as the surface is known. `inner` is what inner_uses says, use by use.
-  std::string freeform(const Face& face, const std::vector<char>& inner, PFace& f) {
-    PatchSurface surface;
-    if (const char* why = patches_of(m, face, surface)) {
-      return std::string("its surface ") + why;
+  // A freeform face is a set of pieces. What no piece stands for is a box: where that may be
+  // nearest, the reference is asked.
+  void freeform(const PFace& f) {
+    cut_into_pieces(*f.free, d_.flip * f.sense, mid_, norm(d_.info.bounds.hi - d_.info.bounds.lo),
+                    pieces_);
+    for (const PartOfFace& p : pieces_.parts) {
+      const std::uint32_t k = box(brick::kPatch, p.box);
+      t_.curves[k].off = p.error + brick::kPatchSlope;
+      const std::uint32_t at = use(k, {}, f.model_face);
+      t_.uses[at].by = p.tree;
+      t_.entries.push_back(at);
     }
-    bool first = true;
-    for (const Control& c : surface.points) {
-      const Vec3 p{c.x / c.w, c.y / c.w, c.z / c.w};
-      f.box = first ? Box3{p, p} : hull(f.box, Box3{p, p});
-      first = false;
+    for (const Box3& part : pieces_.rest) {
+      t_.entries.push_back(use(box(brick::kRedo, part), {}, f.model_face));
     }
-    f.boxed = f.box.is_finite();
-    std::vector<BoundaryRun> runs;
-    std::size_t use = 0;
-    for (const Loop& loop : face.loops) {
-      for (const CoEdge& ce : loop.coedges) {
-        if (inner[use++] != 0) {
-          continue;
-        }
-        const Edge& e = m.edges[ce.edge];
-        const double from = ce.reversed ? e.t1 : e.t0;
-        const double to = ce.reversed ? e.t0 : e.t1;
-        runs.push_back({[this, &e, from, to](double t, Vec3& out) {
-                          return point_on(m, e, from + (to - from) * t, out) && is_finite(out);
-                        },
-                        steps_along(m, e)});
-      }
-    }
-    const auto made = std::make_shared<PatchFace>();
-    if (const char* why = made->build(std::move(surface), f.sense, runs, d.info.tolerance)) {
-      return std::string("its boundary ") + why;
-    }
-    f.box = made->box();
-    f.parts = made->boxes(64);
-    f.free = made;
-    return {};
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-is_finite()]] - `calls` [INFERRED]
-- [[dot-run()_4]] - `calls` [EXTRACTED]
-- [[Builder_2]] - `method` [EXTRACTED]
-- [[Face_7]] - `references` [EXTRACTED]
+- [[dot-all()_1]] - `calls` [EXTRACTED]
+- [[dot-box()]] - `calls` [EXTRACTED]
+- [[dot-use()_4]] - `calls` [EXTRACTED]
+- [[Filler]] - `method` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
-- [[patches_of()]] - `calls` [INFERRED]
-- [[point_on()]] - `calls` [INFERRED]
-- [[steps_along()]] - `calls` [INFERRED]
-- [[string_20]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[cut_into_pieces()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_157

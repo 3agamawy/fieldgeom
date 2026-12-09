@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Engine_5]] - code
 - [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_18]] - code
+- [[Scene_13]] - code
 - [[data()_1]] - code - tests/cli_test.cpp
 - [[engine_6]] - code - tests/cli_test.cpp
 - [[fresh_folder()]] - code - tests/cli_test.cpp
@@ -25,11 +25,11 @@ Where its members come from:
 - [[load_path()]] - code - tests/cli_test.cpp
 - [[path_6]] - code
 - [[read_file()_1]] - code - tests/cli_test.cpp
-- [[scene_19]] - code - tests/cli_test.cpp
+- [[scene_14]] - code - tests/cli_test.cpp
 - [[shape()_1]] - code - tests/cli_test.cpp
-- [[shared_ptr_19]] - code
+- [[shared_ptr_15]] - code
 - [[string_46]] - code
-- [[unique_ptr_10]] - code
+- [[unique_ptr_8]] - code
 - [[without_a_box()]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)

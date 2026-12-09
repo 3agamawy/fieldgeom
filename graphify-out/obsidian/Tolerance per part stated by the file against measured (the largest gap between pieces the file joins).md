@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 293"
+community: "Community 204"
 location: "L509"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_293
+  - community/Community_204
 ---
 
 # Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins)
@@ -50,4 +50,4 @@ const towardsViewer = (n) => n[0] * cam.rot[6] + n[1] * cam.rot[7] + n[2] * cam.
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_293
+#graphify/concept #graphify/INFERRED #community/Community_204

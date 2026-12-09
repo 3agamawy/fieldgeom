@@ -29,10 +29,10 @@ struct VoteSum {
 - [[Anchors]] - `references` [EXTRACTED]
 - [[Batch]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[in]] - `defines` [EXTRACTED]
+- [[in_1]] - `defines` [EXTRACTED]
 - [[lowest]] - `defines` [EXTRACTED]
 - [[near_3]] - `defines` [EXTRACTED]
-- [[nearest_4]] - `defines` [EXTRACTED]
+- [[nearest_3]] - `defines` [EXTRACTED]
 - [[out_2]] - `defines` [EXTRACTED]
 - [[tau]] - `defines` [EXTRACTED]
 

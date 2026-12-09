@@ -1,12 +1,12 @@
 ---
-source_file: "tests/service_test.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 43"
+community: "Community 82"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_82
 ---
 
 # step()
@@ -14,20 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:38)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:38)
 
-```cpp
-std::string step(const std::string& name) {
-  return slurp(std::string(FG_TEST_DATA_DIR) + "/step/" + name);
+```text
+template <class F>
+__global__ void step(F f, unsigned from, unsigned n) {
+  const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+  if (i < n) {
+    f(from + i);
+  }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-load()_2]] - `calls` [EXTRACTED]
-- [[TEST_F()]] - `calls` [EXTRACTED]
-- [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[slurp()]] - `calls` [EXTRACTED]
-- [[string_73]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_82

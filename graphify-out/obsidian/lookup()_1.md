@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L640"
+location: "L662"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:640](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:640)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:662](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:662)
 
 ```cpp
 // The answer at a point of the world. Outside the cube the reference is asked.
@@ -26,17 +26,17 @@ FG_HD Answer lookup(const View& view, double px, double py, double pz) {
   const Cell& cell = view.cells[at];
   const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
              static_cast<float>(pz - cell.z)};
-  const Answer o = evaluate(cell, view.words, p, view.allow, view.slack);
+  const Answer o = evaluate(view, cell, p);
   return o.state == kSideOpen ? settle_side(view, px, py, pz, o) : o;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_4]] - `calls` [EXTRACTED]
+- [[evaluate()_5]] - `calls` [EXTRACTED]
 - [[settle_side()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

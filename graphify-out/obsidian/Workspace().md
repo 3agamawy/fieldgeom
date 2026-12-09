@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 259"
-location: "L64"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:64](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:64)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:95](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:95)
 
 ```text
 export function Workspace({ model, addMap, fail }: {
@@ -44,7 +44,6 @@ export function Workspace({ model, addMap, fail }: {
   const [mapping, setMapping] = useState<Progress | null>(null);
   const [range, setRange] = useState(0.1);
   const [typed, setTyped] = useState('');
-  const stopSolid = useRef<AbortController>(null);
   const stopMap = useRef<AbortController>(null);
   const known = useRef(1);  // faces asked for so far, and one
 
@@ -61,23 +60,22 @@ export function Workspace({ model, addMap, fail }: {
   const wrong = (e: unknown) => fail((e as Error).message);
 
   const draw = async () => {
-    stopSolid.current?.abort();
-    const stop = (stopSolid.current = new AbortController());
-    setDrawing({ state: 'running', stage: 'starting', fraction: 0, failure: '' });
+    const d = drawingOf(model);
+    d.watch = setDrawing;
+    if (!d.done) setDrawing(d.progress);
     try {
-      const r = solids.get(model) ?? (await finished(api.surface(model), stop.signal, setDrawing));
-      if (r && !stop.signal.aborted) {
-        solids.set(model, r);
-        port.current?.setSolid(r);
+      const r = await d.solid;
+      if (r && port.current) {
+        port.current.setSolid(r);
         setSolid(r);
         const at = openedAt.get(model);
-        if (at !== undefined) requestAnimationFrame(() => setTimes((t) => (t.solid ? t : { ...t, solid: performance.now() - at })));
+        if (at !== undefined) setTimes((t) => ({ ...t, solid: d.done! - at }));
         await learn();
       }
     } catch (e) {
-      if (!stop.signal.aborted) wrong(e);
+      if (port.current && !d.stop.signal.aborted) wrong(e);
     } finally {
-      if (stopSolid.current === stop) setDrawing(null);
+      if (port.current) setDrawing(null);
     }
   };
 
@@ -97,8 +95,10 @@ export function Workspace({ model, addMap, fail }: {
       setView(v);
       const at = openedAt.get(model);
       if (at !== undefined) requestAnimationFrame(() => setTimes((t) => ({ ...t, outline: performance.now() - at })));
+      if (v.field.solid) void draw();
+    }, wrong);
 ```
-*… 231 more lines: [apps/web/src/workspace.tsx:64-374](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:64)*
+*… 230 more lines: [apps/web/src/workspace.tsx:95-404](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:95)*
 <!-- context:end -->
 
 ## Connections

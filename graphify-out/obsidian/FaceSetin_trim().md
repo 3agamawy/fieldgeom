@@ -41,7 +41,7 @@ Tri FaceSet::in_trim(std::uint32_t face, const Vec3& q) const {
 - [[Tri]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[foot_5]] - `calls` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[foot_6]] - `calls` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

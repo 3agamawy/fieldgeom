@@ -2,7 +2,7 @@
 source_file: "tests/kernel_test.cpp"
 type: "code"
 community: "Community 30"
-location: "L253"
+location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:253](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:253)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:273](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:273)
 
 ```cpp
 double poly(const std::vector<double>& c, double x) {
@@ -28,8 +28,8 @@ double poly(const std::vector<double>& c, double x) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_73]] - `references` [EXTRACTED]
+- [[vector_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

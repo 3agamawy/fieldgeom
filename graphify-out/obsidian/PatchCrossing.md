@@ -30,16 +30,16 @@ struct PatchCrossing {
 
 ## Connections
 - [[dot-leaf()_3]] - `references` [EXTRACTED]
-- [[dot-run()_12]] - `references` [EXTRACTED]
+- [[dot-run()_13]] - `references` [EXTRACTED]
 - [[Look]] - `references` [EXTRACTED]
 - [[PatchFacecrossings()]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_10]] - `defines` [EXTRACTED]
-- [[in_1]] - `defines` [EXTRACTED]
+- [[in_2]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[side_7]] - `defines` [EXTRACTED]
+- [[side_8]] - `defines` [EXTRACTED]
 - [[t_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

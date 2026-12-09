@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 20"
+community: "Community 38"
 location: "L645"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_38
 ---
 
 # .faces()
@@ -72,7 +72,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:645](vscode://file/C:/Users/3agamawy
 - [[dot-split()_1]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[normal()]] - `calls` [INFERRED]
-- [[unit()_4]] - `calls` [INFERRED]
-- [[value()_1]] - `calls` [INFERRED]
+- [[unit()_5]] - `calls` [INFERRED]
+- [[value()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_38

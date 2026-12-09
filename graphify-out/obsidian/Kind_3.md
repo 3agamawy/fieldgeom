@@ -41,7 +41,7 @@ enum class Kind : std::uint8_t {
 <!-- context:end -->
 
 ## Connections
-- [[Box_2]] - `case_of` [EXTRACTED]
+- [[Box_3]] - `case_of` [EXTRACTED]
 - [[Capsule]] - `case_of` [EXTRACTED]
 - [[Complement]] - `case_of` [EXTRACTED]
 - [[Cone]] - `case_of` [EXTRACTED]

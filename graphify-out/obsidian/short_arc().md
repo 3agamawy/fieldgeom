@@ -115,6 +115,6 @@ ShortArc short_arc(const PieceCurve& c, std::uint32_t index, double t0, double t
 - [[restricted()]] - `calls` [EXTRACTED]
 - [[split()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
-- [[uint32_t_65]] - `references` [EXTRACTED]
+- [[uint32_t_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 162"
-location: "L248"
+community: "Community 234"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_234
 ---
 
 # .Filler()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:248](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:248)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:249](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:249)
 
 ```cpp
   Filler(const FaceSet::Data& d, const Vec3& mid, brick::Tables& t) : d_(d), mid_(mid), t_(t) {}
@@ -24,8 +24,8 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:248](vscode://file/C:/User
 ## Connections
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
-- [[Tables_3]] - `references` [EXTRACTED]
+- [[Tables_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brick_tables()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_234

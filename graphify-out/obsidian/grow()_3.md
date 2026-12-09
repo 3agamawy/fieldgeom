@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L392"
+location: "L435"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,20 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:392](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:392)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:435](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:435)
 
 ```cpp
 // Builds the children of the parents [p0, p1). Cells that are done go into the tree, the others
 // into `next`.
 template <class Exec>
 void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<double>& exact,
-          const Level<Exec>& from, u32 p0, u32 p1, Level<Exec>& next, Tree<Exec>& tree) {
+          const Patches& patches, const Level<Exec>& from, u32 p0, u32 p1, Level<Exec>& next,
+          Tree<Exec>& tree) {
   using Counts = typename Exec::template Array<u32>;
   const u32 children = 8 * (p1 - p0);
   Batch b{};
   b.plan = plan;
   b.parts = parts;
   b.exact = exact;
+  b.patches = patches;
   b.parent = from.place.data();
   b.parent_upper = from.upper.data();
   b.parent_block = from.block.data();
@@ -93,12 +95,10 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
       }
       const NearT<float> n = near_to(curve, u.n, c);
       const float err = curve.err + curve.off;
-      s.upper = smaller(s.upper, n.dist + err);
-      s.near.offer(n.dist + err, n.x, err, b.plan.same);
-    }
-    b.item[i] = s;
+      if (curve.kind == kPatch) {
+        const float reach = smaller(s.upper, b.parent_upper[p] + 2.0F * b.H(child)) + b.pad(err);
 ```
-*… 323 more lines: [include/fieldgeom/brep/brick_tree.h:389-791](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:389)*
+*… 323 more lines: [include/fieldgeom/brep/brick_tree.h:432-834](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:432)*
 <!-- context:end -->
 
 ## Connections
@@ -110,6 +110,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 - [[dot-faces_from()]] - `calls` [INFERRED]
 - [[dot-feet()]] - `calls` [INFERRED]
 - [[dot-is_open()]] - `calls` [INFERRED]
+- [[dot-on_patch()]] - `calls` [INFERRED]
 - [[dot-pad()]] - `calls` [INFERRED]
 - [[dot-parent_of()]] - `calls` [INFERRED]
 - [[dot-ref_of()]] - `calls` [INFERRED]
@@ -120,6 +121,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 - [[dot-write()_3]] - `calls` [INFERRED]
 - [[Level]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
+- [[Patches]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]

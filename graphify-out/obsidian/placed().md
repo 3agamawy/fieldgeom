@@ -47,7 +47,7 @@ inline Placed placed(const View& view, const Frame3& at, const Box3& box) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Placed_2]] - `references` [EXTRACTED]
-- [[View_7]] - `references` [EXTRACTED]
+- [[View_9]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
 - [[placed()]] - `calls` [EXTRACTED]

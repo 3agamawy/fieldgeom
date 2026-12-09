@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 3"
+community: "Community 328"
 location: "L1337"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_328
 ---
 
 # Serialization: one canonical JSON document that always produces the same bytes
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1337](vscode://file/C:/Users/3agamawy/fie
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[The field graph is the design model parametric, editable, serializable, diffable]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_328

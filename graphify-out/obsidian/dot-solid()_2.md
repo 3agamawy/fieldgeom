@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 215"
+community: "Community 32"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_32
 ---
 
 # .solid()
@@ -29,7 +29,7 @@ in [[service.cpp]] · [apps/service/service.cpp:118](vscode://file/C:/Users/3aga
 - [[dot-Refused()]] - `calls` [EXTRACTED]
 - [[dot-scene()_1]] - `calls` [EXTRACTED]
 - [[Model_2]] - `method` [EXTRACTED]
-- [[Scene_17]] - `references` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
+- [[Scene_19]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/Community_32

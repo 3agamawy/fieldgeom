@@ -18,7 +18,7 @@ tags:
 > **Status:** early development. The engine reads STEP files and its own shape files, turns each part
 > into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
 > `fg probe` at any point, slices and surfaces in `fg view`. Freeform faces (B-spline surfaces and
-> surfaces of revolution and extrusion) are [[FREEFORM_1|read too]]. So are solids that
+> surfaces of revolution and extrusion) are read too (`docs/reports/FREEFORM.md`). So are solids that
 > touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
 > `fg simulate` and a Python package [[SIMULATE|run many toolpaths]] against a part and
 > its fixture.

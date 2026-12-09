@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 11"
-location: "L99"
+community: "Community 159"
+location: "L25"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_11
+  - graphify/EXTRACTED
+  - community/Community_159
 ---
 
 # axis
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:99)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:25)
 
 ```cpp
-  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
+  float axis[3];  // the direction of a line, the axis of a circle
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
-- [[curve()]] - `calls` [INFERRED]
-- [[face()]] - `calls` [INFERRED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_159

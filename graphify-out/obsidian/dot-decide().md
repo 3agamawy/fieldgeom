@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L289"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::decide` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:289](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:289)
+`fg::brep::brick::Batch::decide` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:332](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:332)
 
 ```cpp
   FG_HD Fate decide(u32 child, bool full) const {
@@ -64,7 +64,7 @@ tags:
 - [[dot-uses_from()]] - `calls` [EXTRACTED]
 - [[dot-write()_3]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
 - [[corner_of()]] - `calls` [EXTRACTED]
 - [[distance_error()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L563"
+location: "L585"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::std::uint32_t cell_of` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:563](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:563)
+`fg::brep::brick::std::uint32_t cell_of` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:585](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:585)
 
 ```cpp
 // The brick at a place given in whole steps of the finest level, as its place in View::cells.
@@ -35,9 +35,9 @@ FG_HD std::uint32_t cell_of(const View& view, std::uint32_t ix, std::uint32_t iy
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[uint32_t_75]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

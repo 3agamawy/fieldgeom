@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 215
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-close()_1]] - code - apps/service/service.cpp
-- [[dot-scene()_1]] - code - apps/service/service.cpp
-- [[dot-solid()_2]] - code - apps/service/service.cpp
-- [[dot-view()_2]] - code - apps/service/service.cpp
-- [[Model_2]] - code - apps/service/service.cpp
-- [[Scene_17]] - code
-- [[bytes_1]] - code - apps/service/service.cpp
-- [[id_9]] - code - apps/service/service.cpp
-- [[load_1]] - code - apps/service/service.cpp
-- [[mutex_11]] - code - apps/service/service.cpp
-- [[name_21]] - code - apps/service/service.cpp
-- [[put()]] - code - apps/service/service.cpp
-- [[table_1]] - code - apps/service/service.cpp
-- [[view_6]] - code - apps/service/service.cpp
-- [[view_json()]] - code - apps/service/service.cpp
+- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-name()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-name()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-ok()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-operator=()_5]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_4]] - code - include/fieldgeom/io/source.h
+- [[FileSource]] - code - include/fieldgeom/io/source.h
+- [[FileSourceread_at()]] - code - src/io/source.cpp
+- [[MemorySource]] - code - include/fieldgeom/io/source.h
+- [[MemorySourceread_at()]] - code - src/io/source.cpp
+- [[bytes__2]] - code - include/fieldgeom/io/source.h
+- [[file_]] - code - include/fieldgeom/io/source.h
+- [[size_t_22]] - code
+- [[span_16]] - code
+- [[string_37]] - code
+- [[uint64_t_18]] - code
+- [[uint64_t_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,19 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 171]]
-- 3 edges to [[_COMMUNITY_Community 240]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 266]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 316]]
 
 ## Top bridge nodes
-- [[Model_2]] - degree 30, connects to 6 communities
-- [[view_json()]] - degree 7, connects to 4 communities
-- [[put()]] - degree 5, connects to 4 communities
-- [[dot-scene()_1]] - degree 5, connects to 1 community
-- [[dot-solid()_2]] - degree 5, connects to 1 community
+- [[FileSource]] - degree 13, connects to 3 communities
+- [[MemorySource]] - degree 9, connects to 3 communities
+- [[FileSourceread_at()]] - degree 5, connects to 1 community
+- [[MemorySourceread_at()]] - degree 5, connects to 1 community
+- [[uint64_t_19]] - degree 3, connects to 1 community

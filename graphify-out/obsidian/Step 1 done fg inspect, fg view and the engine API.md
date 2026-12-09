@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 133"
+community: "Community 67"
 location: "L88"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_67
 ---
 
 # Step 1 done: fg inspect, fg view and the engine API
@@ -22,7 +22,7 @@ tags:
 > | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
 > | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
 > | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-> | **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
+> | **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_10\|formula]], [[SIMULATE\|simulations]], freeform faces (`docs/reports/FREEFORM.md`)) |
 
 Open in VS Code: [README.md:204](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:204)
 <!-- context:end -->
@@ -34,4 +34,4 @@ Open in VS Code: [README.md:204](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[reportsP1]] - `references` [EXTRACTED]
 - [[view()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_67

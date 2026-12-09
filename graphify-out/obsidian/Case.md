@@ -26,18 +26,18 @@ struct Case {
 <!-- context:end -->
 
 ## Connections
-- [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Params_1]] - `references` [EXTRACTED]
+- [[Shape_7]] - `references` [EXTRACTED]
 - [[at()]] - `references` [EXTRACTED]
 - [[cases()]] - `references` [EXTRACTED]
-- [[inside()_1]] - `references` [EXTRACTED]
-- [[k_1]] - `defines` [EXTRACTED]
+- [[inside()_2]] - `references` [EXTRACTED]
+- [[k]] - `defines` [EXTRACTED]
 - [[label()]] - `references` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[query_points()]] - `references` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
-- [[shape_8]] - `defines` [EXTRACTED]
-- [[size_3]] - `defines` [EXTRACTED]
+- [[shape_6]] - `defines` [EXTRACTED]
+- [[size_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

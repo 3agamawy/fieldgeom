@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 301"
-location: "L596"
+community: "Community 86"
+location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_86
 ---
 
 # side_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:596](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:596)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:618](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:618)
 
 ```cpp
 // The side of a point that could not tell it: 1 outside, -1 inside, 0 not found. No surface is
@@ -39,7 +39,7 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
     const Cell& cell = view.cells[index];
     const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
                static_cast<float>(pz - cell.z)};
-    at = evaluate(cell, view.words, p, view.allow, view.slack);
+    at = evaluate(view, cell, p);
     if (at.state == kCertified) {
       return !(size(at.value) > at.bound + view.slack) ? 0.0F : (at.value > 0.0F ? 1.0F : -1.0F);
     }
@@ -51,13 +51,12 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
 
 ## Connections
 - [[Answer]] - `references` [EXTRACTED]
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_4]] - `calls` [EXTRACTED]
+- [[evaluate()_5]] - `calls` [EXTRACTED]
 - [[lookup()]] - `calls` [INFERRED]
 - [[score_solid()]] - `calls` [INFERRED]
 - [[settle_side()]] - `calls` [EXTRACTED]
-- [[size()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_86

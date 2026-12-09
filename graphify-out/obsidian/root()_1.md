@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/brick_math.h"
 type: "code"
-community: "Community 86"
-location: "L144"
+community: "Community 324"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_324
 ---
 
 # root()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:144)
+in [[brick_math.h]] · [include/fieldgeom/brep/brick_math.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_math.h:31)
 
 ```cpp
 FG_HD float root(float x) { return sqrtf(x); }
@@ -23,9 +23,7 @@ FG_HD float root(float x) { return sqrtf(x); }
 
 ## Connections
 - [[FG_HD_4]] - `references` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[foot_of()]] - `calls` [EXTRACTED]
-- [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[brick_math.h]] - `contains` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_324

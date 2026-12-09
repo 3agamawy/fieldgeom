@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1132"
+community: "Community 176"
+location: "L1114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_176
 ---
 
 # .curve()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1132](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1132)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1114](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1114)
 
 ```cpp
   void curve(const Curve& c) {
@@ -46,13 +46,13 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1132](vscode://file/C:
 ## Connections
 - [[dot-edge()_1]] - `calls` [EXTRACTED]
 - [[dot-f64()]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
 - [[dot-known()]] - `calls` [EXTRACTED]
 - [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[dot-vec()]] - `calls` [EXTRACTED]
-- [[Curve_4]] - `references` [EXTRACTED]
+- [[Curve_5]] - `references` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_176

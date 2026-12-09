@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L114"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:114)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:123)
 
 ```cpp
 // A model whose only face is the whole surface.
@@ -35,7 +35,7 @@ Model alone(const BSplineSurface& s) {
 
 ## Connections
 - [[BSplineSurface]] - `references` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[TEST()_8]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 

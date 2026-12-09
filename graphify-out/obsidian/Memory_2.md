@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 263"
-location: "L136"
+community: "Community 308"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/Community_308
 ---
 
 # Memory
@@ -14,25 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:136)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:382](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:382)
 
-```cpp
-  struct Memory {
-    std::unordered_map<Vec3, std::uint32_t, Hash> index;
-    std::vector<eval::Sample> samples;
-  };
+```text
+struct Memory {
+  std::vector<void*> all;
+  bool bad = false;
+
+  ~Memory() {
+    for (void* m : all) {
+      cudaFree(m);
+    }
+  }
+  template <class T>
+  T* room(std::size_t n) {
+    void* m = nullptr;
+    bad = bad || cudaMalloc(&m, std::max<std::size_t>(n, 1) * sizeof(T)) != cudaSuccess;
+    all.push_back(m);
+    return static_cast<T*>(m);
+  }
+  template <class T>
+  const T* copy(const std::vector<T>& from) {
+    T* to = room<T>(from.size());
+    if (!bad && !from.empty()) {
+      bad = cudaMemcpy(to, from.data(), from.size() * sizeof(T), cudaMemcpyHostToDevice) !=
+            cudaSuccess;
+    }
+    return to;
+  }
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Field]] - `contains` [EXTRACTED]
-- [[Hash]] - `references` [EXTRACTED]
-- [[Sample_19]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[index_1]] - `defines` [EXTRACTED]
-- [[samples_5]] - `defines` [EXTRACTED]
-- [[uint32_t_76]] - `references` [EXTRACTED]
-- [[unordered_map_3]] - `references` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[dot-copy()_1]] - `method` [EXTRACTED]
+- [[dot-room()]] - `method` [EXTRACTED]
+- [[dot-~Memory()]] - `method` [EXTRACTED]
+- [[all_2]] - `defines` [EXTRACTED]
+- [[bad]] - `defines` [EXTRACTED]
+- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[vector_78]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_263
+#graphify/code #graphify/EXTRACTED #community/Community_308

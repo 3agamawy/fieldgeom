@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 284"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_284
 ---
 
 # patch_trim.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/patch_trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp) · 910 lines
+File [src/brep/patch_trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp) · 912 lines
 
 Recent commits:
 
+- 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 
 Opening comment:
@@ -39,7 +40,7 @@ Opening comment:
 // no special case, and an edge that the face uses twice can be left out.
 ```
 
-> [!abstract]- Full source (910 lines)
+> [!abstract]- Full source (912 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -660,13 +661,15 @@ Opening comment:
 > void PatchFace::finish() {
 >   const auto size = static_cast<std::size_t>(surface_.size());
 >   // Beyond the sides, on each of their four sides, the surface is all inside the face or all
->   // outside. What is outside is cut off, a little beyond the sides.
+>   // outside. What is outside is cut off, a little beyond the sides: so far that float32 can tell
+>   // the end from the sides (the bricks, patch_pieces.cpp).
 >   const double ends_lo[2] = {surface_.ku.front(), surface_.kv.front()};
 >   const double ends_hi[2] = {surface_.ku.back(), surface_.kv.back()};
 >   double lo[2] = {-kInf, -kInf};
 >   double hi[2] = {kInf, kInf};
+>   const double span = scale_[0] * (ends_hi[0] - ends_lo[0]) + scale_[1] * (ends_hi[1] - ends_lo[1]);
 >   for (int k = 0; k < 2 && !sides_.empty(); ++k) {
->     const double more = 4.0 * side_nodes_[0].band / scale_[k] + 1e-9 * (ends_hi[k] - ends_lo[k]);
+>     const double more = (4.0 * side_nodes_[0].band + 2.5e-7 * span) / scale_[k];
 >     const double from = side_nodes_[0].lo[k] - more;
 >     const double to = side_nodes_[0].hi[k] + more;
 >     const double other = 0.5 * (ends_lo[1 - k] + ends_hi[1 - k]);
@@ -973,4 +976,4 @@ Opening comment:
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[uneven()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_284

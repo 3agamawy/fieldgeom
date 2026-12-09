@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L243"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:243](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:243)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:244)
 
 ```cpp
 brick::P<double> flat(const Vec3& v) { return {v.x, v.y, v.z}; }
@@ -22,7 +22,7 @@ brick::P<double> flat(const Vec3& v) { return {v.x, v.y, v.z}; }
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_7]] - `calls` [EXTRACTED]
+- [[dot-add()_8]] - `calls` [EXTRACTED]
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]

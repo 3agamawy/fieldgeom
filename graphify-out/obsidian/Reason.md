@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 210"
-location: "L79"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Reason` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:79)
+`fg::brep::brick::Reason` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:77)
 
 ```cpp
 enum Reason : std::uint32_t { kTooLong = 1, kTooCoarse = 2 };  // the list, the arithmetic

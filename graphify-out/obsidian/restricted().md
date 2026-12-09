@@ -39,7 +39,7 @@ void restricted(const T* c, int n, double t0, double t1, T* out) {
 
 ## Connections
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_3]] - `calls` [EXTRACTED]
+- [[point_at()_4]] - `calls` [EXTRACTED]
 - [[short_arc()]] - `calls` [EXTRACTED]
 - [[split()]] - `calls` [EXTRACTED]
 - [[way_at()]] - `calls` [EXTRACTED]

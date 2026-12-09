@@ -29,9 +29,9 @@ struct Cloud {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cover_2]] - `defines` [EXTRACTED]
 - [[nearest()]] - `references` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
+- [[points_8]] - `defines` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

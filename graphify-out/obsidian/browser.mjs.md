@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 223 lines
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 237 lines
 
 Recent commits:
 
+- 2026-12-08 · `e046cb527` · web: a drawing goes on while another file is shown
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
 Opening comment:
@@ -29,7 +30,7 @@ Opening comment:
 //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
 ```
 
-> [!abstract]- Full source (223 lines)
+> [!abstract]- Full source (237 lines)
 > ```text
 > // The viewer as a person uses it: starts the service, opens the page in a real browser without a
 > // window, does everything the page offers and checks what it says. Pictures go to the output folder.
@@ -157,9 +158,23 @@ Opening comment:
 >     assert.equal(await run('location.search'), '', 'the key does not stay in the address');
 >     await picture('1_start');
 >
+>     // A drawing goes on while another file is shown.
+>     const drawing = () => run(`fetch('/api/v1/state').then((r) => r.json()).then((s) => s.jobs.filter((j) => j.kind === 'surface').map((j) => j.id))`);
+>     await open(resolve(data, 'step/assembly_nauo.stp'));
+>     await until(has('Drawing the solid'), 'a drawing that takes a while');
+>     const [slow] = await drawing();
 >     await open(resolve(data, 'step/bracket.stp'));
 >     await until(has('solid after'), 'the solid');
 >     console.log('bracket:', await times());
+>     assert.ok((await drawing()).includes(slow), 'the first drawing goes on');
+>     await press('assembly_nauo.stp', 'nav');
+>     await until(`${has('solid after')} || ${has('Drawing the solid')}`, 'the first file again');
+>     const now = await drawing();
+>     assert.ok(now.length === 0 || now.includes(slow), 'and does not start over');
+>     await until(has('solid after'), 'the first solid');
+>     await run(`document.querySelector('[aria-label="Close assembly_nauo.stp"]').click()`);
+>     await until(has('bracket.stp', 'h1'), 'the bracket again');
+>     await until(has('solid after'), 'its solid, kept');
 >     assert.ok(await run(has('Nothing was left out.', '#not-read')));
 >     await picture('2_solid');
 >

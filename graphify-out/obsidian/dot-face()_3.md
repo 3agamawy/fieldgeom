@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L482"
+community: "Community 157"
+location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # .face()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:482](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:482)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:485](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:485)
 
 ```cpp
   void face(const PFace& f) {
@@ -98,7 +98,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:482](vscode://file/C:/User
     if (g.kind == SurfaceKind::Cone) {
       tip(f, o.sense);
 ```
-*… 2 more lines: [src/brep/bricks_build.cpp:482-563](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:482)*
+*… 2 more lines: [src/brep/bricks_build.cpp:485-566](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:485)*
 <!-- context:end -->
 
 ## Connections
@@ -117,4 +117,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:482](vscode://file/C:/User
 - [[plain()]] - `calls` [EXTRACTED]
 - [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

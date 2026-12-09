@@ -34,11 +34,11 @@ struct Sheet {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[count_10]] - `defines` [EXTRACTED]
 - [[flat_2]] - `defines` [EXTRACTED]
-- [[meet()_1]] - `references` [EXTRACTED]
+- [[meet()]] - `references` [EXTRACTED]
 - [[n_4]] - `defines` [EXTRACTED]
-- [[p_4]] - `defines` [EXTRACTED]
+- [[p_5]] - `defines` [EXTRACTED]
 - [[patch_7]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_76]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

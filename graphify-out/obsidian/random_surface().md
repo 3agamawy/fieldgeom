@@ -2,7 +2,7 @@
 source_file: "tests/kernel_test.cpp"
 type: "code"
 community: "Community 30"
-location: "L335"
+location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:335](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:335)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:355](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:355)
 
 ```cpp
 Surface random_surface(std::mt19937_64& rng, SurfaceKind kind) {
@@ -39,12 +39,12 @@ Surface random_surface(std::mt19937_64& rng, SurfaceKind kind) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_17]] - `references` [EXTRACTED]
+- [[Surface_13]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_9]] - `references` [EXTRACTED]
-- [[random_frame()_2]] - `calls` [EXTRACTED]
+- [[mt19937_64_8]] - `references` [EXTRACTED]
+- [[random_frame()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30
