@@ -124,7 +124,7 @@ inline float reach_of(std::span<const Ball> body) {
 }
 
 // Puts what the pose says about one solid into `o`. kFine: with the second look of brick_fine.h.
-template <bool kFine>
+template <bool kFine, bool kPatches = true>
 FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* body,
                        std::uint32_t balls, const double* place, const double* turn, PoseScore& o) {
   const View& view = solid.view;
@@ -159,12 +159,12 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
       beyond += (p[k] - in) * (p[k] - in);
       p[k] = in;
     }
-    Answer a = lookup(view, p[0], p[1], p[2]);
+    Answer a = lookup<kPatches>(view, p[0], p[1], p[2]);
     // Only where it could be the nearest ball.
     if constexpr (kFine) {
       if (may_look_again(view, a) &&
           (beyond > 0.0 || a.value - ball.radius - solid.more < o.known.clearance)) {
-        a = second_look(view, p[0], p[1], p[2]);
+        a = second_look<kPatches>(view, p[0], p[1], p[2]);
       }
     }
     const float noise = 2.4e-7F * (size(a.value) + ball.radius) + solid.more;
@@ -190,7 +190,7 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
         turn_out(solid, o.known.gx, o.known.gy, o.known.gz);
       }
     } else {
-      room = side_of(view, p[0], p[1], p[2], a) > 0.0F ? a.value : -kFar;
+      room = side_of<kPatches>(view, p[0], p[1], p[2], a) > 0.0F ? a.value : -kFar;
       const float least = room > 0.0F ? (room - ball.radius) - noise : -kFar;
       float& into = a.state == kUnknown ? o.vague : o.open;
       into = smaller(into, least);
@@ -400,7 +400,7 @@ FG_HD bool look_closer(const prim::formula::View& design, const Ball* body, cons
 
 // `reach`: reach_of(body). `designs` can be null. Without kFine it leaves things over: `later`, and
 // what is_open() says.
-template <bool kFine>
+template <bool kFine, bool kPatches = true>
 FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
                            const prim::formula::View* designs, const Ball* body,
                            std::uint32_t balls, float reach, const Pose& pose, Later& later) {
@@ -416,7 +416,7 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
       continue;
     }
     if (solid.still != 0) {
-      score_solid<kFine>(solid, i, body, balls, place, turn, o);
+      score_solid<kFine, kPatches>(solid, i, body, balls, place, turn, o);
       continue;
     }
     double turned[9];
@@ -426,7 +426,7 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
                             solid.turn[3 * r + 2] * turn[6 + c];
       }
     }
-    score_solid<kFine>(solid, i, body, balls, place, turned, o);
+    score_solid<kFine, kPatches>(solid, i, body, balls, place, turned, o);
   }
   if (designs != nullptr) {
     const prim::formula::View design = designs[pose.design];

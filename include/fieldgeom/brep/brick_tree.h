@@ -146,6 +146,7 @@ struct Fate {
 };
 
 // Where everything of one batch is. Filled step by step.
+template <bool kPatches>
 struct Batch {
   Plan plan;
   PartsT<float> parts;
@@ -255,7 +256,7 @@ struct Batch {
     }
     // A slanted face fills little of its box.
     const float reach = T + pad(k.err) + k.err + k.off;
-    return k.kind != kPatch || patch_near(u, child, reach);
+    return !is_patch<kPatches>(k.kind) || patch_near(u, child, reach);
   }
   FG_HD void feet(u32 s, const FaceT<float>& f, Corners<float>& o) const {
     Corners<float> at;
@@ -431,13 +432,13 @@ void owners(Exec& run, const u32* first, u32 n, u32* out) {
 
 // Builds the children of the parents [p0, p1). Cells that are done go into the tree, the others
 // into `next`.
-template <class Exec>
+template <bool kPatches, class Exec>
 void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<double>& exact,
           const Patches& patches, const Level<Exec>& from, u32 p0, u32 p1, Level<Exec>& next,
           Tree<Exec>& tree) {
   using Counts = typename Exec::template Array<u32>;
   const u32 children = 8 * (p1 - p0);
-  Batch b{};
+  Batch<kPatches> b{};
   b.plan = plan;
   b.parts = parts;
   b.exact = exact;
@@ -507,7 +508,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
       }
       const NearT<float> n = near_to(curve, u.n, c);
       const float err = curve.err + curve.off;
-      if (curve.kind == kPatch) {
+      if (is_patch<kPatches>(curve.kind)) {
         const float reach = smaller(s.upper, b.parent_upper[p] + 2.0F * b.H(child)) + b.pad(err);
         if (n.dist > reach) {
           continue;
@@ -933,8 +934,8 @@ void lay_out(Exec& run, int deepest, Tree<Exec>& tree) {
 // 27 points. A cell that cannot tell takes the side of a neighbour: no surface lies between two
 // such cells that touch. Beside freeform faces asking is slow, so there a cell is asked at its
 // centre only, and at all the points if its neighbours cannot tell either.
-template <class Exec>
-void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool freeform) {
+template <bool kPatches, class Exec>
+void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree) {
   const u32 n = tree.cell_count;
   typename Exec::template Array<u32> one(run), two(run), changed_(run);
   u32* now = one.resize(n);
@@ -947,10 +948,10 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool
     return;
   }
   for (const bool first : {true, false}) {
-    if (!first && !freeform) {
+    if (!first && !kPatches) {
       break;
     }
-    const int most = first && freeform ? 1 : 27;
+    const int most = first && kPatches ? 1 : 27;
     run(n, [=] FG_STEP(u32 i) {
       if (first) {
         now[i] = 0;
@@ -964,7 +965,7 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool
         const V3 p{half * static_cast<float>((k + 1) % 3 - 1),
                    half * static_cast<float>((k / 3 + 1) % 3 - 1),
                    half * static_cast<float>((k / 9 + 1) % 3 - 1)};
-        const Answer a = evaluate(view, cells[i], p);
+        const Answer a = evaluate<kPatches>(view, cells[i], p);
         if (a.state == kCertified && size(a.value) > a.bound + view.slack) {
           told = a.value > 0.0F ? 1U * kOutside : 1U * kInside;
         }
@@ -1013,8 +1014,8 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool
 // `root`: one cell, the whole cube, with everything in its lists.
 template <class Exec>
 void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
-                const PartsT<double>& exact, const Patches& patches, Level<Exec>& root,
-                Tree<Exec>& tree) {
+                const PartsT<double>& exact, const Patches& patches, bool freeform,
+                Level<Exec>& root, Tree<Exec>& tree) {
   // How much may be in hand at once: candidate faces, and candidates of every other kind.
   constexpr std::uint64_t kFaces = 1U << 20;
   constexpr std::uint64_t kOthers = 1U << 24;
@@ -1036,7 +1037,11 @@ void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
                  kOthers) {
         ++p1;
       }
-      grow(run, plan, parts, exact, patches, *from, p0, p1, *next, tree);
+      if (freeform) {
+        grow<true>(run, plan, parts, exact, patches, *from, p0, p1, *next, tree);
+      } else {
+        grow<false>(run, plan, parts, exact, patches, *from, p0, p1, *next, tree);
+      }
       p0 = p1;
     }
     std::swap(from, next);
@@ -1077,6 +1082,7 @@ inline Fine fine_of(const Tables& t, const PartsT<double>& parts, const u32* fac
 // `view` is then complete, but for View::fine.
 template <class Exec>
 void build_all(Exec& run, const Tables& t, const Patches& patches, Tree<Exec>& tree, View& view) {
+  const bool freeform = !t.pieces.empty();  // without, the GPU's code is faster
   typename Exec::template Array<FaceT<float>> faces32(run);
   typename Exec::template Array<CurveT<float>> curves32(run);
   typename Exec::template Array<UseT<float>> uses32(run);
@@ -1109,7 +1115,7 @@ void build_all(Exec& run, const Tables& t, const Patches& patches, Tree<Exec>& t
   run.put(root.use, t.entries);
   root.cells = 1;
   if (run.ok()) {
-    build_tree(run, t.plan, parts, exact, patches, root, tree);
+    build_tree(run, t.plan, parts, exact, patches, freeform, root, tree);
   }
   view = t.view;
   view.patches = patches;
@@ -1119,7 +1125,11 @@ void build_all(Exec& run, const Tables& t, const Patches& patches, Tree<Exec>& t
   view.words = tree.words.data();
   view.grid_level = tree.grid_level;
   if (run.ok()) {
-    sides(run, t.plan, view, tree, !t.pieces.empty());
+    if (freeform) {
+      sides<true>(run, t.plan, view, tree);
+    } else {
+      sides<false>(run, t.plan, view, tree);
+    }
   }
 }
 

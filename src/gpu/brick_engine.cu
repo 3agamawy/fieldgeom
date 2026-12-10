@@ -258,7 +258,8 @@ struct Again {
 
 // The first run, kAgain false, takes `count` points. The second takes those on the list, from
 // `from` on.
-template <bool kAlone, bool kAgain>
+// kPatches: with the code for freeform faces. Solids without any go a good deal faster without it.
+template <bool kAlone, bool kAgain, bool kPatches>
 __global__ void ask(Solids solids, const double* points, Answer* out, Again again, unsigned from,
                     unsigned count) {
   const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
@@ -270,9 +271,9 @@ __global__ void ask(Solids solids, const double* points, Answer* out, Again agai
   Answer a;
   if constexpr (kAlone) {
     const Placed one = only(solids);
-    a = brep::brick::lookup<kAgain>(&one, 1, p[0], p[1], p[2]);
+    a = brep::brick::lookup<kAgain, kPatches>(&one, 1, p[0], p[1], p[2]);
   } else {
-    a = brep::brick::lookup<kAgain>(solids.list, solids.count, p[0], p[1], p[2]);
+    a = brep::brick::lookup<kAgain, kPatches>(solids.list, solids.count, p[0], p[1], p[2]);
   }
   out[i] = a;
   if (!kAgain && (kAlone ? may_look_again(solids.alone, a) : a.state == brep::brick::kAskReference)) {
@@ -368,7 +369,7 @@ __device__ inline void post(const PoseScore& o, unsigned i, unsigned pose, unsig
   }
 }
 
-template <Field kField, bool kAgain>
+template <Field kField, bool kAgain, bool kPatches>
 __global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
                             Poses poses, unsigned base, Again again, Looks looks, unsigned from,
                             unsigned n, unsigned first, float tolerance, Board board, Score* said) {
@@ -383,9 +384,9 @@ __global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void sc
   Later later;
   if constexpr (kField == kAloneSolid) {
     const Placed one = only(solids);
-    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose, later);
+    o = brep::brick::score_pose<kAgain, kPatches>(&one, 1, nullptr, body, balls, reach, pose, later);
   } else {
-    o = brep::brick::score_pose<kAgain>(
+    o = brep::brick::score_pose<kAgain, kPatches>(
         kField == kDesigns ? nullptr : solids.list, kField == kDesigns ? 0U : solids.count,
         kField == kSolids ? nullptr : solids.designs, body, balls, reach, pose, later);
   }
@@ -662,11 +663,11 @@ class Engine final : public BrickEngine {
       const Clock::time_point kernel = Clock::now();
       const auto* at_points = reinterpret_cast<const double*>(points_.data());
       const Again again = none_again(count);
-      const auto quick = alone_ ? ask<true, false> : ask<false, false>;
+      const auto quick = freeform_ ? ask_of<false, true>() : ask_of<false, false>();
       quick<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
           solids(), at_points, answers_.data(), again, 0U, static_cast<unsigned>(count));
       run_.check(cudaGetLastError());
-      const auto fine = alone_ ? ask<true, true> : ask<false, true>;
+      const auto fine = freeform_ ? ask_of<true, true>() : ask_of<true, false>();
       in_pieces(again.count, 1U << 18, [&](unsigned from, unsigned some) {
         fine<<<(some + 255U) / 256U, 256>>>(solids(), at_points, answers_.data(), again, from, some);
       });
@@ -750,10 +751,8 @@ class Engine final : public BrickEngine {
         }
         const Again again = none_again(some);
         const Looks looks{saved_.data(), again_count_.data() + 1};
-        const auto quick = with && places_ == 0 ? score_poses<kDesigns, false>
-                           : with               ? score_poses<kSolidsAndDesigns, false>
-                           : alone_             ? score_poses<kAloneSolid, false>
-                                                : score_poses<kSolids, false>;
+        const auto quick =
+            freeform_ ? score_of<false, true>(with) : score_of<false, false>(with);
         quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
                                              again, looks, 0U, some, static_cast<unsigned>(first),
                                              tolerance, board, said_.data());
@@ -768,10 +767,7 @@ class Engine final : public BrickEngine {
                                                    said_.data());
           });
         }
-        const auto fine = with && places_ == 0 ? score_poses<kDesigns, true>
-                          : with               ? score_poses<kSolidsAndDesigns, true>
-                          : alone_             ? score_poses<kAloneSolid, true>
-                                               : score_poses<kSolids, true>;
+        const auto fine = freeform_ ? score_of<true, true>(with) : score_of<true, false>(with);
         in_pieces(again.count, 1U << 14, [&](unsigned from, unsigned n_again) {
           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
                                                  again, looks, from, n_again,
@@ -830,6 +826,18 @@ class Engine final : public BrickEngine {
   void use() { run_.check(cudaSetDevice(device_)); }
 
   // The pieces of the freeform faces.
+  // The kernel for these solids. (Designs alone have no use for kPatches.)
+  template <bool kAgain, bool kPatches>
+  auto ask_of() const {
+    return alone_ ? ask<true, kAgain, kPatches> : ask<false, kAgain, kPatches>;
+  }
+  template <bool kAgain, bool kPatches>
+  auto score_of(bool with) const {
+    return with && places_ == 0 ? score_poses<kDesigns, kAgain, false>
+           : with               ? score_poses<kSolidsAndDesigns, kAgain, kPatches>
+           : alone_             ? score_poses<kAloneSolid, kAgain, kPatches>
+                                : score_poses<kSolids, kAgain, kPatches>;
+  }
   brep::brick::Patches patches(const brep::brick::Tables& t) {
     brep::brick::Patches o = t.view.patches;
     o.pieces = run_.put(pieces_, t.pieces);

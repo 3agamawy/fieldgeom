@@ -375,7 +375,18 @@ struct NoVote {
   FG_HD int operator()(std::uint32_t) const { return kUnsure; }
 };
 
-template <class Ask = NoVote>
+// Whether a part is a freeform face's. kPatches here and below is false only for solids without
+// any: the GPU's code is faster without what those need, so it is there once with and once without.
+template <bool kPatches>
+FG_HD bool is_patch(std::uint32_t kind) {
+  if constexpr (kPatches) {
+    return kind == kPatch;
+  } else {
+    return false;
+  }
+}
+
+template <bool kPatches = true, class Ask = NoVote>
 FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask = {}) {
   const float allow = view.allow;
   const float slack = view.slack;
@@ -438,7 +449,7 @@ FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask =
       sure = error;
       y = f.off * f.n;
       up = f.sense * f.n;
-    } else if (kind == kPatch) {
+    } else if (is_patch<kPatches>(kind)) {
       const std::uint32_t tree = word(v + 2);
       const V3 off{past(p.x, v[3], v[6]), past(p.y, v[4], v[7]), past(p.z, v[5], v[8])};
       v += 9;
@@ -616,6 +627,7 @@ FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
 // the nearest feature, always inside that ball, until it comes to a point that can tell. It keeps
 // clear of the surface by more than the gaps of the file, through which it could slip. Outside the
 // cube it is outside the solid.
+template <bool kPatches = true>
 FG_HD float side_of(const View& view, double px, double py, double pz, Answer at) {
   constexpr int kHops = 12;
   for (int hop = 0; hop < kHops; ++hop) {
@@ -633,7 +645,7 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
     const Cell& cell = view.cells[index];
     const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
                static_cast<float>(pz - cell.z)};
-    at = evaluate(view, cell, p);
+    at = evaluate<kPatches>(view, cell, p);
     if (at.state == kCertified) {
       return !(size(at.value) > at.bound + view.slack) ? 0.0F : (at.value > 0.0F ? 1.0F : -1.0F);
     }
@@ -641,9 +653,10 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
   return 0.0F;
 }
 
+template <bool kPatches = true>
 FG_HD Answer settle_side(const View& view, double px, double py, double pz, const Answer& from) {
   Answer o = from;
-  const float side = side_of(view, px, py, pz, from);
+  const float side = side_of<kPatches>(view, px, py, pz, from);
   if (side == 0.0F) {
     o.state = kAskReference;
     o.face = kNoSide;
@@ -660,6 +673,7 @@ FG_HD Answer settle_side(const View& view, double px, double py, double pz, cons
 }
 
 // The answer at a point of the world. Outside the cube the reference is asked.
+template <bool kPatches = true>
 FG_HD Answer lookup(const View& view, double px, double py, double pz) {
   const std::uint32_t at = cell_at(view, px, py, pz);
   if (at == kNoCell) {
@@ -668,8 +682,8 @@ FG_HD Answer lookup(const View& view, double px, double py, double pz) {
   const Cell& cell = view.cells[at];
   const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
              static_cast<float>(pz - cell.z)};
-  const Answer o = evaluate(view, cell, p);
-  return o.state == kSideOpen ? settle_side(view, px, py, pz, o) : o;
+  const Answer o = evaluate<kPatches>(view, cell, p);
+  return o.state == kSideOpen ? settle_side<kPatches>(view, px, py, pz, o) : o;
 }
 
 }  // namespace fg::brep::brick

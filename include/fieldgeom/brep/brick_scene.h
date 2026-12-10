@@ -92,7 +92,7 @@ FG_HD float from_box(const Placed& s, const double* q) {
 
 // The answer at a point of the world. Answer::solid says whose face it is. kFine: with the second
 // look of brick_fine.h.
-template <bool kFine>
+template <bool kFine, bool kPatches = true>
 FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double py, double pz) {
   Answer best;
   best.value = kFar;
@@ -112,10 +112,10 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
       other = smaller(other, away);
       continue;
     }
-    Answer a = lookup(s.view, q[0], q[1], q[2]);
+    Answer a = lookup<kPatches>(s.view, q[0], q[1], q[2]);
     if constexpr (kFine) {
       if (may_look_again(s.view, a)) {
-        a = second_look(s.view, q[0], q[1], q[2]);
+        a = second_look<kPatches>(s.view, q[0], q[1], q[2]);
       }
     }
     a.solid = i;
@@ -130,7 +130,7 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
       }
       const bool outside =
           away > 0.0F || (a.value > 0.0F && cell_at(s.view, q[0], q[1], q[2]) != kNoCell &&
-                          side_of(s.view, q[0], q[1], q[2], a) > 0.0F);
+                          side_of<kPatches>(s.view, q[0], q[1], q[2], a) > 0.0F);
       other = smaller(other, outside ? larger(away, a.value - s.more) : -kFar);
       continue;
     }

@@ -69,13 +69,14 @@ struct FineVote {
   }
 };
 
+template <bool kPatches = true>
 FG_HD Answer second_look(const View& view, double px, double py, double pz) {
   const std::uint32_t at = cell_at(view, px, py, pz);
   const Cell& cell = view.cells[at];
   const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
              static_cast<float>(pz - cell.z)};
-  const Answer o = evaluate(view, cell, p, FineVote{view.fine, P<double>{px, py, pz}});
-  return o.state == kSideOpen ? settle_side(view, px, py, pz, o) : o;
+  const Answer o = evaluate<kPatches>(view, cell, p, FineVote{view.fine, P<double>{px, py, pz}});
+  return o.state == kSideOpen ? settle_side<kPatches>(view, px, py, pz, o) : o;
 }
 
 // Is it one of those points?
