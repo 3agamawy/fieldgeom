@@ -84,6 +84,16 @@ struct FaceSetQuery {
   bool gaps_here = true;
 };
 
+// Which solids are searched for a surface that passes through itself (face_set.crossing).
+enum class OverlapCheck : std::uint8_t {
+  All,      // every solid (plans/P6.md, item 4)
+  Freeform  // only solids with a freeform face, the way before
+};
+
+struct FaceSetOptions {
+  OverlapCheck overlap = OverlapCheck::All;
+};
+
 class FaceSet {
  public:
   // Prepares solid number `solid` of the model. `tolerance` is the largest gap measured in it
@@ -93,18 +103,22 @@ class FaceSet {
   //   face_set.open (error): the solid is not closed, so it has no inside
   //   face_set.inside_out (warning): the solid is read the other way round
   //   face_set.crossing (warning): the surface passes through itself, and the solid is read as
-  //     one body. Only looked for in solids with freeform faces, at a fixed number of places: when
-  //     nothing is found, nothing is proven
+  //     one body. Looked for in every solid, or only in those with freeform faces
+  //     (FaceSetOptions::overlap), at a fixed number of places on the faces and in the box: when
+  //     nothing is found, nothing is proven. Flat pieces that lie on top of each other count;
+  //     a solid that touches itself along a line (an edge it has there) does not
   // Never returns null.
   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
-                                              double tolerance, Diagnostics& diagnostics);
+                                              double tolerance, Diagnostics& diagnostics,
+                                              const FaceSetOptions& options = {});
   // The same, with the gap of each edge and vertex the reader measured, so that a bound holds
   // only the gaps that can matter where it is asked (docs/specs/P2.md, section 14). `check` is
   // what brep::check gave for this model. A face gets the largest gap of its edges and vertices,
   // and the solid's largest gap where one of them could not be measured. With the other form
   // every face has `tolerance`.
   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
-                                              const ModelCheck& check, Diagnostics& diagnostics);
+                                              const ModelCheck& check, Diagnostics& diagnostics,
+                                              const FaceSetOptions& options = {});
   ~FaceSet();
   FaceSet(const FaceSet&) = delete;
   FaceSet& operator=(const FaceSet&) = delete;
@@ -136,7 +150,8 @@ class FaceSet {
   // `check`: null for one gap on every face.
   static std::shared_ptr<const FaceSet> build_with(const Model& model, std::uint32_t solid,
                                                    double tolerance, const ModelCheck* check,
-                                                   Diagnostics& diagnostics);
+                                                   Diagnostics& diagnostics,
+                                                   const FaceSetOptions& options);
   void on_crossing_surface(const Vec3& p, double off, const FaceSetQuery& query,
                            FaceSetSample& out) const;
   std::unique_ptr<Data> data_;

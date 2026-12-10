@@ -1324,28 +1324,66 @@ class Dump {
   std::uint32_t next_edge_ = 0;
 };
 
+// The middle of the corners of a face, or false when it has none. Near the face, and on it when
+// the face is flat and its corners go round a convex outline.
+bool corner_middle(const Model& m, std::uint32_t face, Vec3& out) {
+  if (face >= m.faces.size()) {
+    return false;
+  }
+  Vec3 sum;
+  std::size_t n = 0;
+  const auto add = [&](std::uint32_t v) {
+    if (v < m.vertices.size()) {
+      sum = sum + m.vertices[v].point;
+      ++n;
+    }
+  };
+  for (const Loop& loop : m.faces[face].loops) {
+    if (loop.coedges.empty()) {
+      add(loop.vertex);
+    }
+    for (const CoEdge& ce : loop.coedges) {
+      if (ce.edge < m.edges.size()) {
+        add(ce.reversed ? m.edges[ce.edge].v1 : m.edges[ce.edge].v0);
+      }
+    }
+  }
+  if (n == 0) {
+    return false;
+  }
+  out = sum / static_cast<double>(n);
+  return true;
+}
+
 // Does the surface of a solid pass through itself? Moves away from the surface, from places on both
 // sides of it, in steps that are shorter than what is clear. So no surface is crossed on the way,
 // and in the boundary of a solid every place on it is on the same side. When two places say
 // otherwise, or a place outside the box of the solid says that it is inside, this is no such
-// boundary.
+// boundary. Nor is it when the two places beside one point of the surface, with nothing nearer
+// than that point, are on the same side: there the surface lies on top of another piece of it,
+// or inside the material.
 class CrossingSearch {
  public:
-  explicit CrossingSearch(const FaceSet& set) : set_(set), box_(set.info().bounds) {
+  CrossingSearch(const FaceSet& set, const Model& model)
+      : set_(set), model_(model), box_(set.info().bounds) {
     size_ = norm(box_.hi - box_.lo);
   }
 
   bool found(Vec3& where) {
     for (const PFace& f : set_.data().faces) {
+      Vec3 middle;
       if (f.free != nullptr) {
         faces_.push_back(f.free.get());
         leaves_ += f.free->leaves();
+      } else if (corner_middle(model_, f.model_face, middle)) {
+        exact_.push_back(middle);
       }
     }
     on_faces_ = std::min<std::size_t>(96, leaves_);
+    on_exact_ = std::min<std::size_t>(96, exact_.size());
     // The places are handed out in order, and the first one that finds a crossing counts. So the
     // answer does not depend on the number of threads.
-    const std::size_t places = on_faces_ + 48;
+    const std::size_t places = on_faces_ + on_exact_ + 48;
     std::vector<Vec3> at(places);
     std::atomic<std::size_t> next{0};
     std::atomic<std::size_t> first{places};
@@ -1373,8 +1411,10 @@ class CrossingSearch {
   }
 
  private:
-  // The first places lie on the freeform faces, spread evenly over their leaves. The others are
-  // spread over the box, and the walks begin beside the surface nearest to them.
+  // The first places lie on the freeform faces, spread evenly over their leaves. The next ones are
+  // the middles of the corners of the other faces, spread evenly over those faces. The others are
+  // spread over the box. From the middles and the box the walks begin beside the surface nearest
+  // to them.
   bool look(std::size_t i, Vec3& where) const {
     Vec3 at;
     Vec3 way;
@@ -1388,21 +1428,67 @@ class CrossingSearch {
         return false;
       }
     } else {
-      const auto n = static_cast<double>(i - on_faces_ + 1);
-      const auto part = [n](double step) { return 0.5 + n * step - std::floor(0.5 + n * step); };
-      const Vec3 d = box_.hi - box_.lo;
-      const Vec3 p = box_.lo + Vec3{part(0.8191725133961645) * d.x, part(0.6710436067037893) * d.y,
-                                    part(0.5497004779019703) * d.z};
+      Vec3 p;
+      if (i < on_faces_ + on_exact_) {
+        p = exact_[(2 * (i - on_faces_) + 1) * exact_.size() / (2 * on_exact_)];
+      } else {
+        const auto n = static_cast<double>(i - on_faces_ - on_exact_ + 1);
+        const auto part = [n](double step) { return 0.5 + n * step - std::floor(0.5 + n * step); };
+        const Vec3 d = box_.hi - box_.lo;
+        p = box_.lo + Vec3{part(0.8191725133961645) * d.x, part(0.6710436067037893) * d.y,
+                           part(0.5497004779019703) * d.z};
+      }
       const FaceSetSample s = set_.eval(p, {true, false, false, false});
-      at = s.closest.mid();
-      const double length = norm(p - at);
-      if (!s.has_closest || !(length > 0.0)) {
+      if (!s.has_closest) {
         return false;
       }
-      way = (p - at) / length;
+      at = s.closest.mid();
+      const double length = norm(p - at);
+      // A middle on the surface itself: away from it is where the distance grows.
+      way = length > 0.0 ? (p - at) / length : s.gradient;
+      if (!(norm(way) > 0.5)) {
+        return false;
+      }
     }
     const double off = 1e-3 * size_;
-    return walk(at + off * way, where) || walk(at - off * way, where);
+    return walk(at + off * way, where) || walk(at - off * way, where) ||
+           one_side(at, way, off, where);
+  }
+
+  // The two places `off` from `at` on either side, when nothing is nearer to them than `at`:
+  // in the boundary of a solid one is inside and the other outside. Where they are on the same
+  // side, the same is asked `off` beside `at` in four directions along the surface, so that only
+  // flat pieces that lie on top of each other count. Where a solid touches itself along a line
+  // (an edge it has there), or a round face rests on another, the places beside are nearer to the
+  // surface than `off`, and nothing is found.
+  bool one_side(const Vec3& at, const Vec3& way, double off, Vec3& where) const {
+    const auto same = [&](const Vec3& on) {
+      int sides[2] = {0, 0};
+      for (int k = 0; k < 2; ++k) {
+        const FaceSetSample s =
+            set_.eval(on + (k == 0 ? off : -off) * way, {true, false, false, false});
+        if (!s.lower_ok || !s.upper_ok || !(s.clear >= (1.0 - 1e-6) * off) ||
+            (s.sign_by != SignBy::Features && s.sign_by != SignBy::Rays)) {
+          return false;
+        }
+        sides[k] = s.value.lo() > 0.0 ? 1 : (s.value.hi() < 0.0 ? -1 : 0);
+      }
+      return sides[0] != 0 && sides[0] == sides[1];
+    };
+    if (!same(at)) {
+      return false;
+    }
+    const Vec3 a = std::fabs(way.x) < 0.6 ? Vec3{1.0, 0.0, 0.0} : Vec3{0.0, 1.0, 0.0};
+    const Vec3 c = cross(way, a);
+    const Vec3 t1 = c / norm(c);
+    const Vec3 t2 = cross(way, t1);
+    for (const Vec3& t : {t1, -t1, t2, -t2}) {
+      if (!same(at + off * t)) {
+        return false;
+      }
+    }
+    where = at;
+    return true;
   }
 
   bool walk(Vec3 p, Vec3& where) const {
@@ -1441,11 +1527,14 @@ class CrossingSearch {
   }
 
   const FaceSet& set_;
+  const Model& model_;
   Box3 box_;
   double size_ = 0.0;
   std::vector<const PatchFace*> faces_;
   std::size_t leaves_ = 0;
   std::size_t on_faces_ = 0;
+  std::vector<Vec3> exact_;  // the middles of the corners of the other faces
+  std::size_t on_exact_ = 0;
 };
 
 // The largest gap of a face's edges and vertices, as brep::check measured them. Infinite where
@@ -1478,20 +1567,23 @@ double face_gap(const Model& m, const ModelCheck& c, std::uint32_t face) {
 }  // namespace
 
 std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
-                                              double tolerance, Diagnostics& diagnostics) {
-  return build_with(model, solid, tolerance, nullptr, diagnostics);
+                                              double tolerance, Diagnostics& diagnostics,
+                                              const FaceSetOptions& options) {
+  return build_with(model, solid, tolerance, nullptr, diagnostics, options);
 }
 
 std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
-                                              const ModelCheck& check, Diagnostics& diagnostics) {
+                                              const ModelCheck& check, Diagnostics& diagnostics,
+                                              const FaceSetOptions& options) {
   const double tolerance = solid < check.solids.size() ? check.solids[solid].measured_tolerance
                                                        : check.measured_tolerance;
-  return build_with(model, solid, tolerance, &check, diagnostics);
+  return build_with(model, solid, tolerance, &check, diagnostics, options);
 }
 
 std::shared_ptr<const FaceSet> FaceSet::build_with(const Model& model, std::uint32_t solid,
                                                    double tolerance, const ModelCheck* check,
-                                                   Diagnostics& diagnostics) {
+                                                   Diagnostics& diagnostics,
+                                                   const FaceSetOptions& options) {
   std::shared_ptr<FaceSet> set(new FaceSet());
   set->data_ = std::make_unique<Data>();
   Data& d = *set->data_;
@@ -1548,7 +1640,8 @@ std::shared_ptr<const FaceSet> FaceSet::build_with(const Model& model, std::uint
       break;
     }
     Vec3 where;
-    if (d.info.freeform != 0 && CrossingSearch(*set).found(where)) {
+    const bool look = options.overlap == OverlapCheck::All || d.info.freeform != 0;
+    if (look && CrossingSearch(*set, model).found(where)) {
       d.info.crossing = true;
       char place[96];
       std::snprintf(place, sizeof place, "(%.6g, %.6g, %.6g)", where.x, where.y, where.z);
