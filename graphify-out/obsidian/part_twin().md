@@ -33,8 +33,8 @@ NodeId part_twin(Graph& g, const std::string& name) {
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[box_between()]] - `calls` [INFERRED]
 - [[cylinder_at()]] - `calls` [INFERRED]
-- [[moved()_2]] - `calls` [INFERRED]
+- [[moved()_1]] - `calls` [INFERRED]
 - [[reference()]] - `calls` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
+- [[string_105]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

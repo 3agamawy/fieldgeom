@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 210"
-location: "L112"
+community: "Community 263"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/Community_263
 ---
 
 # .spread()
@@ -14,25 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::spread` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:112)
+in [[surface.cpp]] · [src/mesh/surface.cpp:183](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:183)
 
 ```cpp
-  // How far a place is from the one in the middle at most.
-  static double spread(const Cubic& f) {
-    double sum = 0.0;
-    for (int i = 0; i < 4; ++i) {
-      for (int j = 0; j < 4; ++j) {
-        sum += i + j > 0 ? std::ldexp(norm(f.c[i][j]), -i - j) : 0.0;
-      }
-    }
-    return sum;
+  // Steps of this many, round and round, reach each of `n` places once, all over them from the
+  // start on.
+  static std::size_t spread(std::size_t n) {
+    std::size_t stride =
+        std::max<std::size_t>(1, static_cast<std::size_t>(0.6180339887 * static_cast<double>(n)));
+    while (std::gcd(stride, n) > 1) ++stride;
+    return stride;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-cut()]] - `calls` [EXTRACTED]
-- [[Cubic]] - `references` [EXTRACTED]
-- [[PatchExport_1]] - `method` [EXTRACTED]
+- [[dot-ask()]] - `calls` [EXTRACTED]
+- [[Field]] - `method` [EXTRACTED]
+- [[size_t_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_210
+#graphify/code #graphify/EXTRACTED #community/Community_263

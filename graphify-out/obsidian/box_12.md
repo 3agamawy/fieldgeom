@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "src/brep/patch_pieces.h"
 type: "code"
-community: "Community 27"
-location: "L136"
+community: "Community 260"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_260
 ---
 
 # box
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:136)
+in [[patch_pieces.h]] · [src/brep/patch_pieces.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.h:19)
 
 ```cpp
-  Box3 box = Box3::everything();
+  std::uint32_t tree = 0;  // as PieceNode::child
+  double error = 0.0;      // the face is within this of its pieces, float32 included
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slot_1]] - `defines` [EXTRACTED]
+- [[PartOfFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_260

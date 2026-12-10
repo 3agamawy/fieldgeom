@@ -35,8 +35,8 @@ Model alone(const BSplineSurface& s) {
 
 ## Connections
 - [[BSplineSurface]] - `references` [EXTRACTED]
-- [[Model_25]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

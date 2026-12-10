@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 321"
+community: "Community 140"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_321
+  - community/Community_140
 ---
 
 # up
@@ -25,4 +25,4 @@ in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:136](vscode://fi
 - [[Radial]] - `defines` [EXTRACTED]
 - [[add_samples()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_321
+#graphify/code #graphify/EXTRACTED #community/Community_140

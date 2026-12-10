@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 207"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_40
 ---
 
 # Core
@@ -17,6 +17,10 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Job]] - `references` [EXTRACTED]
+- [[EvalJobImpl]] - `inherits` [EXTRACTED]
+- [[ImportJobImpl]] - `inherits` [EXTRACTED]
+- [[LoadJobImpl]] - `inherits` [EXTRACTED]
+- [[SimulateJobImpl]] - `inherits` [EXTRACTED]
+- [[SurfaceJobImpl]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_40

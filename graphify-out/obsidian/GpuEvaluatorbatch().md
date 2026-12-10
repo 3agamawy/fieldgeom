@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 200"
+community: "Community 207"
 location: "L428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_207
 ---
 
 # GpuEvaluator::batch()
@@ -26,4 +26,4 @@ std::size_t GpuEvaluator::batch() const { return std::size_t{1} << 18; }
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[size_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_207

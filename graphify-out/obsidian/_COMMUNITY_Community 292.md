@@ -29,12 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
-- [[Readerplacement_frame()]] - degree 13, connects to 5 communities
+- [[Readerplacement_frame()]] - degree 13, connects to 4 communities
 - [[dot-frame()]] - degree 4, connects to 2 communities

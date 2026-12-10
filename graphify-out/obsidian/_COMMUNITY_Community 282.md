@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Community 282
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()_1]] - code - tests/face_set_test.cpp
-- [[box_13]] - code - tests/face_set_test.cpp
-- [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_2]] - code - tests/face_set_test.cpp
-- [[file_1]] - code - tests/face_set_test.cpp
-- [[model_20]] - code - tests/face_set_test.cpp
-- [[program_6]] - code - tests/face_set_test.cpp
-- [[result_4]] - code - tests/face_set_test.cpp
-- [[set_3]] - code - tests/face_set_test.cpp
-- [[shared_ptr_25]] - code
-- [[string_68]] - code
-- [[tolerance_4]] - code - tests/face_set_test.cpp
-- [[twin_1]] - code - tests/face_set_test.cpp
+- [[Mapped]] - code - src/step/reader_impl.h
+- [[child_group]] - code - src/step/reader_impl.h
+- [[done]] - code - src/step/reader_impl.h
+- [[item]] - code - src/step/reader_impl.h
+- [[map_12]] - code - src/step/reader_impl.h
+- [[mapped_rep]] - code - src/step/reader_impl.h
+- [[origin_1]] - code - src/step/reader_impl.h
+- [[parent_group]] - code - src/step/reader_impl.h
+- [[rep]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +32,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 311]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 8 communities
-- [[at()_1]] - degree 5, connects to 3 communities
+- [[Mapped]] - degree 12, connects to 3 communities

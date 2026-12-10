@@ -22,7 +22,7 @@ Where its members come from:
 - [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[far_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fate_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[item]] - code - include/fieldgeom/brep/brick_tree.h
+- [[item_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[keep]] - code - include/fieldgeom/brep/brick_tree.h
@@ -34,10 +34,10 @@ Where its members come from:
 - [[new_vote]] - code - include/fieldgeom/brep/brick_tree.h
 - [[new_vote0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[p0_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[parent_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[parent_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parent_block]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parent_upper]] - code - include/fieldgeom/brep/brick_tree.h
-- [[part_15]] - code - include/fieldgeom/brep/brick_tree.h
+- [[part_14]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parts_6]] - code - include/fieldgeom/brep/brick_tree.h
@@ -49,7 +49,7 @@ Where its members come from:
 - [[seg0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[stay]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[use0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0_1]] - code - include/fieldgeom/brep/brick_tree.h

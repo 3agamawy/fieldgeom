@@ -27,6 +27,6 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:191](vscode://file
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[dot-take()_3]] - `calls` [EXTRACTED]
 - [[Line]] - `method` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_136

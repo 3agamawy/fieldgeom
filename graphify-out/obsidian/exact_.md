@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 146"
-location: "L1536"
+community: "Community 148"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_148
 ---
 
 # exact_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1536](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1536)
+in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:47)
 
 ```cpp
-  std::vector<Vec3> exact_;  // the middles of the corners of the other faces
+  mutable std::unique_ptr<eval::Evaluator> exact_;  // once it is needed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CrossingSearch]] - `defines` [EXTRACTED]
+- [[FormulaEvaluator]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_148

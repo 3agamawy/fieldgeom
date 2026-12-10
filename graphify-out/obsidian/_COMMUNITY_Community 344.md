@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Refused]] - code - src/boundary/curves.h
-- [[string_84]] - code
+- [[string_83]] - code
 - [[why_6]] - code - src/boundary/curves.h
 
 ## Live Query (requires Dataview plugin)

@@ -37,6 +37,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:307](vscode://file/C:/User
 ## Connections
 - [[Points]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

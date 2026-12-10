@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 173"
+community: "Community 84"
 location: "L9"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_84
 ---
 
 # A1: one more real STEP file is wanted, a part with freeform surfaces
@@ -29,4 +29,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:9](vscode://file/C:/Users/3agamawy/fiel
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/concept #graphify/EXTRACTED #community/Community_84

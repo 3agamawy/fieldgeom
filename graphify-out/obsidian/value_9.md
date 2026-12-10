@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 374"
-location: "L35"
+community: "Community 35"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_35
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:35)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:103)
 
 ```cpp
-  double value;
+  double value = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hand]] - `defines` [EXTRACTED]
+- [[Param]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_374
+#graphify/code #graphify/EXTRACTED #community/Community_35

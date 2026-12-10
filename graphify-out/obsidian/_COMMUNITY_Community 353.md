@@ -18,10 +18,10 @@ Where its members come from:
 - [[dot-metric()]] - code - bench/harness.h
 - [[dot-no_accuracy()]] - code - bench/harness.h
 - [[Context_5]] - code
-- [[function_8]] - code
-- [[main()_8]] - code - bench/main.cpp
+- [[function_7]] - code
+- [[main()_10]] - code - bench/main.cpp
 - [[probe_model()]] - code - bench/main.cpp
-- [[string_view_26]] - code
+- [[string_view_27]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 201]]
+- 3 edges to [[_COMMUNITY_Community 169]]
 - 3 edges to [[_COMMUNITY_Community 329]]
-- 2 edges to [[_COMMUNITY_Community 251]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 304]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 310]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 
@@ -43,4 +43,4 @@ SORT file.name ASC
 - [[probe_model()]] - degree 6, connects to 2 communities
 - [[dot-metric()]] - degree 4, connects to 2 communities
 - [[dot-no_accuracy()]] - degree 4, connects to 2 communities
-- [[string_view_26]] - degree 4, connects to 1 community
+- [[string_view_27]] - degree 4, connects to 1 community

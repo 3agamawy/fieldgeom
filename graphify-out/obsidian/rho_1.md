@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 321"
-location: "L136"
+community: "Community 318"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_321
+  - community/Community_318
 ---
 
 # rho
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:136)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:189](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:189)
 
 ```cpp
-  float rho, m, up;
+  R rho;      // from the axis, or from the centre of a sphere
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Radial]] - `defines` [EXTRACTED]
+- [[FootT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_321
+#graphify/code #graphify/EXTRACTED #community/Community_318

@@ -28,9 +28,9 @@ struct NewSize {
 
 ## Connections
 - [[changed()]] - `references` [EXTRACTED]
-- [[name_17]] - `defines` [EXTRACTED]
+- [[name_19]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
+- [[string_34]] - `references` [EXTRACTED]
 - [[value_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_183

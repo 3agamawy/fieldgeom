@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 214"
-location: "L69"
+community: "Community 146"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_146
 ---
 
 # shape
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:69)
+in [[formula.cpp]] · [src/compile/formula.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:88)
 
 ```cpp
-  float size;             // about how large it is
-  float k[4];             // the sizes
-  std::uint16_t shape;    // prim::Shape or kPlate
+    Shape shape;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[Plate]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_146

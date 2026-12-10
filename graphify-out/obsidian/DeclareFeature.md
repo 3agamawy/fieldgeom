@@ -24,7 +24,7 @@ struct DeclareFeature {  // "feature.declare": feature.id is not used
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_2]] - `references` [EXTRACTED]
+- [[dot-operator()()_1]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
 - [[feature_4]] - `defines` [EXTRACTED]

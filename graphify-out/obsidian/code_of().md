@@ -22,10 +22,10 @@ std::string code_of(const std::string& file) { return fingerprint(model_of(file)
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_7]] - `calls` [EXTRACTED]
-- [[TEST()_26]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [INFERRED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[model_of()]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_161

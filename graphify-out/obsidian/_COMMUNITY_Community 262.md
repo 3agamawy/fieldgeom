@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 12
 ---
 
 # Community 262
 
-**Members:** 16 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,20 +16,16 @@ Where its members come from:
 ## Members
 - [[dot-TestImporter()]] - code - tests/api_test.cpp
 - [[dot-info()_2]] - code - tests/api_test.cpp
-- [[ImporterInfo]] - code - include/fieldgeom/io/importer.h
 - [[Seen_1]] - code - tests/api_test.cpp
 - [[TestImporter]] - code - tests/api_test.cpp
 - [[atomic]] - code
 - [[cancelled_1]] - code - tests/api_test.cpp
-- [[extensions]] - code - include/fieldgeom/io/importer.h
 - [[finished]] - code - tests/api_test.cpp
 - [[ioImporter]] - code
-- [[name_22]] - code - include/fieldgeom/io/importer.h
 - [[promise]] - code
 - [[seen__1]] - code - tests/api_test.cpp
-- [[shared_ptr_24]] - code
+- [[shared_ptr_25]] - code
 - [[started]] - code - tests/api_test.cpp
-- [[version_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
-- [[ImporterInfo]] - degree 9, connects to 5 communities
 - [[TestImporter]] - degree 9, connects to 3 communities
+- [[dot-info()_2]] - degree 3, connects to 2 communities
 - [[Seen_1]] - degree 8, connects to 1 community
-- [[dot-info()_2]] - degree 3, connects to 1 community

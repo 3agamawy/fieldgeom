@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 217"
-location: "L342"
+location: "L368"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:342](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:342)
+in [[surface.cpp]] · [src/mesh/surface.cpp:368](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:368)
 
 ```cpp
   Vec3 place(double x, double y, double z) const { return origin_ + unit_ * Vec3{x, y, z}; }

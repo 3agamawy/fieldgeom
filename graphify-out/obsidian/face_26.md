@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 33"
-location: "L304"
+community: "Community 303"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_303
 ---
 
 # face
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:304](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:304)
+in [[program.h]] · [include/fieldgeom/compile/program.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:118)
 
 ```cpp
-  Vec3 normal;         // of the surface there
-  std::uint32_t face;  // index into Model::faces
+  Vec3 gradient;  // unit vector in world axes
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
+- [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_303

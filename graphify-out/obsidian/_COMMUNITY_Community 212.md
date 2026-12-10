@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 18
 ---
 
 # Community 212
 
-**Members:** 22 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-run()_10]] - code - src/api/engine.cpp
-- [[Core_1]] - code
-- [[EvalJobImpl]] - code - src/api/engine.cpp
-- [[GpuKeeper_2]] - code
-- [[ImportJobImpl]] - code - src/api/engine.cpp
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
-- [[SimulateJobImpl]] - code - src/api/engine.cpp
-- [[Simulator_2]] - code
-- [[keeper]] - code - src/api/engine.cpp
-- [[options_1]] - code - src/api/engine.cpp
-- [[points_8]] - code - src/api/engine.cpp
-- [[result_2]] - code - src/api/engine.cpp
-- [[result_3]] - code - src/api/engine.cpp
-- [[samples_1]] - code - src/api/engine.cpp
-- [[scene_16]] - code - src/api/engine.cpp
-- [[simulation_1]] - code - src/api/engine.cpp
-- [[simulator_3]] - code - src/api/engine.cpp
-- [[source_7]] - code - src/api/engine.cpp
-- [[threads_1]] - code - src/api/engine.cpp
-- [[threads_2]] - code - src/api/engine.cpp
-- [[use_3]] - code - src/api/engine.cpp
-- [[vector_46]] - code
+- [[dot-Maker()]] - code - src/compile/formula.cpp
+- [[dot-add()_9]] - code - src/compile/formula.cpp
+- [[dot-join()_1]] - code - src/compile/formula.cpp
+- [[dot-leaf()_2]] - code - src/compile/formula.cpp
+- [[dot-open_cone()]] - code - src/compile/formula.cpp
+- [[dot-open_faces()]] - code - src/compile/formula.cpp
+- [[dot-put()]] - code - src/compile/formula.cpp
+- [[Formula_6]] - code
+- [[Leaf_8]] - code
+- [[Maker]] - code - src/compile/formula.cpp
+- [[Op_3]] - code
+- [[bounded_]] - code - src/compile/formula.cpp
+- [[formula.cpp]] - code - src/compile/formula.cpp
+- [[make_formula()]] - code - src/compile/formula.cpp
+- [[shape_of()]] - code - src/compile/formula.cpp
+- [[step_of()]] - code - src/compile/formula.cpp
+- [[string_45]] - code
+- [[uint32_t_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,20 +41,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 194]]
-- 2 edges to [[_COMMUNITY_Community 185]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 262]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 221]]
+- 10 edges to [[_COMMUNITY_Community 146]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 332]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 214]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[EvalJobImpl]] - degree 18, connects to 6 communities
-- [[ImportJobImpl]] - degree 7, connects to 3 communities
-- [[ImporterRegistrylist()]] - degree 4, connects to 3 communities
-- [[SimulateJobImpl]] - degree 11, connects to 2 communities
-- [[Core_1]] - degree 5, connects to 2 communities
+- [[formula.cpp]] - degree 10, connects to 5 communities
+- [[uint32_t_31]] - degree 10, connects to 2 communities
+- [[shape_of()]] - degree 6, connects to 2 communities
+- [[step_of()]] - degree 4, connects to 2 communities
+- [[Maker]] - degree 12, connects to 1 community

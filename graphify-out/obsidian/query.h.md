@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 38"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_92
 ---
 
 # query.h
@@ -133,9 +133,9 @@ Opening comment:
 - [[query.cpp]] - `imports` [EXTRACTED]
 - [[ray_test.cpp]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_35]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_92

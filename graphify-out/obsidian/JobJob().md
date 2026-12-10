@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 88"
+community: "Community 40"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_40
 ---
 
 # Job::Job()
@@ -24,6 +24,6 @@ Job::Job(std::unique_ptr<Core> core) : core_(std::move(core)) {}
 ## Connections
 - [[cancel]] - `calls` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_19]] - `references` [EXTRACTED]
+- [[unique_ptr_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_40

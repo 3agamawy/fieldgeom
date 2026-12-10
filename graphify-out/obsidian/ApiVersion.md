@@ -29,9 +29,9 @@ struct ApiVersion {
 - [[dot-version()]] - `references` [EXTRACTED]
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `implements` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[major]] - `defines` [EXTRACTED]
-- [[minor]] - `defines` [EXTRACTED]
-- [[patch_6]] - `defines` [EXTRACTED]
+- [[major_1]] - `defines` [EXTRACTED]
+- [[minor_1]] - `defines` [EXTRACTED]
+- [[patch_7]] - `defines` [EXTRACTED]
 - [[uint16_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_331

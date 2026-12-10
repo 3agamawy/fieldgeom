@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 20"
-location: "L141"
+community: "Community 195"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_195
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:141)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:56)
 
 ```cpp
-  std::uint32_t side = 0;
+  std::size_t side = 0;  // of the others, those that know the side
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Half]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_195

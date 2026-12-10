@@ -107,7 +107,7 @@ FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask =
 - [[FG_HD_8]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
-- [[along()_1]] - `calls` [EXTRACTED]
+- [[along()_2]] - `calls` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[each_piece()]] - `calls` [INFERRED]
 - [[foot_of()]] - `calls` [EXTRACTED]

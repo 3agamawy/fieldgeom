@@ -501,7 +501,7 @@ Opening comment:
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
 - [[BOUND_2]] - `imports` [EXTRACTED]
-- [[CLOSED_3]] - `imports` [EXTRACTED]
+- [[CLOSED_5]] - `imports` [EXTRACTED]
 - [[Camera]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
@@ -536,7 +536,7 @@ Opening comment:
 - [[api]] - `imports` [EXTRACTED]
 - [[app.tsx]] - `imports_from` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
-- [[closed_4]] - `contains` [EXTRACTED]
+- [[closed_6]] - `contains` [EXTRACTED]
 - [[css()]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[drawingOf()]] - `contains` [EXTRACTED]

@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[some_points()]] - code - tests/api_test.cpp
-- [[uint64_t_36]] - code
-- [[vector_91]] - code
+- [[uint64_t_35]] - code
+- [[vector_87]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +28,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[some_points()]] - degree 5, connects to 3 communities

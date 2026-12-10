@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 27"
+community: "Community 213"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_213
 ---
 
 # then_divide()
@@ -37,4 +37,4 @@ inline IAffine then_divide(const IAffine& a, double s) {
 - [[IAffine]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_213

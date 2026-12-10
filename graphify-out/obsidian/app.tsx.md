@@ -162,7 +162,7 @@ Opening comment:
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[forget()]] - `imports` [EXTRACTED]
 - [[gpu.ts]] - `imports_from` [EXTRACTED]
-- [[loaded()_1]] - `imports` [EXTRACTED]
+- [[loaded()]] - `imports` [EXTRACTED]
 - [[memoryLine()]] - `imports` [EXTRACTED]
 - [[opened()]] - `imports` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]

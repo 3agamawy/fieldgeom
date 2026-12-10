@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 4
 ---
 
 # Community 347
 
-**Members:** 9 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Smoke]] - code
-- [[TEST()_24]] - code - tests/smoke_test.cpp
-- [[Version]] - code - include/fieldgeom/version.h
-- [[VersionMatchesBuild]] - code
-- [[major_version]] - code - include/fieldgeom/version.h
-- [[minor_version]] - code - include/fieldgeom/version.h
-- [[patch_version]] - code - include/fieldgeom/version.h
-- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
-- [[version.h]] - code - include/fieldgeom/version.h
+- [[Walk]] - code - src/boundary/curves.cpp
+- [[closed_4]] - code - src/boundary/curves.cpp
+- [[points_13]] - code - src/boundary/curves.cpp
+- [[ways_1]] - code - src/boundary/curves.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[smoke_test.cpp]] - degree 6, connects to 4 communities
-- [[version.h]] - degree 6, connects to 3 communities
+- [[Walk]] - degree 8, connects to 3 communities

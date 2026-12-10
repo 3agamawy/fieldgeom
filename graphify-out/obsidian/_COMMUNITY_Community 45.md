@@ -34,21 +34,21 @@ Where its members come from:
 - [[kind_27]] - code - include/fieldgeom/graph/feature.h
 - [[makers]] - code - include/fieldgeom/graph/feature.h
 - [[name_32]] - code - include/fieldgeom/graph/feature.h
-- [[node_16]] - code - include/fieldgeom/graph/feature.h
+- [[node_17]] - code - include/fieldgeom/graph/feature.h
 - [[note_3]] - code - include/fieldgeom/graph/feature.h
 - [[number_1]] - code - include/fieldgeom/graph/feature.h
 - [[number_2]] - code - include/fieldgeom/graph/feature.h
 - [[number_3]] - code - include/fieldgeom/graph/feature.h
-- [[origin_2]] - code - include/fieldgeom/graph/feature.h
+- [[origin_3]] - code - include/fieldgeom/graph/feature.h
 - [[owner_3]] - code - include/fieldgeom/feature/check.h
 - [[relations]] - code - include/fieldgeom/graph/feature.h
 - [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[role_6]] - code - include/fieldgeom/graph/feature.h
 - [[role_7]] - code - include/fieldgeom/graph/feature.h
-- [[string_94]] - code
+- [[string_93]] - code
 - [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
 - [[to_6]] - code - include/fieldgeom/graph/feature.h
-- [[uint32_t_69]] - code
+- [[uint32_t_66]] - code
 - [[v_12]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -61,15 +61,17 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 92]]
 - 6 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 178]]
 - 2 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 90]]
 - 2 edges to [[_COMMUNITY_Community 268]]
-- 2 edges to [[_COMMUNITY_Community 313]]
+- 2 edges to [[_COMMUNITY_Community 334]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Feature]] - degree 24, connects to 7 communities

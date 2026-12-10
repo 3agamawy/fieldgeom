@@ -29,8 +29,8 @@ inline std::string label(const Case& c) {
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_5]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 298"
-location: "L193"
+community: "Community 194"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/Community_194
 ---
 
 # patch
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:193](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:193)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:57)
 
 ```cpp
-  eval::PatchId patch;
+  std::uint32_t what = 0;  // what the tool is nearest to: 0 the part, 1 the first one of `around`
+  eval::PatchId patch;     // and which face of it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Crossing_1]] - `defines` [EXTRACTED]
+- [[MotionScore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/Community_194

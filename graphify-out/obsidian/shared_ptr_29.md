@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_40
 ---
 
 # shared_ptr
@@ -17,8 +17,17 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Pair]] - `references` [EXTRACTED]
-- [[Solid_2]] - `references` [EXTRACTED]
-- [[only()]] - `references` [EXTRACTED]
+- [[dot-Chosen()]] - `references` [EXTRACTED]
+- [[Chosen]] - `references` [EXTRACTED]
+- [[DesignEvaluator]] - `references` [EXTRACTED]
+- [[Engineevaluate()]] - `references` [EXTRACTED]
+- [[Engineforget()]] - `references` [EXTRACTED]
+- [[Enginesurface()]] - `references` [EXTRACTED]
+- [[EvalJobImpl]] - `references` [EXTRACTED]
+- [[LoadJobImpl]] - `references` [EXTRACTED]
+- [[LoadJobscene()]] - `references` [EXTRACTED]
+- [[SimulateJobImpl]] - `references` [EXTRACTED]
+- [[SurfaceJobImpl]] - `references` [EXTRACTED]
+- [[SurfaceJobpicture()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_40

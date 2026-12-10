@@ -36,10 +36,10 @@ std::string fingerprint_code(std::string prefix, std::span<const std::int64_t> n
 ## Connections
 - [[Sha256]] - `references` [INFERRED]
 - [[code_of()_1]] - `calls` [INFERRED]
-- [[fingerprint()_2]] - `calls` [INFERRED]
+- [[fingerprint()]] - `calls` [INFERRED]
 - [[int64_t_1]] - `references` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span_5]] - `references` [EXTRACTED]
 - [[string_22]] - `references` [EXTRACTED]
 - [[to_hex()]] - `calls` [INFERRED]
 

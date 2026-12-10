@@ -37,9 +37,9 @@ in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fie
 - [[hi_2]] - `defines` [EXTRACTED]
 - [[lo_2]] - `defines` [EXTRACTED]
 - [[normal_1]] - `defines` [EXTRACTED]
-- [[side_8]] - `defines` [EXTRACTED]
+- [[side_9]] - `defines` [EXTRACTED]
 - [[u_4]] - `defines` [EXTRACTED]
 - [[v_6]] - `defines` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

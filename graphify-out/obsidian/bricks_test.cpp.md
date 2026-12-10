@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 201"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_201
 ---
 
 # bricks_test.cpp
@@ -879,10 +879,10 @@ Opening comment:
 
 ## Connections
 - [[Group_2]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
 - [[Standing]] - `contains` [EXTRACTED]
-- [[TEST()_28]] - `contains` [EXTRACTED]
+- [[TEST()_1]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -892,7 +892,7 @@ Opening comment:
 - [[bricks_of()_1]] - `contains` [EXTRACTED]
 - [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()_1]] - `contains` [EXTRACTED]
+- [[compare()]] - `contains` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
@@ -914,4 +914,4 @@ Opening comment:
 - [[tool()]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_201

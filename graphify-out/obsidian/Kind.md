@@ -26,13 +26,13 @@ struct Kind {
 
 ## Connections
 - [[census.cpp]] - `contains` [EXTRACTED]
-- [[count_3]] - `defines` [EXTRACTED]
+- [[count_4]] - `defines` [EXTRACTED]
 - [[files]] - `defines` [EXTRACTED]
 - [[ignored_1]] - `defines` [EXTRACTED]
 - [[reported]] - `defines` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 - [[treatment_1]] - `defines` [EXTRACTED]
 - [[uint64_t_12]] - `references` [EXTRACTED]
-- [[used]] - `defines` [EXTRACTED]
+- [[used_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_176

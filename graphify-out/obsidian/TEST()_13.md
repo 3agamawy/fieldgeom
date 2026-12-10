@@ -1,12 +1,12 @@
 ---
-source_file: "tests/determinism_test.cpp"
+source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 225"
-location: "L173"
+community: "Community 178"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_178
 ---
 
 # TEST()
@@ -14,18 +14,41 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[determinism_test.cpp]] · [tests/determinism_test.cpp:173](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:173)
+in [[graph_test.cpp]] · [tests/graph_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Determinism.TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:173)
+- [`Graph.IdsGoUpAndAreNeverReused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
+- [`Graph.AnEditGivesANewGraphAndLeavesTheOldOneAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:68)
+- [`Graph.PrimitivesAndExactImportedSolidsAreExactOnBothSides`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:93)
+- [`Graph.ClassesFollowTheTable`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:109)
+- [`Graph.AnOffsetOfASideThatIsOnlyABoundIsRejected`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:152)
+- [`Graph.AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:175)
+- [`Graph.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:191)
+- [`Graph.ValidateNamesWhatCannotBeBuilt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:221)
+- [`Graph.ACycleIsFoundAndNotFollowedForever`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:255)
+- [`Graph.ASharedInputIsCheckedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:267)
 <!-- context:end -->
 
 ## Connections
-- [[Determinism]] - `references` [EXTRACTED]
-- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - `references` [EXTRACTED]
-- [[determinism_test.cpp]] - `contains` [EXTRACTED]
-- [[digest_of()]] - `calls` [EXTRACTED]
-- [[update_wanted()_1]] - `calls` [EXTRACTED]
+- [[ACycleIsFoundAndNotFollowedForever]] - `references` [EXTRACTED]
+- [[ASharedInputIsCheckedOnce]] - `references` [EXTRACTED]
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - `references` [EXTRACTED]
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - `references` [EXTRACTED]
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - `references` [EXTRACTED]
+- [[ClassesFollowTheTable]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[IdsGoUpAndAreNeverReused]] - `references` [EXTRACTED]
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
+- [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
+- [[box()]] - `calls` [EXTRACTED]
+- [[codes()]] - `calls` [EXTRACTED]
+- [[graph_test.cpp]] - `contains` [EXTRACTED]
+- [[has()_1]] - `calls` [EXTRACTED]
+- [[kinds()]] - `calls` [EXTRACTED]
+- [[sides()]] - `calls` [EXTRACTED]
+- [[sphere()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_178

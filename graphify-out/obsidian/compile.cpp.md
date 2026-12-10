@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_225
 ---
 
 # compile.cpp
@@ -587,7 +587,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compile()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
-- [[describe()_2]] - `contains` [EXTRACTED]
+- [[describe()_1]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[finish_placement()]] - `contains` [EXTRACTED]
 - [[intersection()]] - `contains` [EXTRACTED]
@@ -595,13 +595,13 @@ Opening comment:
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[number()_5]] - `contains` [EXTRACTED]
+- [[number()_6]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[sizes_of()]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[to_own()]] - `contains` [EXTRACTED]
-- [[to_world()]] - `contains` [EXTRACTED]
+- [[to_world()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_225

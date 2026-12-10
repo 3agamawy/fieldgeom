@@ -29,6 +29,6 @@ inline double since(Clock::time_point from) {
 - [[dot-operator=()_5]] - `calls` [EXTRACTED]
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[time_point_4]] - `references` [EXTRACTED]
+- [[time_point_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

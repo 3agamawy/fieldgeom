@@ -67,7 +67,7 @@ struct PFace {
 - [[apex]] - `defines` [EXTRACTED]
 - [[apex_clear]] - `defines` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_5]] - `defines` [EXTRACTED]
+- [[box_4]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
@@ -101,7 +101,7 @@ struct PFace {
 - [[trim]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_83]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[vector_120]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

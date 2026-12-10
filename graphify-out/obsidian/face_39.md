@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 99"
-location: "L57"
+community: "Community 91"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_91
 ---
 
 # face
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:57)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:176)
 
 ```cpp
-  std::uint32_t face = 0;
+    double gap;          // in mm, at most info.tolerance
+    Box3 box;            // holds the face, or everything when it has no box
+    std::uint32_t face;  // index into `faces`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceFrom]] - `defines` [EXTRACTED]
+- [[Loose]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_91

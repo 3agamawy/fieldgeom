@@ -34,7 +34,7 @@ std::vector<fg::Vec3> some_points(int count, std::uint64_t seed) {
 - [[TEST()_31]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_36]] - `references` [EXTRACTED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[uint64_t_35]] - `references` [EXTRACTED]
+- [[vector_87]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_385

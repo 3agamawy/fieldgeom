@@ -30,7 +30,7 @@ tags:
 ## Connections
 - [[dot-product()_2]] - `references` [EXTRACTED]
 - [[PatchExport]] - `contains` [EXTRACTED]
-- [[middle_1]] - `defines` [EXTRACTED]
+- [[middle_2]] - `defines` [EXTRACTED]
 - [[off_4]] - `defines` [EXTRACTED]
 - [[with_1]] - `defines` [EXTRACTED]
 

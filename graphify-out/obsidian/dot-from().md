@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 20"
+community: "Community 37"
 location: "L630"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_37
 ---
 
 # .from()
@@ -28,6 +28,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:630](vscode://file/C:/Users/3agamawy
 - [[dot-use_of()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_37

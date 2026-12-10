@@ -29,6 +29,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[face_gap()]] - `references` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Checker]] - `references` [EXTRACTED]
-- [[nodes_under()]] - `references` [EXTRACTED]
+- [[CheckOptions]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

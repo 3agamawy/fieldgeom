@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_14]] - code
+- [[FaceSet_15]] - code
 - [[alone]] - code - src/api/gpu_evaluator.cpp
 - [[alone_at]] - code - src/api/gpu_evaluator.cpp
 - [[card]] - code - src/api/gpu_evaluator.cpp
@@ -25,14 +25,14 @@ Where its members come from:
 - [[mutex_8]] - code
 - [[mutex_14]] - code - src/api/gpu_evaluator.cpp
 - [[parts_5]] - code - src/api/gpu_evaluator.cpp
-- [[program_7]] - code - src/api/gpu_evaluator.cpp
+- [[program_8]] - code - src/api/gpu_evaluator.cpp
 - [[reference_2]] - code - src/api/gpu_evaluator.cpp
-- [[shown_2]] - code - src/api/gpu_evaluator.cpp
+- [[shown_1]] - code - src/api/gpu_evaluator.cpp
 - [[slack_3]] - code - src/api/gpu_evaluator.cpp
-- [[threads_4]] - code - src/api/gpu_evaluator.cpp
-- [[uint32_t_60]] - code
-- [[unique_ptr_12]] - code
-- [[vector_84]] - code
+- [[threads_3]] - code - src/api/gpu_evaluator.cpp
+- [[uint32_t_57]] - code
+- [[unique_ptr_10]] - code
+- [[vector_78]] - code
 - [[whole]] - code - src/api/gpu_evaluator.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -43,12 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 200]]
+- 3 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 201]]
 
 ## Top bridge nodes
-- [[impl__1]] - degree 30, connects to 6 communities
+- [[impl__1]] - degree 30, connects to 8 communities

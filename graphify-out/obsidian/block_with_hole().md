@@ -55,7 +55,7 @@ Shape block_with_hole() {
 - [[Graph]] - `references` [INFERRED]
 - [[Scalar]] - `calls` [INFERRED]
 - [[Shape_6]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[must()]] - `calls` [EXTRACTED]
 - [[plate_with_two_holes()]] - `calls` [EXTRACTED]

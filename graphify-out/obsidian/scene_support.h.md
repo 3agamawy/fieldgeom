@@ -397,7 +397,7 @@ Opening comment:
 - [[plain_value()]] - `contains` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[random_frame()_2]] - `contains` [EXTRACTED]
+- [[random_frame()]] - `contains` [EXTRACTED]
 - [[random_part()]] - `contains` [EXTRACTED]
 - [[random_scene()]] - `contains` [EXTRACTED]
 - [[random_tree()]] - `contains` [EXTRACTED]

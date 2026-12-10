@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 301"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_301
 ---
 
 # patch_trim.cpp
@@ -976,4 +976,4 @@ Opening comment:
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[uneven()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_301

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 12
 ---
 
 # Community 238
 
-**Members:** 16 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
-- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error_2]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info]] - code - include/fieldgeom/core/diagnostic.h
-- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
-- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
-- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
-- [[size_t_25]] - code
-- [[string_49]] - code
-- [[string_view_12]] - code
-- [[to_string()_1]] - code - src/core/diagnostic.cpp
-- [[uint32_t_37]] - code
-- [[uint64_t_18]] - code
+- [[dot-place()_2]] - code - bench/freeform_trial.cpp
+- [[Spot]] - code - bench/freeform_trial.cu
+- [[at_17]] - code - bench/freeform_trial.cu
+- [[cross()_2]] - code - bench/freeform_trial.cu
+- [[evaluate()_2]] - code - bench/freeform_trial.cu
+- [[float3]] - code
+- [[operator-()]] - code - bench/freeform_trial.cu
+- [[u_5]] - code - bench/freeform_trial.cu
+- [[uu_2]] - code - bench/freeform_trial.cu
+- [[uv_2]] - code - bench/freeform_trial.cu
+- [[v_9]] - code - bench/freeform_trial.cu
+- [[vv_2]] - code - bench/freeform_trial.cu
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,16 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 210]]
+- 2 edges to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 
 ## Top bridge nodes
-- [[diagnostic.cpp]] - degree 9, connects to 4 communities
-- [[Severity]] - degree 10, connects to 3 communities
-- [[Diagnosticsadd()]] - degree 9, connects to 2 communities
-- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
-- [[Diagnosticscount()]] - degree 4, connects to 1 community
+- [[dot-place()_2]] - degree 5, connects to 4 communities
+- [[cross()_2]] - degree 4, connects to 2 communities
+- [[evaluate()_2]] - degree 3, connects to 2 communities
+- [[Spot]] - degree 8, connects to 1 community
+- [[float3]] - degree 5, connects to 1 community

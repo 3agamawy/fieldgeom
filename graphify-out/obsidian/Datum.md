@@ -40,7 +40,7 @@ struct Datum {
 - [[id_19]] - `defines` [EXTRACTED]
 - [[kind_30]] - `defines` [EXTRACTED]
 - [[name_35]] - `defines` [EXTRACTED]
-- [[string_94]] - `references` [EXTRACTED]
-- [[vector_115]] - `references` [EXTRACTED]
+- [[string_93]] - `references` [EXTRACTED]
+- [[vector_114]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

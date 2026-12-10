@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "bench/census.cpp"
 type: "code"
-community: "Community 188"
-location: "L165"
+community: "Community 176"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_176
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:165)
+in [[census.cpp]] · [bench/census.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:33)
 
 ```cpp
-    std::uint32_t count = 0;
+  std::uint64_t files = 0, count = 0, used = 0, ignored = 0, reported = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node2]] - `defines` [EXTRACTED]
+- [[Kind]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_176

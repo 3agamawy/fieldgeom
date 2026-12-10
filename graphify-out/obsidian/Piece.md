@@ -30,10 +30,10 @@ struct Piece {
 - [[Box3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[box_14]] - `defines` [EXTRACTED]
+- [[box_15]] - `defines` [EXTRACTED]
 - [[degree_2]] - `defines` [EXTRACTED]
-- [[first_8]] - `defines` [EXTRACTED]
+- [[first_10]] - `defines` [EXTRACTED]
 - [[rational]] - `defines` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_283

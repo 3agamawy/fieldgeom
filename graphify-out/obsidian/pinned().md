@@ -23,6 +23,6 @@ void* pinned(std::size_t) { return nullptr; }
 
 ## Connections
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[size_t_20]] - `references` [EXTRACTED]
+- [[size_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 217"
-location: "L197"
+community: "Community 14"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_14
 ---
 
 # unit()
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:197)
+in [[prim_support.h]] · [tests/prim_support.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:56)
 
 ```cpp
-Vec3 unit(const Vec3& v, const Vec3& otherwise) {
-  const double l = norm(v);
-  return l > 0.0 && std::isfinite(l) ? v / l : otherwise;
+// 53 random bits: the same sequence on every compiler, unlike the standard distributions.
+inline double unit(std::mt19937_64& rng) {
+  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-find_crossings()]] - `calls` [EXTRACTED]
-- [[dot-place_corners()]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[surface.cpp]] - `contains` [EXTRACTED]
+- [[between()]] - `calls` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
+- [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_14

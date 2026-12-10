@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 277"
-location: "L37"
+community: "Community 28"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_28
 ---
 
 # cross()
@@ -14,19 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:37](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:37)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:24)
 
-```text
-__device__ float3 cross(float3 a, float3 b) {
-  return make_float3(a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x);
+```cpp
+constexpr Vec3 cross(Vec3 a, Vec3 b) {
+  return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-place()_2]] - `calls` [INFERRED]
-- [[float3]] - `references` [EXTRACTED]
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_28

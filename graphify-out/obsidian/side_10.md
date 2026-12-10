@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 189"
-location: "L88"
+community: "Community 158"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_158
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:88)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:95)
 
 ```cpp
-    std::uint64_t side = 0;  // the nearest things do not agree on the side
+  int side = 0;      // +1: the ray goes to the side the surface's normal points to. -1: it comes
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeftBy]] - `defines` [EXTRACTED]
+- [[PatchCrossing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/Community_158

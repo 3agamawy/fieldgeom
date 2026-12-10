@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 123"
-location: "L83"
+community: "Community 148"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_148
 ---
 
 # .batch()
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Evaluator::batch` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:83)
+`fg::api::FormulaEvaluator::batch` · in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:33)
 
 ```cpp
-  // How many points to ask for at once, so that a caller can look up in between.
-  virtual std::size_t batch() const { return 8192; }
+  std::size_t batch() const override { return std::size_t{1} << 18; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Evaluator]] - `method` [EXTRACTED]
-- [[size_t_6]] - `references` [EXTRACTED]
+- [[FormulaEvaluator]] - `method` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_148

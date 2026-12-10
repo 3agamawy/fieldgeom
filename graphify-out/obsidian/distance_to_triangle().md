@@ -2,7 +2,7 @@
 source_file: "tests/mesh_test.cpp"
 type: "code"
 community: "Community 46"
-location: "L77"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:77)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:79)
 
 ```cpp
 double distance_to_triangle(Vec3 p, Vec3 a, Vec3 b, Vec3 c) {

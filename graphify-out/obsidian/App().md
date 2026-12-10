@@ -105,7 +105,7 @@ function App() {
 - [[Workspace()]] - `calls` [EXTRACTED]
 - [[app.tsx]] - `contains` [EXTRACTED]
 - [[close()]] - `contains` [EXTRACTED]
-- [[loaded()_1]] - `calls` [EXTRACTED]
+- [[loaded()]] - `calls` [EXTRACTED]
 - [[memoryLine()]] - `calls` [EXTRACTED]
 - [[opened()]] - `calls` [EXTRACTED]
 

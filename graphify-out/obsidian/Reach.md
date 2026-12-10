@@ -41,10 +41,10 @@ struct Reach {
 - [[edges_not_measured_2]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_beyond_edges_2]] - `defines` [EXTRACTED]
-- [[points_19]] - `defines` [EXTRACTED]
+- [[points_20]] - `defines` [EXTRACTED]
 - [[reach_of()_1]] - `references` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_79]] - `references` [EXTRACTED]
-- [[vector_116]] - `references` [EXTRACTED]
+- [[uint32_t_77]] - `references` [EXTRACTED]
+- [[vector_115]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

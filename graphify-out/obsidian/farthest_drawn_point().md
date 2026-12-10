@@ -2,7 +2,7 @@
 source_file: "tests/mesh_test.cpp"
 type: "code"
 community: "Community 46"
-location: "L103"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:103)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:105)
 
 ```cpp
 // Seeded points spread evenly over the drawn area, each with its distance to the true surface.
@@ -47,10 +47,10 @@ double farthest_drawn_point(const Drawn& d, std::size_t count) {
 
 ## Connections
 - [[Drawn]] - `references` [EXTRACTED]
-- [[TEST()_27]] - `calls` [EXTRACTED]
+- [[TEST()_28]] - `calls` [EXTRACTED]
 - [[distance_to_true()]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
+- [[size_t_44]] - `references` [EXTRACTED]
 - [[triangle()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

@@ -33,7 +33,7 @@ struct Point {  // the sum of the two, from the centre
 - [[in_space()]] - `references` [EXTRACTED]
 - [[into()]] - `references` [EXTRACTED]
 - [[lo_3]] - `defines` [EXTRACTED]
-- [[moved()_1]] - `references` [EXTRACTED]
+- [[moved()]] - `references` [EXTRACTED]
 - [[near_of()_1]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_1]] - `references` [EXTRACTED]

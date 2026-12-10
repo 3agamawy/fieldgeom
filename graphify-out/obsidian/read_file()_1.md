@@ -29,7 +29,7 @@ bool read_file(const fs::path& path, std::string& out) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST_P()]] - `calls` [EXTRACTED]
+- [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[path_3]] - `references` [EXTRACTED]
 - [[read_model()]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]

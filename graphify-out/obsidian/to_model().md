@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 290"
+community: "Community 247"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_247
 ---
 
 # to_model()
@@ -56,9 +56,9 @@ ToModel to_model(const api::Scene& scene, const eval::PatchId& p) {
 
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_20]] - `references` [EXTRACTED]
+- [[Scene_18]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[face_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_247

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 247"
-location: "L42"
+community: "Community 183"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_183
 ---
 
 # node
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:42)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:49)
 
 ```cpp
-  std::uint64_t node = 0;
+  graph::NodeId node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `defines` [EXTRACTED]
+- [[SceneOccurrence]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_183

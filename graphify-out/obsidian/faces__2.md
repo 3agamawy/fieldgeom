@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/formula_evaluator.h"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 148"
-location: "L46"
+community: "Community 151"
+location: "L1533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_151
 ---
 
 # faces_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:46)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1533](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1533)
 
 ```cpp
-  std::shared_ptr<DesignBricks> faces_;
+  std::vector<const PatchFace*> faces_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FormulaEvaluator]] - `defines` [EXTRACTED]
+- [[CrossingSearch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_151

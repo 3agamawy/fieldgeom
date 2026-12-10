@@ -19,15 +19,15 @@ Where its members come from:
 - [[Transform_4]] - code
 - [[ViewStats]] - code - apps/fg/view.h
 - [[chord_tolerance_1]] - code - apps/fg/view.h
-- [[edges_7]] - code - apps/fg/view.h
+- [[edges_6]] - code - apps/fg/view.h
 - [[edges_not_drawn]] - code - apps/fg/view.h
-- [[html_text()_1]] - code - apps/fg/view.cpp
+- [[html_text()]] - code - apps/fg/view.cpp
 - [[instances_4]] - code - apps/fg/view.h
 - [[instances_complete]] - code - apps/fg/view.h
 - [[matrix()]] - code - apps/fg/view.cpp
 - [[segments]] - code - apps/fg/view.h
 - [[string_107]] - code
-- [[string_view_36]] - code
+- [[string_view_35]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
 
@@ -39,19 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 78]]
 - 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 78]]
 - 2 edges to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 350]]
 
 ## Top bridge nodes
-- [[view_page()]] - degree 12, connects to 6 communities
+- [[view_page()]] - degree 12, connects to 4 communities
 - [[view_model_json()]] - degree 9, connects to 3 communities
 - [[ViewStats]] - degree 11, connects to 2 communities
 - [[matrix()]] - degree 4, connects to 2 communities
-- [[html_text()_1]] - degree 4, connects to 1 community
+- [[html_text()]] - degree 4, connects to 1 community

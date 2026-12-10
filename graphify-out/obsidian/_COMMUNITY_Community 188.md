@@ -24,18 +24,18 @@ Where its members come from:
 - [[band]] - code - include/fieldgeom/brep/patch.h
 - [[band_1]] - code - include/fieldgeom/brep/patch.h
 - [[before]] - code - include/fieldgeom/brep/patch.h
-- [[box_7]] - code - include/fieldgeom/brep/patch.h
 - [[box_8]] - code - include/fieldgeom/brep/patch.h
-- [[child]] - code - include/fieldgeom/brep/patch.h
+- [[box_9]] - code - include/fieldgeom/brep/patch.h
 - [[child_1]] - code - include/fieldgeom/brep/patch.h
-- [[count_4]] - code - include/fieldgeom/brep/patch.h
+- [[child_2]] - code - include/fieldgeom/brep/patch.h
 - [[count_5]] - code - include/fieldgeom/brep/patch.h
+- [[count_6]] - code - include/fieldgeom/brep/patch.h
 - [[cut_3]] - code - include/fieldgeom/brep/patch.h
-- [[first_1]] - code - include/fieldgeom/brep/patch.h
 - [[first_2]] - code - include/fieldgeom/brep/patch.h
 - [[first_3]] - code - include/fieldgeom/brep/patch.h
-- [[hi_4]] - code - include/fieldgeom/brep/patch.h
-- [[lo_4]] - code - include/fieldgeom/brep/patch.h
+- [[first_4]] - code - include/fieldgeom/brep/patch.h
+- [[hi_5]] - code - include/fieldgeom/brep/patch.h
+- [[lo_5]] - code - include/fieldgeom/brep/patch.h
 - [[u0_1]] - code - include/fieldgeom/brep/patch.h
 - [[u1_1]] - code - include/fieldgeom/brep/patch.h
 - [[uint32_t_27]] - code
@@ -51,7 +51,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 311]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[Leaf_1]] - degree 10, connects to 2 communities

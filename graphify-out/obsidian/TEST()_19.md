@@ -1,12 +1,12 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "tests/reader_fuzz_test.cpp"
 type: "code"
-community: "Community 294"
-location: "L202"
+community: "Community 256"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_256
 ---
 
 # TEST()
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:202](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202)
+in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`OutsideCheck.TheStoredShapeFilesAreThePartsBuiltHere`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202): The stored shape files are the ones built above. To write them again run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`OutsideCheck.VolumesAgreeWithSolidCraftsWithinFourStandardErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:228)
+- [`ReaderFuzz.TenThousandCorruptedCopiesNeitherCrashNorHang`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
 <!-- context:end -->
 
 ## Connections
-- [[OutsideCheck]] - `references` [EXTRACTED]
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - `references` [EXTRACTED]
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - `references` [EXTRACTED]
-- [[file_of()]] - `calls` [EXTRACTED]
-- [[oracle_test.cpp]] - `contains` [EXTRACTED]
-- [[read_file()_5]] - `calls` [EXTRACTED]
+- [[dot-has_errors()]] - `calls` [INFERRED]
+- [[ReaderFuzz]] - `references` [EXTRACTED]
+- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
+- [[corrupt()]] - `calls` [EXTRACTED]
+- [[read_file()_4]] - `calls` [EXTRACTED]
+- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_256

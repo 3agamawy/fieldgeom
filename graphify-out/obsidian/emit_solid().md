@@ -102,14 +102,14 @@ def emit_solid(w, s, u):
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `calls` [EXTRACTED]
+- [[dot-__init__()_7]] - `calls` [EXTRACTED]
 - [[Geo]] - `calls` [EXTRACTED]
 - [[Writes one solid. Returns (its instance, what the tests expect of it).]] - `rationale_for` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `indirect_call` [INFERRED]
 - [[flag()]] - `calls` [EXTRACTED]
-- [[frame_of()_2]] - `contains` [EXTRACTED]
+- [[frame_of()_3]] - `contains` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[grow()_2]] - `contains` [EXTRACTED]
 - [[lengths()]] - `contains` [EXTRACTED]

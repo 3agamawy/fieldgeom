@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 200"
+community: "Community 207"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_207
 ---
 
 # .get()
@@ -67,8 +67,8 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[megabytes()]] - `calls` [EXTRACTED]
-- [[shared_ptr_17]] - `references` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[use_2]] - `calls` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
+- [[use_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_207

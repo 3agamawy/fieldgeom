@@ -24,10 +24,10 @@ struct SetRoot {  // "graph.set_root"
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_2]] - `references` [EXTRACTED]
+- [[dot-operator()()_1]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[root_8]] - `defines` [EXTRACTED]
+- [[root_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

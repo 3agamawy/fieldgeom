@@ -18,7 +18,7 @@ tags:
 
 ## Connections
 - [[dot-error()]] - `references` [EXTRACTED]
-- [[describe()_2]] - `references` [EXTRACTED]
-- [[number()_5]] - `references` [EXTRACTED]
+- [[describe()_1]] - `references` [EXTRACTED]
+- [[number()_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

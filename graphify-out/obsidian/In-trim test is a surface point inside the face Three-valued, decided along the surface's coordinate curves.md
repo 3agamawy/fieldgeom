@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 204"
+community: "Community 168"
 location: "L328"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_168
 ---
 
 # In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves
@@ -92,4 +92,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:329](vscode://file/C:/Users/3agamawy/fiel
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 - [[Why small errors in the in-trim test are harmless delta is added to the error bound]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_168

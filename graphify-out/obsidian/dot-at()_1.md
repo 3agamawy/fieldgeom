@@ -29,6 +29,6 @@ in [[scene.cpp]] · [src/api/scene.cpp:106](vscode://file/C:/Users/3agamawy/fiel
 - [[dot-count()_3]] - `calls` [EXTRACTED]
 - [[Builder_4]] - `method` [EXTRACTED]
 - [[Component]] - `references` [EXTRACTED]
-- [[uint32_t_78]] - `references` [EXTRACTED]
+- [[uint32_t_76]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

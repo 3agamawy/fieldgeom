@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 20"
-location: "L134"
+community: "Community 21"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_21
 ---
 
 # curve
@@ -14,14 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:134)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:89)
 
 ```cpp
-  std::uint32_t curve = 0;
+  // Revolution, Extrusion: the curve that is swept, an index into Model::curves. A revolution
+  // turns it about the frame's z axis, and its normal is (the way it turns) x (the way the curve
+  // runs). An extrusion moves it along the frame's z, and its normal is (the way the curve runs)
+  // x z.
+  std::uint32_t curve = kNoIndex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge_3]] - `defines` [EXTRACTED]
+- [[Surface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_21

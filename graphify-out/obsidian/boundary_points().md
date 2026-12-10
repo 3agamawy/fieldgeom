@@ -46,13 +46,13 @@ std::vector<Vec3> boundary_points(const Model& m, const Face& face) {
 
 ## Connections
 - [[Face_8]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_corners()]] - `calls` [EXTRACTED]
 - [[keep_one_stretch()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[steps_along()]] - `calls` [INFERRED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

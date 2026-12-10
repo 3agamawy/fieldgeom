@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 11
 ---
 
 # Community 378
 
-**Members:** 4 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,9 +15,16 @@ Where its members come from:
 
 ## Members
 - [[Certify]] - code - include/fieldgeom/eval/evaluator.h
+- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
 - [[Exact_5]] - code - include/fieldgeom/eval/evaluator.h
 - [[None_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[Witness]] - code - include/fieldgeom/eval/evaluator.h
+- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
+- [[gradient_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[uint32_t_64]] - code
+- [[within_mm]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +34,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 200]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Certify]] - degree 6, connects to 3 communities
+- [[EvalOptions]] - degree 18, connects to 8 communities
+- [[Certify]] - degree 6, connects to 2 communities
+- [[uint32_t_64]] - degree 2, connects to 1 community

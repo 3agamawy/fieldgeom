@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 33"
+community: "Community 34"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_34
 ---
 
 # winding()
@@ -44,12 +44,12 @@ inline int winding(const brep::Surface& s, const LoopPoints& loops, Vec3 q) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_27]] - `references` [EXTRACTED]
+- [[Face_28]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
-- [[Model_22]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[Surface_19]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [INFERRED]
-- [[TEST()_9]] - `calls` [INFERRED]
+- [[TEST()_24]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[chart()]] - `calls` [EXTRACTED]
@@ -57,4 +57,4 @@ inline int winding(const brep::Surface& s, const LoopPoints& loops, Vec3 q) {
 - [[face_loops()]] - `calls` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_34

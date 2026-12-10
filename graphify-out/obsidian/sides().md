@@ -1,12 +1,12 @@
 ---
 source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 178"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_178
 ---
 
 # sides()
@@ -29,8 +29,8 @@ std::pair<DistanceKind, DistanceKind> sides(const Graph& g, NodeId id) {
 - [[DistanceKind]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[pair_2]] - `references` [EXTRACTED]
+- [[pair_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_178

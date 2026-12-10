@@ -2,7 +2,7 @@
 source_file: "tests/mesh_test.cpp"
 type: "code"
 community: "Community 46"
-location: "L37"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:37)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:39)
 
 ```cpp
 Drawn draw(const std::string& path, unsigned threads = std::thread::hardware_concurrency()) {
@@ -35,10 +35,10 @@ Drawn draw(const std::string& path, unsigned threads = std::thread::hardware_con
 
 ## Connections
 - [[Drawn]] - `references` [EXTRACTED]
-- [[TEST()_27]] - `calls` [EXTRACTED]
+- [[TEST()_28]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[scene_24]] - `calls` [EXTRACTED]
-- [[string_95]] - `references` [EXTRACTED]
-- [[surface_23]] - `calls` [EXTRACTED]
+- [[scene_25]] - `calls` [EXTRACTED]
+- [[string_94]] - `references` [EXTRACTED]
+- [[surface_24]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 179"
-location: "L912"
+location: "L938"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:912](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:912)
+in [[surface.cpp]] · [src/mesh/surface.cpp:938](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:938)
 
 ```cpp
   std::vector<Crossing> crossings_;

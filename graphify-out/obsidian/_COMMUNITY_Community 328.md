@@ -17,10 +17,10 @@ Where its members come from:
 - [[Outline]] - code - src/boundary/curves.cpp
 - [[dp]] - code - src/boundary/curves.cpp
 - [[dz_1]] - code - src/boundary/curves.cpp
-- [[p_4]] - code - src/boundary/curves.cpp
+- [[p_6]] - code - src/boundary/curves.cpp
 - [[r_5]] - code - src/boundary/curves.cpp
 - [[round_3]] - code - src/boundary/curves.cpp
-- [[z_17]] - code - src/boundary/curves.cpp
+- [[z_18]] - code - src/boundary/curves.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[Outline]] - degree 9, connects to 1 community
+- [[Outline]] - degree 9, connects to 2 communities

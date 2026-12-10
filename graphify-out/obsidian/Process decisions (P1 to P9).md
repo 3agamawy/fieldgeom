@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 173"
+community: "Community 84"
 location: "L109"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_84
 ---
 
 # Process decisions (P1 to P9)
@@ -34,4 +34,4 @@ Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldge
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/concept #graphify/EXTRACTED #community/Community_84

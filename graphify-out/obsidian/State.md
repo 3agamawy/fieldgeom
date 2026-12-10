@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 277"
+community: "Community 291"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_291
 ---
 
 # State
@@ -58,12 +58,12 @@ struct State {
 ## Connections
 - [[dot-add()_4]] - `method` [EXTRACTED]
 - [[best]] - `defines` [EXTRACTED]
-- [[count_9]] - `defines` [EXTRACTED]
+- [[count_12]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[hi_15]] - `defines` [EXTRACTED]
 - [[lo_16]] - `defines` [EXTRACTED]
 - [[look()_1]] - `references` [EXTRACTED]
 - [[open_4]] - `defines` [EXTRACTED]
-- [[side_13]] - `defines` [EXTRACTED]
+- [[side_14]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_291

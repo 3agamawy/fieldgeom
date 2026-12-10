@@ -1,8 +1,8 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 82"
-location: "L340"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:340](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:340)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:93)
 
-```text
-  unsigned pose;
+```cpp
+  std::uint32_t pose = kNoPose;  // where it is: which pose, which ball, which face
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Saved]] - `defines` [EXTRACTED]
+- [[Score]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

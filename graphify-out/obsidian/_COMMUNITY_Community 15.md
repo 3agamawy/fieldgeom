@@ -31,7 +31,7 @@ Where its members come from:
 - [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
 - [[SaysHowItIsUsed]] - code
 - [[SimulateTriesAToolInVersionsOfADesign]] - code
-- [[TEST()_5]] - code - tests/cli_test.cpp
+- [[TEST()_6]] - code - tests/cli_test.cpp
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheFingerprintOfEverySolid]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
@@ -57,7 +57,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 236]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 266]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[TEST()_5]] - degree 45, connects to 6 communities
+- [[TEST()_6]] - degree 45, connects to 6 communities

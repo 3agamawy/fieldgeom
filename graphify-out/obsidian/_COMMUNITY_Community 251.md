@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 8
 ---
 
 # Community 251
 
-**Members:** 21 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-accuracy()]] - code - bench/harness.h
-- [[dot-no_accuracy_reason()]] - code - bench/harness.h
-- [[dot-reported_accuracy()]] - code - bench/harness.h
-- [[Accuracy]] - code - bench/harness.h
-- [[Context]] - code - bench/harness.h
-- [[Metric]] - code - bench/harness.h
 - [[Result]] - code - bench/harness.h
 - [[accuracy_1]] - code - bench/harness.h
-- [[bound_mm]] - code - bench/harness.h
-- [[error_mm]] - code - bench/harness.h
 - [[metrics]] - code - bench/harness.h
-- [[name_20]] - code - bench/harness.h
-- [[name_21]] - code - bench/harness.h
+- [[name_22]] - code - bench/harness.h
 - [[no_accuracy_reason]] - code - bench/harness.h
-- [[optional_1]] - code
 - [[repetitions]] - code - bench/harness.h
 - [[seconds_median]] - code - bench/harness.h
 - [[seconds_min]] - code - bench/harness.h
-- [[string_57]] - code
-- [[unit]] - code - bench/harness.h
-- [[value_3]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 310]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 353]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 377]]
-- 1 edge to [[_COMMUNITY_Community 314]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 2 edges to [[_COMMUNITY_Community 377]]
+- 2 edges to [[_COMMUNITY_Community 304]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Context]] - degree 12, connects to 3 communities
-- [[string_57]] - degree 7, connects to 3 communities
-- [[Result]] - degree 13, connects to 2 communities
-- [[Metric]] - degree 8, connects to 2 communities
-- [[Accuracy]] - degree 7, connects to 2 communities
+- [[Result]] - degree 13, connects to 4 communities

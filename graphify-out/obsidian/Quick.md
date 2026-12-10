@@ -87,10 +87,10 @@ struct Quick {
 - [[map_11]] - `defines` [EXTRACTED]
 - [[most]] - `defines` [EXTRACTED]
 - [[other_bits]] - `defines` [EXTRACTED]
-- [[side_11]] - `defines` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
-- [[vector_56]] - `references` [EXTRACTED]
+- [[side_12]] - `defines` [EXTRACTED]
+- [[size_t_15]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 - [[with_edges]] - `defines` [EXTRACTED]
-- [[wrong_1]] - `defines` [EXTRACTED]
+- [[wrong_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_195

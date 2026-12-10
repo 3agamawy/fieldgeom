@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 185"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_185
 ---
 
 # plane_cylinder()
@@ -49,13 +49,13 @@ void plane_cylinder(const Carrier& p, const Carrier& c, const Box3& where,
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_19]] - `references` [EXTRACTED]
+- [[Curve_7]] - `references` [EXTRACTED]
 - [[add_line()]] - `calls` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
-- [[place()_3]] - `calls` [EXTRACTED]
-- [[unit()_7]] - `calls` [EXTRACTED]
-- [[vector_112]] - `references` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_185

@@ -103,7 +103,7 @@ class Interval {
 - [[half_width()]] - `references` [EXTRACTED]
 - [[horner()]] - `references` [EXTRACTED]
 - [[horner_slope()]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[hull_of()]] - `references` [EXTRACTED]
 - [[intersect()]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]

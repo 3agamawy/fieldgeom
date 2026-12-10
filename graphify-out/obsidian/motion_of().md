@@ -49,11 +49,11 @@ Motion motion_of(const Bricks& b, std::uint64_t seed, std::size_t runs, int step
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Motion]] - `references` [EXTRACTED]
-- [[TEST()_28]] - `calls` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[points_of()_1]] - `calls` [EXTRACTED]
-- [[size_t_46]] - `references` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
 - [[tool()]] - `calls` [EXTRACTED]
-- [[uint64_t_40]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

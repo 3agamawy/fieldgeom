@@ -34,9 +34,9 @@ std::string code_of(const Model& m, Counter& counter, const Frame3& frame, bool 
 ## Connections
 - [[Counter]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_26]] - `references` [EXTRACTED]
+- [[Model_27]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[fingerprint_code()]] - `calls` [INFERRED]
 - [[string_90]] - `references` [EXTRACTED]
 

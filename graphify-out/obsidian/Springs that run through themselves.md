@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 84"
+community: "Community 272"
 location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_272
 ---
 
 # Springs that run through themselves
@@ -32,4 +32,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:97](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_272

@@ -2,7 +2,7 @@
 source_file: "tests/mesh_test.cpp"
 type: "code"
 community: "Community 46"
-location: "L32"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:32)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:34)
 
 ```cpp
 struct Drawn {
@@ -26,17 +26,17 @@ struct Drawn {
 <!-- context:end -->
 
 ## Connections
-- [[Engine_10]] - `references` [EXTRACTED]
-- [[Scene_23]] - `references` [EXTRACTED]
-- [[Surface_22]] - `references` [EXTRACTED]
+- [[Engine_11]] - `references` [EXTRACTED]
+- [[Scene_24]] - `references` [EXTRACTED]
+- [[Surface_23]] - `references` [EXTRACTED]
 - [[draw()_2]] - `references` [EXTRACTED]
-- [[engine_11]] - `defines` [EXTRACTED]
+- [[engine_12]] - `defines` [EXTRACTED]
 - [[farthest_drawn_point()]] - `references` [EXTRACTED]
 - [[farthest_true_point()]] - `references` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[scene_24]] - `defines` [EXTRACTED]
-- [[shared_ptr_31]] - `references` [EXTRACTED]
-- [[surface_23]] - `defines` [EXTRACTED]
-- [[unique_ptr_17]] - `references` [EXTRACTED]
+- [[scene_25]] - `defines` [EXTRACTED]
+- [[shared_ptr_32]] - `references` [EXTRACTED]
+- [[surface_24]] - `defines` [EXTRACTED]
+- [[unique_ptr_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

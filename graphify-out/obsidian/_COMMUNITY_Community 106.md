@@ -31,13 +31,13 @@ Where its members come from:
 - [[fat]] - code - include/fieldgeom/brep/brick_parts.h
 - [[flags]] - code - include/fieldgeom/brep/brick_parts.h
 - [[hi]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_6]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_7]] - code - include/fieldgeom/brep/brick_parts.h
 - [[len]] - code - include/fieldgeom/brep/brick_parts.h
 - [[lo]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n0]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_5]] - code - include/fieldgeom/brep/brick_parts.h
 - [[o]] - code - include/fieldgeom/brep/brick_parts.h
 - [[off]] - code - include/fieldgeom/brep/brick_parts.h
 - [[radius]] - code - include/fieldgeom/brep/brick_parts.h

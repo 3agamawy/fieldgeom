@@ -109,13 +109,13 @@ tags:
 - [[dot-flat()]] - `calls` [EXTRACTED]
 - [[dot-product()_2]] - `calls` [EXTRACTED]
 - [[dot-run()_12]] - `calls` [EXTRACTED]
-- [[dot-spread()_1]] - `calls` [EXTRACTED]
+- [[dot-spread()_2]] - `calls` [EXTRACTED]
 - [[dot-uneven_at()]] - `calls` [EXTRACTED]
 - [[dot-up()]] - `calls` [EXTRACTED]
 - [[Control]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[Stretch2]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -51,9 +51,9 @@ struct Surface {
 - [[face_20]] - `defines` [EXTRACTED]
 - [[formula_edges.cpp]] - `contains` [EXTRACTED]
 - [[n_2]] - `defines` [EXTRACTED]
-- [[r_1]] - `defines` [EXTRACTED]
+- [[r_3]] - `defines` [EXTRACTED]
 - [[step_5]] - `defines` [EXTRACTED]
 - [[tube_1]] - `defines` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

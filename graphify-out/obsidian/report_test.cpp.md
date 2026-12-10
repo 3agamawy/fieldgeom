@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 294"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_294
 ---
 
 # report_test.cpp
@@ -333,8 +333,8 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[StoredReport]] - `contains` [EXTRACTED]
-- [[TEST()_1]] - `contains` [EXTRACTED]
-- [[TEST_P()]] - `contains` [EXTRACTED]
+- [[TEST()_2]] - `contains` [EXTRACTED]
+- [[TEST_P()_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
@@ -357,6 +357,6 @@ Opening comment:
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[update_wanted()]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
-- [[walk()_1]] - `contains` [EXTRACTED]
+- [[walk()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_294

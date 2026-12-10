@@ -393,7 +393,7 @@ Opening comment:
 - [[min_of()_1]] - `contains` [EXTRACTED]
 - [[neg_of()]] - `contains` [EXTRACTED]
 - [[offset_of()]] - `contains` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
+- [[run()_6]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[witness()]] - `contains` [EXTRACTED]

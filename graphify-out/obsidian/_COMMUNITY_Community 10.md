@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 54
 ---
 
 # Community 10
 
-**Members:** 50 nodes
+**Members:** 54 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,6 +20,7 @@ Where its members come from:
 - [[dot-get()_5]] - code - src/step/schema.h
 - [[dot-info()_4]] - code - src/step/schema.h
 - [[dot-is_a()]] - code - src/step/schema.h
+- [[dot-offset()]] - code - src/step/schema.h
 - [[dot-principal()]] - code - src/step/reader_impl.h
 - [[AttrsAttrs()]] - code - src/step/reader.cpp
 - [[Deferred]] - code - src/step/schema.h
@@ -30,7 +31,8 @@ Where its members come from:
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
-- [[Readeris()]] - code - src/step/reader.cpp
+- [[Readeris_view()]] - code - src/step/reader.cpp
+- [[Readerrole()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
 - [[SchemaSchema()]] - code - src/step/schema.cpp
@@ -56,9 +58,11 @@ Where its members come from:
 - [[role_3]] - code - src/step/schema.cpp
 - [[schema.cpp]] - code - src/step/schema.cpp
 - [[string_view]] - code
+- [[string_view_1]] - code
 - [[supers]] - code - src/step/schema.h
 - [[supers_1]] - code - src/step/schema.cpp
 - [[table_error()]] - code - src/step/schema.cpp
+- [[uint16_t]] - code
 - [[uint64_t]] - code
 - [[unordered_map_1]] - code
 - [[vector_1]] - code
@@ -73,17 +77,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 149]]
-- 5 edges to [[_COMMUNITY_Community 201]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 17 edges to [[_COMMUNITY_Community 149]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 239]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[schema.cpp]] - degree 16, connects to 6 communities
 - [[Schema]] - degree 19, connects to 4 communities
+- [[schema.cpp]] - degree 16, connects to 4 communities
+- [[Readerrole()]] - degree 8, connects to 4 communities
+- [[Readeris_view()]] - degree 7, connects to 4 communities
 - [[Ent]] - degree 14, connects to 3 communities
-- [[EntityInfo]] - degree 18, connects to 2 communities
-- [[Role]] - degree 10, connects to 2 communities

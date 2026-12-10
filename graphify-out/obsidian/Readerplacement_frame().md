@@ -40,7 +40,7 @@ Reader::Placement Reader::placement_frame(Inst item, const Context& c, Frame3& o
 - [[Context_3]] - `references` [EXTRACTED]
 - [[Context_4]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Placement_4]] - `references` [EXTRACTED]
 - [[Placement_5]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]

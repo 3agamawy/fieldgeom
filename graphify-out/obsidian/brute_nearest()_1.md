@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 30"
-location: "L89"
+community: "Community 359"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_359
 ---
 
 # brute_nearest()
@@ -14,40 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:89)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:272](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:272)
 
 ```cpp
-// The nearest point of the stretch from t0 over span, by sampling and then zooming in on every
-// sample that is lower than its neighbours. An ellipse can have two valleys whose floors differ
-// by less than the samples can tell, so each one is followed to its floor.
-Brute brute_nearest(const Stretch& st, double t0, double span, const Vec3& p, int n = 4000) {
-  const auto f = [&](double t) { return norm(at(st, t) - p); };
-  const double step = span / n;
-  std::vector<double> d(static_cast<std::size_t>(n) + 1);
-  for (int i = 0; i <= n; ++i) {
-    d[static_cast<std::size_t>(i)] = f(t0 + step * i);
+// The nearest point of the stretch: every dense sample that is lower than its neighbours is
+// followed to the floor of its valley. Each smooth part is searched on its own: at a corner
+// between two parts the distance can have a valley on either side, and a search across the
+// corner would settle in one of them and miss the other.
+Brute brute_nearest(const Ref& r, const Vec3& p) {
+  std::vector<double> d(r.pts.size());
+  for (std::size_t i = 0; i < d.size(); ++i) {
+    d[i] = norm(r.pts[i] - p);
   }
-  Brute best{d[0], t0};
-  for (int i = 0; i <= n; ++i) {
-    const auto k = static_cast<std::size_t>(i);
-    if ((i > 0 && d[k - 1] < d[k]) || (i < n && d[k + 1] < d[k])) {
-      continue;
-    }
-    Brute local{d[k], t0 + step * i};
-    double reach = step;
-    for (int round = 0; round < 8; ++round) {
-      const double lo = std::max(t0, local.t - reach);
-      const double hi = std::min(t0 + span, local.t + reach);
-      for (int j = 0; j <= 200; ++j) {
-        const double t = lo + (hi - lo) * j / 200;
-        if (const double dj = f(t); dj < local.distance) {
-          local = {dj, t};
+  const auto f = [&](double t) { return norm(r.at(t) - p); };
+  Brute best{d[0], r.ts[0]};
+  for (std::size_t part = 0; part + 1 < r.first.size(); ++part) {
+    const std::size_t from = r.first[part];
+    const std::size_t to = r.first[part + 1] - 1;
+    for (std::size_t i = from; i <= to; ++i) {
+      if ((i > from && d[i - 1] < d[i]) || (i < to && d[i + 1] < d[i])) {
+        continue;
+      }
+      double lo = r.ts[i > from ? i - 1 : from];
+      double hi = r.ts[i < to ? i + 1 : to];
+      for (int k = 0; k < 70; ++k) {
+        const double m1 = lo + (hi - lo) / 3;
+        const double m2 = hi - (hi - lo) / 3;
+        if (f(m1) <= f(m2)) {
+          hi = m2;
+        } else {
+          lo = m1;
         }
       }
-      reach *= 0.02;
-    }
-    if (local.distance < best.distance) {
-      best = local;
+      Brute local{f(0.5 * (lo + hi)), 0.5 * (lo + hi)};
+      if (d[i] < local.distance) {
+        local = {d[i], r.ts[i]};
+      }
+      if (local.distance < best.distance) {
+        best = local;
+      }
     }
   }
   return best;
@@ -56,11 +61,10 @@ Brute brute_nearest(const Stretch& st, double t0, double span, const Vec3& p, in
 <!-- context:end -->
 
 ## Connections
-- [[Brute]] - `references` [EXTRACTED]
-- [[Stretch]] - `references` [EXTRACTED]
+- [[Brute_1]] - `references` [EXTRACTED]
+- [[Ref]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
-- [[expect_nearest()]] - `calls` [EXTRACTED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
+- [[bezier_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_359

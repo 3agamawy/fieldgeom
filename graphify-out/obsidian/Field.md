@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 263"
-location: "L36"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:36)
+in [[surface.cpp]] · [src/mesh/surface.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:37)
 
 ```cpp
 // ------------------------------------------------------------------------------ asking the engine
@@ -50,15 +50,29 @@ class Field {
     if (on_piece && !fresh.empty()) on_piece(0, fresh.size());
     // Pieces of about half a second, so that the bar moves and a cancel is heard, and never
     // larger than the evaluator's own. An answer does not depend on the piece it was asked in.
+    // Points that take long lie together, as near a freeform face. So where the processor answers
+    // (it has small pieces) a piece takes points from all over the question, and the first one of
+    // a question is small: how long it took says how many points the next one may have. With the
+    // GPU the order stays: spread out, drawings of public parts took up to 13% longer.
+    const bool one_by_one = kPiece <= kSmall;
+    const std::size_t stride = one_by_one ? spread(fresh.size()) : 1;
+    std::vector<Vec3> some;
+    std::vector<eval::Sample> answers;
+    piece_ = one_by_one ? std::min(piece_, kFirst) : piece_;
     for (std::size_t from = 0, n = 0; from < fresh.size() && !job_.cancelled(); from += n) {
       n = std::min(std::min(piece_, kPiece), fresh.size() - from);
+      some.resize(n);
+      answers.assign(n, {});
+      for (std::size_t k = 0; k < n; ++k) some[k] = fresh[(from + k) * stride % fresh.size()];
       const Clock::time_point asked = Clock::now();
-      evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
-                      std::span<eval::Sample>(m.samples).subspan(base + from, n));
+      evaluator_.eval(some, options, answers);
       const double took = since(asked);
+      for (std::size_t k = 0; k < n; ++k) {
+        m.samples[base + (from + k) * stride % fresh.size()] = answers[k];
+      }
       const double fits = took > 0.0 ? 0.5 * static_cast<double>(n) / took : 4.0 * n;
-      piece_ = std::clamp<std::size_t>(static_cast<std::size_t>(std::min(fits, 4.0 * n)), 256,
-                                       std::max<std::size_t>(kPiece, 256));
+      piece_ = std::clamp<std::size_t>(static_cast<std::size_t>(std::min(fits, 4.0 * n)), kLeast,
+                                       std::max(kPiece, kLeast));
       if (on_piece) on_piece(from + n, fresh.size());
     }
     waited_ += since(start);
@@ -83,28 +97,15 @@ class Field {
   // coincide, no distance is certified at all. But a point that is certainly inside and one that
   // is certainly outside, both within `step_mm`, have the surface between them. Infinite: none of
   // this gave a bound.
-  std::vector<double> upper(std::span<const Vec3> points, double step_mm) {
-    std::vector<double> out(points.size(), kInf);
-    std::vector<Vec3> at(points.begin(), points.end());
-    std::vector<std::size_t> open(points.size());
-    for (std::size_t i = 0; i < open.size(); ++i) open[i] = i;
-    for (int step = 0; step < 4 && !open.empty(); ++step) {
-      std::vector<Vec3> now;
-      for (const std::size_t i : open) now.push_back(at[i]);
-      const std::vector<eval::Sample> s = ask(now, eval::Certify::Witness);
-      std::vector<std::size_t> left;
-      for (std::size_t k = 0; k < open.size(); ++k) {
-        const std::size_t i = open[k];
-        if (s[k].status == eval::Status::Certified) {
-          out[i] = norm(at[i] - points[i]) + std::abs(s[k].value) + s[k].error_bound;
 ```
-*… 58 more lines: [src/mesh/surface.cpp:33-170](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:33)*
+*… 83 more lines: [src/mesh/surface.cpp:34-196](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:34)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Field()]] - `method` [EXTRACTED]
 - [[dot-ask()]] - `method` [EXTRACTED]
 - [[dot-project()]] - `method` [EXTRACTED]
+- [[dot-spread()]] - `method` [EXTRACTED]
 - [[dot-upper()]] - `method` [EXTRACTED]
 - [[dot-waited()]] - `method` [EXTRACTED]
 - [[dot-within()]] - `method` [EXTRACTED]
@@ -114,11 +115,14 @@ class Field {
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Memory_3]] - `contains` [EXTRACTED]
 - [[certified_]] - `defines` [EXTRACTED]
-- [[function_6]] - `references` [EXTRACTED]
+- [[function_8]] - `references` [EXTRACTED]
+- [[kFirst]] - `defines` [EXTRACTED]
+- [[kLeast]] - `defines` [EXTRACTED]
+- [[kSmall]] - `defines` [EXTRACTED]
 - [[on_piece]] - `defines` [EXTRACTED]
 - [[piece_]] - `defines` [EXTRACTED]
 - [[plain_]] - `defines` [EXTRACTED]
-- [[size_t_33]] - `references` [EXTRACTED]
+- [[size_t_32]] - `references` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

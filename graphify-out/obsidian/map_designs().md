@@ -33,7 +33,7 @@ __global__ void map_designs(const Formula* designs, prim::formula::Active* out, 
 
 ## Connections
 - [[Active]] - `references` [EXTRACTED]
-- [[Formula_15]] - `references` [EXTRACTED]
+- [[Formula_16]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[map_cell()]] - `calls` [INFERRED]
 

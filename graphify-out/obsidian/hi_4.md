@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 188"
-location: "L161"
+community: "Community 185"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_185
 ---
 
 # hi
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:161](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:161)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:20)
 
 ```cpp
-    double hi[2];
+  Vec3 hi{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node2]] - `defines` [EXTRACTED]
+- [[Box3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_185

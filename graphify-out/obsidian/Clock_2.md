@@ -1,8 +1,8 @@
 ---
-source_file: "src/api/formula_evaluator.cpp"
+source_file: "bench/formula_gaps.cpp"
 type: "code"
 community: "Community 201"
-location: "L13"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_evaluator.cpp]] · [src/api/formula_evaluator.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:13)
+in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:28)
 
 ```cpp
 using Clock = std::chrono::steady_clock;
@@ -22,6 +22,6 @@ using Clock = std::chrono::steady_clock;
 <!-- context:end -->
 
 ## Connections
-- [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_201

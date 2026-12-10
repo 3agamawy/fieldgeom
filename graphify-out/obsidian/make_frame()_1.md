@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 37"
+community: "Community 81"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_81
 ---
 
 # make_frame()
@@ -29,16 +29,16 @@ def make_frame(o, axis, ref):
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_10]] - `calls` [EXTRACTED]
+- [[dot-__init__()_11]] - `calls` [EXTRACTED]
 - [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - `rationale_for` [EXTRACTED]
 - [[cross()_5]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[dot()_6]] - `calls` [EXTRACTED]
-- [[frame_of()_2]] - `calls` [EXTRACTED]
+- [[frame_of()_3]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [EXTRACTED]
 - [[place()_4]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_81

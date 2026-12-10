@@ -31,10 +31,10 @@ struct Motions {
 - [[Pose]] - `references` [EXTRACTED]
 - [[Simulation]] - `references` [EXTRACTED]
 - [[apisimulate.h]] - `contains` [EXTRACTED]
-- [[body_2]] - `defines` [EXTRACTED]
-- [[poses_1]] - `defines` [EXTRACTED]
+- [[body_1]] - `defines` [EXTRACTED]
+- [[poses]] - `defines` [EXTRACTED]
 - [[runs_1]] - `defines` [EXTRACTED]
 - [[uint32_t_28]] - `references` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_194

@@ -31,9 +31,9 @@ std::string_view next_text(std::string_view json, std::string_view key, std::siz
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_35]] - `references` [EXTRACTED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[size_t_34]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_289

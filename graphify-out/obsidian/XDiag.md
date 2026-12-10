@@ -29,11 +29,11 @@ struct XDiag {
 ## Connections
 - [[XFile]] - `references` [EXTRACTED]
 - [[code_2]] - `defines` [EXTRACTED]
-- [[id_8]] - `defines` [EXTRACTED]
+- [[id_9]] - `defines` [EXTRACTED]
 - [[line_1]] - `defines` [EXTRACTED]
 - [[n_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_237

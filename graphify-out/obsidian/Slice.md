@@ -28,13 +28,13 @@ struct Slice {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_19]] - `references` [EXTRACTED]
+- [[Sample_20]] - `references` [EXTRACTED]
 - [[SliceRequest_3]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[at_19]] - `defines` [EXTRACTED]
+- [[at_20]] - `defines` [EXTRACTED]
 - [[axis_3]] - `defines` [EXTRACTED]
 - [[request_1]] - `defines` [EXTRACTED]
-- [[samples_3]] - `defines` [EXTRACTED]
+- [[samples_2]] - `defines` [EXTRACTED]
 - [[vector_55]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 

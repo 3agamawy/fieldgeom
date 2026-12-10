@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
+> [!quote] [[FORMULA_12|docs/reports/FORMULA.md]] › The formula of a design on the GPU
 > **How it works**
 >
 > - The design becomes a list of simple shapes. The GPU works out all of them at each point, in

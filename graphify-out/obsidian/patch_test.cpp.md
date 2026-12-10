@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 354"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_225
 ---
 
 # patch_test.cpp
@@ -1309,8 +1309,8 @@ Opening comment:
 - [[As]] - `contains` [EXTRACTED]
 - [[Body]] - `contains` [EXTRACTED]
 - [[FreeformTwin]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
-- [[TEST()_25]] - `contains` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
+- [[TEST()_26]] - `contains` [EXTRACTED]
 - [[TEST_P()_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[alone()]] - `contains` [EXTRACTED]
@@ -1320,7 +1320,7 @@ Opening comment:
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[brute()]] - `contains` [EXTRACTED]
-- [[by_definition()_1]] - `contains` [EXTRACTED]
+- [[by_definition()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -1344,4 +1344,4 @@ Opening comment:
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[wavy_block()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_225

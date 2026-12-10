@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 185"
+community: "Community 88"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_88
 ---
 
 # ImporterRegistry
@@ -46,7 +46,7 @@ class ImporterRegistry {
 - [[P1.10 engine facade, importer registry, import as a job]] - `implements` [INFERRED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[importers_]] - `defines` [EXTRACTED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[unique_ptr_17]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_88

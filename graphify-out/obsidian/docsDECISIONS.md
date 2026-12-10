@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 36"
+community: "Community 78"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_78
 ---
 
 # docs/DECISIONS.md
@@ -17,6 +17,7 @@ File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISION
 
 Recent commits:
 
+- 2026-12-10 · `408a338ec` · docs: the overlap check's load times, measured again on a quiet computer
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
-- 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
-- and 29 earlier
+- and 30 earlier
 
 ### Full text
 
@@ -344,7 +344,7 @@ commercial licence.
 |---|---|---|---|
 | G52 | **The bricks of every open scene share one budget for the GPU (`EngineConfig::gpu_memory`): given, or learnt at the start from the GPU's free memory and what this process may still take (the job object's limit when it runs in one, else free memory), each less a margin. A scene takes what is left less a quarter of the whole, or all that is left once no more than that quarter is; what does not fit goes in parts of space or to the processor, which says how much it would need (`GpuUse::needed`). Closing a file gives its share back (`Engine::forget`)** (item 1) | One large file pushed the others off the GPU, and the page did not say why. The quarter keeps room for a smaller file opened later. Half of what is left, the first rule, sent a public drill that fits whole into parts of space: 161.955 s to its solid, 26.0% of its points left to the processor; with the quarter rule 2.683 s and 0.70% | Cheap: `--gpu-memory` sets the budget, the share is one line in `engine.cpp` |
 | G53 | **A buffer of the bricks grows by an eighth more than it needs, on the GPU and on the processor** (item 3) | While a buffer moves, the old and the new are held at once. They grew by half again (on the GPU) or by what the library takes (on the processor). The bits of the 20 test parts are unchanged (digests kept in `tests/data/bricks/digests.txt`). Building the bricks part of space by part from the start, and finer cells where lists are long, were not done: item 3 stopped before them | Cheap |
-| G54 | **Every solid is searched for a surface that passes through itself, as it is read (`OverlapCheck::All`, the default); `--overlap-check freeform` keeps the way before, freeform solids only. For flat and round faces the search also starts from the middle of each face's corners (at most 96), and it finds flat pieces lying on top of each other; a solid that touches itself along a line, where it has an edge, is not found** (item 4, the owner's decision of 2026-12-09) | A solid made of exact faces can overlap itself too, and was read without a word. Measured over the 1,595 public sample files (one run each): loading took 74.6 s with `freeform` and 323.5 s with `all`; the same 10 solids were found in both | Cheap: `--overlap-check freeform`, or the default in `EngineConfig` |
+| G54 | **Every solid is searched for a surface that passes through itself, as it is read (`OverlapCheck::All`, the default); `--overlap-check freeform` keeps the way before, freeform solids only. For flat and round faces the search also starts from the middle of each face's corners (at most 96), and it finds flat pieces lying on top of each other; a solid that touches itself along a line, where it has an edge, is not found** (item 4, the owner's decision of 2026-12-09) | A solid made of exact faces can overlap itself too, and was read without a word. Measured over the 1,595 public sample files (the middle of three runs for each file): loading takes 91.9 s with `freeform` and 107.9 s with `all`, on the middle file without freeform faces 1 and 8 ms; the same 10 solids were found in both | Cheap: `--overlap-check freeform`, or the default in `EngineConfig` |
 | G55 | **A point that several placed solids together do not settle is left with the reason of the solid that left it, or with its own reason `kTogether`; "outside the cube" is said only where the point is outside the cube of every solid** (`brick_scene.h`, item 7) | Such points were all counted as outside the bricks' cube, which read as bricks that do not cover the part | Cheap |
 <!-- context:end -->
 
@@ -358,4 +358,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_36
+#graphify/document #graphify/EXTRACTED #community/Community_78

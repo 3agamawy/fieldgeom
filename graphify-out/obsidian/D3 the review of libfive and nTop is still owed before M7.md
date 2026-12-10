@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 173"
+community: "Community 2"
 location: "L211"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_2
 ---
 
 # D3: the review of libfive and nTop is still owed before M7
@@ -32,4 +32,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:423](vscode://file/C:/Users/3agamawy/fi
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/concept #graphify/EXTRACTED #community/Community_2

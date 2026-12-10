@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 20"
-location: "L113"
+community: "Community 22"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_22
 ---
 
 # face
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:113)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:20)
 
 ```cpp
-  std::uint32_t face = 0;  // the face of the piece that lies on the surface
+  Vec3 normal;  // outward unit normal of the face there
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side_2]] - `defines` [EXTRACTED]
+- [[Foot_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_22

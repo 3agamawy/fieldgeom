@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 146"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_146
 ---
 
 # .along()
@@ -28,6 +28,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:149](vscode://file/C:/Users/3agam
 - [[dot-find_one()]] - `calls` [EXTRACTED]
 - [[dot-same_turn()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_12]] - `references` [EXTRACTED]
+- [[Shape_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_146

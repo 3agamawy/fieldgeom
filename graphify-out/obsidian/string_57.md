@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 251"
+community: "Community 241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_241
 ---
 
 # string
@@ -17,12 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-no_accuracy_reason()]] - `references` [EXTRACTED]
-- [[Benchmark]] - `references` [EXTRACTED]
-- [[BuildInfo]] - `references` [EXTRACTED]
-- [[Context]] - `references` [EXTRACTED]
-- [[Metric]] - `references` [EXTRACTED]
-- [[Options]] - `references` [EXTRACTED]
-- [[Result]] - `references` [EXTRACTED]
+- [[dot-place()]] - `references` [EXTRACTED]
+- [[dot-prepare()]] - `references` [EXTRACTED]
+- [[dot-run()_1]] - `references` [EXTRACTED]
+- [[dot-simulate()_1]] - `references` [EXTRACTED]
+- [[Version_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_241

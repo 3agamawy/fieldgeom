@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 303
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[cell()]] - code - src/brep/patch_math.h
-- [[size_t_40]] - code
-- [[vector_76]] - code
+- [[LeafSample]] - code - include/fieldgeom/compile/program.h
+- [[closest_3]] - code - include/fieldgeom/compile/program.h
+- [[face_26]] - code - include/fieldgeom/compile/program.h
+- [[gradient_3]] - code - include/fieldgeom/compile/program.h
+- [[has_closest_1]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[value_7]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 324]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[cell()]] - degree 3, connects to 1 community
+- [[LeafSample]] - degree 14, connects to 6 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 116
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,7 @@ Where its members come from:
 ## Members
 - [[Control]] - code - include/fieldgeom/brep/patch.h
 - [[Jet]] - code - src/brep/patch_math.h
+- [[PatchFacecut_into_leaves()]] - code - src/brep/patch_trim.cpp
 - [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
 - [[add()]] - code - src/brep/patch_math.h
 - [[at_3]] - code - include/fieldgeom/brep/patch.h
@@ -27,12 +28,12 @@ Where its members come from:
 - [[longer()]] - code - src/brep/patch_math.h
 - [[low_point()]] - code - src/brep/patch_math.h
 - [[minus()]] - code - src/brep/patch_math.h
-- [[moved()]] - code - src/brep/patch.cpp
 - [[one_low_point()]] - code - src/brep/patch_math.h
 - [[place()]] - code - src/brep/patch_math.h
 - [[times()_2]] - code - src/brep/patch_math.h
 - [[u]] - code - include/fieldgeom/brep/patch.h
 - [[u_1]] - code - src/brep/patch_math.h
+- [[uneven()]] - code - src/brep/patch_trim.cpp
 - [[uu]] - code - include/fieldgeom/brep/patch.h
 - [[uu_1]] - code - src/brep/patch_math.h
 - [[uv]] - code - include/fieldgeom/brep/patch.h
@@ -54,10 +55,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 92]]
-- 7 edges to [[_COMMUNITY_Community 190]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 56]]
+- 16 edges to [[_COMMUNITY_Community 301]]
+- 6 edges to [[_COMMUNITY_Community 190]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 153]]
 - 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 158]]
@@ -68,4 +69,4 @@ SORT file.name ASC
 - [[SurfacePoint]] - degree 10, connects to 3 communities
 - [[low_point()]] - degree 6, connects to 2 communities
 - [[one_low_point()]] - degree 5, connects to 2 communities
-- [[place()]] - degree 4, connects to 2 communities
+- [[PatchFacecut_into_leaves()]] - degree 4, connects to 2 communities

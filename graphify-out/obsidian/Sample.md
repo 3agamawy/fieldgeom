@@ -32,9 +32,9 @@ struct Sample {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_2]] - `defines` [EXTRACTED]
 - [[face_25]] - `defines` [EXTRACTED]
-- [[gradient_3]] - `defines` [EXTRACTED]
+- [[gradient_2]] - `defines` [EXTRACTED]
 - [[primitive.h]] - `contains` [EXTRACTED]
-- [[uint32_t_56]] - `references` [EXTRACTED]
-- [[value_8]] - `defines` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_297

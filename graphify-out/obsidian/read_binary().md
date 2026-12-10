@@ -48,7 +48,7 @@ bool read_binary(std::string_view bytes, std::size_t count, TriangleMesh& out, s
 - [[size_t_2]] - `references` [EXTRACTED]
 - [[stl.cpp]] - `contains` [EXTRACTED]
 - [[string]] - `references` [EXTRACTED]
-- [[string_view_1]] - `references` [EXTRACTED]
+- [[string_view_2]] - `references` [EXTRACTED]
 - [[triangle()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 271"
-location: "L132"
+community: "Community 279"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_279
 ---
 
 # face
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:132)
+in [[table.cpp]] · [src/boundary/table.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:113)
 
 ```cpp
-  float gx, gy, gz;    // the way in which the distance grows
-  std::uint32_t step;  // whose shape is nearest
-  std::uint32_t face;  // as prim/primitive.h numbers them. kPlate: see foot()
+  std::uint32_t face = 0;  // the face of the piece that lies on the surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_1]] - `defines` [EXTRACTED]
+- [[Side_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_279

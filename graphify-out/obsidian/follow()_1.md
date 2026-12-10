@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 185"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_185
 ---
 
 # follow()
@@ -83,13 +83,13 @@ Walk follow(const Carrier& a, const Carrier& b, const Vec3& start, double sense,
 - [[Walk]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
-- [[holds()_1]] - `calls` [EXTRACTED]
+- [[holds()]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
-- [[place()_3]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]
 - [[touching_point()]] - `calls` [EXTRACTED]
-- [[unit()_7]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_185

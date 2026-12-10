@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 290"
+community: "Community 265"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_265
 ---
 
 # .length()
@@ -24,4 +24,4 @@ in [[face.cpp]] · [apps/service/face.cpp:42](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[ToModel]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_265

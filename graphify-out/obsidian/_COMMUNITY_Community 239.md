@@ -19,12 +19,12 @@ Where its members come from:
 - [[dot-find()_3]] - code - include/fieldgeom/step/part21.h
 - [[dot-inner()]] - code - include/fieldgeom/step/part21.h
 - [[dot-items()_1]] - code - include/fieldgeom/step/part21.h
-- [[dot-params()_1]] - code - include/fieldgeom/step/part21.h
 - [[dot-string()_1]] - code - include/fieldgeom/step/part21.h
 - [[dot-type_name()]] - code - include/fieldgeom/step/part21.h
 - [[ExchangeFile]] - code - include/fieldgeom/step/part21.h
 - [[Instance]] - code - include/fieldgeom/step/part21.h
 - [[Instance_2]] - code
+- [[Readerlist()]] - code - src/step/reader.cpp
 - [[Readernumber()]] - code - src/step/reader.cpp
 - [[Record]] - code - include/fieldgeom/step/part21.h
 - [[Value]] - code - include/fieldgeom/step/part21.h
@@ -34,30 +34,30 @@ Where its members come from:
 - [[cancelled]] - code - include/fieldgeom/step/part21.h
 - [[complete_2]] - code - include/fieldgeom/step/part21.h
 - [[complex]] - code - include/fieldgeom/step/part21.h
-- [[count_6]] - code - include/fieldgeom/step/part21.h
+- [[count_7]] - code - include/fieldgeom/step/part21.h
 - [[data_sections]] - code - include/fieldgeom/step/part21.h
-- [[first_5]] - code - include/fieldgeom/step/part21.h
+- [[first_6]] - code - include/fieldgeom/step/part21.h
 - [[first_record]] - code - include/fieldgeom/step/part21.h
 - [[header_2]] - code - include/fieldgeom/step/part21.h
 - [[header_records]] - code - include/fieldgeom/step/part21.h
-- [[id_9]] - code - include/fieldgeom/step/part21.h
+- [[id_10]] - code - include/fieldgeom/step/part21.h
 - [[id_index]] - code - include/fieldgeom/step/part21.h
 - [[instances_2]] - code - include/fieldgeom/step/part21.h
 - [[is_step]] - code - include/fieldgeom/step/part21.h
-- [[kind_16]] - code - include/fieldgeom/step/part21.h
+- [[kind_17]] - code - include/fieldgeom/step/part21.h
 - [[line_2]] - code - include/fieldgeom/step/part21.h
 - [[lines_1]] - code - include/fieldgeom/step/part21.h
 - [[names_1]] - code - include/fieldgeom/step/part21.h
 - [[pair_5]] - code
 - [[record_count]] - code - include/fieldgeom/step/part21.h
 - [[records]] - code - include/fieldgeom/step/part21.h
-- [[span_14]] - code
-- [[string_50]] - code
-- [[string_view_13]] - code
+- [[span_17]] - code
+- [[string_55]] - code
+- [[string_view_10]] - code
 - [[text_3]] - code - include/fieldgeom/step/part21.h
 - [[to_text()]] - code - src/step/part21.cpp
 - [[type_1]] - code - include/fieldgeom/step/part21.h
-- [[uint32_t_38]] - code
+- [[uint32_t_36]] - code
 - [[uint64_t_19]] - code
 - [[values_1]] - code - include/fieldgeom/step/part21.h
 
@@ -69,22 +69,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 149]]
+- 25 edges to [[_COMMUNITY_Community 149]]
 - 8 edges to [[_COMMUNITY_Community 184]]
 - 7 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 8]]
 - 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 8]]
 - 3 edges to [[_COMMUNITY_Community 287]]
 - 3 edges to [[_COMMUNITY_Community 366]]
 - 3 edges to [[_COMMUNITY_Community 218]]
 - 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
 - [[ExchangeFile]] - degree 44, connects to 10 communities
 - [[Value]] - degree 26, connects to 6 communities
 - [[Record]] - degree 12, connects to 3 communities
-- [[string_50]] - degree 12, connects to 3 communities
+- [[string_55]] - degree 12, connects to 3 communities
 - [[Instance]] - degree 10, connects to 2 communities

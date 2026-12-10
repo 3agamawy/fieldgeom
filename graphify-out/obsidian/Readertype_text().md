@@ -36,7 +36,7 @@ std::string Reader::type_text(Inst i) const {
 ## Connections
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-type_name()]] - `calls` [INFERRED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 - [[string_18]] - `references` [EXTRACTED]

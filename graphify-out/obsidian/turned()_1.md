@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 322"
-location: "L20"
+community: "Community 320"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_320
 ---
 
 # turned()
@@ -14,22 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:20)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:32)
 
 ```cpp
-// A direction given in the frame, in the world.
-IVec3 turned(const Frame3& f, const IVec3& l) {
-  return l.x * IVec3(f.x) + l.y * IVec3(f.y) + l.z * IVec3(f.z);
-}
+Vec3 turned(const Frame3& f, Vec3 d) { return d.x * f.x + d.y * f.y + d.z * f.z; }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[foot()_3]] - `calls` [EXTRACTED]
-- [[from_frame()]] - `calls` [EXTRACTED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[normal_at()]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[inside()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_320

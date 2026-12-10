@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 217"
-location: "L870"
+location: "L896"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:870](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:870)
+in [[surface.cpp]] · [src/mesh/surface.cpp:896](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:896)
 
 ```cpp
   // The result: a corner for every surface that meets at it, with that surface's normal there.
@@ -54,8 +54,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:870](vscode://file/C:/Users/3agamawy
 - [[dot-picture()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[Surface_11]] - `references` [EXTRACTED]
+- [[Surface_9]] - `references` [EXTRACTED]
 - [[Triangle_1]] - `references` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_217

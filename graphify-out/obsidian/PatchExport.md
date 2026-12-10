@@ -115,7 +115,7 @@ class PatchExport {
 - [[dot-product()_2]] - `method` [EXTRACTED]
 - [[dot-raise()]] - `method` [EXTRACTED]
 - [[dot-run()_12]] - `method` [EXTRACTED]
-- [[dot-spread()_1]] - `method` [EXTRACTED]
+- [[dot-spread()_2]] - `method` [EXTRACTED]
 - [[dot-trim()]] - `method` [EXTRACTED]
 - [[dot-uneven_at()]] - `method` [EXTRACTED]
 - [[dot-up()]] - `method` [EXTRACTED]
@@ -160,11 +160,11 @@ class PatchExport {
 - [[sense__1]] - `defines` [EXTRACTED]
 - [[size__3]] - `defines` [EXTRACTED]
 - [[size_of_face_]] - `defines` [EXTRACTED]
-- [[size_t_32]] - `references` [EXTRACTED]
+- [[size_t_31]] - `references` [EXTRACTED]
 - [[solid_]] - `defines` [EXTRACTED]
 - [[steepest_]] - `defines` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 - [[uneven_]] - `defines` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

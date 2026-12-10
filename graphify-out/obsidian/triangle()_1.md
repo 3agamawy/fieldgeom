@@ -2,7 +2,7 @@
 source_file: "tests/mesh_test.cpp"
 type: "code"
 community: "Community 46"
-location: "L97"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:97)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:99)
 
 ```cpp
 Triangle triangle(const Surface& s, std::size_t t) {
@@ -25,13 +25,13 @@ Triangle triangle(const Surface& s, std::size_t t) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_22]] - `references` [EXTRACTED]
-- [[TEST()_27]] - `calls` [EXTRACTED]
+- [[Surface_23]] - `references` [EXTRACTED]
+- [[TEST()_28]] - `calls` [EXTRACTED]
 - [[Triangle]] - `references` [EXTRACTED]
 - [[farthest_drawn_point()]] - `calls` [EXTRACTED]
 - [[farthest_true_point()]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
+- [[size_t_44]] - `references` [EXTRACTED]
 - [[volume()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

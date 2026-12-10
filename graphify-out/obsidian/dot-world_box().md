@@ -42,6 +42,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:397](vscode://file/C:/Users/3agam
 - [[Box3]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Placement_3]] - `references` [EXTRACTED]
-- [[to_world()]] - `calls` [EXTRACTED]
+- [[to_world()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

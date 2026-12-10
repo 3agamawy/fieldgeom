@@ -42,8 +42,8 @@ struct Surface;
 - [[times_1]] - `defines` [EXTRACTED]
 - [[tolerance]] - `defines` [EXTRACTED]
 - [[triangles_1]] - `defines` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 - [[uint64_t_3]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_121

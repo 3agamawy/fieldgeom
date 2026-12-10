@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "bench/draw_check.cpp"
 type: "code"
-community: "Community 82"
-location: "L31"
+community: "Community 327"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_327
 ---
 
 # Clock
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:31)
+in [[draw_check.cpp]] · [bench/draw_check.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp:24)
 
-```text
+```cpp
 using Clock = std::chrono::steady_clock;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[draw_check.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_327

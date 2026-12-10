@@ -18,6 +18,7 @@ File [docs/RUNBOOK.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md
 
 Recent commits:
 
+- 2026-12-10 · `408a338ec` · docs: the overlap check's load times, measured again on a quiet computer
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
 - 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
@@ -80,7 +81,7 @@ Both go after `start_viewer.bat`, as `--listen` does.
 - `--overlap-check all|freeform`: which solids are searched, as they are read, for a surface that
   passes through itself (a warning under **Not read**). `all`, the default,
   searches every solid; `freeform` only those with a freeform face, as before 2026-12-09. Loading
-  the 1,595 public sample files took 323.5 s with `all` and 74.6 s with `freeform` (P6, item 4).
+  the 1,595 public sample files takes 107.9 s with `all` and 91.9 s with `freeform` (P6, item 4).
 
 ##### What to try
 

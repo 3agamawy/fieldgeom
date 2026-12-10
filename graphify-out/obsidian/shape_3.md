@@ -60,7 +60,7 @@ class Shape:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_7]] - `method` [EXTRACTED]
 - [[dot-close()_2]] - `method` [EXTRACTED]
 - [[dot-expected_part()]] - `method` [EXTRACTED]
 - [[A product with a shape its representation and what is placed in it.]] - `rationale_for` [EXTRACTED]

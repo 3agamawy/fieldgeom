@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 22"
+community: "Community 322"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_322
 ---
 
 # IVec3
@@ -70,7 +70,7 @@ struct IVec3 {
 - [[box_foot()]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
-- [[cross()_2]] - `references` [EXTRACTED]
+- [[cross()_4]] - `references` [EXTRACTED]
 - [[crossings()_1]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[direction()]] - `references` [EXTRACTED]
@@ -85,7 +85,7 @@ struct IVec3 {
 - [[field_range()]] - `references` [EXTRACTED]
 - [[foot()_2]] - `references` [EXTRACTED]
 - [[from_frame()]] - `references` [EXTRACTED]
-- [[hull()]] - `references` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
 - [[hull_of()]] - `references` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
@@ -123,16 +123,16 @@ struct IVec3 {
 - [[stationary()]] - `references` [EXTRACTED]
 - [[to_frame()]] - `references` [EXTRACTED]
 - [[to_own()]] - `references` [EXTRACTED]
-- [[to_world()]] - `references` [EXTRACTED]
+- [[to_world()_1]] - `references` [EXTRACTED]
 - [[torus_along_ring()]] - `references` [EXTRACTED]
 - [[torus_foot()]] - `references` [EXTRACTED]
 - [[torus_to_ring()]] - `references` [EXTRACTED]
 - [[turn()_1]] - `references` [EXTRACTED]
-- [[turned()_1]] - `references` [EXTRACTED]
+- [[turned()_2]] - `references` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
-- [[x_12]] - `defines` [EXTRACTED]
-- [[y_9]] - `defines` [EXTRACTED]
-- [[z_9]] - `defines` [EXTRACTED]
+- [[x_19]] - `defines` [EXTRACTED]
+- [[y_16]] - `defines` [EXTRACTED]
+- [[z_17]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_322

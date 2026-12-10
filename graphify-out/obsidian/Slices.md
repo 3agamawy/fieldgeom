@@ -26,7 +26,7 @@ struct Slices {
 
 ## Connections
 - [[Slice]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `references` [EXTRACTED]
+- [[TEST()_6]] - `references` [EXTRACTED]
 - [[evaluate_slices()]] - `references` [EXTRACTED]
 - [[list_1]] - `defines` [EXTRACTED]
 - [[note_1]] - `defines` [EXTRACTED]

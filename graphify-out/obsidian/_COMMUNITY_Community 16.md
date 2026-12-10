@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 38
 ---
 
 # Community 16
 
-**Members:** 35 nodes
+**Members:** 38 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,6 +24,7 @@ Where its members come from:
 - [[Expected cusp height 0.6251 um for R = 2 mm and s = 100 um]] - concept - docs/PROJECT_BRIEF.md
 - [[Expected cusp height R - sqrt(R2 - (s2)2) = 0.000625097686779504 mm]] - concept - docs/specs/C1.md
 - [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - rationale - docs/specs/P2.md
+- [[GoogleTest cases are discovered by CTest and labelled unit]] - concept - tests/CMakeLists.txt
 - [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
 - [[M1 was the closed-form cusp test, 0.6251 um]] - concept - docs/archive/PROJECT_BRIEF_v1.md
 - [[Outline of the checks for P3 to P6 (not criteria yet)]] - concept - docs/specs/TEST_PLAN.md
@@ -38,7 +39,9 @@ Where its members come from:
 - [[Rule 3 references are independent, never the same code path]] - rationale - docs/specs/TEST_PLAN.md
 - [[Rule 4 everything random is seeded]] - rationale - docs/specs/TEST_PLAN.md
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - rationale - docs/specs/TEST_PLAN.md
+- [[T4 property tests use a small in-house seeded generator]] - rationale - docs/DECISIONS.md
 - [[Test rules (seven)]] - concept - docs/specs/TEST_PLAN.md
+- [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - concept - docs/specs/TEST_PLAN.md
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - rationale - docs/PROJECT_BRIEF.md
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - concept - docs/specs/C1.md
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
@@ -59,23 +62,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 168]]
-- 6 edges to [[_COMMUNITY_Community 173]]
-- 4 edges to [[_COMMUNITY_Community 204]]
+- 8 edges to [[_COMMUNITY_Community 168]]
+- 4 edges to [[_COMMUNITY_Community 84]]
 - 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 204]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 239]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 218]]
-- 1 edge to [[_COMMUNITY_Community 256]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
 - [[Outline of the checks for P3 to P6 (not criteria yet)]] - degree 6, connects to 4 communities
 - [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - degree 4, connects to 3 communities
 - [[C1 cusp test and sweep tests]] - degree 9, connects to 2 communities
-- [[specsTEST_PLAN]] - degree 9, connects to 2 communities
 - [[Test rules (seven)]] - degree 8, connects to 2 communities
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - degree 5, connects to 2 communities

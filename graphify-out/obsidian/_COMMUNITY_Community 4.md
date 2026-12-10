@@ -17,7 +17,7 @@ Where its members come from:
 - [[AXES]] - code - apps/web/src/workspace.tsx
 - [[BOUND_2]] - code - apps/web/src/look.ts
 - [[CAP]] - code - apps/web/src/look.ts
-- [[CLOSED_3]] - code - apps/web/src/data.ts
+- [[CLOSED_5]] - code - apps/web/src/data.ts
 - [[Camera]] - code - apps/web/src/viewport.ts
 - [[Chosen_1]] - code - apps/web/src/viewport.ts
 - [[FaceNumbers]] - code - apps/web/src/data.ts
@@ -41,7 +41,7 @@ Where its members come from:
 - [[Sample_3]] - code - apps/web/src/data.ts
 - [[Spot_1]] - code - apps/web/src/workspace.tsx
 - [[bound()]] - code - apps/web/src/look.ts
-- [[closed_4]] - code - apps/web/src/workspace.tsx
+- [[closed_6]] - code - apps/web/src/workspace.tsx
 - [[drawings]] - code - apps/web/src/workspace.tsx
 - [[f()]] - code - apps/web/src/look.ts
 - [[faceLines()]] - code - apps/web/src/look.ts

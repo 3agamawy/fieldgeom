@@ -40,7 +40,7 @@ struct Leaf {
 - [[Placement]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[bounds_2]] - `defines` [EXTRACTED]
-- [[from_5]] - `defines` [EXTRACTED]
+- [[from_6]] - `defines` [EXTRACTED]
 - [[instance_5]] - `defines` [EXTRACTED]
 - [[kind_31]] - `defines` [EXTRACTED]
 - [[named()]] - `references` [EXTRACTED]
@@ -50,7 +50,7 @@ struct Leaf {
 - [[resource]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[source_13]] - `defines` [EXTRACTED]
-- [[uint32_t_86]] - `references` [EXTRACTED]
-- [[vector_6]] - `references` [EXTRACTED]
+- [[uint32_t_85]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 183"
+community: "Community 241"
 location: "L176"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_183
+  - community/Community_241
 ---
 
 # H9: a shape file that cannot be read loads as a scene without a field
@@ -34,4 +34,4 @@ Open in VS Code: [docs/DECISIONS.md:176](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[shape_scene()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_183
+#graphify/rationale #graphify/INFERRED #community/Community_241

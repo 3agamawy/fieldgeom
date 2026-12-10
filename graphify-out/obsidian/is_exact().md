@@ -41,11 +41,11 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 
 ## Connections
 - [[dot-surface()_4]] - `calls` [INFERRED]
-- [[Face_18]] - `references` [EXTRACTED]
-- [[Model_19]] - `references` [EXTRACTED]
+- [[Face_17]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[is_exact()]] - `calls` [EXTRACTED]
 - [[is_freeform()]] - `calls` [EXTRACTED]

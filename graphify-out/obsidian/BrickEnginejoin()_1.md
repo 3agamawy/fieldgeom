@@ -41,6 +41,6 @@ std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<Brick
 - [[span_3]] - `references` [EXTRACTED]
 - [[string_12]] - `references` [EXTRACTED]
 - [[unique_ptr_2]] - `references` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

@@ -49,14 +49,14 @@ struct Curve {
 - [[a_4]] - `defines` [EXTRACTED]
 - [[b_3]] - `defines` [EXTRACTED]
 - [[bezier_1]] - `defines` [EXTRACTED]
-- [[closed_1]] - `defines` [EXTRACTED]
+- [[closed_2]] - `defines` [EXTRACTED]
 - [[curves.h]] - `contains` [EXTRACTED]
 - [[f_2]] - `defines` [EXTRACTED]
 - [[hi_12]] - `defines` [EXTRACTED]
-- [[kind_18]] - `defines` [EXTRACTED]
+- [[kind_19]] - `defines` [EXTRACTED]
 - [[lo_13]] - `defines` [EXTRACTED]
 - [[on_1]] - `defines` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_261

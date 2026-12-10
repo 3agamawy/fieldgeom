@@ -17,7 +17,7 @@ Where its members come from:
 - [[dot-operator+=()]] - code - include/fieldgeom/api/engine.h
 - [[GpuUseLeftByoperator+=()]] - code - src/api/engine.cpp
 - [[LeftBy]] - code - include/fieldgeom/api/engine.h
-- [[box_9]] - code - include/fieldgeom/api/engine.h
+- [[box_10]] - code - include/fieldgeom/api/engine.h
 - [[dark]] - code - include/fieldgeom/api/engine.h
 - [[each()]] - code - src/api/engine.cpp
 - [[exact_2]] - code - include/fieldgeom/api/engine.h
@@ -25,10 +25,10 @@ Where its members come from:
 - [[no_list]] - code - include/fieldgeom/api/engine.h
 - [[nothing_1]] - code - include/fieldgeom/api/engine.h
 - [[outside]] - code - include/fieldgeom/api/engine.h
-- [[side_10]] - code - include/fieldgeom/api/engine.h
+- [[side_11]] - code - include/fieldgeom/api/engine.h
 - [[together]] - code - include/fieldgeom/api/engine.h
 - [[trim_1]] - code - include/fieldgeom/api/engine.h
-- [[unknown_3]] - code - include/fieldgeom/api/engine.h
+- [[unknown_4]] - code - include/fieldgeom/api/engine.h
 - [[wide_1]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
@@ -39,7 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 197]]
 - 1 edge to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 200]]

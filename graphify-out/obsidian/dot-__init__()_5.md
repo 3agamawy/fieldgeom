@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 199"
-location: "L969"
+community: "Community 143"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_143
 ---
 
 # .__init__()
@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:969](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:969)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:125](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:125)
 
 ```python
-    def __init__(self, length='mm', angle='rad'):
-        self.length, self.angle = length, angle
-        self.len = {'mm': 1.0, 'inch': 25.4, 'm': 1000.0}[length]
-        self.ang = {'rad': 1.0, 'deg': 0.017453292519943295}[angle]
+    def __init__(self, balls, miss: float = 0.0, holder: int | None = None, larger: float = 0.0):
+        self.balls = np.ascontiguousarray(balls, dtype=np.float32).reshape(-1, 4)
+        self.miss = float(miss)
+        self.holder = len(self.balls) if holder is None else int(holder)
+        self.larger = float(larger)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Units_1]] - `method` [EXTRACTED]
+- [[Tool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_143

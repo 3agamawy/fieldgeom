@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 34"
-location: "L405"
+community: "Community 321"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_321
 ---
 
 # said
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:405](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:405)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:312](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:312)
 
 ```cpp
-  std::string said;  // every face-set diagnostic, one after the other
+  std::vector<std::pair<std::string, double>> said;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Refused_1]] - `defines` [EXTRACTED]
+- [[Watched]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_321

@@ -1196,7 +1196,7 @@ Opening comment:
 - [[grow()_1]] - `contains` [EXTRACTED]
 - [[half_of()]] - `contains` [EXTRACTED]
 - [[lay_out()]] - `contains` [EXTRACTED]
-- [[low()_2]] - `contains` [EXTRACTED]
+- [[low()_1]] - `contains` [EXTRACTED]
 - [[owners()]] - `contains` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[scan()]] - `contains` [EXTRACTED]

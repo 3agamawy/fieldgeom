@@ -86,10 +86,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:931](vscode://file/C:/Users/3agamawy
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[FaceSet_9]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()_2]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [INFERRED]
 - [[overlap()]] - `calls` [EXTRACTED]
-- [[place()_3]] - `calls` [INFERRED]
+- [[place()_1]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
 - [[value()_1]] - `calls` [INFERRED]
 

@@ -128,7 +128,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compose()]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()_4]] - `contains` [EXTRACTED]
+- [[cross()_3]] - `contains` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
 - [[dot()_4]] - `contains` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
@@ -158,7 +158,7 @@ Opening comment:
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_local()]] - `contains` [EXTRACTED]
-- [[to_world()_1]] - `contains` [EXTRACTED]
+- [[to_world()]] - `contains` [EXTRACTED]
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 

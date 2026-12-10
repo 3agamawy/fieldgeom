@@ -32,7 +32,7 @@ struct VoteSum {
 - [[in_1]] - `defines` [EXTRACTED]
 - [[lowest]] - `defines` [EXTRACTED]
 - [[near_3]] - `defines` [EXTRACTED]
-- [[nearest_3]] - `defines` [EXTRACTED]
+- [[nearest_2]] - `defines` [EXTRACTED]
 - [[out_2]] - `defines` [EXTRACTED]
 - [[tau]] - `defines` [EXTRACTED]
 

@@ -64,7 +64,7 @@ FG_HOT void run(const View& v, const Point& p, const Active& active, T& now) {
 - [[evaluate()_1]] - `calls` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]
 - [[greatest()]] - `calls` [EXTRACTED]
-- [[grown()_2]] - `calls` [EXTRACTED]
+- [[grown()_3]] - `calls` [EXTRACTED]
 - [[least()_2]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_1]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 253"
-location: "L456"
+community: "Community 20"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Community_20
 ---
 
 # grown()
@@ -14,32 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:456](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:456)
+in [[table.cpp]] · [src/boundary/table.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:97)
 
 ```cpp
-FG_HOT Slot grown(Slot a, float r, float off) {
-  a.lo = a.lo - r;
-  a.hi = a.hi - r;
-  const float e = off + 1.8e-7F * (abs_of(a.lo) + abs_of(a.hi));
-  a.lo -= e;
-  a.hi += e;
-  if (r > 0.0F) {
-    a.facts &= kUpper | (a.lo > 0.0F ? kLower : 0U);
-  } else {
-    a.facts &= kLower | (a.hi < 0.0F ? kUpper : 0U);
-  }
-  return a;
-}
+Box3 grown(const Box3& b, double by) { return {b.lo - Vec3{by, by, by}, b.hi + Vec3{by, by, by}}; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
-- [[Hint]] - `references` [EXTRACTED]
-- [[Plain]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
-- [[abs_of()]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[dot-curves()]] - `calls` [EXTRACTED]
+- [[dot-hold_against_the_formula()]] - `calls` [EXTRACTED]
+- [[dot-matters()]] - `calls` [EXTRACTED]
+- [[dot-stretches()]] - `calls` [EXTRACTED]
+- [[dot-take_apart()]] - `calls` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_253
+#graphify/code #graphify/EXTRACTED #community/Community_20

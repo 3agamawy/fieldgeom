@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 263"
-location: "L146"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:146)
+in [[surface.cpp]] · [src/mesh/surface.cpp:161](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:161)
 
 ```cpp
   struct Hash {
@@ -33,7 +33,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:146](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_1]] - `method` [EXTRACTED]
+- [[dot-operator()()_2]] - `method` [EXTRACTED]
 - [[Field]] - `contains` [EXTRACTED]
 - [[Memory_3]] - `references` [EXTRACTED]
 

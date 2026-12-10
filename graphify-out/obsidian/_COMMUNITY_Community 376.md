@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[Foot_3]] - code - bench/freeform_trial.cpp
-- [[hi_21]] - code - bench/freeform_trial.cpp
-- [[lo_22]] - code - bench/freeform_trial.cpp
+- [[hi_20]] - code - bench/freeform_trial.cpp
+- [[lo_21]] - code - bench/freeform_trial.cpp
 - [[side_19]] - code - bench/freeform_trial.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -28,7 +28,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
 - [[Foot_3]] - degree 5, connects to 2 communities

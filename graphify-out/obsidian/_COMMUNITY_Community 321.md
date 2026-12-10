@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 321
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Radial]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[m_3]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[r_3]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[rho_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[up]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[dot-cancelled()_1]] - code - tests/mesh_test.cpp
+- [[dot-report()_2]] - code - tests/mesh_test.cpp
+- [[Watched]] - code - tests/mesh_test.cpp
+- [[said]] - code - tests/mesh_test.cpp
+- [[string_view_24]] - code
+- [[vector_76]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Radial]] - degree 7, connects to 2 communities
-- [[up]] - degree 2, connects to 1 community
+- [[Watched]] - degree 8, connects to 4 communities

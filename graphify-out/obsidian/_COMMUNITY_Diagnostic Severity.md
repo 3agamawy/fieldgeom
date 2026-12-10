@@ -1,19 +1,19 @@
 ---
 type: community
-members: 37
+members: 34
 ---
 
 # Diagnostic Severity
 
-**Members:** 37 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 34
-- [[api_test.cpp|tests/api_test.cpp]]: 3
+- names from outside the repository: 33
+- [[api_test.cpp|tests/api_test.cpp]]: 1
 <!-- context:end -->
 
 ## Members
@@ -36,7 +36,7 @@ Where its members come from:
 - [[AnImporterThatThrowsFailsItsJobOnly]] - code
 - [[ContentThatNoImporterKnowsFails]] - code
 - [[DestroyingAJobCancelsItAndWaits]] - code
-- [[Engine_12]] - code
+- [[Engine_13]] - code
 - [[HasAVersionAndReadsStep]] - code
 - [[JobsRunSideBySide]] - code
 - [[LearnsHowMuchMemoryItMayGiveToBricks]] - code
@@ -51,9 +51,6 @@ Where its members come from:
 - [[TheOverlapCheckLooksAtEverySolidUnlessToldOtherwise]] - code
 - [[ThePointsLeftToTheProcessorAreCountedByReason]] - code
 - [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - code
-- [[data()_2]] - code - tests/api_test.cpp
-- [[report_of()]] - code - tests/api_test.cpp
-- [[string_103]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,15 +60,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 364]]
 - 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_Community 262]]
 - 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 385]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[TEST()_31]] - degree 41, connects to 6 communities
-- [[report_of()]] - degree 4, connects to 2 communities
-- [[data()_2]] - degree 3, connects to 1 community
+- [[TEST()_31]] - degree 41, connects to 7 communities

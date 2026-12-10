@@ -72,6 +72,6 @@ class GpuEvaluator final : public CardEvaluator {
 - [[Impl_1]] - `references` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[impl__1]] - `defines` [EXTRACTED]
-- [[unique_ptr_8]] - `references` [EXTRACTED]
+- [[unique_ptr_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_200

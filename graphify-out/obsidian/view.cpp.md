@@ -213,7 +213,7 @@ Recent commits:
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
-- [[html_text()_1]] - `contains` [EXTRACTED]
+- [[html_text()]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[matrix()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]

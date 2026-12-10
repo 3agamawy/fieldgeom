@@ -1,12 +1,12 @@
 ---
-source_file: "tests/patch_test.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 354"
-location: "L67"
+community: "Community 70"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_70
 ---
 
 # by_definition()
@@ -14,21 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:67)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:93)
 
 ```cpp
-Vec3 by_definition(const BSplineSurface& s, double u, double v) {
-  const std::size_t columns = s.points.size() / s.rows;
+Vec3 by_definition(const BSplineCurve& c, double t) {
+  // The definition covers the half-open spans: the curve's last parameter is approached from
+  // below.
+  if (t >= high(c)) t = std::nextafter(high(c), low(c));
   Vec3 sum;
   double weight = 0.0;
-  for (std::size_t i = 0; i < s.rows; ++i) {
-    const double bu = basis(s.knots_u, i, s.degree_u, u, s.knots_u[s.rows]);
-    for (std::size_t j = 0; j < columns && bu != 0.0; ++j) {
-      const double w = (s.weights.empty() ? 1.0 : s.weights[i * columns + j]) * bu *
-                       basis(s.knots_v, j, s.degree_v, v, s.knots_v[columns]);
-      sum = sum + w * s.points[i * columns + j];
-      weight += w;
-    }
+  for (std::size_t i = 0; i < c.points.size(); ++i) {
+    const double b = basis(c.knots, i, c.degree, t) * (c.weights.empty() ? 1.0 : c.weights[i]);
+    sum = sum + b * c.points[i];
+    weight += b;
   }
   return sum / weight;
 }
@@ -36,10 +34,12 @@ Vec3 by_definition(const BSplineSurface& s, double u, double v) {
 <!-- context:end -->
 
 ## Connections
-- [[BSplineSurface]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[TEST()_33]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[basis()_1]] - `calls` [EXTRACTED]
-- [[patch_test.cpp]] - `contains` [EXTRACTED]
+- [[basis()]] - `calls` [EXTRACTED]
+- [[high()_1]] - `calls` [EXTRACTED]
+- [[low()_2]] - `calls` [EXTRACTED]
+- [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_70

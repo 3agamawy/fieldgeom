@@ -34,7 +34,7 @@ Where its members come from:
 - [[stretch_1]] - code - src/mesh/elements.h
 - [[uint32_t]] - code
 - [[v_1]] - code - src/mesh/elements.h
-- [[vector_4]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,13 +45,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 349]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 372]]
 - 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[Elements]] - degree 13, connects to 4 communities
+- [[Elements]] - degree 13, connects to 5 communities
 - [[Element]] - degree 8, connects to 2 communities
 - [[Place_3]] - degree 9, connects to 1 community

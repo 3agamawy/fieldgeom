@@ -55,10 +55,10 @@ struct View {
 - [[slack]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
+- [[uint32_t_79]] - `references` [EXTRACTED]
 - [[words]] - `defines` [EXTRACTED]
-- [[x_4]] - `defines` [EXTRACTED]
-- [[y_3]] - `defines` [EXTRACTED]
-- [[z_4]] - `defines` [EXTRACTED]
+- [[x_5]] - `defines` [EXTRACTED]
+- [[y_4]] - `defines` [EXTRACTED]
+- [[z_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_133

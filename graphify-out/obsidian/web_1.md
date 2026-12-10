@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 122"
+community: "Community 38"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_38
 ---
 
 # web
@@ -24,4 +24,4 @@ in [[service.h]] · [apps/service/service.h:39](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Config]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_38

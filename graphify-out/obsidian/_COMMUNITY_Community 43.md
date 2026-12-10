@@ -50,19 +50,19 @@ Where its members come from:
 - [[data_3]] - code - tests/service_test.cpp
 - [[header_3]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
-- [[number()_6]] - code - tests/service_test.cpp
+- [[number()_7]] - code - tests/service_test.cpp
 - [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
-- [[size_t_44]] - code
+- [[size_t_43]] - code
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
 - [[string_92]] - code
 - [[testingTest]] - code
-- [[uint64_t_39]] - code
-- [[unique_ptr_16]] - code
+- [[uint64_t_38]] - code
+- [[unique_ptr_15]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_94]] - code
+- [[vector_91]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,10 +72,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 225]]
+- 14 edges to [[_COMMUNITY_Community 201]]
 - 5 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
@@ -83,4 +82,4 @@ SORT file.name ASC
 - [[Unpacked]] - degree 9, connects to 2 communities
 - [[parse()]] - degree 7, connects to 2 communities
 - [[crossings()]] - degree 5, connects to 2 communities
-- [[number()_6]] - degree 3, connects to 2 communities
+- [[number()_7]] - degree 3, connects to 2 communities

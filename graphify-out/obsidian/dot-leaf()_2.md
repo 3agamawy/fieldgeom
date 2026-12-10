@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 212"
 location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_212
 ---
 
 # .leaf()
@@ -33,9 +33,9 @@ in [[formula.cpp]] · [src/compile/formula.cpp:399](vscode://file/C:/Users/3agam
 - [[dot-open_faces()]] - `calls` [EXTRACTED]
 - [[dot-put()]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
-- [[Op_6]] - `references` [EXTRACTED]
-- [[Shape_12]] - `references` [EXTRACTED]
+- [[Op_3]] - `references` [EXTRACTED]
+- [[Shape_9]] - `references` [EXTRACTED]
 - [[step_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_212

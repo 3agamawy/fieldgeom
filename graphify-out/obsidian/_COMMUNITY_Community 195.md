@@ -28,10 +28,10 @@ Where its members come from:
 - [[map_11]] - code - tests/boundary_test.cpp
 - [[most]] - code - tests/boundary_test.cpp
 - [[other_bits]] - code - tests/boundary_test.cpp
-- [[side_11]] - code - tests/boundary_test.cpp
-- [[size_t_17]] - code
+- [[side_12]] - code - tests/boundary_test.cpp
+- [[size_t_15]] - code
 - [[with_edges]] - code - tests/boundary_test.cpp
-- [[wrong_1]] - code - tests/boundary_test.cpp
+- [[wrong_2]] - code - tests/boundary_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,12 +42,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 249]]
-- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 288]]
+- 1 edge to [[_COMMUNITY_Community 230]]
 - 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 201]]
 
 ## Top bridge nodes
 - [[Quick]] - degree 17, connects to 3 communities

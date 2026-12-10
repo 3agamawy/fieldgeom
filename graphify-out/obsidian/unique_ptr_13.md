@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 34"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_40
 ---
 
 # unique_ptr
@@ -17,7 +17,22 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[cases()_1]] - `references` [EXTRACTED]
-- [[make_case()]] - `references` [EXTRACTED]
+- [[Enginecreate()]] - `references` [EXTRACTED]
+- [[Engineevaluate()]] - `references` [EXTRACTED]
+- [[Engineimport()]] - `references` [EXTRACTED]
+- [[Engineimport_file()]] - `references` [EXTRACTED]
+- [[Engineload()]] - `references` [EXTRACTED]
+- [[Engineload_file()]] - `references` [EXTRACTED]
+- [[Enginesimulate()]] - `references` [EXTRACTED]
+- [[Enginesurface()]] - `references` [EXTRACTED]
+- [[EvalJobEvalJob()]] - `references` [EXTRACTED]
+- [[ImportJobImpl]] - `references` [EXTRACTED]
+- [[ImportJobImportJob()]] - `references` [EXTRACTED]
+- [[ImporterRegistryadd()]] - `references` [EXTRACTED]
+- [[JobJob()]] - `references` [EXTRACTED]
+- [[LoadJobImpl]] - `references` [EXTRACTED]
+- [[LoadJobLoadJob()]] - `references` [EXTRACTED]
+- [[SimulateJobSimulateJob()]] - `references` [EXTRACTED]
+- [[SurfaceJobSurfaceJob()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_40

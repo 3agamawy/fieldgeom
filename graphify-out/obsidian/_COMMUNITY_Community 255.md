@@ -29,19 +29,19 @@ Where its members come from:
 - [[Historyundo()]] - code - src/graph/history.cpp
 - [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
 - [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
-- [[Shape_15]] - code
 - [[Shape_16]] - code
+- [[Shape_17]] - code
 - [[apply()]] - code - src/graph/history.cpp
 - [[history.cpp]] - code - src/graph/history.cpp
 - [[labels__1]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_30]] - code
-- [[span_15]] - code
-- [[string_59]] - code
+- [[size_t_29]] - code
+- [[span_18]] - code
+- [[string_61]] - code
+- [[string_view_14]] - code
 - [[string_view_15]] - code
-- [[string_view_16]] - code
 - [[type_of()]] - code - src/graph/history.cpp
-- [[vector_60]] - code
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,7 +51,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 92]]
 - 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 13]]
 - 2 edges to [[_COMMUNITY_Community 32]]
@@ -59,11 +59,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 5 communities
+- [[history.cpp]] - degree 15, connects to 4 communities
 - [[History]] - degree 18, connects to 3 communities
 - [[apply()]] - degree 9, connects to 3 communities
 - [[Command]] - degree 5, connects to 2 communities

@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[dot-operator()()]] - code - src/graph/history.cpp
-- [[dot-operator()()_2]] - code - src/graph/history.cpp
+- [[dot-operator()()_1]] - code - src/graph/history.cpp
 - [[AddDatum]] - code - include/fieldgeom/graph/history.h
 - [[AddNode]] - code - include/fieldgeom/graph/history.h
 - [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
-- [[Node_18]] - code
+- [[Node_19]] - code
 - [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
 - [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
 - [[RemoveNode]] - code - include/fieldgeom/graph/history.h
@@ -35,14 +35,14 @@ Where its members come from:
 - [[id_16]] - code - include/fieldgeom/graph/history.h
 - [[id_17]] - code - include/fieldgeom/graph/history.h
 - [[id_18]] - code - include/fieldgeom/graph/history.h
-- [[node_17]] - code - include/fieldgeom/graph/history.h
-- [[node_19]] - code - include/fieldgeom/graph/history.h
+- [[node_18]] - code - include/fieldgeom/graph/history.h
 - [[node_20]] - code - include/fieldgeom/graph/history.h
 - [[node_21]] - code - include/fieldgeom/graph/history.h
-- [[root_8]] - code - include/fieldgeom/graph/history.h
-- [[string_100]] - code
+- [[node_22]] - code - include/fieldgeom/graph/history.h
+- [[root_7]] - code - include/fieldgeom/graph/history.h
+- [[string_99]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
-- [[value_10]] - code - include/fieldgeom/graph/history.h
+- [[value_11]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 

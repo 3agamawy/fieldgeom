@@ -46,7 +46,7 @@ struct PatchFoot {
 - [[lo_1]] - `defines` [EXTRACTED]
 - [[normal]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[side_7]] - `defines` [EXTRACTED]
+- [[side_8]] - `defines` [EXTRACTED]
 - [[u_3]] - `defines` [EXTRACTED]
 - [[v_5]] - `defines` [EXTRACTED]
 

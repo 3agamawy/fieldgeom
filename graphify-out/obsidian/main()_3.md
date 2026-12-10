@@ -1,12 +1,12 @@
 ---
-source_file: "bench/formula_gaps.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 225"
-location: "L122"
+community: "Community 17"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_17
 ---
 
 # main()
@@ -14,25 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:122)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:584](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:584)
 
 ```cpp
 int main(int argc, char** argv) {
-  std::size_t count = 20000;
+  Settings settings;
+  bool good = true;
   for (int i = 1; i < argc; ++i) {
-    if (std::strcmp(argv[i], "--points") == 0 && i + 1 < argc) {
-      count = static_cast<std::size_t>(std::atoll(argv[++i]));
+    const std::string arg = argv[i];
+    if (arg == "--points" && i + 1 < argc) {
+      settings.points = std::strtoull(argv[++i], nullptr, 10);
+    } else if (arg == "--check" && i + 1 < argc) {
+      settings.check = std::strtoull(argv[++i], nullptr, 10);
     } else {
-      look(argv[i], count);
+      good = run(arg, settings) && good;
     }
   }
-  return 0;
+  return good ? 0 : 1;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
-- [[look()]] - `calls` [EXTRACTED]
+- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_17

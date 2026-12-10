@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[to_json()]] - `calls` [INFERRED]
+- [[to_json()_1]] - `calls` [INFERRED]
 - [[uint64_t_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Community 338
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Refused_2]] - code - apps/service/service.cpp
-- [[runtime_error]] - code
-- [[status_7]] - code - apps/service/service.cpp
+- [[Usage]] - code - src/step/reader_impl.h
+- [[child_7]] - code - src/step/reader_impl.h
+- [[parent_2]] - code - src/step/reader_impl.h
+- [[placed_5]] - code - src/step/reader_impl.h
+- [[valid_1]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[Refused_2]] - degree 4, connects to 2 communities
+- [[Usage]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 37"
+community: "Community 81"
 location: "L791"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_81
 ---
 
 # fitted_closed_spline()
@@ -34,10 +34,10 @@ def fitted_closed_spline(point, slope, n):
 
 ## Connections
 - [[A closed cubic B-spline curve through n points of a closed curve, with the…]] - `rationale_for` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[cross_hole_solid()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_81

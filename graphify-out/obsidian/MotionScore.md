@@ -33,7 +33,7 @@ struct MotionScore {
 - [[Score]] - `references` [EXTRACTED]
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[apisimulate.h]] - `contains` [EXTRACTED]
-- [[patch_4]] - `defines` [EXTRACTED]
+- [[patch_5]] - `defines` [EXTRACTED]
 - [[score_1]] - `defines` [EXTRACTED]
 - [[uint32_t_28]] - `references` [EXTRACTED]
 - [[what_1]] - `defines` [EXTRACTED]

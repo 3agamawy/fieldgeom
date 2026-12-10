@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 24
 ---
 
 # Community 146
 
-**Members:** 12 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-look()]] - code - src/brep/face_set_build.cpp
-- [[dot-one_side()]] - code - src/brep/face_set_build.cpp
-- [[dot-walk()]] - code - src/brep/face_set_build.cpp
-- [[CrossingSearch]] - code - src/brep/face_set_build.cpp
-- [[box_]] - code - src/brep/face_set_build.cpp
-- [[exact_]] - code - src/brep/face_set_build.cpp
-- [[faces__1]] - code - src/brep/face_set_build.cpp
-- [[leaves_]] - code - src/brep/face_set_build.cpp
-- [[on_exact_]] - code - src/brep/face_set_build.cpp
-- [[on_faces_]] - code - src/brep/face_set_build.cpp
-- [[size_]] - code - src/brep/face_set_build.cpp
-- [[size_t_10]] - code
+- [[dot-along()_2]] - code - src/compile/formula.cpp
+- [[dot-at()_3]] - code - src/compile/formula.cpp
+- [[dot-corners()_2]] - code - src/compile/formula.cpp
+- [[dot-crossed()]] - code - src/compile/formula.cpp
+- [[dot-deepen()]] - code - src/compile/formula.cpp
+- [[dot-face()_1]] - code - src/compile/formula.cpp
+- [[dot-find()_6]] - code - src/compile/formula.cpp
+- [[dot-find_one()]] - code - src/compile/formula.cpp
+- [[dot-is()_1]] - code - src/compile/formula.cpp
+- [[dot-rounded()]] - code - src/compile/formula.cpp
+- [[dot-same()]] - code - src/compile/formula.cpp
+- [[dot-same_turn()]] - code - src/compile/formula.cpp
+- [[dot-size_of()]] - code - src/compile/formula.cpp
+- [[dot-slot()]] - code - src/compile/formula.cpp
+- [[dot-turned()]] - code - src/compile/formula.cpp
+- [[dot-use()_4]] - code - src/compile/formula.cpp
+- [[Plate]] - code - src/compile/formula.cpp
+- [[Plates]] - code - src/compile/formula.cpp
+- [[Shape_9]] - code
+- [[faces_5]] - code - src/compile/formula.cpp
+- [[kSame]] - code - src/compile/formula.cpp
+- [[shape_10]] - code - src/compile/formula.cpp
+- [[size_t_7]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +47,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 322]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 311]]
-- 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 158]]
+- 10 edges to [[_COMMUNITY_Community 212]]
+- 4 edges to [[_COMMUNITY_Community 332]]
+- 2 edges to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[CrossingSearch]] - degree 20, connects to 6 communities
-- [[dot-look()]] - degree 8, connects to 4 communities
-- [[dot-walk()]] - degree 6, connects to 3 communities
-- [[dot-one_side()]] - degree 5, connects to 2 communities
+- [[Plates]] - degree 22, connects to 2 communities
+- [[Shape_9]] - degree 16, connects to 2 communities
+- [[Plate]] - degree 12, connects to 1 community
+- [[dot-find_one()]] - degree 10, connects to 1 community
+- [[dot-rounded()]] - degree 10, connects to 1 community

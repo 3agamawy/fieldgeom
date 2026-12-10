@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 197"
-location: "L71"
+community: "Community 177"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_177
 ---
 
 # left
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:71)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:44)
 
 ```cpp
-  double preparing = 0.0;    // seconds to bring the solids there, when this job had to
-  std::uint64_t points = 0;  // points it was asked about
-  std::uint64_t left = 0;    // those the processor answered, because the card could not
+  bool left = true;  // an arc turns left, around the solid, or right, around a hollow
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_177

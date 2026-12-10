@@ -19,12 +19,12 @@ Where its members come from:
 - [[check_2]] - code - bench/speed_check.cpp
 - [[near_7]] - code - bench/speed_check.cpp
 - [[only_build]] - code - bench/speed_check.cpp
-- [[points_9]] - code - bench/speed_check.cpp
+- [[points_10]] - code - bench/speed_check.cpp
 - [[raster]] - code - bench/speed_check.cpp
 - [[reference_1]] - code - bench/speed_check.cpp
 - [[runs_3]] - code - bench/speed_check.cpp
 - [[show_gaps]] - code - bench/speed_check.cpp
-- [[threads_3]] - code - bench/speed_check.cpp
+- [[threads_2]] - code - bench/speed_check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +36,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 201]]
 
 ## Top bridge nodes
 - [[Settings]] - degree 14, connects to 3 communities

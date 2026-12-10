@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 17
 ---
 
 # Community 150
 
-**Members:** 7 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[All]] - code - include/fieldgeom/brep/face_set.h
 - [[Engine_7]] - code
+- [[EngineEngine()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
+- [[Freeform]] - code - include/fieldgeom/brep/face_set.h
 - [[Model_6]] - code
+- [[OverlapCheck]] - code - include/fieldgeom/brep/face_set.h
 - [[edited()]] - code - apps/fg/model.cpp
+- [[gpu]] - code - include/fieldgeom/api/engine.h
+- [[gpu_memory]] - code - include/fieldgeom/api/engine.h
 - [[load_model()]] - code - apps/fg/model.cpp
+- [[overlap_check]] - code - include/fieldgeom/api/engine.h
+- [[overlap_check()]] - code - apps/fg/model.cpp
 - [[string_19]] - code
 - [[text_of()_2]] - code - apps/fg/model.cpp
-- [[vector_23]] - code
+- [[threads]] - code - include/fieldgeom/api/engine.h
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +40,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
 - [[load_model()]] - degree 12, connects to 6 communities
+- [[EngineConfig]] - degree 10, connects to 4 communities
+- [[OverlapCheck]] - degree 7, connects to 3 communities
 - [[edited()]] - degree 7, connects to 3 communities
-- [[string_19]] - degree 4, connects to 1 community
-- [[text_of()_2]] - degree 3, connects to 1 community
+- [[overlap_check()]] - degree 5, connects to 3 communities

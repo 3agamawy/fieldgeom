@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 290"
+community: "Community 265"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_265
 ---
 
 # .linear()
@@ -31,4 +31,4 @@ in [[face.cpp]] · [apps/service/face.cpp:30](vscode://file/C:/Users/3agamawy/fi
 - [[ToModel]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_265

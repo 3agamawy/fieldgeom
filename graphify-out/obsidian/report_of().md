@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 364"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_364
 ---
 
 # report_of()
@@ -27,6 +27,6 @@ std::string report_of(const fg::io::ImportResult& r) {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[TEST()_31]] - `calls` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_103]] - `references` [EXTRACTED]
+- [[string_87]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_364

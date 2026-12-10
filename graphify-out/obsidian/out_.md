@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 179"
-location: "L904"
+location: "L930"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:904](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:904)
+in [[surface.cpp]] · [src/mesh/surface.cpp:930](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:930)
 
 ```cpp
   Surface out_;

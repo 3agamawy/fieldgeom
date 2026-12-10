@@ -29,9 +29,9 @@ tags:
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `contains` [EXTRACTED]
-- [[box_7]] - `defines` [EXTRACTED]
+- [[box_8]] - `defines` [EXTRACTED]
 - [[cut_3]] - `defines` [EXTRACTED]
-- [[first_1]] - `defines` [EXTRACTED]
+- [[first_2]] - `defines` [EXTRACTED]
 - [[u0_1]] - `defines` [EXTRACTED]
 - [[u1_1]] - `defines` [EXTRACTED]
 - [[uint32_t_27]] - `references` [EXTRACTED]

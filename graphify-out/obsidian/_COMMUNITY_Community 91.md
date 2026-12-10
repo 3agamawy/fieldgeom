@@ -27,7 +27,7 @@ Where its members come from:
 - [[decided]] - code - src/brep/face_set_data.h
 - [[edges_8]] - code - src/brep/face_set_data.h
 - [[exact_9]] - code - src/brep/face_set_data.h
-- [[face_38]] - code - src/brep/face_set_data.h
+- [[face_39]] - code - src/brep/face_set_data.h
 - [[faces_18]] - code - src/brep/face_set_data.h
 - [[first_11]] - code - src/brep/face_set_data.h
 - [[flip_1]] - code - src/brep/face_set_data.h
@@ -40,7 +40,7 @@ Where its members come from:
 - [[point_13]] - code - src/brep/face_set_data.h
 - [[reach_5]] - code - src/brep/face_set_data.h
 - [[slack_7]] - code - src/brep/face_set_data.h
-- [[uint32_t_83]] - code
+- [[uint32_t_81]] - code
 - [[vector_120]] - code
 - [[vertices_4]] - code - src/brep/face_set_data.h
 
@@ -52,19 +52,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 311]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 264]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[FaceSetData]] - degree 23, connects to 4 communities
+- [[FaceSetData]] - degree 23, connects to 5 communities
 - [[Node_1]] - degree 9, connects to 3 communities
 - [[PVertex]] - degree 7, connects to 3 communities
-- [[uint32_t_83]] - degree 6, connects to 2 communities
+- [[uint32_t_81]] - degree 6, connects to 3 communities
 - [[vector_120]] - degree 3, connects to 2 communities

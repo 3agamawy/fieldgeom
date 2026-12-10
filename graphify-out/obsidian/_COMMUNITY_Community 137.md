@@ -40,9 +40,9 @@ Where its members come from:
 - [[slack_1]] - code - src/api/simulator.h
 - [[solids_]] - code - src/api/simulator.h
 - [[standing_]] - code - src/api/simulator.h
-- [[uint32_t_13]] - code
+- [[uint32_t_12]] - code
 - [[unique_ptr_3]] - code
-- [[vector_17]] - code
+- [[vector_19]] - code
 - [[what]] - code - src/api/simulator.h
 
 ## Live Query (requires Dataview plugin)
@@ -53,14 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 241]]
+- 5 edges to [[_COMMUNITY_Community 241]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 201]]
+- 2 edges to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[Simulator]] - degree 27, connects to 3 communities
-- [[Stands]] - degree 13, connects to 3 communities
+- [[Simulator]] - degree 27, connects to 4 communities
+- [[Stands]] - degree 13, connects to 4 communities
 - [[Solid_1]] - degree 10, connects to 2 communities

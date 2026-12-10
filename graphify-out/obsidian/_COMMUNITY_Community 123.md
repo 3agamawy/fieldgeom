@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 26
 ---
 
 # Community 123
 
-**Members:** 18 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()_2]] - code - src/mesh/surface.cpp
-- [[dot-Cutter()]] - code - src/mesh/faces.cpp
-- [[dot-Field()]] - code - src/mesh/surface.cpp
-- [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
-- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[Surface_5]] - code
-- [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
-- [[cut_at_faces()]] - code - src/mesh/faces.cpp
-- [[extract()]] - code - src/mesh/surface.cpp
-- [[first_picture]] - code - include/fieldgeom/mesh/surface.h
-- [[function]] - code
-- [[max_cells]] - code - include/fieldgeom/mesh/surface.h
-- [[on_round]] - code - include/fieldgeom/mesh/surface.h
-- [[picture_every]] - code - include/fieldgeom/mesh/surface.h
-- [[size_t_6]] - code
-- [[tolerance_1]] - code - include/fieldgeom/mesh/surface.h
-- [[uint32_t_8]] - code
+- [[APartOfTheCubeAnswersWithTheBitsOfTheWhole]] - code
+- [[APointTheSolidsDoNotSettleTogetherIsNotCalledOutside]] - code
+- [[EveryAnswerIsWithinItsBoundOfTheReference]] - code
+- [[OneCardOrTwoGiveTheSameScores]] - code
+- [[OpenPosesAreSettledByTheReference]] - code
+- [[PosesThatMeanNothingAreRefused]] - code
+- [[ScoresAreThoseOfTheReference]] - code
+- [[SeveralSolidsAreAnsweredAsOne]] - code
+- [[SeveralSolidsAreScoredAsOne]] - code
+- [[TEST()_1]] - code - tests/bricks_test.cpp
+- [[Tally_2]] - code - tests/bricks_test.cpp
+- [[TheBricksOfTheTestPartsAreTheBitsKept]] - code
+- [[TheGraphicsCardBuildsTheSameBricks]] - code
+- [[TheGraphicsCardGivesTheSameBits]] - code
+- [[TheSecondLookIsRight]] - code
+- [[compare()]] - code - tests/bricks_test.cpp
+- [[in_gaps]] - code - tests/bricks_test.cpp
+- [[points_4]] - code - tests/bricks_test.cpp
+- [[redone]] - code - tests/bricks_test.cpp
+- [[report()_1]] - code - tests/bricks_test.cpp
+- [[string_7]] - code
+- [[unknown_3]] - code - tests/bricks_test.cpp
+- [[used]] - code - tests/bricks_test.cpp
+- [[worst_bound]] - code - tests/bricks_test.cpp
+- [[worst_error]] - code - tests/bricks_test.cpp
+- [[wrong_1]] - code - tests/bricks_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,27 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 241]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 179]]
-- 3 edges to [[_COMMUNITY_Community 201]]
-- 3 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 383]]
-- 1 edge to [[_COMMUNITY_Community 217]]
+- 8 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 201]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 223]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[Evaluator]] - degree 19, connects to 9 communities
-- [[extract()]] - degree 10, connects to 6 communities
-- [[SurfaceOptions]] - degree 13, connects to 4 communities
-- [[dot-Builder()_2]] - degree 7, connects to 3 communities
-- [[cut_at_faces()]] - degree 6, connects to 2 communities
+- [[TEST()_1]] - degree 28, connects to 7 communities
+- [[compare()]] - degree 7, connects to 4 communities
+- [[Tally_2]] - degree 12, connects to 2 communities
+- [[report()_1]] - degree 5, connects to 2 communities

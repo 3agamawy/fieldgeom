@@ -102,8 +102,8 @@ struct Apply {
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_2]] - `method` [EXTRACTED]
-- [[Shape_16]] - `references` [EXTRACTED]
+- [[dot-operator()()_1]] - `method` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 291"
-location: "L65"
+community: "Community 185"
+location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/Community_185
 ---
 
 # unit()
@@ -14,27 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:65)
+in [[curves.cpp]] · [src/boundary/curves.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:484)
 
 ```cpp
-Vec3 unit(const Vec3& v) {
-  const double len = norm(v);
-  return len > 0.0 ? v / len : Vec3{};
-}
+Vec3 unit(const Vec3& v) { return v / norm(v); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_3]] - `calls` [EXTRACTED]
-- [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[dot-normal_of()]] - `calls` [EXTRACTED]
+- [[dot-faces()]] - `calls` [INFERRED]
+- [[dot-leaving()]] - `calls` [INFERRED]
+- [[dot-stretch()]] - `calls` [INFERRED]
+- [[dot-take_apart()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[chain_of()]] - `calls` [EXTRACTED]
-- [[corners_of()]] - `calls` [EXTRACTED]
-- [[grows_at()]] - `calls` [EXTRACTED]
-- [[left_of()]] - `calls` [EXTRACTED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[follow()_1]] - `calls` [EXTRACTED]
+- [[frame_about()]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
+- [[normal()]] - `calls` [EXTRACTED]
+- [[pipe_and_bend()]] - `calls` [EXTRACTED]
+- [[plane_cylinder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_291
+#graphify/code #graphify/EXTRACTED #community/Community_185

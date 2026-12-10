@@ -25,7 +25,7 @@ Where its members come from:
 - [[gpu.test.ts]] - code - apps/web/test/gpu.test.ts
 - [[gpu.ts]] - code - apps/web/src/gpu.ts
 - [[gpuLine()]] - code - apps/web/src/gpu.ts
-- [[loaded()_1]] - code - apps/web/src/data.ts
+- [[loaded()]] - code - apps/web/src/data.ts
 - [[megabytes()_1]] - code - apps/web/src/gpu.ts
 - [[memoryLine()]] - code - apps/web/src/gpu.ts
 - [[opened()]] - code - apps/web/src/workspace.tsx

@@ -45,7 +45,7 @@ struct EntityInfo {
 - [[pair_1]] - `references` [EXTRACTED]
 - [[role_2]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
 - [[supers]] - `defines` [EXTRACTED]
 - [[uint16_t]] - `references` [EXTRACTED]
 - [[uint64_t]] - `references` [EXTRACTED]

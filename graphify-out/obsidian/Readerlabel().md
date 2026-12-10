@@ -30,7 +30,7 @@ std::string Reader::label(Inst i) const {
 ## Connections
 - [[dot-info()_3]] - `calls` [EXTRACTED]
 - [[dot-type_text()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 - [[string_18]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w02-plate-2d.html"
 type: "concept"
-community: "Community 5"
+community: "Community 47"
 location: "L57"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_5
+  - community/Community_47
 ---
 
 # The B-rep side changes topology as the hole moves: a second loop inside, or split edge, trimmed arc and six vertices when it crosses the edge
@@ -31,4 +31,4 @@ From [[interactivesw02-plate-2d.html|docs/interactives/w02-plate-2d.html]] · [d
 - [[B-rep kernel column (Open CASCADE, Parasolid) editable B-rep, topology and NURBS, case-by-case surface intersection, Booleans rebuild topology, mostly serial CPU with healing, tessellate then render]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw02-plate-2d.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_5
+#graphify/concept #graphify/INFERRED #community/Community_47

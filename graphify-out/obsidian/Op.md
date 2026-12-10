@@ -24,9 +24,9 @@ enum class Op : std::uint8_t { Leaf, Min, Max, Negate, Grow };
 
 ## Connections
 - [[Grow_1]] - `case_of` [EXTRACTED]
-- [[Leaf_8]] - `case_of` [EXTRACTED]
-- [[Max]] - `case_of` [EXTRACTED]
-- [[Min]] - `case_of` [EXTRACTED]
+- [[Leaf_10]] - `case_of` [EXTRACTED]
+- [[Max_1]] - `case_of` [EXTRACTED]
+- [[Min_1]] - `case_of` [EXTRACTED]
 - [[Negate]] - `case_of` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]

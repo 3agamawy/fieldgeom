@@ -37,7 +37,7 @@ enum class LeafKind : std::uint8_t {
 - [[Capsule_2]] - `case_of` [EXTRACTED]
 - [[Cone_2]] - `case_of` [EXTRACTED]
 - [[Cylinder_2]] - `case_of` [EXTRACTED]
-- [[FaceSet_13]] - `case_of` [EXTRACTED]
+- [[FaceSet_14]] - `case_of` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[Plane_3]] - `case_of` [EXTRACTED]
 - [[Revolve_1]] - `case_of` [EXTRACTED]

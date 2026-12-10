@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 129
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,7 @@ Where its members come from:
 ## Members
 - [[Client bindings (Python fieldgeom, P2) nanobind wrappers over the facade]] - concept - docs/ARCHITECTURE.md
 - [[Client cli (fg executable, P1)]] - concept - docs/ARCHITECTURE.md
+- [[Hook P1 the importer returns diagnostics, census, units, the assembly tree and the source entity of every face]] - concept - docs/PRODUCT_ROADMAP.md
 - [[L15 a new module, feature (fgfeature), above eval and beside query in the layering]] - rationale - docs/DECISIONS.md
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - concept - docs/ARCHITECTURE.md
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - concept - docs/ARCHITECTURE.md
@@ -50,34 +51,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 204]]
-- 4 edges to [[_COMMUNITY_Community 256]]
-- 4 edges to [[_COMMUNITY_Community 36]]
+- 10 edges to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 78]]
 - 4 edges to [[_COMMUNITY_Community 168]]
-- 3 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 204]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 33]]
 - 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 201]]
 - 1 edge to [[_COMMUNITY_Community 81]]
 - 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[P1 STEP reader (own, read-only)]] - degree 29, connects to 13 communities
-- [[Layers and modules (kernel, import, product, client) and their dependency order]] - degree 26, connects to 4 communities
-- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - degree 10, connects to 3 communities
+- [[P1 STEP reader (own, read-only)]] - degree 29, connects to 12 communities
+- [[Layers and modules (kernel, import, product, client) and their dependency order]] - degree 26, connects to 5 communities
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - degree 10, connects to 2 communities
+- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - degree 10, connects to 2 communities
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - degree 9, connects to 2 communities

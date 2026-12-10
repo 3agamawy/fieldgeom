@@ -42,7 +42,7 @@ Where its members come from:
 - [[corner_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[grow()_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[half_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[low()_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[low()_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[owners()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[u32]] - code - include/fieldgeom/brep/brick_tree.h
 

@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 179"
-location: "L254"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:254](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:254)
+in [[surface.cpp]] · [src/mesh/surface.cpp:280](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:280)
 
 ```cpp
 class Builder {
@@ -98,7 +98,7 @@ class Builder {
     }
     at = Clock::now();
 ```
-*… 320 more lines: [src/mesh/surface.cpp:254-653](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:254)*
+*… 320 more lines: [src/mesh/surface.cpp:280-679](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:280)*
 <!-- context:end -->
 
 ## Connections
@@ -126,7 +126,7 @@ class Builder {
 - [[Field]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Sheet]] - `references` [EXTRACTED]
-- [[Surface_11]] - `references` [EXTRACTED]
+- [[Surface_9]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[Triangle_1]] - `contains` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -154,12 +154,12 @@ class Builder {
 - [[started_]] - `defines` [EXTRACTED]
 - [[sub_]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[time_point_4]] - `references` [EXTRACTED]
+- [[time_point_2]] - `references` [EXTRACTED]
 - [[triangles_]] - `defines` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 - [[unit_]] - `defines` [EXTRACTED]
 - [[units_]] - `defines` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_179

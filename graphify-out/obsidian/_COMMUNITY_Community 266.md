@@ -14,16 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_19]] - code
+- [[Sample_20]] - code
 - [[Slice]] - code - apps/fg/view.h
 - [[SliceRequest_3]] - code
 - [[Slices]] - code - apps/fg/view.h
-- [[at_19]] - code - apps/fg/view.h
+- [[at_20]] - code - apps/fg/view.h
 - [[axis_3]] - code - apps/fg/view.h
 - [[list_1]] - code - apps/fg/view.h
 - [[note_1]] - code - apps/fg/view.h
 - [[request_1]] - code - apps/fg/view.h
-- [[samples_3]] - code - apps/fg/view.h
+- [[samples_2]] - code - apps/fg/view.h
 - [[string_64]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -35,7 +35,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 247]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 350]]

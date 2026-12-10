@@ -30,7 +30,7 @@ tags:
 - [[FG_HD_7]] - `references` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[grow()_1]] - `calls` [INFERRED]
-- [[low()_2]] - `calls` [EXTRACTED]
+- [[low()_1]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

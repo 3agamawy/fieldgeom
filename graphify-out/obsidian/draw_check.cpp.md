@@ -1,12 +1,12 @@
 ---
 source_file: "bench/draw_check.cpp"
 type: "code"
-community: "Community 256"
+community: "Community 327"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_327
 ---
 
 # draw_check.cpp
@@ -18,6 +18,8 @@ File [bench/draw_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw
 
 Recent commits:
 
+- 2026-12-10 · `55506f8ca` · bench: fg_draw_check says on the way how long the bar stood still
+- 2026-12-10 · `9070cdfc3` · bench: fg_draw_check says how long the bar stood still at most
 - 2026-12-09 · `2bbc8dd9c` · bench: fg_draw_check, a drawing as the viewer makes it and where its points went
 
 Opening comment:
@@ -124,8 +126,8 @@ Opening comment:
 >       still_number = std::max(still_number, since(number_since));
 >       still_text = std::max(still_text, since(text_since));
 >       if (since(said) >= 10.0) {
->         std::printf("file %zu: at %.0f s: %s, %.3f\n", k + 1, since(start), p.stage.c_str(),
->                     p.fraction);
+>         std::printf("file %zu: at %.0f s: %s, %.3f; the bar stood still at most %.2f s\n", k + 1,
+>                     since(start), p.stage.c_str(), p.fraction, still_number);
 >         std::fflush(stdout);
 >         said = Clock::now();
 >       }
@@ -166,17 +168,17 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_7]] - `contains` [EXTRACTED]
+- [[Clock_10]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[main()_6]] - `contains` [EXTRACTED]
-- [[since()_4]] - `contains` [EXTRACTED]
+- [[main()_9]] - `contains` [EXTRACTED]
+- [[since()_7]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_327

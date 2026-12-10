@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 201"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_92
 ---
 
 # surface.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp) · 947 lines
+File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp) · 973 lines
 
 Recent commits:
 
+- 2026-12-10 · `7377b1b0a` · drawing: no piece of a question is full of the points that take long
 - 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
@@ -29,7 +30,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (947 lines)
+> [!abstract]- Full source (973 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/mesh/surface.h"
@@ -42,6 +43,7 @@ Opening comment:
 > #include <functional>
 > #include <limits>
 > #include <map>
+> #include <numeric>
 > #include <span>
 > #include <string>
 > #include <tuple>
@@ -96,15 +98,29 @@ Opening comment:
 >     if (on_piece && !fresh.empty()) on_piece(0, fresh.size());
 >     // Pieces of about half a second, so that the bar moves and a cancel is heard, and never
 >     // larger than the evaluator's own. An answer does not depend on the piece it was asked in.
+>     // Points that take long lie together, as near a freeform face. So where the processor answers
+>     // (it has small pieces) a piece takes points from all over the question, and the first one of
+>     // a question is small: how long it took says how many points the next one may have. With the
+>     // GPU the order stays: spread out, drawings of public parts took up to 13% longer.
+>     const bool one_by_one = kPiece <= kSmall;
+>     const std::size_t stride = one_by_one ? spread(fresh.size()) : 1;
+>     std::vector<Vec3> some;
+>     std::vector<eval::Sample> answers;
+>     piece_ = one_by_one ? std::min(piece_, kFirst) : piece_;
 >     for (std::size_t from = 0, n = 0; from < fresh.size() && !job_.cancelled(); from += n) {
 >       n = std::min(std::min(piece_, kPiece), fresh.size() - from);
+>       some.resize(n);
+>       answers.assign(n, {});
+>       for (std::size_t k = 0; k < n; ++k) some[k] = fresh[(from + k) * stride % fresh.size()];
 >       const Clock::time_point asked = Clock::now();
->       evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
->                       std::span<eval::Sample>(m.samples).subspan(base + from, n));
+>       evaluator_.eval(some, options, answers);
 >       const double took = since(asked);
+>       for (std::size_t k = 0; k < n; ++k) {
+>         m.samples[base + (from + k) * stride % fresh.size()] = answers[k];
+>       }
 >       const double fits = took > 0.0 ? 0.5 * static_cast<double>(n) / took : 4.0 * n;
->       piece_ = std::clamp<std::size_t>(static_cast<std::size_t>(std::min(fits, 4.0 * n)), 256,
->                                        std::max<std::size_t>(kPiece, 256));
+>       piece_ = std::clamp<std::size_t>(static_cast<std::size_t>(std::min(fits, 4.0 * n)), kLeast,
+>                                        std::max(kPiece, kLeast));
 >       if (on_piece) on_piece(from + n, fresh.size());
 >     }
 >     waited_ += since(start);
@@ -196,8 +212,19 @@ Opening comment:
 >   JobContext& job_;
 >   double within_ = 0.0;
 >   double waited_ = 0.0;
+>   // Steps of this many, round and round, reach each of `n` places once, all over them from the
+>   // start on.
+>   static std::size_t spread(std::size_t n) {
+>     std::size_t stride =
+>         std::max<std::size_t>(1, static_cast<std::size_t>(0.6180339887 * static_cast<double>(n)));
+>     while (std::gcd(stride, n) > 1) ++stride;
+>     return stride;
+>   }
 >   // Points to ask at once: it grows or shrinks with the evaluator's speed.
->   std::size_t piece_ = 1024;
+>   static constexpr std::size_t kLeast = 256;
+>   static constexpr std::size_t kFirst = 1024;
+>   static constexpr std::size_t kSmall = std::size_t{1} << 14;  // the processor's batch is no larger
+>   std::size_t piece_ = kFirst;
 >   Memory plain_;
 >   Memory certified_;
 > };
@@ -985,7 +1012,7 @@ Opening comment:
 - [[Array_12]] - `imports` [EXTRACTED]
 - [[Builder]] - `contains` [EXTRACTED]
 - [[Cell_1]] - `contains` [EXTRACTED]
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[Clock_12]] - `contains` [EXTRACTED]
 - [[Crossing_1]] - `contains` [EXTRACTED]
 - [[Field]] - `contains` [EXTRACTED]
 - [[Sheet]] - `contains` [EXTRACTED]
@@ -999,15 +1026,16 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_14]] - `imports` [EXTRACTED]
-- [[meet()]] - `contains` [EXTRACTED]
-- [[since()_7]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[meet()_1]] - `contains` [EXTRACTED]
+- [[numeric]] - `imports` [EXTRACTED]
+- [[since()_4]] - `contains` [EXTRACTED]
+- [[span_35]] - `imports` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tuple_2]] - `imports` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
+- [[unit()_3]] - `contains` [EXTRACTED]
 - [[unordered_map_5]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_92

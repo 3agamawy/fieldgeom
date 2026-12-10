@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 48"
-location: "L167"
+community: "Community 46"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_46
 ---
 
 # TEST()
@@ -14,53 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:167)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:196](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:196)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Bricks.EveryAnswerIsWithinItsBoundOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:167)
-- [`Bricks.TheSecondLookIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:182): Where float32 cannot tell whether a foot is inside its face, float64 is asked (brick_fine.h). Only those points, held against the reference.
-- [`Bricks.TheGraphicsCardGivesTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:213): The graphics card runs the same kernel and gives the same bits, answer for answer. Skipped on a computer without one, and in a build without the CUDA toolkit.
-- [`Bricks.APartOfTheCubeAnswersWithTheBitsOfTheWhole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:244): A card that cannot hold all the bricks takes them a part of the cube at a time (plans/VIEWER_FIXES.md, item 4). A part answers its points with the bits of the whole. A point whose walk to a known side leaves the part is left to the whole: never answered otherwise.
-- [`Bricks.TheGraphicsCardBuildsTheSameBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:297): The card also builds the bricks, with the same steps and the same bits.
-- [`Bricks.TheBricksOfTheTestPartsAreTheBitsKept`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:327): The bricks of the test parts stay the same bits when the way they are built changes (plans/P6.md, item 3): their digests are kept in tests/data/bricks/digests.txt. FG_UPDATE_BRICKS=1 writes them anew; the diff must then be read and explained.
-- [`Bricks.SeveralSolidsAreAnsweredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:498): Several solids are answered as one, with the same bits on the card and on the processor, and a certified answer is true of them all: it has their side and no surface of the whole is nearer.
-- [`Bricks.APointTheSolidsDoNotSettleTogetherIsNotCalledOutside`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:564): A point that several solids do not settle together is left with that reason. It is called outside the cube only when it lies outside the cube of every solid.
-- [`Bricks.SeveralSolidsAreScoredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:597): A tool against several solids, a part and its fixture: the least clearance to any of them.
-- [`Bricks.ScoresAreThoseOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:659): The scores against the reference asked about every ball of every pose.
-- [`Bricks.OneCardOrTwoGiveTheSameScores`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:740): The card gives the scores of the processor, bit for bit, also when two engines share the work.
-- [`Bricks.OpenPosesAreSettledByTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:781): Every third pose is left out and put on the open list instead. The reference then has to bring the same scores.
-- [`Bricks.PosesThatMeanNothingAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:818)
+- [`Mesh.TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:196): Criterion 39, on the two shapes it names and on the smallest one.
+- [`Mesh.TheDemoBlockEnclosesItsVolume`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:226): Sizes that can be worked out by hand: 60 x 40 x 20, two holes of 8, a pocket 30 x 16 x 4.
+- [`Mesh.NormalsPointOutOfTheMaterial`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:234): Normals point out of the material: a short step along one is outside, against it inside.
+- [`Mesh.ATriangleCarriesTheFaceItLiesOn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:249): Where one face runs smoothly into the next there is no edge for the triangles to follow. They are cut there, so that a face has its own colour up to its end and not beyond.
+- [`Mesh.TheSameWhateverTheNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:280)
+- [`Mesh.AHopelessShapeEndsAndClaimsNothingWrong`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:290): A shape 123 km long with a ball of 1.3 mm in it: what cannot be resolved must not hang, and must not be claimed.
+- [`Mesh.AShapeWithoutAnEndHasNoSurfaceAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:297)
+- [`Mesh.TheBarNeverGoesBackAndPicturesChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:319)
+- [`Mesh.TheBarMovesWherePointsThatTakeLongLieTogether`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:387)
 <!-- context:end -->
 
 ## Connections
-- [[APartOfTheCubeAnswersWithTheBitsOfTheWhole]] - `references` [EXTRACTED]
-- [[APointTheSolidsDoNotSettleTogetherIsNotCalledOutside]] - `references` [EXTRACTED]
-- [[Bricks]] - `references` [EXTRACTED]
-- [[EveryAnswerIsWithinItsBoundOfTheReference]] - `references` [EXTRACTED]
-- [[OneCardOrTwoGiveTheSameScores]] - `references` [EXTRACTED]
-- [[OpenPosesAreSettledByTheReference]] - `references` [EXTRACTED]
-- [[PosesThatMeanNothingAreRefused]] - `references` [EXTRACTED]
-- [[ScoresAreThoseOfTheReference]] - `references` [EXTRACTED]
-- [[SeveralSolidsAreAnsweredAsOne]] - `references` [EXTRACTED]
-- [[SeveralSolidsAreScoredAsOne]] - `references` [EXTRACTED]
-- [[TheBricksOfTheTestPartsAreTheBitsKept]] - `references` [EXTRACTED]
-- [[TheGraphicsCardBuildsTheSameBricks]] - `references` [EXTRACTED]
-- [[TheGraphicsCardGivesTheSameBits]] - `references` [EXTRACTED]
-- [[TheSecondLookIsRight]] - `references` [EXTRACTED]
-- [[add_pose()]] - `calls` [INFERRED]
-- [[brick_tables()]] - `calls` [INFERRED]
-- [[bricks_of()_1]] - `calls` [EXTRACTED]
-- [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[compare()_1]] - `calls` [EXTRACTED]
-- [[full_score()]] - `calls` [INFERRED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[groups()]] - `calls` [EXTRACTED]
-- [[may_look_again()]] - `calls` [INFERRED]
-- [[motion_of()]] - `calls` [EXTRACTED]
-- [[placed_7]] - `calls` [EXTRACTED]
-- [[points_of()_1]] - `calls` [EXTRACTED]
-- [[report()_1]] - `calls` [EXTRACTED]
-- [[stand()]] - `calls` [EXTRACTED]
+- [[AHopelessShapeEndsAndClaimsNothingWrong]] - `references` [EXTRACTED]
+- [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - `references` [EXTRACTED]
+- [[ATriangleCarriesTheFaceItLiesOn]] - `references` [EXTRACTED]
+- [[Mesh_1]] - `references` [EXTRACTED]
+- [[NormalsPointOutOfTheMaterial]] - `references` [EXTRACTED]
+- [[TheBarMovesWherePointsThatTakeLongLieTogether]] - `references` [EXTRACTED]
+- [[TheBarNeverGoesBackAndPicturesChangeNothing]] - `references` [EXTRACTED]
+- [[TheDemoBlockEnclosesItsVolume]] - `references` [EXTRACTED]
+- [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - `references` [EXTRACTED]
+- [[TheSameWhateverTheNumberOfThreads]] - `references` [EXTRACTED]
+- [[draw()_2]] - `calls` [EXTRACTED]
+- [[farthest_drawn_point()]] - `calls` [EXTRACTED]
+- [[farthest_true_point()]] - `calls` [EXTRACTED]
+- [[mesh_test.cpp]] - `contains` [EXTRACTED]
+- [[open_sides()]] - `calls` [EXTRACTED]
+- [[scene_25]] - `calls` [EXTRACTED]
+- [[shape()_2]] - `calls` [EXTRACTED]
+- [[triangle()_1]] - `calls` [EXTRACTED]
+- [[volume()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_46

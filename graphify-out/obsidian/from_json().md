@@ -36,7 +36,7 @@ bool from_json(std::string_view text, Shape& out, Diagnostics& found) {
 - [[dot-Reader()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - `rationale_for` [INFERRED]
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
 - [[string_view_7]] - `references` [EXTRACTED]

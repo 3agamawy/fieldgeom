@@ -19,8 +19,8 @@ Where its members come from:
 - [[edits]] - code - apps/fg/model.h
 - [[scene_10]] - code - apps/fg/model.h
 - [[shared_ptr_13]] - code
-- [[string_27]] - code
-- [[vector_32]] - code
+- [[string_26]] - code
+- [[vector_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[Model_1]] - degree 7, connects to 1 community

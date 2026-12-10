@@ -62,7 +62,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[WithoutAnAddressOnlyThisComputerIsServed]] - `references` [EXTRACTED]
 - [[bits()]] - `calls` [EXTRACTED]
 - [[crossings()]] - `calls` [EXTRACTED]
-- [[number()_6]] - `calls` [EXTRACTED]
+- [[number()_7]] - `calls` [EXTRACTED]
 - [[parse()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 - [[step()]] - `calls` [EXTRACTED]

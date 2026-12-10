@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 117"
+community: "Community 30"
 location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_30
 ---
 
 # distance_to()
@@ -48,10 +48,10 @@ double distance_to(const Surface& s, Vec3 p) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_3]] - `references` [EXTRACTED]
+- [[Surface_16]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
 - [[expect_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_30

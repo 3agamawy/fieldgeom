@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 122"
-location: "L46"
+community: "Community 150"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_150
 ---
 
 # gpu_memory
@@ -14,16 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:46)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:51)
 
 ```cpp
-  // The bytes the bricks of all open files may take together. 0: learnt at the start
-  // (api::EngineConfig::gpu_memory).
+  // The bytes the bricks of all scenes together may take (Engine::memory()). 0: learnt at the
+  // start, the least of what the card has free and what this process may still take (the limit of
+  // the job object it runs in, else the memory that is free), each less a margin. A scene takes at
+  // most what is left less a quarter of the whole, which stays for smaller files, or all that is
+  // left once no more than that quarter is. What does not fit is taken a part of the space at a
+  // time (GpuUse::groups), or left to the processor (GpuUse::needed).
   std::uint64_t gpu_memory = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Config]] - `defines` [EXTRACTED]
+- [[EngineConfig]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_150

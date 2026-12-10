@@ -32,7 +32,7 @@ std::string spline_numbers(const std::vector<double>& knots, const std::vector<d
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[plain()_1]] - `calls` [EXTRACTED]
 - [[points_text()]] - `calls` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
+- [[string_58]] - `references` [EXTRACTED]
 - [[swept_text()]] - `calls` [EXTRACTED]
 - [[vector_53]] - `references` [EXTRACTED]
 

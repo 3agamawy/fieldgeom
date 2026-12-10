@@ -30,7 +30,7 @@ FG_HOT float abs_of(float a) { return a < 0.0F ? -a : a; }
 - [[foot()_1]] - `calls` [EXTRACTED]
 - [[foot_on()]] - `calls` [INFERRED]
 - [[from_afar()]] - `calls` [INFERRED]
-- [[grown()_2]] - `calls` [EXTRACTED]
+- [[grown()_3]] - `calls` [EXTRACTED]
 - [[in_space()]] - `calls` [EXTRACTED]
 - [[longest()]] - `calls` [EXTRACTED]
 - [[off_at()]] - `calls` [EXTRACTED]

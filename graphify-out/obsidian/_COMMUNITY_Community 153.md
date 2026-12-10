@@ -49,8 +49,8 @@ Where its members come from:
 - [[normal]] - code - include/fieldgeom/brep/patch.h
 - [[normal_1]] - code - src/brep/patch.cpp
 - [[p__1]] - code - src/brep/patch.cpp
-- [[side_7]] - code - include/fieldgeom/brep/patch.h
-- [[side_8]] - code - src/brep/patch.cpp
+- [[side_8]] - code - include/fieldgeom/brep/patch.h
+- [[side_9]] - code - src/brep/patch.cpp
 - [[size__1]] - code - src/brep/patch.cpp
 - [[trimmed_]] - code - src/brep/patch.cpp
 - [[u_3]] - code - include/fieldgeom/brep/patch.h
@@ -59,8 +59,8 @@ Where its members come from:
 - [[u1]] - code - src/brep/patch.cpp
 - [[v_5]] - code - include/fieldgeom/brep/patch.h
 - [[v_6]] - code - src/brep/patch.cpp
-- [[v0_2]] - code - src/brep/patch.cpp
-- [[v1_2]] - code - src/brep/patch.cpp
+- [[v0_1]] - code - src/brep/patch.cpp
+- [[v1_1]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,15 +74,14 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 56]]
 - 5 edges to [[_COMMUNITY_Community 190]]
 - 4 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 311]]
+- 3 edges to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
 - [[PatchSolver]] - degree 26, connects to 3 communities
 - [[Found]] - degree 11, connects to 3 communities
-- [[dot-found()]] - degree 7, connects to 3 communities
 - [[PatchFacenearest()]] - degree 5, connects to 3 communities
 - [[PatchFacenearest_untrimmed()]] - degree 5, connects to 3 communities
+- [[PatchFoot]] - degree 13, connects to 2 communities

@@ -30,12 +30,12 @@ struct SideNode {
 - [[Part_1]] - `references` [EXTRACTED]
 - [[View_2]] - `references` [EXTRACTED]
 - [[band_3]] - `defines` [EXTRACTED]
-- [[child_3]] - `defines` [EXTRACTED]
-- [[count_7]] - `defines` [EXTRACTED]
-- [[first_6]] - `defines` [EXTRACTED]
+- [[child_4]] - `defines` [EXTRACTED]
+- [[count_8]] - `defines` [EXTRACTED]
+- [[first_7]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[hi_9]] - `defines` [EXTRACTED]
-- [[lo_9]] - `defines` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[hi_8]] - `defines` [EXTRACTED]
+- [[lo_8]] - `defines` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

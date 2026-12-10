@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 327
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Trace]] - code - src/compile/formula_edges.cpp
-- [[dr]] - code - src/compile/formula_edges.cpp
-- [[dz]] - code - src/compile/formula_edges.cpp
-- [[r_4]] - code - src/compile/formula_edges.cpp
-- [[radius_4]] - code - src/compile/formula_edges.cpp
-- [[round_2]] - code - src/compile/formula_edges.cpp
-- [[z_16]] - code - src/compile/formula_edges.cpp
+- [[Clock_10]] - code - bench/draw_check.cpp
+- [[draw_check.cpp]] - code - bench/draw_check.cpp
+- [[main()_9]] - code - bench/draw_check.cpp
+- [[since()_7]] - code - bench/draw_check.cpp
+- [[time_point_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 201]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Trace]] - degree 9, connects to 1 community
+- [[draw_check.cpp]] - degree 12, connects to 4 communities

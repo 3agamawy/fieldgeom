@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 267
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundsContainTheSurface]] - code
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
-- [[ConeTipAgainstBruteForce]] - code
-- [[FaceNumbers_1]] - code
-- [[GradientMatchesCentralDifferences]] - code
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
-- [[HandComputedValues]] - code
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
-- [[Prim_1]] - code
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
-- [[SignAgreesWithTheDefinitionOfEachShape]] - code
-- [[SizesAreChecked]] - code
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
-- [[TEST()_18]] - code - tests/prim_test.cpp
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
+- [[Piece_1]] - code - bench/freeform_trial.h
+- [[c_4]] - code - bench/freeform_trial.h
+- [[centre_3]] - code - bench/freeform_trial.h
+- [[ends_3]] - code - bench/freeform_trial.h
+- [[err_2]] - code - bench/freeform_trial.h
+- [[loss]] - code - bench/freeform_trial.h
+- [[root_5]] - code - bench/freeform_trial.h
+- [[uv_3]] - code - bench/freeform_trial.h
+- [[vary]] - code - bench/freeform_trial.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 258]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[TEST()_18]] - degree 22, connects to 5 communities
+- [[Piece_1]] - degree 11, connects to 2 communities

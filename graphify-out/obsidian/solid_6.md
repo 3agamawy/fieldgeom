@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/boundary/table.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 249"
+community: "Community 224"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_224
 ---
 
 # solid
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.h]] · [include/fieldgeom/boundary/table.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:28)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:28)
 
 ```cpp
-  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
-  std::shared_ptr<const brep::Model> model;         // its faces, edges and corners
-  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
+  std::array<double, 3> size{};  // radii and half lengths
+  double by = 0.0;               // Grow: the field minus this
+  ResourceId solid;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Table]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_224

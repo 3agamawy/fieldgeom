@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/fingerprint.h"
 type: "code"
-community: "Community 365"
+community: "Community 320"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_365
+  - community/Community_320
 ---
 
 # Fingerprint
@@ -35,6 +35,6 @@ struct Fingerprint {
 - [[equation]] - `defines` [EXTRACTED]
 - [[frame_8]] - `defines` [EXTRACTED]
 - [[missing_1]] - `defines` [EXTRACTED]
-- [[string_87]] - `references` [EXTRACTED]
+- [[string_79]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_365
+#graphify/code #graphify/EXTRACTED #community/Community_320

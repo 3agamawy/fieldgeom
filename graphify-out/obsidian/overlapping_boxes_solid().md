@@ -37,7 +37,7 @@ def overlapping_boxes_solid(name, lo, hi, by):
 
 ## Connections
 - [[A box and a copy of it moved by `by`, in one shell. The shell is closed and…]] - `rationale_for` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]

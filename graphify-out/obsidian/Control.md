@@ -50,7 +50,7 @@ struct Control {
 - [[low_point()]] - `references` [EXTRACTED]
 - [[minus()]] - `references` [EXTRACTED]
 - [[mix()]] - `references` [EXTRACTED]
-- [[moved()]] - `references` [EXTRACTED]
+- [[moved()_2]] - `references` [EXTRACTED]
 - [[one_low_point()]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[place()]] - `references` [EXTRACTED]

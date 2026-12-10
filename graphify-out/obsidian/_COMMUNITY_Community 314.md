@@ -21,7 +21,7 @@ Where its members come from:
 - [[filter]] - code - bench/harness.h
 - [[help]] - code - bench/harness.cpp
 - [[list_2]] - code - bench/harness.h
-- [[options_2]] - code - bench/harness.cpp
+- [[options_1]] - code - bench/harness.cpp
 - [[out_path]] - code - bench/harness.h
 - [[parse_arguments()]] - code - bench/harness.cpp
 - [[repetitions_1]] - code - bench/harness.h
@@ -36,8 +36,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 310]]
 - 2 edges to [[_COMMUNITY_Community 329]]
-- 2 edges to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 251]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 377]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes

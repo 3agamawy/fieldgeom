@@ -19,7 +19,7 @@ Where its members come from:
 - [[Response]] - code
 - [[cookie()]] - code - apps/service/service.cpp
 - [[same()_1]] - code - apps/service/service.cpp
-- [[string_view_23]] - code
+- [[string_view_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[dot-guard()]] - degree 7, connects to 1 community

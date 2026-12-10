@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 179"
-location: "L838"
+location: "L864"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:838](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:838)
+in [[surface.cpp]] · [src/mesh/surface.cpp:864](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:864)
 
 ```cpp
   // A step asks the field one or more times: the first question takes half of the step, the
@@ -44,6 +44,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:838](vscode://file/C:/Users/3agamawy
 - [[dot-Builder()_2]] - `calls` [EXTRACTED]
 - [[dot-begin()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[size_t_33]] - `references` [EXTRACTED]
+- [[size_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_179

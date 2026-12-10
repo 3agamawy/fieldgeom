@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 4
 ---
 
 # Community 343
 
-**Members:** 9 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[Status_9]] - code
-- [[distance_4]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_4]] - code - include/fieldgeom/query/query.h
-- [[patch_7]] - code - include/fieldgeom/query/query.h
-- [[point_9]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_8]] - code - include/fieldgeom/query/query.h
+- [[Determinism]] - code
+- [[TEST()_25]] - code - tests/determinism_test.cpp
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
+- [[update_wanted()_1]] - code - tests/determinism_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,11 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 311]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 5 communities
+- [[TEST()_25]] - degree 5, connects to 2 communities
+- [[update_wanted()_1]] - degree 2, connects to 1 community

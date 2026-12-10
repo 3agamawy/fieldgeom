@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 138"
+community: "Community 81"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_138
+  - community/Community_81
 ---
 
 # E14: the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:224](vscode://file/C:/Users/3agamawy/fieldge
 - [[gen_step_fixtures.py]] - `rationale_for` [INFERRED]
 - [[reader_test.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_138
+#graphify/rationale #graphify/INFERRED #community/Community_81

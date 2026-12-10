@@ -112,7 +112,7 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 - [[expand()]] - `contains` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_14]] - `calls` [EXTRACTED]
+- [[main()_4]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[place()_4]] - `contains` [EXTRACTED]

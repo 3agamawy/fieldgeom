@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 31
 ---
 
 # Community 37
 
-**Members:** 35 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,41 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_10]] - code - tools/gen_step_fixtures.py
-- [[A ball in three faces of one sphere below a level circle, between two, and…]] - rationale - tools/gen_step_fixtures.py
-- [[A closed cubic B-spline curve through n points of a closed curve, with the…]] - rationale - tools/gen_step_fixtures.py
-- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
-- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
-- [[By the conventions of brepmodel.h. A hyperbola has the parameter tanh(u  2).]] - rationale - tools/gen_step_fixtures.py
-- [[De Boor's scheme. A parameter beyond the range continues from the curve's other…]] - rationale - tools/gen_step_fixtures.py
-- [[The circle of radius r about c, level, as a closed B-spline curve with weights…]] - rationale - tools/gen_step_fixtures.py
-- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
-- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
-- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
-- [[add()_2]] - code - tools/gen_step_fixtures.py
-- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
-- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
-- [[check_solid()]] - code - tools/gen_step_fixtures.py
-- [[circle_as_spline()]] - code - tools/gen_step_fixtures.py
-- [[cross()_5]] - code - tools/gen_step_fixtures.py
-- [[curve_param()]] - code - tools/gen_step_fixtures.py
-- [[curve_point()]] - code - tools/gen_step_fixtures.py
-- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
-- [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_6]] - code - tools/gen_step_fixtures.py
-- [[fitted_closed_spline()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()_2]] - code - tools/gen_step_fixtures.py
-- [[make_frame()_1]] - code - tools/gen_step_fixtures.py
-- [[math]] - concept
-- [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()_4]] - code - tools/gen_step_fixtures.py
-- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
-- [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
-- [[spline_point()]] - code - tools/gen_step_fixtures.py
-- [[sub()]] - code - tools/gen_step_fixtures.py
-- [[surf_project()]] - code - tools/gen_step_fixtures.py
-- [[tw()]] - code - tools/gen_step_fixtures.py
-- [[unit()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-from()]] - code - src/boundary/table.cpp
+- [[dot-join()_2]] - code - src/boundary/table.cpp
+- [[dot-leaving()]] - code - src/boundary/table.cpp
+- [[dot-split()_1]] - code - src/boundary/table.cpp
+- [[dot-to()]] - code - src/boundary/table.cpp
+- [[dot-use_of()]] - code - src/boundary/table.cpp
+- [[Edge_3]] - code - src/boundary/table.cpp
+- [[Face_1]] - code - src/boundary/table.cpp
+- [[Half]] - code - src/boundary/table.cpp
+- [[Loop_1]] - code - src/boundary/table.cpp
+- [[Use]] - code - src/boundary/table.cpp
+- [[array_10]] - code
+- [[c0]] - code - src/boundary/table.cpp
+- [[c1_1]] - code - src/boundary/table.cpp
+- [[carrier_2]] - code - src/boundary/table.cpp
+- [[carrier_3]] - code - src/boundary/table.cpp
+- [[curve_16]] - code - src/boundary/table.cpp
+- [[edge_13]] - code - src/boundary/table.cpp
+- [[forward_1]] - code - src/boundary/table.cpp
+- [[halves_1]] - code - src/boundary/table.cpp
+- [[loops_1]] - code - src/boundary/table.cpp
+- [[out_6]] - code - src/boundary/table.cpp
+- [[out_7]] - code - src/boundary/table.cpp
+- [[probe_1]] - code - src/boundary/table.cpp
+- [[probe_2]] - code - src/boundary/table.cpp
+- [[side_18]] - code - src/boundary/table.cpp
+- [[t0_6]] - code - src/boundary/table.cpp
+- [[t1_5]] - code - src/boundary/table.cpp
+- [[uint32_t_63]] - code
+- [[use_3]] - code - src/boundary/table.cpp
+- [[vector_86]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,13 +54,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_Community 23]]
-- 30 edges to [[_COMMUNITY_Community 81]]
-- 14 edges to [[_COMMUNITY_Community 199]]
+- 21 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 279]]
+- 3 edges to [[_COMMUNITY_Community 201]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[add()_2]] - degree 22, connects to 3 communities
-- [[math]] - degree 19, connects to 3 communities
-- [[check_solid()]] - degree 16, connects to 3 communities
-- [[sub()]] - degree 16, connects to 3 communities
-- [[sphere_bands_solid()]] - degree 15, connects to 3 communities
+- [[uint32_t_63]] - degree 15, connects to 4 communities
+- [[dot-leaving()]] - degree 8, connects to 4 communities
+- [[dot-join()_2]] - degree 12, connects to 3 communities
+- [[vector_86]] - degree 11, connects to 3 communities
+- [[dot-split()_1]] - degree 8, connects to 3 communities

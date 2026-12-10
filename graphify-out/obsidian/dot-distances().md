@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 230"
+community: "Community 143"
 location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_143
 ---
 
 # .distances()
@@ -50,4 +50,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:281](vscode://file/C:/Users/
 - [[_doubles()]] - `calls` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_143
