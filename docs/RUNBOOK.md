@@ -53,7 +53,7 @@ Both go after `start_viewer.bat`, as `--listen` does.
 - `--overlap-check all|freeform`: which solids are searched, as they are read, for a surface that
   passes through itself (a warning under **Not read**). `all`, the default,
   searches every solid; `freeform` only those with a freeform face, as before 2026-12-09. Loading
-  the 1,595 public sample files took 323.5 s with `all` and 74.6 s with `freeform` (P6, item 4).
+  the 1,595 public sample files takes 107.9 s with `all` and 91.9 s with `freeform` (P6, item 4).
 
 ## What to try
 
