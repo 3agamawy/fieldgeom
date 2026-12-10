@@ -449,7 +449,9 @@ TEST_F(ServiceTest, TheLoosestSeamsAreListed) {
   // A file without gaps lists none.
   const std::string box = id_of(post("/models?name=box.stp", step("box.stp")));
   ended("models", box);
-  const JsonValue* none = parse(get("/models/" + box + "/view")).get("field")->get("seams");
+  // The answer is kept: `none` points into it.
+  const JsonValue plain = parse(get("/models/" + box + "/view"));
+  const JsonValue* none = plain.get("field")->get("seams");
   ASSERT_NE(none, nullptr);
   EXPECT_TRUE(none->items.empty());
 }
