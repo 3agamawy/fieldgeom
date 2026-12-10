@@ -85,8 +85,8 @@ int main(int argc, char** argv) {
       still_number = std::max(still_number, since(number_since));
       still_text = std::max(still_text, since(text_since));
       if (since(said) >= 10.0) {
-        std::printf("file %zu: at %.0f s: %s, %.3f\n", k + 1, since(start), p.stage.c_str(),
-                    p.fraction);
+        std::printf("file %zu: at %.0f s: %s, %.3f; the bar stood still at most %.2f s\n", k + 1,
+                    since(start), p.stage.c_str(), p.fraction, still_number);
         std::fflush(stdout);
         said = Clock::now();
       }
