@@ -30,11 +30,19 @@ function(fg_add_gpu target)
       "${FG_NVCC}" -c -std=c++20 -arch=${FG_CUDA_ARCH} -O3 -fmad=false -ftz=false -prec-div=true
       -prec-sqrt=true --extended-lambda -Xcompiler "${runtime},/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
       "${PROJECT_SOURCE_DIR}/include" -o "${object}" "${PROJECT_SOURCE_DIR}/src/gpu/brick_engine.cu"
-    DEPENDS src/gpu/brick_engine.cu include/fieldgeom/gpu/brick_engine.h
-            include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/brick_math.h
-            include/fieldgeom/brep/brick_parts.h include/fieldgeom/brep/brick_patch.h
+    # Every header it includes, itself or through another: one that is missing here leaves old code
+    # on the GPU when it changes.
+    DEPENDS src/gpu/brick_engine.cu
+            include/fieldgeom/brep/brick_fine.h include/fieldgeom/brep/brick_kernel.h
+            include/fieldgeom/brep/brick_math.h include/fieldgeom/brep/brick_parts.h
+            include/fieldgeom/brep/brick_patch.h include/fieldgeom/brep/brick_scene.h
             include/fieldgeom/brep/brick_score.h include/fieldgeom/brep/brick_tree.h
-            include/fieldgeom/brep/bricks.h include/fieldgeom/prim/formula.h
+            include/fieldgeom/brep/bricks.h include/fieldgeom/brep/check.h
+            include/fieldgeom/brep/face_set.h include/fieldgeom/brep/kernel.h
+            include/fieldgeom/brep/model.h include/fieldgeom/core/diagnostic.h
+            include/fieldgeom/core/interval.h include/fieldgeom/core/ivec.h
+            include/fieldgeom/core/sha256.h include/fieldgeom/core/vec.h
+            include/fieldgeom/gpu/brick_engine.h include/fieldgeom/prim/formula.h
             include/fieldgeom/prim/formula_edges.h
     COMMENT "Building the graphics card part"
     VERBATIM)
