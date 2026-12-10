@@ -25,12 +25,14 @@ namespace {
 
 constexpr const char* kUsage =
     "fg_service [--port N] [--listen ADDRESS] [--threads N] [--web DIR] [--no-gpu] [--no-open]\n"
-    "           [--gpu-memory MB]\n"
+    "           [--gpu-memory MB] [--overlap-check all|freeform]\n"
     "  Starts the web viewer on this computer and opens the browser. Ctrl+C ends it.\n"
     "  --listen ADDRESS: also for the others on the network, at this computer's address there\n"
     "  (such as 192.168.1.20). They need the link with its key (docs/RUNBOOK.md).\n"
     "  --gpu-memory MB: what the bricks of all open files may take together. Without it the\n"
-    "  service learns it from the graphics card and the memory this program may take.\n";
+    "  service learns it from the graphics card and the memory this program may take.\n"
+    "  --overlap-check all|freeform: which solids are searched for a surface that passes through\n"
+    "  itself: every one (the default), or only those with freeform faces.\n";
 
 void open_browser(const std::string& url) {
 #ifdef _WIN32
@@ -63,6 +65,12 @@ int main(int argc, char** argv) {
     } else if (arg == "--gpu-memory" && more) {
       const long long mb = std::clamp(std::atoll(argv[++i]), 1LL, 1LL << 30);
       config.gpu_memory = static_cast<std::uint64_t>(mb) << 20;
+    } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "all") {
+      config.overlap_check = fg::brep::OverlapCheck::All;
+      ++i;
+    } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "freeform") {
+      config.overlap_check = fg::brep::OverlapCheck::Freeform;
+      ++i;
     } else if (arg == "--no-gpu") {
       config.gpu = false;
     } else if (arg == "--no-open") {

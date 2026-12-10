@@ -22,7 +22,8 @@ std::uint64_t add_capped(std::uint64_t a, std::uint64_t b) { return std::min(kCo
 
 class Builder {
  public:
-  Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
+  Builder(Scene& scene, JobContext& job, const brep::FaceSetOptions& options)
+      : s_(scene), job_(job), options_(options) {}
 
   // False: the job was cancelled.
   bool run() {
@@ -79,7 +80,8 @@ class Builder {
         solid.part = static_cast<std::uint32_t>(p);
         solid.solid = static_cast<std::uint32_t>(k);
         // With the gap of each edge, so that a bound holds only those that matter where it is.
-        solid.set = brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics);
+        solid.set =
+            brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics, options_);
         const brep::FaceSetInfo& info = solid.set->info();
         const bool exact =
             info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;
@@ -207,6 +209,7 @@ class Builder {
 
   Scene& s_;
   JobContext& job_;
+  brep::FaceSetOptions options_;
   std::vector<NodeId> part_nodes_;  // per part. v == 0: it has no solid
   std::vector<bool> part_used_;
   std::vector<std::uint32_t> order_;
@@ -216,10 +219,11 @@ class Builder {
 
 }  // namespace
 
-std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job) {
+std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job,
+                                         const brep::FaceSetOptions& options) {
   auto scene = std::make_shared<Scene>();
   scene->import = std::move(import);
-  Builder builder(*scene, job);
+  Builder builder(*scene, job, options);
   if (!builder.run()) return nullptr;
   return scene;
 }

@@ -495,7 +495,9 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
   LoadJob::Impl* job = impl.get();
   job->source = std::move(source);
   const ImporterRegistry* importers = &importers_;
-  job->start("load", [job, importers, options, threads = std::max(1U, config_.threads)] {
+  brep::FaceSetOptions solids;
+  solids.overlap = config_.overlap_check;
+  job->start("load", [job, importers, options, solids, threads = std::max(1U, config_.threads)] {
     // A shape file is the engine's own format, not an import: it is read here.
     if (io::ByteSource* from = job->source.get(); from != nullptr) {
       char head[64] = {};
@@ -515,7 +517,7 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
     const JobState read = job->read(reading, *importers, job->source.get(), options, result);
     if (read != JobState::Succeeded) return read;
     Share building(*job, 0.4, 1.0);
-    std::shared_ptr<const Scene> scene = build_scene(std::move(result), building);
+    std::shared_ptr<const Scene> scene = build_scene(std::move(result), building, solids);
     if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
     job->scene = std::move(scene);  // only a finished scene is published
     return JobState::Succeeded;

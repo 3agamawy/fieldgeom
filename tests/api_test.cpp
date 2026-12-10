@@ -283,6 +283,25 @@ TEST(Engine, ADamagedFileLoadsAsASceneWithoutAField) {
   EXPECT_FALSE(none->failure().empty());
 }
 
+// EngineConfig::overlap_check (plans/P6.md, item 4): box_overlapping.stp holds two boxes in one
+// shell, with exact faces only. Every solid is searched by default; with the way before, only
+// solids with freeform faces are, and this one is not.
+TEST(Engine, TheOverlapCheckLooksAtEverySolidUnlessToldOtherwise) {
+  EXPECT_EQ(fg::api::EngineConfig{}.overlap_check, fg::brep::OverlapCheck::All);
+  for (const auto way : {fg::brep::OverlapCheck::All, fg::brep::OverlapCheck::Freeform}) {
+    fg::api::EngineConfig config;
+    config.overlap_check = way;
+    const auto engine = Engine::create(config);
+    const auto job = engine->load_file(data("box_overlapping.stp"));
+    ASSERT_EQ(job->wait(), JobState::Succeeded) << job->failure();
+    ASSERT_NE(job->scene(), nullptr);
+    const bool all = way == fg::brep::OverlapCheck::All;
+    EXPECT_EQ(job->scene()->diagnostics.count("face_set.crossing"), all ? 1U : 0U);
+    ASSERT_EQ(job->scene()->solids.size(), 1U);
+    EXPECT_EQ(job->scene()->solids[0].set->info().crossing, all);
+  }
+}
+
 // A shape file is the engine's own format: it loads through the same call as a STEP file, with
 // no importer, and its field is the field of the graph it holds.
 TEST(Engine, AShapeFileLoadsAsTheFieldOfItsGraph) {

@@ -172,6 +172,28 @@ TEST(Cli, ProbeSaysWhatTheFieldIsAtAPoint) {
   EXPECT_NE(r.out.find("gradient     (0, 0, -1)"), std::string::npos) << r.out;
 }
 
+// --overlap-check (plans/P6.md, item 4). box_overlapping.stp holds two boxes in one shell: exact
+// faces only, so the search before found nothing there.
+TEST(Cli, ProbeAndViewTakeTheOverlapCheck) {
+  Ran r = run({"probe", data("box_overlapping.stp"), "-3", "10", "5"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_NE(r.err.find("face_set.crossing"), std::string::npos) << "every solid is the default";
+  r = run({"probe", data("box_overlapping.stp"), "-3", "10", "5", "--overlap-check", "all"});
+  EXPECT_NE(r.err.find("face_set.crossing"), std::string::npos) << r.err;
+  r = run({"probe", data("box_overlapping.stp"), "-3", "10", "5", "--overlap-check", "freeform"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_EQ(r.err.find("face_set.crossing"), std::string::npos) << r.err;
+  for (const std::vector<std::string>& args : std::vector<std::vector<std::string>>{
+           {"probe", data("box.stp"), "0", "0", "0", "--overlap-check", "some"},
+           {"probe", data("box.stp"), "0", "0", "0", "--overlap-check"},
+           {"view", data("box.stp"), "--overlap-check", "none"},
+           {"view", data("box.stp"), "--overlap-check"}}) {
+    r = run(args);
+    EXPECT_EQ(r.code, 1) << args[0];
+    EXPECT_NE(r.err.find("--overlap-check takes all or freeform"), std::string::npos) << r.err;
+  }
+}
+
 TEST(Cli, ProbeNamesTheOccurrenceAndWritesJson) {
   // 3 mm above the top of pin_1 of pinset_1, which stands on the plate at (40, 25, 8).
   const Ran r = run({"probe", data("assembly_nauo.stp"), "40", "25", "23", "--json"});

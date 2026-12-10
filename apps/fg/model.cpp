@@ -80,6 +80,17 @@ bool edited(const std::string& file, const std::vector<std::string>& sets,
 
 }  // namespace
 
+bool overlap_check(const std::string& text, brep::OverlapCheck& out) {
+  if (text == "all") {
+    out = brep::OverlapCheck::All;
+  } else if (text == "freeform") {
+    out = brep::OverlapCheck::Freeform;
+  } else {
+    return false;
+  }
+  return true;
+}
+
 Model load_model(api::Engine& engine, const std::string& file, const std::vector<std::string>& sets,
                  const std::string& command, std::string& err) {
   Model out;

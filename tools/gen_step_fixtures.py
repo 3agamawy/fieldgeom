@@ -732,6 +732,23 @@ def box_void_solid(name):
     return s
 
 
+def overlapping_boxes_solid(name, lo, hi, by):
+    """A box and a copy of it moved by `by`, in one shell. The shell is closed and every edge has
+    two faces, so the reader sees a sound file, but the surface passes through itself: the C++
+    side reads it as one body (face_set.crossing). It has no twin."""
+    s = box_solid(name, lo, hi)
+    t = box_solid(name, add(lo, by), add(hi, by))
+    nv, nc, ns, ne = len(s.verts), len(s.curves), len(s.surfs), len(s.edges)
+    s.verts += t.verts
+    s.curves += t.curves
+    s.surfs += t.surfs
+    s.edges += [[c + nc, v0 + nv, v1 + nv, same] for (c, v0, v1, same) in t.edges]
+    s.faces += [[g + ns, same, [[(e + ne, fwd) for (e, fwd) in loop] for loop in loops]]
+                for (g, same, loops) in t.faces]
+    s.twin = None
+    return s
+
+
 def sphere_cap_solid(name):
     """The part of a ball above a plane: a face of a sphere bounded by one circle, with no seam."""
     c, r, d = (3.0, -2.0, 1.0), 10.0, 6.0
@@ -1483,6 +1500,12 @@ def write_parts(out):
     single(out, 'bracket_inch.stp', 'units', [bracket_solid('bracket')], Units('inch', 'deg'),
            genus=2)
     single(out, 'box_void.stp', 'valid', [box_void_solid('box with void')])
+    # Sound for the reader, but not the boundary of a solid: no twin to check it against.
+    single(out, 'box_overlapping.stp', 'valid',
+           [overlapping_boxes_solid('overlapping boxes', (0.0, 0.0, 0.0), (40.0, 30.5, 12.7),
+                                    (20.0, 10.0, 4.0))], check=False,
+           diags=lambda w, sh, m: [
+               ('brep.shell_in_pieces', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
     single(out, 'sphere_cap.stp', 'valid', [sphere_cap_solid('sphere cap')])
     # Not checked here: the check steps 0.02 mm off every face, which is more than this solid is
     # thick beside its fold. The C++ tests compare it with its twin instead.

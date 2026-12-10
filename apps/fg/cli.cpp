@@ -14,6 +14,7 @@
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/version.h"
 #include "fingerprint.h"
+#include "model.h"
 #include "probe.h"
 #include "simulate.h"
 #include "view.h"
@@ -29,10 +30,14 @@ const char* const kUsage =
     "                    [--surface]     a shaded surface for STEP files too (slow: each takes\n"
     "                                    from seconds to minutes). Shape files always have one\n"
     "                    [--no-gpu]      draw the surface on the processor, not the GPU\n"
+    "                    [--overlap-check all|freeform]\n"
+    "                                    which solids are searched for a surface that passes\n"
+    "                                    through itself (default: all)\n"
     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
     "  fg probe <file> --points <file>   the same at every point of a text file\n"
     "                  [--json]\n"
     "                  [--gpu]           on the GPU, within 0.001 mm: for many points\n"
+    "                  [--overlap-check all|freeform]\n"
     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
     "                                    which surfaces belong to none\n"
     "  fg fingerprint <file>...          a code for a part that stays the same when it is moved\n"
@@ -143,6 +148,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
   unsigned per_axis = 5;
   bool with_surface = false;
   bool gpu = true;
+  brep::OverlapCheck overlap = brep::OverlapCheck::All;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--out" && i + 1 < args.size()) {
       dir = args[++i];
@@ -157,6 +163,12 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       with_surface = true;
     } else if (args[i] == "--no-gpu") {
       gpu = false;
+    } else if (args[i] == "--overlap-check") {
+      if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
+        err += std::string("fg view: --overlap-check takes all or freeform\n") + kUsage;
+        return 1;
+      }
+      ++i;
     } else if (!args[i].starts_with("--")) {
       files.push_back(args[i]);
     } else {
@@ -179,6 +191,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
   api::EngineConfig config;
   config.threads = std::max(1U, std::thread::hardware_concurrency());
   config.gpu = gpu;
+  config.overlap_check = overlap;
   const auto engine = api::Engine::create(config);
   std::vector<Viewed> rows;
   std::set<std::string> used_names;

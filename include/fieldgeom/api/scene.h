@@ -116,8 +116,10 @@ struct Scene {
 inline constexpr std::uint64_t kMaxPlacedSolids = 200'000;
 inline constexpr std::uint32_t kNoComponent = std::numeric_limits<std::uint32_t>::max();
 
-// Builds the field of an import. Null only when the job was cancelled.
-std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job);
+// Builds the field of an import. Null only when the job was cancelled. `options` go to every
+// solid's FaceSet.
+std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job,
+                                         const brep::FaceSetOptions& options = {});
 
 // The field of a shape file (fieldgeom/graph/shape.h): the graph as the file holds it, with
 // nothing imported. A file that cannot be read gives a scene without a program, and the scene's

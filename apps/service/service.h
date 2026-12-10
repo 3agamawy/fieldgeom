@@ -31,6 +31,8 @@
 #include <memory>
 #include <string>
 
+#include "fieldgeom/brep/face_set.h"
+
 namespace fg::service {
 
 struct Config {
@@ -42,6 +44,9 @@ struct Config {
   // The bytes the bricks of all open files may take together. 0: learnt at the start
   // (api::EngineConfig::gpu_memory).
   std::uint64_t gpu_memory = 0;
+  // Which solids are searched for a surface that passes through itself
+  // (api::EngineConfig::overlap_check).
+  brep::OverlapCheck overlap_check = brep::OverlapCheck::All;
   std::size_t most_bytes = std::size_t{512} << 20;  // of one file
 };
 

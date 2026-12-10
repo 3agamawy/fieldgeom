@@ -49,6 +49,9 @@ struct EngineConfig {
   // left once no more than that quarter is. What does not fit is taken a part of the space at a
   // time (GpuUse::groups), or left to the processor (GpuUse::needed).
   std::uint64_t gpu_memory = 0;
+  // Which solids of a loaded file are searched for a surface that passes through itself
+  // (face_set.crossing): every solid, or only those with freeform faces, the way before.
+  brep::OverlapCheck overlap_check = brep::OverlapCheck::All;
 };
 
 // The memory the engine gives to the bricks of the open scenes on the card.

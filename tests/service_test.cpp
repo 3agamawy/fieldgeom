@@ -336,6 +336,33 @@ TEST_F(ServiceTest, WhatWasNotReadIsSaid) {
   }
 }
 
+// --overlap-check (plans/P6.md, item 4): the service gives its choice to the engine.
+// box_overlapping.stp holds two boxes in one shell, with exact faces only.
+class ServiceFreeformCheckTest : public ServiceTest {
+ protected:
+  void configure(fg::service::Config& config) override {
+    config.overlap_check = fg::brep::OverlapCheck::Freeform;
+  }
+};
+
+std::size_t crossings(const JsonValue& view) {
+  std::size_t n = 0;
+  for (const JsonValue& d : view.get("field")->get("diagnostics")->items) {
+    n += d.get("code")->text == "face_set.crossing" ? 1 : 0;
+  }
+  return n;
+}
+
+TEST_F(ServiceTest, EverySolidIsSearchedForASurfaceThroughItself) {
+  const std::string id = load("box_overlapping.stp");
+  EXPECT_EQ(crossings(parse(get("/models/" + id + "/view"))), 1U);
+}
+
+TEST_F(ServiceFreeformCheckTest, OnlyFreeformSolidsAreSearchedWhenSoConfigured) {
+  const std::string id = load("box_overlapping.stp");
+  EXPECT_EQ(crossings(parse(get("/models/" + id + "/view"))), 0U);
+}
+
 // plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its
 // edge, its faces and its gap, loosest first.
 // The numbers of a picked face are the generator's (tools/gen_step_fixtures.py), at full precision

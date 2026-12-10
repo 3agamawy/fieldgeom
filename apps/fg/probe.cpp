@@ -22,7 +22,9 @@ namespace {
 const char* const kProbeUsage =
     "usage:\n"
     "  fg probe <file> <x> <y> <z> [--set <name>=<value>]... [--gpu] [--json]\n"
+    "                  [--overlap-check all|freeform]\n"
     "  fg probe <file> --points <file> [--set <name>=<value>]... [--gpu] [--json]\n"
+    "                  [--overlap-check all|freeform]\n"
     "coordinates are in millimetres; a points file holds three numbers per line\n"
     "--gpu: answers from the GPU where it is within 0.001 mm, on top of the gaps of the file\n";
 
@@ -224,7 +226,7 @@ void sample_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
   const auto usage = [&](const std::string& why) {
-    err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage;
+    err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage + kOverlapUsage;
     return 1;
   };
   std::string file;
@@ -232,6 +234,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   bool from_file = false;
   bool json = false;
   bool gpu = false;
+  brep::OverlapCheck overlap = brep::OverlapCheck::All;
   std::vector<std::string> numbers;
   std::vector<std::string> sets;
   for (std::size_t i = 1; i < args.size(); ++i) {
@@ -239,6 +242,11 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
       json = true;
     } else if (args[i] == "--gpu") {
       gpu = true;
+    } else if (args[i] == "--overlap-check") {
+      if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
+        return usage("--overlap-check takes all or freeform");
+      }
+      ++i;
     } else if (args[i] == "--set") {
       if (i + 1 == args.size()) return usage("--set takes name=value");
       sets.push_back(args[++i]);
@@ -274,6 +282,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   api::EngineConfig config;
   config.threads = from_file ? std::max(1U, std::thread::hardware_concurrency()) : 1U;
   config.gpu = gpu;
+  config.overlap_check = overlap;
   const auto engine = api::Engine::create(config);
   const std::shared_ptr<const api::Scene> scene =
       load_model(*engine, file, sets, "fg probe", err).scene;

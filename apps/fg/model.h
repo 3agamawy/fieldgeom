@@ -15,6 +15,14 @@ inline constexpr const char* kSetUsage =
     "--set <name>=<value> gives a parameter of a shape file a new value before the field is "
     "built\n";
 
+// What `--overlap-check` takes, for the usage texts (api::EngineConfig::overlap_check).
+inline constexpr const char* kOverlapUsage =
+    "--overlap-check all|freeform: which solids are searched for a surface that passes through "
+    "itself (default: all)\n";
+
+// Reads the value of `--overlap-check`: "all" or "freeform". False for anything else.
+bool overlap_check(const std::string& text, brep::OverlapCheck& out);
+
 struct Model {
   std::shared_ptr<const api::Scene> scene;  // null: not loaded, and `err` says why
   std::vector<std::string> edits;           // what was set, one line each
