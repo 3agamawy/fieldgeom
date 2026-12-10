@@ -23,6 +23,12 @@ add_executable(fg_draw_check draw_check.cpp)
 target_link_libraries(fg_draw_check PRIVATE fieldgeom::fieldgeom)
 fg_set_compiler_flags(fg_draw_check)
 
+# One engine over many files: load times, what each solid could not answer, and the entity kinds
+# (plans/P6.md, items 4 and 5).
+add_executable(fg_census census.cpp)
+target_link_libraries(fg_census PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_census)
+
 # Our half of the comparison with Open CASCADE (tools/race.py).
 add_executable(fg_engine_race engine_race.cpp)
 target_link_libraries(fg_engine_race PRIVATE fieldgeom::fieldgeom)
