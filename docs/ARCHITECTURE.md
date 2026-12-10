@@ -627,9 +627,14 @@ hyperbolas and parabolas as profiles, loops that do not close, and a profile tha
 same points twice when nothing says which time is meant.
 
 **A surface that passes through itself**, as that of a coil spring whose turns overlap, makes the rule
-of section 4.4 call wrong sides certain. Solids with freeform faces are therefore searched when they
-are prepared, from up to 144 places: a walk moves away from the surface without ever crossing it, so
-in a sound solid it stays on one side. When it meets both, the solid gets the warning
+of section 4.4 call wrong sides certain. Every solid is therefore searched when it is prepared
+(since P6; `EngineConfig::overlap_check = Freeform` keeps the way before, solids with freeform faces
+only). The search starts from up to 96 places on freeform faces, up to 96 middles of the corners of
+flat and round faces, and 48 places in the box: a walk moves away from the surface without ever
+crossing it, so in a sound solid it stays on one side. Beside a place of the surface it also asks
+two points, one on either side: with nothing nearer, both on the same side means flat pieces lying
+on top of each other, unless four places beside it along the surface say otherwise (a line contact
+at an edge is not a crossing). When it meets both sides, the solid gets the warning
 `face_set.crossing` and is read as one body:
 
 - A ray from the point counts each passage out of the material as 1 and into it as -1. The sum says
@@ -642,8 +647,7 @@ in a sound solid it stays on one side. When it meets both, the solid gets the wa
   says, and the status is bound-only.
 - Such a solid gets no bricks. The processor answers for it.
 
-Finding nothing proves nothing, and solids without freeform faces are not searched yet
-(`OPEN_QUESTIONS.md`, A7).
+Finding nothing proves nothing (`OPEN_QUESTIONS.md`, A7).
 
 **A ray through a freeform face** (`src/brep/patch_ray.cpp`) is followed with a proof. Seen along the
 ray, a piece of the surface is a map from two parameters to a plane. Pieces are cut until that map,
@@ -1221,7 +1225,11 @@ Since step 5 (interface 0.4.0) an engine made with `EngineConfig::gpu` answers o
 caller allows an error (`EvalOptions::within_mm` above 0) and the field is solids in their places.
 Everything else, and every point the GPU leaves open, goes to the reference. `EvalJob::gpu()` and
 `SurfaceJob::gpu()` return a `GpuUse`: whether the GPU was used, why not, and how many points it
-left to the reference. Simulations of a tool (`brep::score`, `gpu::score`) are not behind this
+left to the reference, counted by reason (`GpuUse::left_by`). The bricks of every open scene share
+one budget on the GPU (`EngineConfig::gpu_memory`, learnt at the start when not given): a scene
+takes what is left less a quarter of the whole, what does not fit goes in parts of space or to the
+reference, which then says how much it would need, and `Engine::forget` gives a scene's share back
+(decision G52). Simulations of a tool (`brep::score`, `gpu::score`) are not behind this
 facade yet (`OPEN_QUESTIONS.md`, B15).
 
 ### 12.3 Commands, revisions, undo and redo

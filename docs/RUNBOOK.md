@@ -40,6 +40,21 @@ trust.
 Without `--listen` the viewer answers on this computer only (`127.0.0.1`). It never listens on every
 address at once: `--listen 0.0.0.0` is refused.
 
+## Two more options
+
+Both go after `start_viewer.bat`, as `--listen` does.
+
+- `--gpu-memory MB`: what the GPU tables of all open files may take together. Without it the viewer
+  learns it at the start from the GPU's free memory and the memory it may take. One file
+  takes at most what is left less a quarter of the whole, so a smaller file opened after a large one
+  still finds room; what does not fit goes to the GPU in parts of space, or to the processor. The
+  page shows "memory: used of allowed", and for a file left to the processor for memory, how much
+  it would need. Closing a file gives its memory back.
+- `--overlap-check all|freeform`: which solids are searched, as they are read, for a surface that
+  passes through itself (a warning under **Not read**). `all`, the default,
+  searches every solid; `freeform` only those with a freeform face, as before 2026-12-09. Loading
+  the 1,595 public sample files took 323.5 s with `all` and 74.6 s with `freeform` (P6, item 4).
+
 ## What to try
 
 1. Drop a STEP file on the page, or press **Open a file**. The outline comes first, then the solid.

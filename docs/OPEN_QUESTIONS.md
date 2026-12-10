@@ -108,6 +108,10 @@ meaning, and the engine still answers "certified".
     files).
 - Until one of them exists, the three files are kept apart on this computer and the tests do not
   read them.
+- 2026-12-09, decided by you for P6: every solid is searched as it is read, not only those with
+  freeform faces; `--overlap-check freeform` keeps the way before (decision G54). The search finds
+  surfaces that cross and flat pieces that lie on top of each other. Finding nothing still proves
+  nothing: the exact test that no two faces cross is still open.
 - **2026-12-08: the small size exists for solids with freeform faces** (`DECISIONS.md`, G43). It
   finds 10 coil springs in the BenchCAD set. In some the wire is clearly thicker than the gap between
   the end coils. In the others neighbouring turns overlap by about 0.003 mm. All ten now give no
