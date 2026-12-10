@@ -152,13 +152,13 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 // nearest point may lie inside the face, and returns a lower bound of the distance to the face
 // (which counts only as far as it is below `best`).
 // `side_reach` (at least `best`): edges this near are collected too, for the side.
-double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best,
-                  double side_reach, Hit& h) {
+double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best, double side_reach,
+                  Hit& h) {
   const PFace& f = d.faces[h.face];
   const bool near_surface = h.foot.distance.lo() <= best;
   const bool freeform = f.free != nullptr;
-  const double reach = std::max(
-      side_reach, near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best);
+  const double reach =
+      std::max(side_reach, near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best);
   h.first = static_cast<std::uint32_t>(s.uses.size());
   for_edges(
       d.edges, f, [&](const Box3& box) { return box_distance(box, p) > reach; },
@@ -532,9 +532,9 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   // The result is made from the faces whose box is within reach of the nearest point, taken in
   // the order of the faces. Which faces were looked at beyond those does not matter, so the
   // hierarchy cannot change a single bit of the answer.
-  s.hits.erase(
-      std::remove_if(s.hits.begin(), s.hits.end(), [&](const Hit& h) { return h.reach > best + band; }),
-      s.hits.end());
+  s.hits.erase(std::remove_if(s.hits.begin(), s.hits.end(),
+                              [&](const Hit& h) { return h.reach > best + band; }),
+               s.hits.end());
   std::sort(s.hits.begin(), s.hits.end(),
             [](const Hit& a, const Hit& b) { return a.face < b.face; });
 
