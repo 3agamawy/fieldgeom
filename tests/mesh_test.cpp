@@ -3,6 +3,7 @@
 
 #include <algorithm>
 #include <array>
+#include <chrono>
 #include <cmath>
 #include <cstdint>
 #include <iostream>
@@ -10,6 +11,7 @@
 #include <map>
 #include <memory>
 #include <random>
+#include <span>
 #include <string>
 #include <thread>
 #include <utility>
@@ -352,6 +354,51 @@ TEST(Mesh, TheBarNeverGoesBackAndPicturesChangeNothing) {
   EXPECT_LE(t.field, t.grow + t.crossings + t.corners + t.triangles + t.check + t.write);
   std::cout << "[ measured ] " << s.times.rounds << " rounds, " << pictures.size() << " pictures, "
             << bar.said.size() << " reports of the bar\n";
+}
+
+// plans/P6.md, item 7. The bar moves after each piece of a question, and the pieces are cut by the
+// time the points took so far. Where points that take long lie together, as near a freeform face,
+// no piece may be full of them.
+struct SlowOnOneSide final : fg::eval::Evaluator {
+  static constexpr double kSeconds = 1.2e-4;  // for a point on the slow side
+  const fg::eval::Evaluator& within;
+  double from;                 // the x where the slow side begins
+  mutable double longest = 0;  // seconds one call took for its slow points
+  mutable std::size_t slow_points = 0;
+  mutable std::size_t calls = 0;
+  SlowOnOneSide(const fg::eval::Evaluator& e, double x) : within(e), from(x) {}
+  void eval(std::span<const Vec3> points, const fg::eval::EvalOptions& options,
+            std::span<fg::eval::Sample> out) const override {
+    const auto slow = static_cast<std::size_t>(
+        std::count_if(points.begin(), points.end(), [&](const Vec3& p) { return p.x > from; }));
+    const double seconds = kSeconds * static_cast<double>(slow);
+    std::this_thread::sleep_for(std::chrono::duration<double>(seconds));
+    longest = std::max(longest, seconds);
+    slow_points += slow;
+    ++calls;
+    within.eval(points, options, out);
+  }
+  void range(std::span<const fg::Box3> boxes, std::span<fg::eval::Range> out) const override {
+    within.range(boxes, out);
+  }
+  std::size_t batch() const override { return std::size_t{1} << 14; }
+};
+
+TEST(Mesh, TheBarMovesWherePointsThatTakeLongLieTogether) {
+  const auto engine = fg::api::Engine::create();
+  const auto load = engine->load_file(std::string(FG_TEST_DATA_DIR) + "/step/milled_part.stp");
+  ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded) << load->failure();
+  const auto program = load->scene()->field();
+  const auto evaluator = fg::eval::make_reference_evaluator(program, 4);
+  const fg::Box3 box = program->bounds;
+  const SlowOnOneSide slow(*evaluator, box.lo.x + 0.75 * (box.hi.x - box.lo.x));
+  fg::mesh::SurfaceOptions options;
+  options.tolerance = 1e-3 * norm(box.hi - box.lo);  // coarse: the points cost time here
+  const Surface s = fg::mesh::extract(*program, slow, options, fg::null_job_context());
+  EXPECT_FALSE(s.triangles.empty());
+  EXPECT_LE(slow.longest, 0.75);
+  std::cout << "[ measured ] " << slow.slow_points << " slow points in " << slow.calls
+            << " pieces, the longest piece " << slow.longest << " s\n";
 }
 
 }  // namespace

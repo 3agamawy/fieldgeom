@@ -9,6 +9,7 @@
 #include <functional>
 #include <limits>
 #include <map>
+#include <numeric>
 #include <span>
 #include <string>
 #include <tuple>
@@ -63,15 +64,29 @@ class Field {
     if (on_piece && !fresh.empty()) on_piece(0, fresh.size());
     // Pieces of about half a second, so that the bar moves and a cancel is heard, and never
     // larger than the evaluator's own. An answer does not depend on the piece it was asked in.
+    // Points that take long lie together, as near a freeform face. So where the processor answers
+    // (it has small pieces) a piece takes points from all over the question, and the first one of
+    // a question is small: how long it took says how many points the next one may have. With the
+    // GPU the order stays: spread out, drawings of public parts took up to 13% longer.
+    const bool one_by_one = kPiece <= kSmall;
+    const std::size_t stride = one_by_one ? spread(fresh.size()) : 1;
+    std::vector<Vec3> some;
+    std::vector<eval::Sample> answers;
+    piece_ = one_by_one ? std::min(piece_, kFirst) : piece_;
     for (std::size_t from = 0, n = 0; from < fresh.size() && !job_.cancelled(); from += n) {
       n = std::min(std::min(piece_, kPiece), fresh.size() - from);
+      some.resize(n);
+      answers.assign(n, {});
+      for (std::size_t k = 0; k < n; ++k) some[k] = fresh[(from + k) * stride % fresh.size()];
       const Clock::time_point asked = Clock::now();
-      evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
-                      std::span<eval::Sample>(m.samples).subspan(base + from, n));
+      evaluator_.eval(some, options, answers);
       const double took = since(asked);
+      for (std::size_t k = 0; k < n; ++k) {
+        m.samples[base + (from + k) * stride % fresh.size()] = answers[k];
+      }
       const double fits = took > 0.0 ? 0.5 * static_cast<double>(n) / took : 4.0 * n;
-      piece_ = std::clamp<std::size_t>(static_cast<std::size_t>(std::min(fits, 4.0 * n)), 256,
-                                       std::max<std::size_t>(kPiece, 256));
+      piece_ = std::clamp<std::size_t>(static_cast<std::size_t>(std::min(fits, 4.0 * n)), kLeast,
+                                       std::max(kPiece, kLeast));
       if (on_piece) on_piece(from + n, fresh.size());
     }
     waited_ += since(start);
@@ -163,8 +178,19 @@ class Field {
   JobContext& job_;
   double within_ = 0.0;
   double waited_ = 0.0;
+  // Steps of this many, round and round, reach each of `n` places once, all over them from the
+  // start on.
+  static std::size_t spread(std::size_t n) {
+    std::size_t stride =
+        std::max<std::size_t>(1, static_cast<std::size_t>(0.6180339887 * static_cast<double>(n)));
+    while (std::gcd(stride, n) > 1) ++stride;
+    return stride;
+  }
   // Points to ask at once: it grows or shrinks with the evaluator's speed.
-  std::size_t piece_ = 1024;
+  static constexpr std::size_t kLeast = 256;
+  static constexpr std::size_t kFirst = 1024;
+  static constexpr std::size_t kSmall = std::size_t{1} << 14;  // the processor's batch is no larger
+  std::size_t piece_ = kFirst;
   Memory plain_;
   Memory certified_;
 };
