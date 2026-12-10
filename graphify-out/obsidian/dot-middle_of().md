@@ -38,7 +38,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:189](vscode://file/C:/Us
 ## Connections
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Curve_17]] - `references` [EXTRACTED]
+- [[Curve_16]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[has_data()]] - `calls` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]

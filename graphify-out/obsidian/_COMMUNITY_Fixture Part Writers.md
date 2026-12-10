@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 42
 ---
 
 # Fixture Part Writers
 
-**Members:** 43 nodes
+**Members:** 42 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -13,7 +13,7 @@ members: 43
 Where its members come from:
 
 - [[feature.h|include/fieldgeom/graph/feature.h]]: 24
-- [[feature.cpp|src/graph/feature.cpp]]: 11
+- [[feature.cpp|src/graph/feature.cpp]]: 10
 - names from outside the repository: 8
 <!-- context:end -->
 
@@ -24,12 +24,12 @@ Where its members come from:
 - [[DependsOn]] - code - include/fieldgeom/graph/feature.h
 - [[Expect]] - code - include/fieldgeom/graph/feature.h
 - [[Found_5]] - code
-- [[Frame_8]] - code - include/fieldgeom/graph/feature.h
+- [[Frame_9]] - code - include/fieldgeom/graph/feature.h
 - [[KindRule]] - code - include/fieldgeom/graph/feature.h
 - [[None_3]] - code - include/fieldgeom/graph/feature.h
 - [[Owns]] - code - include/fieldgeom/graph/feature.h
 - [[PatternOf]] - code - include/fieldgeom/graph/feature.h
-- [[Plane_5]] - code - include/fieldgeom/graph/feature.h
+- [[Plane_4]] - code - include/fieldgeom/graph/feature.h
 - [[Point_11]] - code - include/fieldgeom/graph/feature.h
 - [[RelationKind]] - code - include/fieldgeom/graph/feature.h
 - [[Ring_1]] - code - include/fieldgeom/graph/feature.h
@@ -42,9 +42,8 @@ Where its members come from:
 - [[expect_2]] - code - include/fieldgeom/graph/feature.h
 - [[expect_name()]] - code - src/graph/feature.cpp
 - [[expect_of()]] - code - src/graph/feature.cpp
-- [[feature.cpp]] - code - src/graph/feature.cpp
 - [[found_name()]] - code - src/graph/feature.cpp
-- [[kind_26]] - code - include/fieldgeom/graph/feature.h
+- [[kind_27]] - code - include/fieldgeom/graph/feature.h
 - [[kind_rule()]] - code - src/graph/feature.cpp
 - [[meaning]] - code - include/fieldgeom/graph/feature.h
 - [[meaning_1]] - code - include/fieldgeom/graph/feature.h
@@ -53,14 +52,14 @@ Where its members come from:
 - [[required]] - code - include/fieldgeom/graph/feature.h
 - [[role_7]] - code - include/fieldgeom/graph/feature.h
 - [[roles]] - code - include/fieldgeom/graph/feature.h
-- [[span_27]] - code
 - [[span_28]] - code
-- [[string_93]] - code
-- [[string_view_27]] - code
+- [[span_29]] - code
+- [[string_94]] - code
 - [[string_view_28]] - code
-- [[uint64_t_39]] - code
+- [[string_view_29]] - code
+- [[uint64_t_38]] - code
 - [[validate()]] - code - src/graph/feature.cpp
-- [[vector_92]] - code
+- [[vector_94]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,23 +69,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 80]]
+- 10 edges to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 80]]
 - 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 287]]
-- 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 255]]
 
 ## Top bridge nodes
-- [[feature.cpp]] - degree 24, connects to 8 communities
-- [[validate()]] - degree 13, connects to 5 communities
+- [[validate()]] - degree 13, connects to 6 communities
 - [[Expect]] - degree 9, connects to 3 communities
+- [[datum_name()]] - degree 6, connects to 3 communities
+- [[relation_name()]] - degree 6, connects to 3 communities
 - [[DatumKind]] - degree 8, connects to 2 communities
-- [[RelationKind]] - degree 7, connects to 2 communities

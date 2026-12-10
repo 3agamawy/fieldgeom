@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 45
 ---
 
 # Community 91
 
-**Members:** 46 nodes
+**Members:** 45 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,18 +21,18 @@ Where its members come from:
 - [[Node_1]] - code - src/brep/face_set_data.h
 - [[PEdge]] - code - src/brep/face_set_data.h
 - [[PVertex]] - code - src/brep/face_set_data.h
+- [[box_20]] - code - src/brep/face_set_data.h
 - [[box_21]] - code - src/brep/face_set_data.h
 - [[box_22]] - code - src/brep/face_set_data.h
-- [[box_23]] - code - src/brep/face_set_data.h
 - [[boxes]] - code - src/brep/face_set_data.h
 - [[child_9]] - code - src/brep/face_set_data.h
-- [[count_18]] - code - src/brep/face_set_data.h
+- [[count_19]] - code - src/brep/face_set_data.h
 - [[curves_4]] - code - src/brep/face_set_data.h
 - [[decided]] - code - src/brep/face_set_data.h
 - [[edges_8]] - code - src/brep/face_set_data.h
 - [[exact_9]] - code - src/brep/face_set_data.h
-- [[face_37]] - code - src/brep/face_set_data.h
 - [[face_38]] - code - src/brep/face_set_data.h
+- [[face_39]] - code - src/brep/face_set_data.h
 - [[faces_18]] - code - src/brep/face_set_data.h
 - [[first_11]] - code - src/brep/face_set_data.h
 - [[flip_1]] - code - src/brep/face_set_data.h
@@ -52,13 +52,12 @@ Where its members come from:
 - [[seam_2]] - code - src/brep/face_set_data.h
 - [[slack_7]] - code - src/brep/face_set_data.h
 - [[st_2]] - code - src/brep/face_set_data.h
-- [[travel()]] - code - src/brep/face_set_build.cpp
 - [[uint32_t_83]] - code
 - [[uint8_t_11]] - code
 - [[uses_4]] - code - src/brep/face_set_data.h
 - [[v0_6]] - code - src/brep/face_set_data.h
 - [[v1_6]] - code - src/brep/face_set_data.h
-- [[vector_119]] - code
+- [[vector_121]] - code
 - [[vertices_4]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
@@ -69,21 +68,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 311]]
+- 9 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 151]]
+- 3 edges to [[_COMMUNITY_Community 74]]
 - 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 151]]
+- 3 edges to [[_COMMUNITY_Community 327]]
+- 2 edges to [[_COMMUNITY_Community 291]]
+- 2 edges to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[PEdge]] - degree 26, connects to 7 communities
-- [[travel()]] - degree 6, connects to 5 communities
+- [[PEdge]] - degree 26, connects to 8 communities
 - [[FaceSetData]] - degree 23, connects to 4 communities
 - [[Node_1]] - degree 9, connects to 3 communities
 - [[PVertex]] - degree 7, connects to 3 communities
+- [[KnownPoint]] - degree 7, connects to 3 communities

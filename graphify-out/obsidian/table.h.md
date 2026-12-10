@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 201"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_225
 ---
 
 # table.h
@@ -102,6 +102,7 @@ Opening comment:
 ## Connections
 - [[Memory_6]] - `imports` [EXTRACTED]
 - [[Memory]] - `contains` [EXTRACTED]
+- [[Model_25]] - `imports` [EXTRACTED]
 - [[Table]] - `contains` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
@@ -110,7 +111,7 @@ Opening comment:
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_225

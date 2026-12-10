@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 41"
 location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_41
 ---
 
 # in_frame()
@@ -103,10 +103,10 @@ Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_10]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [INFERRED]
+- [[Model_26]] - `references` [EXTRACTED]
+- [[TEST()_25]] - `calls` [INFERRED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_41

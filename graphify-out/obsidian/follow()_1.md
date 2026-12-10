@@ -85,7 +85,7 @@ Walk follow(const Carrier& a, const Carrier& b, const Vec3& start, double sense,
 - [[followed()]] - `calls` [EXTRACTED]
 - [[holds()_1]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
-- [[place()_3]] - `calls` [EXTRACTED]
+- [[place()_4]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]

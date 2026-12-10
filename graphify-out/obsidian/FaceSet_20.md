@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 95"
+community: "Community 96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_96
 ---
 
 # FaceSet
@@ -17,6 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[measure()_1]] - `references` [EXTRACTED]
+- [[brick_tables()]] - `references` [EXTRACTED]
+- [[build_bricks()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_96

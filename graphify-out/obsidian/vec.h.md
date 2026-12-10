@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 87"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_92
 ---
 
 # vec.h
@@ -139,11 +139,11 @@ Opening comment:
 - [[formula_edges.cpp]] - `imports` [EXTRACTED]
 - [[freeform_trial.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[inverse()]] - `contains` [EXTRACTED]
+- [[inverse()_1]] - `contains` [EXTRACTED]
 - [[is_finite()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_3]] - `contains` [EXTRACTED]
 - [[operator+()_3]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
@@ -158,8 +158,8 @@ Opening comment:
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_local()]] - `contains` [EXTRACTED]
-- [[to_world()_1]] - `contains` [EXTRACTED]
+- [[to_world()]] - `contains` [EXTRACTED]
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_92

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Community 130"
-location: "L83"
+community: "Community 150"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_150
 ---
 
 # load_model()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgmodel.cpp]] · [apps/fg/model.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.cpp:83)
+in [[fgmodel.cpp]] · [apps/fg/model.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.cpp:94)
 
 ```cpp
 Model load_model(api::Engine& engine, const std::string& file, const std::vector<std::string>& sets,
@@ -41,17 +41,17 @@ Model load_model(api::Engine& engine, const std::string& file, const std::vector
 <!-- context:end -->
 
 ## Connections
-- [[Engine_5]] - `references` [EXTRACTED]
+- [[Engine_7]] - `references` [EXTRACTED]
 - [[Engine_1]] - `references` [INFERRED]
 - [[LoadJob]] - `references` [INFERRED]
-- [[Model_8]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
 - [[edited()]] - `calls` [EXTRACTED]
 - [[features()]] - `calls` [INFERRED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[fingerprint()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[simulate()_1]] - `calls` [INFERRED]
-- [[string_13]] - `references` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_150

@@ -21,7 +21,7 @@ Where its members come from:
 - [[GpuUse_4]] - code
 - [[Pack]] - code - apps/service/pack.h
 - [[Sample_10]] - code
-- [[Surface_8]] - code
+- [[Surface_9]] - code
 - [[add_samples()]] - code - apps/service/service.cpp
 - [[arrays_]] - code - apps/service/pack.h
 - [[data_]] - code - apps/service/pack.h
@@ -29,12 +29,12 @@ Where its members come from:
 - [[map_pack()]] - code - apps/service/service.cpp
 - [[singles()]] - code - apps/service/service.cpp
 - [[slice_pack()]] - code - apps/service/service.cpp
-- [[span_7]] - code
 - [[span_8]] - code
-- [[string_32]] - code
+- [[span_9]] - code
+- [[string_28]] - code
 - [[string_view_10]] - code
 - [[surface_pack()]] - code - apps/service/service.cpp
-- [[vector_37]] - code
+- [[vector_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,7 +47,7 @@ SORT file.name ASC
 - 14 edges to [[_COMMUNITY_Community 122]]
 - 9 edges to [[_COMMUNITY_Community 19]]
 - 7 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 327]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes

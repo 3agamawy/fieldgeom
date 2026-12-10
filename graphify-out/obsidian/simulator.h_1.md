@@ -110,7 +110,7 @@ Opening comment:
 - [[map_14]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[simulator.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

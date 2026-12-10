@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 5
 ---
 
 # Community 276
 
-**Members:** 10 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Result_3]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()_1]] - code - bench/harness.cpp
-- [[int64_t_6]] - code
-- [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[string_69]] - code
-- [[to_json()]] - code - bench/harness.cpp
-- [[uint64_t_25]] - code
-- [[vector_69]] - code
+- [[dot-no_faces()]] - code - include/fieldgeom/api/scene.h
+- [[DESIGNS]] - document - docs/reports/DESIGNS.md
+- [[How a design is answered]] - document - docs/reports/DESIGNS.md
+- [[Parts designed here exact distances, on the GPU]] - document - docs/reports/DESIGNS.md
+- [[Result_5]] - document - docs/reports/DESIGNS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 169]]
-- 4 edges to [[_COMMUNITY_Community 259]]
-- 3 edges to [[_COMMUNITY_Community 303]]
-- 2 edges to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 356]]
+- 1 edge to [[_COMMUNITY_Community 355]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[to_json()]] - degree 12, connects to 4 communities
-- [[string_69]] - degree 6, connects to 2 communities
-- [[append_key()]] - degree 5, connects to 2 communities
-- [[append_string()_1]] - degree 5, connects to 2 communities
-- [[peak_memory_bytes()]] - degree 3, connects to 2 communities
+- [[Parts designed here exact distances, on the GPU]] - degree 4, connects to 1 community
+- [[dot-no_faces()]] - degree 2, connects to 1 community

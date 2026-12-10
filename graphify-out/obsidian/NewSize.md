@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 183"
-location: "L130"
+community: "Community 241"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_241
 ---
 
 # NewSize
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::NewSize` · in [[scene.h]] · [include/fieldgeom/api/scene.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:130)
+`fg::api::NewSize` · in [[scene.h]] · [include/fieldgeom/api/scene.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:132)
 
 ```cpp
 // The same design with other values for some of its parameters. Null, with `why`: it cannot be
@@ -28,9 +28,9 @@ struct NewSize {
 
 ## Connections
 - [[changed()]] - `references` [EXTRACTED]
-- [[name_19]] - `defines` [EXTRACTED]
+- [[name_20]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
-- [[value_2]] - `defines` [EXTRACTED]
+- [[string_54]] - `references` [EXTRACTED]
+- [[value_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_241

@@ -313,7 +313,7 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[box()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[codes()_1]] - `contains` [EXTRACTED]
+- [[codes()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[has()_1]] - `contains` [EXTRACTED]
@@ -321,7 +321,7 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[sides()]] - `contains` [EXTRACTED]
 - [[sphere()]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

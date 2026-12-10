@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 354"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Diagnostics_Counts
 ---
 
 # string
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[expect_bricks()]] - `references` [EXTRACTED]
+- [[import_step()]] - `references` [EXTRACTED]
+- [[twin_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 207"
-location: "L1068"
+community: "Community 199"
+location: "L1085"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_199
 ---
 
 # write_spline()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1068](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1068)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1085](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1085)
 
 ```python
 def write_spline(w, data, k, degree=None, weights=None, knots=None, points=True):
@@ -51,4 +51,4 @@ def write_spline(w, data, k, degree=None, weights=None, knots=None, points=True)
 - [[real()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_199

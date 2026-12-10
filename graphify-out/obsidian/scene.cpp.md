@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 201"
+community: "Community 235"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_235
 ---
 
 # scene.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 400 lines
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 404 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
 
-> [!abstract]- Full source (400 lines)
+> [!abstract]- Full source (404 lines)
 > ```cpp
 > #include "fieldgeom/api/scene.h"
 >
@@ -53,7 +54,8 @@ Recent commits:
 >
 > class Builder {
 >  public:
->   Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
+>   Builder(Scene& scene, JobContext& job, const brep::FaceSetOptions& options)
+>       : s_(scene), job_(job), options_(options) {}
 >
 >   // False: the job was cancelled.
 >   bool run() {
@@ -110,7 +112,8 @@ Recent commits:
 >         solid.part = static_cast<std::uint32_t>(p);
 >         solid.solid = static_cast<std::uint32_t>(k);
 >         // With the gap of each edge, so that a bound holds only those that matter where it is.
->         solid.set = brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics);
+>         solid.set =
+>             brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics, options_);
 >         const brep::FaceSetInfo& info = solid.set->info();
 >         const bool exact =
 >             info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;
@@ -238,6 +241,7 @@ Recent commits:
 >
 >   Scene& s_;
 >   JobContext& job_;
+>   brep::FaceSetOptions options_;
 >   std::vector<NodeId> part_nodes_;  // per part. v == 0: it has no solid
 >   std::vector<bool> part_used_;
 >   std::vector<std::uint32_t> order_;
@@ -247,10 +251,11 @@ Recent commits:
 >
 > }  // namespace
 >
-> std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job) {
+> std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job,
+>                                          const brep::FaceSetOptions& options) {
 >   auto scene = std::make_shared<Scene>();
 >   scene->import = std::move(import);
->   Builder builder(*scene, job);
+>   Builder builder(*scene, job, options);
 >   if (!builder.run()) return nullptr;
 >   return scene;
 > }
@@ -444,7 +449,7 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[build_scene()]] - `contains` [EXTRACTED]
 - [[changed()]] - `contains` [EXTRACTED]
-- [[describe()_3]] - `contains` [EXTRACTED]
+- [[describe()_1]] - `contains` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 - [[map_14]] - `imports` [EXTRACTED]
 - [[occurrence()]] - `contains` [EXTRACTED]
@@ -453,8 +458,8 @@ Recent commits:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[shape_scene()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_235

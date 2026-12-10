@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 78"
+community: "Community 168"
 location: "L687"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_168
 ---
 
 # A link can open the page on one colouring and one picked edge
@@ -50,4 +50,4 @@ function paintSlice(s, layer) {
 - [[Click an edge the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part]] - `conceptually_related_to` [EXTRACTED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_78
+#graphify/concept #graphify/EXTRACTED #community/Community_168

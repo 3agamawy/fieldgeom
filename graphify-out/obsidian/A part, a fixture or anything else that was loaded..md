@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
-community: "Community 161"
+community: "Community 143"
 location: "L87"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_143
 ---
 
 # A part, a fixture or anything else that was loaded.
@@ -24,4 +24,4 @@ From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.
 ## Connections
 - [[Scene_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_161
+#graphify/rationale #graphify/EXTRACTED #community/Community_143

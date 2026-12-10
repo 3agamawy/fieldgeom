@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 84"
-location: "L108"
+community: "Community 280"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_280
 ---
 
 # index_page()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:108)
+in [[cli.cpp]] · [apps/fg/cli.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:113)
 
 ```cpp
 std::string index_page(const std::vector<Viewed>& rows) {
@@ -55,9 +55,9 @@ std::string index_page(const std::vector<Viewed>& rows) {
 - [[U17 the view index calls a file without a solid no solid, not failed]] - `rationale_for` [INFERRED]
 - [[Viewed]] - `references` [EXTRACTED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[html_text()_1]] - `calls` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[html_text()]] - `calls` [EXTRACTED]
+- [[string_68]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_280

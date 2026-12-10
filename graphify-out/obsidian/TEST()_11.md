@@ -52,7 +52,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[BSplineEdgesAndSurfacesAllGetBoxes]] - `references` [EXTRACTED]
 - [[DistanceSignAndFaceAgreeWithTheReferences]] - `references` [EXTRACTED]
 - [[EveryTestModelIsPreparedInFull]] - `references` [EXTRACTED]
-- [[FaceSet_6]] - `references` [EXTRACTED]
+- [[FaceSet_7]] - `references` [EXTRACTED]
 - [[InTrimAgreesWithTheSlowTest]] - `references` [EXTRACTED]
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - `references` [EXTRACTED]
 - [[SpecialPositionsKeepEveryPromise]] - `references` [EXTRACTED]

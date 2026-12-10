@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Community 9"
+community: "Community 84"
 location: "L25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_84
 ---
 
 # Waiting on the user: GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js
@@ -34,4 +34,4 @@ Open in VS Code: [docs/TASKS.md:25](vscode://file/C:/Users/3agamawy/fieldgeom/do
 - [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_9
+#graphify/concept #graphify/EXTRACTED #community/Community_84

@@ -97,7 +97,7 @@ std::string view_json(const api::Scene& scene) {
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[put()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
-- [[to_string()_3]] - `calls` [INFERRED]
+- [[string_7]] - `references` [EXTRACTED]
+- [[to_string()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

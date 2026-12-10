@@ -46,7 +46,7 @@ Vec3 Curve::at(double t) const {
 - [[dot-stretches()]] - `calls` [INFERRED]
 - [[Curve]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[crossings()_1]] - `calls` [INFERRED]
+- [[crossings()_2]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `calls` [INFERRED]
 - [[followed()]] - `calls` [INFERRED]

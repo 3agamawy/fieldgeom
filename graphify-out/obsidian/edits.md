@@ -2,7 +2,7 @@
 source_file: "apps/fg/model.h"
 type: "code"
 community: "Community 166"
-location: "L20"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgmodel.h]] · [apps/fg/model.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h:20)
+in [[fgmodel.h]] · [apps/fg/model.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h:28)
 
 ```cpp
   std::shared_ptr<const api::Scene> scene;  // null: not loaded, and `err` says why

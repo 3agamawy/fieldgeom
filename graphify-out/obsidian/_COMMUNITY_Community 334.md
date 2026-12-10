@@ -58,16 +58,16 @@ Where its members come from:
 - [[shown_2]] - code - src/feature/check.cpp
 - [[shows_1]] - code - src/feature/check.cpp
 - [[state_name()]] - code - src/feature/check.cpp
-- [[string_83]] - code
-- [[string_view_24]] - code
+- [[string_81]] - code
+- [[string_view_25]] - code
 - [[tallies_]] - code - src/feature/check.cpp
+- [[uint32_t_63]] - code
 - [[uint32_t_64]] - code
-- [[uint32_t_65]] - code
+- [[uint64_t_32]] - code
 - [[uint64_t_33]] - code
-- [[uint64_t_34]] - code
-- [[uint8_t_8]] - code
+- [[uint8_t_7]] - code
 - [[unknown_5]] - code - src/feature/check.cpp
-- [[vector_81]] - code
+- [[vector_83]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,15 +77,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 225]]
+- 19 edges to [[_COMMUNITY_Community 225]]
 - 6 edges to [[_COMMUNITY_Community 114]]
 - 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 238]]
+- 3 edges to [[_COMMUNITY_Community 99]]
 - 2 edges to [[_COMMUNITY_Community 100]]
 - 2 edges to [[_COMMUNITY_Community 45]]
 - 2 edges to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 311]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 232]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 

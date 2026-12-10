@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L172"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:172](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:172)
+in [[scene.cpp]] · [src/api/scene.cpp:174](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:174)
 
 ```cpp
   // A use that can be followed: its component was finished before the one that uses it.

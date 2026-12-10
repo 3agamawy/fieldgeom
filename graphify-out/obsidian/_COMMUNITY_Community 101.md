@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 101
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,7 +22,7 @@ Where its members come from:
 - [[Difference]] - code - include/fieldgeom/graph/graph.h
 - [[FaceSet_2]] - code - include/fieldgeom/graph/graph.h
 - [[Intersection]] - code - include/fieldgeom/graph/graph.h
-- [[Kind_3]] - code - include/fieldgeom/graph/graph.h
+- [[Kind_4]] - code - include/fieldgeom/graph/graph.h
 - [[Node]] - code - include/fieldgeom/graph/graph.h
 - [[Offset]] - code - include/fieldgeom/graph/graph.h
 - [[Plane]] - code - include/fieldgeom/graph/graph.h
@@ -38,9 +38,10 @@ Where its members come from:
 - [[args]] - code - include/fieldgeom/graph/graph.h
 - [[array_3]] - code
 - [[hash_1]] - code - include/fieldgeom/graph/graph.h
+- [[hex_of()]] - code - src/graph/shape.cpp
 - [[id]] - code - include/fieldgeom/graph/graph.h
 - [[inputs]] - code - include/fieldgeom/graph/graph.h
-- [[kind_5]] - code - include/fieldgeom/graph/graph.h
+- [[kind_6]] - code - include/fieldgeom/graph/graph.h
 - [[name_3]] - code - include/fieldgeom/graph/graph.h
 - [[resources]] - code - include/fieldgeom/graph/graph.h
 - [[suppressed]] - code - include/fieldgeom/graph/graph.h
@@ -55,13 +56,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 201]]
 
 ## Top bridge nodes
 - [[ResourceId]] - degree 9, connects to 4 communities
-- [[Node]] - degree 16, connects to 2 communities
-- [[Kind_3]] - degree 20, connects to 1 community
+- [[Node]] - degree 16, connects to 3 communities
+- [[hex_of()]] - degree 4, connects to 3 communities
+- [[Kind_4]] - degree 20, connects to 1 community
 - [[vector_3]] - degree 2, connects to 1 community

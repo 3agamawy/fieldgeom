@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 173"
+community: "Community 109"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_109
 ---
 
 # full_order()
@@ -39,4 +39,4 @@ def full_order(entities, name, seen=None):
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[full_order()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_109

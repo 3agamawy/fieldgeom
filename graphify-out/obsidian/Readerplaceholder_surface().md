@@ -29,7 +29,7 @@ std::uint32_t Reader::placeholder_surface(brep::SurfaceKind kind, Inst source) {
 
 ## Connections
 - [[dot-src()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]

@@ -27,7 +27,7 @@ std::string stored(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_28]] - `calls` [EXTRACTED]
+- [[TEST()_29]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 - [[string_98]] - `references` [EXTRACTED]
 

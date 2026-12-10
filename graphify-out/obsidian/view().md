@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 84"
-location: "L140"
+community: "Community 280"
+location: "L145"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_84
+  - community/Community_280
 ---
 
 # view()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:140)
+in [[cli.cpp]] · [apps/fg/cli.cpp:145](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:145)
 
 ```cpp
 int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -23,6 +23,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
   unsigned per_axis = 5;
   bool with_surface = false;
   bool gpu = true;
+  brep::OverlapCheck overlap = brep::OverlapCheck::All;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--out" && i + 1 < args.size()) {
       dir = args[++i];
@@ -37,6 +38,12 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       with_surface = true;
     } else if (args[i] == "--no-gpu") {
       gpu = false;
+    } else if (args[i] == "--overlap-check") {
+      if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
+        err += std::string("fg view: --overlap-check takes all or freeform\n") + kUsage;
+        return 1;
+      }
+      ++i;
     } else if (!args[i].starts_with("--")) {
       files.push_back(args[i]);
     } else {
@@ -59,6 +66,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
   api::EngineConfig config;
   config.threads = std::max(1U, std::thread::hardware_concurrency());
   config.gpu = gpu;
+  config.overlap_check = overlap;
   const auto engine = api::Engine::create(config);
   std::vector<Viewed> rows;
   std::set<std::string> used_names;
@@ -89,16 +97,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
         break;
       }
       if (v.note.empty()) v.note = "the shape has no field";
-      out += file + ": failed: " + v.note + "\n";
-      rows.push_back(v);
-      code = 1;
-      continue;
-    }
-    const io::ModelExtent extent = io::measure(r);
-    Slices slices = plan_slices(*scene, per_axis, 81);
-    std::string why;
 ```
-*… 117 more lines: [apps/fg/cli.cpp:140-336](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:140)*
+*… 125 more lines: [apps/fg/cli.cpp:145-349](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:145)*
 <!-- context:end -->
 
 ## Connections
@@ -113,11 +113,12 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[evaluate_slices()]] - `calls` [INFERRED]
 - [[index_page()]] - `calls` [EXTRACTED]
+- [[overlap_check()]] - `calls` [INFERRED]
 - [[plan_slices()]] - `calls` [INFERRED]
-- [[run()_8]] - `calls` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
+- [[string_68]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_84
+#graphify/code #graphify/INFERRED #community/Community_280

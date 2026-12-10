@@ -49,18 +49,18 @@ Where its members come from:
 - [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[size_t_41]] - code
 - [[size_t_42]] - code
+- [[string_78]] - code
 - [[string_79]] - code
-- [[string_80]] - code
 - [[string_view_23]] - code
-- [[to_string()_1]] - code - src/core/diagnostic.cpp
+- [[to_string()_2]] - code - src/core/diagnostic.cpp
 - [[total_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[total_2]] - code - include/fieldgeom/core/diagnostic.h
 - [[totals_]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_60]] - code
-- [[uint32_t_61]] - code
+- [[uint32_t_58]] - code
+- [[uint32_t_59]] - code
 - [[uint64_t_30]] - code
 - [[uint64_t_31]] - code
-- [[vector_78]] - code
+- [[vector_80]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,42 +74,44 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 50]]
 - 4 edges to [[_COMMUNITY_Community 92]]
 - 4 edges to [[_COMMUNITY_Community 117]]
-- 4 edges to [[_COMMUNITY_Community 149]]
 - 3 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 0]]
 - 3 edges to [[_COMMUNITY_Community 151]]
 - 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 355]]
-- 2 edges to [[_COMMUNITY_Community 287]]
-- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 355]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 280]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 - 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[Diagnostics]] - degree 62, connects to 22 communities
+- [[Diagnostics]] - degree 62, connects to 23 communities
 - [[Diagnostic]] - degree 25, connects to 7 communities
 - [[dot-has_errors()]] - degree 8, connects to 6 communities
 - [[diagnostic.cpp]] - degree 9, connects to 3 communities

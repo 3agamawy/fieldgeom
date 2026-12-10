@@ -40,7 +40,7 @@ void refit_edges(fg::brep::Model& m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_11]] - `references` [EXTRACTED]
 - [[TEST()_11]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 

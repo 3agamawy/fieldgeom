@@ -160,7 +160,6 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
@@ -170,6 +169,6 @@ Opening comment:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

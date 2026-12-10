@@ -28,6 +28,6 @@ double since(Clock::time_point t) {
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[extract()]] - `calls` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[time_point]] - `references` [EXTRACTED]
+- [[time_point_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

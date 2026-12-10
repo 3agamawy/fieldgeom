@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 301
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Seen]] - code - src/mesh/elements.h
-- [[distance_4]] - code - src/mesh/elements.h
-- [[normal_4]] - code - src/mesh/elements.h
-- [[point_8]] - code - src/mesh/elements.h
-- [[radius_6]] - code - src/mesh/elements.h
-- [[toward]] - code - src/mesh/elements.h
+- [[dot-Basis()]] - code - src/brep/patch_math.h
+- [[Basis]] - code - src/brep/patch_math.h
+- [[b_5]] - code - src/brep/patch_math.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Seen]] - degree 7, connects to 2 communities
+- [[Basis]] - degree 3, connects to 1 community

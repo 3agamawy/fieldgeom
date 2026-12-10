@@ -23,18 +23,18 @@ Where its members come from:
 - [[dot-sum()]] - code - tests/shape_fingerprint_test.cpp
 - [[dot-take()_2]] - code - tests/shape_fingerprint_test.cpp
 - [[dot-word()]] - code - tests/shape_fingerprint_test.cpp
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - code
-- [[AMovedOrTurnedPartKeepsIt_1]] - code
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - code
+- [[AMovedOrTurnedPartKeepsIt]] - code
 - [[EveryNumberCounts]] - code
 - [[Formula_1]] - code - tests/shape_fingerprint_test.cpp
 - [[Part_4]] - code - tests/shape_fingerprint_test.cpp
 - [[ShapeFingerprint]] - code
-- [[TEST()_16]] - code - tests/shape_fingerprint_test.cpp
+- [[TEST()_15]] - code - tests/shape_fingerprint_test.cpp
 - [[TheFormulaHasTheSurfaceOfTheEngine]] - code
-- [[TheWayOfWritingDoesNotMatter_1]] - code
+- [[TheWayOfWritingDoesNotMatter]] - code
 - [[WhatHasNoFormulaSaysSo]] - code
 - [[everything()]] - code - tests/shape_fingerprint_test.cpp
-- [[graph_2]] - code - tests/shape_fingerprint_test.cpp
+- [[graph_1]] - code - tests/shape_fingerprint_test.cpp
 - [[i_]] - code - tests/shape_fingerprint_test.cpp
 - [[p__3]] - code - tests/shape_fingerprint_test.cpp
 - [[pair_4]] - code
@@ -43,9 +43,9 @@ Where its members come from:
 - [[placed()_1]] - code - tests/shape_fingerprint_test.cpp
 - [[root_4]] - code - tests/shape_fingerprint_test.cpp
 - [[size_t_29]] - code
-- [[string_64]] - code
+- [[string_60]] - code
 - [[text__1]] - code - tests/shape_fingerprint_test.cpp
-- [[vector_60]] - code
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,12 +56,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[TEST()_16]] - degree 14, connects to 3 communities
+- [[TEST()_15]] - degree 14, connects to 3 communities
 - [[placed()_1]] - degree 5, connects to 3 communities
 - [[Formula_1]] - degree 16, connects to 2 communities
 - [[Part_4]] - degree 8, connects to 2 communities

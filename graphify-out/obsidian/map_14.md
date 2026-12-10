@@ -19,6 +19,7 @@ tags:
 ## Connections
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
+- [[census.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[face_set_build.cpp]] - `imports` [EXTRACTED]

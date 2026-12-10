@@ -28,13 +28,13 @@ struct View {
 <!-- context:end -->
 
 ## Connections
-- [[Node_12]] - `references` [EXTRACTED]
+- [[Node_14]] - `references` [EXTRACTED]
 - [[Piece_6]] - `references` [EXTRACTED]
 - [[Side_14]] - `references` [EXTRACTED]
 - [[SideNode]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
 - [[ask()_2]] - `references` [EXTRACTED]
-- [[centre_4]] - `defines` [EXTRACTED]
+- [[centre_5]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[inside()_2]] - `references` [EXTRACTED]
 - [[look()_1]] - `references` [EXTRACTED]

@@ -37,6 +37,7 @@ def add(a, b):
 - [[fitted_closed_spline()]] - `calls` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[overlapping_boxes_solid()]] - `calls` [EXTRACTED]
 - [[sphere_bands_solid()]] - `calls` [EXTRACTED]
 - [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]

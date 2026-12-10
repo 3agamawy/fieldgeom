@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 197"
+community: "Community 88"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_88
 ---
 
 # EngineConfig
@@ -31,6 +31,9 @@ struct EngineConfig {
   // left once no more than that quarter is. What does not fit is taken a part of the space at a
   // time (GpuUse::groups), or left to the processor (GpuUse::needed).
   std::uint64_t gpu_memory = 0;
+  // Which solids of a loaded file are searched for a surface that passes through itself
+  // (face_set.crossing): every solid, or only those with freeform faces, the way before.
+  brep::OverlapCheck overlap_check = brep::OverlapCheck::All;
 };
 ```
 <!-- context:end -->
@@ -39,10 +42,12 @@ struct EngineConfig {
 - [[Engine_1]] - `references` [EXTRACTED]
 - [[EngineEngine()]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `references` [EXTRACTED]
+- [[OverlapCheck]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[gpu]] - `defines` [EXTRACTED]
-- [[gpu_memory]] - `defines` [EXTRACTED]
-- [[threads]] - `defines` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[gpu_1]] - `defines` [EXTRACTED]
+- [[gpu_memory_1]] - `defines` [EXTRACTED]
+- [[overlap_check_1]] - `defines` [EXTRACTED]
+- [[threads_6]] - `defines` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_88

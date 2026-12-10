@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 276"
+community: "Community 251"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_251
 ---
 
 # peak_memory_bytes()
@@ -42,6 +42,6 @@ std::uint64_t peak_memory_bytes() {
 ## Connections
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[run()_4]] - `calls` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/Community_251

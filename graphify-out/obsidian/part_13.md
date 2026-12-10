@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 35"
-location: "L55"
+community: "Community 268"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_268
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:55)
+in [[probe.cpp]] · [apps/fg/probe.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:103)
 
 ```cpp
-  NodeId part;
+  const io::Part* part = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Block]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_268

@@ -470,7 +470,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Builder_3]] - `contains` [EXTRACTED]
 - [[Counter_1]] - `contains` [EXTRACTED]
 - [[Numbers_1]] - `contains` [EXTRACTED]
@@ -497,6 +497,6 @@ Opening comment:
 - [[steps()_1]] - `contains` [EXTRACTED]
 - [[turned()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

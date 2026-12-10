@@ -48,14 +48,14 @@ struct Memory::Impl {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_15]] - `references` [EXTRACTED]
+- [[Curve_14]] - `references` [EXTRACTED]
 - [[Kept]] - `contains` [EXTRACTED]
 - [[Split]] - `references` [EXTRACTED]
 - [[cuts_1]] - `defines` [EXTRACTED]
 - [[meets]] - `defines` [EXTRACTED]
 - [[mutex_13]] - `defines` [EXTRACTED]
 - [[mutex_7]] - `references` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
+- [[string_67]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 - [[unordered_map_3]] - `references` [EXTRACTED]
 - [[vector_45]] - `references` [EXTRACTED]

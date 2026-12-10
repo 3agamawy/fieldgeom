@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Community 37"
-location: "L892"
+location: "L909"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:892-916](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:892)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:909-933](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:909)
 
 ```python
     """A ball in three faces of one sphere: below a level circle, between two, and above the

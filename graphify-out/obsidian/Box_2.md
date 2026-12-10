@@ -29,7 +29,7 @@ tags:
 - [[dot-cut()]] - `references` [EXTRACTED]
 - [[dot-grow()_3]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
-- [[hi_7]] - `defines` [EXTRACTED]
-- [[lo_7]] - `defines` [EXTRACTED]
+- [[hi_5]] - `defines` [EXTRACTED]
+- [[lo_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

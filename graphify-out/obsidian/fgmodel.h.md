@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h) · 29 lines
+File [apps/fg/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h) · 37 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Loading a model for a command, with the edits the command line asks for.
 ```
 
-> [!abstract]- Full source (29 lines)
+> [!abstract]- Full source (37 lines)
 > ```cpp
 > // Loading a model for a command, with the edits the command line asks for.
 > #pragma once
@@ -44,6 +45,14 @@ Opening comment:
 > inline constexpr const char* kSetUsage =
 >     "--set <name>=<value> gives a parameter of a shape file a new value before the field is "
 >     "built\n";
+>
+> // What `--overlap-check` takes, for the usage texts (api::EngineConfig::overlap_check).
+> inline constexpr const char* kOverlapUsage =
+>     "--overlap-check all|freeform: which solids are searched for a surface that passes through "
+>     "itself (default: all)\n";
+>
+> // Reads the value of `--overlap-check`: "all" or "freeform". False for anything else.
+> bool overlap_check(const std::string& text, brep::OverlapCheck& out);
 >
 > struct Model {
 >   std::shared_ptr<const api::Scene> scene;  // null: not loaded, and `err` says why
@@ -63,6 +72,7 @@ Opening comment:
 ## Connections
 - [[Memory_6]] - `imports` [EXTRACTED]
 - [[Model_1]] - `contains` [EXTRACTED]
+- [[cli.cpp]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
@@ -70,7 +80,7 @@ Opening comment:
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

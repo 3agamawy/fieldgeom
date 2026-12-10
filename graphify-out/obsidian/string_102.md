@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readercurve_at()]] - `references` [EXTRACTED]
+- [[Readeradd_occurrence()]] - `references` [EXTRACTED]
+- [[Readerproduct_name()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

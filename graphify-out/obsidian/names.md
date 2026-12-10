@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 149"
-location: "L95"
+community: "Community 182"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_182
 ---
 
 # names
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:95)
+in [[brick_fine.h]] · [include/fieldgeom/brep/brick_fine.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h:25)
 
 ```cpp
-  std::vector<std::string> names;  // every distinct keyword and enumeration value, upper case
+  const std::uint32_t* face_at;  // by a face's name: which of parts.faces it is, or kNoFace
+  std::uint32_t names;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `defines` [EXTRACTED]
+- [[Fine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_182

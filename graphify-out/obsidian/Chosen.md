@@ -59,11 +59,11 @@ struct Chosen {
 - [[dot-report()_1]] - `method` [EXTRACTED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
-- [[GpuUse_6]] - `references` [EXTRACTED]
+- [[GpuUse_7]] - `references` [EXTRACTED]
 - [[before_3]] - `defines` [EXTRACTED]
 - [[card_1]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[evaluator_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_29]] - `references` [EXTRACTED]
+- [[shared_ptr_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

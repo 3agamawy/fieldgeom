@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 858 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 859 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
-> [!abstract]- Full source (858 lines)
+> [!abstract]- Full source (859 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -390,6 +391,7 @@ Recent commits:
 >     e.threads = std::max(1U, c.threads);
 >     e.gpu = c.gpu;
 >     e.gpu_memory = c.gpu_memory;
+>     e.overlap_check = c.overlap_check;
 >     engine = api::Engine::create(e);
 >     routes();
 >   }
@@ -898,7 +900,7 @@ Recent commits:
 - [[dot-stop()]] - `contains` [EXTRACTED]
 - [[dot-url()]] - `contains` [EXTRACTED]
 - [[dot-wait()_1]] - `contains` [EXTRACTED]
-- [[Fingerprint_6]] - `imports` [EXTRACTED]
+- [[Fingerprint_5]] - `imports` [EXTRACTED]
 - [[Model_2]] - `contains` [EXTRACTED]
 - [[Refused_2]] - `contains` [EXTRACTED]
 - [[ServiceService()]] - `contains` [EXTRACTED]
@@ -935,14 +937,14 @@ Recent commits:
 - [[service.h]] - `imports` [EXTRACTED]
 - [[singles()]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
 - [[surface_pack()]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vec()]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_json()]] - `contains` [EXTRACTED]
 

@@ -101,7 +101,7 @@ Recent commits:
 - [[Diagnosticscount()]] - `contains` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[to_string()_1]] - `contains` [EXTRACTED]
+- [[to_string()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

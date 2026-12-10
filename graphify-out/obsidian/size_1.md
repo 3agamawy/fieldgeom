@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 106"
-location: "L550"
+community: "Community 14"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_14
 ---
 
 # size
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:550](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:550)
+in [[prim_support.h]] · [tests/prim_support.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:32)
 
 ```cpp
-  float* to;  // null: only count
-  std::uint32_t size;
+  double size;  // roughly how far the surface reaches from the origin
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sink]] - `defines` [EXTRACTED]
+- [[Case]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_14

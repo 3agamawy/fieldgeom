@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 189"
-location: "L84"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:84)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:87)
 
 ```cpp
     // Whether the foot lies inside its face cannot be told, and the face is near: an edge or a

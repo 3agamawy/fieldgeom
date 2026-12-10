@@ -33,7 +33,7 @@ in [[shape.cpp]] · [src/graph/shape.cpp:273](vscode://file/C:/Users/3agamawy/fi
 - [[dot-fail()_1]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
-- [[string_35]] - `references` [EXTRACTED]
-- [[uint64_t_15]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[uint64_t_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

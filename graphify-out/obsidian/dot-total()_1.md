@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 324"
+community: "Community 80"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_80
 ---
 
 # .total()
@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[ReferenceCount]] - `method` [EXTRACTED]
-- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[uint64_t_47]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_80

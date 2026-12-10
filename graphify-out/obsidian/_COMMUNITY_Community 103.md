@@ -22,7 +22,7 @@ Where its members come from:
 - [[BoxPart]] - code - src/mesh/elements.h
 - [[Element]] - code - src/mesh/elements.h
 - [[Elements]] - code - src/mesh/elements.h
-- [[Kind_4]] - code - src/mesh/elements.h
+- [[Kind_5]] - code - src/mesh/elements.h
 - [[Place_3]] - code - src/mesh/elements.h
 - [[Plane_1]] - code - src/mesh/elements.h
 - [[Segment]] - code - src/mesh/elements.h
@@ -50,8 +50,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 327]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 22]]

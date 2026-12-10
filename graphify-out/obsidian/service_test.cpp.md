@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 658 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 685 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `bc8ab78ba` · service test: keep the answer a pointer points into
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
@@ -33,7 +34,7 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (658 lines)
+> [!abstract]- Full source (685 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
@@ -373,6 +374,33 @@ Opening comment:
 >   }
 > }
 >
+> // --overlap-check (plans/P6.md, item 4): the service gives its choice to the engine.
+> // box_overlapping.stp holds two boxes in one shell, with exact faces only.
+> class ServiceFreeformCheckTest : public ServiceTest {
+>  protected:
+>   void configure(fg::service::Config& config) override {
+>     config.overlap_check = fg::brep::OverlapCheck::Freeform;
+>   }
+> };
+>
+> std::size_t crossings(const JsonValue& view) {
+>   std::size_t n = 0;
+>   for (const JsonValue& d : view.get("field")->get("diagnostics")->items) {
+>     n += d.get("code")->text == "face_set.crossing" ? 1 : 0;
+>   }
+>   return n;
+> }
+>
+> TEST_F(ServiceTest, EverySolidIsSearchedForASurfaceThroughItself) {
+>   const std::string id = load("box_overlapping.stp");
+>   EXPECT_EQ(crossings(parse(get("/models/" + id + "/view"))), 1U);
+> }
+>
+> TEST_F(ServiceFreeformCheckTest, OnlyFreeformSolidsAreSearchedWhenSoConfigured) {
+>   const std::string id = load("box_overlapping.stp");
+>   EXPECT_EQ(crossings(parse(get("/models/" + id + "/view"))), 0U);
+> }
+>
 > // plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its
 > // edge, its faces and its gap, loosest first.
 > // The numbers of a picked face are the generator's (tools/gen_step_fixtures.py), at full precision
@@ -699,6 +727,7 @@ Opening comment:
 ## Connections
 - [[Memory_6]] - `imports` [EXTRACTED]
 - [[ServiceCardTest]] - `contains` [EXTRACTED]
+- [[ServiceFreeformCheckTest]] - `contains` [EXTRACTED]
 - [[ServiceTest]] - `contains` [EXTRACTED]
 - [[TEST()_21]] - `contains` [EXTRACTED]
 - [[TEST_F()]] - `contains` [EXTRACTED]
@@ -708,6 +737,7 @@ Opening comment:
 - [[bricks_of()]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[crossings()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
@@ -727,11 +757,11 @@ Opening comment:
 - [[service.h]] - `imports` [EXTRACTED]
 - [[slurp()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[step()_1]] - `contains` [EXTRACTED]
+- [[step()]] - `contains` [EXTRACTED]
 - [[stl()]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[unpack()_1]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

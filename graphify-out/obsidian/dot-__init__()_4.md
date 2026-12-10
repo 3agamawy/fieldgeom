@@ -1,12 +1,12 @@
 ---
-source_file: "tools/express_attrs.py"
+source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 173"
-location: "L56"
+community: "Community 143"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_143
 ---
 
 # .__init__()
@@ -14,18 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:89](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:89)
 
 ```python
-    def __init__(self, name):
-        self.name = name
-        self.supertypes = []
-        self.own = []        # (attribute name, optional flag, type text)
-        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
+    def __init__(self, handle):
+        self._handle = handle
+        box = np.zeros(6)
+        text = c.create_string_buffer(_ROOM)
+        length = _lib.fg_scene_about(handle, box.ctypes.data, text, _ROOM)
+        if length >= _ROOM:
+            text = c.create_string_buffer(length + 1)
+            _lib.fg_scene_about(handle, box.ctypes.data, text, length + 1)
+        about = json.loads(_said(text))
+        self.box = box.reshape(2, 3)
+        self.is_design = about["design"]
+        self.sizes = about["sizes"]
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Entity]] - `method` [EXTRACTED]
+- [[Scene_2]] - `method` [EXTRACTED]
+- [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_143

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "Community 173"
+community: "Community 16"
 location: "L14"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_16
 ---
 
 # Rule 2: every tolerance is derived, not chosen
@@ -24,4 +24,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:14](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Test rules (seven)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_173
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

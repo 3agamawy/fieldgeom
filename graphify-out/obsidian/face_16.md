@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 22"
-location: "L20"
+community: "Community 247"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_247
 ---
 
 # face
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:20)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:43)
 
 ```cpp
-  Vec3 normal;  // outward unit normal of the face there
   std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_2]] - `defines` [EXTRACTED]
+- [[PatchId]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_247

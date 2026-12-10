@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 282"
+community: "Community 68"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_68
 ---
 
 # collections
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[main()_8]] - `calls` [EXTRACTED]
+- [[main()_13]] - `calls` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_282
+#graphify/concept #graphify/EXTRACTED #community/Community_68

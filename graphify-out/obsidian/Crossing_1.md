@@ -32,11 +32,11 @@ struct Crossing {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[array_11]] - `references` [EXTRACTED]
-- [[cells_2]] - `defines` [EXTRACTED]
-- [[n_4]] - `defines` [EXTRACTED]
-- [[p_5]] - `defines` [EXTRACTED]
+- [[cells_1]] - `defines` [EXTRACTED]
+- [[n_3]] - `defines` [EXTRACTED]
+- [[p_4]] - `defines` [EXTRACTED]
 - [[patch_7]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_298

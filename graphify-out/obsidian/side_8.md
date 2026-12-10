@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L88"
+location: "L675"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:88)
+in [[patch.cpp]] · [src/brep/patch.cpp:675](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:675)
 
 ```cpp
-  // +1: the point is on the side the surface's normal points to. -1: on the other side.
-  // 0: not certain.
-  int side = 0;
+    int side;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFoot]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

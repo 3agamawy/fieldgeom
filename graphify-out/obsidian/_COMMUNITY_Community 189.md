@@ -38,11 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 197]]
 - 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[LeftBy]] - degree 17, connects to 2 communities
+- [[LeftBy]] - degree 17, connects to 3 communities
 - [[GpuUseLeftByoperator+=()]] - degree 3, connects to 1 community
 - [[each()]] - degree 3, connects to 1 community

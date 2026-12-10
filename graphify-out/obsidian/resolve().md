@@ -59,7 +59,7 @@ Resolved resolve(const Features& features, const Graph& graph, const FaceRef& re
 
 ## Connections
 - [[FaceRef]] - `references` [EXTRACTED]
-- [[Features_5]] - `references` [EXTRACTED]
+- [[Features_6]] - `references` [EXTRACTED]
 - [[Features]] - `references` [INFERRED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Resolved]] - `references` [EXTRACTED]

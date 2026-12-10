@@ -51,8 +51,8 @@ struct Diagnostic {
 - [[line_6]] - `defines` [EXTRACTED]
 - [[message_1]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_79]] - `references` [EXTRACTED]
-- [[uint32_t_60]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
+- [[uint32_t_58]] - `references` [EXTRACTED]
 - [[uint64_t_30]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
 

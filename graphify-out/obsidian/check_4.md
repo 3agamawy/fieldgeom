@@ -20,6 +20,7 @@ tags:
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]

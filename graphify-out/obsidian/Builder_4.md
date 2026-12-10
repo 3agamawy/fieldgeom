@@ -19,7 +19,8 @@ in [[scene.cpp]] · [src/api/scene.cpp:23](vscode://file/C:/Users/3agamawy/field
 ```cpp
 class Builder {
  public:
-  Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
+  Builder(Scene& scene, JobContext& job, const brep::FaceSetOptions& options)
+      : s_(scene), job_(job), options_(options) {}
 
   // False: the job was cancelled.
   bool run() {
@@ -76,7 +77,8 @@ class Builder {
         solid.part = static_cast<std::uint32_t>(p);
         solid.solid = static_cast<std::uint32_t>(k);
         // With the gap of each edge, so that a bound holds only those that matter where it is.
-        solid.set = brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics);
+        solid.set =
+            brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics, options_);
         const brep::FaceSetInfo& info = solid.set->info();
         const bool exact =
             info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;
@@ -95,10 +97,8 @@ class Builder {
     if (inputs.empty()) return {};
     if (inputs.size() == 1) return inputs[0];
     return s_.graph.add(Kind::Union, std::span<const NodeId>(inputs),
-                        std::span<const graph::Scalar>(), name);
-  }
 ```
-*… 113 more lines: [src/api/scene.cpp:23-215](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)*
+*… 116 more lines: [src/api/scene.cpp:23-218](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)*
 <!-- context:end -->
 
 ## Connections
@@ -112,16 +112,18 @@ class Builder {
 - [[dot-unite()]] - `method` [EXTRACTED]
 - [[dot-usable()]] - `method` [EXTRACTED]
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
+- [[FaceSetOptions]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_28]] - `references` [EXTRACTED]
+- [[Scene_16]] - `references` [EXTRACTED]
+- [[options__2]] - `defines` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
 - [[placed__1]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_79]] - `references` [EXTRACTED]
-- [[uint64_t_45]] - `references` [EXTRACTED]
-- [[vector_111]] - `references` [EXTRACTED]
+- [[uint64_t_44]] - `references` [EXTRACTED]
+- [[vector_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

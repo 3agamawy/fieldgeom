@@ -1,11 +1,11 @@
 ---
 type: community
-members: 72
+members: 76
 ---
 
 # Community 3
 
-**Members:** 72 nodes
+**Members:** 76 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,17 +15,20 @@ Where its members come from:
 
 ## Members
 - [[A project is saved as canonical JSON plus resources named by content hash]] - concept - docs/ARCHITECTURE.md
+- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
+- [[B2 Node.js with npm install, before P4]] - concept - docs/OPEN_QUESTIONS.md
 - [[Client bindings (Python fieldgeom, P2) nanobind wrappers over the facade]] - concept - docs/ARCHITECTURE.md
 - [[Client cli (fg executable, P1)]] - concept - docs/ARCHITECTURE.md
 - [[Client service (fg_service executable, P4) HTTP and event stream over the facade]] - concept - docs/ARCHITECTURE.md
 - [[Client web (TypeScript browser UI, P4) uses the service protocol only]] - concept - docs/ARCHITECTURE.md
 - [[Commands, revisions, undo and redo every change is a command that produces a new immutable revision]] - rationale - docs/ARCHITECTURE.md
 - [[Data-model sketches of later records Selection, Sketch, Feature, Stock, Setup, Tool, Operation, Toolpath, Post, Machine, Drawing, InspectionPlan]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Deferred until the user says go P4, P5, P6 and the Python bindings]] - concept - docs/COST_PLAN.md
 - [[Edits are commands on the field graph (undo, redo, history)]] - concept - docs/PROJECT_BRIEF.md
 - [[Engine API (section 12) what product-ready from day one means in code]] - concept - docs/ARCHITECTURE.md
 - [[Every record refers to geometry by node id or PatchId, never by a copy]] - rationale - docs/PRODUCT_ROADMAP.md
 - [[Field graph (section 3) nodes, parameters and ids]] - concept - docs/ARCHITECTURE.md
-- [[GoogleTest cases are discovered by CTest and labelled unit]] - concept - tests/CMakeLists.txt
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
 - [[H7 an imported solid is named in a shape file by its content id, and its data is not stored yet]] - rationale - docs/DECISIONS.md
 - [[Hook P4 a versioned service protocol; picking returns PatchId and ElementRef; the UI keeps no model state]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Importers and exporters are plugins behind interfaces]] - concept - docs/PROJECT_BRIEF.md
@@ -52,14 +55,17 @@ Where its members come from:
 - [[Module rules graph is pure data; step knows nothing about fields; clients contain no geometry code]] - rationale - docs/ARCHITECTURE.md
 - [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - concept - docs/ARCHITECTURE.md
 - [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - concept - docs/ARCHITECTURE.md
+- [[Node.js and npm are not installed; needed for P4]] - concept - docs/ENVIRONMENT.md
 - [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
 - [[P1.12 real files (37 public files and two of the user's)]] - concept - docs/TASKS.md
+- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
 - [[P1.2 exchange-file parser, tests first]] - concept - docs/TASKS.md
 - [[P1.3 damaged-input and random-corruption tests]] - concept - docs/TASKS.md
 - [[P1.4 test-file generator and the 38 generated models]] - concept - docs/TASKS.md
 - [[P1.7 validation and measured tolerance]] - concept - docs/TASKS.md
 - [[P1.8 assemblies]] - concept - docs/TASKS.md
 - [[P1 STEP reader (own, read-only)]] - concept - docs/PROJECT_BRIEF.md
+- [[P4 as drafted orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
 - [[P4 upload and viewer, the first client of the engine API]] - concept - docs/PROJECT_BRIEF.md
 - [[Part 2b, weaker than asked and not built no store for imported data, empty model tables in the page, fg inspect takes STEP only, no diff]] - concept - docs/reports/P2.md
 - [[Product-ready from day one the engine and the app are separate]] - rationale - docs/PROJECT_BRIEF.md
@@ -75,17 +81,15 @@ Where its members come from:
 - [[S7 the STEP reader produces neutral B-rep data (fgbrep) and knows nothing about fields]] - rationale - docs/DECISIONS.md
 - [[S9 imported data is stored beside the project by content hash, not inside the graph]] - rationale - docs/DECISIONS.md
 - [[STL is the second importer (P4) a triangle mesh is a face set of planar faces]] - concept - docs/ARCHITECTURE.md
+- [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
 - [[Service interface (section 12.6) versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash]] - concept - docs/ARCHITECTURE.md
 - [[Stable, versioned engine API (C++, Python, service interface)]] - concept - docs/PROJECT_BRIEF.md
+- [[Step 3 finish the view]] - concept - docs/COST_PLAN.md
 - [[Structure decisions (S1 to S9)]] - concept - docs/DECISIONS.md
-- [[T4 property tests use a small in-house seeded generator]] - rationale - docs/DECISIONS.md
 - [[Test layering which module may include which]] - concept - tests/CMakeLists.txt
-- [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - concept - docs/specs/TEST_PLAN.md
 - [[The Graph is a value an edit returns a new version and old versions stay valid]] - rationale - docs/ARCHITECTURE.md
-- [[The browser draws and does not compute geometry picking and probing are ray casts in the engine]] - rationale - docs/ARCHITECTURE.md
-- [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - rationale - docs/ARCHITECTURE.md
+- [[The view (fg view) one self-contained offline HTML page per model under outview]] - concept - docs/COST_PLAN.md
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - concept - docs/PRODUCT_ROADMAP.md
-- [[testsCMakeLists.txt]] - document - tests/CMakeLists.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,46 +99,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 33]]
-- 13 edges to [[_COMMUNITY_Community 92]]
-- 10 edges to [[_COMMUNITY_Community 168]]
-- 8 edges to [[_COMMUNITY_Community 204]]
+- 19 edges to [[_COMMUNITY_Community 204]]
+- 15 edges to [[_COMMUNITY_Community 168]]
+- 8 edges to [[_COMMUNITY_Community 92]]
 - 7 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 7 edges to [[_COMMUNITY_Community 84]]
+- 6 edges to [[_COMMUNITY_Community 256]]
+- 6 edges to [[_COMMUNITY_Community 173]]
+- 6 edges to [[_COMMUNITY_Community 36]]
 - 4 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 173]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 284]]
-- 3 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 2]]
 - 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 185]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 314]]
+- 2 edges to [[_COMMUNITY_Community 280]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 331]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 267]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[P1 STEP reader (own, read-only)]] - degree 29, connects to 14 communities
-- [[P4 upload and viewer, the first client of the engine API]] - degree 23, connects to 7 communities
-- [[testsCMakeLists.txt]] - degree 7, connects to 5 communities
+- [[P1 STEP reader (own, read-only)]] - degree 29, connects to 11 communities
+- [[P4 upload and viewer, the first client of the engine API]] - degree 23, connects to 5 communities
+- [[The view (fg view) one self-contained offline HTML page per model under outview]] - degree 9, connects to 5 communities
 - [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - degree 9, connects to 4 communities
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - degree 8, connects to 4 communities

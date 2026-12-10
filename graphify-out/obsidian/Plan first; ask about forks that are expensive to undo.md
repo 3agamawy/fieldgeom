@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 173"
+community: "Community 16"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_16
 ---
 
 # Plan first; ask about forks that are expensive to undo
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:95](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_173
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

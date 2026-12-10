@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Graphadd()]] - `references` [EXTRACTED]
+- [[dot-nodes()]] - `references` [EXTRACTED]
+- [[dot-params()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

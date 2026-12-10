@@ -27,10 +27,10 @@ struct NearestFace {
 
 ## Connections
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[distance]] - `defines` [EXTRACTED]
-- [[face_10]] - `defines` [EXTRACTED]
+- [[distance_1]] - `defines` [EXTRACTED]
+- [[face_9]] - `defines` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
 - [[other_1]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

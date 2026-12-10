@@ -31,6 +31,6 @@ tags:
 - [[dot-stand()]] - `calls` [INFERRED]
 - [[dot-take()_5]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

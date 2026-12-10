@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 230"
-location: "L48"
+community: "Community 129"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_129
 ---
 
 # Service
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service` · in [[service.h]] · [apps/service/service.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:48)
+`fg::service::Service` · in [[service.h]] · [apps/service/service.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:53)
 
 ```cpp
 class Service {
@@ -50,10 +50,10 @@ class Service {
 - [[dot-stop()]] - `method` [EXTRACTED]
 - [[dot-url()]] - `method` [EXTRACTED]
 - [[dot-wait()_1]] - `method` [EXTRACTED]
-- [[Impl_1]] - `references` [EXTRACTED]
+- [[Impl]] - `references` [EXTRACTED]
 - [[ServiceTest]] - `references` [EXTRACTED]
 - [[impl_]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_8]] - `references` [EXTRACTED]
+- [[unique_ptr_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_129

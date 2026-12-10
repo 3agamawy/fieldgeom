@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
-location: "L1406"
+community: "Community 199"
+location: "L1423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_199
 ---
 
 # .finish()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1406](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1406)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1423](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1423)
 
 ```python
     def finish(self):
@@ -33,6 +33,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1406](vscode://file/C
 
 ## Connections
 - [[Out]] - `method` [EXTRACTED]
-- [[main()_13]] - `calls` [INFERRED]
+- [[main()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_199

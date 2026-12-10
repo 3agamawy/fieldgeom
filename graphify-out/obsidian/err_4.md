@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 299"
-location: "L33"
+community: "Community 295"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_295
 ---
 
 # err
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:33)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:62)
 
 ```cpp
-  float err;
+  std::string out, err;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_1]] - `defines` [EXTRACTED]
+- [[Ran]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_295

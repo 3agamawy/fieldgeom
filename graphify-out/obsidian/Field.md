@@ -114,11 +114,11 @@ class Field {
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Memory_3]] - `contains` [EXTRACTED]
 - [[certified_]] - `defines` [EXTRACTED]
-- [[function_7]] - `references` [EXTRACTED]
+- [[function_8]] - `references` [EXTRACTED]
 - [[on_piece]] - `defines` [EXTRACTED]
 - [[piece_]] - `defines` [EXTRACTED]
 - [[plain_]] - `defines` [EXTRACTED]
-- [[size_t_34]] - `references` [EXTRACTED]
+- [[size_t_33]] - `references` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

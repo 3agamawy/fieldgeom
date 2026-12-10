@@ -49,7 +49,7 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
-- [[FaceSet_21]] - `references` [EXTRACTED]
+- [[FaceSet_20]] - `references` [EXTRACTED]
 - [[brick_tables()]] - `calls` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[bricks_of()_1]] - `calls` [INFERRED]

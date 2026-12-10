@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 211
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Foot_1]] - code - include/fieldgeom/prim/formula.h
-- [[Near_1]] - code - include/fieldgeom/prim/formula.h
-- [[V]] - code - include/fieldgeom/prim/formula.h
-- [[at_13]] - code - include/fieldgeom/prim/formula.h
-- [[e_2]] - code - include/fieldgeom/prim/formula.h
-- [[face_13]] - code - include/fieldgeom/prim/formula.h
-- [[face_14]] - code - include/fieldgeom/prim/formula.h
-- [[hair]] - code - include/fieldgeom/prim/formula.h
-- [[out_5]] - code - include/fieldgeom/prim/formula.h
-- [[sum()]] - code - include/fieldgeom/prim/formula.h
-- [[to_2]] - code - include/fieldgeom/prim/formula.h
-- [[x_13]] - code - include/fieldgeom/prim/formula.h
-- [[y_10]] - code - include/fieldgeom/prim/formula.h
-- [[z_10]] - code - include/fieldgeom/prim/formula.h
+- [[dot-Quick()]] - code - tests/boundary_test.cpp
+- [[dot-ask()_1]] - code - tests/boundary_test.cpp
+- [[dot-view()_1]] - code - include/fieldgeom/compile/formula.h
+- [[Sample_13]] - code
+- [[View_9]] - code
+- [[design()]] - code - tests/boundary_test.cpp
+- [[shared_ptr_18]] - code
+- [[string_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,14 +31,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 163]]
-- 10 edges to [[_COMMUNITY_Community 147]]
-- 4 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 288]]
-- 1 edge to [[_COMMUNITY_Community 253]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 195]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 288]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[V]] - degree 29, connects to 4 communities
-- [[Near_1]] - degree 7, connects to 2 communities
-- [[Foot_1]] - degree 6, connects to 2 communities
-- [[sum()]] - degree 3, connects to 2 communities
+- [[dot-view()_1]] - degree 6, connects to 3 communities
+- [[design()]] - degree 5, connects to 3 communities
+- [[dot-Quick()]] - degree 4, connects to 3 communities
+- [[dot-ask()_1]] - degree 5, connects to 2 communities
+- [[string_40]] - degree 3, connects to 1 community

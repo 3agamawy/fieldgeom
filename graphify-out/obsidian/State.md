@@ -58,10 +58,10 @@ struct State {
 ## Connections
 - [[dot-add()_4]] - `method` [EXTRACTED]
 - [[best]] - `defines` [EXTRACTED]
-- [[count_12]] - `defines` [EXTRACTED]
+- [[count_13]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[hi_18]] - `defines` [EXTRACTED]
-- [[lo_19]] - `defines` [EXTRACTED]
+- [[hi_17]] - `defines` [EXTRACTED]
+- [[lo_18]] - `defines` [EXTRACTED]
 - [[look()_1]] - `references` [EXTRACTED]
 - [[open_6]] - `defines` [EXTRACTED]
 - [[side_17]] - `defines` [EXTRACTED]

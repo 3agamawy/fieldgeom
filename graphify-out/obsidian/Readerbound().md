@@ -115,7 +115,7 @@ bool Reader::bound(Inst b, Inst face_inst, bool flip, brep::Face& face, std::uin
 - [[dot-use()_7]] - `calls` [EXTRACTED]
 - [[dot-vertex()]] - `calls` [EXTRACTED]
 - [[Face_34]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_77]] - `references` [EXTRACTED]

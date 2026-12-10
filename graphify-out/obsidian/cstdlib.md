@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 225"
+community: "Community 256"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_256
 ---
 
 # cstdlib
@@ -19,6 +19,7 @@ tags:
 ## Connections
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
+- [[census.cpp]] - `imports` [EXTRACTED]
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[draw_check.cpp]] - `imports` [EXTRACTED]
@@ -36,4 +37,4 @@ tags:
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_225
+#graphify/concept #graphify/EXTRACTED #community/Community_256

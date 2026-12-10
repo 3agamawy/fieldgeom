@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Community 270
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
-- [[dot-ok()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-operator=()_6]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_4]] - code - include/fieldgeom/io/source.h
-- [[FileSource]] - code - include/fieldgeom/io/source.h
-- [[file_]] - code - include/fieldgeom/io/source.h
-- [[uint64_t_24]] - code
+- [[Face_21]] - code
+- [[Model_20]] - code
+- [[Surface_17]] - code
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[is_exact()]] - code - src/brep/model.cpp
+- [[is_freeform()]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,11 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 215]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[FileSource]] - degree 13, connects to 4 communities
-- [[dot-size()_4]] - degree 3, connects to 1 community
+- [[is_freeform()]] - degree 9, connects to 4 communities
+- [[brepmodel.cpp]] - degree 5, connects to 3 communities
+- [[is_exact()]] - degree 10, connects to 2 communities

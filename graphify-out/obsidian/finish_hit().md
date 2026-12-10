@@ -65,6 +65,6 @@ double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best
 - [[box_distance()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `calls` [INFERRED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[near_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

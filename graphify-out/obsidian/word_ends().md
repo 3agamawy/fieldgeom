@@ -44,7 +44,7 @@ std::vector<std::uint32_t> word_ends(const Bricks& whole) {
 - [[part_bricks()]] - `calls` [EXTRACTED]
 - [[part_bytes()]] - `calls` [EXTRACTED]
 - [[split_bricks()]] - `calls` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

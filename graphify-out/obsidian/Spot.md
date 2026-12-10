@@ -24,7 +24,7 @@ struct Spot {
 <!-- context:end -->
 
 ## Connections
-- [[at_24]] - `defines` [EXTRACTED]
+- [[at_25]] - `defines` [EXTRACTED]
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[u_5]] - `defines` [EXTRACTED]

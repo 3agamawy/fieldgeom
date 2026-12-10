@@ -39,7 +39,7 @@ struct PatchCrossing {
 - [[at_10]] - `defines` [EXTRACTED]
 - [[in_3]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[side_10]] - `defines` [EXTRACTED]
+- [[side_9]] - `defines` [EXTRACTED]
 - [[t_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

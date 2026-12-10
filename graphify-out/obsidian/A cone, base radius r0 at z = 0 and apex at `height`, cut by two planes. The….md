@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Community 23"
-location: "L856"
+location: "L873"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:856-880](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:856)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:873-897](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:873)
 
 ```python
     """A cone, base radius r0 at z = 0 and apex at `height`, cut by two planes. The plane x = d

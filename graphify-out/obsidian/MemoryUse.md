@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 197"
-location: "L55"
+community: "Community 259"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_259
 ---
 
 # MemoryUse
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::MemoryUse` · in [[engine.h]] · [include/fieldgeom/api/engine.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:55)
+`fg::api::MemoryUse` · in [[engine.h]] · [include/fieldgeom/api/engine.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:58)
 
 ```cpp
 // The memory the engine gives to the bricks of the open scenes on the card.
@@ -29,9 +29,9 @@ struct MemoryUse {
 ## Connections
 - [[allowed]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[from_2]] - `defines` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
-- [[used_1]] - `defines` [EXTRACTED]
+- [[from_3]] - `defines` [EXTRACTED]
+- [[string_64]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[used_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_259

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 197"
-location: "L98"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:98)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:101)
 
 ```cpp
   // Not used because its bricks did not fit in the memory left for them: the bytes they would

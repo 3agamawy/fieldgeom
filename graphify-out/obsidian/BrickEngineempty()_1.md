@@ -35,7 +35,7 @@ std::unique_ptr<BrickEngine> BrickEngine::empty(std::string& why, int device) {
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

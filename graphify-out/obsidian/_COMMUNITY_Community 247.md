@@ -20,21 +20,21 @@ Where its members come from:
 - [[PatchTable]] - code - apps/fg/view.h
 - [[PatchTableindex()]] - code - apps/fg/view_slices.cpp
 - [[Sheet]] - code - src/mesh/surface.cpp
-- [[count_8]] - code - src/mesh/surface.cpp
-- [[face_18]] - code - include/fieldgeom/eval/evaluator.h
+- [[count_9]] - code - src/mesh/surface.cpp
+- [[face_16]] - code - include/fieldgeom/eval/evaluator.h
 - [[flat_1]] - code - src/mesh/surface.cpp
 - [[instance_3]] - code - include/fieldgeom/eval/evaluator.h
 - [[map_7]] - code
-- [[n_2]] - code - src/mesh/surface.cpp
-- [[node_8]] - code - include/fieldgeom/eval/evaluator.h
-- [[p_4]] - code - src/mesh/surface.cpp
+- [[n_1]] - code - src/mesh/surface.cpp
+- [[node_10]] - code - include/fieldgeom/eval/evaluator.h
+- [[p_3]] - code - src/mesh/surface.cpp
 - [[patch_6]] - code - src/mesh/surface.cpp
 - [[tuple_1]] - code
-- [[uint32_t_44]] - code
-- [[uint32_t_45]] - code
+- [[uint32_t_42]] - code
+- [[uint32_t_43]] - code
 - [[uint64_t_22]] - code
 - [[uint64_t_23]] - code
-- [[vector_56]] - code
+- [[vector_57]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,19 +49,19 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 290]]
 - 1 edge to [[_COMMUNITY_Community 266]]
 - 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 235]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 298]]
 - 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Community 311]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 327]]
 - 1 edge to [[_COMMUNITY_Community 201]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
@@ -69,5 +69,5 @@ SORT file.name ASC
 - [[PatchId]] - degree 21, connects to 12 communities
 - [[PatchTable]] - degree 12, connects to 3 communities
 - [[Sheet]] - degree 11, connects to 3 communities
-- [[vector_56]] - degree 4, connects to 2 communities
+- [[vector_57]] - degree 4, connects to 2 communities
 - [[PatchTableindex()]] - degree 4, connects to 1 community

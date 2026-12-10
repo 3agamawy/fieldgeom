@@ -31,7 +31,7 @@ struct Loop {
 - [[Face]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[coedges_1]] - `defines` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 - [[vector_47]] - `references` [EXTRACTED]
 - [[vertex_3]] - `defines` [EXTRACTED]
 

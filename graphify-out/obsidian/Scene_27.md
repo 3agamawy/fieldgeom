@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "python/native.cpp"
 type: "code"
-community: "Community 75"
+community: "Community 85"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_85
 ---
 
 # Scene
@@ -13,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[native.cpp]] · [python/native.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:32)
+
+```cpp
+using Scene = std::shared_ptr<const api::Scene>;
+```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_34]] - `references` [EXTRACTED]
+- [[native.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_85

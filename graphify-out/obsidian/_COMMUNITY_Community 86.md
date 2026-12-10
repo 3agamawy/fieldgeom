@@ -49,13 +49,14 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_Community 133]]
 - 11 edges to [[_COMMUNITY_Community 140]]
 - 6 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 223]]
 - 4 edges to [[_COMMUNITY_Community 296]]
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 182]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 321]]
 - 2 edges to [[_COMMUNITY_Community 308]]
 - 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 208]]
 - 1 edge to [[_COMMUNITY_Community 203]]
 - 1 edge to [[_COMMUNITY_Community 340]]
@@ -66,10 +67,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[brick_kernel.h]] - degree 43, connects to 19 communities
+- [[brick_kernel.h]] - degree 43, connects to 21 communities
 - [[evaluate()_5]] - degree 20, connects to 6 communities
 - [[vote()]] - degree 11, connects to 4 communities
 - [[settle_side()]] - degree 8, connects to 4 communities

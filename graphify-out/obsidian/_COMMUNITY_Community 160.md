@@ -22,7 +22,7 @@ Where its members come from:
 - [[own]] - code - include/fieldgeom/brep/brick_tree.h
 - [[q_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[told_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[upper_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[upper_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[wide]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)

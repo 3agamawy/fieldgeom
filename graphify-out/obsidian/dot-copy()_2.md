@@ -26,7 +26,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:714](vscode://file/C:/User
 
 ## Connections
 - [[OnThreads]] - `method` [EXTRACTED]
-- [[size_t_44]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

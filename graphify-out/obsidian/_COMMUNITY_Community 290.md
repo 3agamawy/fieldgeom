@@ -18,14 +18,14 @@ Where its members come from:
 - [[dot-linear()]] - code - apps/service/face.cpp
 - [[dot-point()]] - code - apps/service/face.cpp
 - [[dot-way()]] - code - apps/service/face.cpp
-- [[Curve_16]] - code
-- [[Edge_15]] - code
-- [[Face_25]] - code
-- [[Model_23]] - code
-- [[Scene_18]] - code
-- [[Surface_17]] - code
+- [[Curve_15]] - code
+- [[Edge_14]] - code
+- [[Face_26]] - code
+- [[Model_21]] - code
+- [[Scene_19]] - code
+- [[Surface_18]] - code
 - [[ToModel]] - code - apps/service/face.cpp
-- [[a_5]] - code - apps/service/face.cpp
+- [[a_6]] - code - apps/service/face.cpp
 - [[axis_json()]] - code - apps/service/face.cpp
 - [[cone_ends()]] - code - apps/service/face.cpp
 - [[curve_of()]] - code - apps/service/face.cpp
@@ -49,7 +49,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 225]]
 - 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 327]]
 - 2 edges to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L1453"
+location: "L1542"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1453](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1453)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1542](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1542)
 
 ```cpp
 // The largest gap of a face's edges and vertices, as brep::check measured them. Infinite where
@@ -48,9 +48,9 @@ double face_gap(const Model& m, const ModelCheck& c, std::uint32_t face) {
 
 ## Connections
 - [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

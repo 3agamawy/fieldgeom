@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 23"
-location: "L748"
+location: "L765"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:748](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:748)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:765](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:765)
 
 ```python
 def wedge_solid(name):

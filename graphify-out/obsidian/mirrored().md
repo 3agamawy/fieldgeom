@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Community 178"
+community: "Diagnostics Counts"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Diagnostics_Counts
 ---
 
 # mirrored()
@@ -54,8 +54,8 @@ Model mirrored(Model m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_17]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [EXTRACTED]
+- [[Model_27]] - `references` [EXTRACTED]
+- [[TEST()_25]] - `calls` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

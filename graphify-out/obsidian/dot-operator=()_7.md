@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 230"
-location: "L53"
+community: "Community 129"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_129
 ---
 
 # .operator=()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::operator=` · in [[service.h]] · [apps/service/service.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:53)
+`fg::service::Service::operator=` · in [[service.h]] · [apps/service/service.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:58)
 
 ```cpp
   Service& operator=(const Service&) = delete;
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[Service]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_129

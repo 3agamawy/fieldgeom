@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 230"
-location: "L56"
+community: "Community 129"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_129
 ---
 
 # .wait()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::wait` · in [[service.h]] · [apps/service/service.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:56)
+`fg::service::Service::wait` · in [[service.h]] · [apps/service/service.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:61)
 
 ```cpp
   bool start();  // false: the port is taken. Answers come from threads of its own
   void wait();   // until somebody calls stop()
 ```
 
-Defined at [apps/service/service.cpp:827](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:827):
+Defined at [apps/service/service.cpp:828](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:828):
 
 ```cpp
 void Service::wait() {
@@ -34,4 +34,4 @@ void Service::wait() {
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_129

@@ -345,8 +345,8 @@ Opening comment:
 ## Connections
 - [[dot-for_each_ref()]] - `contains` [EXTRACTED]
 - [[Attrs]] - `contains` [EXTRACTED]
-- [[Inst_1]] - `contains` [EXTRACTED]
-- [[Model_13]] - `imports` [EXTRACTED]
+- [[Inst]] - `contains` [EXTRACTED]
+- [[Model_10]] - `imports` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -360,12 +360,12 @@ Opening comment:
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
 - [[reader_units.cpp]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]
 - [[unordered_map_5]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

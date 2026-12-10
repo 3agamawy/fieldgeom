@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 313"
+community: "Community 88"
 location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_313
+  - community/Community_88
 ---
 
 # ImportJob::Impl
@@ -30,8 +30,8 @@ struct ImportJob::Impl final : Job::Core {
 - [[Core_1]] - `inherits` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[result_4]] - `defines` [EXTRACTED]
+- [[result_7]] - `defines` [EXTRACTED]
 - [[source_10]] - `defines` [EXTRACTED]
-- [[unique_ptr_18]] - `references` [EXTRACTED]
+- [[unique_ptr_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_313
+#graphify/code #graphify/EXTRACTED #community/Community_88

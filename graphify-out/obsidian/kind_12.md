@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 21"
-location: "L113"
+community: "Community 159"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_159
 ---
 
 # kind
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:113)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:30)
 
 ```cpp
-  CurveKind kind = CurveKind::Unsupported;
+  float rest[3];  // what float32 leaves of `at`
+  std::uint32_t kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve_1]] - `defines` [EXTRACTED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_159

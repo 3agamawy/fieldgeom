@@ -27,10 +27,10 @@ struct Query {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_30]] - `references` [EXTRACTED]
+- [[TEST()_31]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_30]] - `defines` [EXTRACTED]
-- [[edge_21]] - `defines` [EXTRACTED]
+- [[edge_20]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[measure()_1]] - `references` [EXTRACTED]
 - [[nearest()_2]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 153"
-location: "L675"
+community: "Community 158"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_158
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:675](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:675)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:95)
 
 ```cpp
-    int side;
+  int side = 0;      // +1: the ray goes to the side the surface's normal points to. -1: it comes
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[PatchCrossing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_158

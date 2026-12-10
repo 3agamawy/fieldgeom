@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 8
 ---
 
 # Community 217
 
-**Members:** 19 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Motions]] - code - include/fieldgeom/api/simulate.h
-- [[PlacedScene]] - code - include/fieldgeom/api/simulate.h
-- [[Scene_12]] - code
-- [[Simulation]] - code - include/fieldgeom/api/simulate.h
-- [[around_1]] - code - include/fieldgeom/api/simulate.h
-- [[at_15]] - code - include/fieldgeom/api/simulate.h
-- [[body_1]] - code - include/fieldgeom/api/simulate.h
-- [[by_faces]] - code - include/fieldgeom/api/simulate.h
-- [[motions_4]] - code - include/fieldgeom/api/simulate.h
-- [[part_9]] - code - include/fieldgeom/api/simulate.h
-- [[poses]] - code - include/fieldgeom/api/simulate.h
-- [[runs_2]] - code - include/fieldgeom/api/simulate.h
-- [[scene_13]] - code - include/fieldgeom/api/simulate.h
-- [[shared_ptr_18]] - code
-- [[sizes]] - code - include/fieldgeom/api/simulate.h
-- [[string_48]] - code
-- [[tolerance_3]] - code - include/fieldgeom/api/simulate.h
-- [[values_1]] - code - include/fieldgeom/api/simulate.h
-- [[vector_49]] - code
+- [[LeafSample]] - code - include/fieldgeom/compile/program.h
+- [[closest_1]] - code - include/fieldgeom/compile/program.h
+- [[face_13]] - code - include/fieldgeom/compile/program.h
+- [[gradient_2]] - code - include/fieldgeom/compile/program.h
+- [[has_closest]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok]] - code - include/fieldgeom/compile/program.h
+- [[upper_ok]] - code - include/fieldgeom/compile/program.h
+- [[value_2]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,20 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 194]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 313]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 241]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Simulation]] - degree 19, connects to 5 communities
-- [[Motions]] - degree 9, connects to 4 communities
-- [[PlacedScene]] - degree 7, connects to 2 communities
-- [[vector_49]] - degree 4, connects to 2 communities
-- [[string_48]] - degree 2, connects to 1 community
+- [[LeafSample]] - degree 14, connects to 7 communities

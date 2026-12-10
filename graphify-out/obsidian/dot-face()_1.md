@@ -28,6 +28,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:191](vscode://file/C:/Users/3agam
 - [[dot-deepen()]] - `calls` [EXTRACTED]
 - [[dot-slot()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -66,7 +66,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:46](vscode://file/C:/Users/3agamawy/
 - [[Vec3]] - `references` [EXTRACTED]
 - [[on_piece]] - `calls` [EXTRACTED]
 - [[since()_5]] - `calls` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[span_18]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

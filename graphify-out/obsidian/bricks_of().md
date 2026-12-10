@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L482"
+location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:482](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:482)
+in [[service_test.cpp]] · [tests/service_test.cpp:509](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:509)
 
 ```cpp
 // The bytes the bricks of a test part take on the card, with no limit. 0: there is no card.
@@ -34,9 +34,9 @@ std::uint64_t bricks_of(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-configure()]] - `calls` [EXTRACTED]
+- [[dot-configure()_1]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[string_90]] - `references` [EXTRACTED]
-- [[uint64_t_37]] - `references` [EXTRACTED]
+- [[string_91]] - `references` [EXTRACTED]
+- [[uint64_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

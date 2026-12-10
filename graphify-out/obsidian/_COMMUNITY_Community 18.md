@@ -28,7 +28,7 @@ Where its members come from:
 - [[dot-small()]] - code - src/graph/shape.cpp
 - [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - rationale - docs/DECISIONS.md
 - [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
-- [[Node_7]] - code
+- [[Node_9]] - code
 - [[Reader_1]] - code - src/graph/shape.cpp
 - [[Shape_9]] - code
 - [[from_json()]] - code - src/graph/shape.cpp
@@ -38,12 +38,12 @@ Where its members come from:
 - [[looks_like_shape()]] - code - src/graph/shape.cpp
 - [[node_lines_]] - code - src/graph/shape.cpp
 - [[ok_]] - code - src/graph/shape.cpp
-- [[string_35]] - code
+- [[string_32]] - code
 - [[string_view_11]] - code
 - [[type_name()]] - code - src/graph/shape.cpp
-- [[uint32_t_30]] - code
-- [[uint64_t_15]] - code
-- [[vector_41]] - code
+- [[uint32_t_26]] - code
+- [[uint64_t_13]] - code
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,20 +54,22 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 97]]
-- 9 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 92]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 201]]
 - 3 edges to [[_COMMUNITY_Community 32]]
 - 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 101]]
 - 2 edges to [[_COMMUNITY_Community 352]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 293]]
 
 ## Top bridge nodes
+- [[Reader_1]] - degree 20, connects to 3 communities
 - [[dot-read()_2]] - degree 13, connects to 3 communities
 - [[dot-datum()]] - degree 10, connects to 3 communities
 - [[dot-feature()]] - degree 10, connects to 3 communities
 - [[from_json()]] - degree 7, connects to 3 communities
-- [[Reader_1]] - degree 20, connects to 2 communities

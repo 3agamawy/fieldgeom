@@ -37,10 +37,10 @@ struct Curve {
 - [[array_8]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[frame_2]] - `defines` [EXTRACTED]
-- [[kind_12]] - `defines` [EXTRACTED]
+- [[kind_13]] - `defines` [EXTRACTED]
 - [[params_1]] - `defines` [EXTRACTED]
 - [[source_3]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

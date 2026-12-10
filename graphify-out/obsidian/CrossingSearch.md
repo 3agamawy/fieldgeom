@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1332"
+community: "Community 146"
+location: "L1365"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_146
 ---
 
 # CrossingSearch
@@ -14,31 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1332](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1332)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1365](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1365)
 
 ```cpp
 // Does the surface of a solid pass through itself? Moves away from the surface, from places on both
 // sides of it, in steps that are shorter than what is clear. So no surface is crossed on the way,
 // and in the boundary of a solid every place on it is on the same side. When two places say
 // otherwise, or a place outside the box of the solid says that it is inside, this is no such
-// boundary.
+// boundary. Nor is it when the two places beside one point of the surface, with nothing nearer
+// than that point, are on the same side: there the surface lies on top of another piece of it,
+// or inside the material.
 class CrossingSearch {
  public:
-  explicit CrossingSearch(const FaceSet& set) : set_(set), box_(set.info().bounds) {
+  CrossingSearch(const FaceSet& set, const Model& model)
+      : set_(set), model_(model), box_(set.info().bounds) {
     size_ = norm(box_.hi - box_.lo);
   }
 
   bool found(Vec3& where) {
     for (const PFace& f : set_.data().faces) {
+      Vec3 middle;
       if (f.free != nullptr) {
         faces_.push_back(f.free.get());
         leaves_ += f.free->leaves();
+      } else if (corner_middle(model_, f.model_face, middle)) {
+        exact_.push_back(middle);
       }
     }
     on_faces_ = std::min<std::size_t>(96, leaves_);
+    on_exact_ = std::min<std::size_t>(96, exact_.size());
     // The places are handed out in order, and the first one that finds a crossing counts. So the
     // answer does not depend on the number of threads.
-    const std::size_t places = on_faces_ + 48;
+    const std::size_t places = on_faces_ + on_exact_ + 48;
     std::vector<Vec3> at(places);
     std::atomic<std::size_t> next{0};
     std::atomic<std::size_t> first{places};
@@ -66,8 +73,10 @@ class CrossingSearch {
   }
 
  private:
-  // The first places lie on the freeform faces, spread evenly over their leaves. The others are
-  // spread over the box, and the walks begin beside the surface nearest to them.
+  // The first places lie on the freeform faces, spread evenly over their leaves. The next ones are
+  // the middles of the corners of the other faces, spread evenly over those faces. The others are
+  // spread over the box. From the middles and the box the walks begin beside the surface nearest
+  // to them.
   bool look(std::size_t i, Vec3& where) const {
     Vec3 at;
     Vec3 way;
@@ -81,41 +90,37 @@ class CrossingSearch {
         return false;
       }
     } else {
-      const auto n = static_cast<double>(i - on_faces_ + 1);
-      const auto part = [n](double step) { return 0.5 + n * step - std::floor(0.5 + n * step); };
-      const Vec3 d = box_.hi - box_.lo;
-      const Vec3 p = box_.lo + Vec3{part(0.8191725133961645) * d.x, part(0.6710436067037893) * d.y,
-                                    part(0.5497004779019703) * d.z};
-      const FaceSetSample s = set_.eval(p, {true, false, false, false});
-      at = s.closest.mid();
-      const double length = norm(p - at);
-      if (!s.has_closest || !(length > 0.0)) {
-        return false;
-      }
-      way = (p - at) / length;
-    }
-    const double off = 1e-3 * size_;
-    return walk(at + off * way, where) || walk(at - off * way, where);
-  }
+      Vec3 p;
+      if (i < on_faces_ + on_exact_) {
+        p = exact_[(2 * (i - on_faces_) + 1) * exact_.size() / (2 * on_exact_)];
+      } else {
+        const auto n = static_cast<double>(i - on_faces_ - on_exact_ + 1);
+        const auto part = [n](double step) { return 0.5 + n * step - std::floor(0.5 + n * step); };
+        const Vec3 d = box_.hi - box_.lo;
 ```
-*… 43 more lines: [src/brep/face_set_build.cpp:1327-1449](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1327)*
+*… 101 more lines: [src/brep/face_set_build.cpp:1358-1538](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1358)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-CrossingSearch()]] - `method` [EXTRACTED]
 - [[dot-found()]] - `method` [EXTRACTED]
 - [[dot-look()]] - `method` [EXTRACTED]
+- [[dot-one_side()]] - `method` [EXTRACTED]
 - [[dot-walk()]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSet_4]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 - [[box_]] - `defines` [EXTRACTED]
+- [[exact_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[faces__2]] - `defines` [EXTRACTED]
+- [[faces__1]] - `defines` [EXTRACTED]
 - [[leaves_]] - `defines` [EXTRACTED]
+- [[on_exact_]] - `defines` [EXTRACTED]
 - [[on_faces_]] - `defines` [EXTRACTED]
 - [[size_]] - `defines` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[size_t_9]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_146

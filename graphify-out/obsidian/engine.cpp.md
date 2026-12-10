@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 586 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 588 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
@@ -27,10 +28,9 @@ Recent commits:
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- and 3 earlier
+- and 4 earlier
 
-> [!abstract]- Full source (586 lines)
+> [!abstract]- Full source (588 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -529,7 +529,9 @@ Recent commits:
 >   LoadJob::Impl* job = impl.get();
 >   job->source = std::move(source);
 >   const ImporterRegistry* importers = &importers_;
->   job->start("load", [job, importers, options, threads = std::max(1U, config_.threads)] {
+>   brep::FaceSetOptions solids;
+>   solids.overlap = config_.overlap_check;
+>   job->start("load", [job, importers, options, solids, threads = std::max(1U, config_.threads)] {
 >     // A shape file is the engine's own format, not an import: it is read here.
 >     if (io::ByteSource* from = job->source.get(); from != nullptr) {
 >       char head[64] = {};
@@ -549,7 +551,7 @@ Recent commits:
 >     const JobState read = job->read(reading, *importers, job->source.get(), options, result);
 >     if (read != JobState::Succeeded) return read;
 >     Share building(*job, 0.4, 1.0);
->     std::shared_ptr<const Scene> scene = build_scene(std::move(result), building);
+>     std::shared_ptr<const Scene> scene = build_scene(std::move(result), building, solids);
 >     if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
 >     job->scene = std::move(scene);  // only a finished scene is published
 >     return JobState::Succeeded;
@@ -679,7 +681,7 @@ Recent commits:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[to_string()_3]] - `contains` [EXTRACTED]
+- [[to_string()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

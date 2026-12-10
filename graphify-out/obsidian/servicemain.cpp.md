@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/main.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 251"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_251
 ---
 
 # service/main.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp) · 108 lines
+File [apps/service/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp) · 116 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
@@ -28,7 +29,7 @@ Opening comment:
 // `fg_service`: the web viewer on this computer. Starts the service and opens the browser.
 ```
 
-> [!abstract]- Full source (108 lines)
+> [!abstract]- Full source (116 lines)
 > ```cpp
 > // `fg_service`: the web viewer on this computer. Starts the service and opens the browser.
 > #include <algorithm>
@@ -57,12 +58,14 @@ Opening comment:
 >
 > constexpr const char* kUsage =
 >     "fg_service [--port N] [--listen ADDRESS] [--threads N] [--web DIR] [--no-gpu] [--no-open]\n"
->     "           [--gpu-memory MB]\n"
+>     "           [--gpu-memory MB] [--overlap-check all|freeform]\n"
 >     "  Starts the web viewer on this computer and opens the browser. Ctrl+C ends it.\n"
 >     "  --listen ADDRESS: also for the others on the network, at this computer's address there\n"
 >     "  (such as 192.168.1.20). They need the link with its key (docs/RUNBOOK.md).\n"
 >     "  --gpu-memory MB: what the bricks of all open files may take together. Without it the\n"
->     "  service learns it from the graphics card and the memory this program may take.\n";
+>     "  service learns it from the graphics card and the memory this program may take.\n"
+>     "  --overlap-check all|freeform: which solids are searched for a surface that passes through\n"
+>     "  itself: every one (the default), or only those with freeform faces.\n";
 >
 > void open_browser(const std::string& url) {
 > #ifdef _WIN32
@@ -95,6 +98,12 @@ Opening comment:
 >     } else if (arg == "--gpu-memory" && more) {
 >       const long long mb = std::clamp(std::atoll(argv[++i]), 1LL, 1LL << 30);
 >       config.gpu_memory = static_cast<std::uint64_t>(mb) << 20;
+>     } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "all") {
+>       config.overlap_check = fg::brep::OverlapCheck::All;
+>       ++i;
+>     } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "freeform") {
+>       config.overlap_check = fg::brep::OverlapCheck::Freeform;
+>       ++i;
 >     } else if (arg == "--no-gpu") {
 >       config.gpu = false;
 >     } else if (arg == "--no-open") {
@@ -147,12 +156,12 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[main()_7]] - `contains` [EXTRACTED]
 - [[open_browser()]] - `contains` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
 - [[shellapi]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_251

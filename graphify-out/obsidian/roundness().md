@@ -37,7 +37,7 @@ double roundness(const Carrier& c, const Vec3& p) {
 - [[dot-stretch()]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[crossings()_1]] - `calls` [EXTRACTED]
+- [[crossings()_2]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `calls` [EXTRACTED]
 - [[follow()_1]] - `calls` [EXTRACTED]

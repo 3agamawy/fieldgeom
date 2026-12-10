@@ -33,12 +33,12 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:297](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[Points]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[by_1]] - `defines` [EXTRACTED]
+- [[by]] - `defines` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[name_15]] - `defines` [EXTRACTED]
-- [[normal_2]] - `defines` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[name_12]] - `defines` [EXTRACTED]
+- [[normal_1]] - `defines` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 - [[x_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

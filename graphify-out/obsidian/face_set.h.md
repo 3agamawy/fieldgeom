@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 87"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_92
 ---
 
 # face_set.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 145 lines
+File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 160 lines
 
 Recent commits:
 
+- 2026-12-09 · `22baa4db7` · face set: search every solid for a surface through itself, the old way kept
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
@@ -39,7 +40,7 @@ Opening comment:
 // A FaceSet never changes after it is built, and any number of threads may query it at once.
 ```
 
-> [!abstract]- Full source (145 lines)
+> [!abstract]- Full source (160 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -127,6 +128,16 @@ Opening comment:
 >   bool gaps_here = true;
 > };
 >
+> // Which solids are searched for a surface that passes through itself (face_set.crossing).
+> enum class OverlapCheck : std::uint8_t {
+>   All,      // every solid (plans/P6.md, item 4)
+>   Freeform  // only solids with a freeform face, the way before
+> };
+>
+> struct FaceSetOptions {
+>   OverlapCheck overlap = OverlapCheck::All;
+> };
+>
 > class FaceSet {
 >  public:
 >   // Prepares solid number `solid` of the model. `tolerance` is the largest gap measured in it
@@ -136,18 +147,22 @@ Opening comment:
 >   //   face_set.open (error): the solid is not closed, so it has no inside
 >   //   face_set.inside_out (warning): the solid is read the other way round
 >   //   face_set.crossing (warning): the surface passes through itself, and the solid is read as
->   //     one body. Only looked for in solids with freeform faces, at a fixed number of places: when
->   //     nothing is found, nothing is proven
+>   //     one body. Looked for in every solid, or only in those with freeform faces
+>   //     (FaceSetOptions::overlap), at a fixed number of places on the faces and in the box: when
+>   //     nothing is found, nothing is proven. Flat pieces that lie on top of each other count;
+>   //     a solid that touches itself along a line (an edge it has there) does not
 >   // Never returns null.
 >   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
->                                               double tolerance, Diagnostics& diagnostics);
+>                                               double tolerance, Diagnostics& diagnostics,
+>                                               const FaceSetOptions& options = {});
 >   // The same, with the gap of each edge and vertex the reader measured, so that a bound holds
 >   // only the gaps that can matter where it is asked (docs/specs/P2.md, section 14). `check` is
 >   // what brep::check gave for this model. A face gets the largest gap of its edges and vertices,
 >   // and the solid's largest gap where one of them could not be measured. With the other form
 >   // every face has `tolerance`.
 >   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
->                                               const ModelCheck& check, Diagnostics& diagnostics);
+>                                               const ModelCheck& check, Diagnostics& diagnostics,
+>                                               const FaceSetOptions& options = {});
 >   ~FaceSet();
 >   FaceSet(const FaceSet&) = delete;
 >   FaceSet& operator=(const FaceSet&) = delete;
@@ -179,7 +194,8 @@ Opening comment:
 >   // `check`: null for one gap on every face.
 >   static std::shared_ptr<const FaceSet> build_with(const Model& model, std::uint32_t solid,
 >                                                    double tolerance, const ModelCheck* check,
->                                                    Diagnostics& diagnostics);
+>                                                    Diagnostics& diagnostics,
+>                                                    const FaceSetOptions& options);
 >   void on_crossing_surface(const Vec3& p, double off, const FaceSetQuery& query,
 >                            FaceSetSample& out) const;
 >   std::unique_ptr<Data> data_;
@@ -193,14 +209,18 @@ Opening comment:
 - [[F3 a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on]] - `rationale_for` [INFERRED]
 - [[FaceSet_1]] - `contains` [EXTRACTED]
 - [[FaceSetInfo]] - `contains` [EXTRACTED]
+- [[FaceSetOptions]] - `contains` [EXTRACTED]
 - [[FaceSetQuery]] - `contains` [EXTRACTED]
 - [[FaceSetSample]] - `contains` [EXTRACTED]
 - [[Memory_6]] - `imports` [EXTRACTED]
+- [[Model_25]] - `imports` [EXTRACTED]
+- [[OverlapCheck]] - `contains` [EXTRACTED]
 - [[SignBy]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
+- [[census.cpp]] - `imports` [EXTRACTED]
+- [[check_4]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
@@ -216,10 +236,10 @@ Opening comment:
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[model_32]] - `imports` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[service.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shell_test.cpp]] - `imports` [EXTRACTED]
 - [[simulator.cpp]] - `imports` [EXTRACTED]
@@ -227,6 +247,6 @@ Opening comment:
 - [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_92

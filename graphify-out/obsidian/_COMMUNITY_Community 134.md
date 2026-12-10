@@ -27,7 +27,7 @@ Where its members come from:
 - [[misoriented]] - code - tests/reader_test.cpp
 - [[nonmanifold]] - code - tests/reader_test.cpp
 - [[open_loops]] - code - tests/reader_test.cpp
-- [[v_3]] - code - tests/reader_test.cpp
+- [[v_4]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 256]]
 - 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 58
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-no_faces()]] - code - include/fieldgeom/api/scene.h
+- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
 - [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
 - [[ANumberReadsBackToTheSameBits]] - code
 - [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
-- [[DESIGNS]] - document - docs/reports/DESIGNS.md
 - [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
-- [[How a design is answered]] - document - docs/reports/DESIGNS.md
+- [[Graphvalue()]] - code - src/graph/graph.cpp
 - [[JsonReader]] - code
-- [[Parts designed here exact distances, on the GPU]] - document - docs/reports/DESIGNS.md
 - [[ReadsEveryKindOfValue]] - code
-- [[Result_7]] - document - docs/reports/DESIGNS.md
-- [[Sample_21]] - code
+- [[Sample_22]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
+- [[Scalar]] - code - include/fieldgeom/graph/graph.h
 - [[Shape_24]] - code
-- [[TEST()_28]] - code - tests/shape_test.cpp
+- [[TEST()_29]] - code - tests/shape_test.cpp
 - [[TextReadsBackAsItWasWritten]] - code
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - code
@@ -44,7 +42,7 @@ Where its members come from:
 - [[stored()_1]] - code - tests/shape_test.cpp
 - [[string_98]] - code
 - [[uint64_t_41]] - code
-- [[vector_98]] - code
+- [[vector_101]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,15 +52,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 256]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 254]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 276]]
 
 ## Top bridge nodes
-- [[TEST()_28]] - degree 22, connects to 2 communities
+- [[Scalar]] - degree 13, connects to 9 communities
+- [[TEST()_29]] - degree 22, connects to 2 communities
 - [[block_with_hole()_2]] - degree 6, connects to 2 communities
 - [[one_of_everything()]] - degree 6, connects to 2 communities
 - [[points()]] - degree 5, connects to 2 communities
-- [[bits()_1]] - degree 4, connects to 1 community

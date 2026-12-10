@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 40"
-location: "L346"
+community: "Community 66"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_66
 ---
 
 # use
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:346)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:96)
 
 ```cpp
-  GpuUse use;
+  Array<u32> use;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Chosen()]] - `calls` [EXTRACTED]
-- [[dot-report()_1]] - `calls` [EXTRACTED]
-- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
+- [[Level]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_66

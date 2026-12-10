@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 176"
-location: "L993"
+community: "Community 199"
+location: "L1010"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_199
 ---
 
 # .line_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:993](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:993)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1010](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1010)
 
 ```python
     def line_of(self, i):
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:993](vscode://file/C:
 ## Connections
 - [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_199

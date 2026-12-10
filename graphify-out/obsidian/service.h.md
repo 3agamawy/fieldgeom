@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h) · 72 lines
+File [apps/service/service.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h) · 77 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
@@ -53,7 +54,7 @@ Opening comment:
 // A request that cannot be done gets a 4xx answer with {"error": "why"}.
 ```
 
-> [!abstract]- Full source (72 lines)
+> [!abstract]- Full source (77 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -88,6 +89,8 @@ Opening comment:
 > #include <memory>
 > #include <string>
 >
+> #include "fieldgeom/brep/face_set.h"
+>
 > namespace fg::service {
 >
 > struct Config {
@@ -99,6 +102,9 @@ Opening comment:
 >   // The bytes the bricks of all open files may take together. 0: learnt at the start
 >   // (api::EngineConfig::gpu_memory).
 >   std::uint64_t gpu_memory = 0;
+>   // Which solids are searched for a surface that passes through itself
+>   // (api::EngineConfig::overlap_check).
+>   brep::OverlapCheck overlap_check = brep::OverlapCheck::All;
 >   std::size_t most_bytes = std::size_t{512} << 20;  // of one file
 > };
 >
@@ -136,9 +142,10 @@ Opening comment:
 - [[Service]] - `contains` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
 - [[servicemain.cpp]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 160"
-location: "L134"
+community: "Community 66"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Community_66
 ---
 
 # upper
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:134](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:134)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:90)
 
 ```cpp
-  P<float> q;    // the foot of the centre
-  float lower;   // the face is at least this far
-  float upper;   // its surface is at most this far
+  Array<float> upper;      // the solid is at most this far from the centre
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSum]] - `defines` [EXTRACTED]
+- [[Level]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_160
+#graphify/code #graphify/EXTRACTED #community/Community_66

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 156
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,11 +21,10 @@ Where its members come from:
 - [[TEST()_8]] - code - tests/real_files_test.cpp
 - [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
 - [[WholeImport]] - code
-- [[path_6]] - code
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_27]] - code
+- [[string_23]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_33]] - code
+- [[vector_30]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 
 ## Top bridge nodes
 - [[TEST()_8]] - degree 10, connects to 2 communities
-- [[sample_files()]] - degree 5, connects to 1 community
-- [[top_folder()]] - degree 5, connects to 1 community
+- [[sample_files()]] - degree 5, connects to 2 communities
+- [[top_folder()]] - degree 5, connects to 2 communities

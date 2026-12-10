@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 176"
-location: "L986"
+community: "Community 199"
+location: "L1003"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_199
 ---
 
 # .set()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:986](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:986)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1003](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1003)
 
 ```python
     def set(self, i, text):
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:986](vscode://file/C:
 ## Connections
 - [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_199

@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[dot-find()_5]] - code - src/brep/check.cpp
-- [[Curve_7]] - code
+- [[Curve_4]] - code
 - [[E10 brep.gap says between which two entities the widest gap of a solid is]] - rationale - docs/DECISIONS.md
 - [[Face_3]] - code
-- [[Model_5]] - code
+- [[Model_3]] - code
 - [[Scratch_2]] - code - src/brep/check.cpp
 - [[Surface_3]] - code
 - [[any_same_way()]] - code - src/brep/check.cpp
@@ -35,15 +35,15 @@ Where its members come from:
 - [[planar_area()]] - code - src/brep/check.cpp
 - [[point_at()]] - code - src/brep/check.cpp
 - [[ref()]] - code - src/brep/check.cpp
-- [[string_7]] - code
+- [[string_5]] - code
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
 - [[turn_loops()]] - code - src/brep/check.cpp
-- [[uint32_t_9]] - code
+- [[uint32_t_6]] - code
 - [[uint8_t_1]] - code
 - [[uses_1]] - code - src/brep/check.cpp
 - [[valid()]] - code - src/brep/check.cpp
-- [[vector_12]] - code
+- [[vector_9]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -57,26 +57,25 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 21]]
 - 4 edges to [[_COMMUNITY_Community 32]]
 - 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 327]]
+- 2 edges to [[_COMMUNITY_Community 270]]
 - 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 204]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
 - [[check()]] - degree 21, connects to 9 communities
-- [[brepcheck.cpp]] - degree 25, connects to 6 communities
+- [[brepcheck.cpp]] - degree 25, connects to 5 communities
 - [[check_shell()]] - degree 9, connects to 3 communities
 - [[turn_loops()]] - degree 11, connects to 2 communities
 - [[distance_to()]] - degree 5, connects to 2 communities

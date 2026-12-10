@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 207"
-location: "L1063"
+community: "Community 37"
+location: "L1080"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_37
 ---
 
 # scaled()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1063](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1063)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1080](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1080)
 
 ```python
 def scaled(v, k):
@@ -28,7 +28,7 @@ def scaled(v, k):
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[lengths()]] - `calls` [EXTRACTED]
-- [[place()_4]] - `calls` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_37

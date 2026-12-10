@@ -20,7 +20,7 @@ Where its members come from:
 - [[points_9]] - code - tests/bricks_test.cpp
 - [[redone]] - code - tests/bricks_test.cpp
 - [[report()_1]] - code - tests/bricks_test.cpp
-- [[string_50]] - code
+- [[string_43]] - code
 - [[unknown_4]] - code - tests/bricks_test.cpp
 - [[used_2]] - code - tests/bricks_test.cpp
 - [[worst_bound]] - code - tests/bricks_test.cpp
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 48]]
 - 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 327]]
 
 ## Top bridge nodes
 - [[compare()]] - degree 7, connects to 4 communities

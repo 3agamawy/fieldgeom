@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 17"
-location: "L41"
+community: "Community 188"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_188
 ---
 
 # first
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:41)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:140)
 
 ```cpp
-  // The edges of the face that are within reach: Scratch::uses[first .. first+count), positions
-  // in PFace::trim.
-  std::uint32_t first = 0;
+    std::uint32_t first = 0;  // its control points, in points_
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Leaf_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_188

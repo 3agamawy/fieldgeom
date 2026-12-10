@@ -27,7 +27,7 @@ Inst Reader::target(const Value* v) const {
 
 ## Connections
 - [[dot-target()_1]] - `calls` [INFERRED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]

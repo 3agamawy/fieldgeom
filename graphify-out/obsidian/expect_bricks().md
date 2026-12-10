@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 354"
-location: "L1057"
+location: "L1132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:1057](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1057)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:1132](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1132)
 
 ```cpp
 // The bricks of a solid with freeform faces, held against its exact twin: every answer they certify
@@ -83,8 +83,8 @@ void expect_bricks(const std::string& name, const std::shared_ptr<const FaceSet>
 - [[Vec3]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_27]] - `references` [EXTRACTED]
-- [[string_88]] - `references` [EXTRACTED]
-- [[vector_85]] - `references` [EXTRACTED]
+- [[shared_ptr_28]] - `references` [EXTRACTED]
+- [[string_86]] - `references` [EXTRACTED]
+- [[vector_87]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

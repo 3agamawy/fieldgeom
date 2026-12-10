@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 207"
-location: "L1095"
+community: "Community 37"
+location: "L1112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_37
 ---
 
 # Writes one solid. Returns (its instance, what the tests expect of it).
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1095-1106](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1095)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1112-1123](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1112)
 
 ```python
     """Writes one solid. Returns (its instance, what the tests expect of it)."""
@@ -35,4 +35,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[emit_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_207
+#graphify/rationale #graphify/EXTRACTED #community/Community_37

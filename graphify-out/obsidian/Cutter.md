@@ -116,7 +116,7 @@ class Cutter {
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Key_1]] - `references` [EXTRACTED]
 - [[Side_7]] - `references` [EXTRACTED]
-- [[Surface_14]] - `references` [EXTRACTED]
+- [[Surface_5]] - `references` [EXTRACTED]
 - [[Triangle_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[faces.cpp]] - `contains` [EXTRACTED]
@@ -127,7 +127,7 @@ class Cutter {
 - [[place_of_]] - `defines` [EXTRACTED]
 - [[places__2]] - `defines` [EXTRACTED]
 - [[split_]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

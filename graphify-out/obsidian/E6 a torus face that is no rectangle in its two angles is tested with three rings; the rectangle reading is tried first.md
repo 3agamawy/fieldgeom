@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 150"
+community: "Community 12"
 location: "L208"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_12
 ---
 
 # E6: a torus face that is no rectangle in its two angles is tested with three rings; the rectangle reading is tried first
@@ -43,4 +43,4 @@ Open in VS Code: [docs/DECISIONS.md:208](vscode://file/C:/Users/3agamawy/fieldge
 - [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - `references` [EXTRACTED]
 - [[trim.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_150
+#graphify/rationale #graphify/EXTRACTED #community/Community_12

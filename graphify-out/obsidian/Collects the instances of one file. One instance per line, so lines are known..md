@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 176"
-location: "L959"
+community: "Community 199"
+location: "L976"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_199
 ---
 
 # Collects the instances of one file. One instance per line, so lines are known.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:959](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:959)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:976](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:976)
 
 ```python
     """Collects the instances of one file. One instance per line, so lines are known."""
@@ -24,4 +24,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[Writer_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_176
+#graphify/rationale #graphify/EXTRACTED #community/Community_199

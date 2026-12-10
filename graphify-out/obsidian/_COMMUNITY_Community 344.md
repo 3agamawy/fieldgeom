@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Refused]] - code - src/boundary/curves.h
-- [[string_85]] - code
+- [[string_83]] - code
 - [[why_6]] - code - src/boundary/curves.h
 
 ## Live Query (requires Dataview plugin)
@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[Refused]] - degree 3, connects to 1 community

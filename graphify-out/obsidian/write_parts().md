@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 199"
-location: "L1448"
+location: "L1465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1448](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1448)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1465](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1465)
 
 ```python
 def write_parts(out):
@@ -55,6 +55,12 @@ def write_parts(out):
     single(out, 'bracket_inch.stp', 'units', [bracket_solid('bracket')], Units('inch', 'deg'),
            genus=2)
     single(out, 'box_void.stp', 'valid', [box_void_solid('box with void')])
+    # Sound for the reader, but not the boundary of a solid: no twin to check it against.
+    single(out, 'box_overlapping.stp', 'valid',
+           [overlapping_boxes_solid('overlapping boxes', (0.0, 0.0, 0.0), (40.0, 30.5, 12.7),
+                                    (20.0, 10.0, 4.0))], check=False,
+           diags=lambda w, sh, m: [
+               ('brep.shell_in_pieces', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
     single(out, 'sphere_cap.stp', 'valid', [sphere_cap_solid('sphere cap')])
     # Not checked here: the check steps 0.02 mm off every face, which is more than this solid is
     # thick beside its fold. The C++ tests compare it with its twin instead.
@@ -91,14 +97,8 @@ def write_parts(out):
                ('brep.nonmanifold_edge', sh.solids[0][1]['ids']['edge'][shared], 0, 1),
                ('brep.boundary_edge', 0, 0, 3),
                ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
-
-    s = box()
-    gone = s.faces[3][2][0].pop(1)[0]
-    single(out, 'box_open_loop.stp', 'damaged', [s], check=False,
-           diags=lambda w, sh, m: [
-               ('brep.open_loop', sh.solids[0][1]['ids']['face'][3], 0, 1),
 ```
-*… 223 more lines: [tools/gen_step_fixtures.py:1448-1750](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1448)*
+*… 229 more lines: [tools/gen_step_fixtures.py:1465-1773](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1465)*
 <!-- context:end -->
 
 ## Connections
@@ -123,10 +123,11 @@ def write_parts(out):
 - [[extrusion()]] - `indirect_call` [INFERRED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_13]] - `calls` [EXTRACTED]
+- [[main()_3]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[no_part()]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `indirect_call` [INFERRED]
+- [[overlapping_boxes_solid()]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
 - [[rational_curve()]] - `indirect_call` [INFERRED]
 - [[revolution()]] - `indirect_call` [INFERRED]

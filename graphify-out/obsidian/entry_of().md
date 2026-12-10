@@ -41,7 +41,7 @@ std::uint32_t entry_of(const Bricks& whole, int level, std::size_t part) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[part_bricks()]] - `calls` [EXTRACTED]
 - [[part_bytes()]] - `calls` [EXTRACTED]
-- [[size_t_44]] - `references` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

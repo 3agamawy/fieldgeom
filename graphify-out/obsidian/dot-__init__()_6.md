@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 199"
-location: "L1288"
+location: "L1402"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,32 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1288](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1288)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1402](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1402)
 
 ```python
-    def __init__(self, w, name, u, solids=(), indirect=False, uncertainty=1e-6):
-        self.w, self.name, self.u = w, name, u
-        self.pd, self.pds = w.product(name)
-        self.ctx = w.context(u, uncertainty)
-        self.origin = w.placement((0.0, 0.0, 0.0), Z, X)
-        self.items = [self.origin]
-        self.rep = w.reserve()
-        w.add("SHAPE_DEFINITION_REPRESENTATION(#%d,#%d)" % (self.pds, self.rep))
-        self.solids = []
-        self.extra_absr_items = []
-        self.absr = None
-        self.indirect = indirect
-        self.stated = uncertainty * u.len
-        for s in solids:
-            self.solids.append(emit_solid(w, s, u))
-        if solids and indirect:
-            self.absr = w.reserve()
-            w.add("SHAPE_REPRESENTATION_RELATIONSHIP('','',#%d,#%d)" % (self.rep, self.absr))
+    def __init__(self, directory):
+        self.directory = directory
+        self.blocks = []
+        self.count = 0
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_3]] - `method` [EXTRACTED]
-- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[Out]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_199

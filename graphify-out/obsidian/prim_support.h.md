@@ -249,7 +249,7 @@ Opening comment:
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[label()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[nearest()_1]] - `contains` [EXTRACTED]
+- [[nearest()]] - `contains` [EXTRACTED]
 - [[patches()]] - `contains` [EXTRACTED]
 - [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
@@ -259,10 +259,10 @@ Opening comment:
 - [[rect()]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[turned()]] - `contains` [EXTRACTED]
-- [[unit()_2]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

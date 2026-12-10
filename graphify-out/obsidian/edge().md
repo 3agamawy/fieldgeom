@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 322"
+community: "Community 17"
 location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_17
 ---
 
 # edge()
@@ -43,4 +43,4 @@ double edge(const fg::brep::FaceSet::Data& d, const Vec3& p) {
 - [[nearest_on()]] - `calls` [INFERRED]
 - [[run()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_17

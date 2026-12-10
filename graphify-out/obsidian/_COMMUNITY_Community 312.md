@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Community 312
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
-- [[at_23]] - code - include/fieldgeom/brep/patch.h
-- [[u_4]] - code - include/fieldgeom/brep/patch.h
-- [[uu_1]] - code - include/fieldgeom/brep/patch.h
-- [[uv_2]] - code - include/fieldgeom/brep/patch.h
-- [[v_7]] - code - include/fieldgeom/brep/patch.h
-- [[vv_1]] - code - include/fieldgeom/brep/patch.h
+- [[string_76]] - code
+- [[to_hex()]] - code - src/core/sha256.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 256]]
 
 ## Top bridge nodes
-- [[SurfacePoint]] - degree 10, connects to 4 communities
+- [[to_hex()]] - degree 5, connects to 4 communities

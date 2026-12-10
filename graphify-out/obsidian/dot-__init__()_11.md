@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
-location: "L1385"
+community: "Community 37"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_37
 ---
 
 # .__init__()
@@ -14,17 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1385](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1385)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:105](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:105)
 
 ```python
-    def __init__(self, directory):
-        self.directory = directory
-        self.blocks = []
-        self.count = 0
+    def __init__(self, kind, o, axis, ref, params=()):
+        self.kind, self.o, self.axis, self.ref = kind, o, axis, ref
+        self.params = tuple(float(p) for p in params)
+        self.written = None
+        self.omit = ''
+        self.data = None  # a B-spline curve: (degree, points, weights or None, knots)
+        if kind == 'line':
+            self.frame = (o, unit(axis), None, None)
+        else:
+            self.frame = make_frame(o, axis, ref)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Out]] - `method` [EXTRACTED]
+- [[Geo]] - `method` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[unit()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_37

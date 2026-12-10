@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 256"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_256
 ---
 
 # fg/model.cpp
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/model.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.cpp) · 104 lines
+File [apps/fg/model.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.cpp) · 115 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 
-> [!abstract]- Full source (104 lines)
+> [!abstract]- Full source (115 lines)
 > ```cpp
 > #include "model.h"
 >
@@ -104,6 +105,17 @@ Recent commits:
 >
 > }  // namespace
 >
+> bool overlap_check(const std::string& text, brep::OverlapCheck& out) {
+>   if (text == "all") {
+>     out = brep::OverlapCheck::All;
+>   } else if (text == "freeform") {
+>     out = brep::OverlapCheck::Freeform;
+>   } else {
+>     return false;
+>   }
+>   return true;
+> }
+>
 > Model load_model(api::Engine& engine, const std::string& file, const std::vector<std::string>& sets,
 >                  const std::string& command, std::string& err) {
 >   Model out;
@@ -139,10 +151,11 @@ Recent commits:
 - [[fstream]] - `imports` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 - [[load_model()]] - `contains` [EXTRACTED]
+- [[overlap_check()]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]
-- [[text_of()_1]] - `contains` [EXTRACTED]
+- [[text_of()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_256

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 207"
-location: "L1064"
+community: "Community 37"
+location: "L1081"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_37
 ---
 
 # What a reader holds after converting a written value: (v / k) * k.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1064-1065](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1064)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1081-1082](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1081)
 
 ```python
     """What a reader holds after converting a written value: (v / k) * k."""
@@ -25,4 +25,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[scaled()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_207
+#graphify/rationale #graphify/EXTRACTED #community/Community_37

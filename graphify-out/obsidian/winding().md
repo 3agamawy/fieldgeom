@@ -44,10 +44,10 @@ inline int winding(const brep::Surface& s, const LoopPoints& loops, Vec3 q) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_9]] - `references` [EXTRACTED]
+- [[Face_8]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
-- [[Model_13]] - `references` [EXTRACTED]
-- [[Surface_9]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
+- [[Surface_10]] - `references` [EXTRACTED]
 - [[TEST()_23]] - `calls` [INFERRED]
 - [[TEST()_11]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]

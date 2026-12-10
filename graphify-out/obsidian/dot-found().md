@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 153"
-location: "L1338"
+location: "L1372"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,20 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1338](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1338)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1372](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1372)
 
 ```cpp
   bool found(Vec3& where) {
     for (const PFace& f : set_.data().faces) {
+      Vec3 middle;
       if (f.free != nullptr) {
         faces_.push_back(f.free.get());
         leaves_ += f.free->leaves();
+      } else if (corner_middle(model_, f.model_face, middle)) {
+        exact_.push_back(middle);
       }
     }
     on_faces_ = std::min<std::size_t>(96, leaves_);
+    on_exact_ = std::min<std::size_t>(96, exact_.size());
     // The places are handed out in order, and the first one that finds a crossing counts. So the
     // answer does not depend on the number of threads.
-    const std::size_t places = on_faces_ + 48;
+    const std::size_t places = on_faces_ + on_exact_ + 48;
     std::vector<Vec3> at(places);
     std::atomic<std::size_t> next{0};
     std::atomic<std::size_t> first{places};
@@ -63,5 +67,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1338](vscode://file/C:
 - [[dot-run()_14]] - `calls` [INFERRED]
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[corner_middle()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

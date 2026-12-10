@@ -50,11 +50,11 @@ struct FaceSetInfo {
 - [[exact_5]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[faces_7]] - `defines` [EXTRACTED]
-- [[freeform]] - `defines` [EXTRACTED]
+- [[freeform_1]] - `defines` [EXTRACTED]
 - [[id_12]] - `defines` [EXTRACTED]
 - [[inside_out]] - `defines` [EXTRACTED]
 - [[tolerance_4]] - `defines` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 - [[unbounded]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_264

@@ -100,7 +100,7 @@ class Diagnostics {
 - [[Scene]] - `references` [EXTRACTED]
 - [[Sceneno_faces()]] - `references` [EXTRACTED]
 - [[Solid_2]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `references` [EXTRACTED]
+- [[TEST()_34]] - `references` [EXTRACTED]
 - [[TEST()_3]] - `references` [INFERRED]
 - [[all_messages()]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [EXTRACTED]
@@ -119,11 +119,11 @@ class Diagnostics {
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [INFERRED]
 - [[size_t_41]] - `references` [EXTRACTED]
-- [[string_79]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
 - [[totals_]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
 - [[uint64_t_30]] - `references` [EXTRACTED]
-- [[vector_99]] - `references` [EXTRACTED]
+- [[vector_102]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

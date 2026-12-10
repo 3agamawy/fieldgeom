@@ -32,6 +32,7 @@ in [[service_test.cpp]] · [tests/service_test.cpp:98](vscode://file/C:/Users/3a
 - [[dot-result()_2]] - `calls` [EXTRACTED]
 - [[ServiceTest]] - `method` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
-- [[string_90]] - `references` [EXTRACTED]
+- [[crossings()]] - `calls` [EXTRACTED]
+- [[string_91]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

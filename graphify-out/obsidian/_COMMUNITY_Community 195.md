@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 13
 ---
 
 # Community 195
 
-**Members:** 21 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Quick()]] - code - tests/boundary_test.cpp
-- [[dot-ask()_1]] - code - tests/boundary_test.cpp
-- [[dot-view()_1]] - code - include/fieldgeom/compile/formula.h
-- [[Formula_2]] - code
+- [[Formula_4]] - code
 - [[Quick]] - code - tests/boundary_test.cpp
-- [[Sample_13]] - code
-- [[View_9]] - code
 - [[asked]] - code - tests/boundary_test.cpp
-- [[design()]] - code - tests/boundary_test.cpp
 - [[exact_4]] - code - tests/boundary_test.cpp
 - [[exact_by_edges]] - code - tests/boundary_test.cpp
-- [[formula_3]] - code - tests/boundary_test.cpp
+- [[formula_5]] - code - tests/boundary_test.cpp
 - [[map_11]] - code - tests/boundary_test.cpp
 - [[most]] - code - tests/boundary_test.cpp
 - [[other_bits]] - code - tests/boundary_test.cpp
-- [[shared_ptr_15]] - code
 - [[side_12]] - code - tests/boundary_test.cpp
 - [[size_t_18]] - code
-- [[string_41]] - code
 - [[with_edges]] - code - tests/boundary_test.cpp
 - [[wrong_1]] - code - tests/boundary_test.cpp
 
@@ -44,18 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 288]]
-- 2 edges to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Quick]] - degree 17, connects to 3 communities
-- [[dot-view()_1]] - degree 6, connects to 3 communities
-- [[design()]] - degree 5, connects to 3 communities
-- [[dot-Quick()]] - degree 4, connects to 2 communities
-- [[dot-ask()_1]] - degree 5, connects to 1 community
+- [[Quick]] - degree 17, connects to 4 communities

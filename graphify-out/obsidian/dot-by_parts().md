@@ -75,10 +75,11 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
 
 ## Connections
 - [[dot-eval()_1]] - `calls` [INFERRED]
-- [[Answer_6]] - `references` [EXTRACTED]
+- [[Answer_7]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_22]] - `references` [EXTRACTED]
+- [[span_23]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_310

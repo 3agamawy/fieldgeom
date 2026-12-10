@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 11
 ---
 
 # Community 152
 
-**Members:** 26 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Share()_1]] - code - src/api/engine.cpp
-- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
-- [[dot-cancelled()_2]] - code - src/api/engine.cpp
-- [[dot-cancelled()_4]] - code - src/core/job.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
-- [[dot-lose()]] - code - src/api/simulator.h
-- [[dot-prepare()]] - code - src/api/simulator.h
-- [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-report()_5]] - code - src/core/job.cpp
-- [[dot-run()_1]] - code - src/api/simulator.h
-- [[dot-simulate()_1]] - code - src/api/simulator.h
-- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
-- [[JobContext]] - code - include/fieldgeom/core/job.h
-- [[NullJobContext]] - code - src/core/job.cpp
-- [[Share]] - code - src/api/engine.cpp
-- [[from__1]] - code - src/api/engine.cpp
-- [[job.cpp]] - code - src/core/job.cpp
-- [[null_job_context()]] - code - src/core/job.cpp
-- [[shape_scene()]] - code - src/api/scene.cpp
-- [[since()_2]] - code - src/api/simulator.cpp
-- [[string_24]] - code
-- [[string_view_8]] - code
-- [[string_view_9]] - code
-- [[time_point_1]] - code
-- [[to_]] - code - src/api/engine.cpp
+- [[FaceSet_5]] - code
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child]] - code - include/fieldgeom/api/scene.h
+- [[node_7]] - code - include/fieldgeom/api/scene.h
+- [[node_8]] - code - include/fieldgeom/api/scene.h
+- [[parent_1]] - code - include/fieldgeom/api/scene.h
+- [[part_9]] - code - include/fieldgeom/api/scene.h
+- [[set_3]] - code - include/fieldgeom/api/scene.h
+- [[solid_5]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,41 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 137]]
-- 6 edges to [[_COMMUNITY_Community 263]]
-- 4 edges to [[_COMMUNITY_Community 185]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 183]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 217]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 241]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 262]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 355]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 39, connects to 17 communities
-- [[dot-simulate()_1]] - degree 14, connects to 5 communities
-- [[dot-prepare()]] - degree 12, connects to 5 communities
-- [[dot-import()_2]] - degree 9, connects to 5 communities
-- [[shape_scene()]] - degree 10, connects to 4 communities
+- [[SceneSolid]] - degree 10, connects to 4 communities
+- [[SceneOccurrence]] - degree 7, connects to 3 communities
+- [[uint32_t_19]] - degree 3, connects to 1 community

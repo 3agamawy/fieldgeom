@@ -1,8 +1,8 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
 community: "Community 327"
-location: "L611"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:611](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:611)
+in [[elements.h]] · [src/mesh/elements.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:42)
 
 ```cpp
-    double r, z;    // a point of the line, or the centre
-    double dr, dz;  // the line's direction
-    double radius;
+  Vec3 toward;            // unit vector from the seeing point to it
+  Vec3 normal;            // unit vector out of the material there
+  double radius = 0.0;    // the smallest radius of curvature there. Infinite for a flat piece
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Trace]] - `defines` [EXTRACTED]
+- [[Seen]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_327

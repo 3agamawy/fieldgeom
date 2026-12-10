@@ -18,7 +18,7 @@ Where its members come from:
 - [[dot-find()_7]] - code - src/boundary/table.cpp
 - [[dot-meeting()]] - code - src/boundary/table.cpp
 - [[dot-next()]] - code - src/boundary/table.cpp
-- [[Curve_15]] - code
+- [[Curve_14]] - code
 - [[Kept]] - code - src/boundary/table.cpp
 - [[MemoryImpl]] - code - src/boundary/table.cpp
 - [[Split]] - code - src/boundary/curves.h
@@ -30,8 +30,8 @@ Where its members come from:
 - [[mutex_7]] - code
 - [[mutex_13]] - code - src/boundary/table.cpp
 - [[now]] - code - src/boundary/table.cpp
-- [[slope_1]] - code - src/boundary/curves.h
-- [[string_70]] - code
+- [[slope]] - code - src/boundary/curves.h
+- [[string_67]] - code
 - [[t_4]] - code - src/boundary/curves.h
 - [[unordered_map_3]] - code
 
@@ -43,17 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 74]]
+- 11 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 74]]
 - 3 edges to [[_COMMUNITY_Community 201]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 311]]
+- 2 edges to [[_COMMUNITY_Community 327]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[add()_1]] - degree 10, connects to 4 communities
-- [[dot-meeting()]] - degree 8, connects to 3 communities
-- [[dot-corner()]] - degree 5, connects to 3 communities
+- [[add()_1]] - degree 10, connects to 5 communities
 - [[MemoryImpl]] - degree 11, connects to 2 communities
+- [[dot-meeting()]] - degree 8, connects to 2 communities
 - [[Split]] - degree 5, connects to 2 communities
+- [[dot-corner()]] - degree 5, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Community 259
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()_2]] - code - bench/harness.h
-- [[dot-metrics()]] - code - bench/harness.h
-- [[Benchmark]] - code - bench/harness.h
-- [[Registry]] - code - bench/harness.h
-- [[benchmarks_]] - code - bench/harness.h
-- [[body_2]] - code - bench/harness.h
-- [[function_6]] - code
-- [[is_selected()]] - code - bench/harness.cpp
-- [[name_27]] - code - bench/harness.h
-- [[run()_4]] - code - bench/harness.cpp
-- [[run_benchmarks()]] - code - bench/harness.cpp
-- [[vector_63]] - code
+- [[MemoryUse]] - code - include/fieldgeom/api/engine.h
+- [[allowed]] - code - include/fieldgeom/api/engine.h
+- [[from_3]] - code - include/fieldgeom/api/engine.h
+- [[string_64]] - code
+- [[uint64_t_25]] - code
+- [[used_4]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 251]]
-- 4 edges to [[_COMMUNITY_Community 276]]
-- 3 edges to [[_COMMUNITY_Community 272]]
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 3 edges to [[_COMMUNITY_Community 267]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 303]]
+- 2 edges to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 189]]
 
 ## Top bridge nodes
-- [[run_benchmarks()]] - degree 13, connects to 5 communities
-- [[run()_4]] - degree 8, connects to 4 communities
-- [[Registry]] - degree 8, connects to 2 communities
-- [[Benchmark]] - degree 8, connects to 2 communities
-- [[is_selected()]] - degree 4, connects to 2 communities
+- [[uint64_t_25]] - degree 4, connects to 3 communities
+- [[string_64]] - degree 3, connects to 2 communities
+- [[MemoryUse]] - degree 6, connects to 1 community

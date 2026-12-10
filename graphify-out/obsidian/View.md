@@ -41,9 +41,9 @@ struct View {
 - [[Patches]] - `references` [EXTRACTED]
 - [[allow]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[cells_1]] - `defines` [EXTRACTED]
+- [[cells]] - `defines` [EXTRACTED]
 - [[evaluate()_5]] - `references` [EXTRACTED]
-- [[fine_3]] - `defines` [EXTRACTED]
+- [[fine_4]] - `defines` [EXTRACTED]
 - [[grid]] - `defines` [EXTRACTED]
 - [[grid_level]] - `defines` [EXTRACTED]
 - [[lookup()_1]] - `references` [EXTRACTED]
@@ -57,8 +57,8 @@ struct View {
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
 - [[uint32_t_82]] - `references` [EXTRACTED]
 - [[words]] - `defines` [EXTRACTED]
-- [[x_6]] - `defines` [EXTRACTED]
-- [[y_5]] - `defines` [EXTRACTED]
-- [[z_6]] - `defines` [EXTRACTED]
+- [[x_5]] - `defines` [EXTRACTED]
+- [[y_4]] - `defines` [EXTRACTED]
+- [[z_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_133

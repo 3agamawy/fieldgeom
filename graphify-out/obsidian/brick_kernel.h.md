@@ -744,7 +744,7 @@ Opening comment:
 - [[Fine_1]] - `contains` [EXTRACTED]
 - [[Flag]] - `contains` [EXTRACTED]
 - [[FootF]] - `contains` [EXTRACTED]
-- [[Kind_2]] - `contains` [EXTRACTED]
+- [[Kind_3]] - `contains` [EXTRACTED]
 - [[Near]] - `contains` [EXTRACTED]
 - [[NoVote]] - `contains` [EXTRACTED]
 - [[Radial]] - `contains` [EXTRACTED]

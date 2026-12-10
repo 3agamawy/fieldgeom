@@ -1,18 +1,18 @@
 ---
 type: community
-members: 39
+members: 40
 ---
 
 # Diagnostic Severity
 
-**Members:** 39 nodes
+**Members:** 40 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 35
+- names from outside the repository: 36
 - [[api_test.cpp|tests/api_test.cpp]]: 4
 <!-- context:end -->
 
@@ -45,17 +45,18 @@ Where its members come from:
 - [[ReadsFromMemoryAsFromAFile]] - code
 - [[SimulationsKeepTheFixtureAndTryManyVersions]] - code
 - [[StatesHaveNames]] - code
-- [[TEST()_30]] - code - tests/api_test.cpp
+- [[TEST()_31]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
 - [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - code
+- [[TheOverlapCheckLooksAtEverySolidUnlessToldOtherwise]] - code
 - [[ThePointsLeftToTheProcessorAreCountedByReason]] - code
 - [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - code
 - [[data()_2]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
 - [[some_points()]] - code - tests/api_test.cpp
 - [[string_100]] - code
-- [[uint64_t_43]] - code
-- [[vector_104]] - code
+- [[uint64_t_42]] - code
+- [[vector_107]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,16 +66,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 256]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 327]]
 - 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 262]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[TEST()_30]] - degree 40, connects to 5 communities
+- [[TEST()_31]] - degree 41, connects to 5 communities
 - [[some_points()]] - degree 5, connects to 2 communities
 - [[report_of()]] - degree 4, connects to 2 communities
 - [[data()_2]] - degree 3, connects to 1 community

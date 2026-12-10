@@ -60,7 +60,7 @@ Turn random_turn(std::mt19937_64& rng, int kind) {
 - [[Turn]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_2]] - `references` [EXTRACTED]
-- [[random_frame()_1]] - `calls` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
+- [[random_frame()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

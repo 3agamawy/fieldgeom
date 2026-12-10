@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # Community 147
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,8 +16,8 @@ Where its members come from:
 ## Members
 - [[FG_HOT]] - code
 - [[Foot_4]] - code
+- [[V]] - code - include/fieldgeom/prim/formula.h
 - [[abs_of()]] - code - include/fieldgeom/prim/formula.h
-- [[active_in()]] - code - include/fieldgeom/prim/formula.h
 - [[along_cone()]] - code - include/fieldgeom/prim/formula.h
 - [[around_low_end()]] - code - include/fieldgeom/prim/formula.h
 - [[beside()]] - code - include/fieldgeom/prim/formula.h
@@ -25,17 +25,18 @@ Where its members come from:
 - [[distance()]] - code - include/fieldgeom/prim/formula.h
 - [[foot()_1]] - code - include/fieldgeom/prim/formula.h
 - [[foot_on()]] - code - include/fieldgeom/prim/formula_edges.h
-- [[greatest()]] - code - include/fieldgeom/prim/formula.h
-- [[least()_2]] - code - include/fieldgeom/prim/formula.h
+- [[in_space()]] - code - include/fieldgeom/prim/formula.h
 - [[length()_1]] - code - include/fieldgeom/prim/formula.h
 - [[longest()]] - code - include/fieldgeom/prim/formula.h
 - [[max_of()]] - code - include/fieldgeom/prim/formula.h
-- [[min_of()]] - code - include/fieldgeom/prim/formula.h
-- [[negated()]] - code - include/fieldgeom/prim/formula.h
 - [[outline()]] - code - include/fieldgeom/prim/formula.h
 - [[stduint32_t cell_on()]] - code - include/fieldgeom/prim/formula.h
-- [[wedge()]] - code - include/fieldgeom/prim/formula.h
+- [[stduint32_t first_bit()]] - code - include/fieldgeom/prim/formula.h
+- [[sum()]] - code - include/fieldgeom/prim/formula.h
 - [[within()]] - code - include/fieldgeom/prim/formula.h
+- [[x_9]] - code - include/fieldgeom/prim/formula.h
+- [[y_9]] - code - include/fieldgeom/prim/formula.h
+- [[z_9]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,16 +46,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_Community 163]]
+- 50 edges to [[_COMMUNITY_Community 163]]
+- 23 edges to [[_COMMUNITY_Community 214]]
+- 19 edges to [[_COMMUNITY_Community 253]]
+- 14 edges to [[_COMMUNITY_Community 159]]
 - 12 edges to [[_COMMUNITY_Community 288]]
-- 10 edges to [[_COMMUNITY_Community 211]]
-- 8 edges to [[_COMMUNITY_Community 214]]
-- 8 edges to [[_COMMUNITY_Community 159]]
-- 7 edges to [[_COMMUNITY_Community 253]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
+- [[V]] - degree 29, connects to 5 communities
 - [[FG_HOT]] - degree 47, connects to 4 communities
 - [[length()_1]] - degree 20, connects to 4 communities
-- [[foot_on()]] - degree 13, connects to 4 communities
-- [[beside()]] - degree 11, connects to 4 communities
-- [[foot()_1]] - degree 16, connects to 3 communities
+- [[abs_of()]] - degree 15, connects to 4 communities
+- [[in_space()]] - degree 15, connects to 4 communities

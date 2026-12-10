@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 62"
-location: "L88"
+community: "Community 60"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_60
 ---
 
 # count
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:88)
+in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:51)
 
 ```cpp
-  Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
-  std::string kind;  // what the type is, in a few words: "tessellated geometry". May be empty
-  std::uint64_t count = 0;
+  float band;              // the widest of the sides below it
+  std::uint32_t child[2];  // kNoTrim: a leaf
+  std::uint32_t first, count;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CensusEntry]] - `defines` [EXTRACTED]
+- [[TrimNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_60

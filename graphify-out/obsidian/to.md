@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 106"
-location: "L549"
+community: "Community 177"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_177
 ---
 
 # to
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:549](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:549)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:41)
 
 ```cpp
-  float* to;  // null: only count
+  std::uint32_t to = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sink]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_177

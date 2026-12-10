@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 197"
-location: "L56"
+community: "Community 259"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_259
 ---
 
 # allowed
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:56)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:59)
 
 ```cpp
   std::uint64_t allowed = 0;  // bytes, for all scenes together
@@ -24,4 +24,4 @@ in [[engine.h]] · [include/fieldgeom/api/engine.h:56](vscode://file/C:/Users/3a
 ## Connections
 - [[MemoryUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_259

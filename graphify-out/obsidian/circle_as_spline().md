@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 37"
-location: "L788"
+location: "L805"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:788](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:788)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:805](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:805)
 
 ```python
 def circle_as_spline(c, r, elevate=0):

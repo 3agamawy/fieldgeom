@@ -1,12 +1,12 @@
 ---
 source_file: "bench/draw_check.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 272"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_272
 ---
 
 # draw_check.cpp
@@ -142,17 +142,17 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock]] - `contains` [EXTRACTED]
+- [[Clock_8]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[main()_3]] - `contains` [EXTRACTED]
-- [[since()_4]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[main()_10]] - `contains` [EXTRACTED]
+- [[since()_6]] - `contains` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_272

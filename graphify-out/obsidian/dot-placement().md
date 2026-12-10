@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 176"
-location: "L1013"
+community: "Community 199"
+location: "L1030"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_199
 ---
 
 # .placement()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1013](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1013)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1030](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1030)
 
 ```python
     def placement(self, o, axis, ref, scale=1.0, omit=''):
@@ -31,4 +31,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1013](vscode://file/C
 - [[dot-point()_3]] - `calls` [EXTRACTED]
 - [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_199

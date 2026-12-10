@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 243"
+community: "Community 251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_251
 ---
 
 # string
@@ -17,18 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[edge_text()]] - `references` [EXTRACTED]
-- [[equation_text()]] - `references` [EXTRACTED]
-- [[fine()]] - `references` [EXTRACTED]
-- [[mm()]] - `references` [EXTRACTED]
-- [[number()_4]] - `references` [EXTRACTED]
-- [[place()_1]] - `references` [EXTRACTED]
-- [[plain()_1]] - `references` [EXTRACTED]
-- [[points_text()]] - `references` [EXTRACTED]
-- [[read_equation()]] - `references` [EXTRACTED]
-- [[spline_numbers()]] - `references` [EXTRACTED]
-- [[surface_text()]] - `references` [EXTRACTED]
-- [[swept_text()]] - `references` [EXTRACTED]
-- [[way()]] - `references` [EXTRACTED]
+- [[dot-no_accuracy_reason()]] - `references` [EXTRACTED]
+- [[Benchmark]] - `references` [EXTRACTED]
+- [[BuildInfo]] - `references` [EXTRACTED]
+- [[Context]] - `references` [EXTRACTED]
+- [[Metric]] - `references` [EXTRACTED]
+- [[Options]] - `references` [EXTRACTED]
+- [[Result]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/Community_251

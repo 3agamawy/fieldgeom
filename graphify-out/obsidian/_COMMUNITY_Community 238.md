@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # Community 238
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_11]] - code - include/fieldgeom/compile/program.h
-- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
-- [[Cone_2]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_9]] - code - include/fieldgeom/compile/program.h
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_4]] - code - include/fieldgeom/compile/program.h
-- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
-- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
-- [[Torus_2]] - code - include/fieldgeom/compile/program.h
+- [[dot-Builder()_1]] - code - src/api/scene.cpp
+- [[FaceSetOptions]] - code - include/fieldgeom/brep/face_set.h
+- [[Scene_16]] - code
+- [[build_scene()]] - code - src/api/scene.cpp
+- [[describe()_1]] - code - src/api/scene.cpp
+- [[overlap]] - code - include/fieldgeom/brep/face_set.h
+- [[resources()]] - code - src/api/scene.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +30,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 235]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 
 ## Top bridge nodes
-- [[LeafKind]] - degree 17, connects to 4 communities
+- [[FaceSetOptions]] - degree 8, connects to 4 communities
+- [[Scene_16]] - degree 8, connects to 4 communities
+- [[build_scene()]] - degree 7, connects to 4 communities
+- [[describe()_1]] - degree 4, connects to 3 communities
+- [[dot-Builder()_1]] - degree 4, connects to 2 communities

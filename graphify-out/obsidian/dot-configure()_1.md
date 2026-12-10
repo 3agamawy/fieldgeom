@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 230"
-location: "L89"
+community: "Community 43"
+location: "L525"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_43
 ---
 
 # .configure()
@@ -14,16 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:89)
+in [[service_test.cpp]] · [tests/service_test.cpp:525](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:525)
 
 ```cpp
-  virtual void configure(fg::service::Config&) {}
+  void configure(fg::service::Config& config) override {
+    config.gpu = true;
+    config.gpu_memory = bricks_of("bracket.stp");
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-SetUp()]] - `calls` [EXTRACTED]
 - [[Config]] - `references` [EXTRACTED]
-- [[ServiceTest]] - `method` [EXTRACTED]
+- [[ServiceCardTest]] - `method` [EXTRACTED]
+- [[bricks_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_43

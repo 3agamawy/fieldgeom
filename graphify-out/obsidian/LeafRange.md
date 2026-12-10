@@ -29,9 +29,9 @@ struct LeafRange {
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
-- [[lower_ok_1]] - `defines` [EXTRACTED]
+- [[lower_ok_2]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[upper_ok_1]] - `defines` [EXTRACTED]
-- [[value_8]] - `defines` [EXTRACTED]
+- [[upper_ok_2]] - `defines` [EXTRACTED]
+- [[value_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_330

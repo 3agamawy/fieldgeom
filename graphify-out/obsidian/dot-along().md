@@ -41,7 +41,7 @@ Vec3 Curve::along(double t) const {
 - [[dot-stretch()]] - `calls` [INFERRED]
 - [[Curve]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[crossings()_1]] - `calls` [INFERRED]
+- [[crossings()_2]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

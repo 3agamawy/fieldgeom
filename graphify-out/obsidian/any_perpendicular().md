@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 320"
+community: "Community 243"
 location: "L8"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_320
+  - community/Community_243
 ---
 
 # any_perpendicular()
@@ -50,4 +50,4 @@ Vec3 any_perpendicular(Vec3 d) {
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_320
+#graphify/code #graphify/INFERRED #community/Community_243

@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 224"
-location: "L27"
+community: "Community 9"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_9
 ---
 
 # by
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:27)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:105)
 
 ```cpp
-  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
-  std::array<double, 3> size{};  // radii and half lengths
-  double by = 0.0;               // Grow: the field minus this
+  std::uint32_t curve;  // in PartsT::curves
+  std::uint32_t name;   // the face a cell's entry names
+  std::uint32_t by;     // a point: the curves that end there, in PartsT::ends. Patch: its tree
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Term]] - `defines` [EXTRACTED]
+- [[UseT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_9

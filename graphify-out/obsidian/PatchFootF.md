@@ -32,8 +32,8 @@ struct PatchFootF {
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[far_1]] - `defines` [EXTRACTED]
 - [[low]] - `defines` [EXTRACTED]
-- [[n_6]] - `defines` [EXTRACTED]
+- [[n_5]] - `defines` [EXTRACTED]
 - [[told_2]] - `defines` [EXTRACTED]
-- [[y_15]] - `defines` [EXTRACTED]
+- [[y_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_319

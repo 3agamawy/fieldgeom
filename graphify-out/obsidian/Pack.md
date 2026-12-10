@@ -65,6 +65,6 @@ class Pack {
 - [[arrays_]] - `defines` [EXTRACTED]
 - [[data_]] - `defines` [EXTRACTED]
 - [[pack.h]] - `contains` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

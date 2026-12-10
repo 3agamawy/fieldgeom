@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 14
 ---
 
 # Community 109
 
-**Members:** 24 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-context_of()]] - code - src/step/reader_impl.h
-- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
-- [[dot-placement_frame()]] - code - src/step/reader_impl.h
-- [[dot-product_name()]] - code - src/step/reader_impl.h
-- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
-- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
-- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
-- [[Readerrep_has_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
-- [[Transform_1]] - code
-- [[int32_t]] - code
-- [[pair_key()]] - code - src/step/reader_assembly.cpp
-- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_4]] - code
-- [[uint32_t_5]] - code
-- [[uint64_t_3]] - code
-- [[vector_7]] - code
+- [[dot-__init__()]] - code - tools/express_attrs.py
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()]] - code - tools/express_attrs.py
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,23 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 7]]
-- 19 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 292]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[reader_assembly.cpp]] - degree 25, connects to 11 communities
-- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
-- [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities
-- [[Readerresolve_mapped()]] - degree 7, connects to 3 communities
-- [[Readerrep_has_item()]] - degree 5, connects to 3 communities
+- [[express_attrs.py]] - degree 14, connects to 3 communities

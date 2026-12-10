@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
+community: "Community 37"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_37
 ---
 
 # gen_step_fixtures.py
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py) · 1,857 lines
+File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py) · 1,880 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-05 · `dbad6b5d5` · test fixtures: a wedge with a fold edge and a sphere cap
 - 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `120dcd902` · P1: reader test against the generated STEP files
-- and 1 earlier
+- and 2 earlier
 
 Opening comment:
 
@@ -48,7 +48,7 @@ converting that file to millimetres.
 """
 ```
 
-> [!abstract]- Full source (1,857 lines)
+> [!abstract]- Full source (1,880 lines)
 > ```python
 > #!/usr/bin/env python3
 > """Writes the STEP test files of tests/data/step/ and the values the C++ tests expect.
@@ -781,6 +781,23 @@ converting that file to millimetres.
 >     es = s.e(s.circle(c, neg(Y), X, r), vs, vn)
 >     f = s.f(s.sphere(c, Z, X, r), False, [[(es, True), (es, False)]])
 >     s.shells = [(list(range(6)), False), ([f], True)]
+>     return s
+>
+>
+> def overlapping_boxes_solid(name, lo, hi, by):
+>     """A box and a copy of it moved by `by`, in one shell. The shell is closed and every edge has
+>     two faces, so the reader sees a sound file, but the surface passes through itself: the C++
+>     side reads it as one body (face_set.crossing). It has no twin."""
+>     s = box_solid(name, lo, hi)
+>     t = box_solid(name, add(lo, by), add(hi, by))
+>     nv, nc, ns, ne = len(s.verts), len(s.curves), len(s.surfs), len(s.edges)
+>     s.verts += t.verts
+>     s.curves += t.curves
+>     s.surfs += t.surfs
+>     s.edges += [[c + nc, v0 + nv, v1 + nv, same] for (c, v0, v1, same) in t.edges]
+>     s.faces += [[g + ns, same, [[(e + ne, fwd) for (e, fwd) in loop] for loop in loops]]
+>                 for (g, same, loops) in t.faces]
+>     s.twin = None
 >     return s
 >
 >
@@ -1535,6 +1552,12 @@ converting that file to millimetres.
 >     single(out, 'bracket_inch.stp', 'units', [bracket_solid('bracket')], Units('inch', 'deg'),
 >            genus=2)
 >     single(out, 'box_void.stp', 'valid', [box_void_solid('box with void')])
+>     # Sound for the reader, but not the boundary of a solid: no twin to check it against.
+>     single(out, 'box_overlapping.stp', 'valid',
+>            [overlapping_boxes_solid('overlapping boxes', (0.0, 0.0, 0.0), (40.0, 30.5, 12.7),
+>                                     (20.0, 10.0, 4.0))], check=False,
+>            diags=lambda w, sh, m: [
+>                ('brep.shell_in_pieces', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
 >     single(out, 'sphere_cap.stp', 'valid', [sphere_cap_solid('sphere cap')])
 >     # Not checked here: the check steps 0.02 mm off every face, which is more than this solid is
 >     # thick beside its fold. The C++ tests compare it with its twin instead.
@@ -1952,14 +1975,15 @@ converting that file to millimetres.
 - [[frame12()]] - `contains` [EXTRACTED]
 - [[frustum_solid()]] - `contains` [EXTRACTED]
 - [[hx()]] - `contains` [EXTRACTED]
-- [[inverse()_1]] - `contains` [EXTRACTED]
-- [[main()_13]] - `contains` [EXTRACTED]
+- [[inverse()]] - `contains` [EXTRACTED]
+- [[main()_3]] - `contains` [EXTRACTED]
 - [[make_frame()_1]] - `contains` [EXTRACTED]
 - [[math]] - `imports` [EXTRACTED]
 - [[mul()]] - `contains` [EXTRACTED]
 - [[neg()]] - `contains` [EXTRACTED]
 - [[norm()_4]] - `contains` [EXTRACTED]
 - [[os]] - `imports` [EXTRACTED]
+- [[overlapping_boxes_solid()]] - `contains` [EXTRACTED]
 - [[point_line_distance()]] - `contains` [EXTRACTED]
 - [[real()]] - `contains` [EXTRACTED]
 - [[reversed_loop()]] - `contains` [EXTRACTED]
@@ -1983,8 +2007,8 @@ converting that file to millimetres.
 - [[unit()_4]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
-- [[write_assembly()_1]] - `contains` [EXTRACTED]
+- [[write_assembly()]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_37

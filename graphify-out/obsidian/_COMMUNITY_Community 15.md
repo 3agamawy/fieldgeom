@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 29
 ---
 
 # Community 15
 
-**Members:** 28 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -23,6 +23,7 @@ Where its members come from:
 - [[FingerprintPrintsTheCodeAndTheEquation]] - code
 - [[InspectSaysWhatIsInAFile]] - code
 - [[NamesFromAFileCannotBreakThePage]] - code
+- [[ProbeAndViewTakeTheOverlapCheck]] - code
 - [[ProbeAnswersForAShapeFileAndNamesTheNode]] - code
 - [[ProbeNamesTheOccurrenceAndWritesJson]] - code
 - [[ProbeReadsManyPointsFromAFile]] - code
@@ -35,7 +36,7 @@ Where its members come from:
 - [[ThePageHoldsTheFingerprintOfEverySolid]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
 - [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
-- [[View_7]] - code
+- [[View_6]] - code
 - [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
 - [[ViewCutsAShapeFile]] - code
 - [[ViewDrawsTheSurfaceOfAShapeFile]] - code
@@ -51,11 +52,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 236]]
+- 6 edges to [[_COMMUNITY_Community 234]]
 - 5 edges to [[_COMMUNITY_Community 289]]
+- 3 edges to [[_COMMUNITY_Community 236]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 256]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 44, connects to 5 communities
+- [[TEST()_7]] - degree 45, connects to 6 communities

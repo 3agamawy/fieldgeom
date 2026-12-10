@@ -28,10 +28,10 @@ Where its members come from:
 - [[feature_3]] - code - include/fieldgeom/graph/feature.h
 - [[id_15]] - code - include/fieldgeom/graph/feature.h
 - [[inputs_1]] - code - include/fieldgeom/graph/feature.h
-- [[kind_24]] - code - include/fieldgeom/graph/feature.h
 - [[kind_25]] - code - include/fieldgeom/graph/feature.h
+- [[kind_26]] - code - include/fieldgeom/graph/feature.h
 - [[makers]] - code - include/fieldgeom/graph/feature.h
-- [[name_34]] - code - include/fieldgeom/graph/feature.h
+- [[name_33]] - code - include/fieldgeom/graph/feature.h
 - [[node_16]] - code - include/fieldgeom/graph/feature.h
 - [[note_3]] - code - include/fieldgeom/graph/feature.h
 - [[number_1]] - code - include/fieldgeom/graph/feature.h
@@ -42,10 +42,10 @@ Where its members come from:
 - [[role_4]] - code - include/fieldgeom/graph/feature.h
 - [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[role_6]] - code - include/fieldgeom/graph/feature.h
-- [[string_91]] - code
+- [[string_92]] - code
 - [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
 - [[to_6]] - code - include/fieldgeom/graph/feature.h
-- [[uint32_t_69]] - code
+- [[uint32_t_68]] - code
 - [[v_12]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -57,17 +57,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 80]]
+- 6 edges to [[_COMMUNITY_Community 80]]
 - 5 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 90]]
 - 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 268]]
 - 2 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 324]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Feature]] - degree 24, connects to 7 communities

@@ -39,7 +39,7 @@ Owner owner_of(const Features& features, const Graph& graph, const FaceOrigin& f
 
 ## Connections
 - [[FaceOrigin]] - `references` [EXTRACTED]
-- [[Features_5]] - `references` [EXTRACTED]
+- [[Features_6]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]

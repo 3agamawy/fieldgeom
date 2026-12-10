@@ -48,9 +48,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_6]] - `imports` [EXTRACTED]
+- [[Fingerprint_5]] - `imports` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

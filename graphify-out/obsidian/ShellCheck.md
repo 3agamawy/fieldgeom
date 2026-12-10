@@ -52,7 +52,7 @@ struct ShellCheck {
 - [[faces_14]] - `defines` [EXTRACTED]
 - [[genus_1]] - `defines` [EXTRACTED]
 - [[incomplete_faces]] - `defines` [EXTRACTED]
-- [[int32_t_3]] - `references` [EXTRACTED]
+- [[int32_t_2]] - `references` [EXTRACTED]
 - [[loops_3]] - `defines` [EXTRACTED]
 - [[misoriented_edges]] - `defines` [EXTRACTED]
 - [[nonmanifold_edges]] - `defines` [EXTRACTED]
@@ -60,7 +60,7 @@ struct ShellCheck {
 - [[pieces_7]] - `defines` [EXTRACTED]
 - [[shared_edges]] - `defines` [EXTRACTED]
 - [[turned_loops]] - `defines` [EXTRACTED]
-- [[uint32_t_75]] - `references` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
 - [[vertices_3]] - `defines` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 

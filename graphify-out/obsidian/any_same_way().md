@@ -42,7 +42,7 @@ bool any_same_way(const Model& m, const Shell& shell, Scratch& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]

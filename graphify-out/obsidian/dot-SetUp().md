@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 230"
+community: "Community 129"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_230
+  - community/Community_129
 ---
 
 # .SetUp()
@@ -32,10 +32,10 @@ in [[service_test.cpp]] · [tests/service_test.cpp:77](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[dot-configure()_1]] - `calls` [EXTRACTED]
+- [[dot-configure()_2]] - `calls` [EXTRACTED]
 - [[dot-key()_1]] - `calls` [INFERRED]
 - [[dot-port()]] - `calls` [INFERRED]
 - [[dot-start()]] - `calls` [INFERRED]
 - [[ServiceTest]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_230
+#graphify/code #graphify/INFERRED #community/Community_129

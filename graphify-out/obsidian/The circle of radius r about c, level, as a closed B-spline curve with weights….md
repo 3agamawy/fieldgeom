@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Community 37"
-location: "L789"
+location: "L806"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:789-812](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:789)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:806-829](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:806)
 
 ```python
     """The circle of radius r about c, level, as a closed B-spline curve with weights that starts

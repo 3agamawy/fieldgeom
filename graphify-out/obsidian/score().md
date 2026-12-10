@@ -30,9 +30,9 @@ void score(const Bricks& bricks, std::span<const Ball> body, const Poses& poses,
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Go]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Placed_6]] - `references` [EXTRACTED]
+- [[Placed_5]] - `references` [EXTRACTED]
 - [[Poses_5]] - `references` [EXTRACTED]
-- [[View_14]] - `references` [EXTRACTED]
+- [[View_13]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[full_score()]] - `calls` [INFERRED]
@@ -40,6 +40,6 @@ void score(const Bricks& bricks, std::span<const Ball> body, const Poses& poses,
 - [[score()]] - `calls` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
 - [[span_20]] - `references` [EXTRACTED]
-- [[vector_73]] - `references` [EXTRACTED]
+- [[vector_74]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

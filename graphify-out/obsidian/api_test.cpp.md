@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 256"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_256
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 1,130 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 1,149 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
-- 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
-- and 6 earlier
+- and 7 earlier
 
 Opening comment:
 
@@ -37,7 +37,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (1,130 lines)
+> [!abstract]- Full source (1,149 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -322,6 +322,25 @@ Opening comment:
 >   const auto none = engine->evaluate(nullptr, some_points(10, 1));
 >   EXPECT_EQ(none->wait(), JobState::Failed);
 >   EXPECT_FALSE(none->failure().empty());
+> }
+>
+> // EngineConfig::overlap_check (plans/P6.md, item 4): box_overlapping.stp holds two boxes in one
+> // shell, with exact faces only. Every solid is searched by default; with the way before, only
+> // solids with freeform faces are, and this one is not.
+> TEST(Engine, TheOverlapCheckLooksAtEverySolidUnlessToldOtherwise) {
+>   EXPECT_EQ(fg::api::EngineConfig{}.overlap_check, fg::brep::OverlapCheck::All);
+>   for (const auto way : {fg::brep::OverlapCheck::All, fg::brep::OverlapCheck::Freeform}) {
+>     fg::api::EngineConfig config;
+>     config.overlap_check = way;
+>     const auto engine = Engine::create(config);
+>     const auto job = engine->load_file(data("box_overlapping.stp"));
+>     ASSERT_EQ(job->wait(), JobState::Succeeded) << job->failure();
+>     ASSERT_NE(job->scene(), nullptr);
+>     const bool all = way == fg::brep::OverlapCheck::All;
+>     EXPECT_EQ(job->scene()->diagnostics.count("face_set.crossing"), all ? 1U : 0U);
+>     ASSERT_EQ(job->scene()->solids.size(), 1U);
+>     EXPECT_EQ(job->scene()->solids[0].set->info().crossing, all);
+>   }
 > }
 >
 > // A shape file is the engine's own format: it loads through the same call as a STEP file, with
@@ -1173,11 +1192,11 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
-- [[TEST()_30]] - `contains` [EXTRACTED]
+- [[TEST()_31]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -1201,10 +1220,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_256

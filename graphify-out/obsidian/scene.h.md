@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 157 lines
+File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 159 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
@@ -42,7 +43,7 @@ Opening comment:
 // in the field with the status its face set gives it, and the diagnostics say why.
 ```
 
-> [!abstract]- Full source (157 lines)
+> [!abstract]- Full source (159 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -162,8 +163,10 @@ Opening comment:
 > inline constexpr std::uint64_t kMaxPlacedSolids = 200'000;
 > inline constexpr std::uint32_t kNoComponent = std::numeric_limits<std::uint32_t>::max();
 >
-> // Builds the field of an import. Null only when the job was cancelled.
-> std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job);
+> // Builds the field of an import. Null only when the job was cancelled. `options` go to every
+> // solid's FaceSet.
+> std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job,
+>                                          const brep::FaceSetOptions& options = {});
 >
 > // The field of a shape file (fieldgeom/graph/shape.h): the graph as the file holds it, with
 > // nothing imported. A file that cannot be read gives a scene without a program, and the scene's
@@ -217,6 +220,7 @@ Opening comment:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
+- [[census.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
@@ -241,11 +245,11 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 41
 ---
 
 # Community 239
 
-**Members:** 13 nodes
+**Members:** 41 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,47 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-find()_3]] - code - include/fieldgeom/step/part21.h
+- [[ExchangeFile]] - code - include/fieldgeom/step/part21.h
 - [[Header]] - code - include/fieldgeom/step/part21.h
+- [[Instance]] - code - include/fieldgeom/step/part21.h
+- [[Record]] - code - include/fieldgeom/step/part21.h
 - [[author]] - code - include/fieldgeom/step/part21.h
 - [[authorization]] - code - include/fieldgeom/step/part21.h
+- [[cancelled]] - code - include/fieldgeom/step/part21.h
+- [[complete_3]] - code - include/fieldgeom/step/part21.h
+- [[complex]] - code - include/fieldgeom/step/part21.h
+- [[count_7]] - code - include/fieldgeom/step/part21.h
+- [[data_sections]] - code - include/fieldgeom/step/part21.h
 - [[description]] - code - include/fieldgeom/step/part21.h
+- [[first_5]] - code - include/fieldgeom/step/part21.h
+- [[first_record]] - code - include/fieldgeom/step/part21.h
+- [[header_2]] - code - include/fieldgeom/step/part21.h
+- [[header_records]] - code - include/fieldgeom/step/part21.h
+- [[id_10]] - code - include/fieldgeom/step/part21.h
+- [[id_index]] - code - include/fieldgeom/step/part21.h
 - [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_23]] - code - include/fieldgeom/step/part21.h
+- [[instances_2]] - code - include/fieldgeom/step/part21.h
+- [[is_step]] - code - include/fieldgeom/step/part21.h
+- [[line_2]] - code - include/fieldgeom/step/part21.h
+- [[lines_1]] - code - include/fieldgeom/step/part21.h
+- [[name_19]] - code - include/fieldgeom/step/part21.h
+- [[names_1]] - code - include/fieldgeom/step/part21.h
 - [[organization]] - code - include/fieldgeom/step/part21.h
 - [[originating_system_1]] - code - include/fieldgeom/step/part21.h
+- [[pair_3]] - code
 - [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
+- [[record_count]] - code - include/fieldgeom/step/part21.h
+- [[records]] - code - include/fieldgeom/step/part21.h
 - [[schemas_1]] - code - include/fieldgeom/step/part21.h
-- [[string_57]] - code
+- [[string_52]] - code
+- [[text_3]] - code - include/fieldgeom/step/part21.h
 - [[time_stamp_1]] - code - include/fieldgeom/step/part21.h
-- [[vector_52]] - code
+- [[type_1]] - code - include/fieldgeom/step/part21.h
+- [[uint32_t_40]] - code
+- [[uint64_t_20]] - code
+- [[values_1]] - code - include/fieldgeom/step/part21.h
+- [[vector_53]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +64,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 17 edges to [[_COMMUNITY_Community 149]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[Header]] - degree 14, connects to 2 communities
-- [[string_57]] - degree 2, connects to 1 community
-- [[vector_52]] - degree 2, connects to 1 community
+- [[ExchangeFile]] - degree 44, connects to 7 communities
+- [[Record]] - degree 12, connects to 4 communities
+- [[Instance]] - degree 10, connects to 2 communities
+- [[uint32_t_40]] - degree 5, connects to 2 communities
+- [[Header]] - degree 14, connects to 1 community

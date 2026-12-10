@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 80"
-location: "L96"
+community: "Community 74"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_74
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:96)
+in [[curves.h]] · [src/boundary/curves.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:31)
 
 ```cpp
-  DatumKind kind = DatumKind::Point;
+  brep::SurfaceKind kind = brep::SurfaceKind::Plane;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `defines` [EXTRACTED]
+- [[Carrier]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_74

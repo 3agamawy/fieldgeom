@@ -17,19 +17,19 @@ Where its members come from:
 - [[BSpline]] - code - include/fieldgeom/brep/model.h
 - [[BSpline_1]] - code - include/fieldgeom/brep/model.h
 - [[Circle]] - code - include/fieldgeom/brep/model.h
-- [[Cone_3]] - code - include/fieldgeom/brep/model.h
+- [[Cone_2]] - code - include/fieldgeom/brep/model.h
 - [[CurveKind]] - code - include/fieldgeom/brep/model.h
-- [[Cylinder_3]] - code - include/fieldgeom/brep/model.h
+- [[Cylinder_2]] - code - include/fieldgeom/brep/model.h
 - [[Ellipse]] - code - include/fieldgeom/brep/model.h
 - [[Extrusion]] - code - include/fieldgeom/brep/model.h
 - [[Hyperbola]] - code - include/fieldgeom/brep/model.h
 - [[Line_7]] - code - include/fieldgeom/brep/model.h
 - [[Parabola]] - code - include/fieldgeom/brep/model.h
-- [[Plane_6]] - code - include/fieldgeom/brep/model.h
+- [[Plane_5]] - code - include/fieldgeom/brep/model.h
 - [[Revolution]] - code - include/fieldgeom/brep/model.h
-- [[Sphere_3]] - code - include/fieldgeom/brep/model.h
+- [[Sphere_2]] - code - include/fieldgeom/brep/model.h
 - [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
-- [[Torus_3]] - code - include/fieldgeom/brep/model.h
+- [[Torus_2]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
 - [[has_frame()]] - code - tests/reader_test.cpp
@@ -48,13 +48,14 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 261]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 270]]
+- 1 edge to [[_COMMUNITY_Community 256]]
 
 ## Top bridge nodes
 - [[CurveKind]] - degree 19, connects to 8 communities

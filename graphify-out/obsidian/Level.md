@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 129"
+community: "Community 66"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_66
 ---
 
 # Level
@@ -48,21 +48,21 @@ struct Level {
 
 ## Connections
 - [[dot-Level()]] - `method` [EXTRACTED]
-- [[Array_13]] - `references` [EXTRACTED]
+- [[Array_12]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
-- [[block_1]] - `defines` [EXTRACTED]
+- [[block_2]] - `defines` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_tree()]] - `references` [EXTRACTED]
-- [[cells]] - `defines` [EXTRACTED]
-- [[face_4]] - `defines` [EXTRACTED]
-- [[face0]] - `defines` [EXTRACTED]
+- [[cells_3]] - `defines` [EXTRACTED]
+- [[face_33]] - `defines` [EXTRACTED]
+- [[face0_1]] - `defines` [EXTRACTED]
 - [[grow()_2]] - `references` [EXTRACTED]
-- [[place_5]] - `defines` [EXTRACTED]
+- [[place_10]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[upper_2]] - `defines` [EXTRACTED]
-- [[use_1]] - `defines` [EXTRACTED]
-- [[use0]] - `defines` [EXTRACTED]
-- [[vote_1]] - `defines` [EXTRACTED]
-- [[vote0]] - `defines` [EXTRACTED]
+- [[upper_3]] - `defines` [EXTRACTED]
+- [[use_6]] - `defines` [EXTRACTED]
+- [[use0_1]] - `defines` [EXTRACTED]
+- [[vote_2]] - `defines` [EXTRACTED]
+- [[vote0_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_66

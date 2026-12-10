@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 218"
-location: "L138"
+community: "Community 197"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_197
 ---
 
 # why
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:138)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:67)
 
 ```cpp
-    std::string why;
+  std::string why;           // not used, or it failed on the way: why
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kept_1]] - `defines` [EXTRACTED]
+- [[GpuUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_197

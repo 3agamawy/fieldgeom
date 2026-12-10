@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 129"
-location: "L47"
+community: "Community 325"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_325
 ---
 
 # level
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:47)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:61)
 
 ```cpp
-  u32 x, y, z, level;
+  int level = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Place_1]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_325

@@ -60,9 +60,9 @@ struct PatchSurface {
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[patches_of()]] - `references` [EXTRACTED]
 - [[point_at()_1]] - `references` [EXTRACTED]
-- [[points_16]] - `defines` [EXTRACTED]
+- [[points_15]] - `defines` [EXTRACTED]
 - [[rational_1]] - `defines` [EXTRACTED]
-- [[uint8_t_9]] - `references` [EXTRACTED]
-- [[vector_97]] - `references` [EXTRACTED]
+- [[uint8_t_8]] - `references` [EXTRACTED]
+- [[vector_100]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 40"
-location: "L572"
+community: "Community 88"
+location: "L574"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_88
 ---
 
 # Engine::forget()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::forget` · in [[engine.cpp]] · [src/api/engine.cpp:572](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:572)
+`fg::api::Engine::forget` · in [[engine.cpp]] · [src/api/engine.cpp:574](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:574)
 
 ```cpp
 void Engine::forget(const std::shared_ptr<const Scene>& scene) {
@@ -26,8 +26,8 @@ void Engine::forget(const std::shared_ptr<const Scene>& scene) {
 ## Connections
 - [[dot-forget()_1]] - `calls` [INFERRED]
 - [[Engine_1]] - `method` [EXTRACTED]
-- [[Scene_20]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_29]] - `references` [EXTRACTED]
+- [[shared_ptr_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_88

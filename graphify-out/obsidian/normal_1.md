@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 153"
-location: "L673"
+community: "Community 157"
+location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_157
 ---
 
 # normal
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:673](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:673)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:299](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:299)
 
 ```cpp
     Vec3 normal;
@@ -22,6 +22,6 @@ in [[patch.cpp]] · [src/brep/patch.cpp:673](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[Point_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_157

@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 354"
-location: "L932"
+location: "L1007"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:932](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:932)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:1007](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1007)
 
 ```cpp
 enum class As { Swept, Splines };

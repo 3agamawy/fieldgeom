@@ -43,7 +43,7 @@ Vec3 point_at(const Curve& c, double t) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_7]] - `references` [EXTRACTED]
+- [[Curve_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 

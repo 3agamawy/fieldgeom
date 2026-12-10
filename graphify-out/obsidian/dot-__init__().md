@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/__init__.py"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 143"
-location: "L166"
+community: "Community 109"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_109
 ---
 
 # .__init__()
@@ -14,37 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:166](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:166)
+in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
 
 ```python
-    def __init__(self, tool: Tool, places, axes=None):
-        places = _doubles(places, None, None, 3)
-        self.runs, self.steps = places.shape[:2]
-        self.tool = tool
-        turns = None
-        if axes is not None:
-            turns = _doubles(turns_to(axes), self.runs, self.steps, 4)
-        why = c.create_string_buffer(_ROOM)
-        self._handle = _lib.fg_motions(
-            tool.balls.ctypes.data,
-            len(tool.balls),
-            places.ctypes.data,
-            None if turns is None else turns.ctypes.data,
-            self.runs,
-            self.steps,
-            why,
-            _ROOM,
-        )
-        if not self._handle:
-            raise Error(_said(why))
+    def __init__(self, name):
+        self.name = name
+        self.supertypes = []
+        self.own = []        # (attribute name, optional flag, type text)
+        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Motions_1]] - `method` [EXTRACTED]
-- [[Tool]] - `references` [EXTRACTED]
-- [[_doubles()]] - `calls` [EXTRACTED]
-- [[_said()]] - `calls` [EXTRACTED]
-- [[turns_to()]] - `calls` [EXTRACTED]
+- [[Entity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_109

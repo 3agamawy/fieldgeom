@@ -112,9 +112,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:472](vscode://file/C:/Users/3agamawy
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
 - [[normal()]] - `calls` [INFERRED]
-- [[place()_3]] - `calls` [INFERRED]
+- [[place()_4]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 - [[unit()_7]] - `calls` [INFERRED]
 - [[value()_1]] - `calls` [INFERRED]
 

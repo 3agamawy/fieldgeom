@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 46
 ---
 
 # Community 48
 
-**Members:** 47 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,20 +21,19 @@ Where its members come from:
 - [[One]] - code - tests/bricks_test.cpp
 - [[OneCardOrTwoGiveTheSameScores]] - code
 - [[OpenPosesAreSettledByTheReference]] - code
-- [[Place_10]] - code
-- [[Placed_8]] - code
+- [[Place_9]] - code
+- [[Placed_7]] - code
 - [[PosesThatMeanNothingAreRefused]] - code
 - [[ScoresAreThoseOfTheReference]] - code
 - [[SeveralSolidsAreAnsweredAsOne]] - code
 - [[SeveralSolidsAreScoredAsOne]] - code
 - [[Standing]] - code - tests/bricks_test.cpp
-- [[TEST()_27]] - code - tests/bricks_test.cpp
+- [[TEST()_28]] - code - tests/bricks_test.cpp
 - [[TheBricksOfTheTestPartsAreTheBitsKept]] - code
 - [[TheGraphicsCardBuildsTheSameBricks]] - code
 - [[TheGraphicsCardGivesTheSameBits]] - code
 - [[TheSecondLookIsRight]] - code
-- [[any()_1]] - code - tests/fingerprint_test.cpp
-- [[at_27]] - code - tests/bricks_test.cpp
+- [[at_28]] - code - tests/bricks_test.cpp
 - [[body_4]] - code - tests/bricks_test.cpp
 - [[bricks_4]] - code - tests/bricks_test.cpp
 - [[bricks_of()_1]] - code - tests/bricks_test.cpp
@@ -44,23 +43,23 @@ Where its members come from:
 - [[most_left]] - code - tests/bricks_test.cpp
 - [[motion_of()]] - code - tests/bricks_test.cpp
 - [[mt19937_64_12]] - code
-- [[name_35]] - code - tests/bricks_test.cpp
-- [[placed_9]] - code - tests/bricks_test.cpp
+- [[name_34]] - code - tests/bricks_test.cpp
+- [[placed_8]] - code - tests/bricks_test.cpp
 - [[places]] - code - tests/bricks_test.cpp
-- [[points_15]] - code - tests/bricks_test.cpp
+- [[points_14]] - code - tests/bricks_test.cpp
 - [[points_of()_1]] - code - tests/bricks_test.cpp
 - [[poses_3]] - code - tests/bricks_test.cpp
 - [[runs_4]] - code - tests/bricks_test.cpp
-- [[shared_ptr_33]] - code
-- [[size_t_46]] - code
+- [[shared_ptr_32]] - code
+- [[size_t_47]] - code
 - [[slack_5]] - code - tests/bricks_test.cpp
 - [[solids_8]] - code - tests/bricks_test.cpp
 - [[stand()]] - code - tests/bricks_test.cpp
 - [[stands_1]] - code - tests/bricks_test.cpp
 - [[tool()]] - code - tests/bricks_test.cpp
 - [[turn_7]] - code - tests/bricks_test.cpp
-- [[uint64_t_38]] - code
-- [[vector_91]] - code
+- [[uint64_t_37]] - code
+- [[vector_93]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,21 +69,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 225]]
+- 11 edges to [[_COMMUNITY_Community 225]]
 - 5 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 219]]
 - 3 edges to [[_COMMUNITY_Community 29]]
 - 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 327]]
 - 2 edges to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 223]]
+- 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[TEST()_27]] - degree 28, connects to 8 communities
+- [[TEST()_28]] - degree 28, connects to 8 communities
 - [[Standing]] - degree 15, connects to 4 communities
 - [[bricks_of()_1]] - degree 8, connects to 4 communities
 - [[Motion]] - degree 9, connects to 3 communities

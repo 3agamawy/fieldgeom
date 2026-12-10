@@ -40,7 +40,7 @@ struct SurfaceGeom {
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[foot()_3]] - `references` [EXTRACTED]
-- [[frame_5]] - `defines` [EXTRACTED]
+- [[frame_6]] - `defines` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
 - [[k_4]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]

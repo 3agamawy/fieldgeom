@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 295
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ScoreReport]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[asked_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[open_4]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[seconds_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[settling]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[size_t_40]] - code
+- [[Ran]] - code - tests/cli_test.cpp
+- [[code_3]] - code - tests/cli_test.cpp
+- [[err_4]] - code - tests/cli_test.cpp
+- [[out_6]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 289]]
+- 1 edge to [[_COMMUNITY_Community 256]]
 
 ## Top bridge nodes
-- [[ScoreReport]] - degree 7, connects to 2 communities
+- [[Ran]] - degree 6, connects to 3 communities

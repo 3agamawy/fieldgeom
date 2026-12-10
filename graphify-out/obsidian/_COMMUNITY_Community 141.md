@@ -26,14 +26,14 @@ Where its members come from:
 - [[TEST()_6]] - code - tests/graph_test.cpp
 - [[ValidateNamesWhatCannotBeBuilt]] - code
 - [[box()]] - code - tests/graph_test.cpp
-- [[codes()_1]] - code - tests/graph_test.cpp
+- [[codes()]] - code - tests/graph_test.cpp
 - [[has()_1]] - code - tests/graph_test.cpp
 - [[kinds()]] - code - tests/graph_test.cpp
 - [[pair_2]] - code
 - [[sides()]] - code - tests/graph_test.cpp
 - [[sphere()]] - code - tests/graph_test.cpp
-- [[string_18]] - code
-- [[vector_24]] - code
+- [[string_16]] - code
+- [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,13 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 35]]
+- 9 edges to [[_COMMUNITY_Community 35]]
 - 7 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
+- [[TEST()_6]] - degree 19, connects to 3 communities
 - [[sides()]] - degree 6, connects to 3 communities
-- [[TEST()_6]] - degree 19, connects to 2 communities
-- [[codes()_1]] - degree 6, connects to 2 communities
+- [[codes()]] - degree 6, connects to 2 communities
 - [[box()]] - degree 4, connects to 2 communities
 - [[kinds()]] - degree 4, connects to 2 communities

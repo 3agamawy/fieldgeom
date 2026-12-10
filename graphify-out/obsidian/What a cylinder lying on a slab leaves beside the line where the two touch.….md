@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Community 23"
-location: "L749"
+location: "L766"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:749-771](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:749)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:766-788](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:766)
 
 ```python
     """What a cylinder lying on a slab leaves beside the line where the two touch. Along that

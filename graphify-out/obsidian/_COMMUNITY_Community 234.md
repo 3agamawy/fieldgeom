@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 234
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Settings]] - code - bench/speed_check.cpp
-- [[bricks_3]] - code - bench/speed_check.cpp
-- [[check_2]] - code - bench/speed_check.cpp
-- [[near_6]] - code - bench/speed_check.cpp
-- [[only_build]] - code - bench/speed_check.cpp
-- [[points_10]] - code - bench/speed_check.cpp
-- [[raster]] - code - bench/speed_check.cpp
-- [[reference_1]] - code - bench/speed_check.cpp
-- [[runs_3]] - code - bench/speed_check.cpp
-- [[show_gaps]] - code - bench/speed_check.cpp
-- [[threads_2]] - code - bench/speed_check.cpp
+- [[data()_1]] - code - tests/cli_test.cpp
+- [[fresh_folder()]] - code - tests/cli_test.cpp
+- [[json_number()]] - code - tests/cli_test.cpp
+- [[path_7]] - code
+- [[read_file()_3]] - code - tests/cli_test.cpp
+- [[shape()_1]] - code - tests/cli_test.cpp
+- [[string_50]] - code
+- [[without_a_box()]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +31,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 256]]
+- 3 edges to [[_COMMUNITY_Community 236]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 295]]
+- 1 edge to [[_COMMUNITY_Community 289]]
 
 ## Top bridge nodes
-- [[Settings]] - degree 14, connects to 3 communities
+- [[string_50]] - degree 10, connects to 3 communities
+- [[data()_1]] - degree 5, connects to 3 communities
+- [[json_number()]] - degree 4, connects to 3 communities
+- [[without_a_box()]] - degree 6, connects to 2 communities
+- [[read_file()_3]] - degree 5, connects to 2 communities

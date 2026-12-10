@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 288"
+community: "Community 131"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Community_131
 ---
 
 # map_designs()
@@ -33,8 +33,8 @@ __global__ void map_designs(const Formula* designs, prim::formula::Active* out, 
 
 ## Connections
 - [[Active]] - `references` [EXTRACTED]
-- [[Formula_15]] - `references` [EXTRACTED]
+- [[Formula_3]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[map_cell()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_288
+#graphify/code #graphify/EXTRACTED #community/Community_131

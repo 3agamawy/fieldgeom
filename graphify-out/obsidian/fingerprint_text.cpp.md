@@ -589,7 +589,7 @@ Opening comment:
 - [[mm()]] - `contains` [EXTRACTED]
 - [[number()_4]] - `contains` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
-- [[plain()_1]] - `contains` [EXTRACTED]
+- [[plain()]] - `contains` [EXTRACTED]
 - [[points_text()]] - `contains` [EXTRACTED]
 - [[read_bspline()]] - `contains` [EXTRACTED]
 - [[read_conic()]] - `contains` [EXTRACTED]
@@ -603,7 +603,7 @@ Opening comment:
 - [[swept_text()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[way()]] - `contains` [EXTRACTED]
 - [[weights_ok()]] - `contains` [EXTRACTED]
 

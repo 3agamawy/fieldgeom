@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 339 lines
+File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 348 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `bd4f6bebe` · fg probe: the signed distance to a model at a point, or at a file of points
 
-> [!abstract]- Full source (339 lines)
+> [!abstract]- Full source (348 lines)
 > ```cpp
 > #include "probe.h"
 >
@@ -53,7 +54,9 @@ Recent commits:
 > const char* const kProbeUsage =
 >     "usage:\n"
 >     "  fg probe <file> <x> <y> <z> [--set <name>=<value>]... [--gpu] [--json]\n"
+>     "                  [--overlap-check all|freeform]\n"
 >     "  fg probe <file> --points <file> [--set <name>=<value>]... [--gpu] [--json]\n"
+>     "                  [--overlap-check all|freeform]\n"
 >     "coordinates are in millimetres; a points file holds three numbers per line\n"
 >     "--gpu: answers from the GPU where it is within 0.001 mm, on top of the gaps of the file\n";
 >
@@ -255,7 +258,7 @@ Recent commits:
 >
 > int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
 >   const auto usage = [&](const std::string& why) {
->     err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage;
+>     err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage + kOverlapUsage;
 >     return 1;
 >   };
 >   std::string file;
@@ -263,6 +266,7 @@ Recent commits:
 >   bool from_file = false;
 >   bool json = false;
 >   bool gpu = false;
+>   brep::OverlapCheck overlap = brep::OverlapCheck::All;
 >   std::vector<std::string> numbers;
 >   std::vector<std::string> sets;
 >   for (std::size_t i = 1; i < args.size(); ++i) {
@@ -270,6 +274,11 @@ Recent commits:
 >       json = true;
 >     } else if (args[i] == "--gpu") {
 >       gpu = true;
+>     } else if (args[i] == "--overlap-check") {
+>       if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
+>         return usage("--overlap-check takes all or freeform");
+>       }
+>       ++i;
 >     } else if (args[i] == "--set") {
 >       if (i + 1 == args.size()) return usage("--set takes name=value");
 >       sets.push_back(args[++i]);
@@ -305,6 +314,7 @@ Recent commits:
 >   api::EngineConfig config;
 >   config.threads = from_file ? std::max(1U, std::thread::hardware_concurrency()) : 1U;
 >   config.gpu = gpu;
+>   config.overlap_check = overlap;
 >   const auto engine = api::Engine::create(config);
 >   const std::shared_ptr<const api::Scene> scene =
 >       load_model(*engine, file, sets, "fg probe", err).scene;
@@ -372,7 +382,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Model_13]] - `imports` [EXTRACTED]
+- [[Model_25]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
@@ -393,7 +403,7 @@ Recent commits:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[side_of()]] - `contains` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]
-- [[text_of()_2]] - `contains` [EXTRACTED]
+- [[text_of()_1]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]

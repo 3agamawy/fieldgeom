@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_225
 ---
 
 # patch_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/patch_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp) · 1,191 lines
+File [tests/patch_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp) · 1,266 lines
 
 Recent commits:
 
+- 2026-12-09 · `22baa4db7` · face set: search every solid for a surface through itself, the old way kept
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `f60007bb9` · Freeform faces: no side from a normal that is only rounding
@@ -33,7 +34,7 @@ Opening comment:
 //   the same solids with their planes, cylinders, cones, spheres and tori, which are exact.
 ```
 
-> [!abstract]- Full source (1,191 lines)
+> [!abstract]- Full source (1,266 lines)
 > ```cpp
 > // Freeform faces (brep/patch.h). Three references, none of which shares anything with the code
 > // under test:
@@ -857,6 +858,81 @@ Opening comment:
 >   }
 > }
 >
+> // The box of box.stp and a copy of it moved by `by`, in one shell: exact faces only.
+> Model two_boxes(const Vec3& by) {
+>   Model m = import_step("box.stp").parts.at(0).model;
+>   const Model other = m;
+>   const auto ns = static_cast<std::uint32_t>(m.surfaces.size());
+>   const auto nc = static_cast<std::uint32_t>(m.curves.size());
+>   const auto nv = static_cast<std::uint32_t>(m.vertices.size());
+>   const auto ne = static_cast<std::uint32_t>(m.edges.size());
+>   for (Surface s : other.surfaces) {
+>     s.frame.origin = s.frame.origin + by;
+>     m.surfaces.push_back(s);
+>   }
+>   for (fg::brep::Curve c : other.curves) {
+>     c.frame.origin = c.frame.origin + by;
+>     m.curves.push_back(c);
+>   }
+>   for (fg::brep::Vertex v : other.vertices) {
+>     v.point = v.point + by;
+>     m.vertices.push_back(v);
+>   }
+>   for (fg::brep::Edge e : other.edges) {
+>     e.curve += nc;
+>     e.v0 += nv;
+>     e.v1 += nv;
+>     m.edges.push_back(e);
+>   }
+>   for (const std::uint32_t k : other.solids.at(0).shells.at(0).faces) {
+>     Face f = other.faces[k];
+>     f.surface += ns;
+>     for (fg::brep::Loop& loop : f.loops) {
+>       for (fg::brep::CoEdge& ce : loop.coedges) ce.edge += ne;
+>       if (loop.vertex != fg::brep::kNoIndex) loop.vertex += nv;
+>     }
+>     m.solids[0].shells[0].faces.push_back(static_cast<std::uint32_t>(m.faces.size()));
+>     m.faces.push_back(f);
+>   }
+>   return m;
+> }
+>
+> // The overlap check on every solid (plans/P6.md, item 4): solids with exact faces alone that
+> // overlap or touch themselves are found when every solid is checked, as the default does, and
+> // not when only solids with freeform faces are, the way before.
+> TEST(Patch, ExactSolidsThatOverlapOrTouchThemselvesAreFoundWhenEverySolidIsChecked) {
+>   const struct {
+>     const char* name;
+>     Vec3 by;
+>   } cases[] = {{"overlapping by half", {20.0, 10.0, 4.0}},
+>                {"overlapping by a sliver", {39.9, 0.0, 0.0}},
+>                {"touching along part of a face", {40.0, 15.0, 0.0}}};
+>   for (const auto& c : cases) {
+>     SCOPED_TRACE(c.name);
+>     Model m = two_boxes(c.by);
+>     fg::Diagnostics diagnostics;
+>     const fg::brep::ModelCheck checked = fg::brep::check(m, 1e-9, diagnostics);
+>     ASSERT_TRUE(m.solids[0].shells[0].closed);
+>     fg::brep::FaceSetOptions freeform;
+>     freeform.overlap = fg::brep::OverlapCheck::Freeform;
+>     const auto before = FaceSet::build(m, 0, checked.measured_tolerance, diagnostics, freeform);
+>     EXPECT_FALSE(before->info().crossing);
+>     const auto all = FaceSet::build(m, 0, checked.measured_tolerance, diagnostics);
+>     EXPECT_TRUE(all->info().crossing);
+>     EXPECT_EQ(diagnostics.items().back().code, "face_set.crossing");
+>   }
+>   // One box alone, and the box moved apart from itself, are no crossing.
+>   for (const Vec3 by : {Vec3{0.0, 0.0, 100.0}}) {
+>     Model m = two_boxes(by);
+>     fg::Diagnostics diagnostics;
+>     const fg::brep::ModelCheck checked = fg::brep::check(m, 1e-9, diagnostics);
+>     EXPECT_FALSE(FaceSet::build(m, 0, checked.measured_tolerance, diagnostics)->info().crossing);
+>   }
+>   const Model one = import_step("box.stp").parts.at(0).model;
+>   fg::Diagnostics diagnostics;
+>   EXPECT_FALSE(FaceSet::build(one, 0, 1e-9, diagnostics)->info().crossing);
+> }
+>
 > // Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
 > TEST(Patch, PiecesThatOverlapAreOneBody) {
 >   std::mt19937_64 rng(kPatchSeed + 6);
@@ -1261,10 +1337,11 @@ Opening comment:
 - [[rewrite()]] - `contains` [EXTRACTED]
 - [[sheet()]] - `contains` [EXTRACTED]
 - [[some_knots()]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[to_points()]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[two_boxes()]] - `contains` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[wavy_block()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_225

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 66
+members: 64
 ---
 
 # Community 12
 
-**Members:** 66 nodes
+**Members:** 64 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - concept - docs/ARCHITECTURE.md
+- [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - concept - docs/reports/P2.md
 - [[Data_1]] - code - src/step/part21.cpp
+- [[E4 a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers cannot tell]] - rationale - docs/DECISIONS.md
+- [[E5 on a sphere or a torus a face with such edges gets its known point from the boundary point nearest to a probe; on a torus only below 0.9 of the smaller of the tube's radius and the hole's]] - rationale - docs/DECISIONS.md
+- [[E6 a torus face that is no rectangle in its two angles is tested with three rings; the rectangle reading is tried first]] - rationale - docs/DECISIONS.md
 - [[Ends_1]] - code - src/brep/trim.cpp
 - [[Maybe]] - code - include/fieldgeom/brep/kernel.h
 - [[No]] - code - include/fieldgeom/brep/kernel.h
+- [[P2 criterion 31, in-trim a surface point is on the right side of such an edge; cannot tell is allowed, a confident wrong answer fails]] - concept - docs/specs/P2.md
 - [[PFace]] - code - src/brep/face_set_data.h
 - [[Path]] - code - src/brep/trim.cpp
 - [[Tri]] - code - include/fieldgeom/brep/kernel.h
@@ -32,11 +38,10 @@ Where its members come from:
 - [[boxed]] - code - src/brep/face_set_data.h
 - [[cross_edge()]] - code - src/brep/trim.cpp
 - [[cross_pieces()]] - code - src/brep/trim.cpp
-- [[cusp_side()]] - code - src/brep/bricks_build.cpp
 - [[d]] - code - src/brep/trim.cpp
 - [[exact_2]] - code - src/brep/face_set_data.h
 - [[free]] - code - src/brep/face_set_data.h
-- [[g]] - code - src/brep/face_set_data.h
+- [[g_1]] - code - src/brep/face_set_data.h
 - [[g0]] - code - src/brep/trim.cpp
 - [[g1]] - code - src/brep/trim.cpp
 - [[in_plane()]] - code - src/brep/trim.cpp
@@ -46,10 +51,9 @@ Where its members come from:
 - [[in_trim()]] - code - src/brep/trim.cpp
 - [[known_3]] - code - src/brep/face_set_data.h
 - [[m_1]] - code - src/brep/trim.cpp
-- [[middle_of()]] - code - src/brep/face_set_build.cpp
 - [[model_face]] - code - src/brep/face_set_data.h
 - [[nodes]] - code - src/brep/face_set_data.h
-- [[o_1]] - code - src/brep/trim.cpp
+- [[o_2]] - code - src/brep/trim.cpp
 - [[odd()]] - code - src/brep/trim.cpp
 - [[on_arc()]] - code - src/brep/trim.cpp
 - [[on_path()]] - code - src/brep/trim.cpp
@@ -60,18 +64,12 @@ Where its members come from:
 - [[parity]] - code - src/brep/trim.cpp
 - [[parts_1]] - code - src/brep/face_set_data.h
 - [[positive()]] - code - src/brep/face_set_data.h
-- [[prepare_sphere()]] - code - src/brep/face_set_build.cpp
-- [[prepare_torus()]] - code - src/brep/face_set_build.cpp
-- [[prepare_torus_rings()]] - code - src/brep/face_set_build.cpp
 - [[q]] - code - src/brep/trim.cpp
 - [[read_ends()]] - code - src/brep/trim.cpp
-- [[ring_point()]] - code - src/brep/trim.cpp
-- [[round_edges()]] - code - src/brep/face_set_build.cpp
 - [[s]] - code - src/brep/trim.cpp
 - [[sense]] - code - src/brep/face_set_data.h
 - [[settle()]] - code - src/brep/trim.cpp
 - [[shared_ptr_2]] - code
-- [[side_by_nearest()]] - code - src/brep/face_set_build.cpp
 - [[sqr_norm()]] - code - include/fieldgeom/core/ivec.h
 - [[to_frame()]] - code - src/brep/face_set_data.h
 - [[torus_along_ring()]] - code - src/brep/trim.cpp
@@ -79,7 +77,7 @@ Where its members come from:
 - [[trim]] - code - src/brep/face_set_data.h
 - [[trim.cpp]] - code - src/brep/trim.cpp
 - [[tube]] - code - src/brep/face_set_data.h
-- [[u_1]] - code - src/brep/trim.cpp
+- [[u_2]] - code - src/brep/trim.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,32 +87,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_Community 322]]
-- 19 edges to [[_COMMUNITY_Community 17]]
-- 18 edges to [[_COMMUNITY_Community 22]]
-- 15 edges to [[_COMMUNITY_Community 87]]
-- 11 edges to [[_COMMUNITY_Community 91]]
-- 10 edges to [[_COMMUNITY_Community 151]]
-- 8 edges to [[_COMMUNITY_Community 157]]
-- 4 edges to [[_COMMUNITY_Community 28]]
+- 37 edges to [[_COMMUNITY_Community 322]]
+- 22 edges to [[_COMMUNITY_Community 151]]
+- 20 edges to [[_COMMUNITY_Community 17]]
+- 17 edges to [[_COMMUNITY_Community 22]]
+- 10 edges to [[_COMMUNITY_Community 92]]
+- 9 edges to [[_COMMUNITY_Community 91]]
+- 7 edges to [[_COMMUNITY_Community 291]]
+- 3 edges to [[_COMMUNITY_Community 157]]
 - 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 311]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 315]]
 - 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[PFace]] - degree 53, connects to 9 communities
-- [[Data_1]] - degree 41, connects to 9 communities
-- [[Tri]] - degree 25, connects to 6 communities
+- [[PFace]] - degree 53, connects to 10 communities
+- [[Data_1]] - degree 41, connects to 7 communities
+- [[Tri]] - degree 25, connects to 5 communities
 - [[trim.cpp]] - degree 23, connects to 4 communities
-- [[prepare_torus_rings()]] - degree 12, connects to 4 communities
+- [[sqr_norm()]] - degree 11, connects to 4 communities

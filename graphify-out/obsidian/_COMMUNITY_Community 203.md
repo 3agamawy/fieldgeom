@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[Kind_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kCircle]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kCone]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kCylinder]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kDark]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[kLine]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[kLine_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kPatch]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kPlane]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kPoint]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -38,4 +38,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[Kind_2]] - degree 12, connects to 1 community
+- [[Kind_3]] - degree 12, connects to 1 community

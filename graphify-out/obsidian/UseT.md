@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 106"
+community: "Community 9"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_9
 ---
 
 # UseT
@@ -39,12 +39,12 @@ struct UseT {
 - [[Tables]] - `references` [EXTRACTED]
 - [[beaten()]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[by]] - `defines` [EXTRACTED]
+- [[by_2]] - `defines` [EXTRACTED]
 - [[by_count]] - `defines` [EXTRACTED]
-- [[curve_2]] - `defines` [EXTRACTED]
+- [[curve_19]] - `defines` [EXTRACTED]
 - [[curve()]] - `references` [EXTRACTED]
-- [[n]] - `defines` [EXTRACTED]
-- [[name_5]] - `defines` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[n_6]] - `defines` [EXTRACTED]
+- [[name_37]] - `defines` [EXTRACTED]
+- [[uint32_t_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_9

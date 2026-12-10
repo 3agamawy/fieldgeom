@@ -31,7 +31,7 @@ struct Ball {
 - [[Motions]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
 - [[ToolBalls]] - `references` [EXTRACTED]
-- [[ask()_4]] - `references` [EXTRACTED]
+- [[ask()_3]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check_poses()]] - `references` [EXTRACTED]
 - [[fill()]] - `references` [EXTRACTED]
@@ -51,8 +51,8 @@ struct Ball {
 - [[tool()]] - `references` [EXTRACTED]
 - [[versions()]] - `references` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
-- [[x_17]] - `defines` [EXTRACTED]
-- [[y_14]] - `defines` [EXTRACTED]
-- [[z_15]] - `defines` [EXTRACTED]
+- [[x_15]] - `defines` [EXTRACTED]
+- [[y_12]] - `defines` [EXTRACTED]
+- [[z_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

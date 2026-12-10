@@ -32,7 +32,7 @@ struct Solid {
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[FaceCloud]] - `references` [EXTRACTED]
-- [[FaceSet_18]] - `references` [EXTRACTED]
+- [[FaceSet_17]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[Model_28]] - `references` [EXTRACTED]
 - [[both()_1]] - `references` [EXTRACTED]
@@ -43,8 +43,8 @@ struct Solid {
 - [[model_29]] - `defines` [EXTRACTED]
 - [[result_6]] - `defines` [EXTRACTED]
 - [[set_7]] - `defines` [EXTRACTED]
-- [[shared_ptr_30]] - `references` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[string_89]] - `references` [EXTRACTED]
+- [[string_90]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

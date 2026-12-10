@@ -15,13 +15,13 @@ Where its members come from:
 
 ## Members
 - [[Cell_1]] - code - src/mesh/surface.cpp
-- [[child_4]] - code - src/mesh/surface.cpp
+- [[child_5]] - code - src/mesh/surface.cpp
 - [[live]] - code - src/mesh/surface.cpp
 - [[near_7]] - code - src/mesh/surface.cpp
 - [[near_count]] - code - src/mesh/surface.cpp
-- [[x_15]] - code - src/mesh/surface.cpp
-- [[y_12]] - code - src/mesh/surface.cpp
-- [[z_12]] - code - src/mesh/surface.cpp
+- [[x_14]] - code - src/mesh/surface.cpp
+- [[y_11]] - code - src/mesh/surface.cpp
+- [[z_11]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 

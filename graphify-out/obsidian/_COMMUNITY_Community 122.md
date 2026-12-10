@@ -54,29 +54,29 @@ Where its members come from:
 - [[id_json()]] - code - apps/service/service.cpp
 - [[impl_]] - code - apps/service/service.h
 - [[key]] - code - apps/service/service.cpp
-- [[kind_8]] - code - apps/service/service.cpp
+- [[kind_9]] - code - apps/service/service.cpp
 - [[load]] - code - apps/service/service.cpp
 - [[map_1]] - code
 - [[mesh]] - code - apps/service/service.cpp
-- [[model_6]] - code - apps/service/service.cpp
+- [[model_4]] - code - apps/service/service.cpp
 - [[models]] - code - apps/service/service.cpp
 - [[mutex]] - code
 - [[mutex_9]] - code - apps/service/service.cpp
 - [[mutex_10]] - code - apps/service/service.cpp
 - [[mutex_11]] - code - apps/service/service.cpp
-- [[name_7]] - code - apps/service/service.cpp
-- [[name_8]] - code - apps/service/service.cpp
+- [[name_5]] - code - apps/service/service.cpp
+- [[name_6]] - code - apps/service/service.cpp
 - [[new_key()]] - code - apps/service/service.cpp
 - [[next]] - code - apps/service/service.cpp
 - [[number()_1]] - code - apps/service/service.cpp
 - [[port]] - code - apps/service/service.cpp
 - [[server]] - code - apps/service/service.cpp
 - [[shared_ptr_3]] - code
-- [[string_9]] - code
+- [[string_7]] - code
 - [[surface_4]] - code - apps/service/service.cpp
 - [[table_1]] - code - apps/service/service.cpp
 - [[thread]] - code
-- [[uint64_t_6]] - code
+- [[uint64_t_5]] - code
 - [[unique_ptr_1]] - code
 - [[vec()]] - code - apps/service/service.cpp
 - [[view_5]] - code - apps/service/service.cpp
@@ -91,28 +91,31 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Community 171]]
-- 10 edges to [[_COMMUNITY_Community 230]]
 - 10 edges to [[_COMMUNITY_Community 38]]
 - 9 edges to [[_COMMUNITY_Community 19]]
 - 7 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 187]]
+- 6 edges to [[_COMMUNITY_Community 129]]
+- 4 edges to [[_COMMUNITY_Community 230]]
 - 4 edges to [[_COMMUNITY_Community 305]]
-- 3 edges to [[_COMMUNITY_Community 355]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 183]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 327]]
+- 2 edges to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 355]]
 - 1 edge to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 221]]
 - 1 edge to [[_COMMUNITY_Community 338]]
 - 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 290]]
 - 1 edge to [[_COMMUNITY_Community 293]]
 
 ## Top bridge nodes
+- [[Work]] - degree 26, connects to 6 communities
 - [[dot-field()_1]] - degree 10, connects to 6 communities
-- [[Work]] - degree 26, connects to 5 communities
-- [[impl_]] - degree 47, connects to 4 communities
+- [[impl_]] - degree 47, connects to 5 communities
 - [[Model_2]] - degree 31, connects to 4 communities
 - [[dot-routes()]] - degree 18, connects to 4 communities

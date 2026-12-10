@@ -34,10 +34,10 @@ struct TrimNode {
 - [[band_4]] - `defines` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[child_8]] - `defines` [EXTRACTED]
-- [[count_13]] - `defines` [EXTRACTED]
+- [[count_14]] - `defines` [EXTRACTED]
 - [[first_10]] - `defines` [EXTRACTED]
-- [[hi_22]] - `defines` [EXTRACTED]
-- [[lo_23]] - `defines` [EXTRACTED]
-- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[hi_21]] - `defines` [EXTRACTED]
+- [[lo_22]] - `defines` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

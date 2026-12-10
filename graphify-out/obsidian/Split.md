@@ -26,9 +26,9 @@ struct Split {
 
 ## Connections
 - [[MemoryImpl]] - `references` [EXTRACTED]
-- [[crossings()_1]] - `references` [EXTRACTED]
+- [[crossings()_2]] - `references` [EXTRACTED]
 - [[curves.h]] - `contains` [EXTRACTED]
-- [[slope_1]] - `defines` [EXTRACTED]
+- [[slope]] - `defines` [EXTRACTED]
 - [[t_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_278

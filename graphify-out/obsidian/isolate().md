@@ -29,8 +29,8 @@ void isolate(const Interval* c, int n, std::vector<Zero>& out) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Zero]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[crossings()]] - `calls` [EXTRACTED]
+- [[crossings()_1]] - `calls` [EXTRACTED]
 - [[nearest_on()_1]] - `calls` [EXTRACTED]
-- [[vector_102]] - `references` [EXTRACTED]
+- [[vector_105]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

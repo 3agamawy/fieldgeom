@@ -73,9 +73,9 @@ struct Ring {
 
 ## Connections
 - [[dot-Ring()]] - `method` [EXTRACTED]
-- [[Curve_4]] - `references` [EXTRACTED]
+- [[Curve_8]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[curve_6]] - `defines` [EXTRACTED]
+- [[curve_3]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[string_3]] - `references` [EXTRACTED]
 - [[text_2]] - `defines` [EXTRACTED]

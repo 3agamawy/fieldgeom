@@ -26,7 +26,7 @@ Where its members come from:
 - [[P]] - code - include/fieldgeom/brep/brick_parts.h
 - [[across()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[anchors_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[at_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[at]] - code - include/fieldgeom/brep/brick_parts.h
 - [[away()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[axial()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[beaten()]] - code - include/fieldgeom/brep/brick_parts.h
@@ -63,17 +63,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 106]]
 - 16 edges to [[_COMMUNITY_Community 67]]
-- 6 edges to [[_COMMUNITY_Community 269]]
-- 4 edges to [[_COMMUNITY_Community 182]]
+- 13 edges to [[_COMMUNITY_Community 269]]
+- 7 edges to [[_COMMUNITY_Community 106]]
+- 6 edges to [[_COMMUNITY_Community 182]]
+- 4 edges to [[_COMMUNITY_Community 9]]
 - 4 edges to [[_COMMUNITY_Community 120]]
 - 3 edges to [[_COMMUNITY_Community 318]]
 - 2 edges to [[_COMMUNITY_Community 66]]
 - 2 edges to [[_COMMUNITY_Community 198]]
 - 2 edges to [[_COMMUNITY_Community 339]]
 - 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 205]]
@@ -82,8 +82,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[P]] - degree 41, connects to 12 communities
-- [[brick_parts.h]] - degree 40, connects to 12 communities
+- [[P]] - degree 41, connects to 13 communities
+- [[brick_parts.h]] - degree 40, connects to 13 communities
 - [[dot-beats()]] - degree 16, connects to 3 communities
+- [[beaten()]] - degree 10, connects to 3 communities
 - [[near_to()]] - degree 16, connects to 2 communities
-- [[foot()]] - degree 14, connects to 2 communities

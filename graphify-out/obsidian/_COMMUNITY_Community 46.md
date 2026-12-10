@@ -23,17 +23,17 @@ Where its members come from:
 - [[Engine_10]] - code
 - [[Mesh_1]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
-- [[Scene_24]] - code
-- [[Surface_24]] - code
-- [[TEST()_26]] - code - tests/mesh_test.cpp
+- [[Scene_23]] - code
+- [[Surface_23]] - code
+- [[TEST()_27]] - code - tests/mesh_test.cpp
 - [[TheBarNeverGoesBackAndPicturesChangeNothing]] - code
 - [[TheDemoBlockEnclosesItsVolume]] - code
 - [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - code
 - [[TheSameWhateverTheNumberOfThreads]] - code
 - [[Triangle]] - code - tests/mesh_test.cpp
 - [[Watched]] - code - tests/mesh_test.cpp
-- [[a_7]] - code - tests/mesh_test.cpp
-- [[b_6]] - code - tests/mesh_test.cpp
+- [[a_8]] - code - tests/mesh_test.cpp
+- [[b_7]] - code - tests/mesh_test.cpp
 - [[c_8]] - code - tests/mesh_test.cpp
 - [[distance_to_triangle()]] - code - tests/mesh_test.cpp
 - [[distance_to_true()]] - code - tests/mesh_test.cpp
@@ -45,16 +45,16 @@ Where its members come from:
 - [[pair_6]] - code
 - [[print()_1]] - code - tests/mesh_test.cpp
 - [[said_1]] - code - tests/mesh_test.cpp
-- [[scene_25]] - code - tests/mesh_test.cpp
+- [[scene_24]] - code - tests/mesh_test.cpp
 - [[shape()_2]] - code - tests/mesh_test.cpp
-- [[shared_ptr_32]] - code
-- [[size_t_45]] - code
-- [[string_92]] - code
-- [[string_view_26]] - code
-- [[surface_25]] - code - tests/mesh_test.cpp
+- [[shared_ptr_31]] - code
+- [[size_t_46]] - code
+- [[string_93]] - code
+- [[string_view_27]] - code
+- [[surface_24]] - code - tests/mesh_test.cpp
 - [[triangle()_1]] - code - tests/mesh_test.cpp
-- [[unique_ptr_15]] - code
-- [[vector_90]] - code
+- [[unique_ptr_16]] - code
+- [[vector_92]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -65,11 +65,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 28]]
+- 14 edges to [[_COMMUNITY_Community 201]]
+- 3 edges to [[_COMMUNITY_Community 327]]
 - 1 edge to [[_COMMUNITY_Community 142]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes

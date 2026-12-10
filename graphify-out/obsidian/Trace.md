@@ -35,8 +35,8 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:607](vscode://file/C:
 - [[dr]] - `defines` [EXTRACTED]
 - [[dz]] - `defines` [EXTRACTED]
 - [[r_4]] - `defines` [EXTRACTED]
-- [[radius_7]] - `defines` [EXTRACTED]
+- [[radius_6]] - `defines` [EXTRACTED]
 - [[round_2]] - `defines` [EXTRACTED]
-- [[z_17]] - `defines` [EXTRACTED]
+- [[z_16]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_327

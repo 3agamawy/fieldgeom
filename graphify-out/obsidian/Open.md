@@ -31,14 +31,14 @@ struct Open {
 - [[dot-score()_1]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
-- [[ask()_4]] - `references` [EXTRACTED]
+- [[ask()_3]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[floor_1]] - `defines` [EXTRACTED]
 - [[gouging]] - `defines` [EXTRACTED]
-- [[pose_1]] - `defines` [EXTRACTED]
+- [[pose_2]] - `defines` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 - [[unsure_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

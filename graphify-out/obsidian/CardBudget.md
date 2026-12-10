@@ -50,14 +50,14 @@ class CardBudget {
 - [[GpuKeeper]] - `references` [EXTRACTED]
 - [[allowed_]] - `defines` [EXTRACTED]
 - [[building]] - `defines` [EXTRACTED]
-- [[from_]] - `defines` [EXTRACTED]
+- [[from__1]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[mutex_2]] - `references` [EXTRACTED]
 - [[mutex__1]] - `defines` [EXTRACTED]
 - [[pair_6]] - `references` [EXTRACTED]
-- [[string_49]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 - [[taken_]] - `defines` [EXTRACTED]
-- [[uint64_t_9]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

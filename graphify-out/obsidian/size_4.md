@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 214"
-location: "L67"
+community: "Community 224"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_224
 ---
 
 # size
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:67)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:26)
 
 ```cpp
-  float rest[3];          // what float32 leaves of `at`
-  float size;             // about how large it is
+  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
+  std::array<double, 3> size{};  // radii and half lengths
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_224

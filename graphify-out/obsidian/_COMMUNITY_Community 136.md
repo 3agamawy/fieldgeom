@@ -30,7 +30,7 @@ Where its members come from:
 - [[s_]] - code - src/brep/fingerprint_text.cpp
 - [[size_t_8]] - code
 - [[string_view_5]] - code
-- [[uint32_t_16]] - code
+- [[uint32_t_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 327]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes

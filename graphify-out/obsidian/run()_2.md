@@ -61,7 +61,7 @@ FG_HOT void run(const View& v, const Point& p, const Active& active, T& now) {
 - [[View_1]] - `references` [EXTRACTED]
 - [[all_steps()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [EXTRACTED]
+- [[evaluate()_1]] - `calls` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]
 - [[greatest()]] - `calls` [EXTRACTED]
 - [[grown()_2]] - `calls` [EXTRACTED]

@@ -41,6 +41,6 @@ struct Link {
 - [[middle_2]] - `defines` [EXTRACTED]
 - [[past_end]] - `defines` [EXTRACTED]
 - [[past_start]] - `defines` [EXTRACTED]
-- [[way_2]] - `defines` [EXTRACTED]
+- [[way_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_291

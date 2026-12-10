@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 41"
+community: "Community 46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_46
 ---
 
 # Surface
@@ -17,6 +17,10 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[is_freeform()]] - `references` [EXTRACTED]
+- [[Drawn]] - `references` [EXTRACTED]
+- [[open_sides()]] - `references` [EXTRACTED]
+- [[print()_1]] - `references` [EXTRACTED]
+- [[triangle()_1]] - `references` [EXTRACTED]
+- [[volume()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_46

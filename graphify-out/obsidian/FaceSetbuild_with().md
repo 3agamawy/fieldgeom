@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L1492"
+location: "L1583"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::build_with` · in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1492](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1492)
+`fg::brep::FaceSet::build_with` · in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1583](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1583)
 
 ```cpp
 std::shared_ptr<const FaceSet> FaceSet::build_with(const Model& model, std::uint32_t solid,
                                                    double tolerance, const ModelCheck* check,
-                                                   Diagnostics& diagnostics) {
+                                                   Diagnostics& diagnostics,
+                                                   const FaceSetOptions& options) {
   std::shared_ptr<FaceSet> set(new FaceSet());
   set->data_ = std::make_unique<Data>();
   Data& d = *set->data_;
@@ -76,7 +77,8 @@ std::shared_ptr<const FaceSet> FaceSet::build_with(const Model& model, std::uint
       break;
     }
     Vec3 where;
-    if (d.info.freeform != 0 && CrossingSearch(*set).found(where)) {
+    const bool look = options.overlap == OverlapCheck::All || d.info.freeform != 0;
+    if (look && CrossingSearch(*set, model).found(where)) {
       d.info.crossing = true;
       char place[96];
       std::snprintf(place, sizeof place, "(%.6g, %.6g, %.6g)", where.x, where.y, where.z);
@@ -103,12 +105,13 @@ std::shared_ptr<const FaceSet> FaceSet::build_with(const Model& model, std::uint
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[FaceSet_4]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[FaceSetOptions]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[face_gap()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

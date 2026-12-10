@@ -52,7 +52,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1290](vscode://file/C:
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[dot-vec()]] - `calls` [EXTRACTED]
-- [[Curve_8]] - `references` [EXTRACTED]
+- [[Curve_5]] - `references` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

@@ -90,7 +90,7 @@ class Simulator {
 - [[simulator.h_1]] - `contains` [EXTRACTED]
 - [[solids_]] - `defines` [EXTRACTED]
 - [[standing_]] - `defines` [EXTRACTED]
-- [[unique_ptr_3]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[unique_ptr_4]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

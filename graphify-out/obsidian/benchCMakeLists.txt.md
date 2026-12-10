@@ -1,11 +1,11 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "document"
-community: "Community 267"
+community: "Community 169"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/Community_169
 ---
 
 # bench/CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 67 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 73 lines
 
 Recent commits:
 
+- 2026-12-09 · `12e58a19c` · bench: fg_census loads many files through one engine
 - 2026-12-09 · `2bbc8dd9c` · bench: fg_draw_check, a drawing as the viewer makes it and where its points went
 - 2026-12-08 · `2e9e35cc4` · bench: the freeform trial as it passed, and its result
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
@@ -32,7 +33,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (67 lines)
+> [!abstract]- Full source (73 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -58,6 +59,12 @@ Opening comment:
 > add_executable(fg_draw_check draw_check.cpp)
 > target_link_libraries(fg_draw_check PRIVATE fieldgeom::fieldgeom)
 > fg_set_compiler_flags(fg_draw_check)
+>
+> # One engine over many files: load times, what each solid could not answer, and the entity kinds
+> # (plans/P6.md, items 4 and 5).
+> add_executable(fg_census census.cpp)
+> target_link_libraries(fg_census PRIVATE fieldgeom::fieldgeom)
+> fg_set_compiler_flags(fg_census)
 >
 > # Our half of the comparison with Open CASCADE (tools/race.py).
 > add_executable(fg_engine_race engine_race.cpp)
@@ -110,4 +117,4 @@ Opening comment:
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[The harness records the compiler and the build type with every run]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_267
+#graphify/document #graphify/EXTRACTED #community/Community_169

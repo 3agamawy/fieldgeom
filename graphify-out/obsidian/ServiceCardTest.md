@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L496"
+location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:496](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:496)
+in [[service_test.cpp]] · [tests/service_test.cpp:523](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:523)
 
 ```cpp
 // The service with the card, allowed what the bracket's bricks take whole.
@@ -29,7 +29,7 @@ class ServiceCardTest : public ServiceTest {
 <!-- context:end -->
 
 ## Connections
-- [[dot-configure()]] - `method` [EXTRACTED]
+- [[dot-configure()_1]] - `method` [EXTRACTED]
 - [[ServiceTest]] - `inherits` [EXTRACTED]
 - [[TEST_F()]] - `references` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]

@@ -50,6 +50,6 @@ FG_HD bool look_closer(const prim::formula::View& design, const Ball* body, cons
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[full_score()]] - `calls` [EXTRACTED]
 - [[turn_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 28
 ---
 
 # Community 255
 
-**Members:** 16 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,16 +20,28 @@ Where its members come from:
 - [[dot-label()_2]] - code - include/fieldgeom/graph/history.h
 - [[dot-redo()]] - code - include/fieldgeom/graph/history.h
 - [[dot-size()_2]] - code - include/fieldgeom/graph/history.h
+- [[Apply]] - code - src/graph/history.cpp
+- [[Command]] - code - include/fieldgeom/graph/history.h
 - [[History]] - code - include/fieldgeom/graph/history.h
+- [[HistoryHistory()]] - code - src/graph/history.cpp
+- [[Historyapply()]] - code - src/graph/history.cpp
 - [[Historyredo()]] - code - src/graph/history.cpp
 - [[Historyundo()]] - code - src/graph/history.cpp
+- [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
+- [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
 - [[Shape_15]] - code
+- [[Shape_16]] - code
+- [[apply()]] - code - src/graph/history.cpp
+- [[history.cpp]] - code - src/graph/history.cpp
 - [[labels__1]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
 - [[size_t_30]] - code
-- [[string_65]] - code
-- [[string_view_15]] - code
-- [[vector_61]] - code
+- [[span_16]] - code
+- [[string_61]] - code
+- [[string_view_16]] - code
+- [[string_view_17]] - code
+- [[type_of()]] - code - src/graph/history.cpp
+- [[vector_64]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,13 +51,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 287]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[History]] - degree 18, connects to 4 communities
-- [[dot-head()]] - degree 3, connects to 1 community
-- [[Historyredo()]] - degree 2, connects to 1 community
-- [[Historyundo()]] - degree 2, connects to 1 community
+- [[history.cpp]] - degree 15, connects to 5 communities
+- [[History]] - degree 18, connects to 3 communities
+- [[apply()]] - degree 9, connects to 3 communities
+- [[Command]] - degree 5, connects to 2 communities
+- [[Historyapply()]] - degree 9, connects to 1 community

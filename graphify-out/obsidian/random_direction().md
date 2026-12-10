@@ -33,9 +33,9 @@ Vec3 random_direction(std::mt19937_64& rng) {
 - [[TEST()_18]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_2]] - `references` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
 - [[query_point()]] - `calls` [EXTRACTED]
-- [[random_frame()_1]] - `calls` [EXTRACTED]
+- [[random_frame()]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

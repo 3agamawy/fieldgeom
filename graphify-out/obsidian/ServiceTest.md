@@ -91,7 +91,7 @@ class ServiceTest : public ::testing::Test {
 
 ## Connections
 - [[dot-SetUp()]] - `method` [EXTRACTED]
-- [[dot-configure()_1]] - `method` [EXTRACTED]
+- [[dot-configure()_2]] - `method` [EXTRACTED]
 - [[dot-drop()]] - `method` [EXTRACTED]
 - [[dot-ended()]] - `method` [EXTRACTED]
 - [[dot-get()_6]] - `method` [EXTRACTED]
@@ -102,11 +102,12 @@ class ServiceTest : public ::testing::Test {
 - [[Client]] - `references` [EXTRACTED]
 - [[Service]] - `references` [EXTRACTED]
 - [[ServiceCardTest]] - `inherits` [EXTRACTED]
+- [[ServiceFreeformCheckTest]] - `inherits` [EXTRACTED]
 - [[TEST_F()]] - `references` [EXTRACTED]
 - [[http_]] - `defines` [EXTRACTED]
 - [[service_]] - `defines` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 - [[testingTest]] - `inherits` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
+- [[unique_ptr_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 189"
-location: "L70"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuUse::LeftBy` · in [[engine.h]] · [include/fieldgeom/api/engine.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:70)
+`fg::api::GpuUse::LeftBy` · in [[engine.h]] · [include/fieldgeom/api/engine.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:73)
 
 ```cpp
   // Why, for each of `left` one reason.
@@ -57,7 +57,7 @@ tags:
 - [[outside]] - `defines` [EXTRACTED]
 - [[side_11]] - `defines` [EXTRACTED]
 - [[trim_1]] - `defines` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 - [[unknown_3]] - `defines` [EXTRACTED]
 - [[wide_1]] - `defines` [EXTRACTED]
 

@@ -27,6 +27,7 @@ GpuUse GpuEvaluator::use() const {
 ## Connections
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[GpuUse_5]] - `references` [EXTRACTED]
+- [[GpuUse_6]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_275

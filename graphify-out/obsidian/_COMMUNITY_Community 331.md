@@ -17,9 +17,9 @@ Where its members come from:
 - [[dot-version()]] - code - include/fieldgeom/api/engine.h
 - [[Answer_2]] - code - bench/freeform_trial.h
 - [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[hi_17]] - code - bench/freeform_trial.h
+- [[hi_16]] - code - bench/freeform_trial.h
 - [[int8_t]] - code
-- [[lo_18]] - code - bench/freeform_trial.h
+- [[lo_17]] - code - bench/freeform_trial.h
 - [[looks_1]] - code - bench/freeform_trial.h
 - [[major]] - code - include/fieldgeom/api/engine.h
 - [[minor]] - code - include/fieldgeom/api/engine.h
@@ -37,8 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 204]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes

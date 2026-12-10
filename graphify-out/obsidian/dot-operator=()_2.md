@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 187"
-location: "L116"
+community: "Community 54"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_54
 ---
 
 # .operator=()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::operator=` · in [[engine.h]] · [include/fieldgeom/api/engine.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:116)
+`fg::api::Job::operator=` · in [[engine.h]] · [include/fieldgeom/api/engine.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:119)
 
 ```cpp
   Job& operator=(const Job&) = delete;
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[Job]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_54

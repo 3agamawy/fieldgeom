@@ -42,7 +42,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
 - [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
 - [[TheBoxOfAStretchHoldsItAndIsNoBoxOfTheWholeCurve]] - `references` [EXTRACTED]
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [EXTRACTED]
 - [[expect_nearest()]] - `calls` [EXTRACTED]

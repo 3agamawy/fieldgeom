@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 173"
+community: "Community 16"
 location: "L96"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_173
+  - community/Community_16
 ---
 
 # Tests before implementation; every claim comes from a test or benchmark that was run
@@ -25,4 +25,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:96](vscode://file/C:/Users/3agamawy/fiel
 - [[Rule 1 tests before implementation]] - `semantically_similar_to` [INFERRED]
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_173
+#graphify/rationale #graphify/INFERRED #community/Community_16

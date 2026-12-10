@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 151"
-location: "L76"
+community: "Community 20"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_20
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:76)
+in [[table.cpp]] · [src/boundary/table.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:140)
 
 ```cpp
-  std::uint32_t edge = kNoIndex;
+  std::uint32_t edge = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TrimUse]] - `defines` [EXTRACTED]
+- [[Half]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_20

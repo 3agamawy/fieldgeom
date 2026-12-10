@@ -22,6 +22,7 @@ tags:
     e.threads = std::max(1U, c.threads);
     e.gpu = c.gpu;
     e.gpu_memory = c.gpu_memory;
+    e.overlap_check = c.overlap_check;
     engine = api::Engine::create(e);
     routes();
   }

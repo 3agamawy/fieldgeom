@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 311"
+community: "Community 20"
 location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_311
+  - community/Community_20
 ---
 
 # .in_piece()
@@ -36,4 +36,4 @@ in [[table.cpp]] · [src/boundary/table.cpp:267](vscode://file/C:/Users/3agamawy
 - [[holds()]] - `calls` [EXTRACTED]
 - [[value()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_311
+#graphify/code #graphify/EXTRACTED #community/Community_20

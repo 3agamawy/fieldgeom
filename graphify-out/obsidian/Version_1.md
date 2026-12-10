@@ -27,14 +27,14 @@ struct Version {
 <!-- context:end -->
 
 ## Connections
-- [[Formula_5]] - `references` [EXTRACTED]
+- [[Formula_7]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[formula_6]] - `defines` [EXTRACTED]
+- [[formula_8]] - `defines` [EXTRACTED]
 - [[make_version()]] - `references` [EXTRACTED]
-- [[program_5]] - `defines` [EXTRACTED]
-- [[shared_ptr_21]] - `references` [EXTRACTED]
+- [[program_6]] - `defines` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
-- [[why_4]] - `defines` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
+- [[why_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_241

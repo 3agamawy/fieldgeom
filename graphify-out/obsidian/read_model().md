@@ -31,6 +31,6 @@ fg::io::ImportResult read_model(const std::string& name) {
 - [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[read_file()_1]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

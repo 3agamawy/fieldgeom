@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 157"
-location: "L301"
+community: "Community 224"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_224
 ---
 
 # by
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:301](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:301)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:27)
 
 ```cpp
-    std::vector<std::uint32_t> by;
+  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
+  std::array<double, 3> size{};  // radii and half lengths
+  double by = 0.0;               // Grow: the field minus this
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Point_1]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_224

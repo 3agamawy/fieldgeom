@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 256"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_256
 ---
 
 # cli_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 918 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 940 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `712331290` · fg view test: the processor line now says why the card was not used
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-07 · `8a876e348` · fg fingerprint
 - 2026-12-06 · `abbea34a8` · fg view: where only the side of a sample is known, the slice shows the side
 - 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
-- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- and 8 earlier
+- and 9 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (918 lines)
+> [!abstract]- Full source (940 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -210,6 +210,28 @@ Opening comment:
 >   EXPECT_NE(r.out.find("value        -6"), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find(" mm, inside"), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find("gradient     (0, 0, -1)"), std::string::npos) << r.out;
+> }
+>
+> // --overlap-check (plans/P6.md, item 4). box_overlapping.stp holds two boxes in one shell: exact
+> // faces only, so the search before found nothing there.
+> TEST(Cli, ProbeAndViewTakeTheOverlapCheck) {
+>   Ran r = run({"probe", data("box_overlapping.stp"), "-3", "10", "5"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.err.find("face_set.crossing"), std::string::npos) << "every solid is the default";
+>   r = run({"probe", data("box_overlapping.stp"), "-3", "10", "5", "--overlap-check", "all"});
+>   EXPECT_NE(r.err.find("face_set.crossing"), std::string::npos) << r.err;
+>   r = run({"probe", data("box_overlapping.stp"), "-3", "10", "5", "--overlap-check", "freeform"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_EQ(r.err.find("face_set.crossing"), std::string::npos) << r.err;
+>   for (const std::vector<std::string>& args : std::vector<std::vector<std::string>>{
+>            {"probe", data("box.stp"), "0", "0", "0", "--overlap-check", "some"},
+>            {"probe", data("box.stp"), "0", "0", "0", "--overlap-check"},
+>            {"view", data("box.stp"), "--overlap-check", "none"},
+>            {"view", data("box.stp"), "--overlap-check"}}) {
+>     r = run(args);
+>     EXPECT_EQ(r.code, 1) << args[0];
+>     EXPECT_NE(r.err.find("--overlap-check takes all or freeform"), std::string::npos) << r.err;
+>   }
 > }
 >
 > TEST(Cli, ProbeNamesTheOccurrenceAndWritesJson) {
@@ -960,7 +982,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_6]] - `imports` [EXTRACTED]
+- [[Fingerprint_5]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
 - [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
@@ -991,13 +1013,13 @@ Opening comment:
 - [[read_file()_3]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_5]] - `contains` [EXTRACTED]
+- [[run()_6]] - `contains` [EXTRACTED]
 - [[shape()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[without_a_box()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_256

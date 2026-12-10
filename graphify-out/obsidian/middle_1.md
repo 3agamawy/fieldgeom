@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 26"
-location: "L134"
+community: "Community 282"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_282
 ---
 
 # middle
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:134)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:82)
 
 ```cpp
     double middle = 0.0;
@@ -22,6 +22,6 @@ in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:134](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Range_3]] - `defines` [EXTRACTED]
+- [[Range_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_282

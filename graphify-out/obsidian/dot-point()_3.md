@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 176"
-location: "L1007"
+community: "Community 199"
+location: "L1024"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_199
 ---
 
 # .point()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1007](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1007)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1024](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1024)
 
 ```python
     # -- small entities
@@ -30,4 +30,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1007](vscode://file/C
 - [[cross_hole_solid()]] - `indirect_call` [INFERRED]
 - [[real()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_199

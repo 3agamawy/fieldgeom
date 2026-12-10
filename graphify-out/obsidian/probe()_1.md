@@ -2,10 +2,10 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L225"
+location: "L227"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_130
 ---
 
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:225](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:225)
+in [[probe.cpp]] · [apps/fg/probe.cpp:227](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:227)
 
 ```cpp
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
   const auto usage = [&](const std::string& why) {
-    err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage;
+    err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage + kOverlapUsage;
     return 1;
   };
   std::string file;
@@ -27,6 +27,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   bool from_file = false;
   bool json = false;
   bool gpu = false;
+  brep::OverlapCheck overlap = brep::OverlapCheck::All;
   std::vector<std::string> numbers;
   std::vector<std::string> sets;
   for (std::size_t i = 1; i < args.size(); ++i) {
@@ -34,6 +35,11 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
       json = true;
     } else if (args[i] == "--gpu") {
       gpu = true;
+    } else if (args[i] == "--overlap-check") {
+      if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
+        return usage("--overlap-check takes all or freeform");
+      }
+      ++i;
     } else if (args[i] == "--set") {
       if (i + 1 == args.size()) return usage("--set takes name=value");
       sets.push_back(args[++i]);
@@ -69,6 +75,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   api::EngineConfig config;
   config.threads = from_file ? std::max(1U, std::thread::hardware_concurrency()) : 1U;
   config.gpu = gpu;
+  config.overlap_check = overlap;
   const auto engine = api::Engine::create(config);
   const std::shared_ptr<const api::Scene> scene =
       load_model(*engine, file, sets, "fg probe", err).scene;
@@ -90,15 +97,8 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   options.within_mm = gpu ? kGpuWithin : 0.0;
   const auto job = engine->evaluate(scene, points, options);
   const api::JobState evaluated = job->wait();
-  if (evaluated != api::JobState::Succeeded) {
-    err += "fg probe: " +
-           (evaluated == api::JobState::Failed ? job->failure() : std::string("cancelled")) + "\n";
-    return 1;
-  }
-  const std::span<const eval::Sample> samples = job->samples();
-  if (const api::GpuUse& use = job->gpu(); gpu) {
 ```
-*… 33 more lines: [apps/fg/probe.cpp:225-337](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:225)*
+*… 40 more lines: [apps/fg/probe.cpp:227-346](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:227)*
 <!-- context:end -->
 
 ## Connections
@@ -109,12 +109,14 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[Scene]] - `references` [INFERRED]
 - [[load_model()]] - `calls` [INFERRED]
 - [[number()_2]] - `calls` [EXTRACTED]
+- [[overlap_check()]] - `calls` [INFERRED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[run()_8]] - `calls` [INFERRED]
+- [[run()_5]] - `calls` [INFERRED]
 - [[sample_json()]] - `calls` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
+- [[to_string()_1]] - `calls` [INFERRED]
+- [[vector_15]] - `references` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/INFERRED #community/Community_130

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 235
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[Status_5]] - code
-- [[closest_point()]] - code - src/query/query.cpp
-- [[distance_1]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_4]] - code - include/fieldgeom/query/query.h
-- [[patch_5]] - code - include/fieldgeom/query/query.h
-- [[point_7]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_4]] - code - include/fieldgeom/query/query.h
+- [[DesignFacesDesignFaces()]] - code - src/api/scene.cpp
+- [[DesignFacesfailed()]] - code - src/api/scene.cpp
+- [[DesignFacesget()]] - code - src/api/scene.cpp
+- [[occurrence()]] - code - src/api/scene.cpp
+- [[path_text()]] - code - src/api/scene.cpp
+- [[scene.cpp]] - code - src/api/scene.cpp
+- [[shared_ptr_20]] - code
+- [[string_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +31,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 183]]
+- 5 edges to [[_COMMUNITY_Community 238]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 241]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 201]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 4 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
+- [[scene.cpp]] - degree 23, connects to 9 communities
+- [[shared_ptr_20]] - degree 5, connects to 3 communities
+- [[string_51]] - degree 5, connects to 3 communities
+- [[path_text()]] - degree 5, connects to 2 communities
+- [[DesignFacesDesignFaces()]] - degree 4, connects to 2 communities

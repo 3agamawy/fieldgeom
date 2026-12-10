@@ -42,7 +42,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:346](vscode://file/C:/Users/3agamawy
 - [[Box3]] - `references` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_15]] - `references` [EXTRACTED]
+- [[Curve_14]] - `references` [EXTRACTED]
 - [[add()_1]] - `calls` [EXTRACTED]
 - [[meet()_1]] - `calls` [INFERRED]
 - [[vector_45]] - `references` [EXTRACTED]

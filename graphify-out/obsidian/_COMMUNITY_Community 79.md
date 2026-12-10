@@ -35,9 +35,9 @@ Where its members come from:
 - [[memo_]] - code - src/graph/graph.cpp
 - [[no_promise()]] - code - src/graph/graph.cpp
 - [[outside_2]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_53]] - code
+- [[size_t_54]] - code
 - [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_46]] - code
+- [[uint64_t_45]] - code
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)

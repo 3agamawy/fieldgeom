@@ -35,7 +35,7 @@ struct Node {
 ## Connections
 - [[dot-nodes()]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
-- [[Kind_3]] - `references` [EXTRACTED]
+- [[Kind_4]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
@@ -43,10 +43,10 @@ struct Node {
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[id]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
-- [[kind_5]] - `defines` [EXTRACTED]
+- [[kind_6]] - `defines` [EXTRACTED]
 - [[name_3]] - `defines` [EXTRACTED]
 - [[resources]] - `defines` [EXTRACTED]
-- [[string_86]] - `references` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
 - [[vector_3]] - `references` [EXTRACTED]
 

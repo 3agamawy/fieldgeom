@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 207"
-location: "L1069"
+community: "Community 199"
+location: "L1086"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_199
 ---
 
 # Writes a B-spline curve. The keywords replace what the curve really has, for…
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1069-1091](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1069)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1086-1108](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1086)
 
 ```python
     """Writes a B-spline curve. The keywords replace what the curve really has, for files that
@@ -46,4 +46,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[write_spline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_207
+#graphify/rationale #graphify/EXTRACTED #community/Community_199

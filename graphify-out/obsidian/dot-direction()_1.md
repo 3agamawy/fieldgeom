@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 176"
-location: "L1010"
+community: "Community 199"
+location: "L1027"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_199
 ---
 
 # .direction()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1010](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1010)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1027](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1027)
 
 ```python
     def direction(self, d):
@@ -28,4 +28,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1010](vscode://file/C
 - [[Writer_1]] - `method` [EXTRACTED]
 - [[real()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_199

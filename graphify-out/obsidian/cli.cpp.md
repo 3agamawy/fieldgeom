@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 362 lines
+File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 375 lines
 
 Recent commits:
 
+- 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
 - 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
@@ -27,10 +28,9 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `bd4f6bebe` · fg probe: the signed distance to a model at a point, or at a file of points
-- 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
-- and 1 earlier
+- and 2 earlier
 
-> [!abstract]- Full source (362 lines)
+> [!abstract]- Full source (375 lines)
 > ```cpp
 > #include "cli.h"
 >
@@ -48,6 +48,7 @@ Recent commits:
 > #include "fieldgeom/io/report.h"
 > #include "fieldgeom/version.h"
 > #include "fingerprint.h"
+> #include "model.h"
 > #include "probe.h"
 > #include "simulate.h"
 > #include "view.h"
@@ -63,10 +64,14 @@ Recent commits:
 >     "                    [--surface]     a shaded surface for STEP files too (slow: each takes\n"
 >     "                                    from seconds to minutes). Shape files always have one\n"
 >     "                    [--no-gpu]      draw the surface on the processor, not the GPU\n"
+>     "                    [--overlap-check all|freeform]\n"
+>     "                                    which solids are searched for a surface that passes\n"
+>     "                                    through itself (default: all)\n"
 >     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
 >     "  fg probe <file> --points <file>   the same at every point of a text file\n"
 >     "                  [--json]\n"
 >     "                  [--gpu]           on the GPU, within 0.001 mm: for many points\n"
+>     "                  [--overlap-check all|freeform]\n"
 >     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
 >     "                                    which surfaces belong to none\n"
 >     "  fg fingerprint <file>...          a code for a part that stays the same when it is moved\n"
@@ -177,6 +182,7 @@ Recent commits:
 >   unsigned per_axis = 5;
 >   bool with_surface = false;
 >   bool gpu = true;
+>   brep::OverlapCheck overlap = brep::OverlapCheck::All;
 >   for (std::size_t i = 1; i < args.size(); ++i) {
 >     if (args[i] == "--out" && i + 1 < args.size()) {
 >       dir = args[++i];
@@ -191,6 +197,12 @@ Recent commits:
 >       with_surface = true;
 >     } else if (args[i] == "--no-gpu") {
 >       gpu = false;
+>     } else if (args[i] == "--overlap-check") {
+>       if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
+>         err += std::string("fg view: --overlap-check takes all or freeform\n") + kUsage;
+>         return 1;
+>       }
+>       ++i;
 >     } else if (!args[i].starts_with("--")) {
 >       files.push_back(args[i]);
 >     } else {
@@ -213,6 +225,7 @@ Recent commits:
 >   api::EngineConfig config;
 >   config.threads = std::max(1U, std::thread::hardware_concurrency());
 >   config.gpu = gpu;
+>   config.overlap_check = overlap;
 >   const auto engine = api::Engine::create(config);
 >   std::vector<Viewed> rows;
 >   std::set<std::string> used_names;
@@ -406,16 +419,17 @@ Recent commits:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[features.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
+- [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[fgsimulate.h]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
-- [[html_text()_1]] - `contains` [EXTRACTED]
+- [[html_text()]] - `contains` [EXTRACTED]
 - [[index_page()]] - `contains` [EXTRACTED]
 - [[inspect()]] - `contains` [EXTRACTED]
 - [[map_14]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_8]] - `contains` [EXTRACTED]
+- [[run()_5]] - `contains` [EXTRACTED]
 - [[set_9]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]

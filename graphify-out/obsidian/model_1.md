@@ -2,7 +2,7 @@
 source_file: "apps/fg/model.h"
 type: "code"
 community: "Community 166"
-location: "L18"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::cli::Model` · in [[fgmodel.h]] · [apps/fg/model.h:18](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h:18)
+`fg::cli::Model` · in [[fgmodel.h]] · [apps/fg/model.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h:26)
 
 ```cpp
 struct Model {
@@ -25,12 +25,12 @@ struct Model {
 <!-- context:end -->
 
 ## Connections
-- [[Scene_9]] - `references` [EXTRACTED]
+- [[Scene_8]] - `references` [EXTRACTED]
 - [[edits]] - `defines` [EXTRACTED]
 - [[fgmodel.h]] - `contains` [EXTRACTED]
-- [[scene_10]] - `defines` [EXTRACTED]
-- [[shared_ptr_12]] - `references` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[scene_9]] - `defines` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_166

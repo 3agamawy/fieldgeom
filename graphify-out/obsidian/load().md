@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "Community 236"
-location: "L560"
+location: "L582"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:560](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:560)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:582](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:582)
 
 ```cpp
 Loaded load(const std::string& file, unsigned threads = 3) {
@@ -29,6 +29,6 @@ Loaded load(const std::string& file, unsigned threads = 3) {
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[data()_1]] - `calls` [EXTRACTED]
 - [[load_path()]] - `calls` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_236

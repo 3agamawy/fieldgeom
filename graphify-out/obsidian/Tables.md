@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 66"
+community: "Community 9"
 location: "L1050"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_9
 ---
 
 # Tables
@@ -49,7 +49,7 @@ struct Tables {
 - [[TrimNode]] - `references` [EXTRACTED]
 - [[TrimSide]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
-- [[View_16]] - `references` [EXTRACTED]
+- [[View_15]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `references` [EXTRACTED]
 - [[curves_3]] - `defines` [EXTRACTED]
@@ -57,18 +57,18 @@ struct Tables {
 - [[ends_5]] - `defines` [EXTRACTED]
 - [[entries_1]] - `defines` [EXTRACTED]
 - [[face_at_1]] - `defines` [EXTRACTED]
-- [[faces_15]] - `defines` [EXTRACTED]
+- [[faces_16]] - `defines` [EXTRACTED]
 - [[faces32]] - `defines` [EXTRACTED]
 - [[fine_of()]] - `references` [EXTRACTED]
 - [[piece_tree]] - `defines` [EXTRACTED]
-- [[pieces_8]] - `defines` [EXTRACTED]
+- [[pieces_9]] - `defines` [EXTRACTED]
 - [[plan_2]] - `defines` [EXTRACTED]
 - [[trim_nodes]] - `defines` [EXTRACTED]
 - [[trim_sides]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_3]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_105]] - `references` [EXTRACTED]
+- [[vector_119]] - `references` [EXTRACTED]
 - [[view_17]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_9

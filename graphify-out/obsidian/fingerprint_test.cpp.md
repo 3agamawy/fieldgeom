@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/fingerprint_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp) · 590 lines
+File [tests/fingerprint_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp) · 604 lines
 
 Recent commits:
 
+- 2026-12-09 · `22baa4db7` · face set: search every solid for a surface through itself, the old way kept
 - 2026-12-09 · `9511bdf3d` · The fingerprint covers freeform faces (viewer fixes, item 6)
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
@@ -31,7 +32,7 @@ Opening comment:
 // 4. a part with faces that have no equation is marked as incomplete.
 ```
 
-> [!abstract]- Full source (590 lines)
+> [!abstract]- Full source (604 lines)
 > ```cpp
 > // Tests for the fingerprint of a part (docs/DECISIONS.md, U30). The four marks agreed on
 > // 2026-12-07:
@@ -381,7 +382,21 @@ Opening comment:
 >     fg::Diagnostics about;
 >     const brep::ModelCheck check = brep::check(read, -1.0, about);
 >     EXPECT_FALSE(about.has_errors()) << file;
->     const auto equation = brep::FaceSet::build(read, 0, check.solids[0].measured_tolerance, about);
+>     // The equation holds places to 1e-6 mm and directions to 1e-9. Where two faces of a part
+>     // fold onto each other exactly (wedge.stp), that rounding makes them pass through each other
+>     // by up to that much, and the overlap check on every solid (plans/P6.md, item 4) finds it:
+>     // the equation of the wedge is then read as one body, the part from the file is not. So the
+>     // distances are compared with the check as it was when this mark was set, freeform solids
+>     // only, and what the check on every solid says is held apart below.
+>     brep::FaceSetOptions before;
+>     before.overlap = brep::OverlapCheck::Freeform;
+>     const auto equation =
+>         brep::FaceSet::build(read, 0, check.solids[0].measured_tolerance, about, before);
+>     fg::Diagnostics all;
+>     const bool crossing =
+>         brep::FaceSet::build(read, 0, check.solids[0].measured_tolerance, all)->info().crossing;
+>     EXPECT_EQ(crossing, std::string(file) == "wedge.stp") << file;
+>     EXPECT_FALSE(engine->info().crossing) << file;
 >     // Read back and written again it is the same part.
 >     EXPECT_EQ(fingerprint(read, 0).code, print.code) << file;
 >     const fg::Box3 box = engine->info().bounds;
@@ -627,10 +642,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_3]] - `imports` [EXTRACTED]
-- [[TEST()_13]] - `contains` [EXTRACTED]
+- [[Fingerprint_5]] - `imports` [EXTRACTED]
+- [[TEST()_25]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any()_1]] - `contains` [EXTRACTED]
+- [[any()]] - `contains` [EXTRACTED]
 - [[any_place()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check_4]] - `imports` [EXTRACTED]
@@ -645,7 +660,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[set_9]] - `imports` [EXTRACTED]
 - [[stretched()]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[vector_123]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
+- [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

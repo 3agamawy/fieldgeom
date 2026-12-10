@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 23"
-location: "L855"
+location: "L872"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:855](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:855)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:872](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:872)
 
 ```python
 def cut_cone_solid(name, r0, height, d, zc):

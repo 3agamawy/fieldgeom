@@ -77,18 +77,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 149]]
+- 18 edges to [[_COMMUNITY_Community 149]]
 - 5 edges to [[_COMMUNITY_Community 8]]
 - 5 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 256]]
+- 1 edge to [[_COMMUNITY_Community 239]]
 - 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[schema.cpp]] - degree 16, connects to 5 communities
 - [[Schema]] - degree 19, connects to 4 communities
+- [[schema.cpp]] - degree 16, connects to 4 communities
 - [[Ent]] - degree 14, connects to 3 communities
-- [[Readeris()]] - degree 7, connects to 3 communities
+- [[dot-ent()]] - degree 6, connects to 3 communities
 - [[Role]] - degree 10, connects to 2 communities

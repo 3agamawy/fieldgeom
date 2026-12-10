@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 204"
+community: "Community 33"
 location: "L157"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_33
 ---
 
 # P2 criterion 17: the hierarchy changes nothing, bit for bit
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:157](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box]] - `references` [INFERRED]
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_33

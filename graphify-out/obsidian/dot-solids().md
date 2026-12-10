@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L65"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:65)
+in [[scene.cpp]] · [src/api/scene.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:66)
 
 ```cpp
   // One FaceSet node per solid, and one node per part.
@@ -35,7 +35,8 @@ in [[scene.cpp]] · [src/api/scene.cpp:65](vscode://file/C:/Users/3agamawy/field
         solid.part = static_cast<std::uint32_t>(p);
         solid.solid = static_cast<std::uint32_t>(k);
         // With the gap of each edge, so that a bound holds only those that matter where it is.
-        solid.set = brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics);
+        solid.set =
+            brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics, options_);
         const brep::FaceSetInfo& info = solid.set->info();
         const bool exact =
             info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;

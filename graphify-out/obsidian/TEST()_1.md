@@ -43,7 +43,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
 - [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[block_with_hole()]] - `calls` [EXTRACTED]
 - [[build()_1]] - `calls` [EXTRACTED]
 - [[changes_sign_near()]] - `calls` [INFERRED]
 - [[eval_test.cpp]] - `contains` [EXTRACTED]

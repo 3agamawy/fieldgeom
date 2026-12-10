@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 207"
-location: "L1185"
+community: "Community 37"
+location: "L1202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_37
 ---
 
 # pcurve()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1185](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1185)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1202](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1202)
 
 ```python
     def pcurve(surface):
@@ -31,4 +31,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1185](vscode://file/C
 ## Connections
 - [[emit_solid()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_37

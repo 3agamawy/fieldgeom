@@ -37,6 +37,6 @@ std::string place_text(const Frame3& f) {
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[number()_7]] - `calls` [EXTRACTED]
-- [[string_109]] - `references` [EXTRACTED]
+- [[string_110]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

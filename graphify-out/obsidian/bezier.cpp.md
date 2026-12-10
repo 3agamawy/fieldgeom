@@ -1061,7 +1061,7 @@ Opening comment:
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[box_lower()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[crossings()]] - `contains` [EXTRACTED]
+- [[crossings()_1]] - `contains` [EXTRACTED]
 - [[divide()]] - `contains` [EXTRACTED]
 - [[end_of()_1]] - `contains` [EXTRACTED]
 - [[hull_of()]] - `contains` [EXTRACTED]

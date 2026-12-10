@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 12
 ---
 
 # Community 146
 
-**Members:** 15 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BallNoseTool]] - code - include/fieldgeom/api/simulate.h
-- [[ToolBalls]] - code - include/fieldgeom/api/simulate.h
-- [[balls]] - code - include/fieldgeom/api/simulate.h
-- [[balls()]] - code - src/api/simulator.cpp
-- [[fill()]] - code - src/api/simulator.cpp
-- [[holder]] - code - include/fieldgeom/api/simulate.h
-- [[holder_length]] - code - include/fieldgeom/api/simulate.h
-- [[holder_miss]] - code - include/fieldgeom/api/simulate.h
-- [[holder_radius]] - code - include/fieldgeom/api/simulate.h
-- [[larger]] - code - include/fieldgeom/api/simulate.h
-- [[length_1]] - code - include/fieldgeom/api/simulate.h
-- [[miss]] - code - include/fieldgeom/api/simulate.h
-- [[miss_1]] - code - include/fieldgeom/api/simulate.h
-- [[radius_1]] - code - include/fieldgeom/api/simulate.h
-- [[vector_28]] - code
+- [[dot-look()]] - code - src/brep/face_set_build.cpp
+- [[dot-one_side()]] - code - src/brep/face_set_build.cpp
+- [[dot-walk()]] - code - src/brep/face_set_build.cpp
+- [[CrossingSearch]] - code - src/brep/face_set_build.cpp
+- [[box_]] - code - src/brep/face_set_build.cpp
+- [[exact_]] - code - src/brep/face_set_build.cpp
+- [[faces__1]] - code - src/brep/face_set_build.cpp
+- [[leaves_]] - code - src/brep/face_set_build.cpp
+- [[on_exact_]] - code - src/brep/face_set_build.cpp
+- [[on_faces_]] - code - src/brep/face_set_build.cpp
+- [[size_]] - code - src/brep/face_set_build.cpp
+- [[size_t_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,17 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 5 edges to [[_COMMUNITY_Community 151]]
+- 4 edges to [[_COMMUNITY_Community 327]]
+- 4 edges to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 158]]
 
 ## Top bridge nodes
-- [[ToolBalls]] - degree 9, connects to 4 communities
-- [[fill()]] - degree 4, connects to 2 communities
-- [[vector_28]] - degree 3, connects to 2 communities
-- [[BallNoseTool]] - degree 8, connects to 1 community
-- [[balls()]] - degree 4, connects to 1 community
+- [[CrossingSearch]] - degree 20, connects to 5 communities
+- [[dot-look()]] - degree 8, connects to 4 communities
+- [[dot-walk()]] - degree 6, connects to 3 communities
+- [[dot-one_side()]] - degree 5, connects to 2 communities

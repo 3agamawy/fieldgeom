@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/trim.cpp"
+source_file: "bench/census.cpp"
 type: "code"
-community: "Community 315"
-location: "L22"
+community: "Community 176"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_176
 ---
 
 # Kind
@@ -14,20 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:22)
+in [[census.cpp]] · [bench/census.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:31)
 
 ```cpp
-  // Arc: on a sphere. Tube and Rim: arcs on a torus, about the tube and about the axis.
-  enum class Kind : std::uint8_t { Ray, Ruling, Arc, Tube, Rim };
+struct Kind {
+  std::string treatment;
+  std::uint64_t files = 0, count = 0, used = 0, ignored = 0, reported = 0;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Arc_3]] - `case_of` [EXTRACTED]
-- [[Path]] - `defines` [EXTRACTED]
-- [[Ray_1]] - `case_of` [EXTRACTED]
-- [[Rim]] - `case_of` [EXTRACTED]
-- [[Ruling]] - `case_of` [EXTRACTED]
-- [[Tube_2]] - `case_of` [EXTRACTED]
+- [[census.cpp]] - `contains` [EXTRACTED]
+- [[count_4]] - `defines` [EXTRACTED]
+- [[files]] - `defines` [EXTRACTED]
+- [[ignored_1]] - `defines` [EXTRACTED]
+- [[reported]] - `defines` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
+- [[treatment_1]] - `defines` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[used]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_176

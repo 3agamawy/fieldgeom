@@ -24,16 +24,16 @@ Where its members come from:
 - [[State_2]] - code - include/fieldgeom/feature/check.h
 - [[Status]] - code - include/fieldgeom/feature/check.h
 - [[Waiting_3]] - code - include/fieldgeom/feature/check.h
-- [[face_36]] - code - include/fieldgeom/feature/check.h
+- [[face_37]] - code - include/fieldgeom/feature/check.h
 - [[faces_17]] - code - include/fieldgeom/feature/check.h
 - [[feature_6]] - code - include/fieldgeom/feature/check.h
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[owner_3]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_10]] - code - include/fieldgeom/feature/check.h
-- [[string_110]] - code
+- [[string_111]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_118]] - code
+- [[vector_120]] - code
 - [[what_3]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 
@@ -46,7 +46,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 

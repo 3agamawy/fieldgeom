@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 77"
+community: "Community 238"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_238
 ---
 
 # .Builder()
@@ -17,13 +17,15 @@ tags:
 in [[scene.cpp]] · [src/api/scene.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:25)
 
 ```cpp
-  Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
+  Builder(Scene& scene, JobContext& job, const brep::FaceSetOptions& options)
+      : s_(scene), job_(job), options_(options) {}
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Builder_4]] - `method` [EXTRACTED]
+- [[FaceSetOptions]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Scene_28]] - `references` [EXTRACTED]
+- [[Scene_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_238

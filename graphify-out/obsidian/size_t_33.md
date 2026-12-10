@@ -17,6 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-batch()_2]] - `references` [EXTRACTED]
+- [[dot-operator()()_1]] - `references` [EXTRACTED]
+- [[dot-say()_1]] - `references` [EXTRACTED]
+- [[dot-size_of()_1]] - `references` [EXTRACTED]
+- [[Field]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263
