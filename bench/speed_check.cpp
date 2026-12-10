@@ -558,7 +558,7 @@ bool run(const std::string& file, const Settings& settings) {
                 100.0 * unknown / count, 100.0 * redo.size() / count, redone);
     static const char* const kWhy[brick::kWhys] = {
         "outside the cube", "the brick has no list", "nothing answers", "a dark face is near",
-        "a box is near",    "a trim cannot be told", "no side"};
+        "a box is near",    "a trim cannot be told", "no side",         "not settled together"};
     for (std::uint32_t r = 0; r < brick::kWhys; ++r) {
       if (why_redone[r] != 0) {
         std::printf("      %-22s %.4f%%\n", kWhy[r], 100.0 * why_redone[r] / count);

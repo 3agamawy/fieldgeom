@@ -126,6 +126,9 @@ void count_left(GpuUse::LeftBy& by, const brep::brick::Answer& a) {
     case brick::kNoSide:
       ++by.side;
       break;
+    case brick::kTogether:
+      ++by.together;
+      break;
     default:
       ++by.failed;
       break;  // kNotThere

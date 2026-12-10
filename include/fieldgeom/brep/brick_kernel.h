@@ -95,6 +95,7 @@ enum Why : std::uint32_t {
   kTrimUnsure,  // whether the foot on a face is inside the face cannot be told, and the face is
                 // near
   kNoSide,      // the nearest things do not agree on the side
+  kTogether,    // several solids are near, and together they do not settle it (brick_scene.h)
   kWhys
 };
 // SideOpen: only between evaluate() and settle_side().

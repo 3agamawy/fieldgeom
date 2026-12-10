@@ -604,7 +604,7 @@ TEST(Engine, ThePointsLeftToTheProcessorAreCountedByReason) {
   const auto card = fg::api::Engine::create(with);
   const auto sum = [](const fg::api::GpuUse::LeftBy& b) {
     return b.exact + b.failed + b.outside + b.no_list + b.nothing + b.dark + b.unknown + b.box +
-           b.trim + b.side + b.wide;
+           b.trim + b.side + b.together + b.wide;
   };
   for (const char* file : {"bracket.stp", "bracket_bspline.stp", "cylinder_swept.stp"}) {
     const auto load = card->load_file(data(file));

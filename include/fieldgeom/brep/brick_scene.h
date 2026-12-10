@@ -99,6 +99,9 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
   float slack = 0.0F;
   float known = kFar;  // of the other solids that gave an answer: none is nearer than this
   float other = kFar;  // and of those that gave none. Below 0: it may be anywhere
+  // Why it is left, when it is: the reason of the first solid that left it in its own cube, else
+  // kTogether once any solid had it in its cube.
+  std::uint32_t why = kOutsideCube;
   for (std::uint32_t i = 0; i < count; ++i) {
     const Placed s = solids[i];  // a copy: the card keeps it at hand
     double q[3];
@@ -122,6 +125,9 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
       return a;
     }
     if (a.state != kCertified) {
+      if (why == kOutsideCube || why == kTogether) {
+        why = a.state != kAskReference ? kTogether : (a.face != kOutsideCube ? a.face : why);
+      }
       const bool outside =
           away > 0.0F || (a.value > 0.0F && cell_at(s.view, q[0], q[1], q[2]) != kNoCell &&
                           side_of(s.view, q[0], q[1], q[2], a) > 0.0F);
@@ -130,6 +136,7 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
     }
     a.bound += s.more;
     turn_out(s, a.gx, a.gy, a.gz);
+    why = why == kOutsideCube ? kTogether : why;
     if (best.state == kCertified) {
       const Answer& more = a.value < best.value ? best : a;
       known = smaller(known, more.value - more.bound);
@@ -153,7 +160,9 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
       return best;
     }
   }
-  return Answer{};
+  Answer left;
+  left.face = why;
+  return left;
 }
 
 // First without the second look, and then with it where that gave no answer.

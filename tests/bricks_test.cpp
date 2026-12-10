@@ -559,6 +559,40 @@ TEST(Bricks, SeveralSolidsAreAnsweredAsOne) {
   }
 }
 
+// A point that several solids do not settle together is left with that reason. It is called outside
+// the cube only when it lies outside the cube of every solid.
+TEST(Bricks, APointTheSolidsDoNotSettleTogetherIsNotCalledOutside) {
+  for (const Group& group : groups()) {
+    const Standing s = stand(group, kSeed + 5, 4000);
+    std::vector<brick::Answer> here(s.points.size());
+    fg::brep::evaluate(s.placed, s.points, here, 8);
+    std::size_t outside = 0;
+    std::size_t together = 0;
+    std::size_t wrong = 0;
+    for (std::size_t i = 0; i < s.points.size(); ++i) {
+      const brick::Answer& a = here[i];
+      if (a.state != brick::kAskReference) {
+        continue;
+      }
+      bool in_a_cube = false;
+      for (const brick::Placed& one : s.placed) {
+        double q[3];
+        brick::into(one, s.points[i].x, s.points[i].y, s.points[i].z, q);
+        in_a_cube = in_a_cube || brick::cell_at(one.view, q[0], q[1], q[2]) != brick::kNoCell;
+      }
+      outside += a.face == brick::kOutsideCube ? 1 : 0;
+      together += a.face == brick::kTogether ? 1 : 0;
+      if ((a.face == brick::kOutsideCube) == in_a_cube && ++wrong <= 5) {
+        ADD_FAILURE() << group.name << ": left as " << a.face << " at (" << s.points[i].x << ", "
+                      << s.points[i].y << ", " << s.points[i].z << "), in a cube " << in_a_cube;
+      }
+    }
+    EXPECT_EQ(wrong, 0U) << group.name;
+    std::cout << "[ measured ] " << group.name << ": " << outside << " outside every cube, "
+              << together << " not settled together, of " << s.points.size() << "\n";
+  }
+}
+
 // A tool against several solids, a part and its fixture: the least clearance to any of them.
 TEST(Bricks, SeveralSolidsAreScoredAsOne) {
   for (const Group& group : groups()) {
