@@ -51,7 +51,7 @@ Model load_model(api::Engine& engine, const std::string& file, const std::vector
 - [[fingerprint()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[simulate()_1]] - `calls` [INFERRED]
-- [[string_20]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

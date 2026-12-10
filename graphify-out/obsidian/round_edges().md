@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 12"
 location: "L440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_12
 ---
 
 # round_edges()
@@ -37,4 +37,4 @@ bool round_edges(const FaceSet::Data& d, const PFace& f) {
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -27,13 +27,13 @@ graphify keeps one node for all the test cases of a file. They are:
 <!-- context:end -->
 
 ## Connections
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
-- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt_1]] - `references` [EXTRACTED]
 - [[EveryNumberCounts]] - `references` [EXTRACTED]
 - [[Scalar]] - `calls` [INFERRED]
 - [[ShapeFingerprint]] - `references` [EXTRACTED]
 - [[TheFormulaHasTheSurfaceOfTheEngine]] - `references` [EXTRACTED]
-- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter_1]] - `references` [EXTRACTED]
 - [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
 - [[any_place()_2]] - `calls` [EXTRACTED]
 - [[everything()]] - `calls` [EXTRACTED]

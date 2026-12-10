@@ -26,11 +26,11 @@ Where its members come from:
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
 - [[Shape_6]] - code
 - [[Status_3]] - code
-- [[TEST()_4]] - code - tests/feature_test.cpp
+- [[TEST()_3]] - code - tests/feature_test.cpp
 - [[TheCatalogueHasEveryStandardKindOnce]] - code
 - [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
 - [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - code
-- [[block_with_hole()_1]] - code - tests/feature_test.cpp
+- [[block_with_hole()]] - code - tests/feature_test.cpp
 - [[compiled()]] - code - tests/feature_test.cpp
 - [[data()]] - code - tests/feature_test.cpp
 - [[must()]] - code - tests/feature_test.cpp
@@ -41,7 +41,7 @@ Where its members come from:
 - [[stored()]] - code - tests/feature_test.cpp
 - [[string_10]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_14]] - code
+- [[vector_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,13 +56,13 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 289]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[TEST()_4]] - degree 26, connects to 5 communities
+- [[TEST()_3]] - degree 26, connects to 5 communities
 - [[must()]] - degree 8, connects to 3 communities
-- [[block_with_hole()_1]] - degree 7, connects to 3 communities
+- [[block_with_hole()]] - degree 7, connects to 3 communities
 - [[compiled()]] - degree 5, connects to 2 communities
 - [[plate_with_two_holes()]] - degree 5, connects to 1 community

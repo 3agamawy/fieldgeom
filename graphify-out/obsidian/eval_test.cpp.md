@@ -479,10 +479,10 @@ Opening comment:
 
 ## Connections
 - [[Block]] - `contains` [EXTRACTED]
-- [[TEST()_1]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[block_with_hole()]] - `contains` [EXTRACTED]
-- [[build()_1]] - `contains` [EXTRACTED]
+- [[block_with_hole()_1]] - `contains` [EXTRACTED]
+- [[build()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]

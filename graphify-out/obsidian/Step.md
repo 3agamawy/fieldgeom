@@ -54,7 +54,7 @@ struct alignas(16) Step {
 - [[into()]] - `references` [EXTRACTED]
 - [[k_2]] - `defines` [EXTRACTED]
 - [[near_of()_1]] - `references` [EXTRACTED]
-- [[off_2]] - `defines` [EXTRACTED]
+- [[off_3]] - `defines` [EXTRACTED]
 - [[off_at()]] - `references` [EXTRACTED]
 - [[op_3]] - `defines` [EXTRACTED]
 - [[open_3]] - `defines` [EXTRACTED]

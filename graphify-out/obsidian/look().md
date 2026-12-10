@@ -104,8 +104,8 @@ void look(const std::string& file, std::size_t count) {
 ## Connections
 - [[dot-view()_1]] - `calls` [INFERRED]
 - [[formula_gaps.cpp]] - `contains` [EXTRACTED]
-- [[main()_5]] - `calls` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[main()_3]] - `calls` [EXTRACTED]
+- [[size_t_23]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

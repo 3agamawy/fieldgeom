@@ -30,6 +30,6 @@ int vertex_sign(const FaceSet::Data& d, std::uint32_t vertex, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[sign_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

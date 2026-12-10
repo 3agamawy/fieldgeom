@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L249"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::memory` · in [[engine.h]] · [include/fieldgeom/api/engine.h:249](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:249)
+`fg::api::Engine::memory` · in [[engine.h]] · [include/fieldgeom/api/engine.h:251](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:251)
 
 ```cpp
   // The memory for bricks, and what the scenes' bricks take of it now.

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 2"
+community: "Community 173"
 location: "L910"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_173
 ---
 
 # Not given yet: a stable face name across re-imports, and names for the pieces of a split face
@@ -15,9 +15,8 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.2 Pruning rule
-> That is the entire correctness argument for culling: **results with culling are identical to
-> results without because nothing that could affect a result is ever removed.** The tests still check
-> it bit for bit, in P3 for face sets and in C2 for sweeps.
+> The same rule serves three places: the leaves of a min or max node, the faces inside a face set
+> (section 4.7), and in Phase 2 the moves of a stock.
 
 Open in VS Code: [docs/ARCHITECTURE.md:910](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:910)
 <!-- context:end -->
@@ -30,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:910](vscode://file/C:/Users/3agamawy/fiel
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_173

@@ -26,7 +26,7 @@ class Units:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_8]] - `method` [EXTRACTED]
+- [[dot-__init__()_5]] - `method` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[single_unbalanced()]] - `calls` [EXTRACTED]

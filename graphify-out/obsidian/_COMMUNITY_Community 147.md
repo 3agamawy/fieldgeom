@@ -34,9 +34,9 @@ Where its members come from:
 - [[stduint32_t first_bit()]] - code - include/fieldgeom/prim/formula.h
 - [[sum()]] - code - include/fieldgeom/prim/formula.h
 - [[within()]] - code - include/fieldgeom/prim/formula.h
-- [[x_9]] - code - include/fieldgeom/prim/formula.h
-- [[y_9]] - code - include/fieldgeom/prim/formula.h
-- [[z_9]] - code - include/fieldgeom/prim/formula.h
+- [[x_8]] - code - include/fieldgeom/prim/formula.h
+- [[y_8]] - code - include/fieldgeom/prim/formula.h
+- [[z_8]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 

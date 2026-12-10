@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 132"
-location: "L896"
+community: "Community 131"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_131
 ---
 
 # kept_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:896](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:896)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:230](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:230)
 
 ```text
-  std::span<const Pose> kept_;  // where they came from. Never read
+  std::multimap<std::size_t, void*> kept_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Engine]] - `defines` [EXTRACTED]
+- [[OnCard]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_131

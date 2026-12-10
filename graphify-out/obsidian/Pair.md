@@ -29,7 +29,7 @@ struct Pair {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[both()_1]] - `references` [EXTRACTED]
-- [[compare()_1]] - `references` [EXTRACTED]
+- [[compare()]] - `references` [EXTRACTED]
 - [[leaf_17]] - `defines` [EXTRACTED]
 - [[shared_ptr_29]] - `references` [EXTRACTED]
 - [[solid_11]] - `defines` [EXTRACTED]

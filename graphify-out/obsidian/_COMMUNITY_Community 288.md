@@ -21,14 +21,14 @@ Where its members come from:
 - [[all_steps()]] - code - include/fieldgeom/prim/formula.h
 - [[at_23]] - code - include/fieldgeom/prim/formula.h
 - [[cell_3]] - code - include/fieldgeom/prim/formula.h
-- [[centre_6]] - code - include/fieldgeom/prim/formula.h
-- [[count_11]] - code - include/fieldgeom/prim/formula.h
+- [[centre_5]] - code - include/fieldgeom/prim/formula.h
+- [[count_10]] - code - include/fieldgeom/prim/formula.h
 - [[e_3]] - code - include/fieldgeom/prim/formula.h
 - [[edge_count]] - code - include/fieldgeom/prim/formula.h
 - [[edges_5]] - code - include/fieldgeom/prim/formula.h
-- [[face_24]] - code - include/fieldgeom/prim/formula.h
-- [[face_25]] - code - include/fieldgeom/prim/formula.h
-- [[grown_1]] - code - include/fieldgeom/prim/formula.h
+- [[face_21]] - code - include/fieldgeom/prim/formula.h
+- [[face_22]] - code - include/fieldgeom/prim/formula.h
+- [[grown_2]] - code - include/fieldgeom/prim/formula.h
 - [[hair]] - code - include/fieldgeom/prim/formula.h
 - [[map_12]] - code - include/fieldgeom/prim/formula.h
 - [[map_cell()]] - code - include/fieldgeom/prim/formula.h
@@ -37,7 +37,7 @@ Where its members come from:
 - [[point()_1]] - code - include/fieldgeom/prim/formula.h
 - [[spaces_1]] - code - include/fieldgeom/prim/formula.h
 - [[steps_3]] - code - include/fieldgeom/prim/formula.h
-- [[to_5]] - code - include/fieldgeom/prim/formula.h
+- [[to_4]] - code - include/fieldgeom/prim/formula.h
 - [[uint32_t_54]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -54,8 +54,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 214]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 271]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 195]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
 - [[View_1]] - degree 26, connects to 5 communities

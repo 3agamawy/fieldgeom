@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 24
 ---
 
 # Community 161
 
-**Members:** 11 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-PatchSolver()]] - code - src/brep/patch.cpp
-- [[PatchFacenearest()]] - code - src/brep/patch.cpp
-- [[PatchFacenearest_untrimmed()]] - code - src/brep/patch.cpp
-- [[PatchFoot]] - code - include/fieldgeom/brep/patch.h
-- [[at_12]] - code - include/fieldgeom/brep/patch.h
-- [[hi_2]] - code - include/fieldgeom/brep/patch.h
-- [[lo_2]] - code - include/fieldgeom/brep/patch.h
-- [[normal_2]] - code - include/fieldgeom/brep/patch.h
-- [[side_10]] - code - include/fieldgeom/brep/patch.h
-- [[u_4]] - code - include/fieldgeom/brep/patch.h
-- [[v_7]] - code - include/fieldgeom/brep/patch.h
+- [[ADamagedTextDoesNoHarm]] - code
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - code
+- [[AMovedOrTurnedPartKeepsIt]] - code
+- [[APartThatIsAThousandthLongerHasAnotherOne]] - code
+- [[APartThatIsNotAllThereSaysSo]] - code
+- [[APartWithFreeformFacesHasAFullOneThatMovesWithIt]] - code
+- [[DifferentPartsHaveDifferentOnes]] - code
+- [[EveryControlPointOfAFreeformFaceCounts]] - code
+- [[EveryNumberOfThePartCounts]] - code
+- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - code
+- [[Model_8]] - code
+- [[TEST()_7]] - code - tests/fingerprint_test.cpp
+- [[TheEquationGivesTheDistancesOfTheEngine]] - code
+- [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - code
+- [[TheWayOfWritingDoesNotMatter]] - code
+- [[WhereASweptCurveIsWrittenDoesNotMatter]] - code
+- [[code_of()]] - code - tests/fingerprint_test.cpp
+- [[import_step()]] - code - tests/brep_support.h
+- [[loaded()]] - code - tests/face_set_test.cpp
+- [[mirrored()]] - code - tests/fingerprint_test.cpp
+- [[model_of()]] - code - tests/fingerprint_test.cpp
+- [[stretched()]] - code - tests/fingerprint_test.cpp
+- [[string_24]] - code
+- [[string_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +47,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 327]]
-- 3 edges to [[_COMMUNITY_Community 153]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 175]]
+- 3 edges to [[_COMMUNITY_Community 354]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 282]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[PatchFoot]] - degree 13, connects to 3 communities
-- [[PatchFacenearest()]] - degree 5, connects to 3 communities
-- [[PatchFacenearest_untrimmed()]] - degree 5, connects to 3 communities
-- [[dot-PatchSolver()]] - degree 5, connects to 3 communities
+- [[import_step()]] - degree 19, connects to 9 communities
+- [[TEST()_7]] - degree 26, connects to 7 communities
+- [[loaded()]] - degree 6, connects to 5 communities
+- [[code_of()]] - degree 5, connects to 2 communities
+- [[stretched()]] - degree 4, connects to 2 communities

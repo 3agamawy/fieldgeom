@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "apps/service/service.h"
 type: "code"
-community: "Community 162"
-location: "L349"
+community: "Community 122"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_122
 ---
 
 # threads
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:349)
+in [[service.h]] · [apps/service/service.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:42)
 
 ```cpp
-  std::size_t reference = 200'000;  // points that time the reference
-  unsigned threads = std::max(1U, std::thread::hardware_concurrency());
+  std::string listen;    // the address others reach this computer at. Empty: this computer only
+  int port = 0;          // 0: any free one
+  unsigned threads = 1;  // for the engine's jobs
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[Config]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_122

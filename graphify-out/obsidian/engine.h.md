@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 87"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_38
 ---
 
 # engine.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 262 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 264 lines
 
 Recent commits:
 
+- 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
-- and 1 earlier
+- and 2 earlier
 
 Opening comment:
 
@@ -45,7 +45,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (262 lines)
+> [!abstract]- Full source (264 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -135,6 +135,8 @@ Opening comment:
 >     // seam is near.
 >     std::uint64_t trim = 0;
 >     std::uint64_t side = 0;  // the nearest things do not agree on the side
+>     // Several placed solids are near, and together they do not settle it.
+>     std::uint64_t together = 0;
 >     std::uint64_t wide = 0;  // answered, but with a bound wider than was allowed
 >     // Reason by reason.
 >     LeftBy& operator+=(const LeftBy& other);
@@ -370,4 +372,4 @@ Opening comment:
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_38

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 315"
-location: "L21"
+community: "Community 178"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_178
 ---
 
 # box()
@@ -14,23 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:21)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:37)
 
 ```cpp
-double box(const Vec3& p, const Vec3& lo, const Vec3& hi) {
-  const Vec3 c = 0.5 * (lo + hi);
-  const Vec3 q{std::abs(p.x - c.x) - 0.5 * (hi.x - lo.x), std::abs(p.y - c.y) - 0.5 * (hi.y - lo.y),
-               std::abs(p.z - c.z) - 0.5 * (hi.z - lo.z)};
-  const Vec3 out{std::max(q.x, 0.0), std::max(q.y, 0.0), std::max(q.z, 0.0)};
-  return norm(out) + std::min(std::max({q.x, q.y, q.z}), 0.0);
+// A box between two corners, and a cylinder along z between two heights: the primitives of the
+// graph are centred on the origin, so each is moved to its place.
+NodeId box(Graph& g, double x0, double y0, double z0, double x1, double y1, double z1) {
+  const NodeId b = g.add(Kind::Box, {}, {x1 - x0, y1 - y0, z1 - z0});
+  return g.add(Kind::Transform, {b}, {(x0 + x1) / 2.0, (y0 + y1) / 2.0, (z0 + z1) / 2.0});
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_22]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[known()]] - `calls` [EXTRACTED]
-- [[ray_test.cpp]] - `contains` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[oracle_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_178

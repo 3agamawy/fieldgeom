@@ -51,7 +51,7 @@ FG_OUT void* fg_simulate(void* engine, void* part, void* const* around, const do
 - [[guarded()]] - `calls` [EXTRACTED]
 - [[lines()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
-- [[uint64_t_48]] - `references` [EXTRACTED]
+- [[uint32_t_80]] - `references` [EXTRACTED]
+- [[uint64_t_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

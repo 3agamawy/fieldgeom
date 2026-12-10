@@ -24,8 +24,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:146](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Impl_1]] - `references` [EXTRACTED]
+- [[Impl]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[build()]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

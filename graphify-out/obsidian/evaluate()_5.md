@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L378"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:378](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:378)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:379](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:379)
 
 ```cpp
 template <class Ask = NoVote>
@@ -98,7 +98,7 @@ FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask =
           if (f.low < open) {
             open = f.low;
 ```
-*… 126 more lines: [include/fieldgeom/brep/brick_kernel.h:377-582](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:377)*
+*… 126 more lines: [include/fieldgeom/brep/brick_kernel.h:378-583](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:378)*
 <!-- context:end -->
 
 ## Connections
@@ -111,7 +111,6 @@ FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask =
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[each_piece()]] - `calls` [INFERRED]
 - [[foot_of()]] - `calls` [EXTRACTED]
-- [[larger()]] - `calls` [INFERRED]
 - [[lookup()_1]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]
 - [[past()]] - `calls` [EXTRACTED]

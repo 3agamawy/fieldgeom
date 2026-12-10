@@ -34,9 +34,9 @@ struct Refused {
 - [[certified_1]] - `defines` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[said]] - `defines` [EXTRACTED]
-- [[string_82]] - `references` [EXTRACTED]
-- [[uint32_t_65]] - `references` [EXTRACTED]
+- [[string_83]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
 - [[unbounded_1]] - `defines` [EXTRACTED]
-- [[wrong_3]] - `defines` [EXTRACTED]
+- [[wrong_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

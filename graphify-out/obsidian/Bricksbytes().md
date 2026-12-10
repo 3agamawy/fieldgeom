@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 44"
+community: "Community 291"
 location: "L993"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_291
 ---
 
 # Bricks::bytes()
@@ -27,6 +27,6 @@ std::size_t Bricks::bytes() const {
 ## Connections
 - [[Bricks]] - `method` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
+- [[size_t_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_291

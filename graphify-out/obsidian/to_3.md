@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 269"
-location: "L549"
+community: "Community 28"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Community_28
 ---
 
 # to
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:549](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:549)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:304](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:304)
 
 ```cpp
-  float* to;  // null: only count
+    double from, to;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sink]] - `defines` [EXTRACTED]
+- [[Piece_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_269
+#graphify/code #graphify/EXTRACTED #community/Community_28

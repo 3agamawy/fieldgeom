@@ -1,12 +1,12 @@
 ---
 source_file: "tests/data/oracle/NOTICE.md"
 type: "concept"
-community: "Community 31"
+community: "Community 332"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_332
 ---
 
 # Not taken from SolidCraft: its recipe format, its code and its other data; the shape files are written by fieldgeom from parts built again out of its own primitives
@@ -26,4 +26,4 @@ Open in VS Code: [tests/data/oracle/NOTICE.md:15](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[NOTICE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_31
+#graphify/concept #graphify/EXTRACTED #community/Community_332

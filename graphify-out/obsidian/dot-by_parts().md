@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 310"
+community: "Community 200"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_200
 ---
 
 # .by_parts()
@@ -20,7 +20,7 @@ tags:
   void by_parts(std::span<const Vec3> points, std::span<brep::brick::Answer> out) const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:375](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:375):
+Defined at [src/api/gpu_evaluator.cpp:378](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:378):
 
 ```cpp
 // The points of each part through the card, the part on the card first. A part that does not go
@@ -75,11 +75,10 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
 
 ## Connections
 - [[dot-eval()_1]] - `calls` [INFERRED]
-- [[Answer_7]] - `references` [EXTRACTED]
+- [[Answer_4]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_23]] - `references` [EXTRACTED]
-- [[span_24]] - `references` [EXTRACTED]
+- [[span_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_200

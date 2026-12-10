@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 269"
+community: "Community 106"
 location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Community_106
 ---
 
 # .put_word()
@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[Sink]] - `method` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_269
+#graphify/code #graphify/EXTRACTED #community/Community_106

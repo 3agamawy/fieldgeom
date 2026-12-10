@@ -27,6 +27,6 @@ std::string ref(const SourceRef& s) { return "#" + std::to_string(s.entity_id); 
 - [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

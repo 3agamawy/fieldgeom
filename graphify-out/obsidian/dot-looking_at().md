@@ -35,7 +35,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:140](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_signature()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[is_ignored()]] - `calls` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
 - [[to_upper()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

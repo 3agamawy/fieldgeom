@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 294
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ReaderFuzz]] - code
-- [[TEST()_19]] - code - tests/reader_fuzz_test.cpp
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
-- [[below()]] - code - tests/reader_fuzz_test.cpp
-- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
-- [[mt19937_64_5]] - code
-- [[read_file()_5]] - code - tests/reader_fuzz_test.cpp
-- [[size_t_39]] - code
-- [[string_74]] - code
+- [[Case_3]] - code - tests/oracle_test.cpp
+- [[OutsideCheck]] - code
+- [[TEST()_19]] - code - tests/oracle_test.cpp
+- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
+- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
+- [[file_of()]] - code - tests/oracle_test.cpp
+- [[hi_16]] - code - tests/oracle_test.cpp
+- [[id_13]] - code - tests/oracle_test.cpp
+- [[lo_17]] - code - tests/oracle_test.cpp
+- [[path_1]] - code
+- [[read_file()_5]] - code - tests/oracle_test.cpp
+- [[string_75]] - code
+- [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,11 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[TEST()_19]] - degree 6, connects to 2 communities
-- [[corrupt()]] - degree 5, connects to 1 community
-- [[below()]] - degree 4, connects to 1 community
-- [[read_file()_5]] - degree 3, connects to 1 community
+- [[Case_3]] - degree 6, connects to 1 community
+- [[TEST()_19]] - degree 6, connects to 1 community
+- [[file_of()]] - degree 4, connects to 1 community
+- [[read_file()_5]] - degree 4, connects to 1 community

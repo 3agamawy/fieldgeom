@@ -48,7 +48,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[expect_nearest()]] - `calls` [EXTRACTED]
 - [[implicit()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [EXTRACTED]
+- [[make_stretch()]] - `calls` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[on_stretch()]] - `calls` [INFERRED]
 - [[poly()]] - `calls` [EXTRACTED]

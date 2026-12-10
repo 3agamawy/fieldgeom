@@ -29,7 +29,7 @@ struct Axial {
 ## Connections
 - [[P]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[flat_2]] - `defines` [EXTRACTED]
+- [[flat_1]] - `defines` [EXTRACTED]
 - [[rho_2]] - `defines` [EXTRACTED]
 - [[up_1]] - `defines` [EXTRACTED]
 

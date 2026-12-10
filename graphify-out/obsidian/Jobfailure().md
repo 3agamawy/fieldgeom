@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 88"
+community: "Community 207"
 location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_207
 ---
 
 # Job::failure()
@@ -24,6 +24,6 @@ const std::string& Job::failure() const { return core_->failure; }
 ## Connections
 - [[Job]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_109]] - `references` [EXTRACTED]
+- [[string_99]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_207

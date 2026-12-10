@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 122"
-location: "L129"
+community: "Community 139"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_139
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:129)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:43)
 
 ```cpp
-  const char* kind = "";
+  const char* kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Work]] - `defines` [EXTRACTED]
+- [[XGeo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_139

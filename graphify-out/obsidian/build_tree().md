@@ -63,7 +63,7 @@ void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
 - [[Tree]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `calls` [EXTRACTED]
-- [[grow()_2]] - `calls` [EXTRACTED]
+- [[grow()_1]] - `calls` [EXTRACTED]
 - [[lay_out()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

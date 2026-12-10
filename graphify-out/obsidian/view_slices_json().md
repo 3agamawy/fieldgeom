@@ -116,7 +116,7 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
 - [[put_f32()]] - `calls` [EXTRACTED]
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
 - [[vector()_1]] - `calls` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]

@@ -22,7 +22,7 @@ tags:
   std::uint64_t share() const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:503](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:503):
+Defined at [src/api/gpu_evaluator.cpp:506](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:506):
 
 ```cpp
 std::uint64_t CardBudget::share() const {

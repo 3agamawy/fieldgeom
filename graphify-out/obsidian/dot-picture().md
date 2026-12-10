@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L181"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::picture` · in [[engine.h]] · [include/fieldgeom/api/engine.h:181](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:181)
+`fg::api::SurfaceJob::picture` · in [[engine.h]] · [include/fieldgeom/api/engine.h:183](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:183)
 
 ```cpp
   // While it runs: the latest picture of a round (mesh::SurfaceOptions::on_round), to be shown

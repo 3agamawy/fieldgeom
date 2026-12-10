@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Community 15"
-location: "L70"
+community: "Community 161"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_161
 ---
 
 # TEST()
@@ -14,83 +14,52 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:70)
+in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Cli.SaysHowItIsUsed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:70)
-- [`Cli.WrongUsageIsAnErrorWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:84)
-- [`Cli.InspectSaysWhatIsInAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:101)
-- [`Cli.TheExitCodeSaysWhetherTheModelHasErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:113)
-- [`Cli.FingerprintPrintsTheCodeAndTheEquation`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:132)
-- [`Cli.ProbeSaysWhatTheFieldIsAtAPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:154)
-- [`Cli.ProbeAndViewTakeTheOverlapCheck`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:177): --overlap-check (plans/P6.md, item 4). box_overlapping.stp holds two boxes in one shell: exact faces only, so the search before found nothing there.
-- [`Cli.ProbeNamesTheOccurrenceAndWritesJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:197)
-- [`Cli.ProbeReadsManyPointsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:217)
-- [`Cli.ProbeRefusesWhatItCannotAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:261)
-- [`Cli.ProbeAnswersForAShapeFileAndNamesTheNode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:291): A shape file is probed like a STEP file. It has no part and no face of a file to name: the answer names the node of the graph whose surface is nearest.
-- [`Cli.ViewCutsAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:333): `fg view` cuts a shape file like any other model. There are no edges to draw, and that is not called "no solid": the shape has a field.
-- [`Cli.FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:363): `fg features`: what the shape is as a design. Every feature with its state, every surface accounted for, every reference counted by how it was resolved.
-- [`Cli.FeaturesSaysWhatAnEditDidToAFeature`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:409): An edit from the command line: a parameter is set by a command before the field is built. The hole that is too wide (criterion 26) says what happened, where, and what to do.
-- [`Cli.ViewWritesOnePagePerModelAndAnIndex`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:459)
-- [`Cli.ViewCallsAFileWithoutASolidNoSolidAndNotFailed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:498)
-- [`Slices.ThePlanesCutAcrossEachAxisAndReachBeyondTheModel`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:587): The planes cut the box of the field across each axis and reach beyond it on every side.
-- [`Slices.EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:631): What the picture shows is what the probe says: every sample of every slice is the probe at its point, bit for bit, and the page carries those very bits. The same holds for a shape file, which has no imported solid at all.
-- [`Slices.AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:693)
-- [`Cli.ViewTakesTheNumberOfSlices`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:715)
-- [`Cli.ViewDrawsTheSurfaceOfAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:744): A shape file is drawn as a shaded surface (docs/specs/P2.md, criterion 39). The page holds the very triangles that the engine made, and says what they are for.
-- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:796)
-- [`View.ThePageHoldsTheFingerprintOfEverySolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:827)
-- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:840)
-- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:859)
-- [`Cli.SimulateTriesAToolInVersionsOfADesign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:885)
+- [`Fingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75): Mark 1. The code never changes. The text has six digits after the point, and the last of them may change when a number lies right between two.
+- [`Fingerprint.ItHoldsForMostPartsWhoseNumbersWereRounded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:98): A part that another program moved and saved again: its numbers are rounded. The code holds only while no number lies that close to the middle between two steps, so it is a share and no promise.
+- [`Fingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:128): The same part in another unit, in another order or with its seam elsewhere.
+- [`Fingerprint.DifferentPartsHaveDifferentOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:145)
+- [`Fingerprint.APartThatIsAThousandthLongerHasAnotherOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:165): Mark 2, as a whole: a dimension of the part is 0.001 mm larger or smaller.
+- [`Fingerprint.EveryNumberOfThePartCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:199): Mark 2, number by number: every radius, every distance, every direction, every corner.
+- [`Fingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:302)
+- [`Fingerprint.TheEquationGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:333): Mark 3. Nothing but the text goes into the second solid.
+- [`Fingerprint.APartThatIsNotAllThereSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:387): Mark 4. A B-spline curve without its points, one with a negative weight, a face that is not there.
+- [`Fingerprint.APartWithFreeformFacesHasAFullOneThatMovesWithIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:408)
+- [`Fingerprint.EveryControlPointOfAFreeformFaceCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:424): One control point of a freeform surface or of the curve it sweeps, 0.001 mm away.
+- [`Fingerprint.WhereASweptCurveIsWrittenDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:485): Where round its axis the curve of a revolution lies, and where along its way the curve of an extrusion lies, says nothing about the shape.
+- [`Fingerprint.TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:520): Mark 3 for freeform faces. The text gives every place to 0.000001 mm, so the solid it describes lies that close to the engine's: the two answers, each with its stated bound and that much more, must overlap.
+- [`Fingerprint.ADamagedTextDoesNoHarm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:565): A damaged text is refused or gives some other solid. It never does anything worse.
 <!-- context:end -->
 
 ## Connections
-- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - `references` [EXTRACTED]
-- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - `references` [EXTRACTED]
-- [[Cli]] - `references` [EXTRACTED]
-- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - `references` [EXTRACTED]
-- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - `references` [EXTRACTED]
-- [[FeaturesSaysWhatAnEditDidToAFeature]] - `references` [EXTRACTED]
-- [[FingerprintPrintsTheCodeAndTheEquation]] - `references` [EXTRACTED]
-- [[InspectSaysWhatIsInAFile]] - `references` [EXTRACTED]
-- [[JsonValue]] - `references` [INFERRED]
-- [[NamesFromAFileCannotBreakThePage]] - `references` [EXTRACTED]
-- [[ProbeAndViewTakeTheOverlapCheck]] - `references` [EXTRACTED]
-- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - `references` [EXTRACTED]
-- [[ProbeNamesTheOccurrenceAndWritesJson]] - `references` [EXTRACTED]
-- [[ProbeReadsManyPointsFromAFile]] - `references` [EXTRACTED]
-- [[ProbeRefusesWhatItCannotAnswer]] - `references` [EXTRACTED]
-- [[ProbeSaysWhatTheFieldIsAtAPoint]] - `references` [EXTRACTED]
-- [[SaysHowItIsUsed]] - `references` [EXTRACTED]
-- [[SimulateTriesAToolInVersionsOfADesign]] - `references` [EXTRACTED]
-- [[Slices]] - `references` [EXTRACTED]
-- [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
-- [[ThePageHoldsTheFingerprintOfEverySolid]] - `references` [EXTRACTED]
-- [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
-- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - `references` [EXTRACTED]
-- [[View_6]] - `references` [EXTRACTED]
-- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
-- [[ViewCutsAShapeFile]] - `references` [EXTRACTED]
-- [[ViewDrawsTheSurfaceOfAShapeFile]] - `references` [EXTRACTED]
-- [[ViewTakesTheNumberOfSlices]] - `references` [EXTRACTED]
-- [[ViewWritesOnePagePerModelAndAnIndex]] - `references` [EXTRACTED]
-- [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
-- [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[count()]] - `calls` [EXTRACTED]
-- [[data()_1]] - `calls` [EXTRACTED]
-- [[fresh_folder()]] - `calls` [EXTRACTED]
-- [[json_number()]] - `calls` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
-- [[load_path()]] - `calls` [EXTRACTED]
-- [[next_text()]] - `calls` [EXTRACTED]
-- [[number_at()]] - `calls` [EXTRACTED]
-- [[read_file()_3]] - `calls` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
-- [[scene_15]] - `calls` [EXTRACTED]
-- [[shape()_1]] - `calls` [EXTRACTED]
-- [[unbase64()]] - `calls` [EXTRACTED]
-- [[without_a_box()]] - `calls` [EXTRACTED]
+- [[ADamagedTextDoesNoHarm]] - `references` [EXTRACTED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
+- [[APartThatIsAThousandthLongerHasAnotherOne]] - `references` [EXTRACTED]
+- [[APartThatIsNotAllThereSaysSo]] - `references` [EXTRACTED]
+- [[APartWithFreeformFacesHasAFullOneThatMovesWithIt]] - `references` [EXTRACTED]
+- [[DifferentPartsHaveDifferentOnes]] - `references` [EXTRACTED]
+- [[EveryControlPointOfAFreeformFaceCounts]] - `references` [EXTRACTED]
+- [[EveryNumberOfThePartCounts]] - `references` [EXTRACTED]
+- [[Fingerprint_5]] - `references` [EXTRACTED]
+- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - `references` [EXTRACTED]
+- [[TheEquationGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
+- [[WhereASweptCurveIsWrittenDoesNotMatter]] - `references` [EXTRACTED]
+- [[any_place()_1]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [EXTRACTED]
+- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[in_frame()]] - `calls` [INFERRED]
+- [[mirrored()]] - `calls` [EXTRACTED]
+- [[model_of()]] - `calls` [EXTRACTED]
+- [[moved()_2]] - `calls` [INFERRED]
+- [[read_equation()]] - `calls` [INFERRED]
+- [[stretched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_161

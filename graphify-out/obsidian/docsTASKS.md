@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TASKS.md"
 type: "document"
-community: "Community 84"
+community: "Community 47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_47
 ---
 
 # docs/TASKS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 233 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 234 lines
 
 Recent commits:
 
+- 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `d2d05e375` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
 - 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
 - 2026-12-08 · `bfaa854ab` · docs: P4 web viewer, what it must do and its pass marks
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
-- 2026-12-07 · `fa6715c34` · Race again with designs answered by their formulas
-- and 34 earlier
+- and 35 earlier
 
 ### Full text
 
@@ -165,8 +165,9 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
   disagreements in 26,956,671 points, all Open CASCADE's (`reports/P2.md`, "After part 2d")
 - [x] Loose bounds on the mid-plane of the cross-hole model (A9): fixed 2026-12-06 (E16)
 - [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)
-- [ ] For later, by your word of 2026-12-08: run the check for a surface that passes through itself on
-  every solid, and not only on those with freeform faces (A7)? Ask again when P6 starts
+- [x] For later, by your word of 2026-12-08: run the check for a surface that passes through itself on
+  every solid, and not only on those with freeform faces (A7)? Decided on 2026-12-09: every solid,
+  the old way kept as `--overlap-check freeform` (P6, item 4)
 - [x] 62 BenchCAD files that our reader refused as not closed (A10): 61 are read since 2026-12-08
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
@@ -278,4 +279,4 @@ when Q3 is planned:** driving our own controllers and 3D printers without G-code
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_47

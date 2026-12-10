@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 218"
+community: "Community 142"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_142
 ---
 
 # .needed()
@@ -21,7 +21,7 @@ tags:
   std::uint64_t needed() const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:557](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:557):
+Defined at [src/api/gpu_evaluator.cpp:560](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:560):
 
 ```cpp
 std::uint64_t DesignBricks::needed() const {
@@ -36,4 +36,4 @@ std::uint64_t DesignBricks::needed() const {
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_142

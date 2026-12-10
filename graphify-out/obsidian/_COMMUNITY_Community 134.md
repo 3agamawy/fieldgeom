@@ -21,7 +21,7 @@ Where its members come from:
 - [[f]] - code - tests/reader_test.cpp
 - [[faces_3]] - code - tests/reader_test.cpp
 - [[genus]] - code - tests/reader_test.cpp
-- [[id_5]] - code - tests/reader_test.cpp
+- [[id_4]] - code - tests/reader_test.cpp
 - [[is_void]] - code - tests/reader_test.cpp
 - [[l]] - code - tests/reader_test.cpp
 - [[misoriented]] - code - tests/reader_test.cpp
@@ -38,11 +38,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 237]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 267]]
 
 ## Top bridge nodes
 - [[XShell]] - degree 18, connects to 5 communities

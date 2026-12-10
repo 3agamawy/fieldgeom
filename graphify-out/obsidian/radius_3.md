@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 201"
-location: "L82"
+community: "Community 29"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_29
 ---
 
 # radius
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:82)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:40)
 
 ```cpp
-  double radius = 3.0;
+  float x, y, z;  // in the body's own frame
+  float radius;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BallNoseTool]] - `defines` [EXTRACTED]
+- [[Ball]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_29

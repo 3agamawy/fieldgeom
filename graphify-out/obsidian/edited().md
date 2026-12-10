@@ -82,8 +82,8 @@ bool edited(const std::string& file, const std::vector<std::string>& sets,
 - [[dot-params()]] - `calls` [INFERRED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
 - [[load_model()]] - `calls` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 - [[text_of()_2]] - `calls` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

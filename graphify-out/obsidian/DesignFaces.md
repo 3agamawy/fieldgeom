@@ -65,13 +65,13 @@ class DesignFaces {
 - [[Sceneno_faces()]] - `references` [INFERRED]
 - [[design_]] - `defines` [EXTRACTED]
 - [[made_]] - `defines` [EXTRACTED]
-- [[main()_6]] - `references` [INFERRED]
+- [[main()_4]] - `references` [INFERRED]
 - [[mutex_4]] - `references` [EXTRACTED]
-- [[mutex__4]] - `defines` [EXTRACTED]
+- [[mutex__5]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[shared_ptr_14]] - `references` [EXTRACTED]
-- [[string_54]] - `references` [EXTRACTED]
-- [[tried_]] - `defines` [EXTRACTED]
-- [[why_]] - `defines` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[tried__1]] - `defines` [EXTRACTED]
+- [[why__1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_183

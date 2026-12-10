@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 204"
+community: "Community 168"
 location: "L619"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_168
 ---
 
 # MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)
@@ -20,7 +20,7 @@ tags:
 >   leaves, and the cache stores, per region, the short list of indices that matter there. This is
 >   Sullivan's per-cell reference list.
 
-Open in VS Code: [docs/ARCHITECTURE.md:724](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:724)
+Open in VS Code: [docs/ARCHITECTURE.md:728](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:728)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:724](vscode://file/C:/Users/3agamawy/fiel
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_168

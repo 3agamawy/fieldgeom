@@ -27,8 +27,8 @@ void turn(Loop& loop) {
 <!-- context:end -->
 
 ## Connections
-- [[Loop_4]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
+- [[Loop_3]] - `references` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

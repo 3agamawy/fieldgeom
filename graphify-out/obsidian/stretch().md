@@ -46,11 +46,11 @@ bool stretch(const BSplineCurve& c, double a, double b, double tol, std::vector<
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cut()]] - `calls` [EXTRACTED]
-- [[high()]] - `calls` [EXTRACTED]
-- [[low()]] - `calls` [EXTRACTED]
+- [[high()_1]] - `calls` [EXTRACTED]
+- [[low()_1]] - `calls` [EXTRACTED]
 - [[point_at()_3]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_99]] - `references` [EXTRACTED]
+- [[vector_103]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

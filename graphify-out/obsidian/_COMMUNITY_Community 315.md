@@ -16,28 +16,28 @@ Where its members come from:
 ## Members
 - [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - code
 - [[AlongAFaceAndNonsense]] - code
-- [[Arc_3]] - code - src/brep/trim.cpp
-- [[Formula_10]] - code - tests/ray_test.cpp
+- [[Arc_1]] - code - src/brep/trim.cpp
+- [[Formula_9]] - code - tests/ray_test.cpp
 - [[Kind_1]] - code - src/brep/trim.cpp
 - [[Known]] - code - tests/ray_test.cpp
 - [[Ray_1]] - code - src/brep/trim.cpp
 - [[Rim]] - code - src/brep/trim.cpp
 - [[Ruling]] - code - src/brep/trim.cpp
-- [[Scene_20]] - code
+- [[Scene_21]] - code
 - [[StartsInsideAndInAHollow]] - code
 - [[TEST()_22]] - code - tests/ray_test.cpp
 - [[Tube_2]] - code - src/brep/trim.cpp
-- [[box()_1]] - code - tests/ray_test.cpp
-- [[centre_7]] - code - tests/ray_test.cpp
+- [[box()_2]] - code - tests/ray_test.cpp
+- [[centre_6]] - code - tests/ray_test.cpp
 - [[file_2]] - code - tests/ray_test.cpp
-- [[formula_11]] - code - tests/ray_test.cpp
+- [[formula_10]] - code - tests/ray_test.cpp
 - [[known()]] - code - tests/ray_test.cpp
 - [[load()_1]] - code - tests/ray_test.cpp
 - [[reach_4]] - code - tests/ray_test.cpp
-- [[shared_ptr_25]] - code
-- [[string_77]] - code
+- [[shared_ptr_26]] - code
+- [[string_79]] - code
 - [[vector_79]] - code
-- [[walk()_1]] - code - tests/ray_test.cpp
+- [[walk()]] - code - tests/ray_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,13 +48,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 327]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
 - [[TEST()_22]] - degree 11, connects to 2 communities
 - [[Known]] - degree 8, connects to 2 communities
-- [[box()_1]] - degree 4, connects to 2 communities
-- [[walk()_1]] - degree 4, connects to 2 communities
+- [[box()_2]] - degree 4, connects to 2 communities
+- [[walk()]] - degree 4, connects to 2 communities
 - [[Kind_1]] - degree 6, connects to 1 community

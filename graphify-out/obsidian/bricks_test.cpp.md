@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 801 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 835 lines
 
 Recent commits:
 
+- 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `03d2f4833` · bricks: buffers grow by an eighth more than they need, and the bits of the test parts are kept
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
@@ -36,7 +37,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (801 lines)
+> [!abstract]- Full source (835 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -599,6 +600,40 @@ Opening comment:
 >   }
 > }
 >
+> // A point that several solids do not settle together is left with that reason. It is called outside
+> // the cube only when it lies outside the cube of every solid.
+> TEST(Bricks, APointTheSolidsDoNotSettleTogetherIsNotCalledOutside) {
+>   for (const Group& group : groups()) {
+>     const Standing s = stand(group, kSeed + 5, 4000);
+>     std::vector<brick::Answer> here(s.points.size());
+>     fg::brep::evaluate(s.placed, s.points, here, 8);
+>     std::size_t outside = 0;
+>     std::size_t together = 0;
+>     std::size_t wrong = 0;
+>     for (std::size_t i = 0; i < s.points.size(); ++i) {
+>       const brick::Answer& a = here[i];
+>       if (a.state != brick::kAskReference) {
+>         continue;
+>       }
+>       bool in_a_cube = false;
+>       for (const brick::Placed& one : s.placed) {
+>         double q[3];
+>         brick::into(one, s.points[i].x, s.points[i].y, s.points[i].z, q);
+>         in_a_cube = in_a_cube || brick::cell_at(one.view, q[0], q[1], q[2]) != brick::kNoCell;
+>       }
+>       outside += a.face == brick::kOutsideCube ? 1 : 0;
+>       together += a.face == brick::kTogether ? 1 : 0;
+>       if ((a.face == brick::kOutsideCube) == in_a_cube && ++wrong <= 5) {
+>         ADD_FAILURE() << group.name << ": left as " << a.face << " at (" << s.points[i].x << ", "
+>                       << s.points[i].y << ", " << s.points[i].z << "), in a cube " << in_a_cube;
+>       }
+>     }
+>     EXPECT_EQ(wrong, 0U) << group.name;
+>     std::cout << "[ measured ] " << group.name << ": " << outside << " outside every cube, "
+>               << together << " not settled together, of " << s.points.size() << "\n";
+>   }
+> }
+>
 > // A tool against several solids, a part and its fixture: the least clearance to any of them.
 > TEST(Bricks, SeveralSolidsAreScoredAsOne) {
 >   for (const Group& group : groups()) {
@@ -857,7 +892,7 @@ Opening comment:
 - [[bricks_of()_1]] - `contains` [EXTRACTED]
 - [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()]] - `contains` [EXTRACTED]
+- [[compare()_1]] - `contains` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]

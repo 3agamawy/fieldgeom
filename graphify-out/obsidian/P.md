@@ -56,7 +56,7 @@ struct P {
 - [[feet_of()]] - `references` [EXTRACTED]
 - [[flat()]] - `references` [EXTRACTED]
 - [[foot()]] - `references` [EXTRACTED]
-- [[low()_1]] - `references` [EXTRACTED]
+- [[low()_2]] - `references` [EXTRACTED]
 - [[near_to()]] - `references` [EXTRACTED]
 - [[norm()]] - `references` [EXTRACTED]
 - [[operator+()]] - `references` [EXTRACTED]

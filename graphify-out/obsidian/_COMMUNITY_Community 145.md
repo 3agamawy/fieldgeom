@@ -26,17 +26,17 @@ Where its members come from:
 - [[Cutter]] - code - src/mesh/faces.cpp
 - [[Key_1]] - code - src/core/own_frame.cpp
 - [[Sample_9]] - code
-- [[Side_7]] - code - src/mesh/faces.cpp
+- [[Side_6]] - code - src/mesh/faces.cpp
 - [[Triangle_2]] - code - src/mesh/faces.cpp
 - [[index_]] - code - src/mesh/faces.cpp
 - [[kNone]] - code - src/mesh/faces.cpp
 - [[labels_]] - code - src/mesh/faces.cpp
-- [[map_5]] - code
+- [[map_4]] - code
 - [[place_of_]] - code - src/mesh/faces.cpp
 - [[places__2]] - code - src/mesh/faces.cpp
 - [[split_]] - code - src/mesh/faces.cpp
-- [[uint32_t_17]] - code
-- [[vector_24]] - code
+- [[uint32_t_14]] - code
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,11 +46,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 327]]
-- 4 edges to [[_COMMUNITY_Community 201]]
+- 4 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 201]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
 - [[Cutter]] - degree 27, connects to 4 communities

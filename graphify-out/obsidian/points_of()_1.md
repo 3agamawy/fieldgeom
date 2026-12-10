@@ -51,6 +51,6 @@ std::vector<Vec3> points_of(const Bricks& b, std::mt19937_64& rng, int count) {
 - [[motion_of()]] - `calls` [EXTRACTED]
 - [[mt19937_64_12]] - `references` [EXTRACTED]
 - [[stand()]] - `calls` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

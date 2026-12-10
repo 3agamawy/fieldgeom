@@ -30,6 +30,6 @@ bool PatchFace::crossings(const Vec3& p, const Vec3& way, double margin,
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[patch_ray.cpp]] - `contains` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[vector_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

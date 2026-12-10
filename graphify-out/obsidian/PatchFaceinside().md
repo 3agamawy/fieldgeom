@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 56"
 location: "L763"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_56
 ---
 
 # PatchFace::inside()
@@ -92,7 +92,7 @@ Tri PatchFace::inside(double u, double v) const {
 ## Connections
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross2()_2]] - `calls` [EXTRACTED]
+- [[cross2()_1]] - `calls` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_56

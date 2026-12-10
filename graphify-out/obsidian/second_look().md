@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 182"
+community: "Community 223"
 location: "L72"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/Community_223
 ---
 
 # second_look()
@@ -30,11 +30,11 @@ FG_HD Answer second_look(const View& view, double px, double py, double pz) {
 
 ## Connections
 - [[FG_HD_3]] - `references` [EXTRACTED]
-- [[View_8]] - `references` [EXTRACTED]
+- [[View_9]] - `references` [EXTRACTED]
 - [[brick_fine.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [INFERRED]
 - [[lookup()]] - `calls` [INFERRED]
 - [[score_solid()]] - `calls` [INFERRED]
 - [[settle_side()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/Community_223

@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 74"
-location: "L247"
+community: "Community 9"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_9
 ---
 
 # closed
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:247](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:247)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:178](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:178)
 
 ```cpp
-  bool closed = false;
+  bool closed = false;   // set by the topology check
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Walk]] - `defines` [EXTRACTED]
+- [[Shell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_9

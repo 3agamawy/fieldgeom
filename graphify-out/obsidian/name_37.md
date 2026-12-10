@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 9"
-location: "L104"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:104)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:185](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:185)
 
 ```cpp
-  P<R> n;               // Line, Point: the stored normal. Circle: NR NZ
-  std::uint32_t curve;  // in PartsT::curves
-  std::uint32_t name;   // the face a cell's entry names
+  std::vector<Shell> shells;  // the outer shell first
+  std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[UseT]] - `defines` [EXTRACTED]
+- [[Solid]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

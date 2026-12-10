@@ -29,7 +29,7 @@ std::string describe(const Node& n) {
 
 ## Connections
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_15]] - `references` [EXTRACTED]
+- [[Node_13]] - `references` [EXTRACTED]
 - [[check_node()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `calls` [EXTRACTED]

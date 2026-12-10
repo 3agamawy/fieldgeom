@@ -112,11 +112,11 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[overlap_check()]] - `calls` [INFERRED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[run()_5]] - `calls` [INFERRED]
+- [[run()_3]] - `calls` [INFERRED]
 - [[sample_json()]] - `calls` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]
-- [[to_string()_1]] - `calls` [INFERRED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[to_string()_3]] - `calls` [INFERRED]
+- [[vector_14]] - `references` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_130

@@ -31,7 +31,7 @@ tags:
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 - [[view_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

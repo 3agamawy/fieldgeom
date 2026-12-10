@@ -27,12 +27,12 @@ void gpu_json(JsonWriter& w, const api::GpuUse& use) {
   // Why they were left, one reason each.
   const api::GpuUse::LeftBy& by = use.left_by;
   w.key("left_by").begin_object(true);
-  for (const auto& [name, v] :
-       {std::pair{"exact", by.exact}, std::pair{"failed", by.failed},
-        std::pair{"outside", by.outside}, std::pair{"no_list", by.no_list},
-        std::pair{"nothing", by.nothing}, std::pair{"dark", by.dark},
-        std::pair{"unknown", by.unknown}, std::pair{"box", by.box}, std::pair{"trim", by.trim},
-        std::pair{"side", by.side}, std::pair{"wide", by.wide}}) {
+  for (const auto& [name, v] : {std::pair{"exact", by.exact}, std::pair{"failed", by.failed},
+                                std::pair{"outside", by.outside}, std::pair{"no_list", by.no_list},
+                                std::pair{"nothing", by.nothing}, std::pair{"dark", by.dark},
+                                std::pair{"unknown", by.unknown}, std::pair{"box", by.box},
+                                std::pair{"trim", by.trim}, std::pair{"side", by.side},
+                                std::pair{"together", by.together}, std::pair{"wide", by.wide}}) {
     w.key(name).count(v);
   }
   w.end_object();

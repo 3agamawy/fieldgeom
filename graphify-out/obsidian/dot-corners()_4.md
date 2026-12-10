@@ -30,7 +30,7 @@ tags:
 - [[Corners_4]] - `references` [EXTRACTED]
 - [[FG_HD_6]] - `references` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
-- [[grow()_2]] - `calls` [INFERRED]
+- [[grow()_1]] - `calls` [INFERRED]
 - [[half_of()]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 

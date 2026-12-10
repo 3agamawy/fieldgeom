@@ -34,6 +34,6 @@ void follow(std::size_t& portion, double seconds) {
 - [[dot-operator=()_5]] - `calls` [EXTRACTED]
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[size_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

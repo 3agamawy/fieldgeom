@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 268"
-location: "L104"
+community: "Community 28"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_28
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:104)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:35)
 
 ```cpp
-  const brep::Face* face = nullptr;
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[Surface_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_28

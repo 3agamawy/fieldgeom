@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 49
 ---
 
 # Community 43
 
-**Members:** 48 nodes
+**Members:** 49 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,6 +15,7 @@ Where its members come from:
 
 ## Members
 - [[dot-array()_1]] - code - tests/service_test.cpp
+- [[dot-configure()]] - code - tests/service_test.cpp
 - [[dot-configure()_1]] - code - tests/service_test.cpp
 - [[dot-drop()]] - code - tests/service_test.cpp
 - [[dot-ended()]] - code - tests/service_test.cpp
@@ -56,12 +57,12 @@ Where its members come from:
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_91]] - code
+- [[string_92]] - code
 - [[testingTest]] - code
-- [[uint64_t_36]] - code
-- [[unique_ptr_15]] - code
+- [[uint64_t_39]] - code
+- [[unique_ptr_16]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_90]] - code
+- [[vector_94]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,8 +74,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Community 225]]
 - 5 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 230]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
@@ -82,4 +83,4 @@ SORT file.name ASC
 - [[Unpacked]] - degree 9, connects to 2 communities
 - [[parse()]] - degree 7, connects to 2 communities
 - [[crossings()]] - degree 5, connects to 2 communities
-- [[ServiceFreeformCheckTest]] - degree 4, connects to 2 communities
+- [[number()_6]] - degree 3, connects to 2 communities

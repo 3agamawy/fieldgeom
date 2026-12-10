@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[uint32_t_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

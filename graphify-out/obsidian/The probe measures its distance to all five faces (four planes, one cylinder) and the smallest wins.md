@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w03-face-set.html"
 type: "concept"
-community: "Community 204"
+community: "Community 168"
 location: "L55"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_204
+  - community/Community_168
 ---
 
 # The probe measures its distance to all five faces (four planes, one cylinder) and the smallest wins
@@ -50,4 +50,4 @@ Groups it belongs to:
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw03-face-set.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_204
+#graphify/concept #graphify/INFERRED #community/Community_168

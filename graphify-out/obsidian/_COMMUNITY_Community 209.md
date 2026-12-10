@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 209
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,6 +21,7 @@ Where its members come from:
 - [[kNoSide]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kNothing]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kOutsideCube]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[kTogether]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kTrimUnsure]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kWhys]] - code - include/fieldgeom/brep/brick_kernel.h
 
@@ -35,4 +36,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[Why]] - degree 9, connects to 1 community
+- [[Why]] - degree 10, connects to 1 community

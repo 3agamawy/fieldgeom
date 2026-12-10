@@ -110,7 +110,7 @@ class PatchRay {
 - [[Part_3]] - `contains` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[budget__2]] - `defines` [EXTRACTED]
+- [[budget__3]] - `defines` [EXTRACTED]
 - [[err__1]] - `defines` [EXTRACTED]
 - [[kDeepest_1]] - `defines` [EXTRACTED]
 - [[kMostParts_1]] - `defines` [EXTRACTED]

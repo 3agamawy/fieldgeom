@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 674 lines
+File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 675 lines
 
 Recent commits:
 
+- 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
@@ -59,7 +60,7 @@ Opening comment:
 // distance of it (short_arc() in bezier.h). Where two of them meet, each also answers for points
 ```
 
-> [!abstract]- Full source (674 lines)
+> [!abstract]- Full source (675 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -158,6 +159,7 @@ Opening comment:
 >   kTrimUnsure,  // whether the foot on a face is inside the face cannot be told, and the face is
 >                 // near
 >   kNoSide,      // the nearest things do not agree on the side
+>   kTogether,    // several solids are near, and together they do not settle it (brick_scene.h)
 >   kWhys
 > };
 > // SideOpen: only between evaluate() and settle_side().

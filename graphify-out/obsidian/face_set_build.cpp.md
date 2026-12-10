@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 201"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_201
 ---
 
 # face_set_build.cpp
@@ -1730,7 +1730,7 @@ Opening comment:
 - [[grow()]] - `contains` [EXTRACTED]
 - [[grown()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[make_stretch()]] - `contains` [EXTRACTED]
+- [[make_stretch()_1]] - `contains` [EXTRACTED]
 - [[map_14]] - `imports` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
@@ -1745,4 +1745,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_201

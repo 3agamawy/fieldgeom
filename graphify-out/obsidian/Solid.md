@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
+community: "Community 9"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_9
 ---
 
 # Solid
@@ -30,10 +30,10 @@ struct Solid {
 - [[Shell]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[name_17]] - `defines` [EXTRACTED]
-- [[shells_2]] - `defines` [EXTRACTED]
-- [[source_7]] - `defines` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[name_37]] - `defines` [EXTRACTED]
+- [[shells_3]] - `defines` [EXTRACTED]
+- [[source_11]] - `defines` [EXTRACTED]
+- [[string_110]] - `references` [EXTRACTED]
+- [[vector_118]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -24,7 +24,7 @@ tags:
 > named face. Not built: recognising features in an import, datums taken from faces, names for the
 > pieces of a face that is cut in two, and the tree of features in the view page.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1042](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1042)
+Open in VS Code: [docs/ARCHITECTURE.md:1046](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1046)
 <!-- context:end -->
 
 ## Connections

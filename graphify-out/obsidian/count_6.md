@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 188"
-location: "L157"
+community: "Community 239"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_239
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:157](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:157)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:64)
 
 ```cpp
-    std::uint32_t count = 0;
+  std::uint32_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_3]] - `defines` [EXTRACTED]
+- [[Record]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_239

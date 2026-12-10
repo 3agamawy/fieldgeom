@@ -66,7 +66,7 @@ Opening comment:
 - [[fcntl]] - `imports` [EXTRACTED]
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [INFERRED]
 - [[io]] - `imports` [EXTRACTED]
-- [[main()_9]] - `contains` [EXTRACTED]
+- [[main()_5]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 

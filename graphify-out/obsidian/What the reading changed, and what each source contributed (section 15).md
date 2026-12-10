@@ -14,13 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> **Inspection (CMM).** Probe contact is a sphere cast followed by the certified distance at the
-> contact. A deviation report is the certified distance from measured points to the design, grouped
-> by face through `PatchId`.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.2 Rendering, picking and what the browser computes
+> - **Cross-sections.** The engine evaluates the field on a grid in the section plane and sends
+>   value, error bound and patch id per sample. The browser maps them to colours.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1581](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1581)
+Open in VS Code: [docs/ARCHITECTURE.md:1425](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1425)
 <!-- context:end -->
 
 ## Connections

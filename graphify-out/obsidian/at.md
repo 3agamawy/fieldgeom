@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 11"
-location: "L395"
+community: "Community 108"
+location: "L697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_108
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:395](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:395)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:697](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:697)
 
 ```cpp
-  P<R> at[8];
+  std::uint64_t at;  // the instance that reports it. 0: the curve
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Corners]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_108

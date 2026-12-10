@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 258"
-location: "L92"
+community: "Community 253"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_253
 ---
 
 # to
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:92)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:502](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:502)
 
 ```cpp
-  Vec3 from;  // the ends of the part, and of what stands in for it
-  Vec3 to;
+  V to;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_253

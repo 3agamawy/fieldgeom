@@ -51,7 +51,7 @@ u32 scan(Exec& run, u32* v, u32 n) {
 
 ## Connections
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[grow()_2]] - `calls` [EXTRACTED]
+- [[grow()_1]] - `calls` [EXTRACTED]
 - [[scan()]] - `calls` [EXTRACTED]
 - [[sides()_1]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]

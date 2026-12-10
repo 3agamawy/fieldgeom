@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 140"
-location: "L159"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Near` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:159](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:159)
+`fg::brep::brick::Near` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:160](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:160)
 
 ```cpp
 // What one edge, corner or box says about a point: the way from its nearest point to the point,
@@ -33,6 +33,6 @@ struct Near {
 - [[dist]] - `defines` [EXTRACTED]
 - [[loosened()]] - `references` [EXTRACTED]
 - [[w_1]] - `defines` [EXTRACTED]
-- [[y_7]] - `defines` [EXTRACTED]
+- [[y_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_140

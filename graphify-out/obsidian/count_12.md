@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 323"
-location: "L144"
+community: "Community 359"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/Community_359
 ---
 
 # count
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:144)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:82)
 
 ```cpp
-  u32 split, words, count, side;
+  double x, y, z;       // the centre
+  std::uint32_t first;  // where its list starts, in words
+  std::uint32_t count;  // how many entries it has
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fate]] - `defines` [EXTRACTED]
+- [[Cell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_323
+#graphify/code #graphify/EXTRACTED #community/Community_359

@@ -24,6 +24,6 @@ const pause = (ms: number) => new Promise((done) => setTimeout(done, ms));
 ## Connections
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[finished()]] - `calls` [EXTRACTED]
-- [[loaded()]] - `calls` [EXTRACTED]
+- [[loaded()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_107

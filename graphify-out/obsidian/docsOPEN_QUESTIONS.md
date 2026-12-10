@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 421 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 425 lines
 
 Recent commits:
 
+- 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
 - 2026-12-07 · `6f082e73d` · Docs: review of step 5, all three stages
-- 2026-12-07 · `0f976e243` · Docs: what a fixture that may change asks of the engine (B14)
-- and 20 earlier
+- and 21 earlier
 
 ### Full text
 
@@ -141,6 +141,10 @@ meaning, and the engine still answers "certified".
     files).
 - Until one of them exists, the three files are kept apart on this computer and the tests do not
   read them.
+- 2026-12-09, decided by you for P6: every solid is searched as it is read, not only those with
+  freeform faces; `--overlap-check freeform` keeps the way before (decision G54). The search finds
+  surfaces that cross and flat pieces that lie on top of each other. Finding nothing still proves
+  nothing: the exact test that no two faces cross is still open.
 - **2026-12-08: the small size exists for solids with freeform faces** (`DECISIONS.md`, G43). It
   finds 10 coil springs in the BenchCAD set. In some the wire is clearly thicker than the gap between
   the end coils. In the others neighbouring turns overlap by about 0.003 mm. All ten now give no

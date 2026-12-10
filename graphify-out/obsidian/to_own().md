@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 330"
+community: "Community 27"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_330
+  - community/Community_27
 ---
 
 # to_own()
@@ -27,9 +27,9 @@ IVec3 to_own(const Placement& place, const IVec3& world) {
 ## Connections
 - [[dot-apply()_1]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Placement_5]] - `references` [EXTRACTED]
+- [[Placement_3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 - [[leaf_range()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_330
+#graphify/code #graphify/EXTRACTED #community/Community_27

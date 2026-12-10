@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 258"
+community: "Community 177"
 location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_177
 ---
 
 # expect_distance()
@@ -56,14 +56,14 @@ void expect_distance(const char* name, const FaceSet& set, Vec3 a, Vec3 b,
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_11]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
+- [[FaceSet_7]] - `references` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[function_7]] - `references` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[function_4]] - `references` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_177

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L174"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:174](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:174)
+`fg::api::SurfaceJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:176)
 
 ```cpp
 // Drawing the surface of a scene as triangles, for display only.

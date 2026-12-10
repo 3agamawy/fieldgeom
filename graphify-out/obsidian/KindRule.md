@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 276"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_276
 ---
 
 # KindRule
@@ -30,12 +30,12 @@ struct KindRule {
 - [[RoleRule]] - `references` [EXTRACTED]
 - [[catalogue()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[kind_27]] - `defines` [EXTRACTED]
+- [[kind_22]] - `defines` [EXTRACTED]
 - [[kind_rule()]] - `references` [EXTRACTED]
 - [[meaning]] - `defines` [EXTRACTED]
 - [[needs_source]] - `defines` [EXTRACTED]
 - [[roles]] - `defines` [EXTRACTED]
-- [[span_28]] - `references` [EXTRACTED]
-- [[string_view_28]] - `references` [EXTRACTED]
+- [[span_20]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_276

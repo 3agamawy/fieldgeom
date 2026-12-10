@@ -29,6 +29,6 @@ Sweep sweep_of(double span) {
 ## Connections
 - [[Sweep_2]] - `references` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [EXTRACTED]
+- [[make_stretch()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

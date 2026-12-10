@@ -1,12 +1,12 @@
 ---
 source_file: "tests/data/step/expected_models.inc"
 type: "code"
-community: "Community 256"
+community: "Community 138"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_138
 ---
 
 # expected_models.inc
@@ -1727,4 +1727,4 @@ Opening comment:
 ## Connections
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_138

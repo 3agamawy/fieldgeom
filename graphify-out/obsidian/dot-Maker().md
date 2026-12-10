@@ -27,7 +27,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:350](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[Formula_9]] - `references` [EXTRACTED]
+- [[Formula_8]] - `references` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[make_formula()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 204"
+community: "Community 3"
 location: "L684"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_3
 ---
 
 # The witness check: a bound becomes a certified distance when the siblings are tested at the closest point
@@ -54,7 +54,7 @@ tags:
 > }  // namespace fg::compile
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:684](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:684)
+Open in VS Code: [docs/ARCHITECTURE.md:685](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:685)
 
 Groups it belongs to:
 
@@ -73,4 +73,4 @@ Groups it belongs to:
 - [[The witness check moves into P2]] - `references` [INFERRED]
 - [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_3

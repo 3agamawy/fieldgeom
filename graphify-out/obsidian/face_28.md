@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 297"
-location: "L32"
+community: "Community 33"
+location: "L440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_33
 ---
 
 # face
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:32)
+in [[brep_support.h]] · [tests/brep_support.h:440](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:440)
 
 ```cpp
-  IVec3 closest;           // contains a point that is exactly on the surface: a nearest one
-  Vec3 gradient;           // unit vector, the direction in which the distance grows fastest
-  std::uint32_t face = 0;  // the face of the primitive that `closest` is on
+  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
+  std::uint32_t face = brep::kNoIndex;                        // the face it is on
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample]] - `defines` [EXTRACTED]
+- [[NearestFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_297
+#graphify/code #graphify/EXTRACTED #community/Community_33

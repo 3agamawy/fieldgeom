@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine_none.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 202"
-location: "L27"
+community: "Community 82"
+location: "L934"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_82
 ---
 
 # short_of_memory()
@@ -14,15 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:27)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:934](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:934)
 
-```cpp
-bool short_of_memory(const std::string&) { return false; }
+```text
+bool short_of_memory(const std::string& why) {
+  return why == OnCard::kUsedUp || why == cudaGetErrorString(cudaErrorMemoryAllocation);
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_82

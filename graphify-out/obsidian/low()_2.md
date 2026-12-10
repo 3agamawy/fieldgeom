@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 70"
-location: "L79"
+community: "Community 67"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_67
 ---
 
 # low()
@@ -14,17 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:79)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:62)
 
 ```cpp
-double low(const BSplineCurve& c) { return c.knots[c.degree]; }
+FG_HD P<float> low(const P<double>& v) {
+  return {static_cast<float>(v.x), static_cast<float>(v.y), static_cast<float>(v.z)};
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [EXTRACTED]
-- [[by_definition()_1]] - `calls` [EXTRACTED]
-- [[spline_test.cpp]] - `contains` [EXTRACTED]
+- [[dot-centre()_1]] - `calls` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[brick_tree.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_67

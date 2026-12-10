@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 335
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_4]] - code - bench/freeform_trial.cu
-- [[State]] - code - bench/freeform_trial.cu
-- [[best]] - code - bench/freeform_trial.cu
-- [[count_13]] - code - bench/freeform_trial.cu
-- [[hi_17]] - code - bench/freeform_trial.cu
-- [[lo_18]] - code - bench/freeform_trial.cu
-- [[open_6]] - code - bench/freeform_trial.cu
-- [[side_17]] - code - bench/freeform_trial.cu
+- [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
+- [[axis_4]] - code - include/fieldgeom/brep/bezier.h
+- [[box_18]] - code - include/fieldgeom/brep/bezier.h
+- [[centre_7]] - code - include/fieldgeom/brep/bezier.h
+- [[from_4]] - code - include/fieldgeom/brep/bezier.h
+- [[off_6]] - code - include/fieldgeom/brep/bezier.h
+- [[radius_5]] - code - include/fieldgeom/brep/bezier.h
+- [[to_5]] - code - include/fieldgeom/brep/bezier.h
+- [[turn_6]] - code - include/fieldgeom/brep/bezier.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 2 edges to [[_COMMUNITY_Community 258]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 311]]
+- 1 edge to [[_COMMUNITY_Community 368]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[State]] - degree 9, connects to 2 communities
+- [[ShortArc]] - degree 15, connects to 6 communities

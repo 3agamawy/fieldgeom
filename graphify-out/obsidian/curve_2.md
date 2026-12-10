@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 108"
-location: "L445"
+community: "Community 106"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_106
 ---
 
 # curve
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:445](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:445)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:103)
 
 ```cpp
-  std::uint64_t curve = 0;  // the id of that curve
+  P<R> n;               // Line, Point: the stored normal. Circle: NR NZ
+  std::uint32_t curve;  // in PartsT::curves
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box]] - `defines` [EXTRACTED]
+- [[UseT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_106

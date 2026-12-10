@@ -33,8 +33,8 @@ fg::brep::Model one_edge(const fg::brep::Curve& c, double t0, double t1) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_8]] - `references` [EXTRACTED]
-- [[Model_17]] - `references` [EXTRACTED]
+- [[Curve_9]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
 - [[TEST()_33]] - `calls` [EXTRACTED]
 - [[one_spline_edge()]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]

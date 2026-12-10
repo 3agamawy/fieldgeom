@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Community 62
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -32,6 +32,7 @@ Where its members come from:
 - [[reported_3]] - code - include/fieldgeom/io/importer.h
 - [[treatment_2]] - code - include/fieldgeom/io/importer.h
 - [[type_2]] - code - include/fieldgeom/io/importer.h
+- [[uint64_t_45]] - code
 - [[used_6]] - code - include/fieldgeom/io/importer.h
 - [[used_7]] - code - include/fieldgeom/io/importer.h
 
@@ -44,15 +45,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 185]]
+- 3 edges to [[_COMMUNITY_Community 256]]
 - 2 edges to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[CensusEntry]] - degree 14, connects to 5 communities
-- [[Accounting]] - degree 9, connects to 4 communities
+- [[CensusEntry]] - degree 14, connects to 4 communities
+- [[Accounting]] - degree 9, connects to 3 communities
 - [[Treatment]] - degree 8, connects to 2 communities
+- [[uint64_t_45]] - degree 4, connects to 2 communities
 - [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities

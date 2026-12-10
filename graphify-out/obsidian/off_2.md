@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 214"
-location: "L65"
+community: "Community 210"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_210
 ---
 
 # off
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:65)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:83)
 
 ```cpp
-  float at[3];            // the origin of the shape, from the design's centre
-  float off;              // its value is off by at most off * (|q| + size)
+    double off = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[Range_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_210

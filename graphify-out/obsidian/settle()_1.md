@@ -28,9 +28,9 @@ std::size_t settle(const FaceSet& set, std::span<const Ball> body, const Poses& 
 
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
-- [[FaceSet_13]] - `references` [EXTRACTED]
+- [[FaceSet_12]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Poses_5]] - `references` [EXTRACTED]
+- [[Poses_2]] - `references` [EXTRACTED]
 - [[Stand]] - `references` [EXTRACTED]
 - [[ask()_3]] - `calls` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
@@ -38,6 +38,6 @@ std::size_t settle(const FaceSet& set, std::span<const Ball> body, const Poses& 
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
 - [[size_t_37]] - `references` [EXTRACTED]
-- [[span_20]] - `references` [EXTRACTED]
+- [[span_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

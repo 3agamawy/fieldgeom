@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 263"
+community: "Community 265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/Community_265
 ---
 
 # span
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-ask()]] - `references` [EXTRACTED]
-- [[dot-upper()]] - `references` [EXTRACTED]
+- [[dot-nodes()]] - `references` [EXTRACTED]
+- [[dot-params()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_263
+#graphify/code #graphify/EXTRACTED #community/Community_265

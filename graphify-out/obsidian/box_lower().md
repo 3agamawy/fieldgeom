@@ -31,6 +31,6 @@ double box_lower(const Box3& b, const Vec3& p) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[nearest_on()_1]] - `calls` [EXTRACTED]
+- [[nearest_on()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

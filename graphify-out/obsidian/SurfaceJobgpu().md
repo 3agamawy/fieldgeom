@@ -22,7 +22,7 @@ const GpuUse& SurfaceJob::gpu() const { return static_cast<const Impl&>(*core_).
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse_7]] - `references` [EXTRACTED]
+- [[GpuUse_6]] - `references` [EXTRACTED]
 - [[SurfaceJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 

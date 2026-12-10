@@ -25,8 +25,8 @@ std::string top_folder(const fs::path& path) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_8]] - `calls` [EXTRACTED]
-- [[path_7]] - `references` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[path_6]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `contains` [EXTRACTED]
 - [[sample_files()]] - `calls` [EXTRACTED]
 - [[string_23]] - `references` [EXTRACTED]

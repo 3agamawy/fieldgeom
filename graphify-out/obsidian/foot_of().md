@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L278"
+location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:278](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:278)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:279](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:279)
 
 ```cpp
 FG_HD FootF foot_of(std::uint32_t head, const float* v, V3 p) {
@@ -73,7 +73,7 @@ FG_HD FootF foot_of(std::uint32_t head, const float* v, V3 p) {
 - [[evaluate()_5]] - `calls` [EXTRACTED]
 - [[finish_radial()]] - `calls` [EXTRACTED]
 - [[radial()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[unit_of()]] - `calls` [EXTRACTED]
 - [[v3()]] - `calls` [INFERRED]
 

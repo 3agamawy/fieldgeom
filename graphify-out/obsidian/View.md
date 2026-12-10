@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 133"
-location: "L117"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::View` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:117)
+`fg::brep::brick::View` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:118)
 
 ```cpp
 inline constexpr int kLevels = 20;  // a coordinate is a whole number below 2^kLevels
@@ -43,7 +43,7 @@ struct View {
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[cells]] - `defines` [EXTRACTED]
 - [[evaluate()_5]] - `references` [EXTRACTED]
-- [[fine_4]] - `defines` [EXTRACTED]
+- [[fine_3]] - `defines` [EXTRACTED]
 - [[grid]] - `defines` [EXTRACTED]
 - [[grid_level]] - `defines` [EXTRACTED]
 - [[lookup()_1]] - `references` [EXTRACTED]
@@ -55,10 +55,10 @@ struct View {
 - [[slack]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[words]] - `defines` [EXTRACTED]
-- [[x_5]] - `defines` [EXTRACTED]
-- [[y_4]] - `defines` [EXTRACTED]
-- [[z_5]] - `defines` [EXTRACTED]
+- [[x_4]] - `defines` [EXTRACTED]
+- [[y_3]] - `defines` [EXTRACTED]
+- [[z_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_133

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 153"
-location: "L672"
+community: "Community 14"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_14
 ---
 
 # at
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:672](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:672)
+in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
 
 ```cpp
-    Vec3 at;
+  std::function<Vec3(double, double)> at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
-- [[extent_of()]] - `calls` [INFERRED]
+- [[Patch]] - `defines` [EXTRACTED]
+- [[query_points()]] - `calls` [EXTRACTED]
+- [[sample_surface()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_14

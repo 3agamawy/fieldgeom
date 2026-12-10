@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 87"
-location: "L520"
+community: "Community 200"
+location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_200
 ---
 
 # DesignBricks::~DesignBricks()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignBricks::~DesignBricks` · in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:520](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:520)
+`fg::api::DesignBricks::~DesignBricks` · in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:523](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:523)
 
 ```cpp
 DesignBricks::~DesignBricks() { budget_->give_back(this); }
@@ -24,4 +24,4 @@ DesignBricks::~DesignBricks() { budget_->give_back(this); }
 ## Connections
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_200

@@ -48,6 +48,6 @@ std::vector<Vec3> points_around(const fg::boundary::Table& t, int count) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

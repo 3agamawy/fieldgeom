@@ -44,7 +44,7 @@ struct Reach {
 - [[points_19]] - `defines` [EXTRACTED]
 - [[reach_of()_1]] - `references` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_80]] - `references` [EXTRACTED]
-- [[vector_115]] - `references` [EXTRACTED]
+- [[uint32_t_79]] - `references` [EXTRACTED]
+- [[vector_116]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

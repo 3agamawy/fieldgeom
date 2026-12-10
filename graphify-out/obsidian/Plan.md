@@ -46,7 +46,7 @@ struct Plan {
 - [[entries]] - `defines` [EXTRACTED]
 - [[eps]] - `defines` [EXTRACTED]
 - [[far_error]] - `defines` [EXTRACTED]
-- [[grow()_2]] - `references` [EXTRACTED]
+- [[grow()_1]] - `references` [EXTRACTED]
 - [[half_2]] - `defines` [EXTRACTED]
 - [[half_of()]] - `references` [EXTRACTED]
 - [[mid_1]] - `defines` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 25"
-location: "L38"
+community: "Community 115"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_115
 ---
 
 # grown
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:38)
+in [[scene_support.h]] · [tests/scene_support.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:138)
 
 ```cpp
-  bool grown = false;                  // something in it is grown or shrunk
+  bool grown = false;  // true when an Offset is in the graph: the cloud is then not the surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[SurfaceCloud]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_115

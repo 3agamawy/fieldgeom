@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 91"
-location: "L61"
+community: "Community 66"
+location: "L1054"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_66
 ---
 
 # uses
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:61)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1054](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1054)
 
 ```cpp
-  std::uint32_t v1 = kNoIndex;                   // and where it ends
-  std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
-  std::uint8_t uses = 0;  // more than 2: the surface touches itself along the edge. 255: or more
+  std::vector<UseT<double>> uses;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PEdge]] - `defines` [EXTRACTED]
+- [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_66

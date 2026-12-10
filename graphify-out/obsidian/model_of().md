@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 161"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_161
 ---
 
 # model_of()
@@ -26,11 +26,11 @@ Model model_of(const std::string& file) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_27]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [EXTRACTED]
-- [[code_of()_1]] - `calls` [EXTRACTED]
+- [[Model_8]] - `references` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[string_89]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_161

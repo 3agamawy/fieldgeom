@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 327"
+community: "Community 373"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_327
+  - community/Community_373
 ---
 
 # toward
@@ -26,4 +26,4 @@ in [[elements.h]] · [src/mesh/elements.h:40](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_327
+#graphify/code #graphify/EXTRACTED #community/Community_373

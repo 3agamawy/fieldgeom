@@ -38,7 +38,7 @@ struct Ball {
 - [[full_score()]] - `references` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
 - [[look_closer()]] - `references` [EXTRACTED]
-- [[radius_5]] - `defines` [EXTRACTED]
+- [[radius_3]] - `defines` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
@@ -51,8 +51,8 @@ struct Ball {
 - [[tool()]] - `references` [EXTRACTED]
 - [[versions()]] - `references` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
-- [[x_15]] - `defines` [EXTRACTED]
-- [[y_12]] - `defines` [EXTRACTED]
-- [[z_13]] - `defines` [EXTRACTED]
+- [[x_16]] - `defines` [EXTRACTED]
+- [[y_13]] - `defines` [EXTRACTED]
+- [[z_14]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

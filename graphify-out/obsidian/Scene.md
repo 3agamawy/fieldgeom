@@ -60,7 +60,7 @@ struct Scene {
 - [[DesignFaces]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - `rationale_for` [INFERRED]
-- [[Features_7]] - `references` [EXTRACTED]
+- [[Features_6]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
@@ -70,8 +70,8 @@ struct Scene {
 - [[SceneSolid]] - `references` [EXTRACTED]
 - [[components_1]] - `defines` [EXTRACTED]
 - [[diagnostics_4]] - `defines` [EXTRACTED]
-- [[faces_10]] - `defines` [EXTRACTED]
-- [[features_3]] - `defines` [EXTRACTED]
+- [[faces_9]] - `defines` [EXTRACTED]
+- [[features_5]] - `defines` [EXTRACTED]
 - [[graph_4]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
 - [[occurrences_1]] - `defines` [EXTRACTED]
@@ -81,7 +81,7 @@ struct Scene {
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[shared_ptr_14]] - `references` [EXTRACTED]
 - [[solids_7]] - `defines` [EXTRACTED]
-- [[vector_49]] - `references` [EXTRACTED]
+- [[vector_90]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_355

@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Refused_2]] - code - apps/service/service.cpp
 - [[runtime_error]] - code
-- [[status_9]] - code - apps/service/service.cpp
+- [[status_7]] - code - apps/service/service.cpp
 
 ## Live Query (requires Dataview plugin)
 

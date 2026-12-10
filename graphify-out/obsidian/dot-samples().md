@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 221"
-location: "L164"
+community: "Community 207"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_207
 ---
 
 # .samples()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::samples` · in [[engine.h]] · [include/fieldgeom/api/engine.h:164](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:164)
+`fg::api::EvalJob::samples` · in [[engine.h]] · [include/fieldgeom/api/engine.h:166](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:166)
 
 ```cpp
   // After wait(): one sample per point, in the order of the points. Empty unless the job
@@ -26,4 +26,4 @@ tags:
 ## Connections
 - [[EvalJob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_207

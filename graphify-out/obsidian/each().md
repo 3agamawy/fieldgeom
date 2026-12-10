@@ -22,7 +22,7 @@ GpuUse::LeftBy& each(GpuUse::LeftBy& a, const GpuUse::LeftBy& b, Step step) {
   for (auto field : {&GpuUse::LeftBy::exact, &GpuUse::LeftBy::failed, &GpuUse::LeftBy::outside,
                      &GpuUse::LeftBy::no_list, &GpuUse::LeftBy::nothing, &GpuUse::LeftBy::dark,
                      &GpuUse::LeftBy::unknown, &GpuUse::LeftBy::box, &GpuUse::LeftBy::trim,
-                     &GpuUse::LeftBy::side, &GpuUse::LeftBy::wide}) {
+                     &GpuUse::LeftBy::side, &GpuUse::LeftBy::together, &GpuUse::LeftBy::wide}) {
     a.*field = step(a.*field, b.*field);
   }
   return a;

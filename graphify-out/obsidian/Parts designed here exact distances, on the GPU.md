@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/DESIGNS.md"
 type: "document"
-community: "Community 276"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_58
 ---
 
 # Parts designed here: exact distances, on the GPU
@@ -74,7 +74,7 @@ Open in VS Code: [docs/reports/DESIGNS.md:1](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[DESIGNS]] - `contains` [EXTRACTED]
 - [[How a design is answered]] - `contains` [EXTRACTED]
-- [[Result_5]] - `contains` [EXTRACTED]
+- [[Result_7]] - `contains` [EXTRACTED]
 - [[What it does not do_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Community_58

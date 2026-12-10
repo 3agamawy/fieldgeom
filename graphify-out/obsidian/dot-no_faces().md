@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 276"
+community: "Community 58"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_58
 ---
 
 # .no_faces()
@@ -26,4 +26,4 @@ tags:
 - [[How a design is answered]] - `references` [INFERRED]
 - [[Scene]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/Community_58

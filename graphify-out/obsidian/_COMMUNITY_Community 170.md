@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 170
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Model_8]] - code
+- [[Model_9]] - code
 - [[Part]] - code - include/fieldgeom/io/importer.h
+- [[Probe]] - code - include/fieldgeom/io/importer.h
 - [[Units]] - code - include/fieldgeom/io/importer.h
 - [[angle_name]] - code - include/fieldgeom/io/importer.h
 - [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
-- [[check_1]] - code - include/fieldgeom/io/importer.h
+- [[check]] - code - include/fieldgeom/io/importer.h
+- [[detail_1]] - code - include/fieldgeom/io/importer.h
 - [[length_name]] - code - include/fieldgeom/io/importer.h
 - [[length_to_mm]] - code - include/fieldgeom/io/importer.h
-- [[model_9]] - code - include/fieldgeom/io/importer.h
-- [[name_13]] - code - include/fieldgeom/io/importer.h
+- [[model_10]] - code - include/fieldgeom/io/importer.h
+- [[name_14]] - code - include/fieldgeom/io/importer.h
+- [[recognized]] - code - include/fieldgeom/io/importer.h
 - [[source_2]] - code - include/fieldgeom/io/importer.h
 - [[stated_1]] - code - include/fieldgeom/io/importer.h
 - [[stated_tolerance]] - code - include/fieldgeom/io/importer.h
+- [[string_28]] - code
 - [[units_3]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
@@ -37,12 +41,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 256]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 262]]
 
 ## Top bridge nodes
-- [[Part]] - degree 13, connects to 5 communities
-- [[Units]] - degree 8, connects to 2 communities
+- [[Part]] - degree 13, connects to 4 communities
+- [[string_28]] - degree 8, connects to 3 communities
+- [[Probe]] - degree 6, connects to 2 communities
+- [[Units]] - degree 8, connects to 1 community

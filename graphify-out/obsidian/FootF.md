@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 308"
-location: "L254"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::FootF` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:254](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:254)
+`fg::brep::brick::FootF` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:255](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:255)
 
 ```cpp
 // The foot of a point on the whole surface of a face.
@@ -33,10 +33,10 @@ struct FootF {
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[n_4]] - `defines` [EXTRACTED]
-- [[off_6]] - `defines` [EXTRACTED]
-- [[s_2]] - `defines` [EXTRACTED]
+- [[off_5]] - `defines` [EXTRACTED]
+- [[s_1]] - `defines` [EXTRACTED]
 - [[sense_2]] - `defines` [EXTRACTED]
-- [[stretch_3]] - `defines` [EXTRACTED]
+- [[stretch_2]] - `defines` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]
 - [[vote()]] - `references` [EXTRACTED]
 

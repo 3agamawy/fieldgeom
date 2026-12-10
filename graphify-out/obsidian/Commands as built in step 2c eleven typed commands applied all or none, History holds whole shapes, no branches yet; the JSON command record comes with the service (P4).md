@@ -14,17 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.1 The facade
-> - **No global state.** Two `Engine` objects in one process do not know about each other. The seed
->   for anything random is in `EngineConfig`.
-> - **One facade, three faces.** The C++ API is this facade. The Python module wraps it. The service
->   exposes it over HTTP. A feature that exists in one exists in all three, because there is one
->   implementation.
-> - **Versioned.** The facade, the service protocol and the file format each carry a version number.
->   A client states the version it was built for and is refused clearly when it is too old or too
->   new.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.3 Commands, revisions, undo and redo
+> *As built in step 2c* (`graph/history.h`; `DECISIONS.md`, L8 to L10). Eleven commands exist as
+> typed values, under the names their JSON form will have: `graph.set_param`, `graph.add_node`,
+> `graph.set_node`, `graph.suppress`, `graph.remove_node`, `graph.set_root`, `feature.declare`,
+> `feature.set`, `feature.remove`, `datum.add` and `datum.remove`. Several applied together are one
+> history entry and are all applied or none. `History` holds whole shapes, so a revision does not
+> yet share what it did not change with the one before, and an edit after an undo drops what was
+> undone instead of starting a branch. The command record with `type`, `version` and JSON `args`
+> comes with the service (P4).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1172](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1172)
+Open in VS Code: [docs/ARCHITECTURE.md:1264](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1264)
 <!-- context:end -->
 
 ## Connections

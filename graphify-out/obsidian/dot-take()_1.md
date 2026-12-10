@@ -20,7 +20,7 @@ tags:
   void take(const void* who, std::uint64_t bytes);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:510](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:510):
+Defined at [src/api/gpu_evaluator.cpp:513](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:513):
 
 ```cpp
 void CardBudget::take(const void* who, std::uint64_t bytes) {

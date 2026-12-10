@@ -44,11 +44,11 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:303](vscode://file/C:/User
 - [[dot-edge_entries()]] - `references` [EXTRACTED]
 - [[Filler]] - `contains` [EXTRACTED]
 - [[Point_1]] - `references` [EXTRACTED]
-- [[all_1]] - `defines` [EXTRACTED]
-- [[at_9]] - `defines` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[all]] - `defines` [EXTRACTED]
+- [[at_10]] - `defines` [EXTRACTED]
+- [[size_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

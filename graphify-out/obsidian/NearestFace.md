@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 175"
+community: "Community 33"
 location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_33
 ---
 
 # NearestFace
@@ -27,10 +27,10 @@ struct NearestFace {
 
 ## Connections
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[distance_1]] - `defines` [EXTRACTED]
-- [[face_9]] - `defines` [EXTRACTED]
+- [[distance_3]] - `defines` [EXTRACTED]
+- [[face_28]] - `defines` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
-- [[other_1]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[other_3]] - `defines` [EXTRACTED]
+- [[uint32_t_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_33

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L177"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::surface` · in [[engine.h]] · [include/fieldgeom/api/engine.h:177](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:177)
+`fg::api::SurfaceJob::surface` · in [[engine.h]] · [include/fieldgeom/api/engine.h:179](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:179)
 
 ```cpp
   // After wait(): the surface. Empty unless the job succeeded. One without triangles says why.

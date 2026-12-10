@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 167"
+community: "Community 211"
 location: "L276"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_211
 ---
 
 # Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06
@@ -46,4 +46,4 @@ Open in VS Code: [docs/specs/P2.md:276](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 criterion 35, same everywhere the stored digests of the new models are equal on MSVC and clang-cl]] - `references` [EXTRACTED]
 - [[U22 part 2d started and its pass criteria 30 to 35 confirmed on 2026-12-06; hyperbola and parabola edges are read in it together with the B-spline edge curves]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_167
+#graphify/concept #graphify/EXTRACTED #community/Community_211

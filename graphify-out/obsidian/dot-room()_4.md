@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 184"
+community: "Community 131"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_131
 ---
 
 # .room()
@@ -25,6 +25,6 @@ tags:
 - [[dot-evaluate()_2]] - `calls` [INFERRED]
 - [[dot-take()_5]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[size_t_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_131

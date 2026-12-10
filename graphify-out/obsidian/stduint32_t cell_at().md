@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L601"
+location: "L602"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::std::uint32_t cell_at` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:601](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:601)
+`fg::brep::brick::std::uint32_t cell_at` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:602](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:602)
 
 ```cpp
 FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {

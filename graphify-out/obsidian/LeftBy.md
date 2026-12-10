@@ -34,6 +34,8 @@ tags:
     // seam is near.
     std::uint64_t trim = 0;
     std::uint64_t side = 0;  // the nearest things do not agree on the side
+    // Several placed solids are near, and together they do not settle it.
+    std::uint64_t together = 0;
     std::uint64_t wide = 0;  // answered, but with a bound wider than was allowed
     // Reason by reason.
     LeftBy& operator+=(const LeftBy& other);
@@ -50,14 +52,15 @@ tags:
 - [[count_left()]] - `references` [EXTRACTED]
 - [[dark]] - `defines` [EXTRACTED]
 - [[each()]] - `references` [EXTRACTED]
-- [[exact_3]] - `defines` [EXTRACTED]
+- [[exact_2]] - `defines` [EXTRACTED]
 - [[failed]] - `defines` [EXTRACTED]
 - [[no_list]] - `defines` [EXTRACTED]
 - [[nothing_1]] - `defines` [EXTRACTED]
 - [[outside]] - `defines` [EXTRACTED]
-- [[side_11]] - `defines` [EXTRACTED]
+- [[side_10]] - `defines` [EXTRACTED]
+- [[together]] - `defines` [EXTRACTED]
 - [[trim_1]] - `defines` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
 - [[unknown_3]] - `defines` [EXTRACTED]
 - [[wide_1]] - `defines` [EXTRACTED]
 

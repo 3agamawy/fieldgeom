@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 47"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_47
 ---
 
 # Keep DECISIONS, OPEN_QUESTIONS and TASKS current
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:98](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_47

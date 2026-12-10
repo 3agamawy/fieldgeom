@@ -25,8 +25,8 @@ fg::io::ImportResult import(const std::string& name) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
-- [[TEST_P()]] - `calls` [EXTRACTED]
+- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[read_file()_2]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[string_9]] - `references` [EXTRACTED]

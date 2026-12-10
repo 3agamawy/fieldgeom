@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.h"
 type: "code"
-community: "Community 87"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_38
 ---
 
 # fg/model.h
@@ -83,4 +83,4 @@ Opening comment:
 - [[string_115]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_38

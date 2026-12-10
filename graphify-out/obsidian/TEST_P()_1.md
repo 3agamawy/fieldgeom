@@ -1,12 +1,12 @@
 ---
-source_file: "tests/report_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 124"
-location: "L149"
+community: "Community 138"
+location: "L449"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_138
 ---
 
 # TEST_P()
@@ -14,30 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report_test.cpp]] · [tests/report_test.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:149)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:449](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:449)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Json.StringsAreEscaped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67): ------------------------------------------------------------------------------------ the writer
-- [`Json.NothingInAStringCanEndAScriptBlock`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:75)
-- [`Json.TextThatIsNotUtf8IsReplaced`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:83)
-- [`Json.NumbersAreShortAndReadBackExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:94)
-- [`Json.TheLayoutIsFixed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:120)
-- [`StoredReport.IsWhatInspectPrints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:149): `fg inspect --json` gives, byte for byte, the report that is stored for the file. To store the reports again after a deliberate change, run the tests once with FG_UPDATE_REPORTS=1 and read the differences before committing them.
-- [`Report.EveryModelHasAStoredReportAndNoReportIsLeftOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:193)
-- [`Report.NamesTheFileWithoutItsFolders`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:206)
-- [`Report.TheTextFormSaysTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:216)
-- [`Report.TheTotalBoxHoldsEveryPlacedPart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:262)
-- [`Report.AModelWithoutSolidsHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:287)
+- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:449)
+- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:484): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
+- [`Reader.ABSplineSurfaceIsReadWithTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:555)
+- [`Reader.ARationalBSplineSurfaceIsReadWithItsWeights`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:622)
+- [`Reader.ABSplineSurfaceOfTooHighADegreeKeepsOnlyItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:639)
+- [`Reader.SweptSurfacesAreReadWithTheirCurveAndWay`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:661)
+- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:686): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
+- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:722)
+- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:745)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[IsWhatInspectPrints]] - `references` [EXTRACTED]
-- [[StoredReport]] - `references` [EXTRACTED]
-- [[read_file()_1]] - `calls` [EXTRACTED]
-- [[read_model()]] - `calls` [EXTRACTED]
-- [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[update_wanted()]] - `calls` [EXTRACTED]
+- [[GeneratedFile]] - `references` [EXTRACTED]
+- [[ReadsAsWritten]] - `references` [EXTRACTED]
+- [[expect_accounting()]] - `calls` [EXTRACTED]
+- [[expect_assembly()]] - `calls` [EXTRACTED]
+- [[expect_diagnostics()]] - `calls` [EXTRACTED]
+- [[expect_part()]] - `calls` [EXTRACTED]
+- [[expected_files()]] - `calls` [EXTRACTED]
+- [[import()]] - `calls` [EXTRACTED]
+- [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_138

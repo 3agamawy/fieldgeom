@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 12
 ---
 
 # Community 312
 
-**Members:** 2 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[string_76]] - code
+- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
+- [[Digest]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256Sha256()]] - code - src/core/sha256.cpp
+- [[Sha256block()]] - code - src/core/sha256.cpp
+- [[Sha256finish()]] - code - src/core/sha256.cpp
+- [[Sha256update()]] - code - src/core/sha256.cpp
+- [[sha256()]] - code - src/core/sha256.cpp
+- [[sha256.cpp]] - code - src/core/sha256.cpp
+- [[span_25]] - code
+- [[string_77]] - code
 - [[to_hex()]] - code - src/core/sha256.cpp
+- [[uint8_t_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 196]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 264]]
 - 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 256]]
 
 ## Top bridge nodes
-- [[to_hex()]] - degree 5, connects to 4 communities
+- [[Digest]] - degree 6, connects to 3 communities
+- [[sha256.cpp]] - degree 9, connects to 2 communities
+- [[to_hex()]] - degree 5, connects to 2 communities
+- [[Sha256update()]] - degree 5, connects to 1 community
+- [[sha256()]] - degree 5, connects to 1 community

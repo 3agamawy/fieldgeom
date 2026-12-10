@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 17
 ---
 
 # Community 235
 
-**Members:** 8 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[DesignFacesDesignFaces()]] - code - src/api/scene.cpp
-- [[DesignFacesfailed()]] - code - src/api/scene.cpp
-- [[DesignFacesget()]] - code - src/api/scene.cpp
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[path_text()]] - code - src/api/scene.cpp
-- [[scene.cpp]] - code - src/api/scene.cpp
-- [[shared_ptr_20]] - code
-- [[string_51]] - code
+- [[dot-__init__()_9]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_18]] - code - tools/gen_step_fixtures.py
+- [[dot-context()]] - code - tools/gen_step_fixtures.py
+- [[dot-direction()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
+- [[dot-placement()]] - code - tools/gen_step_fixtures.py
+- [[dot-point()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-product()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()_2]] - code - tools/gen_step_fixtures.py
+- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
+- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
+- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
+- [[Writer_1]] - code - tools/gen_step_fixtures.py
+- [[extrusion()]] - code - tools/gen_step_fixtures.py
+- [[rational_curve()]] - code - tools/gen_step_fixtures.py
+- [[real()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,21 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 183]]
-- 5 edges to [[_COMMUNITY_Community 238]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 137]]
-- 3 edges to [[_COMMUNITY_Community 241]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 201]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 212]]
+- 7 edges to [[_COMMUNITY_Community 199]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[scene.cpp]] - degree 23, connects to 9 communities
-- [[shared_ptr_20]] - degree 5, connects to 3 communities
-- [[string_51]] - degree 5, connects to 3 communities
-- [[path_text()]] - degree 5, connects to 2 communities
-- [[DesignFacesDesignFaces()]] - degree 4, connects to 2 communities
+- [[Writer_1]] - degree 17, connects to 2 communities
+- [[real()]] - degree 9, connects to 1 community
+- [[dot-point()_3]] - degree 5, connects to 1 community
+- [[extrusion()]] - degree 2, connects to 1 community
+- [[rational_curve()]] - degree 2, connects to 1 community

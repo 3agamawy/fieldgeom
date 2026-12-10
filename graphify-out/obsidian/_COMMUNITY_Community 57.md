@@ -40,9 +40,9 @@ Where its members come from:
 - [[node_20]] - code - include/fieldgeom/graph/history.h
 - [[node_21]] - code - include/fieldgeom/graph/history.h
 - [[root_8]] - code - include/fieldgeom/graph/history.h
-- [[string_97]] - code
+- [[string_100]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
-- [[value_11]] - code - include/fieldgeom/graph/history.h
+- [[value_10]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,10 +53,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 178]]
 - 3 edges to [[_COMMUNITY_Community 255]]
 - 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
 - [[SetParam]] - degree 6, connects to 2 communities

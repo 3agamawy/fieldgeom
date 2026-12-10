@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 200"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_200
 ---
 
 # gpu_evaluator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 606 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 609 lines
 
 Recent commits:
 
+- 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
-- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
+- and 1 earlier
 
 Opening comment:
 
@@ -35,7 +36,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (606 lines)
+> [!abstract]- Full source (609 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -164,6 +165,9 @@ Opening comment:
 >       break;
 >     case brick::kNoSide:
 >       ++by.side;
+>       break;
+>     case brick::kTogether:
+>       ++by.together;
 >       break;
 >     default:
 >       ++by.failed;
@@ -663,7 +667,7 @@ Opening comment:
 - [[dot-take()_1]] - `contains` [EXTRACTED]
 - [[dot-use()]] - `contains` [EXTRACTED]
 - [[CardBudgetCardBudget()]] - `contains` [EXTRACTED]
-- [[Clock_11]] - `contains` [EXTRACTED]
+- [[Clock]] - `contains` [EXTRACTED]
 - [[DesignBricks~DesignBricks()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
@@ -691,4 +695,4 @@ Opening comment:
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_200

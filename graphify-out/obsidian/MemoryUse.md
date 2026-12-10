@@ -29,9 +29,9 @@ struct MemoryUse {
 ## Connections
 - [[allowed]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[from_3]] - `defines` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
-- [[used_4]] - `defines` [EXTRACTED]
+- [[from_2]] - `defines` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[used_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_259

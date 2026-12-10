@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 143"
-location: "L187"
+community: "Community 230"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_230
 ---
 
 # .__del__()
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:187](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:187)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:266](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:266)
 
 ```python
     def __del__(self):
         if getattr(self, "_handle", None):
-            _lib.fg_motions_free(self._handle)
+            _lib.fg_engine_free(self._handle)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Motions_1]] - `method` [EXTRACTED]
+- [[Engine_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_230

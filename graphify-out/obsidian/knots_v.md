@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 354"
+community: "Community 9"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_9
 ---
 
 # knots_v
@@ -25,4 +25,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:107](vscode://file/C:/User
 ## Connections
 - [[BSplineSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 9"
+community: "Community 66"
 location: "L1050"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_66
 ---
 
 # Tables
@@ -57,7 +57,7 @@ struct Tables {
 - [[ends_5]] - `defines` [EXTRACTED]
 - [[entries_1]] - `defines` [EXTRACTED]
 - [[face_at_1]] - `defines` [EXTRACTED]
-- [[faces_16]] - `defines` [EXTRACTED]
+- [[faces_14]] - `defines` [EXTRACTED]
 - [[faces32]] - `defines` [EXTRACTED]
 - [[fine_of()]] - `references` [EXTRACTED]
 - [[piece_tree]] - `defines` [EXTRACTED]
@@ -66,9 +66,9 @@ struct Tables {
 - [[trim_nodes]] - `defines` [EXTRACTED]
 - [[trim_sides]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[uses_3]] - `defines` [EXTRACTED]
+- [[uses_4]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
-- [[view_17]] - `defines` [EXTRACTED]
+- [[vector_109]] - `references` [EXTRACTED]
+- [[view_16]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_66

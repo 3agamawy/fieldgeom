@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 264"
-location: "L69"
+community: "Community 297"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_297
 ---
 
 # gradient
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:69)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:31)
 
 ```cpp
-  double clear =
-      0.0;        // no surface is nearer than this, and neither is a face that is not evaluated
-  Vec3 gradient;  // unit vector: the direction in which the distance grows
+  Interval value;          // contains the exact signed distance
+  IVec3 closest;           // contains a point that is exactly on the surface: a nearest one
+  Vec3 gradient;           // unit vector, the direction in which the distance grows fastest
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_297

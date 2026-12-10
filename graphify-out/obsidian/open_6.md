@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 335"
-location: "L138"
+community: "Community 331"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_335
+  - community/Community_331
 ---
 
 # open
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:138](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:138)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:68)
 
-```text
-  bool open = false;
+```cpp
+  float lo, hi;         // the distance to the faces, their edges included
+  std::int8_t side;     // +1: on the side the surface's normal points to. 0: not certain
+  std::uint8_t open;    // handed back: no answer
 ```
 <!-- context:end -->
 
 ## Connections
-- [[State]] - `defines` [EXTRACTED]
+- [[Answer_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_335
+#graphify/code #graphify/EXTRACTED #community/Community_331

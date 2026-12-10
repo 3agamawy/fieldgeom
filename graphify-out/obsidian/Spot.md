@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 317"
+community: "Community 277"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_277
 ---
 
 # Spot
@@ -24,13 +24,13 @@ struct Spot {
 <!-- context:end -->
 
 ## Connections
-- [[at_25]] - `defines` [EXTRACTED]
+- [[at_21]] - `defines` [EXTRACTED]
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[u_5]] - `defines` [EXTRACTED]
 - [[uu_2]] - `defines` [EXTRACTED]
 - [[uv_3]] - `defines` [EXTRACTED]
-- [[v_8]] - `defines` [EXTRACTED]
+- [[v_9]] - `defines` [EXTRACTED]
 - [[vv_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_277

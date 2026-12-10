@@ -27,6 +27,7 @@ enum Why : std::uint32_t {
   kTrimUnsure,  // whether the foot on a face is inside the face cannot be told, and the face is
                 // near
   kNoSide,      // the nearest things do not agree on the side
+  kTogether,    // several solids are near, and together they do not settle it (brick_scene.h)
   kWhys
 };
 ```
@@ -40,6 +41,7 @@ enum Why : std::uint32_t {
 - [[kNoSide]] - `case_of` [EXTRACTED]
 - [[kNothing]] - `case_of` [EXTRACTED]
 - [[kOutsideCube]] - `case_of` [EXTRACTED]
+- [[kTogether]] - `case_of` [EXTRACTED]
 - [[kTrimUnsure]] - `case_of` [EXTRACTED]
 - [[kWhys]] - `case_of` [EXTRACTED]
 

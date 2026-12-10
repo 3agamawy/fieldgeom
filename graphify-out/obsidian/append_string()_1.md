@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 251"
+community: "Community 329"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_329
 ---
 
 # append_string()
@@ -47,8 +47,8 @@ void append_string(std::string& out, std::string_view text) {
 ## Connections
 - [[append_key()]] - `calls` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [EXTRACTED]
+- [[string_82]] - `references` [EXTRACTED]
+- [[string_view_26]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_329

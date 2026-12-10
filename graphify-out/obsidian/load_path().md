@@ -33,10 +33,10 @@ Loaded load_path(const std::string& path, unsigned threads = 3, bool gpu = false
 
 ## Connections
 - [[Loaded_1]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_5]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]
-- [[scene_15]] - `calls` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
+- [[scene_18]] - `calls` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_236

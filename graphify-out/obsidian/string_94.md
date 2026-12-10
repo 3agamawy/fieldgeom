@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_45
 ---
 
 # string
@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[error()_1]] - `references` [EXTRACTED]
+- [[Datum]] - `references` [EXTRACTED]
+- [[FaceName]] - `references` [EXTRACTED]
+- [[FaceRef]] - `references` [EXTRACTED]
+- [[Feature]] - `references` [EXTRACTED]
+- [[Owner]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_45

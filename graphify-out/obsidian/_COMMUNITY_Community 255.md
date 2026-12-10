@@ -36,12 +36,12 @@ Where its members come from:
 - [[labels__1]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
 - [[size_t_30]] - code
-- [[span_16]] - code
-- [[string_61]] - code
+- [[span_15]] - code
+- [[string_59]] - code
+- [[string_view_15]] - code
 - [[string_view_16]] - code
-- [[string_view_17]] - code
 - [[type_of()]] - code - src/graph/history.cpp
-- [[vector_64]] - code
+- [[vector_60]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,7 +60,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
 - [[history.cpp]] - degree 15, connects to 5 communities

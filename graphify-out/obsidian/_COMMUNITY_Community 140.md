@@ -27,10 +27,10 @@ Where its members come from:
 - [[size()]] - code - include/fieldgeom/brep/brick_math.h
 - [[stduint32_t word()]] - code - include/fieldgeom/brep/brick_math.h
 - [[w_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_8]] - code - include/fieldgeom/brep/brick_math.h
-- [[y_7]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_8]] - code - include/fieldgeom/brep/brick_math.h
-- [[z_8]] - code - include/fieldgeom/brep/brick_math.h
+- [[x_7]] - code - include/fieldgeom/brep/brick_math.h
+- [[y_6]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_7]] - code - include/fieldgeom/brep/brick_math.h
+- [[z_7]] - code - include/fieldgeom/brep/brick_math.h
 
 ## Live Query (requires Dataview plugin)
 

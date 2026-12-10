@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 256"
+community: "Community 138"
 location: "L165"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_138
 ---
 
 # P1 criterion 5: topology checks (closed, oriented, genus; damaged models report their defect)
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:165](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_256
+#graphify/concept #graphify/EXTRACTED #community/Community_138

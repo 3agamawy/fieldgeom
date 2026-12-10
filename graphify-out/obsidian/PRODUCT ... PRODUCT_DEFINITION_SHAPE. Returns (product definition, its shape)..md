@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 199"
+community: "Community 235"
 location: "L1067"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_235
 ---
 
 # PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).
@@ -34,4 +34,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[dot-product()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_199
+#graphify/rationale #graphify/EXTRACTED #community/Community_235

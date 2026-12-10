@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 22"
-location: "L19"
+community: "Community 33"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_33
 ---
 
 # normal
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:19)
+in [[brep_support.h]] · [tests/brep_support.h:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:303)
 
 ```cpp
-  Vec3 normal;  // outward unit normal of the face there
+  Vec3 normal;         // of the surface there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_2]] - `defines` [EXTRACTED]
+- [[FacePoint]] - `defines` [EXTRACTED]
+- [[TEST()_22]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_33

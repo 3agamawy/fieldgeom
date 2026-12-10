@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 9"
-location: "L1054"
+community: "Community 17"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_17
 ---
 
 # uses
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1054](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1054)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:52)
 
 ```cpp
-  std::vector<UseT<double>> uses;
+  std::vector<std::uint32_t> uses;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[Scratch_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_17

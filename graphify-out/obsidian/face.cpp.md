@@ -331,7 +331,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Model_10]] - `imports` [EXTRACTED]
+- [[Model_22]] - `imports` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[ToModel]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]

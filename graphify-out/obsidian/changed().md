@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 241"
+community: "Community 183"
 location: "L256"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_241
+  - community/Community_183
 ---
 
 # changed()
@@ -76,12 +76,12 @@ std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize
 - [[dot-threads()]] - `calls` [INFERRED]
 - [[Diagnostics]] - `references` [INFERRED]
 - [[NewSize]] - `references` [EXTRACTED]
-- [[Scene_16]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [INFERRED]
+- [[Scene_11]] - `references` [EXTRACTED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[make_version()]] - `calls` [INFERRED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
-- [[span_15]] - `references` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
+- [[shared_ptr_15]] - `references` [EXTRACTED]
+- [[span_9]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_241
+#graphify/code #graphify/INFERRED #community/Community_183

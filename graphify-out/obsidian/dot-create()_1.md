@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 275"
+community: "Community 148"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_148
 ---
 
 # .create()
@@ -60,10 +60,10 @@ std::shared_ptr<FormulaEvaluator> FormulaEvaluator::create(std::shared_ptr<const
 - [[DesignBricks]] - `references` [EXTRACTED]
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
-- [[Scene_17]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[since()_4]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[since()_6]] - `calls` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_275
+#graphify/code #graphify/EXTRACTED #community/Community_148

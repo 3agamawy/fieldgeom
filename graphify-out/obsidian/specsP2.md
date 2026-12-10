@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "document"
-community: "Community 204"
+community: "Community 168"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_168
 ---
 
 # specs/P2.md
@@ -395,4 +395,4 @@ plus the viewer's list of the loosest seams. So the item goes on.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the tests must show before the face set is relied on (section 4.11)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_204
+#graphify/document #graphify/EXTRACTED #community/Community_168

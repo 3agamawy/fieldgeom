@@ -15,13 +15,13 @@ Where its members come from:
 
 ## Members
 - [[XEdge]] - code - tests/reader_test.cpp
-- [[curve_6]] - code - tests/reader_test.cpp
-- [[id_7]] - code - tests/reader_test.cpp
+- [[curve_7]] - code - tests/reader_test.cpp
+- [[id_6]] - code - tests/reader_test.cpp
 - [[same_1]] - code - tests/reader_test.cpp
 - [[t0_2]] - code - tests/reader_test.cpp
 - [[t1_2]] - code - tests/reader_test.cpp
-- [[v0_2]] - code - tests/reader_test.cpp
-- [[v1_2]] - code - tests/reader_test.cpp
+- [[v0_3]] - code - tests/reader_test.cpp
+- [[v1_3]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +33,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 256]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 
 ## Top bridge nodes
 - [[XEdge]] - degree 10, connects to 3 communities

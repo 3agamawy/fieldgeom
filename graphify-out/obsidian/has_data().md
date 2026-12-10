@@ -27,7 +27,7 @@ bool has_data(const Model& m, const Curve& c) {
 - [[dot-curve()_2]] - `calls` [EXTRACTED]
 - [[dot-middle_of()]] - `calls` [EXTRACTED]
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
-- [[Curve_16]] - `references` [EXTRACTED]
+- [[Curve_17]] - `references` [EXTRACTED]
 - [[Model_26]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[edge_text()]] - `calls` [INFERRED]

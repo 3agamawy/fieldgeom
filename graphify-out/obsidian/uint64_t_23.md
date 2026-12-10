@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 247"
+community: "Community 259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_259
 ---
 
 # uint64_t
@@ -17,6 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `references` [EXTRACTED]
+- [[EngineConfig]] - `references` [EXTRACTED]
+- [[GpuUse]] - `references` [EXTRACTED]
+- [[LeftBy]] - `references` [EXTRACTED]
+- [[MemoryUse]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_259

@@ -37,8 +37,8 @@ tags:
 - [[Pack]] - `method` [EXTRACTED]
 - [[add_samples()]] - `calls` [INFERRED]
 - [[map_pack()]] - `calls` [INFERRED]
-- [[span_8]] - `references` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
+- [[span_7]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_171

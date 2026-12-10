@@ -29,7 +29,7 @@ def make_frame(o, axis, ref):
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_11]] - `calls` [EXTRACTED]
+- [[dot-__init__()_10]] - `calls` [EXTRACTED]
 - [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - `rationale_for` [EXTRACTED]
 - [[cross()_5]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
@@ -38,7 +38,7 @@ def make_frame(o, axis, ref):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [EXTRACTED]
-- [[place()_2]] - `calls` [EXTRACTED]
+- [[place()_4]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

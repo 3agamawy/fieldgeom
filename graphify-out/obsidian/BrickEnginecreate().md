@@ -29,8 +29,8 @@ std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks&, std::strin
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[size_t_22]] - `references` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[unique_ptr_8]] - `references` [EXTRACTED]
+- [[size_t_20]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
+- [[unique_ptr_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

@@ -14,11 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.2 Pruning rule
-> The same rule serves three places: the leaves of a min or max node, the faces inside a face set
-> (section 4.7), and in Phase 2 the moves of a stock.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 9. Identity and provenance
+> For an imported solid a face table is kept with the leaf: for each face the STEP entity id, the
+> name if the file gives one, the surface kind, and a geometric signature (surface parameters,
+> bounding box, neighbours). Picking returns the `PatchId`, and the table turns it into what a person
+> recognizes.
 
-Open in VS Code: [docs/ARCHITECTURE.md:906](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:906)
+Open in VS Code: [docs/ARCHITECTURE.md:1020](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1020)
 <!-- context:end -->
 
 ## Connections

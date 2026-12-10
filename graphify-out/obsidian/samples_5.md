@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 40"
-location: "L296"
+community: "Community 279"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_279
 ---
 
 # samples
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:296](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:296)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:62)
 
 ```cpp
-  std::vector<eval::Sample> samples;
+  std::uint32_t samples = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_279

@@ -47,7 +47,7 @@ struct SourceRef {
 - [[ref()]] - `references` [EXTRACTED]
 - [[ref()_1]] - `references` [EXTRACTED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

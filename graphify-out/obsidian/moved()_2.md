@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 178"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_178
 ---
 
 # moved()
@@ -26,7 +26,7 @@ inline NodeId moved(Graph& g, NodeId n, Vec3 by) {
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
 - [[TEST()_26]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box_between()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ inline NodeId moved(Graph& g, NodeId n, Vec3 by) {
 - [[part_twin()]] - `calls` [INFERRED]
 - [[twin_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_178

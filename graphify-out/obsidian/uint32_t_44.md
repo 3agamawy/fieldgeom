@@ -17,9 +17,15 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-source()]] - `references` [EXTRACTED]
-- [[Formula]] - `references` [EXTRACTED]
-- [[From]] - `references` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
+- [[dot-add()_9]] - `references` [EXTRACTED]
+- [[dot-corners()_2]] - `references` [EXTRACTED]
+- [[dot-face()_1]] - `references` [EXTRACTED]
+- [[dot-find_one()]] - `references` [EXTRACTED]
+- [[dot-is()_1]] - `references` [EXTRACTED]
+- [[dot-join()_1]] - `references` [EXTRACTED]
+- [[dot-leaf()_2]] - `references` [EXTRACTED]
+- [[dot-open_cone()]] - `references` [EXTRACTED]
+- [[dot-open_faces()]] - `references` [EXTRACTED]
+- [[Group_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

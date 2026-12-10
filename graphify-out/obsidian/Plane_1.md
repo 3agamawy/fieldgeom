@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 103"
-location: "L21"
+community: "Community 164"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_164
 ---
 
 # Plane
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:21)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:19)
 
 ```cpp
-    Plane,    // v = the plane's four numbers, with its distance moved by the offset
+enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, Torus };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_5]] - `case_of` [EXTRACTED]
+- [[Shape_2]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_164

@@ -14,9 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_21]] - code
-- [[Model_20]] - code
-- [[Surface_17]] - code
+- [[Face_18]] - code
+- [[Model_19]] - code
+- [[Surface_15]] - code
 - [[brepmodel.cpp]] - code - src/brep/model.cpp
 - [[is_exact()]] - code - src/brep/model.cpp
 - [[is_freeform()]] - code - src/brep/model.cpp
@@ -34,8 +34,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
 - [[is_freeform()]] - degree 9, connects to 4 communities

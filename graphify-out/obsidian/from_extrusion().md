@@ -62,10 +62,10 @@ const char* from_extrusion(const Model& m, const Surface& s, const Face& face, P
 <!-- context:end -->
 
 ## Connections
-- [[Face_10]] - `references` [EXTRACTED]
-- [[Model_16]] - `references` [EXTRACTED]
+- [[Face_8]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
-- [[Surface_12]] - `references` [EXTRACTED]
+- [[Surface_10]] - `references` [EXTRACTED]
 - [[boundary_corners()]] - `calls` [EXTRACTED]
 - [[moved()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]

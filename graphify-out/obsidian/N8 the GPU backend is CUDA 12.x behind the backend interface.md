@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 33"
+community: "Community 204"
 location: "L101"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_33
+  - community/Community_204
 ---
 
 # N8: the GPU backend is CUDA 12.x behind the backend interface
@@ -32,4 +32,4 @@ Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldge
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 - [[U10 CUDA is not installed until it is approved when P3 is next (12.x on D or E)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_33
+#graphify/rationale #graphify/INFERRED #community/Community_204

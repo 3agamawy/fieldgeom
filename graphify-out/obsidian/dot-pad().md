@@ -31,6 +31,6 @@ tags:
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_6]] - `references` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
-- [[grow()_2]] - `calls` [INFERRED]
+- [[grow()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

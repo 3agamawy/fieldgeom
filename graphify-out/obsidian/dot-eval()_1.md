@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 310"
+community: "Community 200"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_200
 ---
 
 # .eval()
@@ -21,7 +21,7 @@ tags:
             std::span<eval::Sample> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:294](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:294):
+Defined at [src/api/gpu_evaluator.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:297):
 
 ```cpp
 void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -110,12 +110,10 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Sample_18]] - `references` [EXTRACTED]
-- [[Sample_20]] - `references` [EXTRACTED]
+- [[Sample_15]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[count_left()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_23]] - `references` [EXTRACTED]
-- [[span_24]] - `references` [EXTRACTED]
+- [[span_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_200

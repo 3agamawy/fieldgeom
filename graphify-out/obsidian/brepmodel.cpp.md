@@ -113,7 +113,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Model_10]] - `imports` [EXTRACTED]
+- [[Model_22]] - `imports` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]
 - [[is_freeform()]] - `contains` [EXTRACTED]

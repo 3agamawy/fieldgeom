@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 178"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_178
 ---
 
 # twin_of()
@@ -104,7 +104,7 @@ inline Twin twin_of(const std::string& file) {
 ## Connections
 - [[TEST()_35]] - `calls` [INFERRED]
 - [[TEST()_23]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[both()_1]] - `calls` [INFERRED]
 - [[box_between()]] - `calls` [EXTRACTED]
@@ -112,9 +112,9 @@ inline Twin twin_of(const std::string& file) {
 - [[cylinder_at()]] - `calls` [EXTRACTED]
 - [[half_space()]] - `calls` [EXTRACTED]
 - [[load()_2]] - `calls` [INFERRED]
-- [[loaded()_1]] - `calls` [INFERRED]
+- [[loaded()]] - `calls` [INFERRED]
 - [[make_case()]] - `calls` [INFERRED]
 - [[moved()_2]] - `calls` [EXTRACTED]
-- [[string_88]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_178

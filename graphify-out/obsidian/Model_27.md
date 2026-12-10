@@ -17,8 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[mirrored()]] - `references` [EXTRACTED]
-- [[model_of()]] - `references` [EXTRACTED]
-- [[stretched()]] - `references` [EXTRACTED]
+- [[Solid_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

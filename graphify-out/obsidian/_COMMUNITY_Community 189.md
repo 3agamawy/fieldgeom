@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 189
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,12 +20,13 @@ Where its members come from:
 - [[box_9]] - code - include/fieldgeom/api/engine.h
 - [[dark]] - code - include/fieldgeom/api/engine.h
 - [[each()]] - code - src/api/engine.cpp
-- [[exact_3]] - code - include/fieldgeom/api/engine.h
+- [[exact_2]] - code - include/fieldgeom/api/engine.h
 - [[failed]] - code - include/fieldgeom/api/engine.h
 - [[no_list]] - code - include/fieldgeom/api/engine.h
 - [[nothing_1]] - code - include/fieldgeom/api/engine.h
 - [[outside]] - code - include/fieldgeom/api/engine.h
-- [[side_11]] - code - include/fieldgeom/api/engine.h
+- [[side_10]] - code - include/fieldgeom/api/engine.h
+- [[together]] - code - include/fieldgeom/api/engine.h
 - [[trim_1]] - code - include/fieldgeom/api/engine.h
 - [[unknown_3]] - code - include/fieldgeom/api/engine.h
 - [[wide_1]] - code - include/fieldgeom/api/engine.h
@@ -41,9 +42,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 197]]
 - 1 edge to [[_COMMUNITY_Community 259]]
-- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 
 ## Top bridge nodes
-- [[LeftBy]] - degree 17, connects to 3 communities
+- [[LeftBy]] - degree 18, connects to 3 communities
 - [[GpuUseLeftByoperator+=()]] - degree 3, connects to 1 community
 - [[each()]] - degree 3, connects to 1 community

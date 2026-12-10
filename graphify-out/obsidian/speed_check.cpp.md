@@ -18,6 +18,7 @@ File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/spe
 
 Recent commits:
 
+- 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
@@ -606,7 +607,7 @@ Opening comment:
 >                 100.0 * unknown / count, 100.0 * redo.size() / count, redone);
 >     static const char* const kWhy[brick::kWhys] = {
 >         "outside the cube", "the brick has no list", "nothing answers", "a dark face is near",
->         "a box is near",    "a trim cannot be told", "no side"};
+>         "a box is near",    "a trim cannot be told", "no side",         "not settled together"};
 >     for (std::uint32_t r = 0; r < brick::kWhys; ++r) {
 >       if (why_redone[r] != 0) {
 >         std::printf("      %-22s %.4f%%\n", kWhy[r], 100.0 * why_redone[r] / count);
@@ -726,7 +727,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_10]] - `contains` [EXTRACTED]
+- [[Clock_11]] - `contains` [EXTRACTED]
 - [[Memory_6]] - `imports` [EXTRACTED]
 - [[Runs]] - `contains` [EXTRACTED]
 - [[Settings]] - `contains` [EXTRACTED]
@@ -749,7 +750,7 @@ Opening comment:
 - [[run()_1]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate()]] - `contains` [EXTRACTED]
-- [[since()_2]] - `contains` [EXTRACTED]
+- [[since()_1]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]

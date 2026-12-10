@@ -116,6 +116,6 @@ tags:
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[Stretch2]] - `references` [EXTRACTED]
-- [[vector_66]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

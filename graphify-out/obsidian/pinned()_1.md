@@ -26,6 +26,6 @@ void* pinned(std::size_t bytes) {
 
 ## Connections
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[size_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

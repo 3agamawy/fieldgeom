@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 178"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_178
 ---
 
 # cylinder_at()
@@ -39,4 +39,4 @@ inline NodeId cylinder_at(Graph& g, Vec3 base, Vec3 axis, double r, double h0, d
 - [[part_twin()]] - `calls` [INFERRED]
 - [[twin_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_178

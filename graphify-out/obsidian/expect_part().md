@@ -102,8 +102,8 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
 <!-- context:end -->
 
 ## Connections
-- [[Part_7]] - `references` [EXTRACTED]
-- [[TEST_P()]] - `calls` [EXTRACTED]
+- [[Part_6]] - `references` [EXTRACTED]
+- [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[XPart]] - `references` [EXTRACTED]
 - [[by_entity()]] - `calls` [EXTRACTED]
 - [[expect_geometry()]] - `calls` [EXTRACTED]

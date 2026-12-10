@@ -31,6 +31,6 @@ std::string JsonWriter::take() {
 ## Connections
 - [[JsonWriter]] - `method` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
-- [[string_35]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

@@ -73,6 +73,6 @@ tags:
 - [[since()]] - `calls` [EXTRACTED]
 - [[span_3]] - `references` [EXTRACTED]
 - [[string_12]] - `references` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

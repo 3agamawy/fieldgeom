@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 155"
-location: "L102"
+community: "Community 153"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_153
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:102)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:82)
 
 ```cpp
-  std::function<bool(double, Vec3&)> at;  // the point at t, from 0 at the start to 1 at the end
+  Vec3 at;      // the nearest place found. It is inside the face when `hi` is finite
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BoundaryRun]] - `defines` [EXTRACTED]
+- [[PatchFoot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_153

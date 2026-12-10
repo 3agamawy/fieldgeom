@@ -47,7 +47,7 @@ tags:
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_6]] - `references` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
-- [[grow()_2]] - `calls` [INFERRED]
+- [[grow()_1]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 

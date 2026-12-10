@@ -17,10 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-find()_8]] - `references` [EXTRACTED]
-- [[Model_2]] - `references` [EXTRACTED]
-- [[Work]] - `references` [EXTRACTED]
-- [[id_json()]] - `references` [EXTRACTED]
-- [[impl_]] - `references` [EXTRACTED]
+- [[Config]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

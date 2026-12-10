@@ -14,13 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › A. Affecting Phase 1 results now
-> - **Cause, traced:** the plane z = 0 meets each fitted curve exactly at two joints between its
->   pieces. Both pieces reported each crossing, one as certain and one not, and counted over the
->   whole edge that could not be settled. My first suspicion (a seam vertex) was wrong. The same
->   flaw gave bounds up to 5.3 mm on test models whose arcs are written as B-spline curves.
+> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › D. What I needed and could not get
+> **D1. The text of the ISO STEP standards.** Paywalled and not used. What was obtained instead is in
+> `DECISIONS.md`, P6 to P9. What could not be obtained or verified:
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:191](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:191)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:403](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:403)
 <!-- context:end -->
 
 ## Connections

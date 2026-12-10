@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L188"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:188](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:188)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:189](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:189)
 
 ```cpp
 FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
@@ -92,7 +92,7 @@ FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
 - [[loosened()]] - `calls` [EXTRACTED]
 - [[past()]] - `calls` [EXTRACTED]
 - [[radial()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[unit_of()]] - `calls` [EXTRACTED]
 - [[v3()]] - `calls` [INFERRED]
 - [[vote()]] - `calls` [EXTRACTED]

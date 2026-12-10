@@ -30,9 +30,9 @@ struct Group {  // shapes that are joined, or cut away, by one operation
 - [[Plates]] - `references` [EXTRACTED]
 - [[Shape_12]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[leaf_12]] - `defines` [EXTRACTED]
+- [[leaf_11]] - `defines` [EXTRACTED]
 - [[shape_13]] - `defines` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
-- [[used_3]] - `defines` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[used_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

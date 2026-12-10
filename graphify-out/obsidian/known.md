@@ -27,11 +27,11 @@ struct Known {
 <!-- context:end -->
 
 ## Connections
-- [[Formula_10]] - `references` [EXTRACTED]
+- [[Formula_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[centre_7]] - `defines` [EXTRACTED]
+- [[centre_6]] - `defines` [EXTRACTED]
 - [[file_2]] - `defines` [EXTRACTED]
-- [[formula_11]] - `defines` [EXTRACTED]
+- [[formula_10]] - `defines` [EXTRACTED]
 - [[known()]] - `references` [EXTRACTED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
 - [[reach_4]] - `defines` [EXTRACTED]

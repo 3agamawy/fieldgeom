@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[cell()]] - code - src/brep/patch_math.h
 - [[size_t_40]] - code
-- [[vector_77]] - code
+- [[vector_76]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -28,7 +28,7 @@ std::string label(std::string_view text) {
 
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_96]] - `references` [EXTRACTED]
+- [[string_98]] - `references` [EXTRACTED]
 - [[string_view_31]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 

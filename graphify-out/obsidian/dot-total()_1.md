@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[ReferenceCount]] - `method` [EXTRACTED]
-- [[uint64_t_47]] - `references` [EXTRACTED]
+- [[uint64_t_48]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

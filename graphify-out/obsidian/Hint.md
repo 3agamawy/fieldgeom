@@ -42,12 +42,12 @@ struct Hint {
 - [[has]] - `defines` [EXTRACTED]
 - [[least()_2]] - `references` [EXTRACTED]
 - [[line_3]] - `defines` [EXTRACTED]
-- [[lo_9]] - `defines` [EXTRACTED]
+- [[lo_10]] - `defines` [EXTRACTED]
 - [[main]] - `defines` [EXTRACTED]
-- [[other_3]] - `defines` [EXTRACTED]
+- [[other_2]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_1]] - `references` [EXTRACTED]
 - [[slack_2]] - `defines` [EXTRACTED]
-- [[to_1]] - `defines` [EXTRACTED]
+- [[to_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_253

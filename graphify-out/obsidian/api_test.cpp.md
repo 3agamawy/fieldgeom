@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 256"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_38
 ---
 
 # api_test.cpp
@@ -18,6 +18,7 @@ File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_te
 
 Recent commits:
 
+- 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-09 · `f310b7de0` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
-- 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
-- and 7 earlier
+- and 8 earlier
 
 Opening comment:
 
@@ -645,7 +645,7 @@ Opening comment:
 >   const auto card = fg::api::Engine::create(with);
 >   const auto sum = [](const fg::api::GpuUse::LeftBy& b) {
 >     return b.exact + b.failed + b.outside + b.no_list + b.nothing + b.dark + b.unknown + b.box +
->            b.trim + b.side + b.wide;
+>            b.trim + b.side + b.together + b.wide;
 >   };
 >   for (const char* file : {"bracket.stp", "bracket_bspline.stp", "cylinder_swept.stp"}) {
 >     const auto load = card->load_file(data(file));
@@ -1226,4 +1226,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_38

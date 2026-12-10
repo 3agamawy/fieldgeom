@@ -17,6 +17,12 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[score()_1]] - `references` [EXTRACTED]
+- [[dot-score()_1]] - `references` [EXTRACTED]
+- [[check_poses()]] - `references` [EXTRACTED]
+- [[keep_nearest()]] - `references` [EXTRACTED]
+- [[look_at_designs()]] - `references` [EXTRACTED]
+- [[score()]] - `references` [EXTRACTED]
+- [[score_poses()]] - `references` [EXTRACTED]
+- [[settle()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

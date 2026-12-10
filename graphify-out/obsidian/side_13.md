@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 20"
-location: "L141"
+community: "Community 277"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_277
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:141)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:137](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:137)
 
-```cpp
-  std::uint32_t side = 0;
+```text
+  int side[kPlaces];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Half]] - `defines` [EXTRACTED]
+- [[State]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_277

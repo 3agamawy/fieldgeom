@@ -35,7 +35,7 @@ tags:
 - [[FG_HD_7]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[feet_of()]] - `calls` [INFERRED]
-- [[grow()_2]] - `calls` [INFERRED]
+- [[grow()_1]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 264"
-location: "L48"
+community: "Community 378"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_378
 ---
 
 # None
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:48)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:65)
 
 ```cpp
-  None,      // not found: the value spans both signs
+// None: report what min and max give by themselves. Witness: also try the witness check
+// (section 6.2), which turns many bounds into certified distances. Exact is reserved: until the
+// search behind it exists it behaves like Witness.
+enum class Certify : std::uint8_t { None, Witness, Exact };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SignBy]] - `case_of` [EXTRACTED]
+- [[Certify]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_378

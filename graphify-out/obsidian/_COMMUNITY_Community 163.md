@@ -48,18 +48,17 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_Community 214]]
 - 7 edges to [[_COMMUNITY_Community 159]]
 - 3 edges to [[_COMMUNITY_Community 271]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 358]]
 - 1 edge to [[_COMMUNITY_Community 302]]
 - 1 edge to [[_COMMUNITY_Community 273]]
 - 1 edge to [[_COMMUNITY_Community 285]]
 - 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 256]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[primformula.h]] - degree 69, connects to 15 communities
+- [[primformula.h]] - degree 69, connects to 14 communities
 - [[close_look()]] - degree 31, connects to 6 communities
 - [[rim_look()]] - degree 18, connects to 5 communities
 - [[run()_2]] - degree 17, connects to 5 communities

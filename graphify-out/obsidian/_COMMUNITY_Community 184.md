@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 184
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Array()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-Engine()]] - code - src/gpu/brick_engine.cu
-- [[dot-OnCard()]] - code - src/gpu/brick_engine.cu
-- [[dot-bytes()_2]] - code - src/gpu/brick_engine.cu
-- [[dot-data()_2]] - code - src/gpu/brick_engine.cu
-- [[dot-give_back()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-grow()_5]] - code - src/gpu/brick_engine.cu
-- [[dot-limit()]] - code - src/gpu/brick_engine.cu
-- [[dot-live()]] - code - src/gpu/brick_engine.cu
-- [[dot-operator=()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-resize()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-room()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-room()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-rounded()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_5]] - code - src/gpu/brick_engine.cu
-- [[dot-~Array()]] - code - src/gpu/brick_engine.cu
-- [[Array]] - code - src/gpu/brick_engine.cu
-- [[OnCard]] - code - src/gpu/brick_engine.cu
-- [[in_portions]] - code - src/gpu/brick_engine.cu
-- [[kKept]] - code - src/gpu/brick_engine.cu
-- [[kUsedUp]] - code - src/gpu/brick_engine.cu
-- [[kept__1]] - code - src/gpu/brick_engine.cu
-- [[multimap]] - code
-- [[run__1]] - code - src/gpu/brick_engine.cu
-- [[size_t_14]] - code
+- [[dot-fail()]] - code - src/step/part21.cpp
+- [[dot-intern()]] - code - src/step/part21.cpp
+- [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-parse_binary()]] - code - src/step/part21.cpp
+- [[dot-parse_enum()]] - code - src/step/part21.cpp
+- [[dot-parse_number()]] - code - src/step/part21.cpp
+- [[dot-parse_param()]] - code - src/step/part21.cpp
+- [[dot-parse_string()]] - code - src/step/part21.cpp
+- [[dot-push()]] - code - src/step/part21.cpp
+- [[dot-read_keyword()]] - code - src/step/part21.cpp
+- [[dot-read_uint()]] - code - src/step/part21.cpp
+- [[ExchangeFilefind()]] - code - src/step/part21.cpp
+- [[append_utf8()]] - code - src/step/part21.cpp
+- [[hex_value()]] - code - src/step/part21.cpp
+- [[int64_t_2]] - code
+- [[is_digit()]] - code - src/step/part21.cpp
+- [[is_letter()]] - code - src/step/part21.cpp
+- [[is_lower()]] - code - src/step/part21.cpp
+- [[is_upper()]] - code - src/step/part21.cpp
+- [[part21.cpp]] - code - src/step/part21.cpp
+- [[to_upper()]] - code - src/step/part21.cpp
+- [[uint32_t_25]] - code
+- [[uint64_t_14]] - code
+- [[utf8_sequence()]] - code - src/step/part21.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,13 +47,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 131]]
-- 5 edges to [[_COMMUNITY_Community 132]]
-- 3 edges to [[_COMMUNITY_Community 82]]
+- 62 edges to [[_COMMUNITY_Community 218]]
+- 24 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 239]]
+- 4 edges to [[_COMMUNITY_Community 366]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[OnCard]] - degree 28, connects to 3 communities
-- [[size_t_14]] - degree 22, connects to 3 communities
-- [[Array]] - degree 13, connects to 2 communities
-- [[dot-Engine()]] - degree 3, connects to 2 communities
-- [[dot-take()_5]] - degree 9, connects to 1 community
+- [[part21.cpp]] - degree 52, connects to 9 communities
+- [[dot-lenient()]] - degree 8, connects to 4 communities
+- [[dot-fail()]] - degree 12, connects to 3 communities
+- [[dot-parse_param()]] - degree 24, connects to 2 communities
+- [[dot-read_keyword()]] - degree 15, connects to 2 communities

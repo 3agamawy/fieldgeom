@@ -42,6 +42,8 @@ struct GpuUse {
     // seam is near.
     std::uint64_t trim = 0;
     std::uint64_t side = 0;  // the nearest things do not agree on the side
+    // Several placed solids are near, and together they do not settle it.
+    std::uint64_t together = 0;
     std::uint64_t wide = 0;  // answered, but with a bound wider than was allowed
     // Reason by reason.
     LeftBy& operator+=(const LeftBy& other);
@@ -70,11 +72,11 @@ struct GpuUse {
 - [[left_by]] - `defines` [EXTRACTED]
 - [[memory_4]] - `defines` [EXTRACTED]
 - [[needed]] - `defines` [EXTRACTED]
-- [[points_8]] - `defines` [EXTRACTED]
+- [[points_7]] - `defines` [EXTRACTED]
 - [[preparing_1]] - `defines` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
 - [[used_1]] - `defines` [EXTRACTED]
 - [[why_3]] - `defines` [EXTRACTED]
 

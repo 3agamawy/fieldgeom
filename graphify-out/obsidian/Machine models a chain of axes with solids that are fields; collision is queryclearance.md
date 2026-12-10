@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 168"
+community: "Community 3"
 location: "L1398"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_3
 ---
 
 # Machine models: a chain of axes with solids that are fields; collision is query::clearance
@@ -24,14 +24,8 @@ tags:
 >   falls short, or when many users share one server, the transport is replaced behind the same
 >   protocol. The alternative, a Python service on the nanobind bindings, is faster to write and
 >   heavier to ship. Changing later costs a rewrite of a thin layer, not of the protocol.
-> - **Server-sent events, not WebSockets.** Progress flows one way, from server to browser. Commands
->   and cancellation are ordinary requests. One fewer protocol to secure and to proxy.
-> - **three.js** is the most widely used rendering library for CAD-like viewers and stays out of the
->   way. **React** is proposed because the Phase 4 product has a great deal of interface state
->   (feature tree, operation list, tool library, property panels) and the largest pool of people
->   who know it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1398](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1398)
+Open in VS Code: [docs/ARCHITECTURE.md:1399](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1399)
 <!-- context:end -->
 
 ## Connections
@@ -39,4 +33,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1398](vscode://file/C:/Users/3agamawy/fie
 - [[Q2.5 Machine models kinematics, travel limits, collision]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_168
+#graphify/concept #graphify/EXTRACTED #community/Community_3

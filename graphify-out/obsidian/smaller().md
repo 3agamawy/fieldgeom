@@ -25,9 +25,10 @@ FG_HD float smaller(float a, float b) { return a < b ? a : b; }
 - [[FG_HD_2]] - `references` [EXTRACTED]
 - [[brick_math.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [INFERRED]
-- [[grow()_2]] - `calls` [INFERRED]
+- [[grow()_1]] - `calls` [INFERRED]
 - [[in_piece()]] - `calls` [INFERRED]
 - [[inside_trim()]] - `calls` [INFERRED]
+- [[lookup()]] - `calls` [INFERRED]
 - [[patch_foot()]] - `calls` [INFERRED]
 - [[vote()]] - `calls` [INFERRED]
 

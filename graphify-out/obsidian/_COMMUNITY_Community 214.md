@@ -20,7 +20,7 @@ Where its members come from:
 - [[into()]] - code - include/fieldgeom/prim/formula.h
 - [[k_2]] - code - include/fieldgeom/prim/formula.h
 - [[near_of()_1]] - code - include/fieldgeom/prim/formula.h
-- [[off_2]] - code - include/fieldgeom/prim/formula.h
+- [[off_3]] - code - include/fieldgeom/prim/formula.h
 - [[off_at()]] - code - include/fieldgeom/prim/formula.h
 - [[op_3]] - code - include/fieldgeom/prim/formula.h
 - [[open_3]] - code - include/fieldgeom/prim/formula.h

@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 247"
+community: "Community 369"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_369
 ---
 
 # Sheet
@@ -32,13 +32,13 @@ struct Sheet {
 - [[Builder]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[count_9]] - `defines` [EXTRACTED]
-- [[flat_1]] - `defines` [EXTRACTED]
+- [[count_14]] - `defines` [EXTRACTED]
+- [[flat_2]] - `defines` [EXTRACTED]
 - [[meet()]] - `references` [EXTRACTED]
-- [[n_1]] - `defines` [EXTRACTED]
-- [[p_3]] - `defines` [EXTRACTED]
-- [[patch_6]] - `defines` [EXTRACTED]
+- [[n_6]] - `defines` [EXTRACTED]
+- [[p_5]] - `defines` [EXTRACTED]
+- [[patch_9]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_369

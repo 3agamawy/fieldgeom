@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 335"
-location: "L137"
+community: "Community 345"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_335
+  - community/Community_345
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:137](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:137)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:92)
 
-```text
-  int side[kPlaces];
+```cpp
+  Interval side;      // > 0: p lies on the side the surface normal points to. < 0: the other side
 ```
 <!-- context:end -->
 
 ## Connections
-- [[State]] - `defines` [EXTRACTED]
+- [[Foot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_335
+#graphify/code #graphify/EXTRACTED #community/Community_345

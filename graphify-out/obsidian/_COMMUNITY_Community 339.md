@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Axial]] - code - include/fieldgeom/brep/brick_parts.h
-- [[flat_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[flat_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[rho_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[up_1]] - code - include/fieldgeom/brep/brick_parts.h
 

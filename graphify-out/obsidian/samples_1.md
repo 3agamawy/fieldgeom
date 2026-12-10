@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 263"
-location: "L160"
+community: "Community 212"
+location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/Community_212
 ---
 
 # samples
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:160)
+in [[engine.cpp]] · [src/api/engine.cpp:296](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:296)
 
 ```cpp
-    std::vector<eval::Sample> samples;
+  std::vector<eval::Sample> samples;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Memory_3]] - `defines` [EXTRACTED]
+- [[EvalJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_263
+#graphify/code #graphify/EXTRACTED #community/Community_212

@@ -85,6 +85,6 @@ void expect_bricks(const std::string& name, const std::shared_ptr<const FaceSet>
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_28]] - `references` [EXTRACTED]
 - [[string_86]] - `references` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[vector_89]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

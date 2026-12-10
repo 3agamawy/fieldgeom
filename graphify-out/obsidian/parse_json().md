@@ -39,6 +39,6 @@ bool parse_json(std::string_view text, JsonValue& out, JsonError& error, const J
 - [[from_json()]] - `calls` [INFERRED]
 - [[json_value.cpp]] - `contains` [EXTRACTED]
 - [[simulate()_1]] - `calls` [INFERRED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_293

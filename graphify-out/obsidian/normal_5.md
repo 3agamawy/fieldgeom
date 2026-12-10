@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 327"
-location: "L41"
+community: "Community 345"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_327
+  - community/Community_345
 ---
 
 # normal
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:41)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:93)
 
 ```cpp
-  Vec3 point;             // the nearest point of the element
-  Vec3 toward;            // unit vector from the seeing point to it
-  Vec3 normal;            // unit vector out of the material there
+  Interval side;      // > 0: p lies on the side the surface normal points to. < 0: the other side
+  IVec3 normal;       // the surface normal at the point (model.h says which way it points)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen]] - `defines` [EXTRACTED]
+- [[Foot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_327
+#graphify/code #graphify/EXTRACTED #community/Community_345

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 33"
+community: "Community 2"
 location: "L789"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_2
 ---
 
 # Pruning rule: a child is dropped only when its lower bound exceeds the smallest upper bound
@@ -16,15 +16,12 @@ tags:
 
 **Why:** Results with culling are identical to results without, because nothing that could affect a result is removed
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.2 Pruning rule
-> For a min node over a region, child `j` is dropped when its lower bound over the region is strictly
-> greater than the smallest upper bound among the children. For a max node, the mirror rule. A
-> dropped child can never win anywhere in the region, not even on a tie, so evaluating the pruned
-> program gives the same value, the same winner and the same patch id as evaluating the full one.
-> This is the rule in Keeter 2020 applied to leaves. Barbier 2025 arrives at the same rule from
-> values at the cell centre and confirms that the pruned tree is value-preserving.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
+> In every status the point is certainly inside when `value < -error_bound` and certainly outside
+> when `value > error_bound`. Values from nodes with a `lipschitz` above 1 are divided by it before
+> they are returned, so a bound-only value is always a bound in millimetres.
 
-Open in VS Code: [docs/ARCHITECTURE.md:899](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:899)
+Open in VS Code: [docs/ARCHITECTURE.md:789](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:789)
 
 Groups it belongs to:
 
@@ -44,4 +41,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

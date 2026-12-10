@@ -1,12 +1,12 @@
 ---
 source_file: "bench/draw_check.cpp"
 type: "code"
-community: "Community 272"
+community: "Community 256"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_256
 ---
 
 # draw_check.cpp
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/draw_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp) · 103 lines
+File [bench/draw_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp) · 125 lines
 
 Recent commits:
 
@@ -31,9 +31,11 @@ Opening comment:
 // private files too.
 //
 //   fg_draw_check [--threads n] [--no-gpu] [--gpu-memory MB] <file> ...
+//
+// For each file also: how long the bar stood still at most while the solid was drawn.
 ```
 
-> [!abstract]- Full source (103 lines)
+> [!abstract]- Full source (125 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -43,6 +45,8 @@ Opening comment:
 > // private files too.
 > //
 > //   fg_draw_check [--threads n] [--no-gpu] [--gpu-memory MB] <file> ...
+> //
+> // For each file also: how long the bar stood still at most while the solid was drawn.
 > #include <algorithm>
 > #include <chrono>
 > #include <cstdint>
@@ -97,17 +101,35 @@ Opening comment:
 >     }
 >     const double loaded = since(start);
 >     const auto drawing = engine->surface(load->scene());
+>     // How long the bar stood still at most while the solid was drawn: its number (the share done)
+>     // and its text (the stage), seen every 20 ms as the page would see them.
+>     double still_number = 0.0;
+>     double still_text = 0.0;
+>     double number = -1.0;
+>     std::string text;
+>     Clock::time_point number_since = Clock::now();
+>     Clock::time_point text_since = number_since;
 >     // Where it is, every ten seconds: the stage and the share done, nothing about the part.
 >     for (Clock::time_point said = Clock::now();;) {
 >       const fg::api::JobProgress p = drawing->progress();
 >       if (p.state != fg::api::JobState::Queued && p.state != fg::api::JobState::Running) break;
+>       if (p.fraction != number) {
+>         number = p.fraction;
+>         number_since = Clock::now();
+>       }
+>       if (p.stage != text) {
+>         text = p.stage;
+>         text_since = Clock::now();
+>       }
+>       still_number = std::max(still_number, since(number_since));
+>       still_text = std::max(still_text, since(text_since));
 >       if (since(said) >= 10.0) {
 >         std::printf("file %zu: at %.0f s: %s, %.3f\n", k + 1, since(start), p.stage.c_str(),
 >                     p.fraction);
 >         std::fflush(stdout);
 >         said = Clock::now();
 >       }
->       std::this_thread::sleep_for(std::chrono::milliseconds(50));
+>       std::this_thread::sleep_for(std::chrono::milliseconds(20));
 >     }
 >     if (drawing->wait() != fg::api::JobState::Succeeded) {
 >       std::printf("file %zu: not drawn: %s\n", k + 1, drawing->failure().c_str());
@@ -121,7 +143,7 @@ Opening comment:
 >         "file %zu: load %.3f s, solid %.3f s, triangles %zu, gpu %s, points %llu, left %llu "
 >         "(%.4f%%), processor %.3f s, preparing %.3f s, groups %u, bricks %llu bytes, needed %llu, "
 >         "by exact %llu failed %llu outside %llu no_list %llu nothing %llu dark %llu unknown %llu "
->         "box %llu trim %llu side %llu wide %llu%s%s\n",
+>         "box %llu trim %llu side %llu together %llu wide %llu%s%s\n",
 >         k + 1, loaded, solid, drawing->surface().triangles.size(), u.used ? "yes" : "no",
 >         static_cast<unsigned long long>(u.points), static_cast<unsigned long long>(u.left),
 >         u.points != 0 ? 100.0 * static_cast<double>(u.left) / static_cast<double>(u.points) : 0.0,
@@ -131,8 +153,10 @@ Opening comment:
 >         static_cast<unsigned long long>(b.no_list), static_cast<unsigned long long>(b.nothing),
 >         static_cast<unsigned long long>(b.dark), static_cast<unsigned long long>(b.unknown),
 >         static_cast<unsigned long long>(b.box), static_cast<unsigned long long>(b.trim),
->         static_cast<unsigned long long>(b.side), static_cast<unsigned long long>(b.wide),
->         u.why.empty() ? "" : ", why: ", u.why.c_str());
+>         static_cast<unsigned long long>(b.side), static_cast<unsigned long long>(b.together),
+>         static_cast<unsigned long long>(b.wide), u.why.empty() ? "" : ", why: ", u.why.c_str());
+>     std::printf("file %zu: the bar stood still at most %.2f s (number), %.2f s (text)\n", k + 1,
+>                 still_number, still_text);
 >     std::fflush(stdout);
 >     engine->forget(load->scene());
 >   }
@@ -142,17 +166,17 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_8]] - `contains` [EXTRACTED]
+- [[Clock_7]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[main()_10]] - `contains` [EXTRACTED]
-- [[since()_6]] - `contains` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
+- [[since()_4]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_256

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L227"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::load` · in [[engine.h]] · [include/fieldgeom/api/engine.h:227](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:227)
+`fg::api::Engine::load` · in [[engine.h]] · [include/fieldgeom/api/engine.h:229](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:229)
 
 ```cpp
   // The same, and then the model's field: its solids prepared and its graph compiled.

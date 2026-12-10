@@ -64,7 +64,7 @@ class Schema {
 - [[by_name_]] - `defines` [EXTRACTED]
 - [[entities_]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[string_view_2]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
 - [[unordered_map_1]] - `references` [EXTRACTED]
 - [[vector_2]] - `references` [EXTRACTED]
 

@@ -39,7 +39,7 @@ struct Pieces {
 - [[PieceNode]] - `references` [EXTRACTED]
 - [[TrimNode]] - `references` [EXTRACTED]
 - [[TrimSide]] - `references` [EXTRACTED]
-- [[all_2]] - `defines` [EXTRACTED]
+- [[all_1]] - `defines` [EXTRACTED]
 - [[cut_into_pieces()]] - `references` [EXTRACTED]
 - [[nodes_3]] - `defines` [EXTRACTED]
 - [[parts_3]] - `defines` [EXTRACTED]
@@ -47,6 +47,6 @@ struct Pieces {
 - [[rest_3]] - `defines` [EXTRACTED]
 - [[sides_2]] - `defines` [EXTRACTED]
 - [[tree_2]] - `defines` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_260

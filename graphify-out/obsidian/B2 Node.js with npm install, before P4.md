@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 3"
+community: "Community 173"
 location: "L82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_173
 ---
 
 # B2: Node.js with npm install, before P4
@@ -24,7 +24,7 @@ tags:
 > Needed to build and test the browser UI. Not needed to run the
 > engine. Its licence has not been checked yet and will be before I ask you to approve the install.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:209](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:209)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:213](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:213)
 <!-- context:end -->
 
 ## Connections
@@ -34,4 +34,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:209](vscode://file/C:/Users/3agamawy/fi
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_173

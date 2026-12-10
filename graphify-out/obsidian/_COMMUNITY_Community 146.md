@@ -25,7 +25,7 @@ Where its members come from:
 - [[on_exact_]] - code - src/brep/face_set_build.cpp
 - [[on_faces_]] - code - src/brep/face_set_build.cpp
 - [[size_]] - code - src/brep/face_set_build.cpp
-- [[size_t_9]] - code
+- [[size_t_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 151]]
-- 4 edges to [[_COMMUNITY_Community 327]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 151]]
 - 4 edges to [[_COMMUNITY_Community 322]]
 - 2 edges to [[_COMMUNITY_Community 153]]
 - 2 edges to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 311]]
+- 1 edge to [[_COMMUNITY_Community 201]]
 - 1 edge to [[_COMMUNITY_Community 158]]
 
 ## Top bridge nodes
-- [[CrossingSearch]] - degree 20, connects to 5 communities
+- [[CrossingSearch]] - degree 20, connects to 6 communities
 - [[dot-look()]] - degree 8, connects to 4 communities
 - [[dot-walk()]] - degree 6, connects to 3 communities
 - [[dot-one_side()]] - degree 5, connects to 2 communities

@@ -14,17 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
-> - **The engine never blocks its caller.** `start` returns at once. Progress is polled or pushed.
-> - **Cancellation is cooperative and clean.** Workers check between chunks. A cancelled job
->   publishes nothing: outputs appear only when a job succeeds, all at once.
-> - **Results do not depend on scheduling.** The output of a job is a function of its inputs, its
->   parameters, the engine version and the backend's precision class. It does not depend on the
->   number of threads or on what else is running.
-> - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
->   from the store, and a large output can be fetched in pieces.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
+> 13. **Web stack:** a small C++ service in front of the engine, and a browser UI in TypeScript with
+>     React and three.js. All proposed dependencies are permissively licensed (section 13).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1206](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1206)
+Open in VS Code: [docs/ARCHITECTURE.md:78](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:78)
 <!-- context:end -->
 
 ## Connections

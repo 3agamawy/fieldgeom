@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # Community 218
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-DesignBricks()]] - code - src/api/gpu_evaluator.h
-- [[dot-needed()]] - code - src/api/gpu_evaluator.h
-- [[dot-operator=()_1]] - code - src/api/gpu_evaluator.h
-- [[DesignBricks]] - code - src/api/gpu_evaluator.h
-- [[Held]] - code - src/api/gpu_evaluator.h
-- [[Kept_1]] - code - src/api/gpu_evaluator.h
-- [[Scene_13]] - code
-- [[array_9]] - code
-- [[bricks_3]] - code - src/api/gpu_evaluator.h
-- [[budget__3]] - code - src/api/gpu_evaluator.h
-- [[evaluator_1]] - code - src/api/gpu_evaluator.h
-- [[kept_3]] - code - src/api/gpu_evaluator.h
-- [[mutex__5]] - code - src/api/gpu_evaluator.h
-- [[program_5]] - code - src/api/gpu_evaluator.h
-- [[scene__1]] - code - src/api/gpu_evaluator.h
-- [[shared_ptr_19]] - code
-- [[string_42]] - code
-- [[threads__3]] - code - src/api/gpu_evaluator.h
-- [[tried]] - code - src/api/gpu_evaluator.h
-- [[tried__1]] - code - src/api/gpu_evaluator.h
-- [[why_4]] - code - src/api/gpu_evaluator.h
-- [[why__1]] - code - src/api/gpu_evaluator.h
+- [[dot-at_end()]] - code - src/step/part21.cpp
+- [[dot-bump()]] - code - src/step/part21.cpp
+- [[dot-cur()]] - code - src/step/part21.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-fail_eof()]] - code - src/step/part21.cpp
+- [[dot-fail_expected()]] - code - src/step/part21.cpp
+- [[dot-parse_data_section()]] - code - src/step/part21.cpp
+- [[dot-parse_header()]] - code - src/step/part21.cpp
+- [[dot-parse_instance()]] - code - src/step/part21.cpp
+- [[dot-parse_list_body()]] - code - src/step/part21.cpp
+- [[dot-parse_record()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-report_failure()]] - code - src/step/part21.cpp
+- [[dot-resync()]] - code - src/step/part21.cpp
+- [[dot-run()]] - code - src/step/part21.cpp
+- [[dot-shown()]] - code - src/step/part21.cpp
+- [[dot-skip_comment()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
+- [[dot-skip_signature()]] - code - src/step/part21.cpp
+- [[dot-skip_space()]] - code - src/step/part21.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,17 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 310]]
-- 2 edges to [[_COMMUNITY_Community 275]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 62 edges to [[_COMMUNITY_Community 184]]
+- 32 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 366]]
+- 3 edges to [[_COMMUNITY_Community 239]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[DesignBricks]] - degree 22, connects to 6 communities
-- [[Held]] - degree 9, connects to 2 communities
-- [[Kept_1]] - degree 8, connects to 2 communities
-- [[dot-needed()]] - degree 3, connects to 2 communities
-- [[shared_ptr_19]] - degree 6, connects to 1 community
+- [[dot-run()]] - degree 20, connects to 3 communities
+- [[dot-resync()]] - degree 14, connects to 3 communities
+- [[dot-read_word()]] - degree 12, connects to 3 communities
+- [[dot-skip_section()]] - degree 11, connects to 3 communities
+- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities

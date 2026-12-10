@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 306
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,6 +19,7 @@ Where its members come from:
 - [[Runbook the web viewer]] - document - docs/RUNBOOK.md
 - [[Share it on the local network]] - document - docs/RUNBOOK.md
 - [[Start it]] - document - docs/RUNBOOK.md
+- [[Two more options]] - document - docs/RUNBOOK.md
 - [[What to try]] - document - docs/RUNBOOK.md
 - [[When something is wrong]] - document - docs/RUNBOOK.md
 

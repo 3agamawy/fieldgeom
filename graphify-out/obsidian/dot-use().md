@@ -20,7 +20,7 @@ tags:
   MemoryUse use() const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:494](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:494):
+Defined at [src/api/gpu_evaluator.cpp:497](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:497):
 
 ```cpp
 MemoryUse CardBudget::use() const {

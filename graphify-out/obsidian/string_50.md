@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 234"
+community: "Community 239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_239
 ---
 
 # string
@@ -17,15 +17,17 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `references` [EXTRACTED]
-- [[data()_1]] - `references` [EXTRACTED]
-- [[fresh_folder()]] - `references` [EXTRACTED]
-- [[json_number()]] - `references` [EXTRACTED]
-- [[load()]] - `references` [EXTRACTED]
-- [[load_path()]] - `references` [EXTRACTED]
-- [[read_file()_3]] - `references` [EXTRACTED]
-- [[run()_6]] - `references` [EXTRACTED]
-- [[shape()_1]] - `references` [EXTRACTED]
-- [[without_a_box()]] - `references` [EXTRACTED]
+- [[dot-fail()]] - `references` [EXTRACTED]
+- [[dot-fail_expected()]] - `references` [EXTRACTED]
+- [[dot-lenient()]] - `references` [EXTRACTED]
+- [[dot-list_param()]] - `references` [EXTRACTED]
+- [[dot-read_word()]] - `references` [EXTRACTED]
+- [[dot-shown()]] - `references` [EXTRACTED]
+- [[dot-string_param()]] - `references` [EXTRACTED]
+- [[Parser_1]] - `references` [EXTRACTED]
+- [[append_real()]] - `references` [EXTRACTED]
+- [[append_utf8()]] - `references` [EXTRACTED]
+- [[append_value()]] - `references` [EXTRACTED]
+- [[to_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_239

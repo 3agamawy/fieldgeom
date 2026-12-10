@@ -33,7 +33,7 @@ Where its members come from:
 - [[size_of_face()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[stduint32_t cell_at()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[stduint32_t cell_of()]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[uint32_t_82]] - code
+- [[uint32_t_81]] - code
 - [[unit_of()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[v3()]] - code - include/fieldgeom/brep/brick_math.h
 - [[vote()]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -46,17 +46,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 133]]
 - 11 edges to [[_COMMUNITY_Community 140]]
-- 6 edges to [[_COMMUNITY_Community 60]]
+- 9 edges to [[_COMMUNITY_Community 133]]
+- 5 edges to [[_COMMUNITY_Community 223]]
 - 4 edges to [[_COMMUNITY_Community 296]]
-- 3 edges to [[_COMMUNITY_Community 182]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 359]]
 - 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 321]]
 - 2 edges to [[_COMMUNITY_Community 308]]
 - 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 208]]
 - 1 edge to [[_COMMUNITY_Community 203]]
 - 1 edge to [[_COMMUNITY_Community 340]]
@@ -67,12 +67,12 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[brick_kernel.h]] - degree 43, connects to 21 communities
-- [[evaluate()_5]] - degree 20, connects to 6 communities
+- [[evaluate()_5]] - degree 19, connects to 7 communities
 - [[vote()]] - degree 11, connects to 4 communities
-- [[settle_side()]] - degree 8, connects to 4 communities
 - [[side_of()_1]] - degree 8, connects to 4 communities
+- [[uint32_t_81]] - degree 11, connects to 3 communities

@@ -24,7 +24,7 @@ Where its members come from:
 - [[Mesh_1]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
 - [[Scene_23]] - code
-- [[Surface_23]] - code
+- [[Surface_22]] - code
 - [[TEST()_27]] - code - tests/mesh_test.cpp
 - [[TheBarNeverGoesBackAndPicturesChangeNothing]] - code
 - [[TheDemoBlockEnclosesItsVolume]] - code
@@ -41,20 +41,20 @@ Where its members come from:
 - [[engine_11]] - code - tests/mesh_test.cpp
 - [[farthest_drawn_point()]] - code - tests/mesh_test.cpp
 - [[farthest_true_point()]] - code - tests/mesh_test.cpp
+- [[mesh_test.cpp]] - code - tests/mesh_test.cpp
 - [[open_sides()]] - code - tests/mesh_test.cpp
-- [[pair_6]] - code
 - [[print()_1]] - code - tests/mesh_test.cpp
 - [[said_1]] - code - tests/mesh_test.cpp
 - [[scene_24]] - code - tests/mesh_test.cpp
 - [[shape()_2]] - code - tests/mesh_test.cpp
 - [[shared_ptr_31]] - code
-- [[size_t_46]] - code
-- [[string_93]] - code
-- [[string_view_27]] - code
-- [[surface_24]] - code - tests/mesh_test.cpp
+- [[size_t_45]] - code
+- [[string_95]] - code
+- [[string_view_28]] - code
+- [[surface_23]] - code - tests/mesh_test.cpp
 - [[triangle()_1]] - code - tests/mesh_test.cpp
-- [[unique_ptr_16]] - code
-- [[vector_92]] - code
+- [[unique_ptr_17]] - code
+- [[vector_96]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -65,16 +65,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 201]]
-- 3 edges to [[_COMMUNITY_Community 327]]
-- 1 edge to [[_COMMUNITY_Community 142]]
+- 6 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 201]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[distance_to_true()]] - degree 4, connects to 3 communities
+- [[mesh_test.cpp]] - degree 32, connects to 5 communities
 - [[Watched]] - degree 8, connects to 2 communities
-- [[Triangle]] - degree 6, connects to 2 communities
-- [[distance_to_triangle()]] - degree 3, connects to 2 communities
-- [[pair_6]] - degree 3, connects to 2 communities
+- [[distance_to_true()]] - degree 4, connects to 2 communities
+- [[Triangle]] - degree 6, connects to 1 community
+- [[distance_to_triangle()]] - degree 3, connects to 1 community

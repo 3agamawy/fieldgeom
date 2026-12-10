@@ -254,7 +254,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[CLOSED_4]] - `contains` [EXTRACTED]
+- [[CLOSED_3]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `contains` [EXTRACTED]
 - [[Fingerprint_2]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `contains` [EXTRACTED]
@@ -282,7 +282,7 @@ Opening comment:
 - [[finished()]] - `contains` [EXTRACTED]
 - [[gpu.ts]] - `imports_from` [EXTRACTED]
 - [[json()]] - `contains` [EXTRACTED]
-- [[loaded()]] - `contains` [EXTRACTED]
+- [[loaded()_1]] - `contains` [EXTRACTED]
 - [[look.test.ts]] - `imports_from` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[panels.tsx]] - `imports_from` [EXTRACTED]

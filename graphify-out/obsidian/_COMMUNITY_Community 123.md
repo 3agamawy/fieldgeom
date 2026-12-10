@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 123
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,7 @@ Where its members come from:
 ## Members
 - [[dot-Builder()_2]] - code - src/mesh/surface.cpp
 - [[dot-Cutter()]] - code - src/mesh/faces.cpp
+- [[dot-Field()]] - code - src/mesh/surface.cpp
 - [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
 - [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
@@ -28,7 +29,7 @@ Where its members come from:
 - [[max_cells]] - code - include/fieldgeom/mesh/surface.h
 - [[on_round]] - code - include/fieldgeom/mesh/surface.h
 - [[picture_every]] - code - include/fieldgeom/mesh/surface.h
-- [[size_t_5]] - code
+- [[size_t_6]] - code
 - [[tolerance_1]] - code - include/fieldgeom/mesh/surface.h
 - [[uint32_t_8]] - code
 
@@ -40,21 +41,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 241]]
 - 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 179]]
-- 4 edges to [[_COMMUNITY_Community 137]]
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 179]]
 - 3 edges to [[_COMMUNITY_Community 201]]
 - 3 edges to [[_COMMUNITY_Community 145]]
-- 3 edges to [[_COMMUNITY_Community 263]]
-- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 325]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 275]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 121]]
 - 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 383]]
+- 1 edge to [[_COMMUNITY_Community 217]]
 
 ## Top bridge nodes
 - [[Evaluator]] - degree 19, connects to 9 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 54"
+community: "Community 207"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_207
 ---
 
 # .job()
@@ -27,4 +27,4 @@ in [[service.cpp]] · [apps/service/service.cpp:137](vscode://file/C:/Users/3aga
 - [[Job]] - `references` [EXTRACTED]
 - [[Work]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_207

@@ -123,7 +123,7 @@ std::uint32_t Reader::curve_at(Inst c, const std::string& edge_text) {
 - [[Reader]] - `method` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_103]] - `references` [EXTRACTED]
-- [[uint32_t_76]] - `references` [EXTRACTED]
+- [[string_105]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

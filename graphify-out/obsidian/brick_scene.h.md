@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h) · 166 lines
+File [include/fieldgeom/brep/brick_scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h) · 175 lines
 
 Recent commits:
 
+- 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 
 Opening comment:
@@ -34,7 +35,7 @@ Opening comment:
 // Those points are left to the reference.
 ```
 
-> [!abstract]- Full source (166 lines)
+> [!abstract]- Full source (175 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -137,6 +138,9 @@ Opening comment:
 >   float slack = 0.0F;
 >   float known = kFar;  // of the other solids that gave an answer: none is nearer than this
 >   float other = kFar;  // and of those that gave none. Below 0: it may be anywhere
+>   // Why it is left, when it is: the reason of the first solid that left it in its own cube, else
+>   // kTogether once any solid had it in its cube.
+>   std::uint32_t why = kOutsideCube;
 >   for (std::uint32_t i = 0; i < count; ++i) {
 >     const Placed s = solids[i];  // a copy: the card keeps it at hand
 >     double q[3];
@@ -160,6 +164,9 @@ Opening comment:
 >       return a;
 >     }
 >     if (a.state != kCertified) {
+>       if (why == kOutsideCube || why == kTogether) {
+>         why = a.state != kAskReference ? kTogether : (a.face != kOutsideCube ? a.face : why);
+>       }
 >       const bool outside =
 >           away > 0.0F || (a.value > 0.0F && cell_at(s.view, q[0], q[1], q[2]) != kNoCell &&
 >                           side_of(s.view, q[0], q[1], q[2], a) > 0.0F);
@@ -168,6 +175,7 @@ Opening comment:
 >     }
 >     a.bound += s.more;
 >     turn_out(s, a.gx, a.gy, a.gz);
+>     why = why == kOutsideCube ? kTogether : why;
 >     if (best.state == kCertified) {
 >       const Answer& more = a.value < best.value ? best : a;
 >       known = smaller(known, more.value - more.bound);
@@ -191,7 +199,9 @@ Opening comment:
 >       return best;
 >     }
 >   }
->   return Answer{};
+>   Answer left;
+>   left.face = why;
+>   return left;
 > }
 >
 > // First without the second look, and then with it where that gave no answer.

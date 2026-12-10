@@ -26,12 +26,12 @@ struct PatchSpot {
 
 ## Connections
 - [[V3]] - `references` [EXTRACTED]
-- [[at_27]] - `defines` [EXTRACTED]
+- [[at_26]] - `defines` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[u_6]] - `defines` [EXTRACTED]
 - [[uu_3]] - `defines` [EXTRACTED]
 - [[uv_4]] - `defines` [EXTRACTED]
-- [[v_9]] - `defines` [EXTRACTED]
+- [[v_10]] - `defines` [EXTRACTED]
 - [[vv_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_341

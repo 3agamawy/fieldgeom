@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 161"
+community: "Community 153"
 location: "L897"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_153
 ---
 
 # PatchFace::nearest_untrimmed()
@@ -30,4 +30,4 @@ PatchFoot PatchFace::nearest_untrimmed(const Vec3& p) const {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/Community_153

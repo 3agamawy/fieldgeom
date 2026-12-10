@@ -40,9 +40,9 @@ Where its members come from:
 - [[centre_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[chunks()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[corner_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[grow()_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[grow()_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[half_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[low()_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[low()_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[owners()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[u32]] - code - include/fieldgeom/brep/brick_tree.h
 
@@ -54,19 +54,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 66]]
+- 21 edges to [[_COMMUNITY_Community 66]]
 - 20 edges to [[_COMMUNITY_Community 39]]
 - 16 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 232]]
 - 4 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 106]]
+- 4 edges to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 323]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 269]]
 
 ## Top bridge nodes
-- [[u32]] - degree 33, connects to 6 communities
-- [[grow()_2]] - degree 35, connects to 4 communities
+- [[grow()_1]] - degree 35, connects to 5 communities
+- [[u32]] - degree 33, connects to 5 communities
 - [[dot-feet()]] - degree 10, connects to 3 communities
 - [[dot-pieces_of()]] - degree 9, connects to 3 communities
 - [[dot-use_stays()]] - degree 12, connects to 2 communities

@@ -16,17 +16,17 @@ Where its members come from:
 ## Members
 - [[XGeo]] - code - tests/reader_test.cpp
 - [[XOcc]] - code - tests/reader_test.cpp
-- [[array_5]] - code
+- [[array_4]] - code
 - [[frame_1]] - code - tests/reader_test.cpp
-- [[id_6]] - code - tests/reader_test.cpp
-- [[kind_10]] - code - tests/reader_test.cpp
-- [[o_3]] - code - tests/reader_test.cpp
+- [[id_5]] - code - tests/reader_test.cpp
+- [[kind_9]] - code - tests/reader_test.cpp
+- [[o_2]] - code - tests/reader_test.cpp
 - [[params]] - code - tests/reader_test.cpp
-- [[part_8]] - code - tests/reader_test.cpp
+- [[part_7]] - code - tests/reader_test.cpp
 - [[path_5]] - code - tests/reader_test.cpp
-- [[x_7]] - code - tests/reader_test.cpp
-- [[y_6]] - code - tests/reader_test.cpp
-- [[z_7]] - code - tests/reader_test.cpp
+- [[x_6]] - code - tests/reader_test.cpp
+- [[y_5]] - code - tests/reader_test.cpp
+- [[z_6]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,12 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 256]]
-- 2 edges to [[_COMMUNITY_Community 138]]
+- 4 edges to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 125]]
 
 ## Top bridge nodes
-- [[XGeo]] - degree 13, connects to 4 communities
+- [[XGeo]] - degree 13, connects to 3 communities
 - [[XOcc]] - degree 6, connects to 2 communities

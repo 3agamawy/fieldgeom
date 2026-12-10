@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[dot-Basis()]] - code - src/brep/patch_math.h
 - [[Basis]] - code - src/brep/patch_math.h
-- [[b_5]] - code - src/brep/patch_math.h
+- [[b_4]] - code - src/brep/patch_math.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -48,6 +48,7 @@ void add_samples(Pack& pack, std::span<const eval::Sample> samples, Model& model
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]
-- [[span_9]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
+- [[up]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

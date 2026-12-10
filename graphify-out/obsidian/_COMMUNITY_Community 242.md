@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 242
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -27,8 +27,7 @@ Where its members come from:
 - [[axis_2]] - code - tests/face_set_test.cpp
 - [[base]] - code - tests/face_set_test.cpp
 - [[halves_1]] - code - tests/face_set_test.cpp
-- [[height_1]] - code - tests/face_set_test.cpp
-- [[name_21]] - code - tests/face_set_test.cpp
+- [[name_19]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,15 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 327]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 311]]
 - 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 354]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 354]]
 
 ## Top bridge nodes
-- [[Frustum]] - degree 16, connects to 2 communities
+- [[Frustum]] - degree 16, connects to 3 communities
 - [[dot-frame()_2]] - degree 4, connects to 2 communities
 - [[dot-model()_1]] - degree 6, connects to 1 community
 - [[dot-distance()_1]] - degree 5, connects to 1 community

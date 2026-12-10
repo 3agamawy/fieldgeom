@@ -59,7 +59,7 @@ struct Chosen {
 - [[dot-report()_1]] - `method` [EXTRACTED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
-- [[GpuUse_7]] - `references` [EXTRACTED]
+- [[GpuUse_6]] - `references` [EXTRACTED]
 - [[before_3]] - `defines` [EXTRACTED]
 - [[card_1]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]

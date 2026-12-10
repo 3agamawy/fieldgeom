@@ -18,9 +18,9 @@ Where its members come from:
 - [[Derived]] - code - include/fieldgeom/step/part21.h
 - [[Enum]] - code - include/fieldgeom/step/part21.h
 - [[Integer]] - code - include/fieldgeom/step/part21.h
-- [[List_1]] - code - include/fieldgeom/step/part21.h
+- [[List]] - code - include/fieldgeom/step/part21.h
 - [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other_2]] - code - include/fieldgeom/step/part21.h
+- [[Other_1]] - code - include/fieldgeom/step/part21.h
 - [[Real]] - code - include/fieldgeom/step/part21.h
 - [[Ref_1]] - code - include/fieldgeom/step/part21.h
 - [[String_113]] - code - include/fieldgeom/step/part21.h
@@ -35,7 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 239]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes

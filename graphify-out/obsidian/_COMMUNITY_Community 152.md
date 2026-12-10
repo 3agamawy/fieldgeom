@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 27
 ---
 
 # Community 152
 
-**Members:** 11 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_5]] - code
-- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
-- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
-- [[child]] - code - include/fieldgeom/api/scene.h
-- [[node_7]] - code - include/fieldgeom/api/scene.h
-- [[node_8]] - code - include/fieldgeom/api/scene.h
-- [[parent_1]] - code - include/fieldgeom/api/scene.h
-- [[part_9]] - code - include/fieldgeom/api/scene.h
-- [[set_3]] - code - include/fieldgeom/api/scene.h
-- [[solid_5]] - code - include/fieldgeom/api/scene.h
-- [[uint32_t_19]] - code
+- [[dot-context_of()]] - code - src/step/reader_impl.h
+- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
+- [[dot-placement_frame()]] - code - src/step/reader_impl.h
+- [[dot-product_name()]] - code - src/step/reader_impl.h
+- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
+- [[dot-solid()]] - code - src/step/reader_impl.h
+- [[dot-src()]] - code - src/step/reader_impl.h
+- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
+- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
+- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
+- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
+- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
+- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
+- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
+- [[Readerremove_cycles()]] - code - src/step/reader_assembly.cpp
+- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
+- [[Transform_2]] - code
+- [[int32_t_1]] - code
+- [[inverse()]] - code - include/fieldgeom/core/vec.h
+- [[pair_key()]] - code - src/step/reader_assembly.cpp
+- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
+- [[string_21]] - code
+- [[uint32_t_17]] - code
+- [[uint64_t_9]] - code
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +50,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 355]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 183]]
+- 39 edges to [[_COMMUNITY_Community 7]]
+- 21 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 239]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 292]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[SceneSolid]] - degree 10, connects to 4 communities
-- [[SceneOccurrence]] - degree 7, connects to 3 communities
-- [[uint32_t_19]] - degree 3, connects to 1 community
+- [[reader_assembly.cpp]] - degree 25, connects to 10 communities
+- [[Readerplacement_from_relationship()]] - degree 18, connects to 4 communities
+- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
+- [[Readerresolve_mapped()]] - degree 7, connects to 4 communities
+- [[Readerremove_cycles()]] - degree 6, connects to 4 communities

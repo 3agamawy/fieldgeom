@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 14
 ---
 
 # Community 279
 
-**Members:** 5 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fault]] - code - tests/spline_test.cpp
-- [[at_21]] - code - tests/spline_test.cpp
-- [[code_2]] - code - tests/spline_test.cpp
-- [[name_27]] - code - tests/spline_test.cpp
-- [[written_1]] - code - tests/spline_test.cpp
+- [[dot-sampled_leaf()]] - code - src/feature/check.cpp
+- [[LeafTally]] - code - src/feature/check.cpp
+- [[Tally]] - code - src/feature/check.cpp
+- [[bound_only_2]] - code - src/feature/check.cpp
+- [[covered_1]] - code - src/feature/check.cpp
+- [[faces_7]] - code - src/feature/check.cpp
+- [[has_1]] - code - src/feature/check.cpp
+- [[sampled]] - code - src/feature/check.cpp
+- [[samples_5]] - code - src/feature/check.cpp
+- [[shown_1]] - code - src/feature/check.cpp
+- [[shows_1]] - code - src/feature/check.cpp
+- [[uint8_t_5]] - code
+- [[unknown_4]] - code - src/feature/check.cpp
+- [[vector_68]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +37,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 256]]
+- 5 edges to [[_COMMUNITY_Community 334]]
+- 3 edges to [[_COMMUNITY_Community 275]]
+- 2 edges to [[_COMMUNITY_Community 313]]
 
 ## Top bridge nodes
-- [[Fault]] - degree 6, connects to 2 communities
+- [[dot-sampled_leaf()]] - degree 4, connects to 3 communities
+- [[LeafTally]] - degree 8, connects to 2 communities
+- [[vector_68]] - degree 4, connects to 2 communities
+- [[Tally]] - degree 12, connects to 1 community

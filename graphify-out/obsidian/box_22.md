@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 91"
-location: "L63"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:63)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:175](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:175)
 
 ```cpp
-  std::uint8_t uses = 0;  // more than 2: the surface touches itself along the edge. 255: or more
-  bool seam = false;      // used twice by one face: it lies inside that face and bounds nothing
-  Box3 box;               // contains the stretch and the two vertex points
+    double gap;          // in mm, at most info.tolerance
+    Box3 box;            // holds the face, or everything when it has no box
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PEdge]] - `defines` [EXTRACTED]
+- [[Loose]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

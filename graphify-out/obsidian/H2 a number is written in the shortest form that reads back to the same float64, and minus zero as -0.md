@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 256"
+community: "Community 225"
 location: "L169"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_256
+  - community/Community_225
 ---
 
 # H2: a number is written in the shortest form that reads back to the same float64, and minus zero as -0
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:177](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_256
+#graphify/rationale #graphify/INFERRED #community/Community_225

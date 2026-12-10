@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Kind]] - code - bench/census.cpp
-- [[count_4]] - code - bench/census.cpp
+- [[count_3]] - code - bench/census.cpp
 - [[files]] - code - bench/census.cpp
 - [[ignored_1]] - code - bench/census.cpp
 - [[reported]] - code - bench/census.cpp

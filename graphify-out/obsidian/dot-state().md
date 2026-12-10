@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 122"
+community: "Community 207"
 location: "L418"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_207
 ---
 
 # .state()
@@ -70,6 +70,6 @@ tags:
 - [[Job]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_207

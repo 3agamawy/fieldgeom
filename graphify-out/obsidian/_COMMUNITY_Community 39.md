@@ -18,8 +18,8 @@ Where its members come from:
 - [[OnPatch]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cell_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[exact_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_30]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face0]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_31]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[far_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fate_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item]] - code - include/fieldgeom/brep/brick_tree.h
@@ -37,23 +37,23 @@ Where its members come from:
 - [[parent_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parent_block]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parent_upper]] - code - include/fieldgeom/brep/brick_tree.h
-- [[part_16]] - code - include/fieldgeom/brep/brick_tree.h
+- [[part_15]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parts_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[patches_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[place_8]] - code - include/fieldgeom/brep/brick_tree.h
+- [[place_9]] - code - include/fieldgeom/brep/brick_tree.h
 - [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[rim_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[stay]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_19]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use0_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vote_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vote0_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_20]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,14 +64,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 20 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 66]]
 - 3 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 232]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[Batch]] - degree 67, connects to 7 communities
+- [[Batch]] - degree 67, connects to 8 communities
 - [[OnPatch]] - degree 4, connects to 1 community

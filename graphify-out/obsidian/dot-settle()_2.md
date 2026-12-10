@@ -78,6 +78,5 @@ tags:
 - [[Sample_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[point_at()_2]] - `calls` [INFERRED]
-- [[simulate()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

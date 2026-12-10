@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 130"
-location: "L35"
+community: "Community 280"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_280
 ---
 
 # status
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:35)
+in [[cli.cpp]] · [apps/fg/cli.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:107)
 
 ```cpp
-  double error_bound = 0.0;  // of the distance, with the meaning the status gives it
-  eval::PatchId patch;       // the surface the point lies on
-  eval::Status status = eval::Status::Unknown;
+  std::string file;    // as given
+  std::string page;    // the page's file name, empty when none was written
+  std::string status;  // "loaded", "partly", "no solid", "failed" (could not be read or written)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Closest]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_280

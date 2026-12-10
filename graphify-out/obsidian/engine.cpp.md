@@ -18,6 +18,7 @@ File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engi
 
 Recent commits:
 
+- 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
-- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
-- and 4 earlier
+- and 5 earlier
 
 > [!abstract]- Full source (588 lines)
 > ```cpp
@@ -74,7 +74,7 @@ Recent commits:
 >   for (auto field : {&GpuUse::LeftBy::exact, &GpuUse::LeftBy::failed, &GpuUse::LeftBy::outside,
 >                      &GpuUse::LeftBy::no_list, &GpuUse::LeftBy::nothing, &GpuUse::LeftBy::dark,
 >                      &GpuUse::LeftBy::unknown, &GpuUse::LeftBy::box, &GpuUse::LeftBy::trim,
->                      &GpuUse::LeftBy::side, &GpuUse::LeftBy::wide}) {
+>                      &GpuUse::LeftBy::side, &GpuUse::LeftBy::together, &GpuUse::LeftBy::wide}) {
 >     a.*field = step(a.*field, b.*field);
 >   }
 >   return a;
@@ -681,7 +681,7 @@ Recent commits:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[to_string()_1]] - `contains` [EXTRACTED]
+- [[to_string()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

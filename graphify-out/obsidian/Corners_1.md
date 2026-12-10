@@ -38,11 +38,11 @@ class Corners {
 - [[dot-Corners()_1]] - `method` [EXTRACTED]
 - [[dot-add()_5]] - `method` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
-- [[array_4]] - `references` [EXTRACTED]
+- [[array_3]] - `references` [EXTRACTED]
 - [[map]] - `references` [EXTRACTED]
 - [[seen_]] - `defines` [EXTRACTED]
 - [[stl.cpp]] - `contains` [EXTRACTED]
 - [[triangle()]] - `references` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

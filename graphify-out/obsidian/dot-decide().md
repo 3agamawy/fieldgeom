@@ -68,7 +68,7 @@ tags:
 - [[FG_HD_7]] - `references` [EXTRACTED]
 - [[corner_of()]] - `calls` [EXTRACTED]
 - [[distance_error()]] - `calls` [INFERRED]
-- [[grow()_2]] - `calls` [INFERRED]
+- [[grow()_1]] - `calls` [INFERRED]
 - [[most()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 

@@ -25,16 +25,17 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`Bricks.TheGraphicsCardBuildsTheSameBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:297): The card also builds the bricks, with the same steps and the same bits.
 - [`Bricks.TheBricksOfTheTestPartsAreTheBitsKept`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:327): The bricks of the test parts stay the same bits when the way they are built changes (plans/P6.md, item 3): their digests are kept in tests/data/bricks/digests.txt. FG_UPDATE_BRICKS=1 writes them anew; the diff must then be read and explained.
 - [`Bricks.SeveralSolidsAreAnsweredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:498): Several solids are answered as one, with the same bits on the card and on the processor, and a certified answer is true of them all: it has their side and no surface of the whole is nearer.
-- [`Bricks.SeveralSolidsAreScoredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:563): A tool against several solids, a part and its fixture: the least clearance to any of them.
-- [`Bricks.ScoresAreThoseOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:625): The scores against the reference asked about every ball of every pose.
-- [`Bricks.OneCardOrTwoGiveTheSameScores`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:706): The card gives the scores of the processor, bit for bit, also when two engines share the work.
-- [`Bricks.OpenPosesAreSettledByTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:747): Every third pose is left out and put on the open list instead. The reference then has to bring the same scores.
-- [`Bricks.PosesThatMeanNothingAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:784)
+- [`Bricks.APointTheSolidsDoNotSettleTogetherIsNotCalledOutside`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:564): A point that several solids do not settle together is left with that reason. It is called outside the cube only when it lies outside the cube of every solid.
+- [`Bricks.SeveralSolidsAreScoredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:597): A tool against several solids, a part and its fixture: the least clearance to any of them.
+- [`Bricks.ScoresAreThoseOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:659): The scores against the reference asked about every ball of every pose.
+- [`Bricks.OneCardOrTwoGiveTheSameScores`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:740): The card gives the scores of the processor, bit for bit, also when two engines share the work.
+- [`Bricks.OpenPosesAreSettledByTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:781): Every third pose is left out and put on the open list instead. The reference then has to bring the same scores.
+- [`Bricks.PosesThatMeanNothingAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:818)
 <!-- context:end -->
 
 ## Connections
-- [[dot-score()_1]] - `calls` [INFERRED]
 - [[APartOfTheCubeAnswersWithTheBitsOfTheWhole]] - `references` [EXTRACTED]
+- [[APointTheSolidsDoNotSettleTogetherIsNotCalledOutside]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[EveryAnswerIsWithinItsBoundOfTheReference]] - `references` [EXTRACTED]
 - [[OneCardOrTwoGiveTheSameScores]] - `references` [EXTRACTED]
@@ -51,13 +52,13 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[brick_tables()]] - `calls` [INFERRED]
 - [[bricks_of()_1]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[compare()]] - `calls` [EXTRACTED]
+- [[compare()_1]] - `calls` [EXTRACTED]
 - [[full_score()]] - `calls` [INFERRED]
 - [[full_tier()]] - `calls` [INFERRED]
 - [[groups()]] - `calls` [EXTRACTED]
 - [[may_look_again()]] - `calls` [INFERRED]
 - [[motion_of()]] - `calls` [EXTRACTED]
-- [[placed_8]] - `calls` [EXTRACTED]
+- [[placed_7]] - `calls` [EXTRACTED]
 - [[points_of()_1]] - `calls` [EXTRACTED]
 - [[report()_1]] - `calls` [EXTRACTED]
 - [[stand()]] - `calls` [EXTRACTED]

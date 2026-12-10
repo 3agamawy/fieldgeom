@@ -18,14 +18,14 @@ Where its members come from:
 - [[a_4]] - code - src/boundary/curves.h
 - [[b_3]] - code - src/boundary/curves.h
 - [[bezier_1]] - code - src/boundary/curves.h
-- [[closed_2]] - code - src/boundary/curves.h
+- [[closed_1]] - code - src/boundary/curves.h
 - [[f_2]] - code - src/boundary/curves.h
 - [[hi_12]] - code - src/boundary/curves.h
 - [[kind_18]] - code - src/boundary/curves.h
 - [[lo_13]] - code - src/boundary/curves.h
 - [[on_1]] - code - src/boundary/curves.h
-- [[uint32_t_48]] - code
-- [[vector_68]] - code
+- [[uint32_t_47]] - code
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 82
+members: 66
 ---
 
 # Community 88
 
-**Members:** 82 nodes
+**Members:** 66 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-DesignEvaluator()]] - code - src/api/engine.cpp
-- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-Chosen()]] - code - src/api/engine.cpp
 - [[dot-create()]] - code - include/fieldgeom/api/engine.h
-- [[dot-find()]] - code - include/fieldgeom/api/engine.h
 - [[dot-forget()]] - code - include/fieldgeom/api/engine.h
 - [[dot-gpu()_1]] - code - include/fieldgeom/api/engine.h
 - [[dot-import()]] - code - include/fieldgeom/api/engine.h
 - [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
-- [[dot-list()]] - code - include/fieldgeom/api/engine.h
 - [[dot-load()]] - code - include/fieldgeom/api/engine.h
 - [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
 - [[dot-memory()]] - code - include/fieldgeom/api/engine.h
 - [[dot-picture()]] - code - include/fieldgeom/api/engine.h
 - [[dot-result()]] - code - include/fieldgeom/api/engine.h
-- [[dot-result()_1]] - code - include/fieldgeom/api/engine.h
 - [[dot-scene()]] - code - include/fieldgeom/api/engine.h
 - [[dot-simulate()]] - code - include/fieldgeom/api/engine.h
 - [[dot-surface()]] - code - include/fieldgeom/api/engine.h
 - [[dot-surface()_1]] - code - include/fieldgeom/api/engine.h
-- [[Core_1]] - code
 - [[Engine_1]] - code - include/fieldgeom/api/engine.h
 - [[Engine_13]] - code
 - [[EngineEngine()]] - code - src/api/engine.cpp
 - [[Enginecreate()]] - code - src/api/engine.cpp
 - [[Engineevaluate()]] - code - src/api/engine.cpp
 - [[Engineforget()]] - code - src/api/engine.cpp
+- [[Engineimport()]] - code - src/api/engine.cpp
 - [[Engineimport_file()]] - code - src/api/engine.cpp
+- [[Engineload()]] - code - src/api/engine.cpp
 - [[Engineload_file()]] - code - src/api/engine.cpp
 - [[Enginememory()]] - code - src/api/engine.cpp
 - [[Enginesimulate()]] - code - src/api/engine.cpp
@@ -49,15 +45,13 @@ Where its members come from:
 - [[EngineConfig]] - code - include/fieldgeom/api/engine.h
 - [[EvalJobEvalJob()]] - code - src/api/engine.cpp
 - [[GpuKeeper_1]] - code - include/fieldgeom/api/engine.h
+- [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
 - [[ImportJob]] - code - include/fieldgeom/api/engine.h
-- [[ImportJobImpl]] - code - src/api/engine.cpp
 - [[ImportJobImportJob()]] - code - src/api/engine.cpp
 - [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
+- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
 - [[ImporterRegistryadd()]] - code - src/api/engine.cpp
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
 - [[JobJob()]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
 - [[LoadJob]] - code - include/fieldgeom/api/engine.h
 - [[LoadJobImpl]] - code - src/api/engine.cpp
 - [[LoadJobLoadJob()]] - code - src/api/engine.cpp
@@ -65,37 +59,27 @@ Where its members come from:
 - [[MemoryUse_4]] - code
 - [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
 - [[Scene_28]] - code
-- [[SimulateJob]] - code - include/fieldgeom/api/engine.h
 - [[SimulateJobSimulateJob()]] - code - src/api/engine.cpp
-- [[SimulateJobresult()]] - code - src/api/engine.cpp
 - [[Simulator_1]] - code - include/fieldgeom/api/engine.h
-- [[Surface_27]] - code
+- [[Surface_26]] - code
 - [[SurfaceJob]] - code - include/fieldgeom/api/engine.h
 - [[SurfaceJobSurfaceJob()]] - code - src/api/engine.cpp
 - [[SurfaceJobpicture()]] - code - src/api/engine.cpp
 - [[SurfaceJobsurface()]] - code - src/api/engine.cpp
 - [[config_]] - code - include/fieldgeom/api/engine.h
 - [[engine.cpp]] - code - src/api/engine.cpp
-- [[exception]] - concept
 - [[gpu_1]] - code - include/fieldgeom/api/engine.h
 - [[gpu_memory_1]] - code - include/fieldgeom/api/engine.h
-- [[importers_]] - code - include/fieldgeom/api/engine.h
 - [[keeper_]] - code - include/fieldgeom/api/engine.h
+- [[max_bytes_1]] - code - include/fieldgeom/io/importer.h
 - [[overlap_check_1]] - code - include/fieldgeom/api/engine.h
-- [[result_7]] - code - src/api/engine.cpp
 - [[scene_29]] - code - src/api/engine.cpp
 - [[shared_ptr_34]] - code
 - [[shared_ptr_35]] - code
 - [[simulator_]] - code - include/fieldgeom/api/engine.h
-- [[source_10]] - code - src/api/engine.cpp
-- [[source_11]] - code - src/api/engine.cpp
-- [[string_109]] - code
+- [[source_8]] - code - src/api/engine.cpp
 - [[threads_6]] - code - include/fieldgeom/api/engine.h
-- [[uint64_t_49]] - code
-- [[unique_ptr_18]] - code
 - [[unique_ptr_19]] - code
-- [[vector_117]] - code
-- [[vector_118]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -105,42 +89,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 185]]
-- 17 edges to [[_COMMUNITY_Community 40]]
-- 14 edges to [[_COMMUNITY_Community 87]]
-- 13 edges to [[_COMMUNITY_Community 54]]
-- 7 edges to [[_COMMUNITY_Community 221]]
-- 5 edges to [[_COMMUNITY_Community 194]]
+- 14 edges to [[_COMMUNITY_Community 185]]
+- 13 edges to [[_COMMUNITY_Community 40]]
+- 11 edges to [[_COMMUNITY_Community 212]]
+- 10 edges to [[_COMMUNITY_Community 207]]
+- 10 edges to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 54]]
 - 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 150]]
+- 4 edges to [[_COMMUNITY_Community 221]]
+- 4 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 256]]
-- 2 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 2 edges to [[_COMMUNITY_Community 272]]
+- 2 edges to [[_COMMUNITY_Community 241]]
 - 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 204]]
-- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 150]]
 - 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 183]]
 - 2 edges to [[_COMMUNITY_Community 189]]
-- 2 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 262]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 259]]
-- 1 edge to [[_COMMUNITY_Community 327]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 280]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 331]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 - 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 59, connects to 14 communities
+- [[engine.cpp]] - degree 59, connects to 16 communities
 - [[Engine_1]] - degree 40, connects to 9 communities
-- [[LoadJob]] - degree 9, connects to 6 communities
+- [[ImportOptions]] - degree 11, connects to 6 communities
 - [[SurfaceJob]] - degree 11, connects to 5 communities
-- [[ImportJob]] - degree 9, connects to 5 communities
+- [[LoadJob]] - degree 9, connects to 4 communities

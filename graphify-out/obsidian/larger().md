@@ -25,11 +25,9 @@ FG_HD float larger(float a, float b) { return a < b ? b : a; }
 - [[FG_HD_2]] - `references` [EXTRACTED]
 - [[brick_math.h]] - `contains` [EXTRACTED]
 - [[each_piece()]] - `calls` [INFERRED]
-- [[evaluate()_5]] - `calls` [INFERRED]
-- [[grow()_2]] - `calls` [INFERRED]
+- [[grow()_1]] - `calls` [INFERRED]
 - [[in_piece()]] - `calls` [INFERRED]
 - [[inside_trim()]] - `calls` [INFERRED]
 - [[patch_foot()]] - `calls` [INFERRED]
-- [[settle_side()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_60

@@ -26,7 +26,7 @@ struct Kind {
 
 ## Connections
 - [[census.cpp]] - `contains` [EXTRACTED]
-- [[count_4]] - `defines` [EXTRACTED]
+- [[count_3]] - `defines` [EXTRACTED]
 - [[files]] - `defines` [EXTRACTED]
 - [[ignored_1]] - `defines` [EXTRACTED]
 - [[reported]] - `defines` [EXTRACTED]

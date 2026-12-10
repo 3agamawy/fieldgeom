@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 157"
-location: "L301"
+community: "Community 106"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_106
 ---
 
 # by
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:301](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:301)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:105)
 
 ```cpp
-    std::vector<std::uint32_t> by;
+  std::uint32_t curve;  // in PartsT::curves
+  std::uint32_t name;   // the face a cell's entry names
+  std::uint32_t by;     // a point: the curves that end there, in PartsT::ends. Patch: its tree
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Point_1]] - `defines` [EXTRACTED]
+- [[UseT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_106

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 60"
+community: "Community 364"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_364
 ---
 
 # band
@@ -24,4 +24,4 @@ in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:49](vscode://file/
 ## Connections
 - [[TrimNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_364

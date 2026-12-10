@@ -34,6 +34,6 @@ tags:
 - [[Engine]] - `references` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
 - [[card_there()]] - `references` [EXTRACTED]
-- [[short_of_memory()]] - `references` [EXTRACTED]
+- [[short_of_memory()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

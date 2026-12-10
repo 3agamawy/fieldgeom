@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 325"
-location: "L65"
+community: "Community 316"
+location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_316
 ---
 
 # threads
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:65)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:349)
 
 ```cpp
-  unsigned threads = 1;
+  std::size_t reference = 200'000;  // points that time the reference
+  unsigned threads = std::max(1U, std::thread::hardware_concurrency());
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[Settings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_325
+#graphify/code #graphify/EXTRACTED #community/Community_316

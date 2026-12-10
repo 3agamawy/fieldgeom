@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 20
 ---
 
 # Community 124
 
-**Members:** 28 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,33 +15,25 @@ Where its members come from:
 
 ## Members
 - [[AModelWithoutSolidsHasNoBox]] - code
-- [[Box_1]] - code - tests/report_test.cpp
 - [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - code
 - [[IsWhatInspectPrints]] - code
 - [[NamesTheFileWithoutItsFolders]] - code
 - [[NothingInAStringCanEndAScriptBlock]] - code
 - [[NumbersAreShortAndReadBackExactly]] - code
 - [[StringsAreEscaped]] - code
-- [[TEST()_2]] - code - tests/report_test.cpp
-- [[TEST_P()_1]] - code - tests/report_test.cpp
+- [[TEST()_1]] - code - tests/report_test.cpp
+- [[TEST_P()]] - code - tests/report_test.cpp
 - [[TextThatIsNotUtf8IsReplaced]] - code
 - [[TheLayoutIsFixed]] - code
 - [[TheTextFormSaysTheSame]] - code
 - [[TheTotalBoxHoldsEveryPlacedPart]] - code
-- [[Transform_1]] - code
-- [[max]] - code - tests/report_test.cpp
-- [[min]] - code - tests/report_test.cpp
 - [[model_names()]] - code - tests/report_test.cpp
 - [[path_3]] - code
-- [[placed_4]] - code - tests/report_test.cpp
 - [[read_file()_1]] - code - tests/report_test.cpp
 - [[read_model()]] - code - tests/report_test.cpp
 - [[string_8]] - code
-- [[uint32_t_9]] - code
-- [[uint64_t_6]] - code
 - [[update_wanted()]] - code - tests/report_test.cpp
-- [[vector_12]] - code
-- [[walk()]] - code - tests/report_test.cpp
+- [[vector_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,17 +43,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 256]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 327]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 371]]
+- 1 edge to [[_COMMUNITY_Community 361]]
 
 ## Top bridge nodes
-- [[TEST()_2]] - degree 16, connects to 3 communities
-- [[TEST_P()_1]] - degree 7, connects to 3 communities
-- [[walk()]] - degree 8, connects to 2 communities
-- [[Box_1]] - degree 7, connects to 2 communities
+- [[TEST()_1]] - degree 16, connects to 4 communities
+- [[TEST_P()]] - degree 7, connects to 3 communities
 - [[read_model()]] - degree 6, connects to 2 communities
+- [[read_file()_1]] - degree 5, connects to 1 community
+- [[model_names()]] - degree 4, connects to 1 community

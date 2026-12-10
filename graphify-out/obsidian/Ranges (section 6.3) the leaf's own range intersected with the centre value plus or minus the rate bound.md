@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 33"
+community: "Community 2"
 location: "L718"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_2
 ---
 
 # Ranges (section 6.3): the leaf's own range intersected with the centre value plus or minus the rate bound
@@ -15,12 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 5. From graph to program
-> - **One interface for every leaf.** The evaluator, the cache, the witness check and the queries use
->   only `leaf_eval` and `leaf_range`. An imported solid goes through the same code paths as a
->   sphere. This is the brief's requirement that a face set "support the same leaf interface as
->   primitives".
+> - **Leaf-level instructions.** Keeter's tapes are made of arithmetic operations, which is right for
+>   arbitrary formulas. Ours are made of whole leaves, because the things the brief requires per
+>   result (identity, closest point, distance class, error bound) are properties of leaves.
 
-Open in VS Code: [docs/ARCHITECTURE.md:718](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:718)
+Open in VS Code: [docs/ARCHITECTURE.md:719](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:719)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:718](vscode://file/C:/Users/3agamawy/fiel
 - [[Galin et al. 2020 Segment Tracing Using Local Lipschitz Bounds]] - `cites` [EXTRACTED]
 - [[Mass properties as enclosures computed from ranges]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Community_2

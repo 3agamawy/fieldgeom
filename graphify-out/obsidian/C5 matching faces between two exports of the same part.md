@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
-> **C7. Reading GD&T from STEP files.** AP242 files can hold tolerances and datums, and the reader does
-> not take them today. When should it? Due when Q1 is planned at the latest. The rest of this question
-> was answered on 2026-12-07 (`DECISIONS.md`, U27 to U29).
->
-> **C5. Matching faces between two exports of the same part.** When a customer revises a part and
-> exports again, entity ids change. Whether faces can be matched by names in the file depends on the
-> exporting system (question A2). I will report what your files contain after P6.
+> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › A. Affecting Phase 1 results now
+> **A9. Loose bounds on the mid-plane of a model with B-spline edges. Found 2026-12-06, after part
+> 2d. Fixed the same day (`DECISIONS.md`, E16): on the plane z = 0 all 6,400 points are now
+> certified with a widest bound of 3.08e-5 mm, as on the other two planes.** The record as found: On `cylinder_cross_hole.stp` (a cylinder of radius 8 with a cross hole of radius 3
+> along x) the answers are correct and certified, but along the plane z = 0 the bound is far wider
+> than elsewhere. Measured on an 80 by 80 grid, x and y from -10 to 10:
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:392](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:392)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:184](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:184)
 <!-- context:end -->
 
 ## Connections

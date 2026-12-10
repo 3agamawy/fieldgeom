@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/job.h"
 type: "code"
-community: "Community 137"
+community: "Community 241"
 location: "L20"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_137
+  - community/Community_241
 ---
 
 # .cancelled()
@@ -30,4 +30,4 @@ tags:
 - [[JobContext]] - `method` [EXTRACTED]
 - [[shape_scene()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_137
+#graphify/code #graphify/INFERRED #community/Community_241

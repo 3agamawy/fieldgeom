@@ -57,26 +57,26 @@ tags:
 > Without `--listen` the viewer answers on this computer only (`127.0.0.1`). It never listens on every
 > address at once: `--listen 0.0.0.0` is refused.
 >
+> **Two more options**
+>
+> Both go after `start_viewer.bat`, as `--listen` does.
+>
+> - `--gpu-memory MB`: what the GPU tables of all open files may take together. Without it the viewer
+>   learns it at the start from the GPU's free memory and the memory it may take. One file
+>   takes at most what is left less a quarter of the whole, so a smaller file opened after a large one
+>   still finds room; what does not fit goes to the GPU in parts of space, or to the processor. The
+>   page shows "memory: used of allowed", and for a file left to the processor for memory, how much
+>   it would need. Closing a file gives its memory back.
+> - `--overlap-check all|freeform`: which solids are searched, as they are read, for a surface that
+>   passes through itself (a warning under **Not read**). `all`, the default,
+>   searches every solid; `freeform` only those with a freeform face, as before 2026-12-09. Loading
+>   the 1,595 public sample files took 323.5 s with `all` and 74.6 s with `freeform` (P6, item 4).
+>
 > **What to try**
 >
 > 1. Drop a STEP file on the page, or press **Open a file**. The outline comes first, then the solid.
->    The bar names the round and step of the drawing; a first picture of the solid shows on the way.
->    Above "Outline after …", the page says how much of the solid and of a cut the GPU answered and
->    how much the processor, or why the GPU was not used.
-> 2. Left side: **Not read** lists what the file holds that was not converted, with the reason.
->    **Loosest seams** lists where the file's edges and faces miss each other most.
-> 3. Click the part. The engine follows the click in the field and says the place, the face and the
->    error bound. **The face** gives the face's numbers as the file has them: radius and diameter,
->    axis, cone angle and end radii, the normal of a plane, its edges and the faces next to it. A
->    second click adds the distance from the first one: compare it with the drawing.
-> 4. Type a place such as `20 15 3` and press **Probe**: the distance from there to the surface.
->    Negative is inside the material.
-> 5. **Cut** x, y or z, and move the slider. The cut shows the distance, the error bound, the nearest
->    face or the status.
-> 6. Drop an STL of the same part on the page. Blue is too little material, orange is too much. Its
->    numbers are read as millimetres. The map looks from the STL to the part, so a piece that is
 >
-> *… 41 more lines in the source.*
+> *… 56 more lines in the source.*
 
 Open in VS Code: [docs/RUNBOOK.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md:1)
 <!-- context:end -->
@@ -86,6 +86,7 @@ Open in VS Code: [docs/RUNBOOK.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/d
 - [[RUNBOOK]] - `contains` [EXTRACTED]
 - [[Share it on the local network]] - `contains` [EXTRACTED]
 - [[Start it]] - `contains` [EXTRACTED]
+- [[Two more options]] - `contains` [EXTRACTED]
 - [[What to try]] - `contains` [EXTRACTED]
 - [[When something is wrong]] - `contains` [EXTRACTED]
 

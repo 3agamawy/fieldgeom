@@ -35,13 +35,13 @@ struct Detail {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
-- [[closest_4]] - `defines` [EXTRACTED]
+- [[closest_3]] - `defines` [EXTRACTED]
 - [[distance_7]] - `defines` [EXTRACTED]
 - [[evaluate()_4]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field_3]] - `defines` [EXTRACTED]
-- [[has_closest_2]] - `defines` [EXTRACTED]
-- [[sample_21]] - `defines` [EXTRACTED]
+- [[has_closest_1]] - `defines` [EXTRACTED]
+- [[sample_20]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

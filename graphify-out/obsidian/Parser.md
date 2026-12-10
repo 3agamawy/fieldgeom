@@ -124,7 +124,7 @@ class Parser {
 - [[line__1]] - `defines` [EXTRACTED]
 - [[line_start__1]] - `defines` [EXTRACTED]
 - [[size_t_3]] - `references` [EXTRACTED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 - [[text_]] - `defines` [EXTRACTED]
 - [[uint32_t_4]] - `references` [EXTRACTED]
 

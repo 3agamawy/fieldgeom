@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[PatchTable]] - `references` [EXTRACTED]
-- [[ViewStats]] - `references` [EXTRACTED]
+- [[PatchId]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_247

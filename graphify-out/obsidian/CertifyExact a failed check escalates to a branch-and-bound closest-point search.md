@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 204"
+community: "Community 2"
 location: "L711"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_2
 ---
 
 # Certify::Exact: a failed check escalates to a branch-and-bound closest-point search
@@ -52,11 +52,11 @@ tags:
 > }  // namespace fg::compile
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:712](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:712)
+Open in VS Code: [docs/ARCHITECTURE.md:711](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:711)
 <!-- context:end -->
 
 ## Connections
 - [[Snyder 1992 Interval Analysis for Computer Graphics]] - `cites` [EXTRACTED]
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_2

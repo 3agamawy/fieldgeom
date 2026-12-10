@@ -24,10 +24,10 @@ Where its members come from:
 - [[extensions]] - code - include/fieldgeom/io/importer.h
 - [[finished]] - code - tests/api_test.cpp
 - [[ioImporter]] - code
-- [[name_25]] - code - include/fieldgeom/io/importer.h
+- [[name_22]] - code - include/fieldgeom/io/importer.h
 - [[promise]] - code
 - [[seen__1]] - code - tests/api_test.cpp
-- [[shared_ptr_23]] - code
+- [[shared_ptr_24]] - code
 - [[started]] - code - tests/api_test.cpp
 - [[version_2]] - code - include/fieldgeom/io/importer.h
 
@@ -39,17 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 - 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 256]]
 - 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
-- [[ImporterInfo]] - degree 9, connects to 4 communities
+- [[ImporterInfo]] - degree 9, connects to 5 communities
 - [[TestImporter]] - degree 9, connects to 3 communities
 - [[Seen_1]] - degree 8, connects to 1 community
 - [[dot-info()_2]] - degree 3, connects to 1 community

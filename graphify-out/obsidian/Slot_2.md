@@ -33,7 +33,7 @@ struct Slot {
 - [[Scratch]] - `references` [EXTRACTED]
 - [[f_3]] - `defines` [EXTRACTED]
 - [[flipped_1]] - `defines` [EXTRACTED]
-- [[lower_ok_3]] - `defines` [EXTRACTED]
+- [[lower_ok_2]] - `defines` [EXTRACTED]
 - [[max_of()_1]] - `references` [EXTRACTED]
 - [[min_of()_1]] - `references` [EXTRACTED]
 - [[neg_of()]] - `references` [EXTRACTED]
@@ -41,8 +41,8 @@ struct Slot {
 - [[reference.cpp]] - `contains` [EXTRACTED]
 - [[run()_7]] - `references` [EXTRACTED]
 - [[took_b]] - `defines` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
-- [[upper_ok_3]] - `defines` [EXTRACTED]
+- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[upper_ok_2]] - `defines` [EXTRACTED]
 - [[winner]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

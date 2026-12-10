@@ -59,7 +59,7 @@ bool apply(Shape& shape, std::span<const Command> commands, Diagnostics& found) 
 - [[Historyapply()]] - `calls` [EXTRACTED]
 - [[Shape_16]] - `references` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
+- [[span_15]] - `references` [EXTRACTED]
 - [[type_of()]] - `calls` [EXTRACTED]
 - [[validate()]] - `calls` [INFERRED]
 

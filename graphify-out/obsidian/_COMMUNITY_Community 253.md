@@ -23,21 +23,21 @@ Where its members come from:
 - [[greatest()]] - code - include/fieldgeom/prim/formula.h
 - [[grown()_2]] - code - include/fieldgeom/prim/formula.h
 - [[has]] - code - include/fieldgeom/prim/formula.h
-- [[hi_9]] - code - include/fieldgeom/prim/formula.h
 - [[hi_10]] - code - include/fieldgeom/prim/formula.h
+- [[hi_11]] - code - include/fieldgeom/prim/formula.h
 - [[least()_2]] - code - include/fieldgeom/prim/formula.h
 - [[line_3]] - code - include/fieldgeom/prim/formula.h
-- [[lo_9]] - code - include/fieldgeom/prim/formula.h
 - [[lo_10]] - code - include/fieldgeom/prim/formula.h
 - [[lo_11]] - code - include/fieldgeom/prim/formula.h
+- [[lo_12]] - code - include/fieldgeom/prim/formula.h
 - [[main]] - code - include/fieldgeom/prim/formula.h
 - [[min_of()]] - code - include/fieldgeom/prim/formula.h
 - [[negated()]] - code - include/fieldgeom/prim/formula.h
-- [[other_3]] - code - include/fieldgeom/prim/formula.h
+- [[other_2]] - code - include/fieldgeom/prim/formula.h
 - [[slack_2]] - code - include/fieldgeom/prim/formula.h
 - [[step_2]] - code - include/fieldgeom/prim/formula.h
 - [[step_3]] - code - include/fieldgeom/prim/formula.h
-- [[to_1]] - code - include/fieldgeom/prim/formula.h
+- [[to_2]] - code - include/fieldgeom/prim/formula.h
 - [[wedge()]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)

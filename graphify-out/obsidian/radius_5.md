@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 29"
-location: "L40"
+community: "Community 335"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_335
 ---
 
 # radius
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:40)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:97)
 
 ```cpp
-  float x, y, z;  // in the body's own frame
-  float radius;
+  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
+  double radius = 0.0;  // 0: a segment
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ball]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_335

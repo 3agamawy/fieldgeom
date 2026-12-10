@@ -19,7 +19,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[dot-Counter()]] - `references` [EXTRACTED]
 - [[Counter]] - `references` [EXTRACTED]
-- [[code_of()]] - `references` [EXTRACTED]
+- [[code_of()_1]] - `references` [EXTRACTED]
 - [[fingerprint()_1]] - `references` [EXTRACTED]
 - [[has_data()]] - `references` [EXTRACTED]
 - [[in_frame()]] - `references` [EXTRACTED]

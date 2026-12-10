@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 14
 ---
 
 # Community 276
 
-**Members:** 5 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-no_faces()]] - code - include/fieldgeom/api/scene.h
-- [[DESIGNS]] - document - docs/reports/DESIGNS.md
-- [[How a design is answered]] - document - docs/reports/DESIGNS.md
-- [[Parts designed here exact distances, on the GPU]] - document - docs/reports/DESIGNS.md
-- [[Result_5]] - document - docs/reports/DESIGNS.md
+- [[KindRule]] - code - include/fieldgeom/graph/feature.h
+- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
+- [[catalogue()]] - code - src/graph/feature.cpp
+- [[expect_2]] - code - include/fieldgeom/graph/feature.h
+- [[kind_22]] - code - include/fieldgeom/graph/feature.h
+- [[meaning]] - code - include/fieldgeom/graph/feature.h
+- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
+- [[needs_source]] - code - include/fieldgeom/graph/feature.h
+- [[required]] - code - include/fieldgeom/graph/feature.h
+- [[role_4]] - code - include/fieldgeom/graph/feature.h
+- [[roles]] - code - include/fieldgeom/graph/feature.h
+- [[span_20]] - code
+- [[span_21]] - code
+- [[string_view_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +37,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Parts designed here exact distances, on the GPU]] - degree 4, connects to 1 community
-- [[dot-no_faces()]] - degree 2, connects to 1 community
+- [[KindRule]] - degree 10, connects to 2 communities
+- [[RoleRule]] - degree 8, connects to 2 communities
+- [[catalogue()]] - degree 3, connects to 1 community
