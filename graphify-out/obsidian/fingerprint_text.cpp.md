@@ -587,7 +587,7 @@ Opening comment:
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
 - [[knots_ok()]] - `contains` [EXTRACTED]
 - [[mm()]] - `contains` [EXTRACTED]
-- [[number()_5]] - `contains` [EXTRACTED]
+- [[number()_4]] - `contains` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
 - [[plain()_1]] - `contains` [EXTRACTED]
 - [[points_text()]] - `contains` [EXTRACTED]
@@ -603,7 +603,7 @@ Opening comment:
 - [[swept_text()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[way()]] - `contains` [EXTRACTED]
 - [[weights_ok()]] - `contains` [EXTRACTED]
 

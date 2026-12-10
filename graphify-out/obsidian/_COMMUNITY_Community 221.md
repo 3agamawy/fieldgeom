@@ -25,9 +25,9 @@ Where its members come from:
 - [[design__1]] - code - src/api/engine.cpp
 - [[faces__3]] - code - src/api/engine.cpp
 - [[formula__1]] - code - src/api/engine.cpp
-- [[mutex_6]] - code
-- [[mutex__7]] - code - src/api/engine.cpp
-- [[span_15]] - code
+- [[mutex_5]] - code
+- [[mutex__6]] - code - src/api/engine.cpp
+- [[span_13]] - code
 - [[threads__4]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,12 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 311]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 54]]
@@ -52,5 +52,5 @@ SORT file.name ASC
 - [[DesignEvaluator]] - degree 15, connects to 4 communities
 - [[dot-eval()_6]] - degree 6, connects to 2 communities
 - [[EvalJobsamples()]] - degree 4, connects to 2 communities
-- [[mutex_6]] - degree 3, connects to 2 communities
+- [[mutex_5]] - degree 3, connects to 2 communities
 - [[dot-range()_3]] - degree 5, connects to 1 community

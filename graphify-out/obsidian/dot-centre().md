@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 179"
 location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_179
 ---
 
 # .centre()
@@ -30,6 +30,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:396](vscode://file/C:/Users/3agamawy
 - [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[uint32_t_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_179

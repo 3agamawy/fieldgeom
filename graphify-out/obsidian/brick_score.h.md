@@ -604,8 +604,8 @@ Opening comment:
 - [[score_pose()]] - `contains` [EXTRACTED]
 - [[score_solid()]] - `contains` [EXTRACTED]
 - [[span_33]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[turn_of()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

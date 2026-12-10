@@ -27,6 +27,6 @@ const std::vector<XFile>& expected_files() { return all_files(); }
 - [[all_files()]] - `calls` [EXTRACTED]
 - [[file_label()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_2]] - `references` [EXTRACTED]
+- [[vector_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_102

@@ -1009,7 +1009,7 @@ Opening comment:
 - [[moved()_1]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
-- [[patches_of()_1]] - `contains` [EXTRACTED]
+- [[patches_of()]] - `contains` [EXTRACTED]
 - [[point_at()_1]] - `contains` [EXTRACTED]
 - [[profile_of()]] - `contains` [EXTRACTED]
 - [[sound()]] - `contains` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 321
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fingerprint]] - code - include/fieldgeom/brep/fingerprint.h
-- [[code_7]] - code - include/fieldgeom/brep/fingerprint.h
-- [[complete_4]] - code - include/fieldgeom/brep/fingerprint.h
-- [[equation]] - code - include/fieldgeom/brep/fingerprint.h
-- [[frame_7]] - code - include/fieldgeom/brep/fingerprint.h
-- [[missing_1]] - code - include/fieldgeom/brep/fingerprint.h
-- [[string_81]] - code
+- [[Radial]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[m_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[r_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[rho_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[up]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 
 ## Top bridge nodes
-- [[Fingerprint]] - degree 8, connects to 2 communities
+- [[Radial]] - degree 7, connects to 2 communities

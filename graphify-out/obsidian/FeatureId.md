@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 238"
+community: "Community 45"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_45
 ---
 
 # FeatureId
@@ -35,7 +35,7 @@ struct FeatureId {
 - [[Status]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[feature_text()]] - `references` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
-- [[v_8]] - `defines` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[v_12]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_45

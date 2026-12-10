@@ -80,7 +80,7 @@ const char* from_spline(const BSplineSurface& b, PatchSurface& out) {
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[cuts_of()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[patches_of()_1]] - `calls` [EXTRACTED]
+- [[patches_of()]] - `calls` [EXTRACTED]
 - [[sound()]] - `calls` [EXTRACTED]
 - [[to_pieces()]] - `calls` [EXTRACTED]
 - [[weighted()]] - `calls` [EXTRACTED]

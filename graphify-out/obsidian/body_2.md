@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "bench/harness.h"
 type: "code"
-community: "Community 217"
-location: "L23"
+community: "Community 259"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_259
 ---
 
 # body
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:23)
+in [[harness.h]] · [bench/harness.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:50)
 
 ```cpp
-  std::vector<brep::brick::Ball> body;   // the tool with its holder
+  std::function<void(Context&)> body;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Motions]] - `defines` [EXTRACTED]
+- [[Benchmark]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_259

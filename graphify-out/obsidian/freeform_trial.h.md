@@ -136,8 +136,8 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
 - [[freeform_trial.cu]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

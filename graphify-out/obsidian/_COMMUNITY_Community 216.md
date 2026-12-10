@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 12
 ---
 
 # Community 216
 
-**Members:** 21 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()_1]] - code - src/step/part21.cpp
-- [[dot-intern()]] - code - src/step/part21.cpp
-- [[dot-link()]] - code - src/step/part21.cpp
-- [[dot-looking_at()]] - code - src/step/part21.cpp
-- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
-- [[dot-operator()()_4]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-settle()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
-- [[NameEq]] - code - src/step/part21.cpp
-- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
-- [[append_utf8()]] - code - src/step/part21.cpp
-- [[int64_t_4]] - code
-- [[is_ignored()]] - code - src/step/part21.cpp
-- [[max_nesting]] - code - include/fieldgeom/step/part21.h
-- [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[string_view_13]] - code
-- [[uint32_t_41]] - code
-- [[uint64_t_21]] - code
+- [[Binary]] - code - include/fieldgeom/step/part21.h
+- [[Derived]] - code - include/fieldgeom/step/part21.h
+- [[Enum]] - code - include/fieldgeom/step/part21.h
+- [[Integer]] - code - include/fieldgeom/step/part21.h
+- [[List_1]] - code - include/fieldgeom/step/part21.h
+- [[Omitted]] - code - include/fieldgeom/step/part21.h
+- [[Other_2]] - code - include/fieldgeom/step/part21.h
+- [[Real]] - code - include/fieldgeom/step/part21.h
+- [[Ref_1]] - code - include/fieldgeom/step/part21.h
+- [[String_112]] - code - include/fieldgeom/step/part21.h
+- [[Typed]] - code - include/fieldgeom/step/part21.h
+- [[ValueKind]] - code - include/fieldgeom/step/part21.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +35,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[parse_exchange_file()]] - degree 8, connects to 5 communities
-- [[dot-Parser()_1]] - degree 6, connects to 4 communities
-- [[ParseLimits]] - degree 6, connects to 3 communities
-- [[dot-run()]] - degree 20, connects to 2 communities
-- [[string_view_13]] - degree 10, connects to 2 communities
+- [[ValueKind]] - degree 13, connects to 2 communities

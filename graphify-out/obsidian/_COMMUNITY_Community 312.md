@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
-- [[at_24]] - code - include/fieldgeom/brep/patch.h
+- [[at_23]] - code - include/fieldgeom/brep/patch.h
 - [[u_4]] - code - include/fieldgeom/brep/patch.h
 - [[uu_1]] - code - include/fieldgeom/brep/patch.h
 - [[uv_2]] - code - include/fieldgeom/brep/patch.h
-- [[v_9]] - code - include/fieldgeom/brep/patch.h
+- [[v_7]] - code - include/fieldgeom/brep/patch.h
 - [[vv_1]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 87]]

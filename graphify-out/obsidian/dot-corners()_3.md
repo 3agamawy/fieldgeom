@@ -66,11 +66,11 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:873](vscode://file/C:/
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
-- [[Face_6]] - `references` [EXTRACTED]
+- [[Face_5]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_normal()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

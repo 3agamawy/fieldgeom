@@ -35,6 +35,6 @@ Part part_of(const std::string& name) {
 - [[TEST()_16]] - `calls` [EXTRACTED]
 - [[parts()]] - `calls` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[string_59]] - `references` [EXTRACTED]
+- [[string_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_254

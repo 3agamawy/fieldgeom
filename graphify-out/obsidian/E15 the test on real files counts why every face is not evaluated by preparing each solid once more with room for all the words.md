@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 92"
+community: "Community 150"
 location: "L217"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_150
 ---
 
 # E15: the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:217](vscode://file/C:/Users/3agamawy/fieldge
 - [[Why the remaining faces are not evaluated 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-_707224ab]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_92
+#graphify/rationale #graphify/EXTRACTED #community/Community_150

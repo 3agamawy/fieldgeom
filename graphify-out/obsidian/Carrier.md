@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 89"
+community: "Community 74"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_74
 ---
 
 # Carrier
@@ -44,7 +44,7 @@ struct Carrier {
 - [[follow()_1]] - `references` [EXTRACTED]
 - [[followed()]] - `references` [EXTRACTED]
 - [[k_6]] - `defines` [EXTRACTED]
-- [[kind_30]] - `defines` [EXTRACTED]
+- [[kind_28]] - `defines` [EXTRACTED]
 - [[meet()_1]] - `references` [EXTRACTED]
 - [[normal()]] - `references` [EXTRACTED]
 - [[outline()_1]] - `references` [EXTRACTED]
@@ -57,4 +57,4 @@ struct Carrier {
 - [[touching_point()]] - `references` [EXTRACTED]
 - [[value()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_74

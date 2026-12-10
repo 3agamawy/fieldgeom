@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 234"
-location: "L89"
+community: "Community 261"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_261
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:89)
+in [[curves.h]] · [src/boundary/curves.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:48)
 
 ```cpp
-  Kind kind = Kind::Union;
+  brep::CurveKind kind = brep::CurveKind::Line;  // line, circle, ellipse, or B-spline when fitted
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_261

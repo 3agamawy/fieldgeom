@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 360"
-location: "L29"
+community: "Community 203"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_360
+  - community/Community_203
 ---
 
 # Kind
@@ -14,19 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:29)
+`fg::brep::brick::Kind` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:48)
 
 ```cpp
-  enum Kind { kPlane, kCylinder, kCone, kBall, kRing } kind;
+enum Kind : std::uint32_t {
+  kPlane = 1,
+  kCylinder,
+  kSphere,
+  kCone,
+  kTorus,
+  kLine,
+  kCircle,
+  kPoint,
+  kRedo,  // a box with something in it that float32 cannot answer: near it the point is redone
+  kDark,  // a box around a face that nobody can evaluate: near it nothing is known
+  kPatch  // a part of a freeform face (brick_patch.h)
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `defines` [EXTRACTED]
-- [[kBall]] - `case_of` [EXTRACTED]
-- [[kCone_1]] - `case_of` [EXTRACTED]
-- [[kCylinder_1]] - `case_of` [EXTRACTED]
-- [[kPlane_1]] - `case_of` [EXTRACTED]
-- [[kRing]] - `case_of` [EXTRACTED]
+- [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[kCircle]] - `case_of` [EXTRACTED]
+- [[kCone]] - `case_of` [EXTRACTED]
+- [[kCylinder]] - `case_of` [EXTRACTED]
+- [[kDark]] - `case_of` [EXTRACTED]
+- [[kLine]] - `case_of` [EXTRACTED]
+- [[kPatch]] - `case_of` [EXTRACTED]
+- [[kPlane]] - `case_of` [EXTRACTED]
+- [[kPoint]] - `case_of` [EXTRACTED]
+- [[kRedo]] - `case_of` [EXTRACTED]
+- [[kSphere]] - `case_of` [EXTRACTED]
+- [[kTorus]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_360
+#graphify/code #graphify/EXTRACTED #community/Community_203

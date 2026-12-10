@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 12
 ---
 
 # Community 219
 
-**Members:** 31 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,37 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
-- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
-- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
-- [[Graphadd()]] - code - src/graph/graph.cpp
-- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
-- [[Graphadd_param()]] - code - src/graph/graph.cpp
-- [[Graphfind()]] - code - src/graph/graph.cpp
-- [[Graphrestore()]] - code - src/graph/graph.cpp
-- [[Graphvalidate()]] - code - src/graph/graph.cpp
-- [[Graphwith_node()]] - code - src/graph/graph.cpp
-- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
-- [[Kind_14]] - code
-- [[KindInfo]] - code - src/graph/graph.cpp
-- [[Node_8]] - code
-- [[args]] - code - src/graph/graph.cpp
-- [[check_node()]] - code - src/graph/graph.cpp
-- [[describe()_1]] - code - src/graph/graph.cpp
-- [[error()]] - code - src/graph/graph.cpp
-- [[graph.cpp]] - code - src/graph/graph.cpp
-- [[info()]] - code - src/graph/graph.cpp
-- [[initializer_list_1]] - code
-- [[is_boolean()]] - code - src/graph/graph.cpp
-- [[kind_name()]] - code - src/graph/graph.cpp
-- [[max_inputs]] - code - src/graph/graph.cpp
-- [[min_inputs]] - code - src/graph/graph.cpp
-- [[name_20]] - code - src/graph/graph.cpp
-- [[span_14]] - code
-- [[string_44]] - code
-- [[string_view_14]] - code
-- [[supported]] - code - src/graph/graph.cpp
-- [[vector_49]] - code
+- [[Tally_2]] - code - tests/bricks_test.cpp
+- [[compare()]] - code - tests/bricks_test.cpp
+- [[in_gaps]] - code - tests/bricks_test.cpp
+- [[points_9]] - code - tests/bricks_test.cpp
+- [[redone]] - code - tests/bricks_test.cpp
+- [[report()_1]] - code - tests/bricks_test.cpp
+- [[string_50]] - code
+- [[unknown_4]] - code - tests/bricks_test.cpp
+- [[used_2]] - code - tests/bricks_test.cpp
+- [[worst_bound]] - code - tests/bricks_test.cpp
+- [[worst_error]] - code - tests/bricks_test.cpp
+- [[wrong_2]] - code - tests/bricks_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,19 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 35]]
-- 8 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 234]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 349]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[graph.cpp]] - degree 27, connects to 6 communities
-- [[Graphrestore()]] - degree 8, connects to 4 communities
-- [[check_node()]] - degree 10, connects to 3 communities
-- [[Graphvalidate()]] - degree 12, connects to 2 communities
-- [[Graphadd()]] - degree 9, connects to 2 communities
+- [[compare()]] - degree 7, connects to 4 communities
+- [[report()_1]] - degree 5, connects to 3 communities
+- [[Tally_2]] - degree 12, connects to 2 communities

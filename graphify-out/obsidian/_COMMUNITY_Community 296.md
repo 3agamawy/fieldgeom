@@ -20,9 +20,9 @@ Where its members come from:
 - [[gx_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gy_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gz_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[solid_7]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[solid_8]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[state_7]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[value_6]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[value_5]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 

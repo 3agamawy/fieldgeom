@@ -37,7 +37,7 @@ Where its members come from:
 - [[n]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n0]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_5]] - code - include/fieldgeom/brep/brick_parts.h
 - [[o]] - code - include/fieldgeom/brep/brick_parts.h
 - [[off]] - code - include/fieldgeom/brep/brick_parts.h
 - [[radius]] - code - include/fieldgeom/brep/brick_parts.h

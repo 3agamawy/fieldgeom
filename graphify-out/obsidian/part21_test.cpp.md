@@ -831,9 +831,9 @@ Opening comment:
 - [[many_instances()]] - `contains` [EXTRACTED]
 - [[parse()_1]] - `contains` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[wrap()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

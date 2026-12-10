@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 342
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_29]] - code
-- [[Model_23]] - code
-- [[Surface_19]] - code
-- [[brepmodel.cpp]] - code - src/brep/model.cpp
-- [[is_exact()]] - code - src/brep/model.cpp
-- [[is_freeform()]] - code - src/brep/model.cpp
+- [[Level_1]] - code - include/fieldgeom/core/json.h
+- [[empty]] - code - include/fieldgeom/core/json.h
+- [[one_line]] - code - include/fieldgeom/core/json.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[is_exact()]] - degree 13, connects to 4 communities
-- [[is_freeform()]] - degree 9, connects to 4 communities
-- [[brepmodel.cpp]] - degree 5, connects to 3 communities
+- [[Level_1]] - degree 3, connects to 1 community

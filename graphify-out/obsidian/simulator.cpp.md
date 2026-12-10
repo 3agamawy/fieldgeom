@@ -474,7 +474,7 @@ Opening comment:
 - [[dot-prepare()]] - `contains` [EXTRACTED]
 - [[dot-run()_1]] - `contains` [EXTRACTED]
 - [[dot-simulate()_1]] - `contains` [EXTRACTED]
-- [[Clock_5]] - `contains` [EXTRACTED]
+- [[Clock_6]] - `contains` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[Version_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]

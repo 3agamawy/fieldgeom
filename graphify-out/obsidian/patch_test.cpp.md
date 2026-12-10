@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_87
 ---
 
 # patch_test.cpp
@@ -1233,7 +1233,7 @@ Opening comment:
 - [[As]] - `contains` [EXTRACTED]
 - [[Body]] - `contains` [EXTRACTED]
 - [[FreeformTwin]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[TEST()_24]] - `contains` [EXTRACTED]
 - [[TEST_P()_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -1261,10 +1261,10 @@ Opening comment:
 - [[rewrite()]] - `contains` [EXTRACTED]
 - [[sheet()]] - `contains` [EXTRACTED]
 - [[some_knots()]] - `contains` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[to_points()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[wavy_block()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_87

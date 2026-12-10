@@ -34,7 +34,7 @@ void note(Status& s, State state, std::string what, std::string where, std::stri
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[dot-of()_1]] - `calls` [EXTRACTED]
 - [[State_8]] - `references` [EXTRACTED]
-- [[Status_9]] - `references` [EXTRACTED]
+- [[Status_8]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[rank()]] - `calls` [EXTRACTED]
 - [[string_83]] - `references` [EXTRACTED]

@@ -39,9 +39,9 @@ struct Slot {
 - [[neg_of()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_7]] - `references` [EXTRACTED]
+- [[run()_6]] - `references` [EXTRACTED]
 - [[took_b]] - `defines` [EXTRACTED]
-- [[uint32_t_71]] - `references` [EXTRACTED]
+- [[uint32_t_70]] - `references` [EXTRACTED]
 - [[upper_ok_2]] - `defines` [EXTRACTED]
 - [[winner]] - `defines` [EXTRACTED]
 

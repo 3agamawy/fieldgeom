@@ -32,12 +32,12 @@ Where its members come from:
 - [[detail_1]] - code - include/fieldgeom/io/importer.h
 - [[extensions]] - code - include/fieldgeom/io/importer.h
 - [[format]] - code - include/fieldgeom/io/importer.h
-- [[int32_t]] - code
+- [[int32_t_1]] - code
 - [[lines]] - code - include/fieldgeom/io/importer.h
-- [[name_10]] - code - include/fieldgeom/io/importer.h
 - [[name_11]] - code - include/fieldgeom/io/importer.h
 - [[name_12]] - code - include/fieldgeom/io/importer.h
 - [[name_13]] - code - include/fieldgeom/io/importer.h
+- [[name_14]] - code - include/fieldgeom/io/importer.h
 - [[originating_system]] - code - include/fieldgeom/io/importer.h
 - [[part_5]] - code - include/fieldgeom/io/importer.h
 - [[path_4]] - code - include/fieldgeom/io/importer.h
@@ -47,12 +47,12 @@ Where its members come from:
 - [[schemas]] - code - include/fieldgeom/io/importer.h
 - [[source]] - code - include/fieldgeom/io/importer.h
 - [[source_1]] - code - include/fieldgeom/io/importer.h
-- [[string_13]] - code
+- [[string_16]] - code
 - [[time_stamp]] - code - include/fieldgeom/io/importer.h
 - [[to_parent]] - code - include/fieldgeom/io/importer.h
 - [[to_root]] - code - include/fieldgeom/io/importer.h
-- [[uint32_t_14]] - code
-- [[vector_19]] - code
+- [[uint32_t_15]] - code
+- [[vector_21]] - code
 - [[version_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
@@ -63,7 +63,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 87]]
+- 7 edges to [[_COMMUNITY_Community 92]]
 - 6 edges to [[_COMMUNITY_Community 50]]
 - 3 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 170]]
@@ -71,9 +71,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 77]]
 - 2 edges to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 265]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 262]]
 
 ## Top bridge nodes

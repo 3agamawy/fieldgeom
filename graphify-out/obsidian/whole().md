@@ -50,7 +50,7 @@ double whole(fg::gpu::BrickEngine& engine, const Case& c, bool table,
 - [[compare()_2]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[span_30]] - `references` [EXTRACTED]
-- [[string_100]] - `references` [EXTRACTED]
-- [[vector_112]] - `references` [EXTRACTED]
+- [[string_101]] - `references` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

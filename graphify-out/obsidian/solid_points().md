@@ -53,10 +53,10 @@ inline std::vector<Vec3> solid_points(const brep::Model& m, const FaceCloud& clo
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceCloud]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_13]] - `references` [EXTRACTED]
 - [[TEST()_34]] - `calls` [INFERRED]
 - [[TEST()_23]] - `calls` [INFERRED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[TEST()_25]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
@@ -64,6 +64,6 @@ inline std::vector<Vec3> solid_points(const brep::Model& m, const FaceCloud& clo
 - [[expect_honest()]] - `calls` [INFERRED]
 - [[mt19937_64_3]] - `references` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

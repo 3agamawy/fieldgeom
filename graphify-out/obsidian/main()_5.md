@@ -1,12 +1,12 @@
 ---
-source_file: "bench/main.cpp"
+source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 303"
-location: "L77"
+community: "Community 225"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_303
+  - community/Community_225
 ---
 
 # main()
@@ -14,23 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[benchmain.cpp]] · [bench/main.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/main.cpp:77)
+in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:122)
 
 ```cpp
 int main(int argc, char** argv) {
-  fg::bench::Registry registry;
-  // Benchmarks are added here, one registry.add(...) call each.
-  registry.add("p2.probe.bracket", [](fg::bench::Context& c) { probe_model(c, "bracket.stp"); });
-  registry.add("p2.probe.assembly",
-               [](fg::bench::Context& c) { probe_model(c, "assembly_nauo.stp"); });
-  return fg::bench::run(registry, argc, argv);
+  std::size_t count = 20000;
+  for (int i = 1; i < argc; ++i) {
+    if (std::strcmp(argv[i], "--points") == 0 && i + 1 < argc) {
+      count = static_cast<std::size_t>(std::atoll(argv[++i]));
+    } else {
+      look(argv[i], count);
+    }
+  }
+  return 0;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_2]] - `calls` [INFERRED]
-- [[benchmain.cpp]] - `contains` [EXTRACTED]
-- [[probe_model()]] - `calls` [EXTRACTED]
+- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_303
+#graphify/code #graphify/EXTRACTED #community/Community_225

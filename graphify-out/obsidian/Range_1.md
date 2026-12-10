@@ -30,8 +30,8 @@ struct Range {
 
 ## Connections
 - [[dot-add()_6]] - `method` [EXTRACTED]
-- [[hi_7]] - `defines` [EXTRACTED]
-- [[lo_7]] - `defines` [EXTRACTED]
+- [[hi_6]] - `defines` [EXTRACTED]
+- [[lo_6]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

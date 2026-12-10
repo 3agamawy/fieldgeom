@@ -28,6 +28,6 @@ ScenePtr scene_of(const std::string& file) {
 - [[TEST()_34]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[string_105]] - `references` [EXTRACTED]
+- [[string_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

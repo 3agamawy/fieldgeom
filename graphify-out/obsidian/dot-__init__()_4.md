@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/__init__.py"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 161"
-location: "L89"
+community: "Community 173"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_173
 ---
 
 # .__init__()
@@ -14,26 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:89](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:89)
+in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
 
 ```python
-    def __init__(self, handle):
-        self._handle = handle
-        box = np.zeros(6)
-        text = c.create_string_buffer(_ROOM)
-        length = _lib.fg_scene_about(handle, box.ctypes.data, text, _ROOM)
-        if length >= _ROOM:
-            text = c.create_string_buffer(length + 1)
-            _lib.fg_scene_about(handle, box.ctypes.data, text, length + 1)
-        about = json.loads(_said(text))
-        self.box = box.reshape(2, 3)
-        self.is_design = about["design"]
-        self.sizes = about["sizes"]
+    def __init__(self, name):
+        self.name = name
+        self.supertypes = []
+        self.own = []        # (attribute name, optional flag, type text)
+        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene_2]] - `method` [EXTRACTED]
-- [[_said()]] - `calls` [EXTRACTED]
+- [[Entity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/Community_173

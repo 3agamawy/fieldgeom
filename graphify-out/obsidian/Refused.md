@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 87"
+community: "Community 344"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_344
 ---
 
 # Refused
@@ -26,7 +26,7 @@ struct Refused {
 
 ## Connections
 - [[curves.h]] - `contains` [EXTRACTED]
-- [[string_109]] - `references` [EXTRACTED]
+- [[string_85]] - `references` [EXTRACTED]
 - [[why_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_344

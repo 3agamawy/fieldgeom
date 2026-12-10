@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/source.cpp"
 type: "code"
-community: "Community 361"
+community: "Community 169"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_361
+  - community/Community_169
 ---
 
 # FileSource::FileSource()
@@ -50,6 +50,6 @@ FileSource::FileSource(const std::string& path) : name_(path) {
 
 ## Connections
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[string_86]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_361
+#graphify/code #graphify/EXTRACTED #community/Community_169

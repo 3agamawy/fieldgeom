@@ -37,8 +37,8 @@ std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables& table
 - [[Tables_2]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
-- [[size_t_7]] - `references` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 - [[unique_ptr_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

@@ -103,9 +103,9 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
 
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_13]] - `references` [EXTRACTED]
 - [[TEST()_34]] - `calls` [INFERRED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[load()_2]] - `calls` [INFERRED]
@@ -114,7 +114,7 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
 - [[make_case()]] - `calls` [INFERRED]
 - [[on_twin_surface()]] - `calls` [EXTRACTED]
 - [[surface_point()]] - `calls` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

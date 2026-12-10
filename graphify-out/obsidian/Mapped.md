@@ -32,7 +32,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `defines` [EXTRACTED]
 - [[Readerplacement_from_mapped_item()]] - `references` [EXTRACTED]
 - [[child_group]] - `defines` [EXTRACTED]
@@ -43,6 +43,6 @@ tags:
 - [[origin_3]] - `defines` [EXTRACTED]
 - [[parent_group]] - `defines` [EXTRACTED]
 - [[rep]] - `defines` [EXTRACTED]
-- [[uint32_t_72]] - `references` [EXTRACTED]
+- [[uint32_t_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

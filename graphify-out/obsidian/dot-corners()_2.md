@@ -36,8 +36,8 @@ in [[formula.cpp]] · [src/compile/formula.cpp:176](vscode://file/C:/Users/3agam
 - [[dot-rounded()]] - `calls` [EXTRACTED]
 - [[dot-slot()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_13]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[size_t_27]] - `references` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-along()]] - code - src/boundary/curves.h
-- [[dot-at()]] - code - src/boundary/curves.h
-- [[dot-faces()]] - code - src/boundary/table.cpp
-- [[dot-hold_against_the_formula()]] - code - src/boundary/table.cpp
-- [[dot-inside()_1]] - code - src/boundary/table.cpp
-- [[dot-matters()]] - code - src/boundary/table.cpp
-- [[dot-radius()]] - code - src/boundary/curves.h
-- [[dot-speed()]] - code - src/boundary/curves.h
-- [[dot-stretch()]] - code - src/boundary/table.cpp
-- [[dot-stretches()]] - code - src/boundary/table.cpp
-- [[Carrier]] - code - src/boundary/curves.h
-- [[FaceSet_21]] - code
-- [[big_3]] - code - src/boundary/curves.h
-- [[common_point()]] - code - src/boundary/curves.cpp
-- [[crossings()_1]] - code - src/boundary/curves.cpp
-- [[f_4]] - code - src/boundary/curves.h
-- [[grown()_3]] - code - src/boundary/table.cpp
-- [[k_6]] - code - src/boundary/curves.h
-- [[kind_30]] - code - src/boundary/curves.h
-- [[normal()]] - code - src/boundary/curves.cpp
-- [[overlap()]] - code - src/boundary/table.cpp
-- [[r_6]] - code - src/boundary/curves.h
-- [[roundness()]] - code - src/boundary/curves.cpp
-- [[settle()_2]] - code - src/boundary/curves.cpp
-- [[solve()]] - code - src/boundary/curves.cpp
-- [[touching_point()]] - code - src/boundary/curves.cpp
-- [[value()_1]] - code - src/boundary/curves.cpp
+- [[dot-build()_3]] - code - src/graph/fingerprint.cpp
+- [[dot-comment()]] - code - src/graph/fingerprint.cpp
+- [[dot-is_sum()]] - code - src/graph/fingerprint.cpp
+- [[dot-leaf()_1]] - code - src/graph/fingerprint.cpp
+- [[dot-write()_1]] - code - src/graph/fingerprint.cpp
+- [[Builder_3]] - code - src/graph/fingerprint.cpp
+- [[Node_22]] - code
+- [[Writer]] - code - src/graph/fingerprint.cpp
+- [[along()_2]] - code - src/graph/fingerprint.cpp
+- [[fingerprint()_2]] - code - src/graph/fingerprint.cpp
+- [[frame_of()_3]] - code - src/graph/fingerprint.cpp
+- [[from_axis()]] - code - src/graph/fingerprint.cpp
+- [[graphfingerprint.cpp]] - code - src/graph/fingerprint.cpp
+- [[inside()_3]] - code - src/graph/fingerprint.cpp
+- [[most()_1]] - code - src/graph/fingerprint.cpp
+- [[no_cone]] - code - src/graph/fingerprint.cpp
+- [[number()_7]] - code - src/graph/fingerprint.cpp
+- [[out_7]] - code - src/graph/fingerprint.cpp
+- [[pieces_9]] - code - src/graph/fingerprint.cpp
+- [[place_text()]] - code - src/graph/fingerprint.cpp
+- [[plus()]] - code - src/graph/fingerprint.cpp
+- [[size_t_54]] - code
+- [[solids_11]] - code - src/graph/fingerprint.cpp
+- [[squared()]] - code - src/graph/fingerprint.cpp
+- [[string_109]] - code
+- [[too_many]] - code - src/graph/fingerprint.cpp
+- [[turned()_2]] - code - src/graph/fingerprint.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,21 +50,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 74]]
-- 29 edges to [[_COMMUNITY_Community 20]]
-- 14 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 278]]
-- 4 edges to [[_COMMUNITY_Community 261]]
-- 4 edges to [[_COMMUNITY_Community 322]]
+- 14 edges to [[_COMMUNITY_Community 224]]
+- 6 edges to [[_COMMUNITY_Community 320]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 201]]
 
 ## Top bridge nodes
-- [[Carrier]] - degree 27, connects to 6 communities
-- [[dot-hold_against_the_formula()]] - degree 15, connects to 4 communities
-- [[dot-at()]] - degree 10, connects to 4 communities
-- [[value()_1]] - degree 17, connects to 3 communities
-- [[crossings()_1]] - degree 15, connects to 3 communities
+- [[graphfingerprint.cpp]] - degree 28, connects to 6 communities
+- [[fingerprint()_2]] - degree 11, connects to 3 communities
+- [[dot-build()_3]] - degree 9, connects to 3 communities
+- [[frame_of()_3]] - degree 6, connects to 2 communities
+- [[inside()_3]] - degree 6, connects to 2 communities

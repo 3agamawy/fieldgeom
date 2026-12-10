@@ -34,17 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 169]]
+- 6 edges to [[_COMMUNITY_Community 169]]
 - 3 edges to [[_COMMUNITY_Community 259]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 295]]
-- 1 edge to [[_COMMUNITY_Community 329]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[CMakeLists.txt]] - degree 7, connects to 3 communities
+- [[CMakeLists.txt]] - degree 7, connects to 4 communities
 - [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
 - [[version.cpp]] - degree 5, connects to 2 communities
 - [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities

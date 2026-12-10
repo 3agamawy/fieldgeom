@@ -813,7 +813,7 @@ Opening comment:
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[local()]] - `contains` [EXTRACTED]
-- [[nearest_on()_1]] - `contains` [EXTRACTED]
+- [[nearest_on()]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `contains` [EXTRACTED]
 - [[nearest_on_line()]] - `contains` [EXTRACTED]
@@ -828,6 +828,6 @@ Opening comment:
 - [[roots()]] - `contains` [EXTRACTED]
 - [[start_of()]] - `contains` [EXTRACTED]
 - [[stretch_box()]] - `contains` [EXTRACTED]
-- [[turned()_2]] - `contains` [EXTRACTED]
+- [[turned()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

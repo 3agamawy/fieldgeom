@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 48"
-location: "L42"
+community: "Community 334"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_334
 ---
 
 # unknown
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:42)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:65)
 
 ```cpp
-  std::size_t unknown = 0;
+  std::uint32_t unknown = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_2]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_334

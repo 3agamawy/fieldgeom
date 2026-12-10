@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 30
 ---
 
 # Community 24
 
-**Members:** 14 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_17]] - code
-- [[Loop_4]] - code
-- [[LoopPoints]] - code - tests/brep_support.h
-- [[Model_14]] - code
-- [[Surface_13]] - code
-- [[brep_support.h]] - code - tests/brep_support.h
-- [[chart()]] - code - tests/brep_support.h
-- [[face_loops()]] - code - tests/brep_support.h
-- [[loop_points()]] - code - tests/brep_support.h
-- [[surface_point()]] - code - tests/brep_support.h
-- [[to_boundary()]] - code - tests/brep_support.h
-- [[vector_54]] - code
-- [[winding()]] - code - tests/brep_support.h
-- [[with_unevaluated_splines()]] - code - tests/brep_support.h
+- [[dot-Array()_2]] - code - src/brep/bricks_build.cpp
+- [[dot-OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[dot-all()]] - code - src/brep/bricks_build.cpp
+- [[dot-copy()_2]] - code - src/brep/bricks_build.cpp
+- [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
+- [[dot-grow()_2]] - code - src/brep/bricks_build.cpp
+- [[dot-ok()]] - code - src/brep/bricks_build.cpp
+- [[dot-put()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-read()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-resize()]] - code - src/brep/bricks_build.cpp
+- [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
+- [[dot-~OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[Array_1]] - code - src/brep/bricks_build.cpp
+- [[OnThreads]] - code - src/brep/bricks_build.cpp
+- [[busy_]] - code - src/brep/bricks_build.cpp
+- [[condition_variable]] - code
+- [[done_]] - code - src/brep/bricks_build.cpp
+- [[job_]] - code - src/brep/bricks_build.cpp
+- [[mutex_6]] - code
+- [[mutex__7]] - code - src/brep/bricks_build.cpp
+- [[pool_]] - code - src/brep/bricks_build.cpp
+- [[round__1]] - code - src/brep/bricks_build.cpp
+- [[start_]] - code - src/brep/bricks_build.cpp
+- [[stop_]] - code - src/brep/bricks_build.cpp
+- [[string_58]] - code
+- [[thread_1]] - code
+- [[uint64_t_21]] - code
+- [[v_]] - code - src/brep/bricks_build.cpp
+- [[vector_53]] - code
+- [[why__2]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,25 +53,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 175]]
-- 15 edges to [[_COMMUNITY_Community 225]]
-- 8 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 258]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 7 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 342]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[brep_support.h]] - degree 52, connects to 10 communities
-- [[Model_14]] - degree 12, connects to 6 communities
-- [[winding()]] - degree 13, connects to 3 communities
-- [[to_boundary()]] - degree 10, connects to 3 communities
-- [[with_unevaluated_splines()]] - degree 5, connects to 3 communities
+- [[OnThreads]] - degree 29, connects to 4 communities
+- [[vector_53]] - degree 13, connects to 3 communities
+- [[dot-resize()]] - degree 4, connects to 2 communities
+- [[Array_1]] - degree 9, connects to 1 community
+- [[dot-grow()_2]] - degree 3, connects to 1 community

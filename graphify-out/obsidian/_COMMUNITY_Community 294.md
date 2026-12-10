@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 294
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
 - [[ReaderFuzz]] - code
 - [[TEST()_19]] - code - tests/reader_fuzz_test.cpp
 - [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
@@ -22,8 +21,8 @@ Where its members come from:
 - [[corrupt()]] - code - tests/reader_fuzz_test.cpp
 - [[mt19937_64_6]] - code
 - [[read_file()_5]] - code - tests/reader_fuzz_test.cpp
-- [[size_t_38]] - code
-- [[string_74]] - code
+- [[size_t_39]] - code
+- [[string_76]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,16 +33,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[dot-has_errors()]] - degree 8, connects to 6 communities
-- [[TEST()_19]] - degree 6, connects to 1 community
+- [[TEST()_19]] - degree 6, connects to 2 communities
 - [[corrupt()]] - degree 5, connects to 1 community
 - [[below()]] - degree 4, connects to 1 community
 - [[read_file()_5]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 128"
+community: "Community 144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_144
 ---
 
 # Surface
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[spline_surface()]] - `references` [EXTRACTED]
+- [[view_slices_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_144

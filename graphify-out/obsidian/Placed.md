@@ -34,7 +34,7 @@ struct Placed {
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[path_4]] - `defines` [EXTRACTED]
 - [[to_root]] - `defines` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

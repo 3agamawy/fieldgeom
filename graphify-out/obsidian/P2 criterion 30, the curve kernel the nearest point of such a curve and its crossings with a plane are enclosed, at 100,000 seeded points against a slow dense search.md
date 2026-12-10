@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 167"
+community: "Community 150"
 location: "L283"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_150
 ---
 
 # P2 criterion 30, the curve kernel: the nearest point of such a curve and its crossings with a plane are enclosed, at 100,000 seeded points against a slow dense search
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:283](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Criterion 30 passes on both compilers with the same numbers 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure]] - `references` [EXTRACTED]
 - [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_167
+#graphify/concept #graphify/EXTRACTED #community/Community_150

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 92"
+community: "Community 169"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_169
 ---
 
 # cstdio
@@ -18,7 +18,6 @@ tags:
 
 ## Connections
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
-- [[census.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
@@ -46,4 +45,4 @@ tags:
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_92
+#graphify/concept #graphify/EXTRACTED #community/Community_169

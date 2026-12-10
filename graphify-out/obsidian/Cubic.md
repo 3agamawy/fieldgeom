@@ -32,6 +32,6 @@ tags:
 - [[dot-spread()]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[c_2]] - `defines` [EXTRACTED]
+- [[c_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

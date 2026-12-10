@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 11
 ---
 
 # Community 222
 
-**Members:** 18 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval_1]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_13]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_2]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[g_3]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_11]] - code - tests/eval_test.cpp
+- [[AMovedSphereAnswersInWorldCoordinates]] - code
+- [[AScaleAboveAnOffsetScalesItsDistance]] - code
+- [[Compile]] - code
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
+- [[RefusesAFrameThatIsNotRigid]] - code
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
+- [[TEST()_14]] - code - tests/compile_test.cpp
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,12 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 115]]
 - 2 edges to [[_COMMUNITY_Community 258]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 20, connects to 4 communities
-- [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()_1]] - degree 3, connects to 1 community
+- [[TEST()_14]] - degree 19, connects to 5 communities

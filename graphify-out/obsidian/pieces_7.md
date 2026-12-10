@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 6"
-location: "L466"
+community: "Community 61"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_61
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:466](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:466)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:36)
 
 ```cpp
-  std::size_t pieces;
+  std::uint32_t pieces = 0;             // groups of faces joined through shared edges
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Undo]] - `defines` [EXTRACTED]
+- [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_61

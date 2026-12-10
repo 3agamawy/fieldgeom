@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 270"
+community: "Community 277"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_270
+  - community/Community_277
 ---
 
 # freeform_trial.cu
@@ -507,13 +507,13 @@ Opening comment:
 - [[cross()_3]] - `contains` [EXTRACTED]
 - [[cross2()]] - `contains` [EXTRACTED]
 - [[cuda_runtime]] - `imports` [EXTRACTED]
-- [[dot()_4]] - `contains` [EXTRACTED]
-- [[evaluate()_2]] - `contains` [EXTRACTED]
+- [[dot()_3]] - `contains` [EXTRACTED]
+- [[evaluate()_1]] - `contains` [EXTRACTED]
 - [[freeform_trial.h]] - `imports` [EXTRACTED]
 - [[inside()_2]] - `contains` [EXTRACTED]
-- [[look()]] - `contains` [EXTRACTED]
+- [[look()_1]] - `contains` [EXTRACTED]
 - [[operator-()]] - `contains` [EXTRACTED]
 - [[search()]] - `contains` [EXTRACTED]
-- [[since()_5]] - `contains` [EXTRACTED]
+- [[since()_6]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_270
+#graphify/code #graphify/EXTRACTED #community/Community_277

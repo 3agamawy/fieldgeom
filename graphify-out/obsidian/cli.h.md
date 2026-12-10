@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.h"
 type: "code"
-community: "Community 92"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_38
 ---
 
 # cli.h
@@ -66,7 +66,7 @@ Opening comment:
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[fgmain.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_38

@@ -80,6 +80,6 @@ Opening comment:
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_pieces.cpp]] - `imports` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

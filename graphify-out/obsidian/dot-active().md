@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 240"
+community: "Community 28"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_28
 ---
 
 # .active()
@@ -33,4 +33,4 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:233](vscode://file/C:
 - [[Finder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 283"
-location: "L29"
+community: "Community 27"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_27
 ---
 
 # box
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:29)
+in [[compile.cpp]] · [src/compile/compile.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:136)
 
 ```cpp
-  bool rational = false;  // false: every weight is exactly 1
-  Box3 box;               // contains the piece
+  Box3 box = Box3::everything();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece]] - `defines` [EXTRACTED]
+- [[Slot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_283
+#graphify/code #graphify/EXTRACTED #community/Community_27

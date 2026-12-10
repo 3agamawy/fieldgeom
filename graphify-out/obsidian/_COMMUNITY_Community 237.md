@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[XDiag]] - code - tests/reader_test.cpp
 - [[code_2]] - code - tests/reader_test.cpp
-- [[id_11]] - code - tests/reader_test.cpp
+- [[id_10]] - code - tests/reader_test.cpp
 - [[line_2]] - code - tests/reader_test.cpp
 - [[n_1]] - code - tests/reader_test.cpp
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
 - [[XDiag]] - degree 8, connects to 4 communities

@@ -23,18 +23,18 @@ Where its members come from:
 - [[complete_5]] - code - include/fieldgeom/io/report.h
 - [[edges_7]] - code - apps/fg/view.h
 - [[edges_not_drawn]] - code - apps/fg/view.h
-- [[html_text()_1]] - code - apps/fg/view.cpp
+- [[html_text()]] - code - apps/fg/view.cpp
 - [[instances_4]] - code - apps/fg/view.h
 - [[instances_complete]] - code - apps/fg/view.h
 - [[placed_parts]] - code - include/fieldgeom/io/report.h
 - [[segments]] - code - apps/fg/view.h
-- [[solids_11]] - code - include/fieldgeom/io/report.h
-- [[string_107]] - code
-- [[string_view_36]] - code
+- [[solids_10]] - code - include/fieldgeom/io/report.h
+- [[string_106]] - code
+- [[string_view_35]] - code
 - [[tight]] - code - include/fieldgeom/io/report.h
 - [[total_3]] - code - include/fieldgeom/io/report.h
-- [[uint64_t_45]] - code
-- [[vector_116]] - code
+- [[uint64_t_44]] - code
+- [[vector_110]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
 
@@ -47,19 +47,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 78]]
 - 2 edges to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 295]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
-- [[view_page()]] - degree 12, connects to 6 communities
+- [[view_page()]] - degree 12, connects to 5 communities
 - [[ModelExtent]] - degree 18, connects to 3 communities
 - [[view_model_json()]] - degree 9, connects to 3 communities
 - [[ViewStats]] - degree 11, connects to 2 communities
-- [[html_text()_1]] - degree 4, connects to 1 community
+- [[html_text()]] - degree 4, connects to 1 community

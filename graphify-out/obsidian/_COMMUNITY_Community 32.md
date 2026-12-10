@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 47
 ---
 
 # Community 32
 
-**Members:** 46 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,6 +18,7 @@ Where its members come from:
 - [[dot-add_once()]] - code - include/fieldgeom/core/diagnostic.h
 - [[dot-by_code()]] - code - include/fieldgeom/core/diagnostic.h
 - [[dot-count()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
 - [[dot-total()]] - code - include/fieldgeom/core/diagnostic.h
 - [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
 - [[Counts]] - code - include/fieldgeom/core/diagnostic.h
@@ -46,20 +47,20 @@ Where its members come from:
 - [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
 - [[message_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[size_t_39]] - code
-- [[size_t_40]] - code
+- [[size_t_41]] - code
+- [[size_t_42]] - code
 - [[string_79]] - code
 - [[string_80]] - code
-- [[string_view_25]] - code
+- [[string_view_23]] - code
 - [[to_string()_1]] - code - src/core/diagnostic.cpp
 - [[total_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[total_2]] - code - include/fieldgeom/core/diagnostic.h
 - [[totals_]] - code - include/fieldgeom/core/diagnostic.h
 - [[uint32_t_60]] - code
 - [[uint32_t_61]] - code
+- [[uint64_t_30]] - code
 - [[uint64_t_31]] - code
-- [[uint64_t_32]] - code
-- [[vector_84]] - code
+- [[vector_78]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,42 +72,45 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 59]]
 - 5 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 92]]
 - 4 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 219]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 0]]
 - 3 edges to [[_COMMUNITY_Community 151]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 201]]
 - 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 2 edges to [[_COMMUNITY_Community 355]]
 - 2 edges to [[_COMMUNITY_Community 287]]
-- 2 edges to [[_COMMUNITY_Community 216]]
-- 2 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 295]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Diagnostics]] - degree 62, connects to 25 communities
+- [[Diagnostics]] - degree 62, connects to 22 communities
 - [[Diagnostic]] - degree 25, connects to 7 communities
-- [[dot-total()]] - degree 8, connects to 4 communities
+- [[dot-has_errors()]] - degree 8, connects to 6 communities
 - [[diagnostic.cpp]] - degree 9, connects to 3 communities
-- [[Severity]] - degree 10, connects to 2 communities
+- [[dot-total()]] - degree 8, connects to 3 communities

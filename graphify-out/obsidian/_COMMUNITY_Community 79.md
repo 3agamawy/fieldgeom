@@ -29,15 +29,15 @@ Where its members come from:
 - [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
 - [[complete_6]] - code - include/fieldgeom/core/distance_class.h
 - [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
-- [[inside_3]] - code - include/fieldgeom/core/distance_class.h
+- [[inside_2]] - code - include/fieldgeom/core/distance_class.h
 - [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
 - [[map_10]] - code
 - [[memo_]] - code - src/graph/graph.cpp
 - [[no_promise()]] - code - src/graph/graph.cpp
 - [[outside_2]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_54]] - code
+- [[size_t_53]] - code
 - [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_47]] - code
+- [[uint64_t_46]] - code
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
@@ -48,16 +48,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 219]]
-- 4 edges to [[_COMMUNITY_Community 35]]
+- 12 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[DistanceClass]] - degree 16, connects to 2 communities
-- [[Classifier]] - degree 13, connects to 2 communities
 - [[distance_class.h]] - degree 8, connects to 2 communities
-- [[dot-of()]] - degree 7, connects to 2 communities
+- [[Classifier]] - degree 13, connects to 1 community
 - [[DistanceKind]] - degree 10, connects to 1 community
+- [[dot-rule()]] - degree 10, connects to 1 community

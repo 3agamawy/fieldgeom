@@ -34,8 +34,8 @@ std::unique_ptr<fg::gpu::BrickEngine> on_gpu(const fg::boundary::Table& table, s
 - [[Table]] - `references` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[load()_3]] - `calls` [EXTRACTED]
-- [[string_100]] - `references` [EXTRACTED]
-- [[unique_ptr_18]] - `references` [EXTRACTED]
+- [[string_101]] - `references` [EXTRACTED]
+- [[unique_ptr_16]] - `references` [EXTRACTED]
 - [[versions()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

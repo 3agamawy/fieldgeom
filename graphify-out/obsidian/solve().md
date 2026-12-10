@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 74"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_74
 ---
 
 # solve()
@@ -35,4 +35,4 @@ bool solve(const Vec3& a, const Vec3& b, const Vec3& c, const Vec3& rhs, Vec3& x
 - [[settle()_2]] - `calls` [EXTRACTED]
 - [[touching_point()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_74

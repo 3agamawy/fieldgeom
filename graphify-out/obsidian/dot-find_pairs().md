@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 240"
+community: "Community 28"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_28
 ---
 
 # .find_pairs()
@@ -58,7 +58,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:181](vscode://file/C:
 - [[Active]] - `references` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_28

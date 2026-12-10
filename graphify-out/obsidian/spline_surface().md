@@ -43,7 +43,7 @@ const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[Surface_7]] - `references` [EXTRACTED]
+- [[Surface_6]] - `references` [EXTRACTED]
 - [[TEST()_3]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 

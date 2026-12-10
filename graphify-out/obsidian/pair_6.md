@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 258"
+community: "Community 46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_46
 ---
 
 # pair
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Ref]] - `references` [EXTRACTED]
+- [[CardBudget]] - `references` [EXTRACTED]
+- [[FaceSetface_gaps()]] - `references` [EXTRACTED]
+- [[Watched]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_46

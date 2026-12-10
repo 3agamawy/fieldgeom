@@ -47,8 +47,8 @@ void append_string(std::string& out, std::string_view text) {
 ## Connections
 - [[append_key()]] - `calls` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[string_69]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 - [[to_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_276

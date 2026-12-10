@@ -17,7 +17,7 @@ Where its members come from:
 - [[dot-operator()()_7]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[FG_HD_8]] - code
 - [[NoVote]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[along()_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[along()_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[brick_kernel.h]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[evaluate()_5]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[finish_radial()]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -46,16 +46,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 140]]
 - 12 edges to [[_COMMUNITY_Community 133]]
+- 11 edges to [[_COMMUNITY_Community 140]]
 - 6 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 223]]
 - 4 edges to [[_COMMUNITY_Community 296]]
-- 4 edges to [[_COMMUNITY_Community 223]]
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 321]]
 - 2 edges to [[_COMMUNITY_Community 308]]
 - 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 208]]
 - 1 edge to [[_COMMUNITY_Community 203]]
 - 1 edge to [[_COMMUNITY_Community 340]]
@@ -64,7 +64,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 227]]
 - 1 edge to [[_COMMUNITY_Community 209]]
 - 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/census.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 279"
-location: "L32"
+community: "Community 62"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_62
 ---
 
 # treatment
@@ -14,10 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`bench/census.cpp` is not tracked by git, so nothing is copied from it.
+in [[importer.h]] · [include/fieldgeom/io/importer.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:86)
+
+```cpp
+  std::string type;  // for an instance written with several type names: the names joined by '+'
+  Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
+```
 <!-- context:end -->
 
 ## Connections
-- [[Kind]] - `defines` [EXTRACTED]
+- [[CensusEntry]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_62

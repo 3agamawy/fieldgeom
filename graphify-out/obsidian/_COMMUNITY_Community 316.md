@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 316
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SideNode]] - code - bench/freeform_trial.h
-- [[band_4]] - code - bench/freeform_trial.h
-- [[child_5]] - code - bench/freeform_trial.h
-- [[count_11]] - code - bench/freeform_trial.h
-- [[first_10]] - code - bench/freeform_trial.h
-- [[hi_16]] - code - bench/freeform_trial.h
-- [[lo_17]] - code - bench/freeform_trial.h
+- [[Hand]] - code - tests/prim_test.cpp
+- [[Shape_19]] - code
+- [[k_5]] - code - tests/prim_test.cpp
+- [[p_6]] - code - tests/prim_test.cpp
+- [[shape_20]] - code - tests/prim_test.cpp
+- [[value_7]] - code - tests/prim_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[SideNode]] - degree 10, connects to 3 communities
+- [[Hand]] - degree 8, connects to 3 communities

@@ -17,17 +17,17 @@ Where its members come from:
 - [[Viewed]] - code - apps/fg/cli.cpp
 - [[edges_4]] - code - apps/fg/cli.cpp
 - [[errors]] - code - apps/fg/cli.cpp
-- [[faces_9]] - code - apps/fg/cli.cpp
+- [[faces_8]] - code - apps/fg/cli.cpp
 - [[faces_not_exact_1]] - code - apps/fg/cli.cpp
 - [[file_1]] - code - apps/fg/cli.cpp
 - [[not_drawn]] - code - apps/fg/cli.cpp
-- [[note_3]] - code - apps/fg/cli.cpp
+- [[note_2]] - code - apps/fg/cli.cpp
 - [[page]] - code - apps/fg/cli.cpp
 - [[parts_4]] - code - apps/fg/cli.cpp
-- [[solids_5]] - code - apps/fg/cli.cpp
+- [[solids_6]] - code - apps/fg/cli.cpp
 - [[spline_edges]] - code - apps/fg/cli.cpp
 - [[status_6]] - code - apps/fg/cli.cpp
-- [[uint64_t_28]] - code
+- [[uint64_t_26]] - code
 - [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,7 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 295]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 326"
+community: "Community 247"
 location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_326
+  - community/Community_247
 ---
 
 # flat
@@ -24,4 +24,4 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:185](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Sheet]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_326
+#graphify/code #graphify/EXTRACTED #community/Community_247

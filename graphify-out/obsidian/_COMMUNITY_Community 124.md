@@ -36,11 +36,11 @@ Where its members come from:
 - [[placed_4]] - code - tests/report_test.cpp
 - [[read_file()_1]] - code - tests/report_test.cpp
 - [[read_model()]] - code - tests/report_test.cpp
-- [[string_8]] - code
-- [[uint32_t_11]] - code
+- [[string_10]] - code
+- [[uint32_t_12]] - code
 - [[uint64_t_7]] - code
 - [[update_wanted()]] - code - tests/report_test.cpp
-- [[vector_14]] - code
+- [[vector_15]] - code
 - [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -51,12 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 314]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 282]]
 
 ## Top bridge nodes

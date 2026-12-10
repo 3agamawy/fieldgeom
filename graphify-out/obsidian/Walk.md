@@ -32,7 +32,7 @@ struct Walk {
 - [[fit()]] - `references` [EXTRACTED]
 - [[follow()_1]] - `references` [EXTRACTED]
 - [[points_19]] - `defines` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[vector_108]] - `references` [EXTRACTED]
 - [[ways_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

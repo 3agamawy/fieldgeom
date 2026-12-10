@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 342"
+community: "Community 41"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_41
 ---
 
 # brep/model.cpp
@@ -113,10 +113,10 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Model_14]] - `imports` [EXTRACTED]
+- [[Model_13]] - `imports` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]
 - [[is_freeform()]] - `contains` [EXTRACTED]
 - [[to_string()_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/Community_41

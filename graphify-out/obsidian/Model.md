@@ -47,11 +47,11 @@ struct Model {
 - [[curves_2]] - `defines` [EXTRACTED]
 - [[edges_2]] - `defines` [EXTRACTED]
 - [[faces_4]] - `defines` [EXTRACTED]
-- [[solids_4]] - `defines` [EXTRACTED]
+- [[solids_5]] - `defines` [EXTRACTED]
 - [[spline_surfaces]] - `defines` [EXTRACTED]
 - [[splines]] - `defines` [EXTRACTED]
 - [[surfaces_1]] - `defines` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 - [[vertices_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

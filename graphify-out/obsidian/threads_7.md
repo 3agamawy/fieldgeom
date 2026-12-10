@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 88"
-location: "L41"
+community: "Community 96"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_96
 ---
 
 # threads
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:41)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:37)
 
 ```cpp
-  // Threads a batch of points is split over. No result depends on this number. The memory limit
-  // and the seed arrive with their phases.
+  int deepest = 12;           // how often the cube may be halved, at most brick::kLevels
+  std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
   unsigned threads = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EngineConfig]] - `defines` [EXTRACTED]
+- [[BrickOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_96

@@ -103,7 +103,7 @@ struct Apply {
 
 ## Connections
 - [[dot-operator()()_2]] - `method` [EXTRACTED]
-- [[Shape_17]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_287

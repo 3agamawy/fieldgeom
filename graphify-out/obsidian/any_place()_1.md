@@ -1,8 +1,8 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "tests/fingerprint_test.cpp"
 type: "code"
 community: "Community 320"
-location: "L96"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:96)
+in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:64)
 
 ```cpp
-Frame3 any_place(std::mt19937_64& rng) {
+Frame3 any_place(std::mt19937_64& rng, double far) {
   Frame3 f;
   double skew = 0.0;
-  while (!make_frame({1000.0 * any(rng), 1000.0 * any(rng), 1000.0 * any(rng)},
+  while (!make_frame({far * any(rng), far * any(rng), far * any(rng)},
                      {any(rng), any(rng), any(rng)}, {any(rng), any(rng), any(rng)}, f, skew)) {
   }
   return f;
@@ -30,9 +30,9 @@ Frame3 any_place(std::mt19937_64& rng) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
+- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[make_frame()]] - `calls` [INFERRED]
-- [[mt19937_64_7]] - `references` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[mt19937_64_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_320

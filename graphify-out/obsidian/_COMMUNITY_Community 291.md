@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 291
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SurfaceTimes]] - code - include/fieldgeom/mesh/surface.h
-- [[check_3]] - code - include/fieldgeom/mesh/surface.h
-- [[corners_3]] - code - include/fieldgeom/mesh/surface.h
-- [[crossings]] - code - include/fieldgeom/mesh/surface.h
-- [[field_2]] - code - include/fieldgeom/mesh/surface.h
-- [[grow]] - code - include/fieldgeom/mesh/surface.h
-- [[rounds]] - code - include/fieldgeom/mesh/surface.h
-- [[triangles_2]] - code - include/fieldgeom/mesh/surface.h
-- [[write]] - code - include/fieldgeom/mesh/surface.h
+- [[Link]] - code - src/brep/bricks_build.cpp
+- [[arc_2]] - code - src/brep/bricks_build.cpp
+- [[fat_1]] - code - src/brep/bricks_build.cpp
+- [[middle_2]] - code - src/brep/bricks_build.cpp
+- [[past_end]] - code - src/brep/bricks_build.cpp
+- [[past_start]] - code - src/brep/bricks_build.cpp
+- [[way_2]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 258]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[SurfaceTimes]] - degree 10, connects to 2 communities
+- [[Link]] - degree 12, connects to 5 communities

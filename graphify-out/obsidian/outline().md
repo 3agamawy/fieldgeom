@@ -27,7 +27,7 @@ FG_HOT float outline(const float* k, V q) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
 - [[beside()]] - `calls` [EXTRACTED]

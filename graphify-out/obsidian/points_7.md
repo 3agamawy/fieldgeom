@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 17"
-location: "L446"
+community: "Community 190"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_190
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:446](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:446)
+in [[patch.cpp]] · [src/brep/patch.cpp:174](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:174)
 
 ```cpp
-  std::size_t points = 200000;
+  std::vector<Control> points;  // degree + 1 for each piece
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings_1]] - `defines` [EXTRACTED]
+- [[Profile_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_190

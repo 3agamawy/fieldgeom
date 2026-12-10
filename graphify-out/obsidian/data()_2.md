@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 365"
+community: "Diagnostic Severity"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_365
+  - community/Diagnostic_Severity
 ---
 
 # data()
@@ -26,6 +26,6 @@ std::string data(const std::string& name) {
 ## Connections
 - [[TEST()_30]] - `calls` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_87]] - `references` [EXTRACTED]
+- [[string_100]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_365
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

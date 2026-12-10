@@ -42,11 +42,11 @@ struct XFile {
 - [[expected_files()]] - `references` [EXTRACTED]
 - [[group_3]] - `defines` [EXTRACTED]
 - [[instances]] - `defines` [EXTRACTED]
-- [[name_3]] - `defines` [EXTRACTED]
+- [[name_4]] - `defines` [EXTRACTED]
 - [[occurrences]] - `defines` [EXTRACTED]
 - [[parts]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_8]] - `references` [EXTRACTED]
-- [[vector_2]] - `references` [EXTRACTED]
+- [[vector_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_102

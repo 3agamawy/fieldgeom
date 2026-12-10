@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 225"
+community: "Community 87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_87
 ---
 
 # thread
@@ -21,7 +21,6 @@ tags:
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[bricks_score.cpp]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
-- [[census.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[draw_check.cpp]] - `imports` [EXTRACTED]
@@ -42,4 +41,4 @@ tags:
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_225
+#graphify/concept #graphify/EXTRACTED #community/Community_87

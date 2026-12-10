@@ -1,12 +1,12 @@
 ---
 source_file: "tests/real_files_test.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_225
 ---
 
 # real_files_test.cpp
@@ -690,12 +690,12 @@ Opening comment:
 - [[F15 the test on real files prints one line per folder under samples, never a line per file]] - `rationale_for` [INFERRED]
 - [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - `rationale_for` [INFERRED]
 - [[Fingerprint_6]] - `imports` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 criterion 12 every real file under samples loads]] - `implements` [INFERRED]
 - [[P1.12 real files (37 public files and two of the user's)]] - `implements` [INFERRED]
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [INFERRED]
 - [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - `references` [INFERRED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_8]] - `contains` [EXTRACTED]
 - [[The tests are told where samples and the test data live]] - `references` [INFERRED]
 - [[Why the remaining faces are not evaluated 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-_707224ab]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -723,11 +723,11 @@ Opening comment:
 - [[set_9]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[top_folder()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_225

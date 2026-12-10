@@ -61,7 +61,7 @@ void expect_foot(const Surface& s, const SurfaceGeom& g, const Vec3& p, double t
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[Surface_27]] - `references` [EXTRACTED]
+- [[Surface_19]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TEST()_20]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

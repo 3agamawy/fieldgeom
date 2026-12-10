@@ -115,7 +115,7 @@ class PatchRay {
 - [[kDeepest_1]] - `defines` [EXTRACTED]
 - [[kMostParts_1]] - `defines` [EXTRACTED]
 - [[margin_]] - `defines` [EXTRACTED]
-- [[p__1]] - `defines` [EXTRACTED]
+- [[p__2]] - `defines` [EXTRACTED]
 - [[patch_ray.cpp]] - `contains` [EXTRACTED]
 - [[right_]] - `defines` [EXTRACTED]
 - [[size__2]] - `defines` [EXTRACTED]

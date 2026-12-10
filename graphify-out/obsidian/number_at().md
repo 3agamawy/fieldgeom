@@ -27,9 +27,9 @@ T number_at(const std::vector<unsigned char>& bytes, std::size_t index) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_34]] - `references` [EXTRACTED]
-- [[vector_75]] - `references` [EXTRACTED]
+- [[size_t_36]] - `references` [EXTRACTED]
+- [[vector_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_289

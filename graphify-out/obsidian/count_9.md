@@ -1,12 +1,12 @@
 ---
-source_file: "bench/census.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 279"
-location: "L33"
+community: "Community 269"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_269
 ---
 
 # count
@@ -14,10 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`bench/census.cpp` is not tracked by git, so nothing is copied from it.
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:120)
+
+```cpp
+  std::uint32_t first;  // its boundary, in PartsT::uses
+  std::uint32_t count;  // none: the face is the whole surface
+```
 <!-- context:end -->
 
 ## Connections
-- [[Kind]] - `defines` [EXTRACTED]
+- [[FaceT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_269

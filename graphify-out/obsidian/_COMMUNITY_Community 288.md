@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 22
 ---
 
 # Community 288
 
-**Members:** 12 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Active]] - code - include/fieldgeom/prim/formula.h
 - [[Edge_2]] - code - include/fieldgeom/prim/formula.h
 - [[View_1]] - code - include/fieldgeom/prim/formula.h
+- [[all_steps()]] - code - include/fieldgeom/prim/formula.h
 - [[cell_3]] - code - include/fieldgeom/prim/formula.h
-- [[centre_4]] - code - include/fieldgeom/prim/formula.h
+- [[centre_5]] - code - include/fieldgeom/prim/formula.h
 - [[count_10]] - code - include/fieldgeom/prim/formula.h
 - [[edge_count]] - code - include/fieldgeom/prim/formula.h
 - [[edges_5]] - code - include/fieldgeom/prim/formula.h
 - [[grown_2]] - code - include/fieldgeom/prim/formula.h
+- [[load_1]] - code - include/fieldgeom/prim/formula.h
 - [[map_12]] - code - include/fieldgeom/prim/formula.h
+- [[map_cell()]] - code - include/fieldgeom/prim/formula.h
+- [[map_designs()]] - code - src/gpu/brick_engine.cu
+- [[map_end()]] - code - include/fieldgeom/prim/formula.h
 - [[point()_1]] - code - include/fieldgeom/prim/formula.h
+- [[run_1]] - code - include/fieldgeom/prim/formula.h
 - [[spaces_1]] - code - include/fieldgeom/prim/formula.h
+- [[stduint32_t first_bit()]] - code - include/fieldgeom/prim/formula.h
 - [[steps_3]] - code - include/fieldgeom/prim/formula.h
+- [[uint32_t_56]] - code
+- [[uint64_t_27]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +45,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 163]]
+- 22 edges to [[_COMMUNITY_Community 163]]
+- 12 edges to [[_COMMUNITY_Community 147]]
+- 6 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 211]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 214]]
-- 1 edge to [[_COMMUNITY_Community 240]]
+- 2 edges to [[_COMMUNITY_Community 214]]
+- 2 edges to [[_COMMUNITY_Community 195]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 271]]
+- 1 edge to [[_COMMUNITY_Community 253]]
+- 1 edge to [[_COMMUNITY_Community 132]]
 
 ## Top bridge nodes
-- [[View_1]] - degree 26, connects to 5 communities
-- [[point()_1]] - degree 3, connects to 1 community
-- [[Edge_2]] - degree 2, connects to 1 community
+- [[uint32_t_56]] - degree 15, connects to 6 communities
+- [[Active]] - degree 16, connects to 5 communities
+- [[View_1]] - degree 26, connects to 3 communities
+- [[map_cell()]] - degree 10, connects to 3 communities
+- [[all_steps()]] - degree 5, connects to 2 communities

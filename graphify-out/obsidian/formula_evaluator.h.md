@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 169"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_87
 ---
 
 # formula_evaluator.h
@@ -87,9 +87,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Formula_3]] - `imports` [EXTRACTED]
+- [[Formula_16]] - `imports` [EXTRACTED]
 - [[FormulaEvaluator]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `imports` [EXTRACTED]
@@ -97,6 +97,6 @@ Opening comment:
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_87

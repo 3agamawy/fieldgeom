@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 89"
-location: "L31"
+community: "Community 99"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_99
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.h]] · [src/boundary/curves.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:31)
+in [[program.h]] · [include/fieldgeom/compile/program.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:62)
 
 ```cpp
-  brep::SurfaceKind kind = brep::SurfaceKind::Plane;
+  LeafKind kind = LeafKind::Sphere;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Carrier]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_99

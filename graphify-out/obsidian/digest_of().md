@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 311"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_311
 ---
 
 # digest_of()
@@ -79,6 +79,6 @@ std::string digest_of(const std::string& file, unsigned threads) {
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[points_around()_1]] - `calls` [EXTRACTED]
 - [[put()_3]] - `calls` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_311

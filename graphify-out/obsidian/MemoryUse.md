@@ -30,7 +30,7 @@ struct MemoryUse {
 - [[allowed]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[from_2]] - `defines` [EXTRACTED]
-- [[string_35]] - `references` [EXTRACTED]
+- [[string_43]] - `references` [EXTRACTED]
 - [[uint64_t_17]] - `references` [EXTRACTED]
 - [[used_1]] - `defines` [EXTRACTED]
 

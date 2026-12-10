@@ -22,7 +22,7 @@ Where its members come from:
 - [[BoxPart]] - code - src/mesh/elements.h
 - [[Element]] - code - src/mesh/elements.h
 - [[Elements]] - code - src/mesh/elements.h
-- [[Kind_5]] - code - src/mesh/elements.h
+- [[Kind_4]] - code - src/mesh/elements.h
 - [[Place_3]] - code - src/mesh/elements.h
 - [[Plane_1]] - code - src/mesh/elements.h
 - [[Segment]] - code - src/mesh/elements.h
@@ -36,11 +36,11 @@ Where its members come from:
 - [[places_]] - code - src/mesh/elements.h
 - [[rounded]] - code - src/mesh/elements.h
 - [[side_5]] - code - src/mesh/elements.h
-- [[size_t]] - code
+- [[size_t_1]] - code
 - [[stretch_1]] - code - src/mesh/elements.h
 - [[uint32_t_1]] - code
 - [[v_1]] - code - src/mesh/elements.h
-- [[vector_3]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,7 +51,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 22]]

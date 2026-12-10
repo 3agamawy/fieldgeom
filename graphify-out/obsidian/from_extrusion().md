@@ -63,13 +63,13 @@ const char* from_extrusion(const Model& m, const Surface& s, const Face& face, P
 
 ## Connections
 - [[Face_11]] - `references` [EXTRACTED]
-- [[Model_13]] - `references` [EXTRACTED]
+- [[Model_19]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[Surface_11]] - `references` [EXTRACTED]
 - [[boundary_corners()]] - `calls` [EXTRACTED]
 - [[moved()_1]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[patches_of()_1]] - `calls` [EXTRACTED]
+- [[patches_of()]] - `calls` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 344"
+community: "Community 224"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_224
 ---
 
 # Op
@@ -24,11 +24,11 @@ enum class Op : std::uint8_t { Leaf, Min, Max, Negate, Grow };
 
 ## Connections
 - [[Grow_1]] - `case_of` [EXTRACTED]
-- [[Leaf_16]] - `case_of` [EXTRACTED]
+- [[Leaf_9]] - `case_of` [EXTRACTED]
 - [[Max_1]] - `case_of` [EXTRACTED]
 - [[Min_1]] - `case_of` [EXTRACTED]
 - [[Negate]] - `case_of` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_224

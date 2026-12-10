@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 44"
+community: "Community 0"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_0
 ---
 
 # end_
@@ -24,4 +24,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:225](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Parser_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -20,12 +20,12 @@ Where its members come from:
 - [[err_3]] - code - tests/cli_test.cpp
 - [[next_text()]] - code - tests/cli_test.cpp
 - [[number_at()]] - code - tests/cli_test.cpp
-- [[out_7]] - code - tests/cli_test.cpp
+- [[out_6]] - code - tests/cli_test.cpp
 - [[run()_5]] - code - tests/cli_test.cpp
-- [[size_t_34]] - code
-- [[string_view_20]] - code
+- [[size_t_36]] - code
+- [[string_view_19]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_75]] - code
+- [[vector_72]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 92]]
+- 6 edges to [[_COMMUNITY_Community 38]]
 - 5 edges to [[_COMMUNITY_Community 15]]
 - 2 edges to [[_COMMUNITY_Community 236]]
 - 1 edge to [[_COMMUNITY_Community 13]]

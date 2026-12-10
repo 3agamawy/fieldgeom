@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 22
 ---
 
 # Community 90
 
-**Members:** 19 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,20 +17,23 @@ Where its members come from:
 - [[Broken]] - code - include/fieldgeom/feature/check.h
 - [[Changed]] - code - include/fieldgeom/feature/check.h
 - [[Coverage]] - code - include/fieldgeom/feature/check.h
+- [[Face_2]] - code - include/fieldgeom/feature/check.h
 - [[Missing_4]] - code - include/fieldgeom/feature/check.h
 - [[NotChecked]] - code - include/fieldgeom/feature/check.h
 - [[Ok_3]] - code - include/fieldgeom/feature/check.h
 - [[State_2]] - code - include/fieldgeom/feature/check.h
 - [[Status]] - code - include/fieldgeom/feature/check.h
 - [[Waiting_3]] - code - include/fieldgeom/feature/check.h
+- [[face_36]] - code - include/fieldgeom/feature/check.h
 - [[faces_17]] - code - include/fieldgeom/feature/check.h
 - [[feature_6]] - code - include/fieldgeom/feature/check.h
 - [[in_features]] - code - include/fieldgeom/feature/check.h
+- [[owner_3]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_10]] - code - include/fieldgeom/feature/check.h
-- [[string_111]] - code
+- [[string_110]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_121]] - code
+- [[vector_118]] - code
 - [[what_3]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 
@@ -42,13 +45,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
 - [[Status]] - degree 12, connects to 3 communities
-- [[Coverage]] - degree 6, connects to 3 communities
+- [[Coverage]] - degree 6, connects to 2 communities
 - [[State_2]] - degree 8, connects to 1 community
+- [[Face_2]] - degree 5, connects to 1 community

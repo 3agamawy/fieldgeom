@@ -340,6 +340,6 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

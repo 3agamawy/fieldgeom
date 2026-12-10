@@ -118,12 +118,12 @@ class Diagnostics {
 - [[max_per_code_]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [INFERRED]
-- [[size_t_39]] - `references` [EXTRACTED]
+- [[size_t_41]] - `references` [EXTRACTED]
 - [[string_79]] - `references` [EXTRACTED]
 - [[totals_]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
-- [[uint64_t_31]] - `references` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[uint64_t_30]] - `references` [EXTRACTED]
+- [[vector_99]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

@@ -67,18 +67,18 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[at_least()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
+- [[evaluate()_2]] - `calls` [EXTRACTED]
 - [[inside()_1]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
 - [[moved()]] - `calls` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[near_of()]] - `calls` [EXTRACTED]
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]

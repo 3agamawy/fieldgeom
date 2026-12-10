@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 15
 ---
 
 # Community 201
 
-**Members:** 27 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-account()]] - code - src/step/reader_impl.h
-- [[dot-info()_3]] - code - src/step/reader.cpp
-- [[dot-read_header()]] - code - src/step/reader_impl.h
-- [[dot-role()]] - code - src/step/reader_impl.h
-- [[dot-run()_2]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-target()]] - code - src/step/reader_impl.h
-- [[dot-type_text()]] - code - src/step/reader_impl.h
-- [[Inst]] - code - src/step/reader_impl.h
-- [[Readerdiag()]] - code - src/step/reader.cpp
-- [[Readerenum_text()]] - code - src/step/reader.cpp
-- [[Readerfollow_item()]] - code - src/step/reader.cpp
-- [[Readeris_view()]] - code - src/step/reader.cpp
-- [[Readerlabel()]] - code - src/step/reader.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readerrep_has_item()]] - code - src/step/reader_assembly.cpp
-- [[Readersrc()]] - code - src/step/reader.cpp
-- [[Readertarget()]] - code - src/step/reader.cpp
-- [[Readertext()]] - code - src/step/reader.cpp
-- [[Readertype_text()]] - code - src/step/reader.cpp
-- [[attrs()]] - code - src/step/reader.cpp
-- [[int32_t_1]] - code
-- [[read()]] - code - src/step/reader.cpp
-- [[reader.cpp]] - code - src/step/reader.cpp
-- [[string_37]] - code
-- [[string_view_11]] - code
-- [[vector_43]] - code
+- [[Clock_2]] - code - src/mesh/surface.cpp
+- [[DesignFacesDesignFaces()]] - code - src/api/scene.cpp
+- [[MemoryMemory()]] - code - src/boundary/table.cpp
+- [[faces.cpp]] - code - src/mesh/faces.cpp
+- [[faces.h]] - code - src/mesh/faces.h
+- [[map_14]] - concept
+- [[scene.cpp]] - code - src/api/scene.cpp
+- [[stl.cpp]] - code - src/io/stl.cpp
+- [[surface.cpp]] - code - src/mesh/surface.cpp
+- [[surface.h]] - code - include/fieldgeom/mesh/surface.h
+- [[table.cpp]] - code - src/boundary/table.cpp
+- [[table.h]] - code - include/fieldgeom/boundary/table.h
+- [[tuple_2]] - concept
+- [[unordered_set_1]] - concept
+- [[utility]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,30 +38,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 7]]
-- 24 edges to [[_COMMUNITY_Community 8]]
-- 20 edges to [[_COMMUNITY_Community 149]]
-- 14 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 96]]
-- 9 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 185]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 34 edges to [[_COMMUNITY_Community 225]]
+- 25 edges to [[_COMMUNITY_Community 87]]
+- 24 edges to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 38]]
+- 7 edges to [[_COMMUNITY_Community 104]]
+- 7 edges to [[_COMMUNITY_Community 183]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 263]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 249]]
+- 3 edges to [[_COMMUNITY_Community 179]]
+- 3 edges to [[_COMMUNITY_Community 278]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 311]]
+- 2 edges to [[_COMMUNITY_Community 193]]
+- 2 edges to [[_COMMUNITY_Community 212]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 355]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 258]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 287]]
+- 1 edge to [[_COMMUNITY_Community 190]]
 
 ## Top bridge nodes
-- [[reader.cpp]] - degree 39, connects to 11 communities
-- [[Inst]] - degree 55, connects to 9 communities
-- [[Readerfollow_item()]] - degree 11, connects to 4 communities
-- [[dot-account()]] - degree 9, connects to 4 communities
-- [[read()]] - degree 6, connects to 4 communities
+- [[utility]] - degree 35, connects to 19 communities
+- [[table.cpp]] - degree 31, connects to 8 communities
+- [[surface.cpp]] - degree 27, connects to 8 communities
+- [[map_14]] - degree 25, connects to 8 communities
+- [[scene.cpp]] - degree 23, connects to 8 communities

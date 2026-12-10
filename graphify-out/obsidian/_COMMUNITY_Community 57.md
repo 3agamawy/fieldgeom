@@ -19,7 +19,7 @@ Where its members come from:
 - [[AddDatum]] - code - include/fieldgeom/graph/history.h
 - [[AddNode]] - code - include/fieldgeom/graph/history.h
 - [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
-- [[Node_19]] - code
+- [[Node_18]] - code
 - [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
 - [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
 - [[RemoveNode]] - code - include/fieldgeom/graph/history.h
@@ -35,10 +35,10 @@ Where its members come from:
 - [[id_16]] - code - include/fieldgeom/graph/history.h
 - [[id_17]] - code - include/fieldgeom/graph/history.h
 - [[id_18]] - code - include/fieldgeom/graph/history.h
-- [[node_18]] - code - include/fieldgeom/graph/history.h
+- [[node_17]] - code - include/fieldgeom/graph/history.h
+- [[node_19]] - code - include/fieldgeom/graph/history.h
 - [[node_20]] - code - include/fieldgeom/graph/history.h
 - [[node_21]] - code - include/fieldgeom/graph/history.h
-- [[node_22]] - code - include/fieldgeom/graph/history.h
 - [[root_8]] - code - include/fieldgeom/graph/history.h
 - [[string_97]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
@@ -52,12 +52,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 238]]
-- 3 edges to [[_COMMUNITY_Community 35]]
+- 11 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 45]]
 - 3 edges to [[_COMMUNITY_Community 287]]
 - 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 234]]
 
 ## Top bridge nodes
 - [[SetParam]] - degree 6, connects to 2 communities

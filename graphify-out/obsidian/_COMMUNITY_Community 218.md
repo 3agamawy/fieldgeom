@@ -19,22 +19,22 @@ Where its members come from:
 - [[DesignBricks]] - code - src/api/gpu_evaluator.h
 - [[Held]] - code - src/api/gpu_evaluator.h
 - [[Kept_1]] - code - src/api/gpu_evaluator.h
-- [[Scene_13]] - code
-- [[array_8]] - code
-- [[bricks_3]] - code - src/api/gpu_evaluator.h
+- [[Scene_14]] - code
+- [[array_9]] - code
+- [[bricks_2]] - code - src/api/gpu_evaluator.h
 - [[budget__3]] - code - src/api/gpu_evaluator.h
 - [[evaluator_1]] - code - src/api/gpu_evaluator.h
 - [[kept_3]] - code - src/api/gpu_evaluator.h
-- [[mutex__6]] - code - src/api/gpu_evaluator.h
+- [[mutex__5]] - code - src/api/gpu_evaluator.h
 - [[program_4]] - code - src/api/gpu_evaluator.h
 - [[scene__1]] - code - src/api/gpu_evaluator.h
-- [[shared_ptr_20]] - code
-- [[string_43]] - code
+- [[shared_ptr_19]] - code
+- [[string_49]] - code
 - [[threads__3]] - code - src/api/gpu_evaluator.h
 - [[tried]] - code - src/api/gpu_evaluator.h
 - [[tried__1]] - code - src/api/gpu_evaluator.h
 - [[why_3]] - code - src/api/gpu_evaluator.h
-- [[why__2]] - code - src/api/gpu_evaluator.h
+- [[why__1]] - code - src/api/gpu_evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,14 +47,14 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_Community 142]]
 - 2 edges to [[_COMMUNITY_Community 310]]
 - 2 edges to [[_COMMUNITY_Community 200]]
-- 2 edges to [[_COMMUNITY_Community 275]]
+- 2 edges to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 275]]
 
 ## Top bridge nodes
-- [[DesignBricks]] - degree 22, connects to 6 communities
+- [[DesignBricks]] - degree 22, connects to 5 communities
 - [[Held]] - degree 9, connects to 2 communities
 - [[Kept_1]] - degree 8, connects to 2 communities
-- [[shared_ptr_20]] - degree 6, connects to 1 community
+- [[shared_ptr_19]] - degree 6, connects to 1 community
 - [[dot-DesignBricks()]] - degree 4, connects to 1 community

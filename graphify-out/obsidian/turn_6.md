@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 292"
+community: "Community 258"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/Community_258
 ---
 
 # turn
@@ -24,4 +24,4 @@ in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:96](vscode://file/C:/Users/3
 ## Connections
 - [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/Community_258

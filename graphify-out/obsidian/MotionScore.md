@@ -33,9 +33,9 @@ struct MotionScore {
 - [[Score]] - `references` [EXTRACTED]
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[apisimulate.h]] - `contains` [EXTRACTED]
-- [[patch_5]] - `defines` [EXTRACTED]
+- [[patch_4]] - `defines` [EXTRACTED]
 - [[score_1]] - `defines` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 - [[what_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_194

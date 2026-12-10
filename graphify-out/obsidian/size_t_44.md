@@ -17,10 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-list_param()]] - `references` [EXTRACTED]
-- [[dot-operator()()_3]] - `references` [EXTRACTED]
-- [[dot-rollback()]] - `references` [EXTRACTED]
-- [[dot-string_param()]] - `references` [EXTRACTED]
-- [[utf8_sequence()]] - `references` [EXTRACTED]
+- [[dot-copy()_2]] - `references` [EXTRACTED]
+- [[dot-grow()_2]] - `references` [EXTRACTED]
+- [[dot-resize()]] - `references` [EXTRACTED]
+- [[Bricksbytes()]] - `references` [EXTRACTED]
+- [[OnThreads]] - `references` [EXTRACTED]
+- [[Points]] - `references` [EXTRACTED]
+- [[entry_of()]] - `references` [EXTRACTED]
+- [[part_bricks()]] - `references` [EXTRACTED]
+- [[part_bytes()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

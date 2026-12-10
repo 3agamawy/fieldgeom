@@ -38,7 +38,7 @@ Where its members come from:
 - [[next_datum]] - code - include/fieldgeom/graph/feature.h
 - [[next_feature]] - code - include/fieldgeom/graph/feature.h
 - [[v_13]] - code - include/fieldgeom/graph/feature.h
-- [[vector_118]] - code
+- [[vector_112]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,20 +48,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 238]]
-- 2 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 324]]
-- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[Features]] - degree 18, connects to 6 communities
+- [[Features]] - degree 18, connects to 7 communities
 - [[Datum]] - degree 14, connects to 6 communities
 - [[Resolved]] - degree 7, connects to 3 communities
 - [[DatumId]] - degree 6, connects to 3 communities

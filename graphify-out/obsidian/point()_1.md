@@ -30,7 +30,7 @@ FG_HOT Point point(const View& v, double x, double y, double z) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 

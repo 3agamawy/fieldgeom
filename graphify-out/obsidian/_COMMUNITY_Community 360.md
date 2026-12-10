@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_2]] - code - src/compile/formula_edges.cpp
+- [[Kind_1]] - code - src/compile/formula_edges.cpp
 - [[kBall]] - code - src/compile/formula_edges.cpp
 - [[kCone_1]] - code - src/compile/formula_edges.cpp
 - [[kCylinder_1]] - code - src/compile/formula_edges.cpp
@@ -32,4 +32,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[Kind_2]] - degree 6, connects to 1 community
+- [[Kind_1]] - degree 6, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 344
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Grow_1]] - code - src/graph/fingerprint.cpp
-- [[Leaf_16]] - code - src/graph/fingerprint.cpp
-- [[Max_1]] - code - src/graph/fingerprint.cpp
-- [[Min_1]] - code - src/graph/fingerprint.cpp
-- [[Negate]] - code - src/graph/fingerprint.cpp
-- [[Op]] - code - src/graph/fingerprint.cpp
+- [[Refused]] - code - src/boundary/curves.h
+- [[string_85]] - code
+- [[why_6]] - code - src/boundary/curves.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Op]] - degree 7, connects to 1 community
+- [[Refused]] - degree 3, connects to 1 community

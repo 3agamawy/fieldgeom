@@ -62,7 +62,7 @@ std::string map_pack(const Work& work, std::span<const eval::Sample> samples) {
 - [[put()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[singles()]] - `calls` [EXTRACTED]
-- [[span_9]] - `references` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

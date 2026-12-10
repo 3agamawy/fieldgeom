@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 219"
+community: "Community 35"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_35
 ---
 
 # KindInfo
@@ -28,13 +28,13 @@ struct KindInfo {
 <!-- context:end -->
 
 ## Connections
-- [[args]] - `defines` [EXTRACTED]
+- [[args_1]] - `defines` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `references` [EXTRACTED]
 - [[max_inputs]] - `defines` [EXTRACTED]
 - [[min_inputs]] - `defines` [EXTRACTED]
-- [[name_20]] - `defines` [EXTRACTED]
-- [[string_view_14]] - `references` [EXTRACTED]
+- [[name_33]] - `defines` [EXTRACTED]
+- [[string_view_25]] - `references` [EXTRACTED]
 - [[supported]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_35

@@ -30,7 +30,7 @@ tags:
 - [[dot-params()_1]] - `calls` [INFERRED]
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-target()_1]] - `calls` [INFERRED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_impl.h]] - `contains` [EXTRACTED]
 

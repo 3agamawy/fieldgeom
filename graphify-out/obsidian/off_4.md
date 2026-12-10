@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.cpp"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 26"
-location: "L135"
+community: "Community 258"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_258
 ---
 
 # off
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:135)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:95)
 
 ```cpp
-    double off = 0.0;
+  // Proven: every point of the part has a point of the segment or arc within this distance, and
+  // the other way round. Infinite when nothing is proven.
+  double off = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range_3]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_258

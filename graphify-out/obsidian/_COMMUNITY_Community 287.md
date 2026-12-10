@@ -20,11 +20,11 @@ Where its members come from:
 - [[Historyapply()]] - code - src/graph/history.cpp
 - [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
 - [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
-- [[Shape_17]] - code
+- [[Shape_18]] - code
 - [[apply()]] - code - src/graph/history.cpp
 - [[history.cpp]] - code - src/graph/history.cpp
-- [[span_22]] - code
-- [[string_view_19]] - code
+- [[span_18]] - code
+- [[string_view_18]] - code
 - [[type_of()]] - code - src/graph/history.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -35,17 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
 - 4 edges to [[_COMMUNITY_Community 255]]
 - 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 4 communities
+- [[history.cpp]] - degree 15, connects to 6 communities
 - [[apply()]] - degree 9, connects to 3 communities
 - [[Historyapply()]] - degree 9, connects to 2 communities
 - [[Command]] - degree 5, connects to 2 communities

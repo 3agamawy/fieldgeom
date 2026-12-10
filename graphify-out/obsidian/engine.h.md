@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 38"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_87
 ---
 
 # engine.h
@@ -321,7 +321,7 @@ Opening comment:
 - [[JobProgress]] - `contains` [EXTRACTED]
 - [[JobState]] - `contains` [EXTRACTED]
 - [[LoadJob]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[MemoryUse]] - `contains` [EXTRACTED]
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `implements` [INFERRED]
 - [[SimulateJob]] - `contains` [EXTRACTED]
@@ -330,7 +330,6 @@ Opening comment:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
-- [[census.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -360,10 +359,10 @@ Opening comment:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[span_33]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_87

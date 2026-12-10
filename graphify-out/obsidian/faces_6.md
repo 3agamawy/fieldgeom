@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 238"
-location: "L76"
+community: "Community 25"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_25
 ---
 
 # faces
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:76)
+in [[formula.cpp]] · [src/compile/formula.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:89)
 
 ```cpp
-  std::string kind;             // a kind of the catalogue below: "hole"
-  std::vector<NodeId> makers;   // the nodes it owns: what makes its geometry
-  std::vector<FaceName> faces;  // its named faces
+    std::vector<Formula::From> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Feature]] - `defines` [EXTRACTED]
+- [[Plate]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_25

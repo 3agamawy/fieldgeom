@@ -17,24 +17,24 @@ Where its members come from:
 - [[Accounting]] - code - include/fieldgeom/io/importer.h
 - [[CensusEntry]] - code - include/fieldgeom/io/importer.h
 - [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_5]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
 - [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
 - [[Read]] - code - include/fieldgeom/io/importer.h
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
 - [[Unknown_6]] - code - include/fieldgeom/io/importer.h
 - [[Unsupported_2]] - code - include/fieldgeom/io/importer.h
-- [[count_15]] - code - include/fieldgeom/io/importer.h
+- [[count_14]] - code - include/fieldgeom/io/importer.h
+- [[ignored_2]] - code - include/fieldgeom/io/importer.h
 - [[ignored_3]] - code - include/fieldgeom/io/importer.h
-- [[ignored_4]] - code - include/fieldgeom/io/importer.h
 - [[instances_3]] - code - include/fieldgeom/io/importer.h
-- [[kind_28]] - code - include/fieldgeom/io/importer.h
+- [[kind_27]] - code - include/fieldgeom/io/importer.h
+- [[reported_1]] - code - include/fieldgeom/io/importer.h
 - [[reported_2]] - code - include/fieldgeom/io/importer.h
-- [[reported_3]] - code - include/fieldgeom/io/importer.h
-- [[treatment_2]] - code - include/fieldgeom/io/importer.h
+- [[treatment_1]] - code - include/fieldgeom/io/importer.h
 - [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_44]] - code
+- [[uint64_t_42]] - code
+- [[used_5]] - code - include/fieldgeom/io/importer.h
 - [[used_6]] - code - include/fieldgeom/io/importer.h
-- [[used_7]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,16 +45,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
 - [[CensusEntry]] - degree 14, connects to 4 communities
 - [[Accounting]] - degree 9, connects to 3 communities
 - [[Treatment]] - degree 8, connects to 2 communities
-- [[uint64_t_44]] - degree 4, connects to 2 communities
+- [[uint64_t_42]] - degree 4, connects to 2 communities
 - [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities

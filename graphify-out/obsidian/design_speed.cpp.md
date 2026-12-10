@@ -648,7 +648,7 @@ Opening comment:
 
 ## Connections
 - [[Case_2]] - `contains` [EXTRACTED]
-- [[Clock_2]] - `contains` [EXTRACTED]
+- [[Clock_3]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
@@ -673,11 +673,11 @@ Opening comment:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[since()_7]] - `contains` [EXTRACTED]
 - [[steady()]] - `contains` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[tool()_1]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 - [[versions()]] - `contains` [EXTRACTED]
 - [[whole()]] - `contains` [EXTRACTED]
 

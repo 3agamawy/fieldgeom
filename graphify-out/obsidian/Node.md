@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 234"
+community: "Community 101"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_101
 ---
 
 # Node
@@ -35,19 +35,19 @@ struct Node {
 ## Connections
 - [[dot-nodes()]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
-- [[Kind_4]] - `references` [EXTRACTED]
+- [[Kind_3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
-- [[args_1]] - `defines` [EXTRACTED]
+- [[args]] - `defines` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
-- [[id_9]] - `defines` [EXTRACTED]
+- [[id]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
-- [[kind_17]] - `defines` [EXTRACTED]
-- [[name_22]] - `defines` [EXTRACTED]
+- [[kind_5]] - `defines` [EXTRACTED]
+- [[name_3]] - `defines` [EXTRACTED]
 - [[resources]] - `defines` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
+- [[string_86]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_101

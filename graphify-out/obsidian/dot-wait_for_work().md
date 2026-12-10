@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 24"
 location: "L726"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_24
 ---
 
 # .wait_for_work()
@@ -42,4 +42,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:726](vscode://file/C:/User
 - [[dot-OnThreads()]] - `calls` [EXTRACTED]
 - [[OnThreads]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_24

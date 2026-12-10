@@ -114,6 +114,6 @@ std::string to_json(const Shape& shape) {
 - [[kind_name()]] - `calls` [INFERRED]
 - [[relation_name()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_35

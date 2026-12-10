@@ -33,6 +33,6 @@ std::string all_diagnostics(const fg::io::ImportResult& r) {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[TEST()_32]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

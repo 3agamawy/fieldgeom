@@ -25,7 +25,7 @@ std::shared_ptr<const Scene> LoadJob::scene() const {
 
 ## Connections
 - [[LoadJob]] - `method` [EXTRACTED]
-- [[Scene_28]] - `references` [EXTRACTED]
+- [[Scene_20]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_29]] - `references` [EXTRACTED]
 

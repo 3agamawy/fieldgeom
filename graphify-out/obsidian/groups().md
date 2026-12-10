@@ -48,6 +48,6 @@ std::vector<Group> groups() {
 - [[TEST()_27]] - `calls` [EXTRACTED]
 - [[bricks_of()_1]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[vector_91]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

@@ -52,11 +52,11 @@ struct Curve {
 - [[closed_2]] - `defines` [EXTRACTED]
 - [[curves.h]] - `contains` [EXTRACTED]
 - [[f_2]] - `defines` [EXTRACTED]
-- [[hi_14]] - `defines` [EXTRACTED]
-- [[kind_21]] - `defines` [EXTRACTED]
-- [[lo_15]] - `defines` [EXTRACTED]
+- [[hi_13]] - `defines` [EXTRACTED]
+- [[kind_17]] - `defines` [EXTRACTED]
+- [[lo_14]] - `defines` [EXTRACTED]
 - [[on_1]] - `defines` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_261

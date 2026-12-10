@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # Community 270
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Clock_8]] - code - bench/freeform_trial.cu
-- [[cross()_3]] - code - bench/freeform_trial.cu
-- [[cross2()]] - code - bench/freeform_trial.cu
-- [[cuda_runtime]] - concept
-- [[dot()_4]] - code - bench/freeform_trial.cu
-- [[double3]] - code
-- [[evaluate()_2]] - code - bench/freeform_trial.cu
-- [[float3]] - code
-- [[freeform_trial.cu]] - code - bench/freeform_trial.cu
-- [[inside()_2]] - code - bench/freeform_trial.cu
-- [[look()]] - code - bench/freeform_trial.cu
-- [[operator-()]] - code - bench/freeform_trial.cu
-- [[uint32_t_55]] - code
+- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-ok()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-operator=()_6]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_4]] - code - include/fieldgeom/io/source.h
+- [[FileSource]] - code - include/fieldgeom/io/source.h
+- [[file_]] - code - include/fieldgeom/io/source.h
+- [[uint64_t_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,21 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 277]]
-- 3 edges to [[_COMMUNITY_Community 286]]
-- 3 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 317]]
-- 2 edges to [[_COMMUNITY_Community 335]]
-- 2 edges to [[_COMMUNITY_Community 210]]
-- 1 edge to [[_COMMUNITY_Community 353]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 215]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[freeform_trial.cu]] - degree 22, connects to 7 communities
-- [[look()]] - degree 10, connects to 2 communities
-- [[cross()_3]] - degree 5, connects to 2 communities
-- [[dot()_4]] - degree 5, connects to 1 community
-- [[evaluate()_2]] - degree 5, connects to 1 community
+- [[FileSource]] - degree 13, connects to 4 communities
+- [[dot-size()_4]] - degree 3, connects to 1 community

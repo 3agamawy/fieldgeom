@@ -36,7 +36,7 @@ struct ReferenceCount {
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[missing_2]] - `defines` [EXTRACTED]
 - [[not_found]] - `defines` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
 - [[waiting_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_324

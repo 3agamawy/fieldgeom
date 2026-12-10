@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 54
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-cancelled()_5]] - code - src/api/engine.cpp
 - [[dot-eval()_3]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-fail()_5]] - code - src/api/engine.cpp
 - [[dot-finish()_4]] - code - src/api/engine.cpp
+- [[dot-read()_3]] - code - src/api/engine.cpp
 - [[dot-report()_3]] - code - src/api/engine.cpp
 - [[dot-report()_6]] - code - src/api/engine.cpp
 - [[dot-run()_9]] - code - src/api/engine.cpp
@@ -39,7 +41,8 @@ Where its members come from:
 - [[progress_1]] - code - src/api/engine.cpp
 - [[stage]] - code - include/fieldgeom/api/engine.h
 - [[state_9]] - code - include/fieldgeom/api/engine.h
-- [[string_view_32]] - code
+- [[string_96]] - code
+- [[string_view_31]] - code
 - [[thread_2]] - code
 - [[thread_4]] - code - src/api/engine.cpp
 - [[to_string()_3]] - code - src/api/engine.cpp
@@ -52,23 +55,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 185]]
+- 9 edges to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 187]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 197]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 221]]
 - 1 edge to [[_COMMUNITY_Community 313]]
 - 1 edge to [[_COMMUNITY_Community 310]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[JobCore]] - degree 18, connects to 5 communities
-- [[JobState]] - degree 15, connects to 4 communities
+- [[dot-read()_3]] - degree 10, connects to 4 communities
+- [[JobCore]] - degree 18, connects to 3 communities
+- [[JobState]] - degree 15, connects to 3 communities
 - [[JobProgress]] - degree 9, connects to 3 communities
-- [[Jobwait()]] - degree 4, connects to 2 communities
-- [[to_string()_3]] - degree 4, connects to 2 communities
+- [[string_96]] - degree 5, connects to 2 communities

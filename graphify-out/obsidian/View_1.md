@@ -38,12 +38,12 @@ struct View {
 - [[active_in()]] - `references` [EXTRACTED]
 - [[all_steps()]] - `references` [EXTRACTED]
 - [[cell_3]] - `defines` [EXTRACTED]
-- [[centre_4]] - `defines` [EXTRACTED]
+- [[centre_5]] - `defines` [EXTRACTED]
 - [[close_look()]] - `references` [EXTRACTED]
 - [[count_10]] - `defines` [EXTRACTED]
 - [[edge_count]] - `defines` [EXTRACTED]
 - [[edges_5]] - `defines` [EXTRACTED]
-- [[evaluate()_1]] - `references` [EXTRACTED]
+- [[evaluate()_2]] - `references` [EXTRACTED]
 - [[finish()]] - `references` [EXTRACTED]
 - [[grown_2]] - `defines` [EXTRACTED]
 - [[in_space()]] - `references` [EXTRACTED]
@@ -57,6 +57,6 @@ struct View {
 - [[stduint32_t cell_of()_1]] - `references` [EXTRACTED]
 - [[step_at()]] - `references` [EXTRACTED]
 - [[steps_3]] - `defines` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_288

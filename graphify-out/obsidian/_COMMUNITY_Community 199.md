@@ -14,8 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_7]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_8]] - code - tools/gen_step_fixtures.py
 - [[dot-close()_2]] - code - tools/gen_step_fixtures.py
 - [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
 - [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py

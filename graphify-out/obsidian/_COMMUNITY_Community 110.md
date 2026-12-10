@@ -30,10 +30,10 @@ Where its members come from:
 - [[dot-word()_1]] - code - src/core/json_value.cpp
 - [[Parser]] - code - src/core/json_value.cpp
 - [[at_]] - code - src/core/json_value.cpp
-- [[line_]] - code - src/core/json_value.cpp
-- [[line_start_]] - code - src/core/json_value.cpp
-- [[size_t_2]] - code
-- [[string_4]] - code
+- [[line__1]] - code - src/core/json_value.cpp
+- [[line_start__1]] - code - src/core/json_value.cpp
+- [[size_t_3]] - code
+- [[string_5]] - code
 - [[text_]] - code - src/core/json_value.cpp
 - [[uint32_t_6]] - code
 

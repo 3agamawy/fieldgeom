@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 288"
-location: "L93"
+community: "Community 277"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Community_277
 ---
 
 # centre
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:93)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:22](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:22)
 
-```cpp
-  double centre[3] = {0.0, 0.0, 0.0};
+```text
+  double centre[3];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_1]] - `defines` [EXTRACTED]
+- [[View_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_288
+#graphify/code #graphify/EXTRACTED #community/Community_277

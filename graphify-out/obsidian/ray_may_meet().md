@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 322"
+community: "Community 311"
 location: "L739"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_311
 ---
 
 # ray_may_meet()
@@ -47,4 +47,4 @@ bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& d, double pad) {
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_311

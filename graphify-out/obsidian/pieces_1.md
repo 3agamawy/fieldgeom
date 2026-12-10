@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 12"
-location: "L57"
+community: "Community 245"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_245
 ---
 
 # pieces
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:57)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:59)
 
 ```cpp
-  // An edge on a B-spline curve, a hyperbola or a parabola: its pieces in Data::curves. Then
-  // `st` says nothing.
-  std::uint32_t pieces = kNoIndex;
+  std::vector<Piece> pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PEdge]] - `defines` [EXTRACTED]
+- [[Part_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_245

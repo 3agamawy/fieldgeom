@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 71"
+community: "Community 347"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_347
 ---
 
 # random_vec()
@@ -28,7 +28,7 @@ Vec3 random_vec(std::mt19937_64& rng, double extent) {
 - [[TEST()_33]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_12]] - `references` [EXTRACTED]
-- [[uniform()_1]] - `calls` [EXTRACTED]
+- [[mt19937_64_9]] - `references` [EXTRACTED]
+- [[uniform()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_347

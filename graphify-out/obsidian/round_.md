@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 157"
-location: "L750"
+community: "Community 179"
+location: "L919"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_179
 ---
 
 # round_
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:750](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:750)
+in [[surface.cpp]] · [src/mesh/surface.cpp:919](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:919)
 
 ```cpp
-  std::uint64_t round_ = 0;
+  // The bar and the pictures.
+  int round_ = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OnThreads]] - `defines` [EXTRACTED]
+- [[Builder]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_179

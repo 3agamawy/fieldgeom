@@ -30,14 +30,14 @@ struct SurfacePoint {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_24]] - `defines` [EXTRACTED]
+- [[at_23]] - `defines` [EXTRACTED]
 - [[divided()]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[point_at()_1]] - `references` [EXTRACTED]
 - [[u_4]] - `defines` [EXTRACTED]
 - [[uu_1]] - `defines` [EXTRACTED]
 - [[uv_2]] - `defines` [EXTRACTED]
-- [[v_9]] - `defines` [EXTRACTED]
+- [[v_7]] - `defines` [EXTRACTED]
 - [[vv_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_312

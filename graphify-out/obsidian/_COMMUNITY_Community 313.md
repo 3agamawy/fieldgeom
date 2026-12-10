@@ -34,8 +34,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 217]]
 - 1 edge to [[_COMMUNITY_Community 194]]
@@ -45,5 +45,5 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[SimulateJobImpl]] - degree 11, connects to 4 communities
 - [[ImportJobImpl]] - degree 7, connects to 3 communities
-- [[Core_1]] - degree 5, connects to 2 communities
+- [[Core_1]] - degree 5, connects to 1 community
 - [[dot-run()_10]] - degree 4, connects to 1 community

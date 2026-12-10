@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 656 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 658 lines
 
 Recent commits:
 
+- 2026-12-09 · `bc8ab78ba` · service test: keep the answer a pointer points into
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `d1fc275f6` · Service: share on the local network with --listen (item 11)
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
@@ -32,7 +33,7 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (656 lines)
+> [!abstract]- Full source (658 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
@@ -485,7 +486,9 @@ Opening comment:
 >   // A file without gaps lists none.
 >   const std::string box = id_of(post("/models?name=box.stp", step("box.stp")));
 >   ended("models", box);
->   const JsonValue* none = parse(get("/models/" + box + "/view")).get("field")->get("seams");
+>   // The answer is kept: `none` points into it.
+>   const JsonValue plain = parse(get("/models/" + box + "/view"));
+>   const JsonValue* none = plain.get("field")->get("seams");
 >   ASSERT_NE(none, nullptr);
 >   EXPECT_TRUE(none->items.empty());
 > }
@@ -694,7 +697,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[ServiceCardTest]] - `contains` [EXTRACTED]
 - [[ServiceTest]] - `contains` [EXTRACTED]
 - [[TEST()_21]] - `contains` [EXTRACTED]
@@ -718,17 +721,17 @@ Opening comment:
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_14]] - `imports` [EXTRACTED]
-- [[number()_7]] - `contains` [EXTRACTED]
+- [[number()_6]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
 - [[slurp()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[step()]] - `contains` [EXTRACTED]
+- [[step()_1]] - `contains` [EXTRACTED]
 - [[stl()]] - `contains` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[unpack()_1]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

@@ -49,6 +49,6 @@ inline PoseScore full_score(const Placed* solids, std::uint32_t count,
 - [[needs_look()]] - `calls` [EXTRACTED]
 - [[score()]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

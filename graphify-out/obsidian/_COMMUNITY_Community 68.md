@@ -49,7 +49,7 @@ Where its members come from:
 - [[parts_of()]] - code - tools/race.py
 - [[prep()]] - code - tools/race.py
 - [[race.py]] - code - tools/race.py
-- [[run()_8]] - code - tools/race.py
+- [[run()_7]] - code - tools/race.py
 - [[struct]] - concept
 - [[walk()_2]] - code - tools/race.py
 
@@ -64,10 +64,10 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_Community 282]]
 - 2 edges to [[_COMMUNITY_Community 81]]
 - 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
 - [[race.py]] - degree 42, connects to 4 communities
 - [[prep()]] - degree 12, connects to 2 communities
-- [[run()_8]] - degree 14, connects to 1 community
+- [[run()_7]] - degree 14, connects to 1 community
 - [[occt_open()]] - degree 4, connects to 1 community

@@ -22,6 +22,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[from_extrusion()]] - `references` [EXTRACTED]
 - [[from_revolution()]] - `references` [EXTRACTED]
 - [[keep_one_stretch()]] - `references` [EXTRACTED]
-- [[patches_of()_1]] - `references` [EXTRACTED]
+- [[patches_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

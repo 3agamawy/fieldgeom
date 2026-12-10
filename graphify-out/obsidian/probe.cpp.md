@@ -372,7 +372,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Model_14]] - `imports` [EXTRACTED]
+- [[Model_13]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
@@ -393,7 +393,7 @@ Recent commits:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[side_of()]] - `contains` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]
-- [[text_of()_1]] - `contains` [EXTRACTED]
+- [[text_of()_2]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]

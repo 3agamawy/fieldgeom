@@ -19,7 +19,7 @@ Where its members come from:
 - [[by_name]] - code - include/fieldgeom/graph/feature.h
 - [[missing_2]] - code - include/fieldgeom/graph/feature.h
 - [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_33]] - code
+- [[uint64_t_32]] - code
 - [[waiting_1]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -32,11 +32,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
 - [[ReferenceCount]] - degree 9, connects to 3 communities
-- [[uint64_t_33]] - degree 5, connects to 2 communities
+- [[uint64_t_32]] - degree 5, connects to 2 communities
 - [[dot-total()_1]] - degree 3, connects to 1 community

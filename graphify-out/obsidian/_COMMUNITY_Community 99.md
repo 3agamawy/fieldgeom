@@ -26,7 +26,7 @@ Where its members come from:
 - [[has_closest_2]] - code - include/fieldgeom/compile/program.h
 - [[instance_4]] - code - include/fieldgeom/compile/program.h
 - [[instance_5]] - code - include/fieldgeom/compile/program.h
-- [[kind_31]] - code - include/fieldgeom/compile/program.h
+- [[kind_30]] - code - include/fieldgeom/compile/program.h
 - [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
 - [[named()]] - code - include/fieldgeom/compile/program.h
 - [[params_4]] - code - include/fieldgeom/compile/program.h
@@ -50,13 +50,14 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 114]]
 - 2 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 311]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes

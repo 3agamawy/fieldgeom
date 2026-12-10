@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
 - [[dot-add()_18]] - code - tools/gen_step_fixtures.py
 - [[dot-context()]] - code - tools/gen_step_fixtures.py
 - [[dot-data_lines()]] - code - tools/gen_step_fixtures.py

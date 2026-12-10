@@ -104,7 +104,7 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[ray_hits()]] - `calls` [EXTRACTED]
-- [[span_26]] - `references` [EXTRACTED]
-- [[vector_85]] - `references` [EXTRACTED]
+- [[span_22]] - `references` [EXTRACTED]
+- [[vector_79]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

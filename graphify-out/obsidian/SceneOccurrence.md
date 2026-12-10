@@ -29,8 +29,8 @@ struct SceneOccurrence {
 ## Connections
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
-- [[child_6]] - `defines` [EXTRACTED]
-- [[node_15]] - `defines` [EXTRACTED]
+- [[child_5]] - `defines` [EXTRACTED]
+- [[node_14]] - `defines` [EXTRACTED]
 - [[parent_1]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[uint32_t_68]] - `references` [EXTRACTED]

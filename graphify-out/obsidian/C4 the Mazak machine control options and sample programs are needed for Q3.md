@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 78"
+community: "Community 168"
 location: "L180"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_168
 ---
 
 # C4: the Mazak machine: control options and sample programs are needed for Q3
@@ -28,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:369](vscode://file/C:/Users/3agamawy/fi
 - [[Q3 output, post-processors and G-code for our own controllers]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_78
+#graphify/concept #graphify/EXTRACTED #community/Community_168

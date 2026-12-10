@@ -25,11 +25,11 @@ inline Vec3 random_point(std::mt19937_64& rng, double reach) {
 
 ## Connections
 - [[TEST()_18]] - `calls` [INFERRED]
-- [[TEST()_1]] - `calls` [INFERRED]
-- [[TEST()_13]] - `calls` [INFERRED]
-- [[TEST()_10]] - `calls` [INFERRED]
-- [[TEST()_20]] - `calls` [INFERRED]
 - [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
+- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_5]] - `calls` [INFERRED]
 - [[TEST()_25]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [EXTRACTED]

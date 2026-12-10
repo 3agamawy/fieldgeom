@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 48"
+community: "Community 44"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_44
 ---
 
 # Bricks
@@ -57,8 +57,8 @@ struct Bricks {
 - [[bricks_of()_1]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
 - [[can_split()]] - `references` [EXTRACTED]
-- [[cells_4]] - `defines` [EXTRACTED]
-- [[compare()_1]] - `references` [EXTRACTED]
+- [[cells_3]] - `defines` [EXTRACTED]
+- [[compare()]] - `references` [EXTRACTED]
 - [[dump()]] - `references` [EXTRACTED]
 - [[entry_of()]] - `references` [EXTRACTED]
 - [[evaluate()_3]] - `references` [EXTRACTED]
@@ -79,13 +79,13 @@ struct Bricks {
 - [[score()]] - `references` [EXTRACTED]
 - [[set_8]] - `defines` [EXTRACTED]
 - [[shape_22]] - `defines` [EXTRACTED]
-- [[shared_ptr_32]] - `references` [EXTRACTED]
+- [[shared_ptr_31]] - `references` [EXTRACTED]
 - [[slack_4]] - `defines` [EXTRACTED]
 - [[split_bricks()]] - `references` [EXTRACTED]
-- [[tables_6]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
-- [[vector_97]] - `references` [EXTRACTED]
+- [[tables_5]] - `defines` [EXTRACTED]
+- [[uint32_t_85]] - `references` [EXTRACTED]
+- [[vector_89]] - `references` [EXTRACTED]
 - [[word_ends()]] - `references` [EXTRACTED]
 - [[words_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_44

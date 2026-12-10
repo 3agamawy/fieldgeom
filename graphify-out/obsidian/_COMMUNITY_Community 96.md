@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # Community 96
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-bound()]] - code - src/step/reader_impl.h
-- [[dot-curve()]] - code - src/step/reader_impl.h
-- [[dot-edge()]] - code - src/step/reader_impl.h
-- [[dot-face()]] - code - src/step/reader_impl.h
-- [[dot-flag()_1]] - code - src/step/reader_impl.h
-- [[dot-missing_face()]] - code - src/step/reader_impl.h
-- [[dot-set_range()]] - code - src/step/reader_impl.h
-- [[dot-shell()]] - code - src/step/reader_impl.h
-- [[dot-stopped()]] - code - src/step/reader_impl.h
-- [[dot-surface()_2]] - code - src/step/reader_impl.h
-- [[dot-vertex()]] - code - src/step/reader_impl.h
-- [[Edge_21]] - code
-- [[Face_38]] - code
-- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
-- [[P1.6 geometry and topology into brepModel]] - concept - docs/TASKS.md
-- [[Readerbound()]] - code - src/step/reader_topology.cpp
-- [[Readeredge()]] - code - src/step/reader_topology.cpp
-- [[Readerface()]] - code - src/step/reader_topology.cpp
-- [[Readerset_range()]] - code - src/step/reader_topology.cpp
-- [[Readershell()]] - code - src/step/reader_topology.cpp
-- [[Readersolid()]] - code - src/step/reader_topology.cpp
-- [[Solid_14]] - code
-- [[reader_topology.cpp]] - code - src/step/reader_topology.cpp
-- [[uint32_t_84]] - code
+- [[dot-Filler()]] - code - src/brep/bricks_build.cpp
+- [[dot-data()]] - code - src/brep/bricks_build.cpp
+- [[BrickOptions]] - code - include/fieldgeom/brep/bricks.h
+- [[Bricksview()]] - code - src/brep/bricks_build.cpp
+- [[FaceSet_21]] - code
+- [[Tables_6]] - code
+- [[View_18]] - code
+- [[allow_1]] - code - include/fieldgeom/brep/bricks.h
+- [[brick_tables()]] - code - src/brep/bricks_build.cpp
+- [[build_bricks()]] - code - src/brep/bricks_build.cpp
+- [[cells_5]] - code - include/fieldgeom/brep/bricks.h
+- [[deepest_1]] - code - include/fieldgeom/brep/bricks.h
+- [[entries_2]] - code - include/fieldgeom/brep/bricks.h
+- [[far_error_1]] - code - include/fieldgeom/brep/bricks.h
+- [[margin_1]] - code - include/fieldgeom/brep/bricks.h
+- [[most_error_1]] - code - include/fieldgeom/brep/bricks.h
+- [[motion_options()]] - code - include/fieldgeom/brep/bricks.h
+- [[patches_of()_1]] - code - src/brep/bricks_build.cpp
+- [[shared_ptr_36]] - code
+- [[threads_7]] - code - include/fieldgeom/brep/bricks.h
+- [[uint32_t_85]] - code
+- [[worth_1]] - code - include/fieldgeom/brep/bricks.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,36 +45,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 7]]
-- 18 edges to [[_COMMUNITY_Community 8]]
-- 16 edges to [[_COMMUNITY_Community 109]]
-- 9 edges to [[_COMMUNITY_Community 201]]
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 267]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 342]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 361]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 287]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 354]]
 
 ## Top bridge nodes
-- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 20 communities
-- [[Readerface()]] - degree 19, connects to 5 communities
-- [[Readeredge()]] - degree 18, connects to 5 communities
-- [[reader_topology.cpp]] - degree 15, connects to 5 communities
-- [[dot-stopped()]] - degree 10, connects to 5 communities
+- [[build_bricks()]] - degree 13, connects to 6 communities
+- [[brick_tables()]] - degree 11, connects to 5 communities
+- [[BrickOptions]] - degree 17, connects to 4 communities
+- [[dot-Filler()]] - degree 5, connects to 3 communities
+- [[Bricksview()]] - degree 5, connects to 2 communities

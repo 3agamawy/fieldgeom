@@ -23,13 +23,13 @@ Where its members come from:
 - [[History]] - code - include/fieldgeom/graph/history.h
 - [[Historyredo()]] - code - src/graph/history.cpp
 - [[Historyundo()]] - code - src/graph/history.cpp
-- [[Shape_16]] - code
+- [[Shape_15]] - code
 - [[labels__1]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_29]] - code
-- [[string_60]] - code
-- [[string_view_16]] - code
-- [[vector_63]] - code
+- [[size_t_30]] - code
+- [[string_65]] - code
+- [[string_view_15]] - code
+- [[vector_61]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 287]]
 - 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes

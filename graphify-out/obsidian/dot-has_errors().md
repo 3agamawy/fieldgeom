@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 294"
+community: "Community 32"
 location: "L57"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_294
+  - community/Community_32
 ---
 
 # .has_errors()
@@ -31,4 +31,4 @@ tags:
 - [[inspect()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_294
+#graphify/code #graphify/INFERRED #community/Community_32

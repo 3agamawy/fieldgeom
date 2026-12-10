@@ -29,6 +29,6 @@ Parsed parse(std::string_view text) {
 - [[Parsed]] - `references` [EXTRACTED]
 - [[TEST()_29]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_33]] - `references` [EXTRACTED]
+- [[string_view_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_59

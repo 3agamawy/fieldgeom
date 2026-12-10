@@ -31,8 +31,8 @@ enum class Way {
 - [[dot-draw()]] - `references` [EXTRACTED]
 - [[dot-get()_3]] - `references` [EXTRACTED]
 - [[Exact_7]] - `case_of` [EXTRACTED]
-- [[Faces_12]] - `case_of` [EXTRACTED]
-- [[Formula_13]] - `case_of` [EXTRACTED]
+- [[Faces_11]] - `case_of` [EXTRACTED]
+- [[Formula_12]] - `case_of` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

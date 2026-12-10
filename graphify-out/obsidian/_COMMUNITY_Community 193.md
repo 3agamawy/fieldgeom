@@ -16,11 +16,11 @@ Where its members come from:
 ## Members
 - [[Edge_3]] - code - src/boundary/table.cpp
 - [[Use]] - code - src/boundary/table.cpp
-- [[array_5]] - code
+- [[array_6]] - code
 - [[c0]] - code - src/boundary/table.cpp
 - [[c1]] - code - src/boundary/table.cpp
 - [[carrier_1]] - code - src/boundary/table.cpp
-- [[curve_8]] - code - src/boundary/table.cpp
+- [[curve_11]] - code - src/boundary/table.cpp
 - [[forward_1]] - code - src/boundary/table.cpp
 - [[out_3]] - code - src/boundary/table.cpp
 - [[probe_1]] - code - src/boundary/table.cpp
@@ -37,8 +37,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
 - [[Use]] - degree 9, connects to 3 communities

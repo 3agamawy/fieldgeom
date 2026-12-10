@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Piece_1]] - code - bench/freeform_trial.h
-- [[c_7]] - code - bench/freeform_trial.h
+- [[c_6]] - code - bench/freeform_trial.h
 - [[centre_6]] - code - bench/freeform_trial.h
 - [[ends_3]] - code - bench/freeform_trial.h
 - [[err_4]] - code - bench/freeform_trial.h

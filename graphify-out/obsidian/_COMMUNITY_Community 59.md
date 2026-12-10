@@ -60,9 +60,9 @@ Where its members come from:
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
 - [[string_99]] - code
-- [[string_view_33]] - code
-- [[vector_106]] - code
-- [[vector_107]] - code
+- [[string_view_32]] - code
+- [[vector_99]] - code
+- [[vector_100]] - code
 - [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -76,18 +76,17 @@ SORT file.name ASC
 - 10 edges to [[_COMMUNITY_Community 92]]
 - 8 edges to [[_COMMUNITY_Community 32]]
 - 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 130]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 300]]
-- 1 edge to [[_COMMUNITY_Community 295]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 13]]
@@ -96,7 +95,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[dot-items()]] - degree 24, connects to 16 communities
+- [[dot-items()]] - degree 24, connects to 15 communities
 - [[Parsed]] - degree 6, connects to 3 communities
 - [[TEST()_29]] - degree 36, connects to 2 communities
 - [[RecordingJob]] - degree 11, connects to 2 communities

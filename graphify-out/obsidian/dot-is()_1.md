@@ -30,6 +30,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:132](vscode://file/C:/Users/3agam
 - [[dot-find_one()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
 - [[size_t_27]] - `references` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

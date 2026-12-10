@@ -17,7 +17,7 @@ Where its members come from:
 - [[PatchFootF]] - code - include/fieldgeom/brep/brick_patch.h
 - [[far_1]] - code - include/fieldgeom/brep/brick_patch.h
 - [[low]] - code - include/fieldgeom/brep/brick_patch.h
-- [[n_5]] - code - include/fieldgeom/brep/brick_patch.h
+- [[n_6]] - code - include/fieldgeom/brep/brick_patch.h
 - [[told_2]] - code - include/fieldgeom/brep/brick_patch.h
 - [[y_15]] - code - include/fieldgeom/brep/brick_patch.h
 

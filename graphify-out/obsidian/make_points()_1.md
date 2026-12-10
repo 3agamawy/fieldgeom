@@ -38,7 +38,7 @@ std::vector<fg::Vec3> make_points(const fg::Box3& box, std::size_t count) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
-- [[main()_3]] - `calls` [EXTRACTED]
+- [[main()_6]] - `calls` [EXTRACTED]
 - [[processor()]] - `calls` [EXTRACTED]
 - [[size_t_24]] - `references` [EXTRACTED]
 - [[vector_51]] - `references` [EXTRACTED]

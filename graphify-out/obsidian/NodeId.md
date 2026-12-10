@@ -71,7 +71,7 @@ struct NodeId {
 - [[cone()]] - `references` [EXTRACTED]
 - [[cylinder()]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
-- [[fingerprint()_1]] - `references` [EXTRACTED]
+- [[fingerprint()_2]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[has_kind()]] - `references` [EXTRACTED]
@@ -92,6 +92,6 @@ struct NodeId {
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
 - [[uint64_t_35]] - `references` [EXTRACTED]
-- [[v_12]] - `defines` [EXTRACTED]
+- [[v_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

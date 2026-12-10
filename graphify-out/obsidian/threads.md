@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 162"
-location: "L349"
+community: "Community 197"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_197
 ---
 
 # threads
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:349)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:41)
 
 ```cpp
-  std::size_t reference = 200'000;  // points that time the reference
-  unsigned threads = std::max(1U, std::thread::hardware_concurrency());
+  // Threads a batch of points is split over. No result depends on this number. The memory limit
+  // and the seed arrive with their phases.
+  unsigned threads = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[EngineConfig]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_197

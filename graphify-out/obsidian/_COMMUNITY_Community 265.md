@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Community 265
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-find()]] - code - include/fieldgeom/api/engine.h
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
-- [[dot-list()]] - code - include/fieldgeom/api/engine.h
-- [[dot-result()]] - code - include/fieldgeom/api/engine.h
-- [[ImportJob]] - code - include/fieldgeom/api/engine.h
-- [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
-- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
-- [[importers_]] - code - include/fieldgeom/api/engine.h
-- [[unique_ptr_11]] - code
-- [[vector_70]] - code
-- [[vector_71]] - code
+- [[FREEFORM_1]] - document - docs/reports/FREEFORM.md
+- [[Freeform faces (item 3, P5)]] - document - docs/reports/FREEFORM.md
+- [[Later the same day]] - document - docs/reports/FREEFORM.md
+- [[Speed]] - document - docs/reports/FREEFORM.md
+- [[Springs that run through themselves]] - document - docs/reports/FREEFORM.md
+- [[The checks]] - document - docs/reports/FREEFORM.md
+- [[The three marks]] - document - docs/reports/FREEFORM.md
+- [[The top of a dome]] - document - docs/reports/FREEFORM.md
+- [[What is refused, with a reason]] - document - docs/reports/FREEFORM.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 185]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[ImportJob]] - degree 9, connects to 5 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities
-- [[ImporterRegistrylist()]] - degree 4, connects to 2 communities
-- [[P1.10 engine facade, importer registry, import as a job]] - degree 4, connects to 2 communities
-- [[ImportJobresult()]] - degree 3, connects to 2 communities
+- [[FREEFORM_1]] - degree 2, connects to 1 community

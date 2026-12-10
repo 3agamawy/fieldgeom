@@ -70,6 +70,6 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[bytes_of()]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
 - [[random_vec()]] - `calls` [EXTRACTED]
-- [[uniform()_1]] - `calls` [EXTRACTED]
+- [[uniform()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_71

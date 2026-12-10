@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 15
 ---
 
 # Community 189
 
-**Members:** 6 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-impl()]] - code - include/fieldgeom/boundary/table.h
-- [[Impl_1]] - code
-- [[Memory]] - code - include/fieldgeom/boundary/table.h
-- [[Memory_5]] - code
-- [[build()]] - code - src/boundary/table.cpp
-- [[unique_ptr_8]] - code
+- [[dot-operator+=()]] - code - include/fieldgeom/api/engine.h
+- [[GpuUseLeftByoperator+=()]] - code - src/api/engine.cpp
+- [[LeftBy]] - code - include/fieldgeom/api/engine.h
+- [[box_9]] - code - include/fieldgeom/api/engine.h
+- [[dark]] - code - include/fieldgeom/api/engine.h
+- [[each()]] - code - src/api/engine.cpp
+- [[exact_3]] - code - include/fieldgeom/api/engine.h
+- [[failed]] - code - include/fieldgeom/api/engine.h
+- [[no_list]] - code - include/fieldgeom/api/engine.h
+- [[nothing_1]] - code - include/fieldgeom/api/engine.h
+- [[outside]] - code - include/fieldgeom/api/engine.h
+- [[side_11]] - code - include/fieldgeom/api/engine.h
+- [[trim_1]] - code - include/fieldgeom/api/engine.h
+- [[unknown_3]] - code - include/fieldgeom/api/engine.h
+- [[wide_1]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 197]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[build()]] - degree 6, connects to 4 communities
-- [[Memory]] - degree 4, connects to 1 community
+- [[LeftBy]] - degree 17, connects to 2 communities
+- [[GpuUseLeftByoperator+=()]] - degree 3, connects to 1 community
+- [[each()]] - degree 3, connects to 1 community

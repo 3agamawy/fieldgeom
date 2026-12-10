@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 16
 ---
 
 # Community 184
 
-**Members:** 20 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-centre()]] - code - src/mesh/surface.cpp
-- [[dot-check_triangles()]] - code - src/mesh/surface.cpp
-- [[dot-find_crossings()]] - code - src/mesh/surface.cpp
-- [[dot-grow()_1]] - code - src/mesh/surface.cpp
-- [[dot-locate()_1]] - code - src/mesh/surface.cpp
-- [[dot-look()_1]] - code - src/mesh/surface.cpp
-- [[dot-make_triangles()]] - code - src/mesh/surface.cpp
-- [[dot-picture()_1]] - code - src/mesh/surface.cpp
-- [[dot-place()_1]] - code - src/mesh/surface.cpp
-- [[dot-place_corners()]] - code - src/mesh/surface.cpp
-- [[dot-run()_5]] - code - src/mesh/surface.cpp
-- [[dot-split()]] - code - src/mesh/surface.cpp
-- [[dot-step()]] - code - src/mesh/surface.cpp
-- [[dot-write()_2]] - code - src/mesh/surface.cpp
-- [[Surface_10]] - code
-- [[int64_t_2]] - code
-- [[meet()]] - code - src/mesh/surface.cpp
-- [[size_3]] - code - src/mesh/surface.cpp
-- [[uint32_t_31]] - code
-- [[unit()_1]] - code - src/mesh/surface.cpp
+- [[dot-Array()_3]] - code - src/gpu/brick_engine.cu
+- [[dot-bytes()_2]] - code - src/gpu/brick_engine.cu
+- [[dot-give_back()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-grow()_5]] - code - src/gpu/brick_engine.cu
+- [[dot-live()]] - code - src/gpu/brick_engine.cu
+- [[dot-operator=()_4]] - code - src/gpu/brick_engine.cu
+- [[dot-resize()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-room()_3]] - code - src/gpu/brick_engine.cu
+- [[dot-rounded()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-take()_4]] - code - src/gpu/brick_engine.cu
+- [[dot-~Array()]] - code - src/gpu/brick_engine.cu
+- [[Array]] - code - src/gpu/brick_engine.cu
+- [[free_memory()]] - code - src/gpu/brick_engine.cu
+- [[pinned()]] - code - src/gpu/brick_engine.cu
+- [[run__1]] - code - src/gpu/brick_engine.cu
+- [[size_t_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,20 +39,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 179]]
-- 6 edges to [[_COMMUNITY_Community 263]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 298]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 326]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 21 edges to [[_COMMUNITY_Community 131]]
+- 3 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[uint32_t_31]] - degree 12, connects to 5 communities
-- [[meet()]] - degree 5, connects to 4 communities
-- [[dot-write()_2]] - degree 6, connects to 3 communities
-- [[dot-run()_5]] - degree 12, connects to 2 communities
-- [[dot-grow()_1]] - degree 8, connects to 2 communities
+- [[size_t_14]] - degree 22, connects to 2 communities
+- [[Array]] - degree 13, connects to 2 communities
+- [[dot-grow()_5]] - degree 6, connects to 1 community
+- [[dot-give_back()_1]] - degree 6, connects to 1 community
+- [[dot-take()_4]] - degree 5, connects to 1 community

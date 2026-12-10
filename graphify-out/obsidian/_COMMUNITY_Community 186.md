@@ -14,19 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_10]] - code
+- [[FaceSet_7]] - code
 - [[Fingerprint_4]] - code
-- [[Model_12]] - code
-- [[Scene_10]] - code
+- [[Model_18]] - code
+- [[Scene_11]] - code
 - [[any_place()]] - code - apps/fg/fingerprint.cpp
 - [[check()_1]] - code - apps/fg/fingerprint.cpp
-- [[fingerprint()]] - code - apps/fg/fingerprint.cpp
+- [[fingerprint()_1]] - code - apps/fg/fingerprint.cpp
 - [[mt19937_64_1]] - code
 - [[shape()]] - code - apps/fg/fingerprint.cpp
 - [[short_number()]] - code - apps/fg/fingerprint.cpp
-- [[string_32]] - code
-- [[uint32_t_32]] - code
-- [[vector_39]] - code
+- [[string_38]] - code
+- [[uint32_t_33]] - code
+- [[vector_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +36,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 295]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[fingerprint()]] - degree 11, connects to 4 communities
+- [[fingerprint()_1]] - degree 11, connects to 4 communities
 - [[check()_1]] - degree 13, connects to 3 communities
 - [[any_place()]] - degree 6, connects to 2 communities
 - [[shape()]] - degree 6, connects to 2 communities

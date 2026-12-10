@@ -21,11 +21,11 @@ Where its members come from:
 - [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
 - [[file_of()]] - code - tests/oracle_test.cpp
 - [[hi_12]] - code - tests/oracle_test.cpp
-- [[id_13]] - code - tests/oracle_test.cpp
+- [[id_11]] - code - tests/oracle_test.cpp
 - [[lo_13]] - code - tests/oracle_test.cpp
 - [[path_1]] - code
 - [[read_file()_4]] - code - tests/oracle_test.cpp
-- [[string_61]] - code
+- [[string_66]] - code
 - [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -36,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Case_3]] - degree 6, connects to 1 community

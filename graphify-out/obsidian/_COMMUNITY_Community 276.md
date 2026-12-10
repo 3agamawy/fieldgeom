@@ -20,10 +20,10 @@ Where its members come from:
 - [[append_string()_1]] - code - bench/harness.cpp
 - [[int64_t_6]] - code
 - [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[string_66]] - code
+- [[string_69]] - code
 - [[to_json()]] - code - bench/harness.cpp
-- [[uint64_t_26]] - code
-- [[vector_73]] - code
+- [[uint64_t_25]] - code
+- [[vector_69]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[to_json()]] - degree 12, connects to 4 communities
-- [[string_66]] - degree 6, connects to 2 communities
+- [[string_69]] - degree 6, connects to 2 communities
 - [[append_key()]] - degree 5, connects to 2 communities
 - [[append_string()_1]] - degree 5, connects to 2 communities
 - [[peak_memory_bytes()]] - degree 3, connects to 2 communities

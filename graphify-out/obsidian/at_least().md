@@ -22,7 +22,7 @@ FG_HOT float at_least(const Slot& a) { return (a.facts & kLower) != 0U ? a.lo : 
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]

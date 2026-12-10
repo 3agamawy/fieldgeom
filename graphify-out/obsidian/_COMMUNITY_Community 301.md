@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 301
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_9]] - code
-- [[Model_20]] - code
-- [[edited()]] - code - apps/fg/model.cpp
-- [[load_model()]] - code - apps/fg/model.cpp
-- [[string_77]] - code
-- [[text_of()_2]] - code - apps/fg/model.cpp
-- [[vector_82]] - code
+- [[Seen]] - code - src/mesh/elements.h
+- [[distance_4]] - code - src/mesh/elements.h
+- [[normal_4]] - code - src/mesh/elements.h
+- [[point_8]] - code - src/mesh/elements.h
+- [[radius_6]] - code - src/mesh/elements.h
+- [[toward]] - code - src/mesh/elements.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[load_model()]] - degree 12, connects to 7 communities
-- [[edited()]] - degree 7, connects to 3 communities
-- [[text_of()_2]] - degree 3, connects to 1 community
+- [[Seen]] - degree 7, connects to 2 communities
