@@ -18,6 +18,7 @@ File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/
 
 Recent commits:
 
+- 2026-12-09 · `ded31d54b` · face set: clang-format two statements
 - 2026-12-09 · `e3426a784` · face set: ask every face and edge within the gaps for the side
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `f36c6c372` · brep: a ray is given up beside a face's edge as well as on it
 - 2026-12-05 · `50a34c568` · compile: an imported solid is a leaf of a program
-- 2026-12-05 · `72ee32b51` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- and 1 earlier
 
 Opening comment:
 
@@ -200,13 +201,13 @@ Opening comment:
 > // nearest point may lie inside the face, and returns a lower bound of the distance to the face
 > // (which counts only as far as it is below `best`).
 > // `side_reach` (at least `best`): edges this near are collected too, for the side.
-> double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best,
->                   double side_reach, Hit& h) {
+> double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best, double side_reach,
+>                   Hit& h) {
 >   const PFace& f = d.faces[h.face];
 >   const bool near_surface = h.foot.distance.lo() <= best;
 >   const bool freeform = f.free != nullptr;
->   const double reach = std::max(
->       side_reach, near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best);
+>   const double reach =
+>       std::max(side_reach, near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best);
 >   h.first = static_cast<std::uint32_t>(s.uses.size());
 >   for_edges(
 >       d.edges, f, [&](const Box3& box) { return box_distance(box, p) > reach; },
@@ -580,9 +581,9 @@ Opening comment:
 >   // The result is made from the faces whose box is within reach of the nearest point, taken in
 >   // the order of the faces. Which faces were looked at beyond those does not matter, so the
 >   // hierarchy cannot change a single bit of the answer.
->   s.hits.erase(
->       std::remove_if(s.hits.begin(), s.hits.end(), [&](const Hit& h) { return h.reach > best + band; }),
->       s.hits.end());
+>   s.hits.erase(std::remove_if(s.hits.begin(), s.hits.end(),
+>                               [&](const Hit& h) { return h.reach > best + band; }),
+>                s.hits.end());
 >   std::sort(s.hits.begin(), s.hits.end(),
 >             [](const Hit& a, const Hit& b) { return a.face < b.face; });
 >

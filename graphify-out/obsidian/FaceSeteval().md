@@ -72,9 +72,9 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   // The result is made from the faces whose box is within reach of the nearest point, taken in
   // the order of the faces. Which faces were looked at beyond those does not matter, so the
   // hierarchy cannot change a single bit of the answer.
-  s.hits.erase(
-      std::remove_if(s.hits.begin(), s.hits.end(), [&](const Hit& h) { return h.reach > best + band; }),
-      s.hits.end());
+  s.hits.erase(std::remove_if(s.hits.begin(), s.hits.end(),
+                              [&](const Hit& h) { return h.reach > best + band; }),
+               s.hits.end());
   std::sort(s.hits.begin(), s.hits.end(),
             [](const Hit& a, const Hit& b) { return a.face < b.face; });
 

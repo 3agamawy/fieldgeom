@@ -21,13 +21,13 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:155](vscode://file/C:/Users/3agama
 // nearest point may lie inside the face, and returns a lower bound of the distance to the face
 // (which counts only as far as it is below `best`).
 // `side_reach` (at least `best`): edges this near are collected too, for the side.
-double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best,
-                  double side_reach, Hit& h) {
+double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best, double side_reach,
+                  Hit& h) {
   const PFace& f = d.faces[h.face];
   const bool near_surface = h.foot.distance.lo() <= best;
   const bool freeform = f.free != nullptr;
-  const double reach = std::max(
-      side_reach, near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best);
+  const double reach =
+      std::max(side_reach, near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best);
   h.first = static_cast<std::uint32_t>(s.uses.size());
   for_edges(
       d.edges, f, [&](const Box3& box) { return box_distance(box, p) > reach; },

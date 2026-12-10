@@ -1,7 +1,7 @@
 # Graph Report - fieldgeom  (2026-12-09)
 
 ## Corpus Check
-- 361 files · ~604,141 words
+- 361 files · ~604,139 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 78 file(s) not represented in the graph (top: .stp 52, .step 10, .cmake 6)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `03d2f483`
+- Built from commit: `ded31d54`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -386,8 +386,8 @@
 2. `Reader` - 176 edges
 3. `Attrs` - 99 edges
 4. `Graph` - 99 edges
-5. `Engine` - 95 edges
-6. `IVec3` - 95 edges
+5. `IVec3` - 95 edges
+6. `Engine` - 95 edges
 7. `JsonWriter` - 87 edges
 8. `Interval` - 84 edges
 9. `Box3` - 83 edges
@@ -402,8 +402,8 @@
   src/brep/check.cpp → docs/TASKS.md
 - `1. A box far too large around a part with slightly sloped walls` --references--> `stretch_box()`  [INFERRED]
   docs/plans/VIEWER_FIXES.md → src/brep/kernel.cpp
-- `R3: a saved view (draughting model) places nothing` --rationale_for--> `Reader`  [INFERRED]
-  docs/DECISIONS.md → src/step/reader_impl.h
+- `A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user` --conceptually_related_to--> `by_rays()`  [INFERRED]
+  docs/OPEN_QUESTIONS.md → src/brep/face_set.cpp
 
 ## Import Cycles
 - None detected.
@@ -1815,7 +1815,7 @@ Cohesion: 0.40
 Nodes (5): Sweep, Full, Half, Major, Minor
 
 ## Knowledge Gaps
-- **2818 isolated node(s):** `left`, `arc`, `past_start`, `past_end`, `fat` (+2813 more)
+- **2818 isolated node(s):** `face`, `reach`, `in`, `interior`, `first` (+2813 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 4191 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **22 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -1823,16 +1823,16 @@ Nodes (5): Sweep, Full, Half, Major, Minor
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Vec3` connect `Vec3` to `interactives/index.html`, `Inst`, `PFace`, `between`, `cstdint`, `Builder`, `SourceRef`, `Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties`, `winding`, `PatchExport`, `Finder`, `Extent`, `Graph`, `SurfaceJob::Impl`, `Counter`, `Diagnostics Counts`, `mesh_test.cpp`, `TEST`, `report.cpp`, `reference.cpp`, `BSplineCurve`, `PatchFace`, `PFace`, `write_parts`, `TEST`, `job.cpp`, `Box3`, `TEST`, `Extent`, `vec.h`, `engine.cpp`, `Carrier`, `PEdge`, `reader_test.cpp`, `nearest`, `JsonValue`, `Leaf`, `Elements`, `TriangleMesh`, `Ring`, `scene_support.h`, `Control`, `check`, `Sample`, `probe`, `Surface`, `impl_`, `TEST`, `FaceCheck`, `Closest`, `.score`, `Engine`, `Line`, `expect_part`, `view_slices.cpp`, `Cutter`, `string`, `face_set_build.cpp`, `PatchSolver`, `OwnVectors`, `PatchTracer`, `bricks_build.cpp`, `PatchRay`, `run`, `map_pack`, `face_cloud`, `shell_test.cpp`, `TEST`, `Builder`, `RayHit`, `.run`, `patch.cpp`, `Edge`, `TEST`, `Dump`, `PatchExport`, `DesignEvaluator`, `Term`, `engine_race.cpp`, `Active`, `Frustum`, `fingerprint_text.cpp`, `TEST`, `bezier_test.cpp`, `Curve`, `Field`, `FaceSetInfo`, `Curve`, `PatchId`, `ShortArc`, `Crossing`, `GpuEvaluator`, `SurfacePoint`, `TEST`, `Frame3`, `Interval`, `Sheet`, `Trace`, `compile.cpp`, `TEST`, `some_points`?**
-  _High betweenness centrality (0.143) - this node is a cross-community bridge._
+  _High betweenness centrality (0.172) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `Reader` (e.g. with `R3: a saved view (draughting model) places nothing` and `S7: the STEP reader produces neutral B-rep data (fg::brep) and knows nothing about fields`) actually correct?**
   _`Reader` has 3 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `left`, `arc`, `past_start` to the rest of the system?**
+- **What connects `face`, `reach`, `in` to the rest of the system?**
   _2818 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Parser` be split into smaller, more focused modules?**
   _Cohesion score 0.020618556701030927 - nodes in this community are weakly interconnected._
-- **Why does `Attrs` connect `Parser` to `report_test.cpp`, `docs/OPEN_QUESTIONS.md`, `vec.h`?**
-  _High betweenness centrality (0.059) - this node is a cross-community bridge._
 - **Should `P3: GPU evaluation` be split into smaller, more focused modules?**
   _Cohesion score 0.05292929292929293 - nodes in this community are weakly interconnected._
 - **Should `P4: upload and viewer, the first client of the engine API` be split into smaller, more focused modules?**
   _Cohesion score 0.052943354313217325 - nodes in this community are weakly interconnected._
+- **Should `workspace.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.07407407407407407 - nodes in this community are weakly interconnected._

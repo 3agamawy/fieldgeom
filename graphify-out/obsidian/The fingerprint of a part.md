@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FINGERPRINT.md`
+> [!quote] [[FINGERPRINT_5|docs/reports/FINGERPRINT.md]]
 > **The fingerprint of a part**
 >
 > Built 2026-12-07 (`DECISIONS.md`, U30, U31 and G21 to G24). Every solid of a STEP file gives two

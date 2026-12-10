@@ -22,7 +22,7 @@ tags:
 > touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
 > `fg simulate` and a Python package [[SIMULATE|run many toolpaths]] against a part and
 > its fixture. `fg fingerprint` writes a part's field as an
-> equation and a short code (`docs/reports/FINGERPRINT.md`) that stay the same when the part is moved
+> [[FINGERPRINT_5|equation and a short code]] that stay the same when the part is moved
 > or turned.
 
 Open in VS Code: [README.md:17](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:17)

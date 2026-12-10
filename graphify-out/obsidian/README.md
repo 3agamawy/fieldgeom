@@ -50,7 +50,7 @@ surfaces of revolution and extrusion) are [[FREEFORM_1|read too]]. So are solids
 touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
 `fg simulate` and a Python package [[SIMULATE|run many toolpaths]] against a part and
 its fixture. `fg fingerprint` writes a part's field as an
-equation and a short code (`docs/reports/FINGERPRINT.md`) that stay the same when the part is moved
+[[FINGERPRINT_5|equation and a short code]] that stay the same when the part is moved
 or turned.
 
 **The web viewer** runs on your own computer: drop a STEP file on the page, turn the solid, click
