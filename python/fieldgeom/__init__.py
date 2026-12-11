@@ -29,7 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-_ABI = 2
+_ABI = 3
 _ROOM = 4096
 FAR = 1e30  # a clearance this large: none is known
 
@@ -49,6 +49,7 @@ def _find() -> c.CDLL:
         ("fg_load", p, (p, s, s, u64, p, i)),
         ("fg_scene_free", None, (p,)),
         ("fg_scene_about", i, (p, p, p, i)),
+        ("fg_round_features", i, (p, p, i)),
         ("fg_changed", p, (p, s, p, p, i)),
         ("fg_distances", i, (p, p, p, u64, d, p, p, p, p, p, i)),
         ("fg_tool", i, (p, p, i, p)),
@@ -140,6 +141,20 @@ class Scene:
     def __del__(self):
         if getattr(self, "_handle", None):
             _lib.fg_scene_free(self._handle)
+
+    def round_features(self) -> dict:
+        """The round features of an imported part: holes, countersinks, seats, bosses, cones and
+        round walls, each `recognized`, `ambiguous` or `unsupported` with its reason. The list is
+        the engine's own, the one `fg features --json` prints under "round". A design has no
+        imported solid, and so an empty list."""
+        text = c.create_string_buffer(_ROOM)
+        length = _lib.fg_round_features(self._handle, text, _ROOM)
+        if length >= _ROOM:
+            text = c.create_string_buffer(length + 1)
+            length = _lib.fg_round_features(self._handle, text, length + 1)
+        if length < 0:
+            raise Error(_said(text))
+        return json.loads(_said(text))
 
     def changed(self, **sizes) -> "Scene":
         """The same design with other sizes."""

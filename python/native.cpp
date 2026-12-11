@@ -14,6 +14,7 @@
 #include <utility>
 #include <vector>
 
+#include "fieldgeom/api/document.h"
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/core/json.h"
 #include "fieldgeom/io/source.h"
@@ -78,7 +79,7 @@ bool ended_well(api::Job& job, const Text& why) {
 }  // namespace
 
 // Changes with every change of these functions.
-FG_OUT int fg_abi() { return 2; }
+FG_OUT int fg_abi() { return 3; }
 
 FG_OUT void* fg_engine(unsigned threads, int gpu, char* why, int room) {
   return guarded<void*>({why, room}, nullptr, [&]() -> void* {
@@ -126,6 +127,16 @@ FG_OUT int fg_scene_about(void* scene, double* box, char* text, int room) {
     w.end_object();
     w.end_object();
     const std::string out = w.take();
+    Text{text, room}.say(out);
+    return static_cast<int>(out.size());
+  });
+}
+
+// The round features recognised on the solids of an imported part (step #23): the engine's own
+// list, as api::Document gives it and `fg features --json` prints it. Returns the length.
+FG_OUT int fg_round_features(void* scene, char* text, int room) {
+  return guarded<int>({text, room}, -1, [&] {
+    const std::string out = api::Document::open(*static_cast<Scene*>(scene))->round_features_json();
     Text{text, room}.say(out);
     return static_cast<int>(out.size());
   });

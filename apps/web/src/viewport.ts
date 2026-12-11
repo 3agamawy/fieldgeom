@@ -3,7 +3,9 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 
-import type { Instance, OutlinePart, SliceRequest, Unpacked, Vec } from './data.ts';
+import type { DirectCamera, Instance, OutlinePart, SliceRequest, Unpacked, Vec } from './data.ts';
+import { HIT, directCamera, directImage, frame } from './doc.ts';
+import type { SurfacePath } from './doc.ts';
 import { BOUND, CAP, HUE_GLSL, INSIDE, LESS, MORE, OUTSIDE, PICKED, PLAIN, RIGHT, STATUS, glsl, hue } from './look.ts';
 import type { Hidden, Rgb } from './look.ts';
 
@@ -40,6 +42,8 @@ void place() {
 export class Viewport {
   // `seen`: what is there with the hidden faces away. null: nothing. undefined: ask the engine.
   onClick: (ray: { origin: Vec; direction: Vec }, onMap: Vec | null, seen: Seen | null | undefined) => void = () => undefined;
+  // The camera moved, or the picture changed its size: a picture made for one view is of the past.
+  onMove: () => void = () => undefined;
 
   private renderer: THREE.WebGLRenderer;
   private scene = new THREE.Scene();
@@ -54,6 +58,13 @@ export class Viewport {
   private edges: THREE.LineSegments | null = null;
   private edgeOf: { instance: number; part: number; faces: number[] }[] = [];  // per piece
   private solid: THREE.Mesh | null = null;
+  // The other two ways to a picture (doc.ts): points on the surface, and one view from the field.
+  private path: SurfacePath = 'mesh';
+  private points: THREE.Points | null = null;
+  private pointPatch: Uint32Array = new Uint32Array();
+  private pointScale = { value: 1 };  // pixels to a millimetre
+  private direct: THREE.Mesh<THREE.BufferGeometry, THREE.ShaderMaterial> | null = null;
+  private directOf: { r: Unpacked; camera: DirectCamera } | null = null;
   private patchOf: Uint32Array = new Uint32Array();
   private triangles: Uint32Array = new Uint32Array();  // all of them, hidden or not
   private slicePatch: ArrayLike<number> = [];
@@ -74,7 +85,7 @@ export class Viewport {
     this.camera.up.set(0, 0, 1);
     this.controls = new OrbitControls(this.camera, canvas);
     this.controls.zoomToCursor = true;
-    this.controls.addEventListener('change', () => this.draw());
+    this.controls.addEventListener('change', () => { this.moved(); this.draw(); });
     this.watcher = new ResizeObserver(() => this.resize());
     this.watcher.observe(canvas.parentElement!);
     let down: [number, number] | null = null;
@@ -96,17 +107,18 @@ export class Viewport {
 
   // ------------------------------------------------------------------------- what is drawn
   clear() {
-    for (const x of [this.edges, this.solid, this.map, this.slice]) this.remove(x);
-    this.edges = this.solid = this.map = this.slice = null;
+    for (const x of [this.edges, this.solid, this.map, this.slice, this.points, this.direct]) this.remove(x);
+    this.edges = this.solid = this.map = this.slice = this.points = this.direct = null;
+    this.directOf = null;
     this.mark = null;
     this.draw();
   }
-  private remove(x: THREE.Mesh | THREE.LineSegments | null) {
+  private remove(x: THREE.Mesh | THREE.LineSegments | THREE.Points | null) {
     if (!x) return;
     this.scene.remove(x);
     x.geometry.dispose();
     const m = x.material as THREE.ShaderMaterial;
-    (m.uniforms.data?.value as THREE.DataTexture | undefined)?.dispose();
+    for (const name of ['data', 'image', 'depth']) (m.uniforms[name]?.value as THREE.DataTexture | undefined)?.dispose();
     m.dispose();
   }
   private add<T extends THREE.Object3D>(x: T): T {
@@ -181,6 +193,154 @@ export class Viewport {
       this.trim();
     }
     this.paint();
+  }
+
+  // Which of the three ways is on the screen. The others keep what they have.
+  setPath(path: SurfacePath) { this.path = path; this.show(this.shown); }
+
+  // Plan B: the points on the surface. Each is drawn by its piece: the flat disc of its footprint
+  // that lies in the surface, cut off at the lines where its face ends (the engine's
+  // view::on_piece). A pixel shows the piece that the line of sight through it meets, at the
+  // depth where it meets it. One that is not certified is chequered.
+  setPoints(r: Unpacked | null) {
+    this.remove(this.points);
+    this.points = null;
+    if (r) {
+      const g = new THREE.BufferGeometry();
+      const places = r.arrays.points as Float32Array;
+      const n = places.length / 3;
+      const extent = new Float32Array(2 * n);
+      for (let i = 0; i < n; ++i) {
+        extent[2 * i] = r.arrays.footprint![i]!;
+        extent[2 * i + 1] = r.arrays.status![i]!;
+      }
+      g.setAttribute('position', new THREE.BufferAttribute(places, 3));
+      g.setAttribute('normal', new THREE.BufferAttribute(r.arrays.normals as Int8Array, 4, true));
+      g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(places.length), 3));
+      g.setAttribute('extent', new THREE.BufferAttribute(extent, 2));
+      // The two ends of each piece: which way, and how far. All zeros: no end.
+      // (A service from before the pieces sends none: then every piece is its whole disc.)
+      const ways = new THREE.InterleavedBuffer((r.arrays.ends as Int8Array | undefined) ?? new Int8Array(8 * n), 8);
+      g.setAttribute('end0', new THREE.InterleavedBufferAttribute(ways, 4, 0, true));
+      g.setAttribute('end1', new THREE.InterleavedBufferAttribute(ways, 4, 4, true));
+      g.setAttribute('endsAt', new THREE.BufferAttribute((r.arrays.ends_at as Float32Array | undefined) ?? new Float32Array(2 * n), 2));
+      g.setIndex(new THREE.BufferAttribute(new Uint32Array(n), 1));
+      this.pointPatch = r.arrays.patch as Uint32Array;
+      this.points = this.add(new THREE.Points(g, this.material(
+        `in vec3 color; in vec2 extent; in vec4 end0; in vec4 end1; in vec2 endsAt; uniform float pixels;
+         flat out vec3 vColour; flat out vec3 vNormal; flat out float vStatus; flat out float vReach; flat out float vSize;
+         flat out float vDeep; flat out vec4 vEnd0; flat out vec4 vEnd1;
+         void main() {
+           vColour = color; vNormal = normalMatrix * normal.xyz; vStatus = extent.y; vReach = extent.x; place();
+           // A square on the screen that holds the whole disc. The piece is found in it pixel by pixel.
+           vSize = 2. * extent.x * pixels + 2.;
+           gl_PointSize = vSize;
+           // How much deeper a pixel is for a millimetre farther from the eye.
+           vDeep = 0.5 * projectionMatrix[2][2];
+           vEnd0 = vec4(mat3(viewMatrix) * end0.xyz, endsAt.x);
+           vEnd1 = vec4(mat3(viewMatrix) * end1.xyz, endsAt.y);
+         }`,
+        `flat in vec3 vColour; flat in vec3 vNormal; flat in float vStatus; flat in float vReach; flat in float vSize;
+         flat in float vDeep; flat in vec4 vEnd0; flat in vec4 vEnd1; uniform float pixels;
+         void main() {
+           vec3 n = normalize(vNormal);
+           if (abs(n.z) < 1e-4) discard;  // seen from its edge
+           // Where the line of sight through this pixel meets the plane of the disc, from the point, as the eye sees it.
+           vec2 d = vec2(gl_PointCoord.x - 0.5, 0.5 - gl_PointCoord.y) * vSize / pixels;
+           vec3 off = vec3(d, -dot(n.xy, d) / n.z);
+           if (dot(off, off) > vReach * vReach) discard;
+           if (dot(vEnd0.xyz, vEnd0.xyz) > 0.25 && dot(off, vEnd0.xyz) > vEnd0.w) discard;
+           if (dot(vEnd1.xyz, vEnd1.xyz) > 0.25 && dot(off, vEnd1.xyz) > vEnd1.w) discard;
+           if (cutting && dot(cutNormal, vPlace + off * mat3(viewMatrix)) < cutAt) discard;
+           gl_FragDepth = clamp(gl_FragCoord.z + vDeep * off.z, 0., 1.);
+           if (n.z < 0.) { if (!cutting) discard; colour = vec4(${glsl(CAP)}, 1.); return; }
+           vec3 c = lit(vColour, n);
+           colour = vec4(vStatus > 0.5 ? chequer(c) : c, 1.);
+         }`,
+        { uniforms: { pixels: this.pointScale } })));
+      this.trim();
+    }
+    this.show(this.shown);
+  }
+
+  // Plan A: the picture the engine made for `camera`, set in space where that camera stood. Each
+  // pixel is as deep as its ray went, so the edges and the mark hide behind it as behind the solid.
+  setDirect(r: Unpacked | null, camera?: DirectCamera) {
+    this.remove(this.direct);
+    this.direct = null;
+    this.directOf = r && camera ? { r, camera } : null;
+    if (r && camera) {
+      const { right, up, back } = frame(camera);
+      const tall = camera.height;
+      const wide = (tall * camera.width) / camera.rows;
+      const middle = 0.5 * (this.camera.near + this.camera.far);
+      const at: number[] = [];
+      for (const [a, b] of [[-0.5, 0.5], [0.5, 0.5], [0.5, -0.5], [-0.5, -0.5]] as const) {  // from the top left
+        for (let k = 0; k < 3; ++k) at.push(camera.eye[k]! + a * wide * right[k]! + b * tall * up[k]! - middle * back[k]!);
+      }
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(at), 3));
+      g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array([0, 0, 1, 0, 1, 1, 0, 1]), 2));
+      g.setIndex([0, 2, 1, 0, 3, 2]);
+      const image = new THREE.DataTexture(this.bake(), camera.width, camera.rows, THREE.RGBAFormat, THREE.UnsignedByteType);
+      // A pixel without a hit has no depth. It is not drawn, and it gets 0 here so that the shader needs no test for it.
+      const deep = new Float32Array(r.arrays.t as Float32Array);
+      // A pixel on the cut is marked by a depth below zero. The shader gives it the depth of the cut itself
+      // under each pixel of the screen, which are finer than the picture's, and a hair more: so the field
+      // drawn on the cut is seen in front of it everywhere, and not in a pattern of squares.
+      const kinds = r.arrays.hit!;
+      for (let i = 0; i < deep.length; ++i) {
+        if (!Number.isFinite(deep[i]!)) deep[i] = 0;
+        else if (kinds[i] === HIT.cut) deep[i] = -Math.max(deep[i]!, 1e-30);
+      }
+      const depth = new THREE.DataTexture(deep, camera.width, camera.rows, THREE.RedFormat, THREE.FloatType);
+      image.needsUpdate = depth.needsUpdate = true;
+      this.direct = this.add(new THREE.Mesh(g, this.material('out vec2 vUv; void main() { vUv = uv; place(); }', `
+        precision highp sampler2D;
+        in vec2 vUv;
+        uniform sampler2D image, depth;
+        uniform float near, far;
+        void main() {
+          ivec2 size = textureSize(image, 0);
+          ivec2 c = clamp(ivec2(floor(vUv * vec2(size))), ivec2(0), size - 1);
+          vec4 k = texelFetch(image, c, 0);
+          // Where the ray of this pixel of the screen meets the cut. The camera looks along -back.
+          vec3 back = vec3(viewMatrix[0][2], viewMatrix[1][2], viewMatrix[2][2]);
+          float slope = dot(cutNormal, back);
+          bool flat_on = abs(slope) > 1e-6;
+          float met = 0.5 * (near + far) - (cutAt - dot(cutNormal, vPlace)) / (flat_on ? slope : 1.);
+          float onCut = (met - near) / (far - near);
+          float behind = onCut + 2. * fwidth(onCut) + 1e-5;
+          if (k.a < 0.5) discard;
+          float t = texelFetch(depth, c, 0).r;
+          gl_FragDepth = clamp(t < 0. && cutting && flat_on ? behind : (abs(t) - near) / (far - near), 0., 1.);
+          colour = vec4(k.rgb, 1.);
+        }`, { uniforms: { image: { value: image }, depth: { value: depth }, near: { value: this.camera.near }, far: { value: this.camera.far } } })));
+    }
+    this.show(this.shown);
+  }
+  // The colours of the direct picture, as the choice and the switches are now.
+  private bake(): Uint8ClampedArray {
+    const { r, camera } = this.directOf!;
+    return directImage(r, camera, { byFace: this.byFace, picked: this.chosen.patches, hidden: this.hidden.faces });
+  }
+  private rebake() {
+    const texture = this.direct?.material.uniforms.image?.value as THREE.DataTexture | undefined;
+    if (!texture || !this.directOf) return;
+    (texture.image.data as Uint8ClampedArray).set(this.bake());
+    texture.needsUpdate = true;
+  }
+  // The camera the engine needs for a picture of what the screen shows, `rows` pixels high.
+  directCamera(rows: number): DirectCamera {
+    const c = this.camera;
+    return directCamera(this.getCamera(), (c.top - c.bottom) / c.zoom, (c.right - c.left) / (c.top - c.bottom), rows);
+  }
+  // How many pixels high the picture on the screen is.
+  rows(): number { return this.canvas.parentElement!.clientHeight; }
+  private moved() {
+    // A direct picture is of one view: after a move it is taken away until the next one comes.
+    if (this.direct) this.setDirect(null);
+    this.onMove();
   }
 
   setMap(r: Unpacked | null) {
@@ -313,7 +473,10 @@ export class Viewport {
 
   show(what: { solid: boolean; edges: boolean }) {
     this.shown = what;
-    if (this.solid) this.solid.visible = what.solid && !this.map;
+    const on = what.solid && !this.map;
+    if (this.solid) this.solid.visible = on && this.path === 'mesh';
+    if (this.points) this.points.visible = on && this.path === 'witnesses';
+    if (this.direct) this.direct.visible = on && this.path === 'direct';
     if (this.edges) this.edges.visible = what.edges;
     this.paint();
   }
@@ -332,7 +495,7 @@ export class Viewport {
   }
   private trim() {
     const { faces, edge } = this.hidden;
-    const drawn = { triangles: 0, edges: 0 };
+    const drawn = { triangles: 0, edges: 0, points: 0 };
     if (this.solid) {
       const index = this.solid.geometry.index!;
       let n = 0;
@@ -356,6 +519,17 @@ export class Viewport {
       this.edges.geometry.setDrawRange(0, n);
       drawn.edges = n / 2;
     }
+    if (this.points) {
+      const index = this.points.geometry.index!;
+      let n = 0;
+      for (let i = 0; i < this.pointPatch.length; ++i) {
+        if (!faces.has(this.pointPatch[i]!)) index.array[n++] = i;
+      }
+      index.needsUpdate = true;
+      this.points.geometry.setDrawRange(0, n);
+      drawn.points = n;
+    }
+    this.rebake();
     this.canvas.dataset.drawn = JSON.stringify(drawn);  // for the browser test
   }
   private mask(data: Float32Array) {
@@ -379,9 +553,20 @@ export class Viewport {
       });
       colour.needsUpdate = true;
     }
+    if (this.points) {
+      const colour = this.points.geometry.getAttribute('color') as THREE.BufferAttribute;
+      const table = new Map<number, [number, number, number]>();
+      this.pointPatch.forEach((p, i) => {
+        let c = table.get(p);
+        if (!c) table.set(p, (c = patches.has(p) ? PICKED : this.byFace ? hue(p) : PLAIN));
+        colour.setXYZ(i, ...c);
+      });
+      colour.needsUpdate = true;
+    }
+    this.rebake();
     if (this.edges) {
       const colour = this.edges.geometry.getAttribute('color') as THREE.BufferAttribute;
-      const behind = (this.solid?.visible ?? false) || this.map !== null;
+      const behind = (this.solid?.visible ?? false) || (this.points?.visible ?? false) || (this.direct?.visible ?? false) || this.map !== null;
       this.edgeOf.forEach((e, i) => {
         const on = part !== undefined && e.part === part && (instance === undefined || e.instance === instance) &&
                    (face === undefined || e.faces.includes(face));
@@ -435,6 +620,7 @@ export class Viewport {
     Object.assign(this.camera, { left: -x, right: x, top: y, bottom: -y });
     this.camera.updateProjectionMatrix();
     this.controls.update();
+    this.moved();
     this.draw();
   }
   draw() {
@@ -442,6 +628,8 @@ export class Viewport {
     this.asked = true;
     requestAnimationFrame(() => {
       this.asked = false;
+      const c = this.camera;
+      this.pointScale.value = (this.renderer.domElement.height * c.zoom) / (c.top - c.bottom);
       this.renderer.render(this.scene, this.camera);
       // For the browser test, and for anyone who asks the page where it looks from.
       const { position, target, up, zoom } = this.getCamera();

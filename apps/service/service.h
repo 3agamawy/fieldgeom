@@ -15,11 +15,41 @@
 //   DELETE /api/v1/models/ID              stops loading, and forgets the model and its jobs
 //   GET    /api/v1/models/ID/view         the report, the outline, and what the field leaves open
 //   GET    /api/v1/models/ID/patches?from=I   the faces that results number, from number I on
+//   GET    /api/v1/models/ID/face?patch=N     the numbers of a face that results name
+//   GET    /api/v1/models/ID/record?patch=N   its 64-bit record, part by part, and its feature
 //   POST   /api/v1/models/ID/probe        {"points": [[x, y, z], ...]}. Always the reference
 //   POST   /api/v1/models/ID/pick         {"origin", "direction", "keep": {"point", "normal"}}
-//   POST   /api/v1/models/ID/surface      {"tolerance"}. Starts a job: {"id"}
+//   POST   /api/v1/models/ID/curvature    {"point"}. The two curvatures of the surface there
 //   POST   /api/v1/models/ID/slice        {"origin", "u", "v", "width", "height", "nx", "ny"}. Job
-//   POST   /api/v1/models/ID/deviation?name=N   an STL file is the body. Starts a job
+//   POST   /api/v1/models/ID/deviation?name=N   an STL file is the body. Starts a job: the scan
+//                                         read out by status, and how much of each face it shows
+//   POST   /api/v1/models/ID/dfm          {"check": "walls|corners|reach|clearance", ...}. Job
+//
+// Three ways to a picture, side by side (docs/specs/PHASE_1_5.md, #8). None replaces another:
+//   POST   /api/v1/models/ID/surface      {"tolerance"}. Triangles, as before. Job
+//   POST   /api/v1/models/ID/direct       {"camera", "tolerance", "cut": {"normal", "offset"}}.
+//                                         Plan A: one view, straight from the field. With a cut,
+//                                         of the points x with dot(normal, x) <= offset. Job
+//   POST   /api/v1/models/ID/witnesses    {"spacing"}. Plan B: points on the surface, filled
+//                                         again after an edit only where it changed. Job
+//
+// The model as a document (#24 to #27). An edit happens in place: the model keeps its number
+// and nothing is read from disk. Every step gives a new state number, and every job says which
+// number it was made on: one made on another number is stale, and is listed as that, never
+// hidden and never run again by itself. In /state the model's number is its "change", and a job
+// has "made_on" and "stale".
+//   GET    /api/v1/models/ID/document     parameters, features with their states, datums, notes,
+//                                         the round features of an import, and the history
+//   POST   /api/v1/models/ID/set          {"sizes": {"name": value}}. A design's parameters
+//   POST   /api/v1/models/ID/edit         {"solid", "index", "op", "radius", "by"}. A round
+//                                         feature of an import: resize, move or remove
+//   POST   /api/v1/models/ID/undo         one step back
+//   POST   /api/v1/models/ID/redo         one step forward
+//   POST   /api/v1/models/ID/fingerprint  the code with its check, as `fg fingerprint --check`
+//
+// Kept out on purpose: sweeps over many versions, tool sweeps round a fixture and bulk batches
+// of points stay with the command line, Python and background jobs (Service::requests lists
+// what there is).
 //   GET    /api/v1/jobs/ID/result         what a finished job found, as a pack (pack.h)
 //   DELETE /api/v1/jobs/ID                stops it and forgets it
 //
@@ -30,6 +60,7 @@
 #include <cstdint>
 #include <memory>
 #include <string>
+#include <vector>
 
 #include "fieldgeom/brep/face_set.h"
 
@@ -62,6 +93,8 @@ class Service {
   void stop();
 
   int port() const;
+  // Every request the service answers, as "METHOD path" with ID for a number.
+  const std::vector<std::string>& requests() const;
   const std::string& key() const;  // what a request must carry, as X-FG-Key or in the cookie
   std::string url() const;         // for the browser, with the key
   std::string banner() const;      // what to print at the start: the link, and who sees what

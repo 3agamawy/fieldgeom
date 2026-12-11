@@ -14,8 +14,10 @@
 #include <memory>
 #include <span>
 #include <string>
+#include <string_view>
 #include <vector>
 
+#include "fieldgeom/api/checks.h"
 #include "fieldgeom/api/scene.h"
 #include "fieldgeom/api/simulate.h"
 #include "fieldgeom/core/vec.h"
@@ -23,6 +25,9 @@
 #include "fieldgeom/io/importer.h"
 #include "fieldgeom/io/source.h"
 #include "fieldgeom/mesh/surface.h"
+#include "fieldgeom/view/camera.h"
+#include "fieldgeom/view/direct.h"
+#include "fieldgeom/view/witness.h"
 
 namespace fg::api {
 
@@ -188,6 +193,100 @@ class SurfaceJob final : public Job {
   explicit SurfaceJob(std::unique_ptr<Impl> impl);
 };
 
+// The three ways a surface is formed for the eye (docs/specs/PHASE_1_5.md, #8). They stand side
+// by side: none replaces another, and a client chooses one for each picture.
+enum class SurfacePath : std::uint8_t {
+  Mesh,       // today's: triangles made from the field and checked against it (Engine::surface)
+  Direct,     // plan A: the field is asked along the rays of one view (Engine::view_direct)
+  Witnesses,  // plan B: points on the surface with their records, kept (Engine::witnesses)
+};
+const char* to_string(SurfacePath p) noexcept;
+// Reads "mesh", "direct" or "witnesses". False for anything else, and `out` is untouched.
+bool surface_path(std::string_view text, SurfacePath& out);
+
+// Plan A: one picture from one camera.
+struct DirectRequest {
+  view::Camera camera;
+  view::DirectOptions options;
+  // The coarse cells of the same scene, from an earlier picture of it (DirectJob::occupancy):
+  // a turn of the camera does not make them again. Null: they are made first.
+  std::shared_ptr<const view::Occupancy> occupancy;
+};
+class DirectJob final : public Job {
+ public:
+  // After wait(): the picture. Empty unless the job succeeded. One without pixels says why.
+  const view::DirectView& view() const;
+  // After wait(): the coarse cells that were used, for the next picture of the same scene.
+  std::shared_ptr<const view::Occupancy> occupancy() const;
+  double seconds_cells() const;  // after wait(): making the coarse cells. 0 when they were given
+  double seconds_rays() const;   // after wait(): the rays
+  const GpuUse& gpu() const;     // after wait()
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit DirectJob(std::unique_ptr<Impl> impl);
+};
+
+// Plan B: the cache of points on the surface.
+struct WitnessRequest {
+  view::WitnessOptions options;
+  // A cache of the scene `before`, which differs from this one by an edit. It is filled again
+  // only where the two differ (view::dirty_boxes), and nothing else of it is touched. Null: the
+  // cache is made from nothing.
+  std::shared_ptr<const view::WitnessCache> from;
+  std::shared_ptr<const Scene> before;
+};
+class WitnessJob final : public Job {
+ public:
+  // After wait(): the cache. Null unless the job succeeded. One without points says why.
+  std::shared_ptr<const view::WitnessCache> cache() const;
+  // After wait(): what a refill did. done == false: the cache was made from nothing.
+  const view::Refilled& refilled() const;
+  std::span<const Box3> dirty() const;  // after wait(): where a refill looked
+  double seconds() const;               // after wait()
+  const GpuUse& gpu() const;            // after wait()
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit WitnessJob(std::unique_ptr<Impl> impl);
+};
+
+// A scan against the scene (docs/specs/PHASE_1_5.md, #9): the deviation at every point of the
+// scan, read out by status, and how much of each face of the part the scan shows.
+struct ScanRequest {
+  io::TriangleMesh mesh;      // the scan as it is compared. The caller refines it if it wants to
+  eval::EvalOptions options;  // within_mm above 0 lets the GPU answer
+  ScanOptions report;
+  // Points of this scene's surface, when the caller has them (WitnessJob::cache). Null: made.
+  std::shared_ptr<const view::WitnessCache> points;
+};
+class ScanJob final : public Job {
+ public:
+  std::span<const eval::Sample> samples() const;  // after wait(): one per point of the mesh
+  const ScanReport& report() const;               // after wait()
+  const io::TriangleMesh& mesh() const;
+  std::shared_ptr<const view::WitnessCache> points() const;  // after wait(): the ones used
+  const GpuUse& gpu() const;                                 // after wait()
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit ScanJob(std::unique_ptr<Impl> impl);
+};
+
+// A question about making the part (#11): fieldgeom/api/checks.h.
+class DfmJob final : public Job {
+ public:
+  const DfmReport& report() const;  // after wait(). One without an answer says why in its note
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit DfmJob(std::unique_ptr<Impl> impl);
+};
+
 // Simulated motions around a part and its fixture.
 class SimulateJob final : public Job {
  public:
@@ -241,6 +340,16 @@ class Engine {
   // number of threads. With the graphics card they can differ, within the same tolerance.
   std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
                                       const mesh::SurfaceOptions& options = {});
+
+  // The other two ways to a picture (SurfacePath). Each starts and returns at once, and asks the
+  // same field as surface() does, on the GPU when options.within_mm allows it.
+  std::unique_ptr<DirectJob> view_direct(std::shared_ptr<const Scene> scene, DirectRequest request);
+  std::unique_ptr<WitnessJob> witnesses(std::shared_ptr<const Scene> scene,
+                                        WitnessRequest request = {});
+
+  // The checks of fieldgeom/api/checks.h as jobs. Each starts and returns at once.
+  std::unique_ptr<ScanJob> scan(std::shared_ptr<const Scene> scene, ScanRequest request);
+  std::unique_ptr<DfmJob> dfm(std::shared_ptr<const Scene> scene, DfmRequest request);
 
   // Starts scoring simulated motions and returns at once. Jobs of one engine take turns, and what
   // stands around the part stays ready from one to the next. Processor and graphics card give the

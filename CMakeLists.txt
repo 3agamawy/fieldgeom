@@ -34,6 +34,7 @@ add_library(
   src/brep/check.cpp
   src/brep/tessellate.cpp
   src/brep/kernel.cpp
+  src/brep/curvature.cpp
   src/brep/patch.cpp
   src/brep/patch_ray.cpp
   src/brep/patch_pieces.cpp
@@ -51,10 +52,21 @@ add_library(
   src/compile/formula_edges.cpp
   src/eval/reference.cpp
   src/query/query.cpp
+  src/query/curvature.cpp
+  src/view/camera.cpp
+  src/view/cells.cpp
+  src/view/spans.cpp
+  src/view/direct.cpp
+  src/view/witness.cpp
   src/feature/check.cpp
+  src/feature/recognise.cpp
+  src/feature/edit.cpp
   src/mesh/elements.cpp
   src/mesh/faces.cpp
   src/mesh/surface.cpp
+  src/mesh/export.cpp
+  src/scan/compare.cpp
+  src/dfm/dfm.cpp
   src/boundary/curves.cpp
   src/boundary/table.cpp
   src/io/source.cpp
@@ -71,6 +83,8 @@ add_library(
   src/api/formula_evaluator.cpp
   src/api/gpu_evaluator.cpp
   src/api/scene.cpp
+  src/api/document.cpp
+  src/api/checks.cpp
   src/api/simulator.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)

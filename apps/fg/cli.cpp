@@ -9,6 +9,7 @@
 #include <system_error>
 #include <thread>
 
+#include "checks_command.h"
 #include "features_command.h"
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/io/report.h"
@@ -37,9 +38,16 @@ const char* const kUsage =
     "  fg probe <file> --points <file>   the same at every point of a text file\n"
     "                  [--json]\n"
     "                  [--gpu]           on the GPU, within 0.001 mm: for many points\n"
+    "                  [--curvature]     one point: also the two curvatures of the surface there\n"
     "                  [--overlap-check all|freeform]\n"
     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
-    "                                    which surfaces belong to none\n"
+    "                                    which surfaces belong to none. For an imported part:\n"
+    "                                    the round features recognised on it\n"
+    "  fg dfm <file> walls|corners|reach|clearance ...\n"
+    "                                    thin walls, inside corners against a tool radius, what\n"
+    "                                    a tool reaches from one side, the distance to a fixture\n"
+    "  fg mesh <file> --out <file.stl>   the surface as triangles with corners on the edges of\n"
+    "                                    the part, each triangle with the record of its face\n"
     "  fg fingerprint <file>...          a code for a part that stays the same when it is moved\n"
     "                                    or turned, and changes when the part does\n"
     "                 [--equation]       also the equation of its field\n"
@@ -48,7 +56,8 @@ const char* const kUsage =
     "  fg version\n"
     "All but simulate take a STEP file or a shape file (the engine's own JSON), but inspect takes "
     "only STEP.\n"
-    "probe, features and fingerprint also take --set <name>=<value>: a parameter of a shape file\n"
+    "probe, features, fingerprint, dfm and mesh also take --set <name>=<value>: a parameter of a "
+    "shape file\n"
     "gets a new value before the field is built (the file is not written).\n";
 
 std::string html_text(std::string_view s) {
@@ -368,6 +377,8 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   if (args[0] == "simulate") return simulate(args, out, err);
   if (args[0] == "features") return features(args, out, err);
   if (args[0] == "fingerprint") return fingerprint(args, out, err);
+  if (args[0] == "dfm") return dfm(args, out, err);
+  if (args[0] == "mesh") return mesh(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
   return 1;
 }

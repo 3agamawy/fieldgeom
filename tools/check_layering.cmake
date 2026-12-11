@@ -7,7 +7,10 @@ cmake_minimum_required(VERSION 3.24)
 
 # `process` and `motion` are planned modules (Phase 2). Their names are held since step #6, so that
 # the rule is in force before the first file of either is written.
-set(FG_GEOMETRY core graph prim brep gpu compile eval query feature mesh boundary io step)
+# `view`, `scan` and `dfm` are the modules of Phase 1.5 (docs/specs/PHASE_1_5.md): the two new
+# ways to form the surface, a scan against a part, and the questions a milled part is judged by.
+set(FG_GEOMETRY core graph prim brep gpu compile eval query feature view mesh boundary io step
+                scan dfm)
 set(FG_MODULES ${FG_GEOMETRY} process motion api)
 set(FG_DEPS_core "")
 set(FG_DEPS_graph core)
@@ -18,10 +21,13 @@ set(FG_DEPS_compile core graph prim brep)
 set(FG_DEPS_eval core graph prim brep compile)
 set(FG_DEPS_query core graph prim brep compile eval)
 set(FG_DEPS_feature core graph prim brep compile eval)
-set(FG_DEPS_mesh core graph prim brep compile eval query)
+set(FG_DEPS_view core graph prim brep compile eval query)
+set(FG_DEPS_mesh core graph prim brep compile eval query view)
 set(FG_DEPS_boundary core graph prim brep compile)
 set(FG_DEPS_io core brep)
 set(FG_DEPS_step core brep io)
+set(FG_DEPS_scan core graph prim brep compile eval io)
+set(FG_DEPS_dfm core graph prim brep compile eval query view mesh)
 set(FG_DEPS_process core graph prim brep compile eval query)
 set(FG_DEPS_motion core graph prim brep compile eval query process)
 set(FG_DEPS_api ${FG_GEOMETRY} process motion)
@@ -109,6 +115,38 @@ foreach(file IN LISTS files)
 endforeach()
 if(bad GREATER 0)
   message(FATAL_ERROR "layering: ${bad} call(s) of the library's hypot")
+endif()
+
+# No second derivative on the GPU, and none through the tree of a shape (docs/specs/PHASE_1_5.md,
+# step #10, mark 110). A curvature is asked of one face at one point, on the processor. So the
+# GPU's own files name nothing of second order, comments included, and a curvature header is
+# included only where one point is answered on the processor: `query`, `mesh`, `dfm`, `api`, and
+# the one file of `brep` that holds the closed forms. The headers `brep` shares with the GPU are
+# not among them.
+set(FG_SECOND_ORDER "[Hh]essian|[Ss]econd[_ ]([Dd]erivative|[Oo]rder)|[Cc]urvature")
+file(GLOB_RECURSE files "${FG_ROOT}/include/fieldgeom/gpu/*.h" "${FG_ROOT}/src/gpu/*.h"
+     "${FG_ROOT}/src/gpu/*.cpp" "${FG_ROOT}/src/gpu/*.inc" "${FG_ROOT}/src/gpu/*.cu")
+foreach(file IN LISTS files)
+  file(STRINGS "${file}" lines REGEX "${FG_SECOND_ORDER}")
+  foreach(line IN LISTS lines)
+    message(SEND_ERROR "${file}: the GPU's code names something of second order: ${line}")
+    math(EXPR bad "${bad} + 1")
+  endforeach()
+endforeach()
+file(GLOB_RECURSE files "${FG_ROOT}/include/fieldgeom/*.h" "${FG_ROOT}/src/*.h"
+     "${FG_ROOT}/src/*.cpp" "${FG_ROOT}/src/*.inc" "${FG_ROOT}/src/*.cu")
+foreach(file IN LISTS files)
+  if(file MATCHES "/(query|mesh|dfm|api)/[^/]*$" OR file MATCHES "/src/brep/curvature\\.cpp$")
+    continue()
+  endif()
+  file(STRINGS "${file}" lines REGEX "#[ \t]*include[ \t]*\"fieldgeom/(brep|query)/curvature\\.h\"")
+  foreach(line IN LISTS lines)
+    message(SEND_ERROR "${file}: includes a curvature header outside the modules that may: ${line}")
+    math(EXPR bad "${bad} + 1")
+  endforeach()
+endforeach()
+if(bad GREATER 0)
+  message(FATAL_ERROR "layering: ${bad} line(s) of second order where none may be")
 endif()
 
 # The field is geometry alone (docs/specs/STEPS_1_TO_7.md, step #6). What a machine is told about

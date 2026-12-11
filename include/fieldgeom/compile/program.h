@@ -9,6 +9,7 @@
 #include <cstdint>
 #include <functional>
 #include <memory>
+#include <span>
 #include <vector>
 
 #include "fieldgeom/core/diagnostic.h"
@@ -148,6 +149,12 @@ struct Compiled {
 };
 // Lowers the graph under `root`, with the parameter values the graph holds now. Reports what
 // validate reports, and also sizes that describe no shape and frames that are not rigid.
-Compiled compile(const graph::Graph& graph, graph::NodeId root, const Resources& resources = {});
+//
+// `placements`: the placement table of an earlier compile of the same model
+// (Program::instances). Its paths keep their numbers and new paths follow them, so the record of
+// a face that an edit did not touch stays the same bit for bit, in every placement of an
+// assembly. Empty: numbered from nothing, in the order the graph is walked.
+Compiled compile(const graph::Graph& graph, graph::NodeId root, const Resources& resources = {},
+                 std::span<const InstanceInfo> placements = {});
 
 }  // namespace fg::compile

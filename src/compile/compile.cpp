@@ -6,6 +6,7 @@
 #include <cstdio>
 #include <limits>
 #include <map>
+#include <span>
 #include <string>
 
 #include "fieldgeom/brep/face_set.h"
@@ -143,6 +144,11 @@ class Lowering {
       : g_(g), resources_(resources), out_(out), diagnostics_(d) {
     out_.instances.push_back({});
     instance_index_.emplace(std::vector<NodeId>{}, 0U);
+  }
+
+  // The placements of an earlier compile keep their numbers: new ones are numbered after them.
+  void keep(std::span<const InstanceInfo> placements) {
+    for (const InstanceInfo& known : placements) instance_of(known.path);
   }
 
   Slot lower(NodeId id, const Context& ctx) {
@@ -476,7 +482,8 @@ IVec3 to_own(const Placement& place, const IVec3& world) {
 
 }  // namespace
 
-Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
+Compiled compile(const Graph& graph, NodeId root, const Resources& resources,
+                 std::span<const InstanceInfo> placements) {
   Compiled result;
   result.diagnostics = graph.validate(root);
   if (!result.diagnostics.empty()) {
@@ -484,6 +491,7 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
   }
   auto program = std::make_shared<Program>();
   Lowering lowering(graph, resources, *program, result.diagnostics);
+  lowering.keep(placements);
   const Slot top = lowering.lower(root, Context{});
   if (!result.diagnostics.empty()) {
     return result;

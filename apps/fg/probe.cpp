@@ -3,11 +3,13 @@
 #include <algorithm>
 #include <charconv>
 #include <cmath>
+#include <cstdio>
 #include <fstream>
 #include <optional>
 #include <string_view>
 #include <thread>
 
+#include "fieldgeom/api/checks.h"
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/api/scene.h"
 #include "fieldgeom/brep/model.h"
@@ -25,6 +27,8 @@ const char* const kProbeUsage =
     "                  [--overlap-check all|freeform]\n"
     "  fg probe <file> --points <file> [--set <name>=<value>]... [--gpu] [--json]\n"
     "                  [--overlap-check all|freeform]\n"
+    "  fg probe <file> <x> <y> <z> --curvature   also the two curvatures of the surface nearest\n"
+    "                  to the point, from the one face that wins there\n"
     "coordinates are in millimetres; a points file holds three numbers per line\n"
     "--gpu: answers from the GPU where it is within 0.001 mm, on top of the gaps of the file\n";
 
@@ -230,6 +234,30 @@ void sample_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
   w.end_object();
 }
 
+namespace {
+
+// The two curvatures in words: a radius where the surface bends, "straight" where it does not.
+void write_curvature(const query::Curvature& c, std::string& out) {
+  if (!c.found) {
+    out += "curvature  none: " + c.why + "\n";
+    return;
+  }
+  const auto bend_text = [](double k) {
+    if (k == 0.0) return std::string("straight");
+    char buffer[64];
+    std::snprintf(buffer, sizeof buffer, "%.17g 1/mm, radius %.17g mm", k,
+                  query::Curvature::radius(k));
+    return std::string(buffer);
+  };
+  out += "curvature  k1 " + bend_text(c.k1) + "\n";
+  out += "           k2 " + bend_text(c.k2) + "\n";
+  out += std::string("           by ") + query::to_string(c.by) + ", " +
+         std::to_string(c.evaluations) + " evaluation(s) of one face, record " + to_text(c.patch) +
+         "\n";
+}
+
+}  // namespace
+
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
   const auto usage = [&](const std::string& why) {
     err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage + kOverlapUsage;
@@ -240,6 +268,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   bool from_file = false;
   bool json = false;
   bool gpu = false;
+  bool bend = false;
   brep::OverlapCheck overlap = brep::OverlapCheck::All;
   std::vector<std::string> numbers;
   std::vector<std::string> sets;
@@ -248,6 +277,8 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
       json = true;
     } else if (args[i] == "--gpu") {
       gpu = true;
+    } else if (args[i] == "--curvature") {
+      bend = true;
     } else if (args[i] == "--overlap-check") {
       if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
         return usage("--overlap-check takes all or freeform");
@@ -267,6 +298,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     }
   }
   if (file.empty()) return usage("no file given");
+  if (bend && from_file) return usage("--curvature is for one point, not a points file");
   std::vector<Vec3> points;
   if (from_file) {
     if (!numbers.empty()) return usage("give a point or a points file, not both");
@@ -341,12 +373,17 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
       sample_json(*scene, points[i], samples[i], closest, w);
     }
     w.end_array();
+    if (bend) {
+      w.key("curvature");
+      api::write_json(api::curvature(*scene, points[0]), w);
+    }
     w.end_object();
     out += w.take();
   } else {
     for (std::size_t i = 0; i < points.size(); ++i) {
       write_text(*scene, points[i], samples[i], closest, out);
     }
+    if (bend) write_curvature(api::curvature(*scene, points[0]), out);
   }
   return errors ? 2 : 0;
 }

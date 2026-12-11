@@ -9,9 +9,13 @@ export interface Progress {
   fraction: number;
   failure: string;
 }
-export interface ModelState extends Progress { id: number; name: string; bytes: number }
-// `pictures`: of a drawing, how many it has shown so far while it goes on.
-export interface JobStatus extends Progress { id: number; model: number; kind: string; pictures?: number }
+// `change`: goes up with every edit, undo and redo of the model, and never comes back.
+export interface ModelState extends Progress { id: number; name: string; bytes: number; change?: number }
+// `pictures`: of a drawing, how many it has shown so far while it goes on. `made_on`: the state of
+// its model the job was started on. `stale`: the model has moved on since.
+export interface JobStatus extends Progress {
+  id: number; model: number; kind: string; pictures?: number; made_on?: number; stale?: boolean;
+}
 // `memory`: what the bricks of the open files take of what they may (gpu.ts).
 export interface State { models: ModelState[]; jobs: JobStatus[]; memory?: MemoryUse }
 
@@ -109,6 +113,82 @@ export interface FaceNumbers {
   neighbours?: { id?: number; surface: string; node?: number; name?: string; kind?: string; side?: string }[];
 }
 
+// ---------------------------------------------------------------------------- the document
+// What a model is as a design, and where its history stands (apps/service/service.h, /document).
+export interface Parameter { id: number; name: string; value: number }
+// Not ok: what failed, where, and what to do about it.
+export interface DeclaredFeature {
+  id: number; name: string; kind: string; state: string; what: string; where: string; remedy: string;
+  note: string; suppressed: boolean;
+}
+export interface RoundNow {
+  state: 'ok' | 'changed' | 'ambiguous' | 'broken'; reason: string; edited: boolean; removed: boolean;
+  radius: number; shift: Vec; touched: string[];
+}
+export interface RoundEntry {
+  solid: number; index: number; kind: string; state: 'recognized' | 'ambiguous' | 'unsupported';
+  reason: string; material: boolean; through: boolean; from: Vec; to: Vec; radius: number;
+  radius_to: number; faces: number[]; of: number | null; now: RoundNow;
+}
+export interface RoundList {
+  state: number; recognized: number; ambiguous: number; unsupported: number; features: RoundEntry[];
+}
+export interface Datum { id: number; name: string; kind: string; values: number[] }
+export interface Features {
+  file: string; parameters: Parameter[]; features: DeclaredFeature[]; datums: Datum[]; round?: RoundList;
+}
+export interface History { state: number; at: number; size: number; design: boolean; labels: string[] }
+export interface Doc { history: History; features: Features }
+export interface Step { state: number; at: number; size: number; seconds: number }
+export type RoundEdit =
+  | { solid: number; index: number; op: 'resize'; radius: number }
+  | { solid: number; index: number; op: 'move'; by: Vec }
+  | { solid: number; index: number; op: 'remove' };
+// The 64-bit record of a face, part by part.
+export interface FaceRecord {
+  record: string; node: number; face: number; placement: number; path: number[];
+  feature: { id: number; name: string; kind: string; role: string; number: number } | null;
+}
+export interface PrintCheck { state: number; lines: string; holds: boolean; complete: boolean; edits_left_out: boolean }
+// The two curvatures of the surface at a point (fieldgeom/api/checks.h).
+export interface Curvature {
+  found: boolean; by: string; why: string; k1?: number; k2?: number; r1?: number | null; r2?: number | null;
+  status?: string; face?: string; evaluations: number;
+}
+// A scan read out by status, and how much of each face of the part it shows.
+export interface ScanReadOut {
+  samples: number;
+  certified: { count: number; most_out: number; most_in: number; mean_size: number; widest_bound: number; worst: number | null };
+  bound_only: { count: number; at_least: number; farthest: number | null };
+  unknown: number;
+  coverage: {
+    note: string; spacing: number; reach: number; points: number; covered: number; flagged: number;
+    faces: { face: string; points: number; covered: number; share: number; flagged: boolean }[];
+  };
+}
+export interface DirectCamera { eye: Vec; target: Vec; up: Vec; perspective: boolean; height: number; width: number; rows: number }
+// A cut for a picture of plan A, as the engine takes it: the points x with dot(normal, x) <= offset are kept.
+export interface DirectCut { normal: Vec; offset: number }
+export type DfmRequest =
+  | { check: 'walls'; under: number }
+  | { check: 'corners'; tool_radius: number; way?: Vec }
+  | { check: 'reach'; way?: Vec; other?: number }
+  | { check: 'clearance'; other: number; tolerance?: number };
+export interface DfmAnswer {
+  check: 'walls' | 'corners' | 'reach' | 'clearance'; note: string; spacing: number;
+  // clearance
+  relation?: string; status?: string; least?: number; most?: number; reached?: boolean; why?: string;
+  // walls
+  under?: number; points?: number; skipped?: number;
+  thin?: { face: string; opposite: string; least: number; bound: number; status: string; at: Vec; points: number }[];
+  // corners
+  tool_radius?: number; refused?: number;
+  corners?: { sharp: boolean; radius: number; status: string; fits: boolean; a: string; b: string | null; at: Vec; points: number }[];
+  // reach
+  rays?: number; unreached?: number;
+  faces?: { face: string; points: number; reached: number; share: number; status: string }[];
+}
+
 // ---------------------------------------------------------------------------- binary results
 type Numbers = Float64Array | Float32Array | Uint32Array | Uint8Array | Int8Array;
 const TYPES = { f64: Float64Array, f32: Float32Array, u32: Uint32Array, u8: Uint8Array, i8: Int8Array };
@@ -150,6 +230,7 @@ const json = async <T>(path: string, init?: RequestInit) => (await (await ask(pa
 const post = <T>(path: string, body: BodyInit | object) =>
   json<T>(path, { method: 'POST', body: body instanceof Blob ? body : JSON.stringify(body) });
 
+const dropped = new Set<number>();  // the jobs this page has asked the service to forget
 export const api = {
   state: () => json<State>('state'),
   open: (file: File) => post<{ id: number }>('models?name=' + encodeURIComponent(file.name), file),
@@ -163,11 +244,31 @@ export const api = {
     post<Pick>(`models/${model}/pick`, ray),
   // A face by its number in the results.
   face: (model: number, patch: number) => json<FaceNumbers>(`models/${model}/face?patch=${patch}`),
+  // The three ways to a picture (docs/specs/PHASE_1_5.md, #8): triangles, one view straight from
+  // the field, and points on the surface.
   surface: (model: number) => post<{ id: number }>(`models/${model}/surface`, {}),
+  direct: (model: number, camera: DirectCamera, cut?: DirectCut) => post<{ id: number }>(`models/${model}/direct`, cut ? { camera, cut } : { camera }),
+  witnesses: (model: number) => post<{ id: number }>(`models/${model}/witnesses`, {}),
+  // The model as a document: what it is, and the steps that change it in place.
+  document: (model: number) => json<Doc>(`models/${model}/document`),
+  set: (model: number, sizes: Record<string, number>) => post<Step>(`models/${model}/set`, { sizes }),
+  edit: (model: number, edit: RoundEdit) => post<Step>(`models/${model}/edit`, edit),
+  undo: (model: number) => post<Step>(`models/${model}/undo`, {}),
+  redo: (model: number) => post<Step>(`models/${model}/redo`, {}),
+  record: (model: number, patch: number) => json<FaceRecord>(`models/${model}/record?patch=${patch}`),
+  fingerprint: (model: number) => post<PrintCheck>(`models/${model}/fingerprint`, {}),
+  curvature: (model: number, point: Vec) => post<Curvature>(`models/${model}/curvature`, { point }),
+  dfm: (model: number, request: DfmRequest) => post<{ id: number }>(`models/${model}/dfm`, request),
   slice: (model: number, s: SliceRequest) => post<{ id: number }>(`models/${model}/slice`, s),
   deviation: (model: number, file: File) =>
     post<{ id: number }>(`models/${model}/deviation?name=${encodeURIComponent(file.name)}`, file),
-  drop: (job: number) => ask('jobs/' + job, { method: 'DELETE' }),
+  // Once only. A job can have two owners for a moment: the one that follows it, and the one that
+  // clears away what an edit made stale. The second request would only be refused.
+  drop: async (job: number): Promise<void> => {
+    if (dropped.has(job)) return;
+    dropped.add(job);
+    await ask('jobs/' + job, { method: 'DELETE' });
+  },
   // The latest picture of a drawing that goes on.
   picture: async (job: number) => unpack(await (await ask(`jobs/${job}/picture`)).arrayBuffer()),
 };

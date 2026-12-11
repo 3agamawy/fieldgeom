@@ -79,6 +79,25 @@ alone = engine.simulate(part, motions, around)
 assert (alone.at_least[0] <= least + 2e-3).all()
 assert (least <= alone.clearance[0] + alone.bound[0] + 2e-3).all()
 
+# The round features of an imported part (step #23): the engine's own list, the one the command
+# line and the service give.
+plate = engine.load(data / "step" / "plate_features.stp")
+found = plate.round_features()
+kinds = [f["kind"] for f in found["features"]]
+assert found["recognized"] + found["ambiguous"] + found["unsupported"] == len(kinds)
+assert found["recognized"] >= 6 and {"hole", "boss", "countersink"} <= set(kinds)
+assert all(f["state"] in ("recognized", "ambiguous", "unsupported") for f in found["features"])
+assert all(f["reason"] for f in found["features"] if f["state"] != "recognized")
+hole = next(
+    f
+    for f in found["features"]
+    if f["kind"] == "hole" and abs(f["from"][0] - 12) < 1e-9 and abs(f["from"][1] - 12) < 1e-9
+)
+assert hole["radius"] == 3.0 and hole["through"] and not hole["material"]
+assert hole["now"]["state"] == "ok" and not hole["now"]["edited"]
+assert part.round_features()["features"] == [], "a design has no imported solid"
+print(f"[ measured ] Python: {len(kinds)} round features of the plate, {found['recognized']} recognized")
+
 for bad in (
     lambda: engine.load_bytes(b"nothing", "nothing.step"),
     lambda: part.changed(no_such_size=1.0),

@@ -3,7 +3,9 @@
 #include <algorithm>
 #include <charconv>
 #include <map>
+#include <memory>
 
+#include "fieldgeom/api/document.h"
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/api/scene.h"
 #include "fieldgeom/core/json.h"
@@ -17,7 +19,9 @@ namespace {
 
 const char* const kFeaturesUsage =
     "usage:\n"
-    "  fg features <file> [--set <name>=<value>]... [--json]\n";
+    "  fg features <file> [--set <name>=<value>]... [--json]\n"
+    "For an imported part it also lists the round features that are recognised on it: holes,\n"
+    "countersinks, bosses and pins, each recognized, ambiguous or unsupported with the reason.\n";
 
 std::string text_of(double v) {
   char buffer[40];
@@ -103,7 +107,33 @@ struct Report {
   bool counted = false;  // the surfaces: only a shape with a field has any to count
   feature::Coverage coverage;
   graph::ReferenceCount references;
+  // An import with a field: its round features (fieldgeom/feature/recognise.h). Null otherwise.
+  std::shared_ptr<api::Document> document;
 };
+
+std::string point_text(const Vec3& p) {
+  return "(" + text_of(p.x) + ", " + text_of(p.y) + ", " + text_of(p.z) + ")";
+}
+
+// The round features of an imported part, one line each.
+void write_round(const api::Document& document, std::string& out) {
+  const std::vector<api::RoundEntry> list = document.round_features();
+  std::size_t by_state[3] = {0, 0, 0};
+  for (const api::RoundEntry& e : list) ++by_state[static_cast<std::size_t>(e.feature.state)];
+  out += "round features of the imported solids: " + std::to_string(list.size()) + ", " +
+         std::to_string(by_state[0]) + " recognized, " + std::to_string(by_state[1]) +
+         " ambiguous, " + std::to_string(by_state[2]) + " unsupported\n";
+  for (const api::RoundEntry& e : list) {
+    const feature::RoundFeature& f = e.feature;
+    out += "  solid " + std::to_string(e.solid) + " #" + std::to_string(e.index) + " " +
+           std::string(feature::round_kind_name(f.kind)) + ", " +
+           std::string(feature::recognition_name(f.state)) + ": radius " + text_of(f.radius) +
+           (f.radius_to != f.radius ? " to " + text_of(f.radius_to) : "") + ", from " +
+           point_text(f.from) + " to " + point_text(f.to) +
+           (f.kind == feature::RoundKind::Hole ? (f.through ? ", through" : ", blind") : "") + "\n";
+    if (!f.reason.empty()) out += label("why") + f.reason + "\n";
+  }
+}
 
 void write_text(const Report& r, std::string& out) {
   const graph::Graph& g = r.shape.graph;
@@ -175,6 +205,7 @@ void write_text(const Report& r, std::string& out) {
   } else {
     out += "surfaces: not counted, the shape has no field\n";
   }
+  if (r.document != nullptr && !r.document->design()) write_round(*r.document, out);
   const graph::ReferenceCount& n = r.references;
   out += "references: " + std::to_string(n.total()) + ", " + std::to_string(n.by_name) +
          " by name, " + std::to_string(n.waiting) + " waiting, " + std::to_string(n.missing) +
@@ -269,11 +300,48 @@ void write_json(const Report& r, std::string& out) {
   w.key("waiting").count(r.references.waiting).key("missing").count(r.references.missing);
   w.key("not_found").count(r.references.not_found);
   w.end_object();
+  // Round features are recognised on imported solids: a design has none to list.
+  if (r.document != nullptr && !r.document->design()) {
+    w.key("round");
+    r.document->write_round_features(w);
+  }
   w.end_object();
   out += w.take();
 }
 
+// What both forms of the answer are written from. `document`: the open model with its edits,
+// when the caller has one. Null: an import with a field gets one of its own, as it was read.
+Report report_of(const std::shared_ptr<const api::Scene>& held, const graph::Shape& shape,
+                 const std::vector<std::string>& edits,
+                 const std::shared_ptr<api::Document>& document) {
+  const api::Scene& scene = *held;
+  Report report{scene,
+                shape,
+                edits,
+                feature::check(shape, scene.program.get()),
+                false,
+                {},
+                graph::count_references(shape.features, shape.graph),
+                document};
+  if (scene.program != nullptr && scene.faces == nullptr && !scene.solids.empty() &&
+      report.document == nullptr) {
+    report.document = api::Document::open(held);
+  }
+  if (scene.program != nullptr) {
+    report.counted = true;
+    report.coverage = feature::coverage(shape, *scene.program);
+  }
+  return report;
+}
+
 }  // namespace
+
+void features_json(const std::shared_ptr<const api::Scene>& scene,
+                   const std::shared_ptr<api::Document>& document, std::string& out) {
+  const graph::Shape shape{scene->graph, scene->root, scene->features};
+  const std::vector<std::string> no_edits;
+  write_json(report_of(scene, shape, no_edits, document), out);
+}
 
 int features(const std::vector<std::string>& args, std::string& out, std::string& err) {
   const auto usage = [&](const std::string& why) {
@@ -309,17 +377,7 @@ int features(const std::vector<std::string>& args, std::string& out, std::string
   }
 
   const graph::Shape shape{scene.graph, scene.root, scene.features};
-  Report report{scene,
-                shape,
-                model.edits,
-                feature::check(shape, scene.program.get()),
-                false,
-                {},
-                graph::count_references(shape.features, shape.graph)};
-  if (scene.program != nullptr) {
-    report.counted = true;
-    report.coverage = feature::coverage(shape, *scene.program);
-  }
+  const Report report = report_of(model.scene, shape, model.edits, nullptr);
   if (json) {
     write_json(report, out);
   } else {

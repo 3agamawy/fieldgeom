@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <atomic>
 #include <cctype>
+#include <chrono>
 #include <exception>
 #include <mutex>
 #include <thread>
@@ -408,6 +409,271 @@ std::shared_ptr<const mesh::Surface> SurfaceJob::picture(std::uint64_t* number) 
   return impl.picture;
 }
 
+// ----------------------------------------------------------------- the other two paths (#8)
+const char* to_string(SurfacePath p) noexcept {
+  switch (p) {
+    case SurfacePath::Mesh:
+      return "mesh";
+    case SurfacePath::Direct:
+      return "direct";
+    case SurfacePath::Witnesses:
+      return "witnesses";
+  }
+  return "mesh";
+}
+
+bool surface_path(std::string_view text, SurfacePath& out) {
+  for (const SurfacePath p : {SurfacePath::Mesh, SurfacePath::Direct, SurfacePath::Witnesses}) {
+    if (text == to_string(p)) {
+      out = p;
+      return true;
+    }
+  }
+  return false;
+}
+
+namespace {
+
+// What a picture of plan A or plan B asks. As the mesh does: the design's own formula where the
+// design is simple or has no faces of its own, and its faces otherwise, because pieces that run
+// into each other have seams that the faces do not have.
+struct Asked {
+  Way way = Way::Formula;
+  std::shared_ptr<const compile::Program> program;
+};
+Asked asked_of(const Scene& scene) {
+  Asked out;
+  out.program = scene.program;
+  if (scene.faces == nullptr) return out;
+  compile::Formula formula;
+  std::string why;
+  const bool simple = scene.program->leaves.size() <= kMostSimple &&
+                      compile::make_formula(*scene.program, formula, why) && formula.plates.empty();
+  if (simple || scene.field() == scene.program) return out;
+  out.way = Way::Faces;
+  out.program = scene.field();
+  return out;
+}
+
+double seconds_since(std::chrono::steady_clock::time_point start) {
+  return std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
+}
+
+}  // namespace
+
+struct DirectJob::Impl final : Job::Core {
+  std::shared_ptr<const Scene> scene;
+  DirectRequest request;
+  unsigned threads = 1;
+  std::shared_ptr<GpuKeeper> keeper;
+  view::DirectView view;
+  std::shared_ptr<const view::Occupancy> occupancy;
+  double seconds_cells = 0.0;
+  double seconds_rays = 0.0;
+  GpuUse use;
+
+  JobState run() {
+    if (scene == nullptr || scene->program == nullptr) {
+      failure = scene == nullptr ? "there is no scene to look at" : "the scene has no field";
+      return JobState::Failed;
+    }
+    if (!view::valid(request.camera)) {
+      failure = "the camera describes no picture";
+      return JobState::Failed;
+    }
+    const Asked asked = asked_of(*scene);
+    const Chosen chosen(keeper.get(), kNoCard, scene, asked.way, threads, use);
+    occupancy = request.occupancy;
+    if (occupancy == nullptr) {
+      const auto start = std::chrono::steady_clock::now();
+      report("coarse cells", 0.0);
+      view::CellOptions coarse;
+      coarse.size = view::cell_size(*asked.program, {}) * 4.0;
+      coarse.within_mm = request.options.within_mm;
+      const view::SurfaceCells cells =
+          view::surface_cells(*asked.program, *chosen.evaluator, coarse, *this);
+      if (cancelled()) return JobState::Cancelled;
+      if (cells.cells.empty()) {
+        failure = cells.note.empty() ? "the field has no surface" : cells.note;
+        return JobState::Failed;
+      }
+      occupancy = std::make_shared<const view::Occupancy>(view::occupancy(cells));
+      seconds_cells = seconds_since(start);
+    }
+    const auto start = std::chrono::steady_clock::now();
+    report("rays", 0.2);
+    view = view::direct_view(*asked.program, *chosen.evaluator, *occupancy, request.camera,
+                             request.options, *this);
+    seconds_rays = seconds_since(start);
+    chosen.report(use);
+    if (!cancelled()) return JobState::Succeeded;
+    view = {};
+    return JobState::Cancelled;
+  }
+};
+
+DirectJob::DirectJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+const view::DirectView& DirectJob::view() const { return static_cast<const Impl&>(*core_).view; }
+std::shared_ptr<const view::Occupancy> DirectJob::occupancy() const {
+  return static_cast<const Impl&>(*core_).occupancy;
+}
+double DirectJob::seconds_cells() const { return static_cast<const Impl&>(*core_).seconds_cells; }
+double DirectJob::seconds_rays() const { return static_cast<const Impl&>(*core_).seconds_rays; }
+const GpuUse& DirectJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
+
+struct WitnessJob::Impl final : Job::Core {
+  std::shared_ptr<const Scene> scene;
+  WitnessRequest request;
+  unsigned threads = 1;
+  std::shared_ptr<GpuKeeper> keeper;
+  std::shared_ptr<const view::WitnessCache> cache;
+  view::Refilled refilled;
+  std::vector<Box3> dirty;
+  double seconds = 0.0;
+  GpuUse use;
+
+  JobState run() {
+    if (scene == nullptr || scene->program == nullptr) {
+      failure = scene == nullptr ? "there is no scene to look at" : "the scene has no field";
+      return JobState::Failed;
+    }
+    const auto start = std::chrono::steady_clock::now();
+    const Asked asked = asked_of(*scene);
+    const Chosen chosen(keeper.get(), kNoCard, scene, asked.way, threads, use);
+    view::WitnessOptions options = request.options;
+    const bool refill = request.from != nullptr && request.before != nullptr &&
+                        request.before->program != nullptr && !request.from->points.empty();
+    if (refill) {
+      // Where the two designs differ, with room for the cells that touch the change.
+      auto next = std::make_shared<view::WitnessCache>(*request.from);
+      options.levels = next->cells.levels;
+      options.spacing = next->cells.size;
+      options.tolerance = next->tolerance;
+      dirty = view::dirty_boxes(*request.before->program, *scene->program,
+                                2.0 * next->cells.half_diagonal());
+      refilled = view::refill(*next, *asked.program, *chosen.evaluator, dirty, options, *this);
+      if (cancelled()) return JobState::Cancelled;
+      if (refilled.done) cache = std::move(next);
+    }
+    if (cache == nullptr) {
+      refilled = {};
+      auto made = std::make_shared<view::WitnessCache>(
+          view::witnesses(*asked.program, *chosen.evaluator, options, *this));
+      if (cancelled()) return JobState::Cancelled;
+      cache = std::move(made);
+    }
+    seconds = seconds_since(start);
+    chosen.report(use);
+    return JobState::Succeeded;
+  }
+};
+
+WitnessJob::WitnessJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+std::shared_ptr<const view::WitnessCache> WitnessJob::cache() const {
+  return static_cast<const Impl&>(*core_).cache;
+}
+const view::Refilled& WitnessJob::refilled() const {
+  return static_cast<const Impl&>(*core_).refilled;
+}
+std::span<const Box3> WitnessJob::dirty() const { return static_cast<const Impl&>(*core_).dirty; }
+double WitnessJob::seconds() const { return static_cast<const Impl&>(*core_).seconds; }
+const GpuUse& WitnessJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
+
+// ------------------------------------------------------------------- the checks (#9, #11)
+struct ScanJob::Impl final : Job::Core {
+  std::shared_ptr<const Scene> scene;
+  ScanRequest request;
+  unsigned threads = 1;
+  std::shared_ptr<GpuKeeper> keeper;
+  std::vector<eval::Sample> samples;
+  ScanReport result;
+  std::shared_ptr<const view::WitnessCache> points;
+  GpuUse use;
+
+  JobState run() {
+    if (scene == nullptr || scene->program == nullptr) {
+      failure = scene == nullptr ? "there is no scene to compare with" : "the scene has no field";
+      return JobState::Failed;
+    }
+    if (request.mesh.points.empty()) {
+      failure = "the scan holds no point";
+      return JobState::Failed;
+    }
+    // The deviations, as an evaluation gives them.
+    {
+      const eval::EvalOptions& options = request.options;
+      const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
+      const bool quick = options.within_mm > 0.0;
+      const Chosen chosen(quick ? keeper.get() : nullptr, quick ? kNoCard : kExact, scene, way,
+                          threads, use);
+      const std::vector<Vec3>& at = request.mesh.points;
+      const std::size_t piece =
+          chosen.card != nullptr ? std::size_t{1} << 21 : std::size_t{1024} * threads;
+      std::vector<eval::Sample> out(at.size());
+      for (std::size_t from = 0; from < at.size(); from += piece) {
+        if (cancelled()) return JobState::Cancelled;
+        const std::size_t n = std::min(piece, at.size() - from);
+        chosen.evaluator->eval(std::span<const Vec3>(at).subspan(from, n), options,
+                               std::span<eval::Sample>(out).subspan(from, n));
+        report("deviations", 0.7 * static_cast<double>(from + n) / static_cast<double>(at.size()));
+      }
+      chosen.report(use);
+      samples = std::move(out);
+    }
+    // The other way round: points of the part, and whether the scan shows them.
+    points = request.points;
+    if (points == nullptr) {
+      report("points of the part", 0.7);
+      const std::unique_ptr<eval::Evaluator> reference =
+          eval::make_reference_evaluator(scene->program, threads);
+      view::WitnessOptions how;
+      how.spacing = request.report.spacing;
+      how.pieces = false;  // the points are counted by face, not drawn
+      auto made = std::make_shared<view::WitnessCache>(
+          view::witnesses(*scene->program, *reference, how, *this));
+      if (cancelled()) return JobState::Cancelled;
+      points = std::move(made);
+    }
+    report("coverage", 0.9);
+    result = scan_report(samples, request.mesh, *points, request.report);
+    return cancelled() ? JobState::Cancelled : JobState::Succeeded;
+  }
+};
+
+ScanJob::ScanJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+std::span<const eval::Sample> ScanJob::samples() const {
+  return static_cast<const Impl&>(*core_).samples;
+}
+const ScanReport& ScanJob::report() const { return static_cast<const Impl&>(*core_).result; }
+const io::TriangleMesh& ScanJob::mesh() const {
+  return static_cast<const Impl&>(*core_).request.mesh;
+}
+std::shared_ptr<const view::WitnessCache> ScanJob::points() const {
+  return static_cast<const Impl&>(*core_).points;
+}
+const GpuUse& ScanJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
+
+struct DfmJob::Impl final : Job::Core {
+  std::shared_ptr<const Scene> scene;
+  DfmRequest request;
+  unsigned threads = 1;
+  DfmReport result;
+
+  JobState run() {
+    if (scene == nullptr) {
+      failure = "there is no scene to ask";
+      return JobState::Failed;
+    }
+    result = api::dfm(*scene, request, threads, *this);
+    if (!cancelled()) return JobState::Succeeded;
+    result = {};
+    return JobState::Cancelled;
+  }
+};
+
+DfmJob::DfmJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+const DfmReport& DfmJob::report() const { return static_cast<const Impl&>(*core_).result; }
+
 // ----------------------------------------------------------------------------- simulate
 struct SimulateJob::Impl final : Job::Core {
   Simulation simulation;
@@ -560,6 +826,51 @@ std::unique_ptr<SurfaceJob> Engine::surface(std::shared_ptr<const Scene> scene,
   job->keeper = keeper_;
   job->start("surface", [job] { return job->run(); });
   return std::unique_ptr<SurfaceJob>(new SurfaceJob(std::move(impl)));
+}
+
+std::unique_ptr<DirectJob> Engine::view_direct(std::shared_ptr<const Scene> scene,
+                                               DirectRequest request) {
+  auto impl = std::make_unique<DirectJob::Impl>();
+  DirectJob::Impl* job = impl.get();
+  job->scene = std::move(scene);
+  job->request = std::move(request);
+  job->threads = config_.threads;
+  job->keeper = keeper_;
+  job->start("direct view", [job] { return job->run(); });
+  return std::unique_ptr<DirectJob>(new DirectJob(std::move(impl)));
+}
+
+std::unique_ptr<WitnessJob> Engine::witnesses(std::shared_ptr<const Scene> scene,
+                                              WitnessRequest request) {
+  auto impl = std::make_unique<WitnessJob::Impl>();
+  WitnessJob::Impl* job = impl.get();
+  job->scene = std::move(scene);
+  job->request = std::move(request);
+  job->threads = config_.threads;
+  job->keeper = keeper_;
+  job->start("witness cache", [job] { return job->run(); });
+  return std::unique_ptr<WitnessJob>(new WitnessJob(std::move(impl)));
+}
+
+std::unique_ptr<ScanJob> Engine::scan(std::shared_ptr<const Scene> scene, ScanRequest request) {
+  auto impl = std::make_unique<ScanJob::Impl>();
+  ScanJob::Impl* job = impl.get();
+  job->scene = std::move(scene);
+  job->request = std::move(request);
+  job->threads = config_.threads;
+  job->keeper = keeper_;
+  job->start("comparison with the scan", [job] { return job->run(); });
+  return std::unique_ptr<ScanJob>(new ScanJob(std::move(impl)));
+}
+
+std::unique_ptr<DfmJob> Engine::dfm(std::shared_ptr<const Scene> scene, DfmRequest request) {
+  auto impl = std::make_unique<DfmJob::Impl>();
+  DfmJob::Impl* job = impl.get();
+  job->scene = std::move(scene);
+  job->request = std::move(request);
+  job->threads = config_.threads;
+  job->start("check", [job] { return job->run(); });
+  return std::unique_ptr<DfmJob>(new DfmJob(std::move(impl)));
 }
 
 MemoryUse Engine::memory() const {

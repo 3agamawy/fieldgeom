@@ -31,6 +31,7 @@
 #include "fieldgeom/brep/tessellate.h"
 #include "fieldgeom/core/diagnostic.h"
 #include "fieldgeom/core/job.h"
+#include "fieldgeom/feature/recognise.h"
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/io/source.h"
 #include "fieldgeom/step/part21.h"
@@ -636,6 +637,76 @@ TEST(RealFiles, FreeformPublicPartsHaveAFullFingerprint) {
   EXPECT_GT(changes, 0U);
   EXPECT_EQ(missed, 0U);
   EXPECT_EQ(outside, 0U);
+}
+
+// docs/specs/PHASE_1_5.md, mark 123 on public files. Of the files of NIST, STEPcode, SolidCraft
+// and BenchCAD that are on this computer (100 a folder in the quick tier), every solid is read
+// for its round features. Each `recognized` hole and boss is then checked a second way, which
+// uses neither the recogniser nor a face's normal: by counting crossings along rays, the middle of
+// a hole's axis is outside the material and that of a boss is inside. The private folder is not
+// read. One line of totals is printed, never a line per file.
+TEST(RealFiles, RecognizedRoundFeaturesOfPublicPartsPassTheRayCheck) {
+  std::vector<fs::path> files;
+  for (const fs::path& path : sample_files()) {
+    const std::string folder = top_folder(path);
+    if (folder == "benchcad" || folder == "nist" || folder == "solidcraft" ||
+        folder == "stepcode-data") {
+      files.push_back(path);
+    }
+  }
+  if (files.empty()) GTEST_SKIP() << "no public STEP files under samples/";
+  fg::api::EngineConfig config;
+  config.threads = 4;
+  const auto engine = fg::api::Engine::create(config);
+  std::uint64_t read = 0, not_read = 0, solids = 0;
+  std::uint64_t recognized = 0, ambiguous = 0, unsupported = 0;
+  std::uint64_t holes = 0, bosses = 0, checked = 0, no_answer = 0, wrong = 0;
+  for (const fs::path& path : files) {
+    const auto job = engine->load_file(path.string());
+    if (job->wait() != fg::api::JobState::Succeeded || job->scene() == nullptr) {
+      ++not_read;
+      continue;
+    }
+    ++read;
+    const std::shared_ptr<const fg::api::Scene> scene = job->scene();
+    for (const fg::api::SceneSolid& solid : scene->solids) {
+      if (solid.set == nullptr) continue;
+      ++solids;
+      const fg::feature::RoundFeatures found =
+          fg::feature::recognise(scene->import.parts[solid.part].model, solid.solid, *solid.set);
+      for (const fg::feature::RoundFeature& f : found.list) {
+        recognized += f.state == fg::feature::Recognition::Recognized;
+        ambiguous += f.state == fg::feature::Recognition::Ambiguous;
+        unsupported += f.state == fg::feature::Recognition::Unsupported;
+        if (f.state != fg::feature::Recognition::Recognized) continue;
+        const bool hole = f.kind == fg::feature::RoundKind::Hole;
+        const bool boss = f.kind == fg::feature::RoundKind::Boss;
+        if (!hole && !boss) continue;
+        holes += hole;
+        bosses += boss;
+        const fg::brep::Tri inside = solid.set->inside_by_rays(0.5 * (f.from + f.to));
+        if (inside == fg::brep::Tri::Maybe) {
+          ++no_answer;
+          continue;
+        }
+        ++checked;
+        wrong += inside != (f.material ? fg::brep::Tri::Yes : fg::brep::Tri::No);
+      }
+    }
+    engine->forget(scene);
+  }
+  std::printf(
+      "[ measured ] mark 123 on %zu public files: %llu read, %llu not read, %llu solids; round "
+      "walls: %llu recognized, %llu ambiguous, %llu unsupported; of the recognized %llu holes and "
+      "%llu bosses, %llu checked by rays, %llu without an answer from the rays, %llu wrong\n",
+      files.size(), static_cast<unsigned long long>(read),
+      static_cast<unsigned long long>(not_read), static_cast<unsigned long long>(solids),
+      static_cast<unsigned long long>(recognized), static_cast<unsigned long long>(ambiguous),
+      static_cast<unsigned long long>(unsupported), static_cast<unsigned long long>(holes),
+      static_cast<unsigned long long>(bosses), static_cast<unsigned long long>(checked),
+      static_cast<unsigned long long>(no_answer), static_cast<unsigned long long>(wrong));
+  EXPECT_GT(checked, 0U);
+  EXPECT_EQ(wrong, 0U);
 }
 
 }  // namespace

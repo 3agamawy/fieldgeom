@@ -222,7 +222,7 @@ def surf_project(s, p):
         return add(o, mul(u, s.params[0])), u
     radial = sub(d, mul(z, h))
     rho = norm(radial)
-    u = div(radial, rho)
+    u = div(radial, rho) if rho > 0.0 else x  # on the axis: the apex of a cone, from any side
     if s.kind == 'cylinder':
         return add(o, add(mul(z, h), mul(u, s.params[0]))), u
     if s.kind == 'cone':
@@ -719,6 +719,140 @@ def bracket_solid(name):
     s.faces[lateral[6]][2].append([(a_up, True), (a_dn, True)])    # outer side, normal -x
     s.faces[lateral[4]][2].append([(b_dn, False), (b_up, False)])  # inner side, normal +x
     return s
+
+
+def plate_features_solid(name, size, features):
+    """A plate from (0, 0, 0) to `size` with round features on its top, each about an axis along z.
+    What each feature is, is known here, which is what the recogniser of round features is tested
+    against (docs/specs/PHASE_1_5.md, #23). A feature is a tuple:
+      ('hole', x, y, r)                 a hole through the plate, its wall one face with a seam
+      ('hole2', x, y, r)                the same with its wall in two halves
+      ('blind', x, y, r, depth)         a hole with a flat floor
+      ('csk', x, y, r, r_top)           a through hole with a countersink of 90 degrees
+      ('cbore', x, y, r, r_big, depth)  a through hole with a counterbore
+      ('drill', x, y, r, depth, tip)    a hole that ends in a cone with its apex `tip` deeper
+      ('boss', x, y, r, h)              a round boss standing on the top
+      ('pin2', x, y, r, h)              the same with its wall in two halves
+    Its genus is the number of features that go through."""
+    lo, (length, width, t) = (0.0, 0.0, 0.0), size
+    s = box_solid(name, lo, size)
+    bottom, top = 4, 5  # box_solid makes its faces in this order: -x, +x, -y, +y, -z, +z
+    cuts, adds = [], []
+
+    def ring(c, r):
+        v = s.v(add(c, mul(X, r)))
+        return s.e(s.circle(c, Z, X, r), v, v), v
+
+    def wall(surf, material, below, above):
+        """One face between two rings, with a seam."""
+        (e0, v0), (e1, v1) = below, above
+        seam = s.seg(v0, v1)
+        if material:
+            s.f(surf, True, [[(e0, True), (seam, True), (e1, False), (seam, False)]])
+        else:
+            s.f(surf, False, [[(seam, True), (e1, True), (seam, False), (e0, False)]])
+
+    def halves(c0, c1, r):
+        """The two rings of a wall in two halves: each ring is two edges."""
+        a0, a1 = s.v(add(c0, mul(X, r))), s.v(sub(c0, mul(X, r)))
+        b0, b1 = s.v(add(c1, mul(X, r))), s.v(sub(c1, mul(X, r)))
+        ca, cb = s.circle(c0, Z, X, r), s.circle(c1, Z, X, r)
+        a_up, a_dn = s.e(ca, a0, a1), s.e(ca, a1, a0)
+        b_up, b_dn = s.e(cb, b0, b1), s.e(cb, b1, b0)
+        return a_up, a_dn, b_up, b_dn, s.seg(a0, b0), s.seg(a1, b1)
+
+    for f in features:
+        kind, x, y, r = f[0], f[1], f[2], f[3]
+        at = lambda z: (x, y, z)
+        if kind == 'hole':
+            below, above = ring(at(0.0), r), ring(at(t), r)
+            wall(s.cyl(at(0.0), Z, X, r), False, below, above)
+            s.faces[bottom][2].append([(below[0], True)])
+            s.faces[top][2].append([(above[0], False)])
+            cuts.append(('cyl', at(0.0), Z, r, -1.0, t + 1.0))
+        elif kind == 'hole2':
+            a_up, a_dn, b_up, b_dn, q0, q1 = halves(at(0.0), at(t), r)
+            surf = s.cyl(at(0.0), Z, X, r)
+            s.f(surf, False, [[(q0, True), (b_up, True), (q1, False), (a_up, False)]])
+            s.f(surf, False, [[(q1, True), (b_dn, True), (q0, False), (a_dn, False)]])
+            s.faces[bottom][2].append([(a_up, True), (a_dn, True)])
+            s.faces[top][2].append([(b_dn, False), (b_up, False)])
+            cuts.append(('cyl', at(0.0), Z, r, -1.0, t + 1.0))
+        elif kind == 'blind':
+            depth = f[4]
+            below, above = ring(at(t - depth), r), ring(at(t), r)
+            wall(s.cyl(at(t - depth), Z, X, r), False, below, above)
+            s.f(s.plane(at(t - depth), Z, X), True, [[(below[0], True)]])
+            s.faces[top][2].append([(above[0], False)])
+            cuts.append(('cyl', at(t - depth), Z, r, 0.0, depth + 1.0))
+        elif kind == 'csk':
+            r_top = f[4]
+            deep = r_top - r  # 90 degrees between the walls of the cone: it widens by its height
+            below, neck, above = ring(at(0.0), r), ring(at(t - deep), r), ring(at(t), r_top)
+            wall(s.cyl(at(0.0), Z, X, r), False, below, neck)
+            wall(s.cone(at(t - deep), Z, X, r, math.atan(1.0)), False, neck, above)
+            s.faces[bottom][2].append([(below[0], True)])
+            s.faces[top][2].append([(above[0], False)])
+            cuts.append(('cyl', at(0.0), Z, r, -1.0, t + 1.0))
+            cuts.append(('cone', at(t - deep), Z, r, 1.0, 0.0, deep + 1.0))
+        elif kind == 'cbore':
+            r_big, depth = f[4], f[5]
+            below, neck = ring(at(0.0), r), ring(at(t - depth), r)
+            step, above = ring(at(t - depth), r_big), ring(at(t), r_big)
+            wall(s.cyl(at(0.0), Z, X, r), False, below, neck)
+            s.f(s.plane(at(t - depth), Z, X), True, [[(step[0], True)], [(neck[0], False)]])
+            wall(s.cyl(at(t - depth), Z, X, r_big), False, step, above)
+            s.faces[bottom][2].append([(below[0], True)])
+            s.faces[top][2].append([(above[0], False)])
+            cuts.append(('cyl', at(0.0), Z, r, -1.0, t + 1.0))
+            cuts.append(('cyl', at(t - depth), Z, r_big, 0.0, depth + 1.0))
+        elif kind == 'drill':
+            depth, tip = f[4], f[5]
+            below, above = ring(at(t - depth), r), ring(at(t), r)
+            wall(s.cyl(at(t - depth), Z, X, r), False, below, above)
+            apex = s.v(at(t - depth - tip))
+            line = s.seg(below[1], apex)
+            # The cone widens upwards from its apex: its frame sits at the ring.
+            s.f(s.cone(at(t - depth), Z, X, r, math.atan(r / tip)), False,
+                [[(line, False), (below[0], True), (line, True)]])
+            s.faces[top][2].append([(above[0], False)])
+            cuts.append(('cyl', at(t - depth), Z, r, 0.0, depth + 1.0))
+            cuts.append(('cone', at(t - depth), Z, r, r / tip, -tip, 0.0))
+        elif kind == 'boss':
+            h = f[4]
+            below, above = ring(at(t), r), ring(at(t + h), r)
+            wall(s.cyl(at(t), Z, X, r), True, below, above)
+            s.f(s.plane(at(t + h), Z, X), True, [[(above[0], True)]])
+            s.faces[top][2].append([(below[0], False)])
+            adds.append(('cyl', at(t), Z, r, -1.0, h))  # from inside the plate: no seam
+        elif kind == 'pin2':
+            h = f[4]
+            a_up, a_dn, b_up, b_dn, q0, q1 = halves(at(t), at(t + h), r)
+            surf = s.cyl(at(t), Z, X, r)
+            s.f(surf, True, [[(a_up, True), (q1, True), (b_up, False), (q0, False)]])
+            s.f(surf, True, [[(a_dn, True), (q0, True), (b_dn, False), (q1, False)]])
+            s.f(s.plane(at(t + h), Z, X), True, [[(b_up, True), (b_dn, True)]])
+            s.faces[top][2].append([(a_dn, False), (a_up, False)])
+            adds.append(('cyl', at(t), Z, r, -1.0, h))  # from inside the plate: no seam
+        else:
+            raise ValueError(kind)
+    body = ('u', ('box', lo, size)) + tuple(adds)
+    s.twin = ('d', body, ('u',) + tuple(cuts)) if cuts else body
+    return s
+
+
+# The features of plate_features.stp, in the order of its faces. tests/recognise_test.cpp holds the
+# same list: what the recogniser must find there.
+PLATE_FEATURES = [
+    ('hole', 12.0, 12.0, 3.0),
+    ('hole2', 30.0, 12.0, 4.0),
+    ('blind', 48.0, 12.0, 3.5, 6.0),
+    ('csk', 66.0, 12.0, 2.5, 5.0),
+    ('cbore', 12.0, 34.0, 2.75, 5.0, 4.0),
+    ('drill', 30.0, 34.0, 3.0, 5.0, 1.5),
+    ('boss', 48.0, 34.0, 4.0, 6.0),
+    ('pin2', 66.0, 34.0, 2.0, 8.0),
+]
 
 
 def box_void_solid(name):
@@ -1743,6 +1877,10 @@ def write_parts(out):
     single(out, 'cylinder_cross_hole.stp', 'fitted',
            [cross_hole_solid('cross hole', 8.0, 10.0, 3.0)], genus=1, uncertainty=1e-4)
     single(out, 'cone_two_cuts.stp', 'valid', [cut_cone_solid('cut cone', 12.0, 15.0, 5.0, 9.0)])
+    # Round features whose kinds are known: what the recogniser is tested against.
+    single(out, 'plate_features.stp', 'valid',
+           [plate_features_solid('plate with features', (78.0, 46.0, 10.0), PLATE_FEATURES)],
+           genus=4)
     bands = lambda elevate=0, split=False: sphere_bands_solid('bands', (1.0, -2.0, 3.0), 12.0, -4.0,
                                                               5.0, elevate, split)
     single(out, 'sphere_bands.stp', 'valid', [bands()], ap='AP242')

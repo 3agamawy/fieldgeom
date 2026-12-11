@@ -76,3 +76,8 @@ endif()
 add_executable(fg_face_work face_work.cpp)
 target_link_libraries(fg_face_work PRIVATE fieldgeom::fieldgeom)
 fg_set_compiler_flags(fg_face_work)
+
+# The three ways to a picture, side by side on the same parts (docs/specs/PHASE_1_5.md, #8).
+add_executable(fg_surface_paths surface_paths.cpp)
+target_link_libraries(fg_surface_paths PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_surface_paths)

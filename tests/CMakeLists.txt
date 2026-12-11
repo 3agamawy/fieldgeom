@@ -53,6 +53,13 @@ add_executable(
   shape_v1_test.cpp
   field_apart_test.cpp
   surface_golden_test.cpp
+  view_test.cpp
+  curvature_test.cpp
+  export_test.cpp
+  scan_test.cpp
+  dfm_test.cpp
+  recognise_test.cpp
+  edit_test.cpp
   oracle_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)

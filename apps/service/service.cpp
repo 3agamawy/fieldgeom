@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <charconv>
+#include <chrono>
 #include <cmath>
 #include <cstdint>
 #include <map>
@@ -15,6 +16,9 @@
 #include <vector>
 
 #include "face.h"
+#include "features_command.h"
+#include "fieldgeom/api/checks.h"
+#include "fieldgeom/api/document.h"
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/core/json.h"
 #include "fieldgeom/core/json_value.h"
@@ -22,6 +26,7 @@
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/io/stl.h"
 #include "fieldgeom/query/query.h"
+#include "fingerprint.h"
 #include "http.h"
 #include "pack.h"
 #include "probe.h"
@@ -38,6 +43,7 @@ constexpr std::size_t kMostJobs = 64;
 constexpr std::size_t kMostProbes = 100'000;
 constexpr std::uint64_t kMostSlicePoints = 1'000'000;
 constexpr std::size_t kMostMapTriangles = 400'000;
+constexpr double kMostPixels = 1'048'576.0;  // of one picture of plan A
 // Cuts and maps are for looking: the GPU may answer, this far off at most. Each point has its own
 // bound with it.
 constexpr double kLookWithin = 0.001;
@@ -109,12 +115,31 @@ struct Model {
   std::mutex mutex;  // for what follows, and for waiting on the job
   cli::PatchTable table;
   std::string view;
+  std::uint64_t view_state = 0;  // the state of the document `view` was written on
+  // The model with its edits (fieldgeom/api/document.h). Made when the loaded model is first
+  // asked for. Every request asks the scene the document is on now.
+  std::shared_ptr<api::Document> document;
+  // What the two other ways to a picture keep between requests, each with the scene it is of:
+  // plan A's coarse cells, and plan B's points.
+  std::shared_ptr<const view::Occupancy> occupancy;
+  std::shared_ptr<const api::Scene> occupancy_of;
+  std::shared_ptr<const view::WitnessCache> witnesses;
+  std::shared_ptr<const api::Scene> witnesses_of;
 
-  std::shared_ptr<const api::Scene> scene() {
+  std::shared_ptr<api::Document> doc() {
     if (load->progress().state != api::JobState::Succeeded) throw Refused(409, "not loaded");
     const std::lock_guard<std::mutex> lock(mutex);
-    load->wait();
-    return load->scene();
+    if (document == nullptr) {
+      load->wait();
+      document = api::Document::open(load->scene());
+    }
+    return document;
+  }
+  std::shared_ptr<const api::Scene> scene() { return doc()->scene(); }
+  // 0 for a model that is not loaded yet.
+  std::uint64_t state() {
+    if (load->progress().state != api::JobState::Succeeded) return 0;
+    return doc()->state();
   }
   std::shared_ptr<const api::Scene> solid() {
     std::shared_ptr<const api::Scene> s = scene();
@@ -129,13 +154,25 @@ struct Work {
   const char* kind = "";
   std::shared_ptr<Model> model;
   std::unique_ptr<api::SurfaceJob> surface;
-  std::unique_ptr<api::EvalJob> eval;  // a cut or a map
-  io::TriangleMesh mesh;               // of a map
-  std::string name;                    // of its file
+  std::unique_ptr<api::EvalJob> eval;        // a cut
+  std::unique_ptr<api::ScanJob> scan;        // a map: a scan against the part
+  std::unique_ptr<api::DirectJob> direct;    // a picture straight from the field (plan A)
+  std::unique_ptr<api::WitnessJob> witness;  // the points on the surface (plan B)
+  std::unique_ptr<api::DfmJob> dfm;          // a question about making the part
+  std::string name;                          // of the file of a map
+  // The state of the model's document the job was started on, and that scene. A result whose
+  // number is not the document's is stale: "dirty, re-check needed" (docs/DECISIONS.md, U50).
+  std::uint64_t made_on = 0;
+  std::shared_ptr<const api::Scene> scene;
   std::mutex mutex;
 
   api::Job& job() const {
-    return surface != nullptr ? static_cast<api::Job&>(*surface) : static_cast<api::Job&>(*eval);
+    if (surface != nullptr) return *surface;
+    if (scan != nullptr) return *scan;
+    if (direct != nullptr) return *direct;
+    if (witness != nullptr) return *witness;
+    if (dfm != nullptr) return *dfm;
+    return *eval;
   }
 };
 
@@ -250,9 +287,10 @@ std::string slice_pack(std::span<const eval::Sample> samples, const api::GpuUse&
 }
 
 std::string map_pack(const Work& work, std::span<const eval::Sample> samples) {
+  const io::TriangleMesh& mesh = work.scan->mesh();
   Pack pack;
-  pack.add<float>("points", "f32", singles(work.mesh.points));
-  pack.add<std::uint32_t>("triangles", "u32", work.mesh.triangles);
+  pack.add<float>("points", "f32", singles(mesh.points));
+  pack.add<std::uint32_t>("triangles", "u32", mesh.triangles);
   add_samples(pack, samples, *work.model);
   // The worst place among those with a bound that says something.
   std::size_t worst = samples.size();
@@ -273,11 +311,183 @@ std::string map_pack(const Work& work, std::span<const eval::Sample> samples) {
     w.key("worst").number(samples[worst].value);
     w.key("worst_bound").number(samples[worst].error_bound);
     w.key("worst_at");
-    put(w, work.mesh.points[worst]);
+    put(w, mesh.points[worst]);
   }
-  gpu_json(w, work.eval->gpu());
+  gpu_json(w, work.scan->gpu());
+  // The read-out by status, and how much of each face of the part the scan shows
+  // (docs/specs/PHASE_1_5.md, #9): the engine's own answer, as `fg` and Python give it.
+  w.key("scan");
+  api::write_json(work.scan->report(), w);
+  // The faces of that list as the page numbers them, in the same order.
+  w.key("scan_faces").begin_array(true);
+  {
+    const std::lock_guard<std::mutex> lock(work.model->mutex);
+    for (const scan::FaceCover& f : work.scan->report().coverage.faces) {
+      w.count(work.model->table.index(f.face));
+    }
+  }
+  w.end_array();
+  w.key("made_on").count(work.made_on);
   w.end_object();
   return pack.take(w.take());
+}
+
+// A picture of plan A: for every pixel how far along its ray the surface is, how sure that is,
+// the normal there and the face.
+std::string direct_pack(const Work& work) {
+  const view::DirectView& v = work.direct->view();
+  Pack pack;
+  std::vector<std::uint8_t> hit;
+  std::vector<float> t;
+  std::vector<float> within;
+  std::vector<std::int8_t> normals;
+  std::vector<std::uint32_t> patch;
+  hit.reserve(v.hit.size());
+  for (std::size_t i = 0; i < v.hit.size(); ++i) {
+    hit.push_back(static_cast<std::uint8_t>(v.hit[i]));
+    t.push_back(static_cast<float>(v.t[i]));
+    within.push_back(up(v.within[i]));
+    for (const double c : {v.normal[i].x, v.normal[i].y, v.normal[i].z, 0.0}) {
+      normals.push_back(static_cast<std::int8_t>(std::lround(127.0 * c)));
+    }
+  }
+  {
+    const std::lock_guard<std::mutex> lock(work.model->mutex);
+    for (const std::uint32_t p : v.patch) {
+      patch.push_back(p == view::kNoPatch ? 0U : work.model->table.index(v.patches[p]));
+    }
+  }
+  // 0 none, 1 certified, 2 not proven, 3 open, 4 on the cut
+  pack.add<std::uint8_t>("hit", "u8", hit);
+  pack.add<float>("t", "f32", t);
+  pack.add<float>("within", "f32", within);
+  pack.add<std::int8_t>("normals", "i8", normals);
+  pack.add<std::uint32_t>("patch", "u32", patch);  // 0: none
+  std::uint64_t by_kind[5] = {0, 0, 0, 0, 0};
+  for (const view::Hit h : v.hit) ++by_kind[static_cast<std::size_t>(h)];
+  JsonWriter w;
+  w.begin_object();
+  w.key("path").text(api::to_string(api::SurfacePath::Direct));
+  w.key("note").text(v.note);
+  w.key("width").count(v.width);
+  w.key("rows").count(v.rows);
+  w.key("tolerance").number(v.tolerance);
+  w.key("none").count(by_kind[0]);
+  w.key("certified").count(by_kind[1]);
+  w.key("not_proven").count(by_kind[2]);
+  w.key("open").count(by_kind[3]);
+  w.key("on_cut").count(by_kind[4]);
+  w.key("away").count(v.away);
+  w.key("skipped").count(v.skipped);
+  w.key("cleared").count(v.cleared);
+  w.key("by_spans").count(v.by_spans);
+  w.key("by_steps").count(v.by_steps);
+  w.key("asked").count(v.asked);
+  w.key("rounds").count(v.rounds);
+  w.key("spans_used").flag(v.spans_used);
+  w.key("seconds_cells").number(work.direct->seconds_cells());
+  w.key("seconds_rays").number(work.direct->seconds_rays());
+  gpu_json(w, work.direct->gpu());
+  w.key("made_on").count(work.made_on);
+  w.end_object();
+  return pack.take(w.take());
+}
+
+// The points of plan B: where, the normal, the face, how near the surface is, and how sure.
+std::string witness_pack(const Work& work) {
+  const std::shared_ptr<const view::WitnessCache> cache = work.witness->cache();
+  Pack pack;
+  std::vector<Vec3> points;
+  std::vector<std::int8_t> normals;
+  std::vector<std::uint32_t> patch;
+  std::vector<float> bound;
+  std::vector<float> footprint;
+  std::vector<std::uint8_t> status;
+  // The ends of each piece, two to a point: which way (four numbers each, the last one nothing)
+  // and how far. An end that does not count is all zeros.
+  std::vector<std::int8_t> ends;
+  std::vector<float> ends_at;
+  std::uint64_t ended = 0;
+  std::uint64_t by_status[3] = {0, 0, 0};
+  {
+    const std::lock_guard<std::mutex> lock(work.model->mutex);
+    for (const view::Witness& p : cache->points) {
+      points.push_back(p.point);
+      for (const double c : {p.normal.x, p.normal.y, p.normal.z, 0.0}) {
+        normals.push_back(static_cast<std::int8_t>(std::lround(127.0 * c)));
+      }
+      patch.push_back(work.model->table.index(p.patch));
+      bound.push_back(up(p.bound));
+      footprint.push_back(up(p.footprint));
+      status.push_back(static_cast<std::uint8_t>(p.status));
+      ++by_status[static_cast<std::size_t>(p.status)];
+      ended += p.ended > 0;
+      for (std::uint8_t n = 0; n < 2; ++n) {
+        const view::End e = n < p.ended ? p.ends[n] : view::End{};
+        for (const double c : {e.along.x, e.along.y, e.along.z, 0.0}) {
+          ends.push_back(static_cast<std::int8_t>(std::lround(127.0 * c)));
+        }
+        ends_at.push_back(static_cast<float>(e.at));
+      }
+    }
+  }
+  pack.add<float>("points", "f32", singles(points));
+  pack.add<std::int8_t>("normals", "i8", normals);
+  pack.add<std::uint32_t>("patch", "u32", patch);
+  pack.add<float>("bound", "f32", bound);
+  pack.add<float>("footprint", "f32", footprint);
+  pack.add<std::uint8_t>("status", "u8", status);
+  pack.add<std::int8_t>("ends", "i8", ends);
+  pack.add<float>("ends_at", "f32", ends_at);
+  const view::Refilled& did = work.witness->refilled();
+  JsonWriter w;
+  w.begin_object();
+  w.key("path").text(api::to_string(api::SurfacePath::Witnesses));
+  w.key("note").text(cache->note);
+  w.key("spacing").number(cache->cells.size);
+  w.key("tolerance").number(cache->tolerance);
+  w.key("cells").count(cache->cells.cells.size());
+  w.key("open").count(cache->open.size());
+  w.key("certified").count(by_status[0]);
+  w.key("bound_only").count(by_status[1]);
+  w.key("unknown").count(by_status[2]);
+  w.key("ended").count(ended);  // points whose piece ends at an edge of its face
+  w.key("asked").count(cache->asked);
+  // What a refill after an edit did. refilled false: the cache was made from nothing.
+  w.key("refilled").flag(did.done);
+  w.key("refilled_cells").count(did.cells);
+  w.key("dropped").count(did.dropped);
+  w.key("made").count(did.made);
+  w.key("dirty").begin_array();
+  for (const Box3& box : work.witness->dirty()) {
+    w.begin_array(true);
+    put(w, box.lo);
+    put(w, box.hi);
+    w.end_array();
+  }
+  w.end_array();
+  w.key("seconds").number(work.witness->seconds());
+  gpu_json(w, work.witness->gpu());
+  w.key("made_on").count(work.made_on);
+  w.end_object();
+  return pack.take(w.take());
+}
+
+// The answer of a check: the engine's own JSON, with the faces it names as the page numbers
+// them and the state it was made on.
+std::string dfm_pack(const Work& work) {
+  const api::DfmReport& report = work.dfm->report();
+  std::vector<std::uint32_t> patch;
+  {
+    const std::lock_guard<std::mutex> lock(work.model->mutex);
+    for (const PatchId& p : api::faces_of(report)) patch.push_back(work.model->table.index(p));
+  }
+  Pack pack;
+  pack.add<std::uint32_t>("patch", "u32", patch);
+  JsonWriter answer;
+  api::write_json(report, answer);
+  return pack.take("{\"made_on\":" + std::to_string(work.made_on) + ",\"dfm\":" + answer.take() +
+                   "}");
 }
 
 std::string view_json(const api::Scene& scene) {
@@ -433,6 +643,8 @@ struct Service::Impl {
       w.key("id").count(id);
       w.key("name").text(m->name);
       w.key("bytes").count(m->bytes);
+      // Goes up with every edit, undo and redo. A result made on another number is stale.
+      w.key("change").count(m->state());
       progress(*m->load);
     }
     w.end_array();
@@ -447,6 +659,9 @@ struct Service::Impl {
         work->surface->picture(&pictures);
         w.key("pictures").count(pictures);
       }
+      // Never hidden and never run again by itself: the page marks it "re-check needed".
+      w.key("made_on").count(work->made_on);
+      w.key("stale").flag(work->made_on != work->model->state());
       progress(work->job());
     }
     w.end_array();
@@ -491,15 +706,203 @@ struct Service::Impl {
     for (const auto& work : ending) work->job().cancel();
     m->load->cancel();
     // Its bricks leave the card. A load that did not finish has no scene.
-    if (m->load->wait() == api::JobState::Succeeded) engine->forget(m->load->scene());
+    if (m->load->wait() == api::JobState::Succeeded) {
+      engine->forget(m->load->scene());
+      engine->forget(m->scene());
+    }
   }
 
   // ------------------------------------------------------------------ questions
   static std::string view(Model& m) {
-    const std::shared_ptr<const api::Scene> scene = m.scene();
+    const api::Document::Now now = m.doc()->now();
     const std::lock_guard<std::mutex> lock(m.mutex);
-    if (m.view.empty()) m.view = view_json(*scene);
+    if (m.view.empty() || m.view_state != now.state) {
+      m.view = view_json(*now.scene);
+      m.view_state = now.state;
+    }
     return m.view;
+  }
+
+  // ------------------------------------------------------------------ the document
+  // What the model is as a design, and where its history stands: the answer of `fg features
+  // --json` for the scene the document is on, with the row of steps round it.
+  static std::string document(Model& m) {
+    const std::shared_ptr<api::Document> doc = m.doc();
+    const api::Document::Now now = doc->now();
+    JsonWriter w;
+    w.begin_object();
+    w.key("state").count(now.state);
+    w.key("at").count(doc->at());
+    w.key("size").count(doc->size());
+    w.key("design").flag(doc->design());
+    w.key("labels").begin_array();
+    for (std::size_t i = 0; i < doc->size(); ++i) w.text(doc->label(i));
+    w.end_array();
+    w.end_object();
+    std::string features;
+    cli::features_json(now.scene, doc, features);
+    return "{\"history\":" + w.take() + ",\"features\":" + features + "}";
+  }
+
+  // After a step of the document: where it stands, and how long the step took. The scene that
+  // was left gives its bricks back. Nothing is read from disk and the model keeps its number.
+  std::string stepped(Model& m, const std::shared_ptr<const api::Scene>& before,
+                      std::chrono::steady_clock::time_point start) {
+    const double seconds =
+        std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
+    const std::shared_ptr<api::Document> doc = m.doc();
+    const api::Document::Now now = doc->now();
+    if (now.scene != before) engine->forget(before);
+    JsonWriter w;
+    w.begin_object(true);
+    w.key("state").count(now.state);
+    w.key("at").count(doc->at());
+    w.key("size").count(doc->size());
+    w.key("seconds").number(seconds);
+    w.end_object();
+    return w.take();
+  }
+
+  // A design: other values for its named parameters, in place.
+  std::string set(Model& m, const Request& q) {
+    const std::shared_ptr<api::Document> doc = m.doc();
+    const JsonValue in = body_of(q);
+    const JsonValue* sizes = in.get("sizes");
+    if (sizes == nullptr || sizes->type != JsonValue::Type::Object || sizes->members.empty()) {
+      throw Refused(400, "sizes is not an object of parameter names and numbers");
+    }
+    std::vector<api::NewSize> list;
+    for (const JsonMember& member : sizes->members) {
+      list.push_back({member.first, number(&member.second, member.first.c_str())});
+    }
+    const std::shared_ptr<const api::Scene> before = doc->scene();
+    const auto start = std::chrono::steady_clock::now();
+    std::string why;
+    if (!doc->set(list, why)) throw Refused(409, why);
+    return stepped(m, before, start);
+  }
+
+  // An import: a new size, a new place or the removal of one recognised round feature.
+  std::string edit(Model& m, const Request& q) {
+    const std::shared_ptr<api::Document> doc = m.doc();
+    const JsonValue in = body_of(q);
+    const auto whole = [&](const char* name) {
+      const double v = number(in.get(name), name);
+      if (v < 0.0 || v > 4e9 || v != std::floor(v)) {
+        throw Refused(400, std::string(name) + " is not a number of the list");
+      }
+      return static_cast<std::uint32_t>(v);
+    };
+    const JsonValue* op = in.get("op");
+    feature::RoundEdit asked;
+    if (op != nullptr && op->type == JsonValue::Type::String && op->text == "resize") {
+      asked.op = feature::EditOp::Resize;
+      asked.radius = number(in.get("radius"), "radius");
+    } else if (op != nullptr && op->type == JsonValue::Type::String && op->text == "move") {
+      asked.op = feature::EditOp::Move;
+      asked.by = vec(in.get("by"), "by");
+    } else if (op != nullptr && op->type == JsonValue::Type::String && op->text == "remove") {
+      asked.op = feature::EditOp::Remove;
+    } else {
+      throw Refused(400, "op is not resize, move or remove");
+    }
+    const std::uint32_t solid = whole("solid");
+    const std::uint32_t index = whole("index");
+    const std::shared_ptr<const api::Scene> before = doc->scene();
+    const auto start = std::chrono::steady_clock::now();
+    std::string why;
+    if (!doc->edit(solid, index, asked, why)) throw Refused(409, why);
+    return stepped(m, before, start);
+  }
+
+  std::string undo(Model& m, bool back) {
+    const std::shared_ptr<api::Document> doc = m.doc();
+    const std::shared_ptr<const api::Scene> before = doc->scene();
+    const auto start = std::chrono::steady_clock::now();
+    if (!(back ? doc->undo() : doc->redo())) {
+      throw Refused(409, back ? "there is nothing to undo" : "there is nothing to redo");
+    }
+    return stepped(m, before, start);
+  }
+
+  // The 64-bit record of a face that results name: every part of it, the placement it stands
+  // for, and the feature that owns the face.
+  static std::string record(Model& m, const Request& q) {
+    const std::shared_ptr<const api::Scene> scene = m.solid();
+    std::size_t number = 0;
+    const std::string text = q.get_param_value("patch");
+    const auto [end, error] = std::from_chars(text.data(), text.data() + text.size(), number);
+    if (error != std::errc{} || end != text.data() + text.size() || number == 0) {
+      throw Refused(400, "patch is not the number of a face");
+    }
+    eval::PatchId patch;
+    {
+      const std::lock_guard<std::mutex> lock(m.mutex);
+      if (number > m.table.list().size()) throw Refused(404, "no result has named that face yet");
+      patch = m.table.list()[number - 1];
+    }
+    JsonWriter w;
+    w.begin_object();
+    w.key("record").text(to_text(patch));  // 16 hexadecimal digits: all 64 bits
+    w.key("node").count(patch.node());
+    w.key("face").count(patch.face());
+    w.key("placement").count(patch.instance());
+    w.key("path").begin_array(true);
+    if (patch.instance() < scene->program->instances.size()) {
+      for (const graph::NodeId id : scene->program->instances[patch.instance()].path) {
+        w.count(id.v);
+      }
+    }
+    w.end_array();
+    const graph::Owner owner =
+        graph::owner_of(scene->features, scene->graph, {graph::NodeId{patch.node()}, patch.face()});
+    const graph::Feature* feature = scene->features.find(owner.feature);
+    w.key("feature");
+    if (feature == nullptr) {
+      w.null();
+    } else {
+      w.begin_object(true);
+      w.key("id").count(feature->id.v);
+      w.key("name").text(feature->name);
+      w.key("kind").text(feature->kind);
+      w.key("role").text(owner.role);
+      w.key("number").count(owner.number);
+      w.end_object();
+    }
+    w.key("is");
+    cli::patch_json(*scene, patch, w);
+    w.end_object();
+    return w.take();
+  }
+
+  // The lines `fg fingerprint --check` prints for the model: its code, and whether the code
+  // holds when the part is moved and turned.
+  static std::string fingerprint(Model& m) {
+    const std::shared_ptr<api::Document> doc = m.doc();
+    const api::Document::Now now = doc->now();
+    if (now.scene->program == nullptr && now.scene->solids.empty()) {
+      throw Refused(409, "the model has no solid: there is nothing to give a code");
+    }
+    std::string lines;
+    const int code = cli::fingerprint_lines(*now.scene, false, true, lines);
+    JsonWriter w;
+    w.begin_object();
+    w.key("state").count(now.state);
+    w.key("lines").text(lines);
+    w.key("holds").flag(code != 1);
+    w.key("complete").flag(code == 0);
+    // The code of an import is that of the solid as it was read: edits made here are not in it.
+    w.key("edits_left_out").flag(!doc->design() && doc->at() != 0);
+    w.end_object();
+    return w.take();
+  }
+
+  static std::string curvature(Model& m, const Request& q) {
+    const std::shared_ptr<const api::Scene> scene = m.solid();
+    const JsonValue in = body_of(q);
+    JsonWriter w;
+    api::write_json(api::curvature(*scene, vec(in.get("point"), "point")), w);
+    return w.take();
   }
 
   static std::string patches(Model& m, const Request& q) {
@@ -620,27 +1023,145 @@ struct Service::Impl {
   }
 
   // ------------------------------------------------------------------ jobs
+  // A job of this model, stamped with the scene and the state it is started on.
+  static std::shared_ptr<Work> begin(const std::shared_ptr<Model>& m, const char* kind) {
+    const api::Document::Now now = m->doc()->now();
+    if (now.scene->program == nullptr) {
+      throw Refused(409, "the model has no field: nothing to ask");
+    }
+    auto work = std::make_shared<Work>();
+    work->kind = kind;
+    work->model = m;
+    work->scene = now.scene;
+    work->made_on = now.state;
+    return work;
+  }
+
+  // Today's path to a picture: the triangles (api::SurfacePath::Mesh).
   std::string surface(const std::shared_ptr<Model>& m, const Request& q) {
-    const std::shared_ptr<const api::Scene> scene = m->solid();
     const JsonValue in = body_of(q);
     mesh::SurfaceOptions options;
     if (in.get("tolerance") != nullptr)
       options.tolerance = number(in.get("tolerance"), "tolerance");
-    auto work = std::make_shared<Work>();
-    work->kind = "surface";
-    work->model = m;
-    work->surface = engine->surface(scene, options);
+    std::shared_ptr<Work> work = begin(m, "surface");
+    work->surface = engine->surface(work->scene, options);
+    return add(std::move(work));
+  }
+
+  // Plan A: one picture straight from the field (api::SurfacePath::Direct).
+  std::string direct(const std::shared_ptr<Model>& m, const Request& q) {
+    const JsonValue in = body_of(q);
+    const JsonValue* camera = in.get("camera");
+    if (camera == nullptr || camera->type != JsonValue::Type::Object) {
+      throw Refused(400, "camera is not an object");
+    }
+    api::DirectRequest asked;
+    asked.camera.eye = vec(camera->get("eye"), "eye");
+    asked.camera.target = vec(camera->get("target"), "target");
+    if (camera->get("up") != nullptr) asked.camera.up = vec(camera->get("up"), "up");
+    const JsonValue* perspective = camera->get("perspective");
+    asked.camera.perspective = perspective != nullptr && perspective->flag;
+    asked.camera.height = number(camera->get("height"), "height");
+    const double width = number(camera->get("width"), "width");
+    const double rows = number(camera->get("rows"), "rows");
+    if (width < 1.0 || rows < 1.0 || width * rows > kMostPixels || width != std::floor(width) ||
+        rows != std::floor(rows)) {
+      throw Refused(400, "a picture has 1 to 1048576 pixels");
+    }
+    asked.camera.width = static_cast<std::uint32_t>(width);
+    asked.camera.rows = static_cast<std::uint32_t>(rows);
+    if (!view::valid(asked.camera)) throw Refused(400, "the camera describes no picture");
+    if (in.get("tolerance") != nullptr) {
+      asked.options.tolerance = number(in.get("tolerance"), "tolerance");
+    }
+    asked.options.within_mm = kLookWithin;
+    if (const JsonValue* cut = in.get("cut"); cut != nullptr) {
+      if (cut->type != JsonValue::Type::Object) throw Refused(400, "cut is not an object");
+      const Vec3 normal = vec(cut->get("normal"), "normal");
+      const double length = norm(normal);
+      if (!(length > 0.0) || !std::isfinite(length)) throw Refused(400, "the cut has no direction");
+      asked.options.cut =
+          view::CutPlane{normal / length, number(cut->get("offset"), "offset") / length};
+    }
+    std::shared_ptr<Work> work = begin(m, "direct");
+    {
+      // A turn of the camera does not make the coarse cells again.
+      const std::lock_guard<std::mutex> lock(m->mutex);
+      if (m->occupancy_of == work->scene) asked.occupancy = m->occupancy;
+    }
+    work->direct = engine->view_direct(work->scene, std::move(asked));
+    return add(std::move(work));
+  }
+
+  // Plan B: the points on the surface (api::SurfacePath::Witnesses). After an edit the ones the
+  // model has are filled again only where the edit changed something.
+  std::string witnesses(const std::shared_ptr<Model>& m, const Request& q) {
+    const JsonValue in = body_of(q);
+    api::WitnessRequest asked;
+    if (in.get("spacing") != nullptr) {
+      asked.options.spacing = number(in.get("spacing"), "spacing");
+      if (!(asked.options.spacing > 0.0)) throw Refused(400, "spacing is not above 0");
+    }
+    asked.options.within_mm = kLookWithin;
+    std::shared_ptr<Work> work = begin(m, "witnesses");
+    {
+      const std::lock_guard<std::mutex> lock(m->mutex);
+      const bool same_spacing =
+          m->witnesses != nullptr &&
+          (asked.options.spacing == 0.0 || asked.options.spacing == m->witnesses->cells.size);
+      if (same_spacing) {
+        asked.from = m->witnesses;
+        asked.before = m->witnesses_of;
+      }
+    }
+    work->witness = engine->witnesses(work->scene, std::move(asked));
+    return add(std::move(work));
+  }
+
+  // A question about making the part (fieldgeom/api/checks.h).
+  std::string dfm(const std::shared_ptr<Model>& m, const Request& q) {
+    const JsonValue in = body_of(q);
+    api::DfmRequest asked;
+    const JsonValue* check = in.get("check");
+    if (check == nullptr || check->type != JsonValue::Type::String ||
+        !api::dfm_check(check->text, asked.check)) {
+      throw Refused(400, "check is not walls, corners, reach or clearance");
+    }
+    if (in.get("under") != nullptr) asked.under = number(in.get("under"), "under");
+    if (in.get("tool_radius") != nullptr) {
+      asked.tool_radius = number(in.get("tool_radius"), "tool_radius");
+    }
+    if (in.get("spacing") != nullptr) asked.spacing = number(in.get("spacing"), "spacing");
+    if (in.get("tolerance") != nullptr) {
+      asked.clearance.tolerance = number(in.get("tolerance"), "tolerance");
+    }
+    if (in.get("way") != nullptr) {
+      asked.way = vec(in.get("way"), "way");
+      if (!(norm(asked.way) > 0.0)) throw Refused(400, "way has no length");
+    }
+    if (in.get("other") != nullptr) {
+      // Another open model: the second body of a clearance, or what stands in a tool's way.
+      const double id = number(in.get("other"), "other");
+      std::shared_ptr<Model> other;
+      {
+        const std::lock_guard<std::mutex> lock(mutex);
+        const auto it = models.find(static_cast<std::uint64_t>(std::max(0.0, id)));
+        if (it == models.end()) throw Refused(404, "there is no such other model");
+        other = it->second;
+      }
+      asked.other = other->solid();
+    }
+    std::shared_ptr<Work> work = begin(m, "dfm");
+    work->dfm = engine->dfm(work->scene, std::move(asked));
     return add(std::move(work));
   }
 
   std::shared_ptr<Work> look(const std::shared_ptr<Model>& m, const char* kind,
                              std::vector<Vec3> points) {
-    auto work = std::make_shared<Work>();
-    work->kind = kind;
-    work->model = m;
+    std::shared_ptr<Work> work = begin(m, kind);
     eval::EvalOptions options;
     options.within_mm = kLookWithin;
-    work->eval = engine->evaluate(m->solid(), std::move(points), options);
+    work->eval = engine->evaluate(work->scene, std::move(points), options);
     return work;
   }
 
@@ -679,8 +1200,17 @@ struct Service::Impl {
       hi = {std::max(hi.x, p.x), std::max(hi.y, p.y), std::max(hi.z, p.z)};
     }
     io::refine(mesh, norm(hi - lo) / 100.0, kMostMapTriangles);
-    std::shared_ptr<Work> work = look(m, "deviation", mesh.points);
-    work->mesh = std::move(mesh);
+    std::shared_ptr<Work> work = begin(m, "deviation");
+    api::ScanRequest asked;
+    asked.mesh = std::move(mesh);
+    asked.options.within_mm = kLookWithin;
+    // The part is looked at as closely as the scan was refined: no closer.
+    asked.report.spacing = norm(hi - lo) / 100.0;
+    {
+      const std::lock_guard<std::mutex> lock(m->mutex);
+      if (m->witnesses_of == work->scene) asked.points = m->witnesses;
+    }
+    work->scan = engine->scan(work->scene, std::move(asked));
     work->name = std::string(io::base_name(q.get_param_value("name")));
     return add(std::move(work));
   }
@@ -694,7 +1224,27 @@ struct Service::Impl {
     if (work.surface != nullptr) {
       return surface_pack(work.surface->surface(), work.surface->gpu(), *work.model);
     }
-    if (!work.mesh.points.empty()) return map_pack(work, work.eval->samples());
+    Model& m = *work.model;
+    // The points a comparison made for itself are as coarse as the scan: they are not kept
+    // for plan B, which shows finer ones.
+    if (work.scan != nullptr) return map_pack(work, work.scan->samples());
+    if (work.direct != nullptr) {
+      {
+        const std::lock_guard<std::mutex> keep(m.mutex);
+        m.occupancy = work.direct->occupancy();
+        m.occupancy_of = work.scene;
+      }
+      return direct_pack(work);
+    }
+    if (work.witness != nullptr) {
+      {
+        const std::lock_guard<std::mutex> keep(m.mutex);
+        m.witnesses = work.witness->cache();
+        m.witnesses_of = work.scene;
+      }
+      return witness_pack(work);
+    }
+    if (work.dfm != nullptr) return dfm_pack(work);
     return slice_pack(work.eval->samples(), work.eval->gpu(), *work.model);
   }
 
@@ -751,39 +1301,70 @@ struct Service::Impl {
     const std::string v1 = "/api/v1/";
     const std::string model = v1 + "models/(\\d+)";
     const std::string job = v1 + "jobs/(\\d+)";
-    server.Get(v1 + "info", json([this](const Request&) {
-                 const api::ApiVersion v = engine->version();
-                 return "{\"protocol\":1,\"engine\":\"" + std::to_string(v.major) + "." +
-                        std::to_string(v.minor) + "." + std::to_string(v.patch) + "\"}";
-               }));
-    server.Get(v1 + "state", json([this](const Request&) { return state(); }));
-    server.Post(v1 + "models", json([this](const Request& q) { return open(q); }));
-    server.Delete(model, json([this](const Request& q) {
-                    close(find(models, q));
-                    return std::string("{}");
-                  }));
-    server.Get(model + "/view", json([this](const Request& q) { return view(*find(models, q)); }));
-    server.Get(model + "/patches",
-               json([this](const Request& q) { return patches(*find(models, q), q); }));
-    server.Get(model + "/face",
-               json([this](const Request& q) { return face(*find(models, q), q); }));
-    server.Post(model + "/probe",
-                json([this](const Request& q) { return probe(*find(models, q), q); }));
-    server.Post(model + "/pick",
-                json([this](const Request& q) { return pick(*find(models, q), q); }));
-    server.Post(model + "/surface",
-                json([this](const Request& q) { return surface(find(models, q), q); }));
-    server.Post(model + "/slice",
-                json([this](const Request& q) { return slice(find(models, q), q); }));
-    server.Post(model + "/deviation",
-                json([this](const Request& q) { return deviation(find(models, q), q); }));
-    server.Get(job + "/result", [this](const Request& q, Response& r) {
+    // Every request is written down as it is registered: Service::requests().
+    const auto note = [this](const char* method, std::string path) {
+      for (std::size_t at = path.find("(\\d+)"); at != std::string::npos;
+           at = path.find("(\\d+)")) {
+        path.replace(at, 5, "ID");
+      }
+      listed.push_back(std::string(method) + " " + path);
+    };
+    const auto get = [&](const std::string& path, httplib::Server::Handler handler) {
+      note("GET", path);
+      server.Get(path, std::move(handler));
+    };
+    const auto post = [&](const std::string& path, httplib::Server::Handler handler) {
+      note("POST", path);
+      server.Post(path, std::move(handler));
+    };
+    const auto remove = [&](const std::string& path, httplib::Server::Handler handler) {
+      note("DELETE", path);
+      server.Delete(path, std::move(handler));
+    };
+    get(v1 + "info", json([this](const Request&) {
+          const api::ApiVersion v = engine->version();
+          return "{\"protocol\":1,\"engine\":\"" + std::to_string(v.major) + "." +
+                 std::to_string(v.minor) + "." + std::to_string(v.patch) +
+                 "\",\"surface_paths\":[\"mesh\",\"direct\",\"witnesses\"]}";
+        }));
+    get(v1 + "state", json([this](const Request&) { return state(); }));
+    post(v1 + "models", json([this](const Request& q) { return open(q); }));
+    remove(model, json([this](const Request& q) {
+             close(find(models, q));
+             return std::string("{}");
+           }));
+    get(model + "/view", json([this](const Request& q) { return view(*find(models, q)); }));
+    get(model + "/patches",
+        json([this](const Request& q) { return patches(*find(models, q), q); }));
+    get(model + "/face", json([this](const Request& q) { return face(*find(models, q), q); }));
+    get(model + "/record", json([this](const Request& q) { return record(*find(models, q), q); }));
+    get(model + "/document", json([this](const Request& q) { return document(*find(models, q)); }));
+    post(model + "/set", json([this](const Request& q) { return set(*find(models, q), q); }));
+    post(model + "/edit", json([this](const Request& q) { return edit(*find(models, q), q); }));
+    post(model + "/undo", json([this](const Request& q) { return undo(*find(models, q), true); }));
+    post(model + "/redo", json([this](const Request& q) { return undo(*find(models, q), false); }));
+    post(model + "/fingerprint",
+         json([this](const Request& q) { return fingerprint(*find(models, q)); }));
+    post(model + "/probe", json([this](const Request& q) { return probe(*find(models, q), q); }));
+    post(model + "/pick", json([this](const Request& q) { return pick(*find(models, q), q); }));
+    post(model + "/curvature",
+         json([this](const Request& q) { return curvature(*find(models, q), q); }));
+    post(model + "/surface",
+         json([this](const Request& q) { return surface(find(models, q), q); }));
+    post(model + "/direct", json([this](const Request& q) { return direct(find(models, q), q); }));
+    post(model + "/witnesses",
+         json([this](const Request& q) { return witnesses(find(models, q), q); }));
+    post(model + "/slice", json([this](const Request& q) { return slice(find(models, q), q); }));
+    post(model + "/deviation",
+         json([this](const Request& q) { return deviation(find(models, q), q); }));
+    post(model + "/dfm", json([this](const Request& q) { return dfm(find(models, q), q); }));
+    get(job + "/result", [this](const Request& q, Response& r) {
       r.set_content(result(*find(works, q)), "application/octet-stream");
     });
-    server.Get(job + "/picture", [this](const Request& q, Response& r) {
+    get(job + "/picture", [this](const Request& q, Response& r) {
       r.set_content(picture(*find(works, q)), "application/octet-stream");
     });
-    server.Delete(job, json([this](const Request& q) { return drop(find(works, q)); }));
+    remove(job, json([this](const Request& q) { return drop(find(works, q)); }));
     if (!config.web.empty()) server.set_mount_point("/", config.web);
   }
 
@@ -807,6 +1388,7 @@ struct Service::Impl {
   std::uint64_t next = 1;
   std::map<std::uint64_t, std::shared_ptr<Model>> models;
   std::map<std::uint64_t, std::shared_ptr<Work>> works;
+  std::vector<std::string> listed;  // the requests, as "METHOD path"
   httplib::Server server;
   std::thread thread;
 };
@@ -832,6 +1414,7 @@ void Service::wait() {
 }
 void Service::stop() { impl_->stop(); }
 int Service::port() const { return impl_->port; }
+const std::vector<std::string>& Service::requests() const { return impl_->listed; }
 const std::string& Service::key() const { return impl_->key; }
 std::string Service::url() const {
   return "http://" + impl_->address() + ":" + std::to_string(impl_->port) + "/?key=" + impl_->key;
