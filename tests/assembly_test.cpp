@@ -9,6 +9,7 @@
 #include <gtest/gtest.h>
 
 #include <algorithm>
+#include <chrono>
 #include <cmath>
 #include <iostream>
 #include <memory>
@@ -362,6 +363,60 @@ fg::io::ImportResult tower(std::uint32_t levels) {
   }
   r.assembly.roots = {levels};
   return r;
+}
+
+// A solid that is certainly farther than another one is not asked, and no bit of the answer is
+// another one for it (plans/P6.md, item 6): where parts touch, inside them and far away.
+TEST(Scene, TheSolidsThatAreFartherAreNotAskedAndNothingChanges) {
+  std::vector<ScenePtr> scenes;
+  for (const char* file : kAssemblies) scenes.push_back(scene_of(file));
+  scenes.push_back(fg::api::build_scene(tower(2), fg::null_job_context()));
+  std::mt19937_64 rng(kSeed + 3);
+  const auto unit = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
+  double all_asked = 0.0;
+  double few_asked = 0.0;
+  for (const ScenePtr& scene : scenes) {
+    ASSERT_NE(scene, nullptr);
+    ASSERT_NE(scene->program, nullptr);
+    const std::vector<fg::compile::Leaf>& leaves = scene->program->leaves;
+    const auto in = [&](const Box3& b, double more) {
+      const Vec3 size = b.hi - b.lo;
+      return Vec3{b.lo.x + size.x * (unit() * (1.0 + 2.0 * more) - more),
+                  b.lo.y + size.y * (unit() * (1.0 + 2.0 * more) - more),
+                  b.lo.z + size.z * (unit() * (1.0 + 2.0 * more) - more)};
+    };
+    std::vector<Vec3> points;
+    for (int i = 0; i < (full_tier() ? 20000 : 1000); ++i) {
+      points.push_back(i % 2 == 0 ? in(scene->program->bounds, 0.2)
+                                  : in(leaves[rng() % leaves.size()].bounds, 0.05));
+    }
+    const auto evaluator = fg::eval::make_reference_evaluator(scene->program, 1);
+    std::vector<fg::eval::Sample> all(points.size());
+    std::vector<fg::eval::Sample> few(points.size());
+    fg::eval::EvalOptions every;
+    every.every_solid = true;
+    using Clock = std::chrono::steady_clock;
+    const Clock::time_point start = Clock::now();
+    evaluator->eval(points, every, all);
+    const Clock::time_point middle = Clock::now();
+    evaluator->eval(points, {}, few);
+    all_asked = std::chrono::duration<double>(middle - start).count();
+    few_asked = std::chrono::duration<double>(Clock::now() - middle).count();
+    std::size_t different = 0;
+    for (std::size_t i = 0; i < points.size(); ++i) {
+      const Detail c = fg::eval::evaluate(*scene->program, points[i], every);
+      const Detail d = fg::eval::evaluate(*scene->program, points[i]);
+      const bool same = all[i] == few[i] && c.sample == d.sample &&
+                        c.has_closest == d.has_closest &&
+                        (!c.has_closest || c.closest.mid() == d.closest.mid());
+      different += same ? 0 : 1;
+    }
+    EXPECT_EQ(different, 0U) << leaves.size() << " solids";
+  }
+  // The last of them has 100 solids.
+  std::cout << "[ measured ] 100 solids: " << all_asked << " s when every one is asked, "
+            << few_asked << " s when only those that can be the nearest are\n";
+  EXPECT_LT(few_asked, 0.2 * all_asked);
 }
 
 // A file can place far more solids than it has lines. The solid is stored once whatever the

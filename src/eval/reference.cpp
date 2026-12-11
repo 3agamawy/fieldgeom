@@ -23,6 +23,7 @@
 #include <thread>
 #include <vector>
 
+#include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/eval/evaluator.h"
 
 namespace fg::eval {
@@ -130,14 +131,62 @@ struct Scratch {
   std::vector<LeafSample> samples;
   std::vector<Slot> at_point;
   std::vector<Slot> over_box;
+  std::vector<double> away;  // by leaf: away_from()
 };
+
+// Nothing but a union: of such a program, as of an assembly, a leaf that is certainly farther than
+// another one need not be asked.
+bool only_unions(const Program& program) {
+  return std::all_of(program.tape.begin(), program.tape.end(),
+                     [](const Instr& i) { return i.op == Op::Leaf || i.op == Op::Min; });
+}
+
+// What a solid would state at least of every point of `q`, told from its box alone: above 0, all
+// of `q` is certainly outside it. 0 when the box does not tell.
+double away_from(const Program& program, const compile::Leaf& leaf, const IVec3& q) {
+  if (leaf.kind != compile::LeafKind::FaceSet || !leaf.bounds.is_finite()) {
+    return 0.0;
+  }
+  const brep::FaceSetInfo& solid = program.face_sets[leaf.resource]->info();
+  if (!solid.closed || solid.crossing || solid.bound_only != 0 || solid.unbounded != 0) {
+    return 0.0;  // it may have more to say than how far it is
+  }
+  const Interval at[3] = {q.x, q.y, q.z};
+  const double lo[3] = {leaf.bounds.lo.x, leaf.bounds.lo.y, leaf.bounds.lo.z};
+  const double hi[3] = {leaf.bounds.hi.x, leaf.bounds.hi.y, leaf.bounds.hi.z};
+  double sum = 0.0;
+  double reach = 1.0;
+  for (int i = 0; i < 3; ++i) {
+    const double d = std::max({0.0, lo[i] - at[i].hi(), at[i].lo() - hi[i]});
+    sum += d * d;
+    reach += std::max({-lo[i], hi[i], -at[i].lo(), at[i].hi()});
+  }
+  // Less what its answer is widened by for the gaps of its file and for rounding.
+  const double less = 4.0 * solid.tolerance * leaf.place.stretch.hi() + 1e-11 * reach;
+  const double away = std::sqrt(sum) - less;
+  return away > 0.0 ? away : 0.0;
+}
+
+// The slot of a solid that was not asked: no surface of it is nearer than `away`, above 0.
+Slot farther(std::uint32_t leaf, double away) {
+  Slot s;
+  s.f = Interval(away, kInf);
+  s.lower_ok = true;
+  s.winner = leaf;
+  return s;
+}
 
 // Is the surface point in `q` (a point of the winning leaf's surface) on the surface of the whole
 // shape? Yes when, on the way from that leaf up to the root, every other operand of a union is
 // certainly outside at q and every other operand of an intersection certainly inside: then near q
 // the whole shape and the leaf are the same. A tie, as where two parts touch, fails.
-bool witness(const Program& program, Scratch& scratch, const IVec3& q) {
+bool witness(const Program& program, Scratch& scratch, const IVec3& q, bool unions) {
   run(program, scratch.over_box, [&](std::uint32_t leaf) {
+    // Of a union only whether the others are outside counts.
+    if (const double away = unions ? away_from(program, program.leaves[leaf], q) : 0.0;
+        away > 0.0) {
+      return farther(leaf, away);
+    }
     const compile::LeafRange r = compile::leaf_range(program, leaf, q);
     Slot s;
     s.f = r.value;
@@ -190,8 +239,32 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
     return out;
   }
   scratch.samples.resize(program.leaves.size());
-  run(program, scratch.at_point, [&](std::uint32_t leaf) {
+  const bool unions =
+      !options.every_solid && program.leaves.size() > 1 && is_finite(p) && only_unions(program);
+  double nearest = kInf;  // the surface of one that was asked is no farther than this
+  std::size_t first = program.leaves.size();
+  const auto ask = [&](std::uint32_t leaf) {
     const LeafSample& sample = scratch.samples[leaf] = compile::leaf_eval(program, leaf, p);
+    nearest = sample.upper_ok ? std::min(nearest, sample.value.hi()) : nearest;
+  };
+  if (unions) {
+    // First the one whose box is nearest: then most of the others are certainly farther.
+    scratch.away.resize(program.leaves.size());
+    first = 0;
+    for (std::uint32_t leaf = 0; leaf < program.leaves.size(); ++leaf) {
+      scratch.away[leaf] = away_from(program, program.leaves[leaf], IVec3(p));
+      first = scratch.away[leaf] < scratch.away[first] ? leaf : first;
+    }
+    ask(static_cast<std::uint32_t>(first));
+  }
+  run(program, scratch.at_point, [&](std::uint32_t leaf) {
+    if (unions && scratch.away[leaf] > std::max(nearest, 0.0)) {
+      return farther(leaf, scratch.away[leaf]);
+    }
+    if (leaf != first) {
+      ask(leaf);
+    }
+    const LeafSample& sample = scratch.samples[leaf];
     Slot s;
     s.f = sample.value;
     s.lower_ok = sample.lower_ok;
@@ -206,7 +279,7 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
   double hi = root.upper_ok ? root.f.hi() : kInf;
   const bool two_sided = std::isfinite(lo) && std::isfinite(hi);
   if (options.certify != Certify::None && win.has_closest && (!two_sided || want_closest) &&
-      witness(program, scratch, win.closest)) {
+      witness(program, scratch, win.closest, unions)) {
     // A point of the surface is this near, so the surface is no farther, on either side. That
     // completes the value only on the side the point is known to be on (section 6.2 of
     // ARCHITECTURE.md), or where the winning leaf finds the point on its own surface, which has

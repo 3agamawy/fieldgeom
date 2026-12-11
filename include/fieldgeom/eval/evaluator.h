@@ -72,6 +72,9 @@ struct EvalOptions {
   // allow. An engine with a graphics card then answers there (api::EngineConfig), and the bound
   // it states holds both. 0: the answers are those of the reference.
   double within_mm = 0.0;
+  // A solid that is certainly farther than another one is not asked: it changes no bit of the
+  // answer. true: every solid is asked, to check that.
+  bool every_solid = false;
 };
 
 class Evaluator {
