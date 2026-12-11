@@ -31,5 +31,5 @@ bound-only region of page 14 has the same count as the engine on that slice (1,0
 points).
 
 The pages are served as a website from the `docs/` folder of the `main` branch (GitHub Pages),
-which is why `docs/.nojekyll` exists. The pictures in `img/` are what the top-level README shows.
+which is why `docs/.nojekyll` exists. Seven of the pictures in `img/` are shown in the top-level README.
 They were taken from these pages in a headless browser at their default settings.

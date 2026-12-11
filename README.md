@@ -23,7 +23,7 @@ or turned.
 **The web viewer** runs on your own computer: drop a STEP file on the page, turn the solid, click
 it for the distance and its error bound, cut it open, and lay an STL scan of the same part over it.
 It is built and its marks are measured ([report](docs/reports/P4.md)). The owner's own check is
-still to come. [More below](#the-web-viewer).
+still to come. [How to start it and what to try](docs/RUNBOOK.md).
 
 **Freeform faces on the GPU** are built since 9 December 2026: near such a face the GPU gives the
 whole answer itself. On the middle one of 11 public parts it gave 158 times as many answers a
@@ -267,133 +267,6 @@ exported again for inspection. Each copy adds error and loses the identity of th
 field, every stage asks the same function, so there is one copy of the geometry and nothing to
 translate. That is why fieldgeom uses fields from design to inspection. The values shown are
 typical examples, not measurements.
-
-All fourteen interactives, with their explanations, are on one page:
-[fieldgeom explained](https://3agamawy.github.io/fieldgeom/interactives/). The last three show
-what step 2 built and what its tests measured.
-
-## Step 1 (P1), done: reading and viewing STEP
-
-- **`fg inspect model.stp`** reads a STEP file (AP203, AP214 or AP242) and reports its units, its
-  parts and assembly tree, its faces and edges by kind, whether each solid is a closed shell,
-  bounding boxes in millimetres, the tolerance the file states beside the gaps actually measured,
-  and every entity that was not converted. `--json` gives the same report in a fixed layout.
-- **`fg view model.stp`** writes a self-contained HTML page: a 3D outline of the model's edges
-  beside that report, with picking and colouring by face, instance or curve kind. The page needs no
-  server and loads nothing from the network.
-- **The engine API** (`fg::api::Engine`) runs an import as a cancellable job with progress. `fg` is
-  a client of it, as every later UI will be.
-
-What it did not do at the end of step 1: there was no distance field yet, and faces on B-spline
-surfaces were counted and reported but not converted. Step 2 below added the field.
-
-Measured in December 2026, with details in [`docs/reports/P1.md`](docs/reports/P1.md): 184 tests
-pass with MSVC and with clang-cl. The reader loads 37 public sample files (NIST and STEPcode test
-files, which are not part of this repository) with 0 errors and 2,606 warnings: 42 solids, all
-closed, 7,987 faces and 19,265 edges, the slowest file in 0.12 s. One of the files holds only
-tessellated geometry, which is reported and not converted. 18.5% of the faces are not exact yet,
-because they lie on a B-spline surface or have a B-spline edge.
-
-### Where the imported solid goes next: the face-set leaf and its BVH
-
-Step 1 reads a solid as exact faces. Step 2 turns that solid into one building block of the field,
-the face-set leaf, and searches its faces through a bounding volume hierarchy (BVH). The two
-interactives show that design. Both were built in step 2.
-
-[![A probe point measured against the five faces of a plate with a hole](docs/interactives/img/face-set.png)](https://3agamawy.github.io/fieldgeom/interactives/#face-set)
-
-**The face-set leaf.** To answer one query the leaf measures the distance to every face, keeps the
-closest, and reads inside or outside from the normal at the closest point. The answer names the
-face it came from.
-
-[![Nested boxes around the faces, with the boxes a query skips](docs/interactives/img/bvh.png)](https://3agamawy.github.io/fieldgeom/interactives/#bvh)
-
-**The BVH.** The faces are grouped into nested boxes. A query skips every box that is farther away
-than the closest face found so far, so it measures a handful of faces and still returns exactly
-the same answer.
-
-## Step 2 (P2), done: files and shapes as fields
-
-[![Step 2 in four tabs: a slice through an imported part with its nearest face, the shape file, the feature layer, and curved edges](docs/interactives/img/step2.png)](https://3agamawy.github.io/fieldgeom/interactives/#step2)
-
-The interactive walks through the four parts of step 2, one tab each. It is drawn in 2D, and the
-numbers it quotes are measured.
-
-- **2a. An imported solid as a field.** Each solid of a STEP file becomes a face-set leaf: the
-  distance to every face as the file states it, the nearest kept, the sign from that face, and the
-  face's number attached. `fg probe model.stp x y z` gives the distance, inside or outside, the
-  face, its STEP entity and its assembly occurrence, and a certified error bound. `fg view` gains
-  slices through the field. Faces that cannot be evaluated yet answer as bounds and say why.
-- **2b. The shape file.** A part can be written directly as a field: a JSON file that holds the
-  field graph (planes, spheres, boxes, cylinders, capsules, cones, tori; moves and rotations;
-  union, intersection, difference, offset) with named parameters. Profiles and revolves are
-  reserved in the format and not accepted yet. `--set name=value` changes a parameter before the field is built.
-- **2c. The feature layer.** Holes, pockets, slots, bosses and 21 more kinds are declared with
-  named faces and datums. Edits are commands with undo. After each edit the engine works out from
-  the field what became of every feature: "ok", "changed" (a hole that now breaks out of the part)
-  or "broken", with a remedy. `fg features` reports them.
-- **2d. Curved edges.** Faces whose edges are B-spline curves, hyperbolas or parabolas are
-  evaluated exactly, using only add, subtract, multiply, divide and square root, so the answers are
-  the same on every platform.
-
-Measured, with details in [`docs/reports/P2.md`](docs/reports/P2.md):
-
-- **Error bounds:** the largest on the test models is 1.87e-12 mm. A wider bound comes from a
-  file's own gaps, which are measured and added.
-- **Sign:** 0 disagreements with an independent ray count on 1,588 public STEP files (NIST,
-  STEPcode, SolidCraft and the BenchCAD edit set, none of them in this repository). Certified
-  points per folder: benchcad 99.9%, nist 100.0%, solidcraft 100.0%, stepcode-data 99.8%. Most
-  of the rest belongs to one invalid file and to two with a kind of edge that is not read yet.
-- **Against Open CASCADE:** on the 745 before/after pairs of the BenchCAD edit set, 26,956,671
-  points were classified by both. They disagreed at 19. Each was checked by hand against the
-  part's own geometry, and each was an error of Open CASCADE's. Open CASCADE was used in a test
-  script only. It is not part of fieldgeom.
-- **Build:** 453 of 453 tests pass on MSVC and clang-cl, and both compilers give the same bits.
-
-[Every pass criterion and what it measured](https://3agamawy.github.io/fieldgeom/interactives/#tests),
-and [why some answers are bound-only](https://3agamawy.github.io/fieldgeom/interactives/#witness)
-(a field written as block minus cutters is only a lower bound next to an opening; the engine says
-so and never calls it exact).
-
-## The web viewer
-
-Built on 8 December 2026. What it must do, with its pass marks, is in
-[`docs/specs/P4.md`](docs/specs/P4.md), and what was measured against each mark is in
-[`docs/reports/P4.md`](docs/reports/P4.md). The owner's own check on real files is still to come.
-
-- **What runs.** `fg_service` is a small program around the engine that also serves the page. It
-  listens on your own computer only, asks for a key that it makes new at each start, and connects
-  to nothing. Files stay in memory: nothing is written to disk, and a file is forgotten when it is
-  closed or the program ends.
-- **Open a file.** Drop a STEP file or a shape file on the page. The outline comes first and the
-  shaded solid follows, with a progress bar and a Cancel button. The tree on the left lists the
-  parts and their faces, and a list says what the file holds that was not converted, and why.
-- **Check it with numbers.** Click the part. The engine follows the click as a ray through the
-  field, never through the triangles, and gives the place, the face, the distance and the error
-  bound. A second click adds the distance between the two. A point can also be typed in.
-- **Cut it open.** A cut along x, y or z, moved with a slider, coloured by distance, by error
-  bound, by nearest face or by status.
-- **Compare a scan.** Drop an STL of the same part on the page. Its numbers are read as
-  millimetres. The map shows where the scan has too little material and where it has too much. It
-  looks from the scan to the part, so a piece that is missing from the scan altogether shows only
-  as a gap.
-- **Show and hide.** Every part and every face has a switch in the tree, and a face or a part can
-  be hidden from the picture with a click. This changes the picture only: distances still count
-  what is hidden.
-
-Parts with freeform faces are answered on the GPU as well since 9 December 2026
-([marks and results](docs/specs/FREEFORM_GPU.md)). The page says how many points the GPU answered
-and how many went to the processor. A solid whose surface passes through itself, and what does not
-fit the GPU's memory, still go to the processor and are slow.
-
-The picture is a triangle mesh today, and it is the slowest thing the viewer does. Step #8 of the
-[roadmap](#roadmap-phases-and-steps) measures two other ways to form the surface beside it, on the
-same parts, the same turns of the camera, the same edits and the same error tolerances: planned,
-not built. Today's path is kept for that comparison, and nothing replaces it before the
-measurement.
-
-To start it, build the engine and the page as [`docs/RUNBOOK.md`](docs/RUNBOOK.md) says, then
-double-click `start_viewer.bat`.
 
 ## Design principles
 
@@ -665,7 +538,7 @@ The web viewer: build its page as [`docs/RUNBOOK.md`](docs/RUNBOOK.md) says, dou
 | `speedtest/` | the speed test for your own GPU |
 | `tools/` | build script and helper scripts, including the STEP test-file generator |
 | `docs/` | architecture, specifications, reports, decisions, open questions, task list |
-| `docs/interactives/` | the interactive pages shown above (explainers, step 2, test results), and their pictures |
+| `docs/interactives/` | the interactive pages, [all fourteen on one page](https://3agamawy.github.io/fieldgeom/interactives/): the seven shown above and seven more (the face-set leaf, step 2, test results), and their pictures |
 | `research/references/` | the list of the papers the design draws on, each with a link to where it can be read; the PDF files themselves are not in the repository |
 
 ## Documents
