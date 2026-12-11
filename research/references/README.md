@@ -1,12 +1,15 @@
 # References
 
-The papers and talks that fieldgeom's design draws on. The reading list holds 57 documents: 53 have
-been obtained and 4 have not yet.
+The papers and talks that fieldgeom's design draws on. The reading list holds 57 documents with
+notes: 53 have been obtained and 4 have not yet. Nine more were named with the engineering roadmap
+of 2026-12-10. They have not been obtained or read, and they are in the last table.
 
 The PDF files themselves are not part of this repository. They stay on the project's own computer,
 in this folder and in `docs/refs/`, and git ignores them. Each title below links to where the
 document can be read.
 
+- What each source gave the design, where fieldgeom differs from it, and whether it is in use or
+  only planned: [docs/REFERENCES.md](../../docs/REFERENCES.md)
 - Notes on every document, written in the project's own words (what it shows, how far it was read,
   where it matters for the project): [docs/refs/READING_LIST.md](../../docs/refs/READING_LIST.md)
 - Why four documents are not here yet: [docs/refs/MISSING.md](../../docs/refs/MISSING.md)
@@ -82,3 +85,23 @@ Sorted by first author. Row 6 has two files: the paper and the slides of its tal
 | Farjana, Han | Mechanisms of Persistent Identification of Topological Entities in CAD Systems: A Review | 2018 | https://doi.org/10.1016/j.aej.2018.01.007 |
 | Kurfess et al. | Converting Multi-Axis Machine Tools into Subtractive 3D Printers by using Intelligent Discrete Geometry Data Structures (slide deck) | not given | https://cps-vo.org/sites/cps-vo.org/files/cpsvo_file_nodes/Converting_Multi-Axis_Machine_Tools_into_Subtractive_3D_Printers_by_using_Intelligent_Discrete_Geometry_Data_Structures.pdf |
 | Van Hook | Real-time shaded NC milling display | 1986 | https://doi.org/10.1145/15886.15887 |
+
+## Named with the roadmap of 2026-12-10, not obtained yet
+
+Nine documents that the engineering roadmap of 22 items draws on
+([docs/ROADMAP.md](../../docs/ROADMAP.md)). None has been fetched or read here. Eight are cited
+from their record at the publisher or on arXiv, checked on 2026-12-10. For Kensler 2006 no such
+record was found. What the roadmap plans from them is a plan, not a finding
+([docs/OPEN_QUESTIONS.md](../../docs/OPEN_QUESTIONS.md), D4).
+
+| Authors | Title | Year | Link |
+|---|---|---|---|
+| Duff | Interval Arithmetic and Recursive Subdivision for Implicit Functions and Constructive Solid Geometry | 1992 | https://doi.org/10.1145/142920.134027 |
+| Fayolle, Maltsev | PyFRep: Shape Modeling with Differentiable Function Representation | 2025 | https://arxiv.org/abs/2504.14216 |
+| Huang, Yu, Chen, Geiger, Gao | 2D Gaussian Splatting for Geometrically Accurate Radiance Fields | 2024 | https://arxiv.org/abs/2403.17888 |
+| Kensler | Ray Tracing CSG Objects Using Single Hit Intersections | 2006 | none: the paper is no longer online at its first address |
+| Knoll, Hijazi, Kensler, Schott, Hansen, Hagen | Fast Ray Tracing of Arbitrary Implicit Surfaces with Interval and Affine Arithmetic | 2009 | https://doi.org/10.1111/j.1467-8659.2008.01189.x |
+| Mark, McMillan, Bishop | Post-Rendering 3D Warping | 1997 | https://doi.org/10.1145/253284.253292 |
+| Müller, Evans, Schied, Keller | Instant Neural Graphics Primitives with a Multiresolution Hash Encoding | 2022 | https://arxiv.org/abs/2201.05989 |
+| Roth | Ray Casting for Modeling Solids | 1982 | https://doi.org/10.1016/0146-664X%2882%2990169-1 |
+| Sharp, Jacobson | Spelunking the Deep: Guaranteed Queries on General Neural Implicit Surfaces via Range Analysis | 2022 | https://arxiv.org/abs/2202.02444 |

@@ -20,6 +20,11 @@ are in `docs/TASKS.md`.
 - Out of scope until their phase: cutting, toolpaths and machining simulation (Phase 2), everything
   in Phase 4. Not planned at all: STEP export, B-rep modeling operations, a B-rep kernel, force and
   wear physics, error compensation, controller firmware.
+- The engineering roadmap of 22 items that the user gave on 2026-12-10 is in `docs/ROADMAP.md`
+  (`docs/DECISIONS.md`, U34). It is planned only: no item starts without its pass criteria confirmed.
+  Its item 22 (STEP export) and the second half of item 17 (cutting force) go against the "not
+  planned at all" line above. Build nothing of them until the user confirms in so many words
+  (`docs/OPEN_QUESTIONS.md`, C8). What it rules out is in `docs/DECISIONS.md`, X1 to X8.
 
 ## Decisions already made (brief section 2)
 
@@ -61,6 +66,9 @@ are in `docs/TASKS.md`.
 - Tests before implementation. Every accuracy or speed claim comes from a test or benchmark that was
   actually run, with the numbers shown.
 - Never state a number that was not measured. Say what could not be verified.
+- Keep what is built apart from what is planned, in every document: **Implemented & Measured**, with
+  the report and its date, against **Planned / Roadmap (Modelled, not yet measured)**. Credit prior
+  art for each building block (`docs/REFERENCES.md`; `docs/DECISIONS.md`, U35).
 - Keep `docs/DECISIONS.md` (engineering rationale), `docs/OPEN_QUESTIONS.md` and `docs/TASKS.md`
   current.
 - Small commits, one concern each.
@@ -74,7 +82,9 @@ are in `docs/TASKS.md`.
   approved until the user says so, and P1 does not start before that. Passed on 2026-12-03: what
   the user's approval is taken to cover is in `docs/DECISIONS.md` (U15).
 - After that approval, P1 to P6 run in order without waiting between items. Stop only when a pass
-  criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6).
+  criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6). By the user's
+  word of 2026-12-10, items 1 to 7 of `docs/ROADMAP.md` also run before GATE 1 (`docs/DECISIONS.md`,
+  U36), each with its pass criteria confirmed first.
 - Each stop ends with a summary of at most 15 lines: what exists, what the reading changed, and the
   questions.
 

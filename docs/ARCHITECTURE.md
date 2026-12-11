@@ -14,7 +14,10 @@ on until the tests named next to it pass. No performance or accuracy number in t
 been measured by us. Figures quoted from a paper or a price list name their source.
 
 Plan items are named as in the brief: P1 to P6 (Phase 1), C1 to C4 and gate G1 (Phase 2), M4 to M7
-(Phase 3), Q1 to Q5 (Phase 4).
+(Phase 3), Q1 to Q5 (Phase 4). The 22 items of the engineering roadmap of 2026-12-10 are named by
+number, #1 to #22, as in [ROADMAP.md](ROADMAP.md). They are planned, not built. Where a section
+below is touched by one, a short paragraph marked "Planned" says so, and section 17 lists what the
+roadmap rules out.
 
 ## 1. The design in one page
 
@@ -1053,6 +1056,16 @@ into faces, by name only. What state a feature is in is worked out in a module o
 named face. Not built: recognising features in an import, datums taken from faces, names for the
 pieces of a face that is cut in two, and the tree of features in the view page.
 
+**Planned (roadmap #1, not built).** One provenance record of fixed size,
+`(surface_role, op_id, parent_a, parent_b)`, aligned to 16 bytes, is to replace the flat face and
+instance integers in the answers of the processor and the GPU, in the brick caches and in the
+payloads of the service. Roles are reserved now for original CAD faces, swept cuts, blends and the
+zones of a tool assembly (`CUTTING_FLUTE`, `NON_CENTER_CORE`, `NECK_RELIEF`, `SHANK`,
+`HOLDER_TAPER`), so that Phase 2 and M7 do not change the binary interface. How today's
+`(node, face, instance)` maps into it, and the widths of its fields, are settled in the item's own
+spec: saved selections and the service protocol will hold whatever is chosen. The user calls the
+identity a `Face ID`. In the code and in this document it is the `PatchId`.
+
 ## 10. Queries
 
 All queries take a **scene** (program, spatial index, evaluator) and return an enclosure or a
@@ -1430,6 +1443,15 @@ The browser draws. It does not compute geometry.
 - **Error-bound heat map and deviation map.** The same samples, coloured by `error_bound`, or by
   the deviation of an uploaded STL from the STEP-derived field.
 
+**Planned (roadmap #8, #9 and #12, not built).** The orbit view is to work without a display mesh.
+Two plans are measured against each other: direct evaluation of the field for each view (Plan A),
+and a cache of surface witnesses in object space that the page turns and cuts by itself, with the
+service refilling only the boxes an edit changed (Plan B). The rule at the top of this section
+stays: the engine evaluates the field, and the page does not become a second evaluator
+(`DECISIONS.md`, V1). Warping depth images in 2D is ruled out (section 17, X1). The deviation map
+is to keep certified values apart from lower bounds and to report scan coverage per face (#9). A
+mesh then remains for export only (#12).
+
 ### 13.3 Large models
 
 - One mesh per part, drawn once per occurrence with its transform. A thousand identical bolts cost
@@ -1624,9 +1646,55 @@ What each source is used for:
 | Ju 2002, Kobbelt 2001 | mesh extraction |
 | Shapiro 2007 | R-function blends for M7 |
 
+Sources for work that is planned and not built (Duff 1992, Knoll 2009, Roth 1982, Sharp and
+Jacobson 2022, Müller 2022, Huang 2024, Fayolle and Maltsev 2025, Courter and Gradient Control
+Laboratories) are in [REFERENCES.md](REFERENCES.md), with what is adopted from each and where
+fieldgeom differs. Most of them have not been read by us yet, and that page says which.
+
 ## 16. Deliberately left open
 
 Listed in `docs/OPEN_QUESTIONS.md`: where the GPU runs for customers, which CAD systems your files
 come from, whether B-spline edge curves should be handled before P5, the tolerance policy for
 coincident surfaces, the definition of "equal accuracy" for gate G1, the choice between NanoVDB and
 a hash grid, matching faces across re-imports, and naming of split faces.
+
+## 17. Findings and deliberate non-goals (2026-12-10)
+
+Given by the user with the engineering roadmap ([ROADMAP.md](ROADMAP.md);
+[DECISIONS.md](DECISIONS.md), U34). They are written down so that later work does not bring back a
+known way to fail. The full reasons are in [DECISIONS.md](DECISIONS.md), rows X1 to X8. As
+everywhere in this document, no figure here was measured by us: each is arithmetic or an estimate,
+and says which.
+
+**Three findings.**
+
+1. **The live view (section 13.2): no warping of depth images, no stream of whole frames (X1).**
+   Rendering frames in the engine and warping them in the page to new views would move colour,
+   float32 depth and a face id for every pixel: 1.0 to 1.5 GB a second at 1080p and 60 frames a
+   second, by arithmetic (8 to 12 bytes for each of 2,073,600 pixels, 60 times a second). A warped
+   image also has nothing to show where a surface comes into view, and stretches there, which is
+   worst on the rim of a bore. Surface witnesses in object space (Plan B) and direct evaluation of
+   the field (Plan A) keep outlines sharp. Roadmap #8 measures the two against each other.
+2. **Tools (section 8): a fluted 3D tool model is never subtracted from the stock of a spinning
+   tool (X2).** A spinning tool removes its solid of revolution, which is why section 8 takes a
+   tool as a revolved profile. A vendor's fluted model would leave helical ridges that no cut
+   leaves, and would spend the GPU on faces that never cut. The planned tool twin spins the
+   vendor's model into envelopes in `(r, z)`, one for what cuts and one for what does not, and
+   joins them with a presetter's measurement (roadmap #13). The raw 3D solid is kept only for
+   tools that do not spin (#17).
+3. **Rays (sections 6.3 and 10): a step is safe only by a bound over the whole step (X3).** Where
+   a field underestimates the distance, marching slows down and cannot overshoot. Where its rate
+   of change is above 1, it overshoots, and the gradient at one point does not bound what lies
+   ahead. So a step is certified by a range over the segment. This is the same rule as for
+   culling (section 7.2): nothing is decided by a sample. `query::ray_cast` already steps by what
+   the field certifies as free.
+
+**Left out on purpose.**
+
+| # | Not done | Done in its place |
+|---|---|---|
+| X4 | Hessians carried through the whole tree on the GPU | curvature in closed form on the winning analytic leaf, a jet only at a hit point, creases where the `PatchId` changes (roadmap #10) |
+| X5 | third derivatives of the field in space | the change of `PatchId` already says exactly where a feature ends |
+| X6 | counting holes by integrating Gaussian curvature over smooth faces | topology read from the faces, edges and corners of the model, as the checks at import already do, and interval gradients for proofs (#18) |
+| X7 | integrals over voxels with a smoothed step | an octree pruned by intervals with the divergence theorem (#16), and integrals over `f = 0` for sensitivities (#21) |
+| X8 | a neural network in place of the field | exact leaves with certified bounds and identity |

@@ -5,6 +5,13 @@ the brief says it is updated after Phase 3. Its purpose today is narrower: to li
 to 3 must leave in place so that nothing has to be rebuilt later. Everything here is an interface
 or a data-model sketch. No effort or date in it is an estimate I can stand behind yet.
 
+**2026-12-10.** This page breaks down Phase 4 only. The engineering roadmap of 22 items that you
+gave on that day runs through all four phases and is in [ROADMAP.md](ROADMAP.md). It is planned
+only. Three of its items meet this page: item 9 (scan read-outs by status, and coverage per face)
+with Q5.3, item 21 (derivatives by parameter, and boundary integrals) with Q5 and Q2, and item 22
+(meshes with a certified tolerance, and selective STEP export) with Q1 and Q4. Item 22 goes against
+one line of section 2 below, and that is asked back as question C8 in `docs/OPEN_QUESTIONS.md`.
+
 **Sign convention: NEGATIVE inside (union = min). Units: millimetres.**
 
 ## 1. What stays fixed from Phase 1 to Phase 4
@@ -41,7 +48,10 @@ Two consequences of decisions already made, stated here so they are not a surpri
 
 - **A design made in Q1 cannot be exported as STEP.** The brief rules out STEP export and a B-rep
   kernel. It can be exported as a mesh, as drawings and as toolpaths. Customers who must hand an
-  editable model to someone else would need this revisited.
+  editable model to someone else would need this revisited. **2026-12-10:** item 22 of
+  [ROADMAP.md](ROADMAP.md) asks for exactly that revisit, as a selective export of the faces that
+  have an exact analytic form. Until you confirm it (`docs/OPEN_QUESTIONS.md`, C8), this line and
+  brief section 6 stand, and nothing of an export is built.
 - **Local edits of imported geometry are not available** (move this face, delete this fillet).
   Those are B-rep modeling operations. What works on an imported part is adding and removing
   material with field features.
@@ -151,7 +161,9 @@ what lets a toolpath, a dimension or an inspection item say "my input changed" a
 
 - Which constraint solver the sketcher uses, written by us or licensed.
 - The order of Q1 to Q5.
-- Whether the lack of STEP export is acceptable for the CAD application.
+- Whether the lack of STEP export is acceptable for the CAD application. Since 2026-12-10 this is
+  question C8 in `docs/OPEN_QUESTIONS.md`: item 22 of [ROADMAP.md](ROADMAP.md) proposes a selective
+  export.
 - The Mazak control's options, and the program formats of our own controllers and of the measuring
   machines.
 - Multi-user editing. The command log makes it possible. Nothing else is designed for it.

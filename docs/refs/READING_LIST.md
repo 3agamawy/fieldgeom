@@ -1330,6 +1330,108 @@ One paper. It was looked for in the second pass, when its download failed, and w
 
 ---
 
+## Named with the roadmap of 2026-12-10, not read yet
+
+Nine documents that you named with the engineering roadmap of 22 items (`../ROADMAP.md`). None has
+been obtained or opened. For eight of them the title, the authors and the venue were checked
+against the publisher's record or arXiv on 2026-12-10, and nothing else. For Kensler 2006 no such
+record was found. They were named by you, so they are
+not counted against the 15 additions of brief section 11, of which five are still open. Whether
+they are fetched and read, and when, is question D4 in `../OPEN_QUESTIONS.md`. Until one is read,
+what the roadmap plans from it is a plan and not a finding. `../REFERENCES.md` states for each what
+is planned from it and where fieldgeom would differ.
+
+No entry has a file: nothing was downloaded, and `sources.tsv` does not list them yet. No claim of
+brief section 4 concerns any of them, because the brief was written before they were named.
+
+#### Duff. Interval Arithmetic and Recursive Subdivision for Implicit Functions and Constructive Solid Geometry
+
+- **Venue / year:** ACM SIGGRAPH Computer Graphics 26(2), 1992, 131-138.
+- **Link:** https://doi.org/10.1145/142920.134027
+- **Status:** Not read.
+- **Phase it matters for:** P3, as background. Culling by ranges is built, and its method was
+  taken from Snyder 1992 and Keeter 2020, which are in this list, not from this paper.
+- **Why it is listed:** By its title, intervals and recursive subdivision applied to CSG. It
+  appeared in the same proceedings as Snyder 1992.
+
+#### Fayolle, Maltsev. PyFRep: Shape Modeling with Differentiable Function Representation
+
+- **Venue / year:** arXiv preprint 2504.14216, April 2025.
+- **Link:** https://arxiv.org/abs/2504.14216
+- **Status:** Not read.
+- **Phase it matters for:** Q5 and Q2 (roadmap item 21, derivatives by parameter).
+- **Why it is listed:** By its title, shape modelling with function representation that can be
+  differentiated. The roadmap names it for keeping derivatives in space apart from derivatives by
+  a parameter of the shape.
+
+#### Huang, Yu, Chen, Geiger, Gao. 2D Gaussian Splatting for Geometrically Accurate Radiance Fields
+
+- **Venue / year:** ACM SIGGRAPH 2024 Conference Papers.
+- **Link:** https://arxiv.org/abs/2403.17888
+- **Status:** Not read.
+- **Phase it matters for:** Phase 1.5 (roadmap item 8, Plan B).
+- **Why it is listed:** The roadmap names its oriented discs as the model for surface witnesses.
+  The paper fits its discs to photographs. Nothing of that kind is planned (`../DECISIONS.md`, X8).
+
+#### Kensler. Ray Tracing CSG Objects Using Single Hit Intersections
+
+- **Venue / year:** Short paper, 2006. The series it appeared in could not be confirmed.
+- **Link:** None. The paper is no longer online at its first address. A later account of it, which
+  notes corrections to its tables: http://xrt.wikidot.com/doc:csg
+- **Status:** Not read.
+- **Phase it matters for:** Phase 1.5 (roadmap item 8, Plan A).
+- **Why it is listed:** By its title, CSG ray tracing that asks each solid for one hit at a time.
+
+#### Knoll, Hijazi, Kensler, Schott, Hansen, Hagen. Fast Ray Tracing of Arbitrary Implicit Surfaces with Interval and Affine Arithmetic
+
+- **Venue / year:** Computer Graphics Forum 28(1), 2009, 26-40.
+- **Link:** https://doi.org/10.1111/j.1467-8659.2008.01189.x
+- **Status:** Not read.
+- **Phase it matters for:** Phase 1.5 (roadmap item 8, Plan A).
+- **Why it is listed:** The roadmap names its reduced affine arithmetic, to keep ranges tight along
+  a piece of a ray where one variable occurs many times.
+
+#### Mark, McMillan, Bishop. Post-Rendering 3D Warping
+
+- **Venue / year:** Proceedings of the 1997 Symposium on Interactive 3D Graphics, from page 7.
+- **Link:** https://doi.org/10.1145/253284.253292
+- **Status:** Not read.
+- **Phase it matters for:** None. It stands for the approach that was ruled out
+  (`../DECISIONS.md`, X1).
+- **Why it is listed:** By its title, warping rendered images with depth to new views. The roadmap
+  as first given cited the title of the first author's later dissertation. The paper's own title is
+  the one above.
+
+#### Müller, Evans, Schied, Keller. Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
+
+- **Venue / year:** ACM Transactions on Graphics 41(4), SIGGRAPH 2022.
+- **Link:** https://arxiv.org/abs/2201.05989
+- **Status:** Not read.
+- **Phase it matters for:** Phase 1.5 (roadmap item 8).
+- **Why it is listed:** The roadmap names its occupancy masks at several scales, for skipping empty
+  space. Its network and its hash grid are not planned (`../DECISIONS.md`, X8).
+
+#### Roth. Ray Casting for Modeling Solids
+
+- **Venue / year:** Computer Graphics and Image Processing 18(2), 1982, 109-144.
+- **Link:** https://doi.org/10.1016/0146-664X%2882%2990169-1
+- **Status:** Not read.
+- **Phase it matters for:** Phase 1.5 (roadmap item 8, Plan A).
+- **Why it is listed:** The roadmap names its set algebra of the spans a ray spends inside each
+  solid, for planes and quadrics.
+
+#### Sharp, Jacobson. Spelunking the Deep: Guaranteed Queries on General Neural Implicit Surfaces via Range Analysis
+
+- **Venue / year:** ACM Transactions on Graphics 41(4), SIGGRAPH 2022.
+- **Link:** https://arxiv.org/abs/2202.02444
+- **Status:** Not read.
+- **Phase it matters for:** No single item. The roadmap's bibliography names it as background on
+  carrying tight ranges through a general graph of operations.
+- **Why it is listed:** By its title, guaranteed queries on neural implicit surfaces by range
+  analysis. fieldgeom has no neural weights (`../DECISIONS.md`, X8).
+
+---
+
 ## Brief section 4, claim by claim
 
 Claims as worded in brief version 2.
