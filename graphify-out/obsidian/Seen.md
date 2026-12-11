@@ -30,10 +30,10 @@ struct Seen {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[distance_6]] - `defines` [EXTRACTED]
+- [[distance_5]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
-- [[normal_6]] - `defines` [EXTRACTED]
-- [[point_11]] - `defines` [EXTRACTED]
+- [[normal_5]] - `defines` [EXTRACTED]
+- [[point_8]] - `defines` [EXTRACTED]
 - [[radius_7]] - `defines` [EXTRACTED]
 - [[toward]] - `defines` [EXTRACTED]
 

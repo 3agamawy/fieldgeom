@@ -1,12 +1,12 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "rationale"
-community: "Community 169"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_310
 ---
 
 # The benchmark harness is a library so that it can be unit tested
@@ -41,4 +41,4 @@ Groups it belongs to:
 - [[bench_harness_test.cpp]] - `references` [EXTRACTED]
 - [[harness.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_169
+#graphify/rationale #graphify/EXTRACTED #community/Community_310

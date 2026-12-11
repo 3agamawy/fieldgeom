@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 129"
+community: "Community 3"
 location: "L96"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_3
 ---
 
 # Module feature (fg::feature, new in step 2c): the state of every feature and the coverage of the surfaces, worked out from the field; the feature records themselves are in graph
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:96](vscode://file/C:/Users/3agamawy/field
 - [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - `references` [EXTRACTED]
 - [[featurecheck.h]] - `rationale_for` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_129
+#graphify/concept #graphify/EXTRACTED #community/Community_3

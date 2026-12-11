@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 31
 ---
 
 # Community 52
 
-**Members:** 14 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-remember()]] - code - src/step/reader_impl.h
 - [[Group]] - code - src/step/reader_impl.h
+- [[Mapped]] - code - src/step/reader_impl.h
 - [[RepInfo]] - code - src/step/reader_impl.h
+- [[Usage]] - code - src/step/reader_impl.h
+- [[built_]] - code - src/step/reader_impl.h
+- [[child_7]] - code - src/step/reader_impl.h
+- [[child_group]] - code - src/step/reader_impl.h
 - [[component_3]] - code - src/step/reader_impl.h
+- [[done]] - code - src/step/reader_impl.h
 - [[group_4]] - code - src/step/reader_impl.h
 - [[inst]] - code - src/step/reader_impl.h
 - [[int32_t_2]] - code
+- [[item_1]] - code - src/step/reader_impl.h
+- [[map_13]] - code - src/step/reader_impl.h
 - [[mapped_1]] - code - src/step/reader_impl.h
-- [[part_15]] - code - src/step/reader_impl.h
+- [[mapped_rep]] - code - src/step/reader_impl.h
+- [[origin_3]] - code - src/step/reader_impl.h
+- [[parent_3]] - code - src/step/reader_impl.h
+- [[parent_group]] - code - src/step/reader_impl.h
+- [[part_16]] - code - src/step/reader_impl.h
+- [[placed_9]] - code - src/step/reader_impl.h
 - [[products]] - code - src/step/reader_impl.h
+- [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
-- [[solids_10]] - code - src/step/reader_impl.h
+- [[solids_9]] - code - src/step/reader_impl.h
+- [[uint32_t_69]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
-- [[vector_97]] - code
+- [[valid_1]] - code - src/step/reader_impl.h
+- [[vector_100]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,10 +54,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
-- [[RepInfo]] - degree 11, connects to 2 communities
+- [[Mapped]] - degree 12, connects to 3 communities
+- [[RepInfo]] - degree 11, connects to 3 communities
 - [[Group]] - degree 10, connects to 2 communities
-- [[vector_97]] - degree 3, connects to 1 community
+- [[dot-remember()]] - degree 7, connects to 2 communities
+- [[built_]] - degree 3, connects to 2 communities

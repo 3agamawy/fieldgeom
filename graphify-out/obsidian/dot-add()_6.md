@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 355"
+community: "Community 190"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/Community_190
 ---
 
 # .add()
@@ -25,6 +25,6 @@ in [[patch.cpp]] · [src/brep/patch.cpp:287](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[Range_1]] - `method` [EXTRACTED]
+- [[Range_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/Community_190

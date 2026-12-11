@@ -83,7 +83,7 @@ Open in VS Code: [docs/plans/P6.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/
 
 ## Connections
 - [[P6]] - `contains` [EXTRACTED]
-- [[Rules for the run_1]] - `contains` [EXTRACTED]
+- [[Rules for the run]] - `contains` [EXTRACTED]
 - [[The items]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_274

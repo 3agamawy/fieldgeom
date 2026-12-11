@@ -31,8 +31,8 @@ struct Place {
 - [[centre_of()]] - `references` [EXTRACTED]
 - [[level_3]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[x_13]] - `defines` [EXTRACTED]
-- [[y_10]] - `defines` [EXTRACTED]
+- [[x_14]] - `defines` [EXTRACTED]
+- [[y_11]] - `defines` [EXTRACTED]
 - [[z_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_232

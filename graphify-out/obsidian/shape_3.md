@@ -61,7 +61,7 @@ class Shape:
 
 ## Connections
 - [[dot-__init__()_7]] - `method` [EXTRACTED]
-- [[dot-close()_2]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `method` [EXTRACTED]
 - [[dot-expected_part()]] - `method` [EXTRACTED]
 - [[A product with a shape its representation and what is placed in it.]] - `rationale_for` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

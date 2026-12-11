@@ -28,6 +28,6 @@ struct BrickTimes {
 - [[dot-evaluate()_2]] - `references` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
 - [[kernel_1]] - `defines` [EXTRACTED]
-- [[total]] - `defines` [EXTRACTED]
+- [[total_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_309

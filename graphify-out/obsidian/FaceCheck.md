@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 100"
+community: "Community 45"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_45
 ---
 
 # FaceCheck
@@ -39,19 +39,19 @@ struct FaceCheck {
 - [[Expect]] - `references` [EXTRACTED]
 - [[FaceName]] - `references` [EXTRACTED]
 - [[Status]] - `references` [EXTRACTED]
-- [[bound_only]] - `defines` [EXTRACTED]
+- [[bound_only_3]] - `defines` [EXTRACTED]
 - [[checked]] - `defines` [EXTRACTED]
-- [[covered]] - `defines` [EXTRACTED]
+- [[covered_1]] - `defines` [EXTRACTED]
 - [[expect_1]] - `defines` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[finding()]] - `references` [EXTRACTED]
-- [[name_2]] - `defines` [EXTRACTED]
+- [[name_31]] - `defines` [EXTRACTED]
 - [[resolved_1]] - `defines` [EXTRACTED]
-- [[samples]] - `defines` [EXTRACTED]
-- [[sectors]] - `defines` [EXTRACTED]
+- [[samples_5]] - `defines` [EXTRACTED]
+- [[sectors_1]] - `defines` [EXTRACTED]
 - [[sectors_shown]] - `defines` [EXTRACTED]
-- [[shown]] - `defines` [EXTRACTED]
-- [[uint32_t_58]] - `references` [EXTRACTED]
-- [[unknown_1]] - `defines` [EXTRACTED]
+- [[shown_2]] - `defines` [EXTRACTED]
+- [[uint32_t_62]] - `references` [EXTRACTED]
+- [[unknown_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_45

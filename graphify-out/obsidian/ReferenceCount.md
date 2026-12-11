@@ -34,9 +34,9 @@ struct ReferenceCount {
 - [[by_name]] - `defines` [EXTRACTED]
 - [[count_references()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[missing_3]] - `defines` [EXTRACTED]
+- [[missing_4]] - `defines` [EXTRACTED]
 - [[not_found]] - `defines` [EXTRACTED]
 - [[uint64_t_48]] - `references` [EXTRACTED]
-- [[waiting_2]] - `defines` [EXTRACTED]
+- [[waiting_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

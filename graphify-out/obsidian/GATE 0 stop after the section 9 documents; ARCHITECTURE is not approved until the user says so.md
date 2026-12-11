@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 47"
+community: "Community 204"
 location: "L108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_204
 ---
 
 # GATE 0: stop after the section 9 documents; ARCHITECTURE is not approved until the user says so
@@ -34,4 +34,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:108](vscode://file/C:/Users/3agamawy/fie
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_204

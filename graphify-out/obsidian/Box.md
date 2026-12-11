@@ -69,7 +69,7 @@ struct Box {
 - [[b]] - `defines` [EXTRACTED]
 - [[curve_3]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_3]] - `references` [EXTRACTED]
 - [[text_1]] - `defines` [EXTRACTED]
 - [[uint64_t_1]] - `references` [EXTRACTED]
 

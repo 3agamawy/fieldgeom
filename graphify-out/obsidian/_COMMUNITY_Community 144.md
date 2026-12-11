@@ -16,17 +16,17 @@ Where its members come from:
 ## Members
 - [[Engine_6]] - code
 - [[Scene_6]] - code
-- [[Surface_6]] - code
+- [[Surface_7]] - code
 - [[base64()]] - code - apps/fg/view_slices.cpp
 - [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
 - [[patch_json()]] - code - apps/fg/view_slices.cpp
-- [[put()_1]] - code - apps/fg/view_slices.cpp
+- [[put()]] - code - apps/fg/view_slices.cpp
 - [[put_f32()]] - code - apps/fg/view_slices.cpp
 - [[put_f32_up()]] - code - apps/fg/view_slices.cpp
 - [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_8]] - code
-- [[string_16]] - code
-- [[vector_22]] - code
+- [[shared_ptr_9]] - code
+- [[string_19]] - code
+- [[vector_23]] - code
 - [[vector()_1]] - code - apps/fg/view_slices.cpp
 - [[view_slices.cpp]] - code - apps/fg/view_slices.cpp
 - [[view_slices_json()]] - code - apps/fg/view_slices.cpp
@@ -39,23 +39,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 92]]
 - 4 edges to [[_COMMUNITY_Community 247]]
+- 4 edges to [[_COMMUNITY_Community 266]]
 - 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 266]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 350]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 - 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[view_slices.cpp]] - degree 21, connects to 6 communities
+- [[view_slices.cpp]] - degree 21, connects to 7 communities
 - [[view_slices_json()]] - degree 18, connects to 6 communities
 - [[evaluate_slices()]] - degree 8, connects to 3 communities
 - [[patch_json()]] - degree 6, connects to 3 communities

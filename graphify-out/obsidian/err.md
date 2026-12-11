@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 106"
-location: "L95"
+community: "Community 120"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_120
 ---
 
 # err
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:95)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:136)
 
 ```cpp
-  R fat;  // a link: it and its edge are within this of the segment between its ends
-  R off;  // a link: how far its edge may be off
-  R err;  // what the arithmetic may add to a distance
+  R err[kMost];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveT]] - `defines` [EXTRACTED]
+- [[Anchors]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_120

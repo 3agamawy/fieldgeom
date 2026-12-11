@@ -42,7 +42,7 @@ struct Model {
 <!-- context:end -->
 
 ## Connections
-- [[dot-close()_1]] - `references` [EXTRACTED]
+- [[dot-close()_2]] - `references` [EXTRACTED]
 - [[dot-deviation()]] - `references` [EXTRACTED]
 - [[dot-face()_5]] - `references` [EXTRACTED]
 - [[dot-look()_2]] - `references` [EXTRACTED]
@@ -59,15 +59,15 @@ struct Model {
 - [[Work]] - `references` [EXTRACTED]
 - [[add_samples()]] - `references` [EXTRACTED]
 - [[bytes]] - `defines` [EXTRACTED]
-- [[id_1]] - `defines` [EXTRACTED]
+- [[id]] - `defines` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
 - [[load]] - `defines` [EXTRACTED]
 - [[mutex_9]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
-- [[name_7]] - `defines` [EXTRACTED]
+- [[name_5]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `references` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `references` [EXTRACTED]
 - [[table_1]] - `defines` [EXTRACTED]
 - [[uint64_t_4]] - `references` [EXTRACTED]

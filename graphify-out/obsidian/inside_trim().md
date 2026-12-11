@@ -88,7 +88,7 @@ FG_HD int inside_trim(const Patches& all, std::uint32_t root_node, const float* 
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[cross2()_2]] - `calls` [EXTRACTED]
@@ -96,6 +96,6 @@ FG_HD int inside_trim(const Patches& all, std::uint32_t root_node, const float* 
 - [[patch_foot()]] - `calls` [EXTRACTED]
 - [[root_8]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[uint32_t_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

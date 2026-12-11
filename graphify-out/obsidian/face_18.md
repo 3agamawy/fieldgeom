@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 271"
-location: "L132"
+community: "Community 282"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_282
 ---
 
 # face
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:132)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:147)
 
 ```cpp
-  float gx, gy, gz;    // the way in which the distance grows
-  std::uint32_t step;  // whose shape is nearest
-  std::uint32_t face;  // as prim/primitive.h numbers them. kPlate: see foot()
+  std::uint32_t part = 0;   // index into ImportResult::parts
+  std::uint32_t solid = 0;  // index into the part's Model::solids
+  std::uint32_t face = 0;   // index into the part's Model::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_1]] - `defines` [EXTRACTED]
+- [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_282

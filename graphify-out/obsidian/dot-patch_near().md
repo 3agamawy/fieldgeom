@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 67"
-location: "L236"
+community: "Community 39"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_39
 ---
 
 # .patch_near()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::patch_near` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:236](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:236)
+`fg::brep::brick::Batch::patch_near` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:237](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:237)
 
 ```cpp
   // May the part be nearer than `reach` to the centre of a child?
@@ -32,9 +32,8 @@ tags:
 - [[dot-pieces_of()]] - `calls` [EXTRACTED]
 - [[dot-use_stays()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_6]] - `references` [EXTRACTED]
-- [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_39

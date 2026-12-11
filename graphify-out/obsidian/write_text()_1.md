@@ -110,6 +110,6 @@ void write_text(const Report& r, std::string& out) {
 - [[node_text()_1]] - `calls` [EXTRACTED]
 - [[spaced()]] - `calls` [EXTRACTED]
 - [[string_97]] - `references` [EXTRACTED]
-- [[text_of()_3]] - `calls` [EXTRACTED]
+- [[text_of()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

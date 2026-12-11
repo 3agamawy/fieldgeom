@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 183"
-location: "L50"
+community: "Community 117"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_117
 ---
 
 # parent
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:50)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:38)
 
 ```cpp
-  std::uint32_t parent = 0;  // index into Assembly::components: the component that uses
+  std::vector<std::uint32_t> parent;  // union-find over the faces of the shell
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SceneOccurrence]] - `defines` [EXTRACTED]
+- [[Scratch_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_117

@@ -77,7 +77,6 @@ FG_HD FootT<R> foot(const FaceT<R>& f, const P<R>& p) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_6]] - `calls` [INFERRED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
@@ -87,7 +86,6 @@ FG_HD FootT<R> foot(const FaceT<R>& f, const P<R>& p) {
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
-- [[grow()_1]] - `calls` [INFERRED]
 - [[length()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
 - [[times()]] - `calls` [EXTRACTED]

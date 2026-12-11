@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 304"
+community: "Community 310"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/Community_310
 ---
 
 # Accuracy
@@ -33,4 +33,4 @@ struct Accuracy {
 - [[error_mm]] - `defines` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_304
+#graphify/code #graphify/EXTRACTED #community/Community_310

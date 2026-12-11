@@ -67,13 +67,13 @@ FG_HD FootF foot_of(std::uint32_t head, const float* v, V3 p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_8]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [EXTRACTED]
 - [[finish_radial()]] - `calls` [EXTRACTED]
 - [[radial()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_79]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[unit_of()]] - `calls` [EXTRACTED]
 - [[v3()]] - `calls` [INFERRED]
 

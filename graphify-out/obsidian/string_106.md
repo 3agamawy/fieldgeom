@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[import_step()]] - `references` [EXTRACTED]
-- [[twin_of()]] - `references` [EXTRACTED]
+- [[names()]] - `references` [EXTRACTED]
+- [[part_twin()]] - `references` [EXTRACTED]
+- [[scene_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

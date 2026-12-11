@@ -41,7 +41,7 @@ void refit_edges(fg::brep::Model& m) {
 
 ## Connections
 - [[Model_11]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_31]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

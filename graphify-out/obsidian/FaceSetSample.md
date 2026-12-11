@@ -53,12 +53,12 @@ struct FaceSetSample {
 - [[face_14]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[gaps]] - `defines` [EXTRACTED]
-- [[gradient_1]] - `defines` [EXTRACTED]
+- [[gradient_2]] - `defines` [EXTRACTED]
 - [[has_closest]] - `defines` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[sign_by]] - `defines` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 - [[upper_ok]] - `defines` [EXTRACTED]
-- [[value_4]] - `defines` [EXTRACTED]
+- [[value_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_264

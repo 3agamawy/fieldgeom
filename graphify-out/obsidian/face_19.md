@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 279"
-location: "L113"
+community: "Community 288"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_288
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:113)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:286](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:286)
 
 ```cpp
-  std::uint32_t face = 0;  // the face of the piece that lies on the surface
+  std::uint32_t face;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side_2]] - `defines` [EXTRACTED]
+- [[Foot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_288

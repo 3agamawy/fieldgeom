@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 324"
+community: "Community 27"
 location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_27
 ---
 
 # leaf_eval()
@@ -81,7 +81,7 @@ LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p)
 - [[is_primitive()_1]] - `calls` [EXTRACTED]
 - [[shape_of()_1]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
-- [[to_world()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_56]] - `references` [EXTRACTED]
+- [[to_world()]] - `calls` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L570"
+location: "L742"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::evaluate` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:570](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:570)
+`fg::gpu::Engine::evaluate` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:742](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:742)
 
 ```text
   bool evaluate(std::uint32_t design, std::span<const Vec3> points,
@@ -55,6 +55,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-ask_of()]] - `calls` [EXTRACTED]
 - [[dot-check()]] - `calls` [INFERRED]
 - [[dot-data()_2]] - `calls` [EXTRACTED]
 - [[dot-in_pieces()]] - `calls` [EXTRACTED]
@@ -71,8 +72,8 @@ tags:
 - [[Vec3]] - `references` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[span_3]] - `references` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[span_2]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

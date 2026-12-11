@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 26
 ---
 
 # Community 115
 
-**Members:** 29 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,35 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_8]] - code
-- [[Node_4]] - code
-- [[Placed_1]] - code - tests/scene_support.h
-- [[Scene_1]] - code - tests/scene_support.h
-- [[Shape_4]] - code
-- [[SurfaceCloud]] - code - tests/scene_support.h
-- [[changes_sign_near()]] - code - tests/scene_support.h
-- [[collect()]] - code - tests/scene_support.h
-- [[cover]] - code - tests/scene_support.h
-- [[frame]] - code - tests/scene_support.h
-- [[frame_of()]] - code - tests/scene_support.h
-- [[graph_1]] - code - tests/scene_support.h
-- [[grown]] - code - tests/scene_support.h
-- [[has_kind()]] - code - tests/scene_support.h
-- [[is_primitive()]] - code - tests/scene_support.h
-- [[k]] - code - tests/scene_support.h
-- [[kernel_sizes()]] - code - tests/scene_support.h
-- [[nearest()]] - code - tests/scene_support.h
-- [[node_5]] - code - tests/scene_support.h
-- [[placed_primitives()]] - code - tests/scene_support.h
-- [[plain_field()]] - code - tests/scene_support.h
-- [[plain_value()]] - code - tests/scene_support.h
-- [[points_2]] - code - tests/scene_support.h
-- [[root_1]] - code - tests/scene_support.h
-- [[scale_1]] - code - tests/scene_support.h
-- [[scene_support.h]] - code - tests/scene_support.h
-- [[shape_5]] - code - tests/scene_support.h
-- [[surface_cloud()]] - code - tests/scene_support.h
-- [[vector_8]] - code
+- [[dot-exact()_1]] - code - include/fieldgeom/api/scene.h
+- [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
+- [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
+- [[FaceSet_3]] - code
+- [[Features_1]] - code
+- [[Scene]] - code - include/fieldgeom/api/scene.h
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child]] - code - include/fieldgeom/api/scene.h
+- [[components]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_2]] - code - include/fieldgeom/api/scene.h
+- [[faces_2]] - code - include/fieldgeom/api/scene.h
+- [[graph_1]] - code - include/fieldgeom/api/scene.h
+- [[import]] - code - include/fieldgeom/api/scene.h
+- [[node_5]] - code - include/fieldgeom/api/scene.h
+- [[node_6]] - code - include/fieldgeom/api/scene.h
+- [[occurrences_1]] - code - include/fieldgeom/api/scene.h
+- [[parent]] - code - include/fieldgeom/api/scene.h
+- [[part_5]] - code - include/fieldgeom/api/scene.h
+- [[program_2]] - code - include/fieldgeom/api/scene.h
+- [[root_1]] - code - include/fieldgeom/api/scene.h
+- [[set_1]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_2]] - code
+- [[solid_4]] - code - include/fieldgeom/api/scene.h
+- [[solids_3]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,23 +49,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 222]]
-- 9 edges to [[_COMMUNITY_Community 35]]
-- 8 edges to [[_COMMUNITY_Community 178]]
-- 7 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 320]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 5 edges to [[_COMMUNITY_Community 183]]
+- 4 edges to [[_COMMUNITY_Community 178]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 282]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 362]]
 
 ## Top bridge nodes
-- [[plain_field()]] - degree 18, connects to 6 communities
-- [[surface_cloud()]] - degree 13, connects to 6 communities
-- [[scene_support.h]] - degree 31, connects to 4 communities
-- [[changes_sign_near()]] - degree 6, connects to 4 communities
-- [[collect()]] - degree 13, connects to 3 communities
+- [[Scene]] - degree 30, connects to 12 communities
+- [[dot-exact()_1]] - degree 7, connects to 5 communities
+- [[SceneSolid]] - degree 10, connects to 2 communities
+- [[SceneOccurrence]] - degree 7, connects to 2 communities
+- [[shared_ptr_2]] - degree 6, connects to 2 communities

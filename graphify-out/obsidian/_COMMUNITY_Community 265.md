@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 265
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-length()]] - code - apps/service/face.cpp
-- [[dot-linear()]] - code - apps/service/face.cpp
-- [[dot-point()]] - code - apps/service/face.cpp
-- [[dot-way()]] - code - apps/service/face.cpp
-- [[ToModel]] - code - apps/service/face.cpp
-- [[a_5]] - code - apps/service/face.cpp
-- [[identity_1]] - code - apps/service/face.cpp
-- [[scale_3]] - code - apps/service/face.cpp
-- [[t_3]] - code - apps/service/face.cpp
+- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
+- [[dot-at()_4]] - code - include/fieldgeom/graph/history.h
+- [[dot-head()]] - code - include/fieldgeom/graph/history.h
+- [[dot-label()_2]] - code - include/fieldgeom/graph/history.h
+- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
+- [[dot-size()_2]] - code - include/fieldgeom/graph/history.h
+- [[History]] - code - include/fieldgeom/graph/history.h
+- [[Shape_16]] - code
+- [[labels__1]] - code - include/fieldgeom/graph/history.h
+- [[revisions_]] - code - include/fieldgeom/graph/history.h
+- [[size_t_33]] - code
+- [[string_65]] - code
+- [[string_view_15]] - code
+- [[vector_68]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[ToModel]] - degree 14, connects to 4 communities
-- [[dot-linear()]] - degree 4, connects to 1 community
-- [[dot-point()]] - degree 3, connects to 1 community
-- [[dot-way()]] - degree 3, connects to 1 community
+- [[History]] - degree 18, connects to 4 communities
+- [[dot-head()]] - degree 3, connects to 1 community

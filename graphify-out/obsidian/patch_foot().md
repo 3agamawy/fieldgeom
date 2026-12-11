@@ -102,7 +102,7 @@ FG_HD PatchFootF patch_foot(const Patches& all, const Piece& piece, V3 p, float 
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
 - [[Piece_2]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]

@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 201"
+source_file: "src/gpu/brick_engine.cu"
+type: "code"
+community: "Community 89"
+location: "L66"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_89
 ---
 
 # map
@@ -13,35 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::map` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:66)
+
+```text
+  decltype(&cuMemMap) map = nullptr;
+```
 <!-- context:end -->
 
 ## Connections
-- [[boundary_test.cpp]] - `imports` [EXTRACTED]
-- [[brick_engine.cu]] - `imports` [EXTRACTED]
-- [[census.cpp]] - `imports` [EXTRACTED]
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[face_set_build.cpp]] - `imports` [EXTRACTED]
-- [[face_set_test.cpp]] - `imports` [EXTRACTED]
-- [[faces.cpp]] - `imports` [EXTRACTED]
-- [[featurecheck.cpp]] - `imports` [EXTRACTED]
-- [[features.cpp]] - `imports` [EXTRACTED]
-- [[formula_gaps.cpp]] - `imports` [EXTRACTED]
-- [[graph.cpp]] - `imports` [EXTRACTED]
-- [[mesh_test.cpp]] - `imports` [EXTRACTED]
-- [[own_frame.cpp]] - `imports` [EXTRACTED]
-- [[reader.cpp]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[scene.cpp]] - `imports` [EXTRACTED]
-- [[service.cpp]] - `imports` [EXTRACTED]
-- [[service_test.cpp]] - `imports` [EXTRACTED]
-- [[simulator.h]] - `imports` [EXTRACTED]
-- [[simulator.h_1]] - `imports` [EXTRACTED]
-- [[stl.cpp]] - `imports` [EXTRACTED]
-- [[surface.cpp]] - `imports` [EXTRACTED]
-- [[table.cpp]] - `imports` [EXTRACTED]
-- [[view.h]] - `imports` [EXTRACTED]
+- [[Driver]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_89

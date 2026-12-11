@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 37"
+community: "Community 20"
 location: "L637"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_20
 ---
 
 # .leaving()
@@ -36,6 +36,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:637](vscode://file/C:/Users/3agamawy
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[unit()_2]] - `calls` [INFERRED]
+- [[unit()_6]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_20

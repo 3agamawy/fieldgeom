@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 251"
 location: "L847"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_251
 ---
 
 # listen_problem()
@@ -34,6 +34,6 @@ std::string listen_problem(const std::string& address) {
 ## Connections
 - [[dot-start()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_251

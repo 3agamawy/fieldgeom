@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 74"
 location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_74
 ---
 
 # followed()
@@ -105,7 +105,7 @@ void followed(const Carrier& a, const Carrier& b, const Box3& box, std::vector<C
 - [[dot-at()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_7]] - `references` [EXTRACTED]
+- [[Curve_18]] - `references` [EXTRACTED]
 - [[add_line()]] - `calls` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[crossings()_2]] - `calls` [EXTRACTED]
@@ -113,13 +113,13 @@ void followed(const Carrier& a, const Carrier& b, const Box3& box, std::vector<C
 - [[fit()]] - `calls` [EXTRACTED]
 - [[follow()_1]] - `calls` [EXTRACTED]
 - [[frame_about()]] - `calls` [EXTRACTED]
-- [[grown()_1]] - `calls` [EXTRACTED]
-- [[holds()]] - `calls` [EXTRACTED]
-- [[meet()]] - `calls` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
+- [[grown()_3]] - `calls` [EXTRACTED]
+- [[holds()_1]] - `calls` [EXTRACTED]
+- [[meet()_1]] - `calls` [EXTRACTED]
+- [[place()_3]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]
 - [[to_chord()]] - `calls` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_112]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_74

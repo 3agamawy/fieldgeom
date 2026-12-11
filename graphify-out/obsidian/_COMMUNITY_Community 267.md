@@ -16,12 +16,12 @@ Where its members come from:
 ## Members
 - [[Piece_1]] - code - bench/freeform_trial.h
 - [[c_4]] - code - bench/freeform_trial.h
-- [[centre_3]] - code - bench/freeform_trial.h
-- [[ends_3]] - code - bench/freeform_trial.h
+- [[centre_4]] - code - bench/freeform_trial.h
+- [[ends_4]] - code - bench/freeform_trial.h
 - [[err_2]] - code - bench/freeform_trial.h
 - [[loss]] - code - bench/freeform_trial.h
 - [[root_5]] - code - bench/freeform_trial.h
-- [[uv_3]] - code - bench/freeform_trial.h
+- [[uv_2]] - code - bench/freeform_trial.h
 - [[vary]] - code - bench/freeform_trial.h
 
 ## Live Query (requires Dataview plugin)
@@ -33,7 +33,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
 - [[Piece_1]] - degree 11, connects to 2 communities

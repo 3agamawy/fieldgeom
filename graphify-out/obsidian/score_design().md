@@ -89,6 +89,7 @@ FG_HD void score_design(const DesignScorer& s, std::uint32_t balls, Later& later
 - [[QuickPlace]] - `references` [INFERRED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[score_pose()]] - `calls` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[smaller()]] - `calls` [INFERRED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

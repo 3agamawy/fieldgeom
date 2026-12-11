@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 151"
+community: "Community 17"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_17
 ---
 
 # way
@@ -24,4 +24,4 @@ in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:70](vscode://file/C:/Users/3
 ## Connections
 - [[PieceTangent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_17

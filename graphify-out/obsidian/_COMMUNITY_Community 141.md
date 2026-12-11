@@ -30,15 +30,15 @@ Where its members come from:
 - [[dot-u8()]] - code - src/brep/face_set_build.cpp
 - [[dot-vec()]] - code - src/brep/face_set_build.cpp
 - [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
-- [[Curve_5]] - code
+- [[Curve_6]] - code
 - [[Dump]] - code - src/brep/face_set_build.cpp
-- [[Solid_4]] - code
+- [[Solid_5]] - code
 - [[bytes_]] - code - src/brep/face_set_build.cpp
 - [[edge_numbers_]] - code - src/brep/face_set_build.cpp
 - [[hash_]] - code - src/brep/face_set_build.cpp
 - [[next_edge_]] - code - src/brep/face_set_build.cpp
 - [[next_vertex_]] - code - src/brep/face_set_build.cpp
-- [[uint8_t_2]] - code
+- [[uint8_t_1]] - code
 - [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -52,7 +52,7 @@ SORT file.name ASC
 - 15 edges to [[_COMMUNITY_Community 151]]
 - 2 edges to [[_COMMUNITY_Community 196]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 - 1 edge to [[_COMMUNITY_Community 270]]
 
 ## Top bridge nodes

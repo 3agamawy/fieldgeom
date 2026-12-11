@@ -44,22 +44,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 261]]
-- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 270]]
 - 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[CurveKind]] - degree 19, connects to 7 communities
-- [[SurfaceKind]] - degree 18, connects to 5 communities
+- [[CurveKind]] - degree 19, connects to 9 communities
+- [[SurfaceKind]] - degree 18, connects to 6 communities
 - [[to_string()_5]] - degree 4, connects to 2 communities
 - [[has_frame()]] - degree 4, connects to 2 communities
 - [[is_exact()_1]] - degree 3, connects to 1 community

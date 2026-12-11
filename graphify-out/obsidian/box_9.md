@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 188"
-location: "L154"
+community: "Community 189"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_189
 ---
 
 # box
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:154](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:154)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:84)
 
 ```cpp
-    Box3 box;
+    // Something float32 cannot answer is near: a piece of a freeform face that is not proven, or
+    // a face known only by its box.
+    std::uint64_t box = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_3]] - `defines` [EXTRACTED]
+- [[LeftBy]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_189

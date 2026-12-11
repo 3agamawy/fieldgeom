@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 212
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Maker()]] - code - src/compile/formula.cpp
-- [[dot-add()_9]] - code - src/compile/formula.cpp
-- [[dot-join()_1]] - code - src/compile/formula.cpp
-- [[dot-leaf()_2]] - code - src/compile/formula.cpp
-- [[dot-open_cone()]] - code - src/compile/formula.cpp
-- [[dot-open_faces()]] - code - src/compile/formula.cpp
-- [[dot-put()]] - code - src/compile/formula.cpp
-- [[Formula_6]] - code
-- [[Leaf_8]] - code
-- [[Maker]] - code - src/compile/formula.cpp
-- [[Op_3]] - code
-- [[bounded_]] - code - src/compile/formula.cpp
-- [[formula.cpp]] - code - src/compile/formula.cpp
-- [[make_formula()]] - code - src/compile/formula.cpp
-- [[shape_of()]] - code - src/compile/formula.cpp
-- [[step_of()]] - code - src/compile/formula.cpp
-- [[string_45]] - code
-- [[uint32_t_31]] - code
+- [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-import()_3]] - code - src/step/reader.cpp
+- [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-name()]] - code - include/fieldgeom/io/source.h
+- [[dot-probe()]] - code - include/fieldgeom/io/importer.h
+- [[dot-probe()_1]] - code - tests/api_test.cpp
+- [[dot-probe()_2]] - code - src/step/reader.cpp
+- [[dot-read_at()]] - code - include/fieldgeom/io/source.h
+- [[dot-size()]] - code - include/fieldgeom/io/source.h
+- [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
+- [[ByteSource]] - code - include/fieldgeom/io/source.h
+- [[Engineload()]] - code - src/api/engine.cpp
+- [[Importer]] - code - include/fieldgeom/io/importer.h
+- [[ImporterRegistryfind()]] - code - src/api/engine.cpp
+- [[StepImporter]] - code - src/step/reader.cpp
+- [[make_importer()]] - code - src/step/reader.cpp
+- [[read_all()]] - code - src/io/source.cpp
+- [[unique_ptr_8]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,18 +42,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 146]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 332]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 214]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 241]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 215]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 262]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[formula.cpp]] - degree 10, connects to 5 communities
-- [[uint32_t_31]] - degree 10, connects to 2 communities
-- [[shape_of()]] - degree 6, connects to 2 communities
-- [[step_of()]] - degree 4, connects to 2 communities
-- [[Maker]] - degree 12, connects to 1 community
+- [[ByteSource]] - degree 20, connects to 8 communities
+- [[Engineload()]] - degree 12, connects to 6 communities
+- [[dot-import()_3]] - degree 9, connects to 5 communities
+- [[Importer]] - degree 11, connects to 4 communities
+- [[StepImporter]] - degree 6, connects to 2 communities

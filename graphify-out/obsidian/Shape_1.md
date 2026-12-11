@@ -30,9 +30,9 @@ tags:
 
 ## Connections
 - [[Formula]] - `contains` [EXTRACTED]
-- [[at_18]] - `defines` [EXTRACTED]
-- [[k_4]] - `defines` [EXTRACTED]
-- [[kind_18]] - `defines` [EXTRACTED]
+- [[at_19]] - `defines` [EXTRACTED]
+- [[k_3]] - `defines` [EXTRACTED]
+- [[kind_16]] - `defines` [EXTRACTED]
 - [[round_1]] - `defines` [EXTRACTED]
 - [[turn_5]] - `defines` [EXTRACTED]
 - [[uint32_t_41]] - `references` [EXTRACTED]

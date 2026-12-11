@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 134"
-location: "L67"
+community: "Community 261"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_261
 ---
 
 # closed
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:67)
+in [[curves.h]] · [src/boundary/curves.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:54)
 
 ```cpp
-  bool is_void, closed;
+  bool closed = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XShell]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_261

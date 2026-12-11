@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 122"
-location: "L477"
+community: "Community 89"
+location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_89
 ---
 
 # .close()
@@ -14,35 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::close` · in [[service.cpp]] · [apps/service/service.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:477)
+`fg::gpu::OnCard::close` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:338](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:338)
 
-```cpp
-  void close(const std::shared_ptr<Model>& m) {
-    std::vector<std::shared_ptr<Work>> ending;
-    {
-      const std::lock_guard<std::mutex> lock(mutex);
-      models.erase(m->id);
-      for (auto it = works.begin(); it != works.end();) {
-        if (it->second->model != m) {
-          ++it;
-          continue;
-        }
-        ending.push_back(it->second);
-        it = works.erase(it);
-      }
+```text
+  void close(Range& r) {
+    cudaDeviceSynchronize();  // nothing may still be reading it
+    CUdeviceptr at = r.at;
+    for (const auto& [handle, bytes] : r.pieces) {
+      driver_.unmap(at, bytes);
+      driver_.release(handle);
+      at += bytes;
     }
-    for (const auto& work : ending) work->job().cancel();
-    m->load->cancel();
-    // Its bricks leave the card. A load that did not finish has no scene.
-    if (m->load->wait() == api::JobState::Succeeded) engine->forget(m->load->scene());
+    driver_.unreserve(r.at, r.addresses);
+    live_ -= r.bytes;
+    r = {};
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-routes()]] - `calls` [EXTRACTED]
-- [[Model_2]] - `references` [EXTRACTED]
-- [[impl_]] - `method` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[dot-drop()_1]] - `calls` [INFERRED]
+- [[Driver]] - `references` [INFERRED]
+- [[OnCard]] - `method` [EXTRACTED]
+- [[Range_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_89

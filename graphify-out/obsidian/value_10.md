@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 377"
-location: "L22"
+community: "Community 51"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_377
+  - community/Community_51
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:22)
+in [[program.h]] · [include/fieldgeom/compile/program.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:112)
 
 ```cpp
-  double value = 0.0;
+  Interval value;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Metric]] - `defines` [EXTRACTED]
+- [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_377
+#graphify/code #graphify/EXTRACTED #community/Community_51

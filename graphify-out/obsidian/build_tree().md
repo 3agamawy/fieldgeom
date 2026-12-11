@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 66"
-location: "L1015"
+location: "L1016"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1015](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1015)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1016](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1016)
 
 ```cpp
 // `root`: one cell, the whole cube, with everything in its lists.
 template <class Exec>
 void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
-                const PartsT<double>& exact, const Patches& patches, Level<Exec>& root,
-                Tree<Exec>& tree) {
-  // How much may be in hand at once: candidate faces, and candidates of every other kind.
-  constexpr std::uint64_t kFaces = 1U << 20;
-  constexpr std::uint64_t kOthers = 1U << 24;
+                const PartsT<double>& exact, const Patches& patches, bool freeform,
+                Level<Exec>& root, Tree<Exec>& tree) {
+  // How much may be in hand at once: candidate faces, and candidates of every other kind. The
+  // bits do not depend on it.
+  constexpr std::uint64_t kFaces = Exec::kFaces;
+  constexpr std::uint64_t kOthers = 16 * kFaces;
   Level<Exec> other(run);
   Level<Exec>* from = &root;
   Level<Exec>* next = &other;
@@ -43,7 +44,11 @@ void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
                  kOthers) {
         ++p1;
       }
-      grow(run, plan, parts, exact, patches, *from, p0, p1, *next, tree);
+      if (freeform) {
+        grow<true>(run, plan, parts, exact, patches, *from, p0, p1, *next, tree);
+      } else {
+        grow<false>(run, plan, parts, exact, patches, *from, p0, p1, *next, tree);
+      }
       p0 = p1;
     }
     std::swap(from, next);

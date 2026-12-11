@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 201"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_225
 ---
 
 # bricks_test.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 835 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 869 lines
 
 Recent commits:
 
+- 2026-12-10 · `fac9377f3` · bricks check: take off the gaps that the reference really added
+- 2026-12-10 · `bf23d964c` · GPU: building the bricks takes half the memory it took
 - 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `03d2f4833` · bricks: buffers grow by an eighth more than they need, and the bits of the test parts are kept
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
@@ -26,8 +28,7 @@ Recent commits:
 - 2026-12-07 · `ff1c3f2cb` · Tests: a limit on leftover points, and a solid inside another
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
-- 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
-- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- and 2 earlier
 
 Opening comment:
 
@@ -37,7 +38,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (835 lines)
+> [!abstract]- Full source (869 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -124,13 +125,15 @@ Opening comment:
 >       fail("the reference does not know this point");
 >       continue;
 >     }
->     // What the reference adds for the gaps of the file is the same on both sides.
->     const double own = std::max(0.0, s.value.rad() - b.slack);
->     const double off = std::fabs(static_cast<double>(a.value) - s.value.mid());
+>     // What the reference adds for the gaps of the file (s.gaps: those of the faces near the point)
+>     // is the same on both sides. Of a point that those gaps put on the surface it gives the
+>     // largest distance only.
 >     const bool one_sided = s.sign_by == fg::brep::SignBy::Surface;
+>     const double own = one_sided ? 0.0 : std::max(0.0, s.value.rad() - s.gaps);
+>     const double off = std::fabs(static_cast<double>(a.value) - s.value.mid());
 >     const double size_off =
 >         std::fabs(std::fabs(static_cast<double>(a.value)) -
->                   (one_sided ? std::max(0.0, s.value.hi() - b.slack) : std::fabs(s.value.mid())));
+>                   (one_sided ? std::max(0.0, s.value.hi() - s.gaps) : std::fabs(s.value.mid())));
 >     const double error = one_sided ? size_off : off;
 >     // Where the edges of a file miss each other, a spot as small as the gap is inside a face by
 >     // one rule and outside it by another. The two may then differ by what the gaps allow.
@@ -360,6 +363,38 @@ Opening comment:
 >   }
 >   std::cout << "[ measured ] the graphics card and the processor build the same bits: " << cells
 >             << " cells of " << std::size(kModels) << " parts\n";
+> }
+>
+> // Building takes little more of the GPU's memory than the bricks do in the end: they grow where
+> // they are, never the old beside the new (plans/P6.md, item 3).
+> TEST(Bricks, BuildingOnTheGpuTakesLittleMoreThanTheBricks) {
+>   const auto coarse = bricks_of("bracket.stp");
+>   ASSERT_NE(coarse, nullptr);
+>   fg::brep::BrickOptions fine;
+>   fine.worth = 4e-10;  // far more bricks than the part needs
+>   const auto tables = brick_tables(*coarse->set, fine);
+>   std::string why;
+>   double seconds = 0.0;
+>   const auto free = fg::gpu::BrickEngine::build(*tables, seconds, why);
+>   if (fg::gpu::devices() == 0) {
+>     GTEST_SKIP() << "no GPU: " << why;
+>   }
+>   ASSERT_NE(free, nullptr) << why;
+>   const std::size_t kept = free->bytes() >> 20;
+>   ASSERT_GT(kept, 150U) << "too small to tell";
+>   const std::size_t limit = 400;
+>   const auto tight = fg::gpu::BrickEngine::build(*tables, seconds, why, 0, limit << 20);
+>   ASSERT_NE(tight, nullptr) << why << ": " << kept << " MB of bricks in " << limit;
+>   Bricks one;
+>   Bricks two;
+>   ASSERT_TRUE(free->copy(one, why)) << why;
+>   ASSERT_TRUE(tight->copy(two, why)) << why;
+>   EXPECT_TRUE(one.grid == two.grid && one.nodes == two.nodes);
+>   EXPECT_EQ(one.cells.size(), two.cells.size());
+>   ASSERT_EQ(one.words.size(), two.words.size());
+>   EXPECT_EQ(std::memcmp(one.words.data(), two.words.data(), 4 * one.words.size()), 0);
+>   std::cout << "[ measured ] " << kept << " MB of bricks were built in " << limit
+>             << " MB of the GPU\n";
 > }
 >
 > // The bricks of the test parts stay the same bits when the way they are built changes (plans/P6.md,
@@ -879,10 +914,10 @@ Opening comment:
 
 ## Connections
 - [[Group_2]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
 - [[Standing]] - `contains` [EXTRACTED]
-- [[TEST()_1]] - `contains` [EXTRACTED]
+- [[TEST()_26]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -914,4 +949,4 @@ Opening comment:
 - [[tool()]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_225

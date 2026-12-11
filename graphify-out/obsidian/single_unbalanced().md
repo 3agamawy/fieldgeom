@@ -30,7 +30,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1591](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[dot-close()_2]] - `calls` [INFERRED]
+- [[dot-close()_3]] - `calls` [INFERRED]
 - [[dot-text()_2]] - `calls` [INFERRED]
 - [[Shape_3]] - `calls` [EXTRACTED]
 - [[Units_1]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 37"
+community: "Community 20"
 location: "L627"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_20
 ---
 
 # probe
@@ -24,4 +24,4 @@ in [[table.cpp]] · [src/boundary/table.cpp:627](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Face_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_20

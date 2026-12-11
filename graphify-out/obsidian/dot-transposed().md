@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 324"
+community: "Community 27"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_27
 ---
 
 # .transposed()
@@ -29,6 +29,6 @@ tags:
 - [[IAffine]] - `method` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [INFERRED]
-- [[to_world()_1]] - `calls` [INFERRED]
+- [[to_world()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_27

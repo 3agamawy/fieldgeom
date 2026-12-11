@@ -1,12 +1,12 @@
 ---
 source_file: "docs/plans/VIEWER_FIXES.md"
 type: "document"
-community: "Community 250"
+community: "Community 72"
 location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_72
 ---
 
 # Commands
@@ -47,6 +47,6 @@ Open in VS Code: [docs/plans/VIEWER_FIXES.md:35](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[Rules for the run]] - `contains` [EXTRACTED]
+- [[Rules for the run_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_250
+#graphify/document #graphify/EXTRACTED #community/Community_72

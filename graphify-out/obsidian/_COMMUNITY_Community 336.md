@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 336
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Field_1]] - code - src/gpu/brick_engine.cu
-- [[kAloneSolid]] - code - src/gpu/brick_engine.cu
-- [[kDesigns]] - code - src/gpu/brick_engine.cu
-- [[kSolids]] - code - src/gpu/brick_engine.cu
-- [[kSolidsAndDesigns]] - code - src/gpu/brick_engine.cu
+- [[bytes_of()]] - code - tests/core_test.cpp
+- [[span_27]] - code
+- [[string_82]] - code
+- [[uint8_t_8]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[Field_1]] - degree 5, connects to 1 community
+- [[bytes_of()]] - degree 5, connects to 2 communities

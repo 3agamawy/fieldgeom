@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 67"
-location: "L219"
+community: "Community 39"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_39
 ---
 
 # .on_patch()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::on_patch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:219](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:219)
+`fg::brep::brick::Batch::on_patch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:220](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:220)
 
 ```cpp
   FG_HD OnPatch on_patch(const UseT<float>& u, u32 child, float reach) const {
@@ -41,10 +41,8 @@ tags:
 - [[dot-centre()_1]] - `calls` [EXTRACTED]
 - [[dot-pieces_of()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_6]] - `references` [EXTRACTED]
-- [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
-- [[grow()_1]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_39

@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 241"
+community: "Community 211"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Community_211
 ---
 
 # .Cutter()
@@ -29,4 +29,4 @@ in [[faces.cpp]] · [src/mesh/faces.cpp:25](vscode://file/C:/Users/3agamawy/fiel
 - [[Surface_10]] - `references` [EXTRACTED]
 - [[cut_at_faces()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_241
+#graphify/code #graphify/EXTRACTED #community/Community_211

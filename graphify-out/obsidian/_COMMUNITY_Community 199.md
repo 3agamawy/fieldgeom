@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 48
 ---
 
 # Community 199
 
-**Members:** 49 nodes
+**Members:** 48 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,8 +18,8 @@ Where its members come from:
 - [[dot-__init__()_7]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_8]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_9]] - code - tools/gen_step_fixtures.py
-- [[dot-add()_18]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_19]] - code - tools/gen_step_fixtures.py
+- [[dot-close()_3]] - code - tools/gen_step_fixtures.py
 - [[dot-context()]] - code - tools/gen_step_fixtures.py
 - [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
 - [[dot-direction()_1]] - code - tools/gen_step_fixtures.py
@@ -41,15 +41,13 @@ Where its members come from:
 - [[Shape_3]] - code - tools/gen_step_fixtures.py
 - [[Units_1]] - code - tools/gen_step_fixtures.py
 - [[Writer_1]] - code - tools/gen_step_fixtures.py
-- [[box_solid()]] - code - tools/gen_step_fixtures.py
-- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
+- [[Writes a B-spline curve. The keywords replace what the curve really has, for…]] - rationale - tools/gen_step_fixtures.py
 - [[bspline_curve()]] - code - tools/gen_step_fixtures.py
 - [[drop_context()]] - code - tools/gen_step_fixtures.py
 - [[end_patch()]] - code - tools/gen_step_fixtures.py
 - [[extrusion()]] - code - tools/gen_step_fixtures.py
-- [[main()_4]] - code - tools/gen_step_fixtures.py
+- [[main()_2]] - code - tools/gen_step_fixtures.py
 - [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[open_shell()]] - code - tools/gen_step_fixtures.py
 - [[overlapping_boxes_solid()]] - code - tools/gen_step_fixtures.py
 - [[rational_curve()]] - code - tools/gen_step_fixtures.py
 - [[real()]] - code - tools/gen_step_fixtures.py
@@ -63,6 +61,7 @@ Where its members come from:
 - [[unknown()]] - code - tools/gen_step_fixtures.py
 - [[write_assembly()]] - code - tools/gen_step_fixtures.py
 - [[write_parts()]] - code - tools/gen_step_fixtures.py
+- [[write_spline()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,14 +71,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 23]]
-- 31 edges to [[_COMMUNITY_Community 81]]
+- 33 edges to [[_COMMUNITY_Community 81]]
+- 21 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 317]]
 - 1 edge to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[main()_4]] - degree 7, connects to 3 communities
+- [[main()_2]] - degree 7, connects to 3 communities
 - [[write_parts()]] - degree 47, connects to 2 communities
 - [[write_assembly()]] - degree 14, connects to 2 communities
-- [[box_solid()]] - degree 12, connects to 2 communities
-- [[box_void_solid()]] - degree 7, connects to 2 communities
+- [[Out]] - degree 5, connects to 2 communities
+- [[overlapping_boxes_solid()]] - degree 5, connects to 2 communities

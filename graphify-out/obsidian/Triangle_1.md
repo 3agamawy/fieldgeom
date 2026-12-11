@@ -28,10 +28,10 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:845](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-write()_2]] - `references` [EXTRACTED]
 - [[Builder]] - `contains` [EXTRACTED]
-- [[array_9]] - `references` [EXTRACTED]
-- [[c_6]] - `defines` [EXTRACTED]
+- [[array_8]] - `references` [EXTRACTED]
+- [[c_7]] - `defines` [EXTRACTED]
 - [[crossing_3]] - `defines` [EXTRACTED]
 - [[suspect_1]] - `defines` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_298

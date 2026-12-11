@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 111"
-location: "L337"
+community: "Community 82"
+location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_82
 ---
 
 # Saved
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Saved` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:337](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:337)
+`fg::gpu::Saved` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:509](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:509)
 
 ```text
 // A pose that needs closer looks at its design.
@@ -33,7 +33,7 @@ struct Saved {
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[later_1]] - `defines` [EXTRACTED]
-- [[o_1]] - `defines` [EXTRACTED]
-- [[pose_1]] - `defines` [EXTRACTED]
+- [[o_4]] - `defines` [EXTRACTED]
+- [[pose_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_82

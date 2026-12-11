@@ -19,7 +19,7 @@ in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:404](vscode://file
 ```cpp
 // `reach`: reach_of(body). `designs` can be null. Without kFine it leaves things over: `later`, and
 // what is_open() says.
-template <bool kFine>
+template <bool kFine, bool kPatches = true>
 FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
                            const prim::formula::View* designs, const Ball* body,
                            std::uint32_t balls, float reach, const Pose& pose, Later& later) {
@@ -35,7 +35,7 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
       continue;
     }
     if (solid.still != 0) {
-      score_solid<kFine>(solid, i, body, balls, place, turn, o);
+      score_solid<kFine, kPatches>(solid, i, body, balls, place, turn, o);
       continue;
     }
     double turned[9];
@@ -45,7 +45,7 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
                             solid.turn[3 * r + 2] * turn[6 + c];
       }
     }
-    score_solid<kFine>(solid, i, body, balls, place, turned, o);
+    score_solid<kFine, kPatches>(solid, i, body, balls, place, turned, o);
   }
   if (designs != nullptr) {
     const prim::formula::View design = designs[pose.design];
@@ -76,7 +76,8 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
 - [[needs_look()]] - `calls` [EXTRACTED]
 - [[score_design()]] - `calls` [EXTRACTED]
 - [[score_solid()]] - `calls` [EXTRACTED]
+- [[smaller()]] - `calls` [INFERRED]
 - [[turn_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

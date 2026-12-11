@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 39"
-location: "L215"
+community: "Community 338"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_338
 ---
 
 # OnPatch
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::OnPatch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:215](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:215)
+`fg::brep::brick::Batch::OnPatch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:216](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:216)
 
 ```cpp
   // A place of a part of a freeform face, nearer than `reach` to the centre of a child and about
@@ -30,6 +30,6 @@ tags:
 - [[Batch]] - `contains` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[far_2]] - `defines` [EXTRACTED]
-- [[x_20]] - `defines` [EXTRACTED]
+- [[x_19]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_338

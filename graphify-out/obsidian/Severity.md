@@ -27,7 +27,7 @@ enum class Severity : std::uint8_t { Info, Warning, Error };
 - [[Diagnosticsadd()]] - `references` [EXTRACTED]
 - [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
 - [[Error_5]] - `case_of` [EXTRACTED]
-- [[Info_1]] - `case_of` [EXTRACTED]
+- [[Info]] - `case_of` [EXTRACTED]
 - [[Readerdiag()]] - `references` [EXTRACTED]
 - [[Warning]] - `case_of` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]

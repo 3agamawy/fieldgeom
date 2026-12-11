@@ -29,11 +29,11 @@ void slice(const compile::Program& program, const SliceRequest& request,
 
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
-- [[Sample_5]] - `references` [EXTRACTED]
+- [[Sample_4]] - `references` [EXTRACTED]
 - [[SliceRequest_2]] - `references` [EXTRACTED]
 - [[probe()]] - `calls` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 - [[slice_points()]] - `calls` [EXTRACTED]
-- [[span_2]] - `references` [EXTRACTED]
+- [[span_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_119

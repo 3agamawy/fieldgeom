@@ -588,7 +588,7 @@ Opening comment:
 - [[knots_ok()]] - `contains` [EXTRACTED]
 - [[mm()]] - `contains` [EXTRACTED]
 - [[number()_5]] - `contains` [EXTRACTED]
-- [[place()_2]] - `contains` [EXTRACTED]
+- [[place()_1]] - `contains` [EXTRACTED]
 - [[plain()_1]] - `contains` [EXTRACTED]
 - [[points_text()]] - `contains` [EXTRACTED]
 - [[read_bspline()]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 275"
+community: "Community 354"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_354
 ---
 
 # BSplineSurface
@@ -46,8 +46,8 @@ struct BSplineSurface {
 - [[points_9]] - `defines` [EXTRACTED]
 - [[rows]] - `defines` [EXTRACTED]
 - [[sheet()]] - `references` [EXTRACTED]
-- [[uint32_t_80]] - `references` [EXTRACTED]
-- [[vector_118]] - `references` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[vector_119]] - `references` [EXTRACTED]
 - [[weights_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_275
+#graphify/code #graphify/EXTRACTED #community/Community_354

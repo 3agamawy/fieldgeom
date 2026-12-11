@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 47
 ---
 
 # Community 19
 
-**Members:** 50 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -49,21 +49,18 @@ Where its members come from:
 - [[JsonWritersingle()]] - code - src/core/json.cpp
 - [[JsonWritertake()]] - code - src/core/json.cpp
 - [[JsonWritertext()]] - code - src/core/json.cpp
-- [[Level_1]] - code - include/fieldgeom/core/json.h
 - [[after_key_]] - code - include/fieldgeom/core/json.h
 - [[append_string()]] - code - src/core/json.cpp
-- [[empty]] - code - include/fieldgeom/core/json.h
 - [[json.cpp]] - code - src/core/json.cpp
 - [[json_string()]] - code - src/core/json.cpp
 - [[levels_]] - code - include/fieldgeom/core/json.h
-- [[one_line]] - code - include/fieldgeom/core/json.h
 - [[out__1]] - code - include/fieldgeom/core/json.h
-- [[size_t_12]] - code
-- [[string_38]] - code
-- [[string_39]] - code
-- [[string_view_8]] - code
+- [[size_t_16]] - code
+- [[string_41]] - code
+- [[string_42]] - code
+- [[string_view_9]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_44]] - code
+- [[vector_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,18 +71,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 50]]
-- 8 edges to [[_COMMUNITY_Community 171]]
-- 8 edges to [[_COMMUNITY_Community 122]]
-- 4 edges to [[_COMMUNITY_Community 290]]
+- 10 edges to [[_COMMUNITY_Community 171]]
+- 6 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 290]]
 - 3 edges to [[_COMMUNITY_Community 130]]
 - 3 edges to [[_COMMUNITY_Community 144]]
-- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 294]]
 - 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 342]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 169]]

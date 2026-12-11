@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 37"
-location: "L625"
+community: "Community 295"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_295
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:625](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:625)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:62)
 
 ```cpp
-    bool out = true;
+  std::string out, err;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face_1]] - `defines` [EXTRACTED]
+- [[Ran]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_295

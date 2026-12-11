@@ -24,7 +24,7 @@ Where its members come from:
 - [[TEST()]] - code - tests/stl_test.cpp
 - [[TriangleMesh]] - code - include/fieldgeom/io/stl.h
 - [[area()]] - code - tests/stl_test.cpp
-- [[array_4]] - code
+- [[array_3]] - code
 - [[binary()]] - code - tests/stl_test.cpp
 - [[finite()]] - code - src/io/stl.cpp
 - [[map]] - code
@@ -34,15 +34,15 @@ Where its members come from:
 - [[read_text()]] - code - src/io/stl.cpp
 - [[refine()]] - code - src/io/stl.cpp
 - [[seen_]] - code - src/io/stl.cpp
-- [[size_t_2]] - code
-- [[string]] - code
+- [[size_t_3]] - code
 - [[string_1]] - code
+- [[string_2]] - code
 - [[string_view_2]] - code
 - [[triangle()]] - code - src/io/stl.cpp
 - [[triangles]] - code - include/fieldgeom/io/stl.h
 - [[uint32_t_1]] - code
 - [[uint32_t_2]] - code
-- [[vector_6]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,8 +52,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 373]]
+- 4 edges to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 

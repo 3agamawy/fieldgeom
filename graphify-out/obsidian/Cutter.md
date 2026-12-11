@@ -123,11 +123,11 @@ class Cutter {
 - [[index_]] - `defines` [EXTRACTED]
 - [[kNone]] - `defines` [EXTRACTED]
 - [[labels_]] - `defines` [EXTRACTED]
-- [[map_5]] - `references` [EXTRACTED]
+- [[map_6]] - `references` [EXTRACTED]
 - [[place_of_]] - `defines` [EXTRACTED]
 - [[places__2]] - `defines` [EXTRACTED]
 - [[split_]] - `defines` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

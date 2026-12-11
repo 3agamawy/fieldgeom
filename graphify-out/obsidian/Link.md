@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 313"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_313
 ---
 
 # Link
@@ -38,9 +38,9 @@ struct Link {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `references` [EXTRACTED]
 - [[fat_1]] - `defines` [EXTRACTED]
-- [[middle]] - `defines` [EXTRACTED]
+- [[middle_2]] - `defines` [EXTRACTED]
 - [[past_end]] - `defines` [EXTRACTED]
 - [[past_start]] - `defines` [EXTRACTED]
 - [[way_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_313

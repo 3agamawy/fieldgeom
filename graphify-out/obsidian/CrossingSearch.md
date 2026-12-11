@@ -108,8 +108,8 @@ class CrossingSearch {
 - [[dot-one_side()]] - `method` [EXTRACTED]
 - [[dot-walk()]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[FaceSet_4]] - `references` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box_]] - `defines` [EXTRACTED]
@@ -120,7 +120,7 @@ class CrossingSearch {
 - [[on_exact_]] - `defines` [EXTRACTED]
 - [[on_faces_]] - `defines` [EXTRACTED]
 - [[size_]] - `defines` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[size_t_12]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

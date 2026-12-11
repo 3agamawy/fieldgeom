@@ -34,7 +34,7 @@ bool overlap_check(const std::string& text, brep::OverlapCheck& out) {
 - [[OverlapCheck]] - `references` [EXTRACTED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
 - [[probe()_1]] - `calls` [INFERRED]
-- [[string_19]] - `references` [EXTRACTED]
+- [[string_98]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

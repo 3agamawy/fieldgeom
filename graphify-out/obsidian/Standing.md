@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L439"
+location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:439](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:439)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:473](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:473)
 
 ```cpp
 // The solids of a group, on the processor.
@@ -39,11 +39,11 @@ struct Standing {
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[placed_8]] - `defines` [EXTRACTED]
 - [[places]] - `defines` [EXTRACTED]
-- [[points_16]] - `defines` [EXTRACTED]
-- [[shared_ptr_33]] - `references` [EXTRACTED]
+- [[points_13]] - `defines` [EXTRACTED]
+- [[shared_ptr_31]] - `references` [EXTRACTED]
 - [[slack_5]] - `defines` [EXTRACTED]
 - [[stand()]] - `references` [EXTRACTED]
 - [[stands_1]] - `defines` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

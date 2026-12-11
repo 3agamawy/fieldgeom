@@ -46,9 +46,9 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:303](vscode://file/C:/User
 - [[Point_1]] - `references` [EXTRACTED]
 - [[all_1]] - `defines` [EXTRACTED]
 - [[at_10]] - `defines` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[size_t_43]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

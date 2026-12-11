@@ -18,7 +18,7 @@ in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:128](vscode://file
 
 ```cpp
 // Puts what the pose says about one solid into `o`. kFine: with the second look of brick_fine.h.
-template <bool kFine>
+template <bool kFine, bool kPatches = true>
 FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* body,
                        std::uint32_t balls, const double* place, const double* turn, PoseScore& o) {
   const View& view = solid.view;
@@ -53,12 +53,12 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
       beyond += (p[k] - in) * (p[k] - in);
       p[k] = in;
     }
-    Answer a = lookup(view, p[0], p[1], p[2]);
+    Answer a = lookup<kPatches>(view, p[0], p[1], p[2]);
     // Only where it could be the nearest ball.
     if constexpr (kFine) {
       if (may_look_again(view, a) &&
           (beyond > 0.0 || a.value - ball.radius - solid.more < o.known.clearance)) {
-        a = second_look(view, p[0], p[1], p[2]);
+        a = second_look<kPatches>(view, p[0], p[1], p[2]);
       }
     }
     const float noise = 2.4e-7F * (size(a.value) + ball.radius) + solid.more;
@@ -84,7 +84,7 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
         turn_out(solid, o.known.gx, o.known.gy, o.known.gz);
       }
     } else {
-      room = side_of(view, p[0], p[1], p[2], a) > 0.0F ? a.value : -kFar;
+      room = side_of<kPatches>(view, p[0], p[1], p[2], a) > 0.0F ? a.value : -kFar;
       const float least = room > 0.0F ? (room - ball.radius) - noise : -kFar;
       float& into = a.state == kUnknown ? o.vague : o.open;
       into = smaller(into, least);
@@ -104,7 +104,8 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 - [[score_pose()]] - `calls` [EXTRACTED]
 - [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [INFERRED]
+- [[smaller()]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [INFERRED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

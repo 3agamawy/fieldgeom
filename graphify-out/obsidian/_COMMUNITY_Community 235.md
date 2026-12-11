@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 18
 ---
 
 # Community 235
 
-**Members:** 13 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[bezier_test.cpp]] - code - tests/bezier_test.cpp
-- [[curve()_1]] - code - tests/bezier_test.cpp
-- [[hyperbola_ref()]] - code - tests/bezier_test.cpp
-- [[mt19937_64_7]] - code
-- [[parabola_ref()]] - code - tests/bezier_test.cpp
-- [[query_point()]] - code - tests/bezier_test.cpp
-- [[random_direction()]] - code - tests/bezier_test.cpp
-- [[random_frame()_1]] - code - tests/bezier_test.cpp
-- [[random_spline()]] - code - tests/bezier_test.cpp
-- [[random_turn()]] - code - tests/bezier_test.cpp
-- [[sample()]] - code - tests/bezier_test.cpp
-- [[spline_at()]] - code - tests/bezier_test.cpp
-- [[spline_ref()]] - code - tests/bezier_test.cpp
+- [[Piece_6]] - code
+- [[Tables]] - code - include/fieldgeom/brep/brick_tree.h
+- [[curves_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[curves32]] - code - include/fieldgeom/brep/brick_tree.h
+- [[ends_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[entries]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_at_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[faces_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[faces32]] - code - include/fieldgeom/brep/brick_tree.h
+- [[piece_tree]] - code - include/fieldgeom/brep/brick_tree.h
+- [[pieces_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[trim_nodes]] - code - include/fieldgeom/brep/brick_tree.h
+- [[trim_sides]] - code - include/fieldgeom/brep/brick_tree.h
+- [[uses_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vector_56]] - code
+- [[view_11]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,24 +41,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 222]]
-- 10 edges to [[_COMMUNITY_Community 258]]
-- 7 edges to [[_COMMUNITY_Community 219]]
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 381]]
-- 2 edges to [[_COMMUNITY_Community 359]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 335]]
-- 1 edge to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 356]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 260]]
+- 1 edge to [[_COMMUNITY_Community 269]]
+- 1 edge to [[_COMMUNITY_Community 258]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[bezier_test.cpp]] - degree 32, connects to 10 communities
-- [[query_point()]] - degree 8, connects to 4 communities
-- [[random_frame()_1]] - degree 9, connects to 3 communities
-- [[random_direction()]] - degree 7, connects to 3 communities
-- [[random_spline()]] - degree 7, connects to 3 communities
+- [[Tables]] - degree 29, connects to 7 communities

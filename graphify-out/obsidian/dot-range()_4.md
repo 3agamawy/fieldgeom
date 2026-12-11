@@ -31,9 +31,9 @@ in [[reference.cpp]] · [src/eval/reference.cpp:287](vscode://file/C:/Users/3aga
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Range_8]] - `references` [EXTRACTED]
+- [[Range_9]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
 - [[field_range()]] - `calls` [EXTRACTED]
-- [[span_1]] - `references` [EXTRACTED]
+- [[span_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

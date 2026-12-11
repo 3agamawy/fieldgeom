@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 332
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Plates()]] - code - src/compile/formula.cpp
-- [[Group_1]] - code - src/compile/formula.cpp
-- [[leaf_15]] - code - src/compile/formula.cpp
-- [[shape_20]] - code - src/compile/formula.cpp
-- [[used_4]] - code - src/compile/formula.cpp
+- [[dot-cancelled()_4]] - code - src/core/job.cpp
+- [[dot-report()_5]] - code - src/core/job.cpp
+- [[NullJobContext]] - code - src/core/job.cpp
+- [[string_view_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 146]]
-- 3 edges to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[Group_1]] - degree 8, connects to 2 communities
-- [[dot-Plates()]] - degree 4, connects to 2 communities
+- [[NullJobContext]] - degree 4, connects to 2 communities

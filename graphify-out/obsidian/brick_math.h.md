@@ -81,7 +81,7 @@ Opening comment:
 - [[V3]] - `contains` [EXTRACTED]
 - [[brick_patch.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()_1]] - `contains` [EXTRACTED]
+- [[cross()_2]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[dot()_1]] - `contains` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L524"
+location: "L696"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::no_solids` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:524](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:524)
+`fg::gpu::Engine::no_solids` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:696](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:696)
 
 ```text
   // For designs alone.
@@ -24,7 +24,7 @@ tags:
 
 ## Connections
 - [[dot-ready()]] - `calls` [EXTRACTED]
-- [[BrickEngineempty()_1]] - `calls` [EXTRACTED]
+- [[BrickEngineempty()]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

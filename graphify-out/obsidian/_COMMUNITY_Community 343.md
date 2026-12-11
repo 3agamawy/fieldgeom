@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 343
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Determinism]] - code
-- [[TEST()_25]] - code - tests/determinism_test.cpp
-- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
-- [[update_wanted()_1]] - code - tests/determinism_test.cpp
+- [[dot-range_of()]] - code - tools/gen_step_fixtures.py
+- [[Where edge number ei runs on its curve.]] - rationale - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 311]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[TEST()_25]] - degree 5, connects to 2 communities
-- [[update_wanted()_1]] - degree 2, connects to 1 community
+- [[dot-range_of()]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 224"
-location: "L281"
+community: "Community 11"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_11
 ---
 
 # most()
@@ -14,27 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:281](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:281)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:55)
 
 ```cpp
-// The largest of them. `exact`: the distance to the corner where more than one is above 0.
-std::string most(const std::vector<std::string>& of, bool exact) {
-  std::string list;
-  std::string corner;
-  for (const std::string& s : of) {
-    list += (list.empty() ? "" : ", ") + s;
-    corner += (corner.empty() ? "" : " + ") + ("max(" + s + ", 0)^2");
-  }
-  if (!exact) return "max(" + list + ")";
-  return "sqrt(" + corner + ") + min(max(" + list + "), 0)";
+template <class R>
+FG_HD R most(R a, R b) {
+  return a < b ? b : a;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-leaf()_1]] - `calls` [EXTRACTED]
-- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[face()]] - `calls` [EXTRACTED]
+- [[spread()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_11

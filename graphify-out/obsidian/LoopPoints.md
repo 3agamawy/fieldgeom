@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 34"
+community: "Community 67"
 location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_67
 ---
 
 # LoopPoints
@@ -28,4 +28,4 @@ using LoopPoints = std::vector<std::vector<Vec3>>;
 - [[to_boundary()]] - `references` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_67

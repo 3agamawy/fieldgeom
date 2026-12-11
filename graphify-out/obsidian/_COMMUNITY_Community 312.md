@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_24]] - code
-- [[Size]] - code - src/compile/compile.cpp
-- [[name_27]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[span_26]] - code
-- [[string_view_21]] - code
-- [[zero_ok]] - code - src/compile/compile.cpp
+- [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
+- [[at_25]] - code - include/fieldgeom/brep/patch.h
+- [[u_5]] - code - include/fieldgeom/brep/patch.h
+- [[uu_2]] - code - include/fieldgeom/brep/patch.h
+- [[uv_3]] - code - include/fieldgeom/brep/patch.h
+- [[v_9]] - code - include/fieldgeom/brep/patch.h
+- [[vv_2]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[sizes_of()]] - degree 5, connects to 2 communities
-- [[Size]] - degree 5, connects to 1 community
-- [[string_view_21]] - degree 2, connects to 1 community
+- [[SurfacePoint]] - degree 10, connects to 4 communities

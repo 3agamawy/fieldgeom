@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TASKS.md"
 type: "document"
-community: "Community 84"
+community: "Community 47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_47
 ---
 
 # docs/TASKS.md
@@ -279,4 +279,4 @@ when Q3 is planned:** driving our own controllers and 3D printers without G-code
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_47

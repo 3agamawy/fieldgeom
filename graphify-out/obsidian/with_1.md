@@ -22,6 +22,6 @@ in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:136](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Range_3]] - `defines` [EXTRACTED]
+- [[Range_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

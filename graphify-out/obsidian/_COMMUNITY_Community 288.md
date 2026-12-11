@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 19
 ---
 
 # Community 288
 
-**Members:** 25 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge_2]] - code - include/fieldgeom/prim/formula.h
+- [[Active]] - code - include/fieldgeom/prim/formula.h
 - [[Foot_1]] - code - include/fieldgeom/prim/formula.h
 - [[Near_1]] - code - include/fieldgeom/prim/formula.h
-- [[View_1]] - code - include/fieldgeom/prim/formula.h
-- [[all_steps()]] - code - include/fieldgeom/prim/formula.h
+- [[active_in()]] - code - include/fieldgeom/prim/formula.h
 - [[at_23]] - code - include/fieldgeom/prim/formula.h
-- [[cell_3]] - code - include/fieldgeom/prim/formula.h
-- [[centre_5]] - code - include/fieldgeom/prim/formula.h
-- [[count_11]] - code - include/fieldgeom/prim/formula.h
 - [[e_3]] - code - include/fieldgeom/prim/formula.h
-- [[edge_count]] - code - include/fieldgeom/prim/formula.h
-- [[edges_4]] - code - include/fieldgeom/prim/formula.h
-- [[face_21]] - code - include/fieldgeom/prim/formula.h
-- [[face_22]] - code - include/fieldgeom/prim/formula.h
-- [[grown_2]] - code - include/fieldgeom/prim/formula.h
+- [[face_19]] - code - include/fieldgeom/prim/formula.h
+- [[face_20]] - code - include/fieldgeom/prim/formula.h
 - [[hair]] - code - include/fieldgeom/prim/formula.h
-- [[map_13]] - code - include/fieldgeom/prim/formula.h
+- [[load_1]] - code - include/fieldgeom/prim/formula.h
 - [[map_cell()]] - code - include/fieldgeom/prim/formula.h
+- [[map_designs()]] - code - src/gpu/brick_engine.cu
 - [[map_end()]] - code - include/fieldgeom/prim/formula.h
-- [[out_4]] - code - include/fieldgeom/prim/formula.h
-- [[point()_1]] - code - include/fieldgeom/prim/formula.h
-- [[spaces_1]] - code - include/fieldgeom/prim/formula.h
-- [[steps_3]] - code - include/fieldgeom/prim/formula.h
+- [[out_5]] - code - include/fieldgeom/prim/formula.h
+- [[run_1]] - code - include/fieldgeom/prim/formula.h
+- [[stduint32_t first_bit()]] - code - include/fieldgeom/prim/formula.h
 - [[to_4]] - code - include/fieldgeom/prim/formula.h
-- [[uint32_t_49]] - code
+- [[uint32_t_53]] - code
+- [[uint64_t_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +44,18 @@ SORT file.name ASC
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_Community 163]]
 - 12 edges to [[_COMMUNITY_Community 147]]
-- 4 edges to [[_COMMUNITY_Community 253]]
+- 6 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 214]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 253]]
+- 2 edges to [[_COMMUNITY_Community 195]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 271]]
-- 1 edge to [[_COMMUNITY_Community 195]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 132]]
 
 ## Top bridge nodes
-- [[View_1]] - degree 26, connects to 5 communities
-- [[uint32_t_49]] - degree 15, connects to 5 communities
-- [[map_cell()]] - degree 10, connects to 5 communities
+- [[uint32_t_53]] - degree 15, connects to 6 communities
+- [[active_in()]] - degree 12, connects to 5 communities
+- [[Active]] - degree 16, connects to 4 communities
+- [[map_cell()]] - degree 10, connects to 3 communities
 - [[Near_1]] - degree 7, connects to 2 communities
-- [[Foot_1]] - degree 6, connects to 2 communities

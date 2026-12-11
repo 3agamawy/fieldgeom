@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L447"
+location: "L481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:447](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:447)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:481](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:481)
 
 ```cpp
 Standing stand(const Group& group, std::uint64_t seed, int count) {
@@ -48,12 +48,12 @@ Standing stand(const Group& group, std::uint64_t seed, int count) {
 ## Connections
 - [[Group_2]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[bricks_of()_1]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[frame()]] - `calls` [EXTRACTED]
 - [[placed_8]] - `calls` [EXTRACTED]
 - [[points_of()_1]] - `calls` [EXTRACTED]
-- [[uint64_t_39]] - `references` [EXTRACTED]
+- [[uint64_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

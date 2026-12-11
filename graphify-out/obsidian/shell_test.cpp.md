@@ -584,10 +584,10 @@ Opening comment:
 ## Connections
 - [[Profile]] - `contains` [EXTRACTED]
 - [[Side_3]] - `contains` [EXTRACTED]
-- [[TEST()_12]] - `contains` [EXTRACTED]
+- [[TEST()_10]] - `contains` [EXTRACTED]
 - [[Touching]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[along()]] - `contains` [EXTRACTED]
+- [[along()_1]] - `contains` [EXTRACTED]
 - [[arc_frame()]] - `contains` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]

@@ -32,13 +32,13 @@ struct Side {
 - [[Profile]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[arc_frame()]] - `references` [EXTRACTED]
-- [[centre]] - `defines` [EXTRACTED]
+- [[centre_1]] - `defines` [EXTRACTED]
 - [[from_1]] - `defines` [EXTRACTED]
 - [[left_1]] - `defines` [EXTRACTED]
-- [[radius_2]] - `defines` [EXTRACTED]
+- [[radius_1]] - `defines` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `references` [EXTRACTED]
 - [[to_1]] - `defines` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

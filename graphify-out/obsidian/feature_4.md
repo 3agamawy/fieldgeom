@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 57"
-location: "L48"
+community: "Community 45"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_45
 ---
 
 # feature
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:48)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:151)
 
 ```cpp
-struct DeclareFeature {  // "feature.declare": feature.id is not used
-  Feature feature;
+  FeatureId feature;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DeclareFeature]] - `defines` [EXTRACTED]
+- [[Owner]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_45

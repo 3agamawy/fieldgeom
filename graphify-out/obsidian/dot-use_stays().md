@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 67"
-location: "L243"
+community: "Community 39"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_39
 ---
 
 # .use_stays()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::use_stays` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:243](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:243)
+`fg::brep::brick::Batch::use_stays` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:244](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:244)
 
 ```cpp
   FG_HD bool use_stays(u32 child, const P<float>& c, float h, const Corners<float>& at,
@@ -32,7 +32,7 @@ tags:
     }
     // A slanted face fills little of its box.
     const float reach = T + pad(k.err) + k.err + k.off;
-    return k.kind != kPatch || patch_near(u, child, reach);
+    return !is_patch<kPatches>(k.kind) || patch_near(u, child, reach);
   }
 ```
 <!-- context:end -->
@@ -42,13 +42,11 @@ tags:
 - [[dot-patch_near()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[Corners_4]] - `references` [EXTRACTED]
-- [[FG_HD_6]] - `references` [EXTRACTED]
-- [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [INFERRED]
-- [[grow()_1]] - `calls` [INFERRED]
+- [[is_patch()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[span()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_39

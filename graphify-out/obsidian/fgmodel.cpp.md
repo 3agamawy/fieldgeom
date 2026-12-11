@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 294"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_294
 ---
 
 # fg/model.cpp
@@ -156,6 +156,6 @@ Recent commits:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]
-- [[text_of()_2]] - `contains` [EXTRACTED]
+- [[text_of()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_294

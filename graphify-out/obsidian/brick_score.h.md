@@ -18,6 +18,7 @@ File [include/fieldgeom/brep/brick_score.h](vscode://file/C:/Users/3agamawy/fiel
 
 Recent commits:
 
+- 2026-12-10 · `83dcecce9` · bricks: solids without freeform faces do not pay for them on the GPU
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
@@ -170,7 +171,7 @@ Opening comment:
 > }
 >
 > // Puts what the pose says about one solid into `o`. kFine: with the second look of brick_fine.h.
-> template <bool kFine>
+> template <bool kFine, bool kPatches = true>
 > FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* body,
 >                        std::uint32_t balls, const double* place, const double* turn, PoseScore& o) {
 >   const View& view = solid.view;
@@ -205,12 +206,12 @@ Opening comment:
 >       beyond += (p[k] - in) * (p[k] - in);
 >       p[k] = in;
 >     }
->     Answer a = lookup(view, p[0], p[1], p[2]);
+>     Answer a = lookup<kPatches>(view, p[0], p[1], p[2]);
 >     // Only where it could be the nearest ball.
 >     if constexpr (kFine) {
 >       if (may_look_again(view, a) &&
 >           (beyond > 0.0 || a.value - ball.radius - solid.more < o.known.clearance)) {
->         a = second_look(view, p[0], p[1], p[2]);
+>         a = second_look<kPatches>(view, p[0], p[1], p[2]);
 >       }
 >     }
 >     const float noise = 2.4e-7F * (size(a.value) + ball.radius) + solid.more;
@@ -236,7 +237,7 @@ Opening comment:
 >         turn_out(solid, o.known.gx, o.known.gy, o.known.gz);
 >       }
 >     } else {
->       room = side_of(view, p[0], p[1], p[2], a) > 0.0F ? a.value : -kFar;
+>       room = side_of<kPatches>(view, p[0], p[1], p[2], a) > 0.0F ? a.value : -kFar;
 >       const float least = room > 0.0F ? (room - ball.radius) - noise : -kFar;
 >       float& into = a.state == kUnknown ? o.vague : o.open;
 >       into = smaller(into, least);
@@ -446,7 +447,7 @@ Opening comment:
 >
 > // `reach`: reach_of(body). `designs` can be null. Without kFine it leaves things over: `later`, and
 > // what is_open() says.
-> template <bool kFine>
+> template <bool kFine, bool kPatches = true>
 > FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
 >                            const prim::formula::View* designs, const Ball* body,
 >                            std::uint32_t balls, float reach, const Pose& pose, Later& later) {
@@ -462,7 +463,7 @@ Opening comment:
 >       continue;
 >     }
 >     if (solid.still != 0) {
->       score_solid<kFine>(solid, i, body, balls, place, turn, o);
+>       score_solid<kFine, kPatches>(solid, i, body, balls, place, turn, o);
 >       continue;
 >     }
 >     double turned[9];
@@ -472,7 +473,7 @@ Opening comment:
 >                             solid.turn[3 * r + 2] * turn[6 + c];
 >       }
 >     }
->     score_solid<kFine>(solid, i, body, balls, place, turned, o);
+>     score_solid<kFine, kPatches>(solid, i, body, balls, place, turned, o);
 >   }
 >   if (designs != nullptr) {
 >     const prim::formula::View design = designs[pose.design];
@@ -567,6 +568,7 @@ Opening comment:
 
 ## Connections
 - [[Ball]] - `contains` [EXTRACTED]
+- [[Formula_16]] - `imports` [EXTRACTED]
 - [[Go]] - `contains` [EXTRACTED]
 - [[Later]] - `contains` [EXTRACTED]
 - [[Open]] - `contains` [EXTRACTED]
@@ -598,7 +600,6 @@ Opening comment:
 - [[nearer()]] - `contains` [EXTRACTED]
 - [[needs_look()]] - `contains` [EXTRACTED]
 - [[operator()]] - `contains` [EXTRACTED]
-- [[primformula.h]] - `imports` [EXTRACTED]
 - [[reach_of()]] - `contains` [EXTRACTED]
 - [[score_design()]] - `contains` [EXTRACTED]
 - [[score_pose()]] - `contains` [EXTRACTED]

@@ -109,7 +109,7 @@ bool check(const std::string& file, std::size_t runs, fg::gpu::BrickEngine& form
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[fail()]] - `calls` [EXTRACTED]
 - [[full_score()]] - `calls` [INFERRED]
-- [[main()_14]] - `calls` [EXTRACTED]
+- [[main()_12]] - `calls` [EXTRACTED]
 - [[passes()]] - `calls` [EXTRACTED]
 - [[since()_8]] - `calls` [EXTRACTED]
 - [[size_t_50]] - `references` [EXTRACTED]

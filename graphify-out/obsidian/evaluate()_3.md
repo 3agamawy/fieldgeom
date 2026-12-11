@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 349"
-location: "L998"
+community: "Community 44"
+location: "L999"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/Community_44
 ---
 
 # evaluate()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:998](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:998)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:999](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:999)
 
 ```cpp
 void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,
@@ -32,6 +32,6 @@ void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<bric
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[evaluate()_3]] - `calls` [EXTRACTED]
-- [[span_28]] - `references` [EXTRACTED]
+- [[span_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/Community_44

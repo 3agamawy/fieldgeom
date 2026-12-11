@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 31
 ---
 
 # Community 154
 
-**Members:** 22 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Model_7]] - code
 - [[OwnVectors]] - code - include/fieldgeom/core/own_frame.h
 - [[Pointer]] - code - include/fieldgeom/core/own_frame.h
-- [[fingerprint()]] - code - src/graph/fingerprint.cpp
+- [[code_of()]] - code - src/brep/fingerprint.cpp
+- [[fingerprint()_1]] - code - src/brep/fingerprint.cpp
 - [[fingerprint_code()]] - code - src/core/own_frame.cpp
 - [[function_1]] - code
+- [[in_frame()]] - code - src/brep/fingerprint.cpp
 - [[int64_t_1]] - code
 - [[mixed()]] - code - src/core/own_frame.cpp
 - [[origin]] - code - include/fieldgeom/core/own_frame.h
 - [[own_frame()]] - code - src/core/own_frame.cpp
 - [[pointers]] - code - include/fieldgeom/core/own_frame.h
+- [[pointers_of()]] - code - src/brep/fingerprint.cpp
 - [[reach_1]] - code - include/fieldgeom/core/own_frame.h
+- [[seams_of()]] - code - src/brep/fingerprint.cpp
+- [[seen_from()]] - code - src/brep/fingerprint.cpp
 - [[set_origin()]] - code - src/core/own_frame.cpp
 - [[smallest_group()]] - code - src/core/own_frame.cpp
 - [[span_5]] - code
 - [[spare]] - code - include/fieldgeom/core/own_frame.h
 - [[steps()]] - code - src/core/own_frame.cpp
-- [[string_22]] - code
+- [[string_26]] - code
+- [[string_27]] - code
 - [[tag]] - code - include/fieldgeom/core/own_frame.h
+- [[uint32_t_18]] - code
 - [[uint64_t_10]] - code
-- [[v_7]] - code - include/fieldgeom/core/own_frame.h
-- [[vector_28]] - code
+- [[uint64_t_11]] - code
+- [[v_6]] - code - include/fieldgeom/core/own_frame.h
 - [[vector_29]] - code
+- [[vector_30]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,19 +54,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 224]]
-- 3 edges to [[_COMMUNITY_Community 320]]
+- 9 edges to [[_COMMUNITY_Community 41]]
+- 8 edges to [[_COMMUNITY_Community 276]]
+- 6 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 4 edges to [[_COMMUNITY_Community 373]]
+- 4 edges to [[_COMMUNITY_Community 100]]
 - 2 edges to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 243]]
+- 2 edges to [[_COMMUNITY_Community 270]]
+- 2 edges to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 161]]
 
 ## Top bridge nodes
-- [[OwnVectors]] - degree 13, connects to 4 communities
-- [[fingerprint()]] - degree 11, connects to 4 communities
 - [[own_frame()]] - degree 10, connects to 4 communities
+- [[OwnVectors]] - degree 13, connects to 3 communities
+- [[fingerprint()_1]] - degree 11, connects to 3 communities
+- [[pointers_of()]] - degree 9, connects to 3 communities
 - [[fingerprint_code()]] - degree 8, connects to 3 communities
-- [[set_origin()]] - degree 6, connects to 3 communities

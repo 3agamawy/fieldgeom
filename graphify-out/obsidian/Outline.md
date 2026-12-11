@@ -35,9 +35,9 @@ struct Outline {
 - [[dz_1]] - `defines` [EXTRACTED]
 - [[meet_flat()]] - `references` [EXTRACTED]
 - [[outline()_1]] - `references` [EXTRACTED]
-- [[p_6]] - `defines` [EXTRACTED]
+- [[p_5]] - `defines` [EXTRACTED]
 - [[r_5]] - `defines` [EXTRACTED]
 - [[round_3]] - `defines` [EXTRACTED]
-- [[z_18]] - `defines` [EXTRACTED]
+- [[z_17]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_328

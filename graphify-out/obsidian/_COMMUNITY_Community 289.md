@@ -18,10 +18,10 @@ Where its members come from:
 - [[next_text()]] - code - tests/cli_test.cpp
 - [[number_at()]] - code - tests/cli_test.cpp
 - [[run()_4]] - code - tests/cli_test.cpp
-- [[size_t_34]] - code
+- [[size_t_35]] - code
 - [[string_view_18]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_67]] - code
+- [[vector_75]] - code
 
 ## Live Query (requires Dataview plugin)
 

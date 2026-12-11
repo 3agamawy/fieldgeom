@@ -39,14 +39,14 @@ std::string swept_text(const Model& m, const Curve& c) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_12]] - `references` [EXTRACTED]
+- [[Curve_13]] - `references` [EXTRACTED]
 - [[Model_19]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[has_data()]] - `calls` [INFERRED]
 - [[mm()]] - `calls` [EXTRACTED]
-- [[place()_2]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
 - [[spline_numbers()]] - `calls` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 - [[way()]] - `calls` [EXTRACTED]
 

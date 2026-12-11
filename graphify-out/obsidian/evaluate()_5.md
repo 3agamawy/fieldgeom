@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L379"
+location: "L390"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:379](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:379)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:390](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:390)
 
 ```cpp
-template <class Ask = NoVote>
+template <bool kPatches = true, class Ask = NoVote>
 FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask = {}) {
   const float allow = view.allow;
   const float slack = view.slack;
@@ -80,7 +80,7 @@ FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask =
       sure = error;
       y = f.off * f.n;
       up = f.sense * f.n;
-    } else if (kind == kPatch) {
+    } else if (is_patch<kPatches>(kind)) {
       const std::uint32_t tree = word(v + 2);
       const V3 off{past(p.x, v[3], v[6]), past(p.y, v[4], v[7]), past(p.z, v[5], v[8])};
       v += 9;
@@ -98,19 +98,20 @@ FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask =
           if (f.low < open) {
             open = f.low;
 ```
-*… 126 more lines: [include/fieldgeom/brep/brick_kernel.h:378-583](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:378)*
+*… 126 more lines: [include/fieldgeom/brep/brick_kernel.h:389-594](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:389)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-word()_1]] - `calls` [INFERRED]
 - [[Cell]] - `references` [EXTRACTED]
-- [[FG_HD_8]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[along()_2]] - `calls` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[each_piece()]] - `calls` [INFERRED]
 - [[foot_of()]] - `calls` [EXTRACTED]
+- [[is_patch()]] - `calls` [EXTRACTED]
 - [[lookup()_1]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]
 - [[past()]] - `calls` [EXTRACTED]

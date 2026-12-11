@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 24"
-location: "L639"
+location: "L640"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:639](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:639)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:640](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:640)
 
 ```cpp
   template <class T>
@@ -52,6 +52,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:639](vscode://file/C:/User
 - [[dot-resize()]] - `method` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
 - [[v_]] - `defines` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

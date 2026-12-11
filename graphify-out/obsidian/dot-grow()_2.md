@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 24"
-location: "L647"
+location: "L648"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:647](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:647)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:648](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:648)
 
 ```cpp
     // The old and the new are held at once while it moves, so it grows by an eighth more than it
@@ -34,6 +34,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:647](vscode://file/C:/User
 ## Connections
 - [[dot-resize()]] - `calls` [EXTRACTED]
 - [[Array_1]] - `method` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
+- [[size_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

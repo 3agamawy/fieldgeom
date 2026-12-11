@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 115"
+community: "Community 178"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_178
 ---
 
 # has_kind()
@@ -34,10 +34,10 @@ inline bool has_kind(const Graph& g, NodeId id, Kind kind) {
 
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
-- [[Kind_8]] - `references` [EXTRACTED]
+- [[Kind_10]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[has_kind()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_178

@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[BrickTimes]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[kernel_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[total]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[total_3]] - code - include/fieldgeom/gpu/brick_engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[BrickTimes]] - degree 4, connects to 2 communities

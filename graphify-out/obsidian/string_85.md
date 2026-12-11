@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[describe()_2]] - `references` [EXTRACTED]
-- [[error()]] - `references` [EXTRACTED]
+- [[Node]] - `references` [EXTRACTED]
+- [[Param]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

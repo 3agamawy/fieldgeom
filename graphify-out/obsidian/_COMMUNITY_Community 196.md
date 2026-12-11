@@ -22,20 +22,20 @@ Where its members come from:
 - [[Sha256block()]] - code - src/core/sha256.cpp
 - [[Sha256finish()]] - code - src/core/sha256.cpp
 - [[Sha256update()]] - code - src/core/sha256.cpp
-- [[array_6]] - code
+- [[array_5]] - code
 - [[buffer_]] - code - include/fieldgeom/core/sha256.h
 - [[bytes__1]] - code - include/fieldgeom/core/sha256.h
 - [[filled_]] - code - include/fieldgeom/core/sha256.h
 - [[sha256()]] - code - src/core/sha256.cpp
-- [[size_t_16]] - code
-- [[span_10]] - code
+- [[size_t_20]] - code
+- [[span_11]] - code
 - [[state_]] - code - include/fieldgeom/core/sha256.h
-- [[string_41]] - code
+- [[string_43]] - code
 - [[to_hex()]] - code - src/core/sha256.cpp
-- [[uint32_t_29]] - code
-- [[uint64_t_15]] - code
-- [[uint8_t_4]] - code
-- [[uint8_t_5]] - code
+- [[uint32_t_30]] - code
+- [[uint64_t_18]] - code
+- [[uint8_t_2]] - code
+- [[uint8_t_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,12 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 311]]
+- 7 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 230]]
 - 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 268]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 

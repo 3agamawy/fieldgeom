@@ -29,7 +29,7 @@ Where its members come from:
 - [[document()]] - code - tools/race.py
 - [[draw()_3]] - code - tools/race.py
 - [[glob]] - concept
-- [[main()_13]] - code - tools/samples_census.py
+- [[main()_11]] - code - tools/samples_census.py
 - [[middle()]] - code - tools/race.py
 - [[multiprocessing]] - concept
 - [[occt_ask()]] - code - tools/race.py

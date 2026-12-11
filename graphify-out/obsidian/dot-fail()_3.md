@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 24"
-location: "L723"
+location: "L724"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:723](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:723)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:724](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:724)
 
 ```cpp
   void fail(const std::string& why) { why_ = why; }
@@ -23,6 +23,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:723](vscode://file/C:/User
 
 ## Connections
 - [[OnThreads]] - `method` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

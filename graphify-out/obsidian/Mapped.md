@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 282"
+community: "Community 52"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_52
 ---
 
 # Mapped
@@ -37,12 +37,12 @@ tags:
 - [[Readerplacement_from_mapped_item()]] - `references` [EXTRACTED]
 - [[child_group]] - `defines` [EXTRACTED]
 - [[done]] - `defines` [EXTRACTED]
-- [[item]] - `defines` [EXTRACTED]
-- [[map_12]] - `defines` [EXTRACTED]
+- [[item_1]] - `defines` [EXTRACTED]
+- [[map_13]] - `defines` [EXTRACTED]
 - [[mapped_rep]] - `defines` [EXTRACTED]
-- [[origin_1]] - `defines` [EXTRACTED]
+- [[origin_3]] - `defines` [EXTRACTED]
 - [[parent_group]] - `defines` [EXTRACTED]
 - [[rep]] - `defines` [EXTRACTED]
-- [[uint32_t_73]] - `references` [EXTRACTED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_282
+#graphify/code #graphify/EXTRACTED #community/Community_52

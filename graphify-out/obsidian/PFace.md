@@ -94,14 +94,14 @@ struct PFace {
 - [[prepare_torus_rings()]] - `references` [EXTRACTED]
 - [[round_edges()]] - `references` [EXTRACTED]
 - [[sense]] - `defines` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
 - [[torus_along_ring()]] - `references` [EXTRACTED]
 - [[torus_to_ring()]] - `references` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
-- [[vector_120]] - `references` [EXTRACTED]
+- [[uint32_t_83]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

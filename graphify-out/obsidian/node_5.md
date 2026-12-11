@@ -1,8 +1,8 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 115"
-location: "L102"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:102)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:49)
 
 ```cpp
-  NodeId node;
+  graph::NodeId node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placed_1]] - `defines` [EXTRACTED]
+- [[SceneOccurrence]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_115

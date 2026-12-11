@@ -1,12 +1,12 @@
 ---
-source_file: "tests/graph_test.cpp"
+source_file: "tests/compile_test.cpp"
 type: "code"
-community: "Community 178"
-location: "L53"
+community: "Community 222"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_222
 ---
 
 # TEST()
@@ -14,41 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph_test.cpp]] · [tests/graph_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
+in [[compile_test.cpp]] · [tests/compile_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Graph.IdsGoUpAndAreNeverReused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
-- [`Graph.AnEditGivesANewGraphAndLeavesTheOldOneAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:68)
-- [`Graph.PrimitivesAndExactImportedSolidsAreExactOnBothSides`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:93)
-- [`Graph.ClassesFollowTheTable`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:109)
-- [`Graph.AnOffsetOfASideThatIsOnlyABoundIsRejected`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:152)
-- [`Graph.AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:175)
-- [`Graph.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:191)
-- [`Graph.ValidateNamesWhatCannotBeBuilt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:221)
-- [`Graph.ACycleIsFoundAndNotFollowedForever`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:255)
-- [`Graph.ASharedInputIsCheckedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:267)
+- [`Compile.TheBlockWithAHoleBecomesTwoLeavesAndAShortTape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
+- [`Compile.RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:89)
+- [`Compile.RefusesAFrameThatIsNotRigid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:118)
+- [`Compile.AMovedSphereAnswersInWorldCoordinates`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:132)
+- [`Compile.LeavesUnderTheSameTransformsShareAnInstance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:150)
+- [`Compile.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:169)
+- [`Compile.AScaleAboveAnOffsetScalesItsDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:182)
+- [`Compile.PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:198): One randomly placed and scaled part per scene, so that leaf 0 is the whole shape.
+- [`Compile.LeafRangesContainEveryValueAndNarrowWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:235)
 <!-- context:end -->
 
 ## Connections
-- [[ACycleIsFoundAndNotFollowedForever]] - `references` [EXTRACTED]
-- [[ASharedInputIsCheckedOnce]] - `references` [EXTRACTED]
-- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - `references` [EXTRACTED]
-- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - `references` [EXTRACTED]
-- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - `references` [EXTRACTED]
-- [[ClassesFollowTheTable]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[IdsGoUpAndAreNeverReused]] - `references` [EXTRACTED]
-- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - `references` [EXTRACTED]
+- [[AMovedSphereAnswersInWorldCoordinates]] - `references` [EXTRACTED]
+- [[AScaleAboveAnOffsetScalesItsDistance]] - `references` [EXTRACTED]
+- [[Compile]] - `references` [EXTRACTED]
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - `references` [EXTRACTED]
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - `references` [EXTRACTED]
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
+- [[RefusesAFrameThatIsNotRigid]] - `references` [EXTRACTED]
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - `references` [EXTRACTED]
 - [[Scalar]] - `calls` [INFERRED]
-- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
-- [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
-- [[box()]] - `calls` [EXTRACTED]
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - `references` [EXTRACTED]
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
 - [[codes()]] - `calls` [EXTRACTED]
-- [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[has()_1]] - `calls` [EXTRACTED]
-- [[kinds()]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [EXTRACTED]
-- [[sphere()]] - `calls` [EXTRACTED]
+- [[compile()]] - `calls` [INFERRED]
+- [[compile_test.cpp]] - `contains` [EXTRACTED]
+- [[ops()]] - `calls` [EXTRACTED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_part()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_222

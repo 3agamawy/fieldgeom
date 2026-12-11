@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 44"
-location: "L893"
+location: "L894"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:893](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:893)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:894](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:894)
 
 ```cpp
 Bricks part_bricks(const Bricks& whole, int level, std::size_t part) {
@@ -74,7 +74,7 @@ Bricks part_bricks(const Bricks& whole, int level, std::size_t part) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[can_split()]] - `calls` [EXTRACTED]
 - [[entry_of()]] - `calls` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
+- [[size_t_43]] - `references` [EXTRACTED]
 - [[split_bricks()]] - `calls` [EXTRACTED]
 - [[word_ends()]] - `calls` [EXTRACTED]
 

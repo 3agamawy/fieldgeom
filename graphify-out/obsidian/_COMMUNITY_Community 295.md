@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Ran]] - code - tests/cli_test.cpp
-- [[code_3]] - code - tests/cli_test.cpp
+- [[code_4]] - code - tests/cli_test.cpp
 - [[err_4]] - code - tests/cli_test.cpp
-- [[out_5]] - code - tests/cli_test.cpp
+- [[out_6]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

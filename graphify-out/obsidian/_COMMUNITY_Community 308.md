@@ -19,7 +19,7 @@ Where its members come from:
 - [[off_5]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[s_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[sense_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[stretch_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[stretch_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[valid]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)

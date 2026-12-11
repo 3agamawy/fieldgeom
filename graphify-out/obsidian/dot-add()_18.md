@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 199"
-location: "L995"
+community: "Community 122"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_122
 ---
 
 # .add()
@@ -14,24 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:995](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:995)
+`fg::service::Service::Impl::add` · in [[service.cpp]] · [apps/service/service.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:408)
 
-```python
-    def add(self, text):
-        self.items.append([self.next, text])
-        self.next += 1
-        return self.next - 1
+```cpp
+  std::string add(std::shared_ptr<Work> work) {
+    const std::lock_guard<std::mutex> lock(mutex);
+    if (models.find(work->model->id) == models.end()) throw Refused(404, "the model was closed");
+    if (works.size() >= kMostJobs) throw Refused(429, "too many jobs are open");
+    work->id = next++;
+    const std::uint64_t id = work->id;
+    works.emplace(id, std::move(work));
+    return id_json(id);
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_9]] - `calls` [EXTRACTED]
-- [[dot-context()]] - `calls` [EXTRACTED]
-- [[dot-direction()_1]] - `calls` [EXTRACTED]
-- [[dot-placement()]] - `calls` [EXTRACTED]
-- [[dot-point()_3]] - `calls` [EXTRACTED]
-- [[dot-product()_3]] - `calls` [EXTRACTED]
-- [[dot-reserve()]] - `calls` [EXTRACTED]
-- [[Writer_1]] - `method` [EXTRACTED]
+- [[dot-Refused()]] - `calls` [EXTRACTED]
+- [[dot-deviation()]] - `calls` [EXTRACTED]
+- [[dot-find()_8]] - `calls` [EXTRACTED]
+- [[dot-slice()]] - `calls` [EXTRACTED]
+- [[dot-surface()_6]] - `calls` [EXTRACTED]
+- [[Work]] - `references` [EXTRACTED]
+- [[id_json()]] - `calls` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_122

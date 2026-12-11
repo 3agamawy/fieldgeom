@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 146"
+community: "Community 25"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_25
 ---
 
 # .is()
@@ -29,7 +29,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:132](vscode://file/C:/Users/3agam
 - [[dot-find()_6]] - `calls` [EXTRACTED]
 - [[dot-find_one()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_7]] - `references` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[size_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_25

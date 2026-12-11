@@ -35,10 +35,10 @@ struct Open {
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[floor_1]] - `defines` [EXTRACTED]
 - [[gouging]] - `defines` [EXTRACTED]
-- [[pose_2]] - `defines` [EXTRACTED]
+- [[pose_1]] - `defines` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 - [[unsure_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

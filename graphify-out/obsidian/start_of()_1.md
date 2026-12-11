@@ -29,6 +29,6 @@ IVec3 start_of(const PieceCurve& c) {
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[divide()]] - `calls` [EXTRACTED]
-- [[nearest_on()_2]] - `calls` [EXTRACTED]
+- [[nearest_on()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

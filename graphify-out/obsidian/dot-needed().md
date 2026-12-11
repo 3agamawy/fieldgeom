@@ -34,6 +34,6 @@ std::uint64_t DesignBricks::needed() const {
 ## Connections
 - [[DesignBricks]] - `method` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_16]] - `references` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

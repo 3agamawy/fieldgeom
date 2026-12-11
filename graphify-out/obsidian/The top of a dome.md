@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 272"
+community: "Community 84"
 location: "L61"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_84
 ---
 
 # The top of a dome
@@ -30,4 +30,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:61](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_272
+#graphify/document #graphify/EXTRACTED #community/Community_84

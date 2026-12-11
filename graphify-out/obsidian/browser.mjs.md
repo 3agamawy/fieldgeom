@@ -463,7 +463,7 @@ Opening comment:
 - [[has()]] - `contains` [EXTRACTED]
 - [[mouse()]] - `contains` [EXTRACTED]
 - [[open()]] - `contains` [EXTRACTED]
-- [[out_1]] - `contains` [EXTRACTED]
+- [[out_2]] - `contains` [EXTRACTED]
 - [[pause()_1]] - `contains` [EXTRACTED]
 - [[picture()]] - `contains` [EXTRACTED]
 - [[press()]] - `contains` [EXTRACTED]

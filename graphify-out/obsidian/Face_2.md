@@ -28,7 +28,7 @@ tags:
 - [[Coverage]] - `contains` [EXTRACTED]
 - [[FaceOrigin]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
-- [[face_33]] - `defines` [EXTRACTED]
+- [[face_29]] - `defines` [EXTRACTED]
 - [[owner_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

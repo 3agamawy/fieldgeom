@@ -30,10 +30,10 @@ void axis_json(JsonWriter& w, const brep::Surface& s, const ToModel& to) {
 
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Surface_15]] - `references` [EXTRACTED]
+- [[Surface_16]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
-- [[put()_2]] - `calls` [EXTRACTED]
+- [[put()_3]] - `calls` [EXTRACTED]
 - [[surface_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_290

@@ -45,7 +45,7 @@ def cylinder_solid(name, c0, r, h, seam=True):
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]

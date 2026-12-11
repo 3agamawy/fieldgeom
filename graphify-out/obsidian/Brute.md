@@ -25,9 +25,9 @@ struct Brute {
 <!-- context:end -->
 
 ## Connections
-- [[brute_nearest()]] - `references` [EXTRACTED]
-- [[distance_1]] - `defines` [EXTRACTED]
+- [[brute_nearest()_1]] - `references` [EXTRACTED]
+- [[distance_2]] - `defines` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[t_5]] - `defines` [EXTRACTED]
+- [[t_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

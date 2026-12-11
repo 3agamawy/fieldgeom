@@ -30,7 +30,7 @@ std::string read_file(const fs::path& path) {
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[path_6]] - `references` [EXTRACTED]
-- [[string_54]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
 - [[without_a_box()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

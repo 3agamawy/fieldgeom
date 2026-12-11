@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 201"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_225
 ---
 
 # face_set.h
@@ -212,7 +212,7 @@ Opening comment:
 - [[FaceSetOptions]] - `contains` [EXTRACTED]
 - [[FaceSetQuery]] - `contains` [EXTRACTED]
 - [[FaceSetSample]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Model_18]] - `imports` [EXTRACTED]
 - [[OverlapCheck]] - `contains` [EXTRACTED]
 - [[SignBy]] - `contains` [EXTRACTED]
@@ -249,4 +249,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_225

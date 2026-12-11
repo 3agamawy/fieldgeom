@@ -30,7 +30,7 @@ struct Answer {
 
 ## Connections
 - [[close_look()]] - `references` [EXTRACTED]
-- [[face_18]] - `defines` [EXTRACTED]
+- [[face_16]] - `defines` [EXTRACTED]
 - [[gx]] - `defines` [EXTRACTED]
 - [[gy]] - `defines` [EXTRACTED]
 - [[gz]] - `defines` [EXTRACTED]
@@ -40,6 +40,6 @@ struct Answer {
 - [[rim_look()]] - `references` [EXTRACTED]
 - [[state_6]] - `defines` [EXTRACTED]
 - [[step_4]] - `defines` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[uint32_t_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_271

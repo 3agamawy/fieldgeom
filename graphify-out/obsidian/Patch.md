@@ -29,7 +29,7 @@ struct Patch {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_6]] - `defines` [EXTRACTED]
+- [[at_5]] - `defines` [EXTRACTED]
 - [[ball()]] - `references` [EXTRACTED]
 - [[function]] - `references` [EXTRACTED]
 - [[lu]] - `defines` [EXTRACTED]
@@ -37,6 +37,6 @@ struct Patch {
 - [[patches()]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[rect()]] - `references` [EXTRACTED]
-- [[turned()]] - `references` [EXTRACTED]
+- [[turned()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

@@ -56,7 +56,7 @@ struct P {
 - [[feet_of()]] - `references` [EXTRACTED]
 - [[flat()]] - `references` [EXTRACTED]
 - [[foot()]] - `references` [EXTRACTED]
-- [[low()_1]] - `references` [EXTRACTED]
+- [[low()]] - `references` [EXTRACTED]
 - [[near_to()]] - `references` [EXTRACTED]
 - [[norm()]] - `references` [EXTRACTED]
 - [[operator+()]] - `references` [EXTRACTED]
@@ -65,6 +65,6 @@ struct P {
 - [[times()]] - `references` [EXTRACTED]
 - [[x]] - `defines` [EXTRACTED]
 - [[y]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[z]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

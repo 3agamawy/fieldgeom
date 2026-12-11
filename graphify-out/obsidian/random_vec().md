@@ -25,7 +25,7 @@ Vec3 random_vec(std::mt19937_64& rng, double extent) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_34]] - `calls` [EXTRACTED]
+- [[TEST()_33]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
 - [[mt19937_64_14]] - `references` [EXTRACTED]

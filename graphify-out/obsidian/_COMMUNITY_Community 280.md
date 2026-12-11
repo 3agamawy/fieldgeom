@@ -15,19 +15,19 @@ Where its members come from:
 
 ## Members
 - [[Viewed]] - code - apps/fg/cli.cpp
-- [[edges_3]] - code - apps/fg/cli.cpp
+- [[edges_4]] - code - apps/fg/cli.cpp
 - [[errors]] - code - apps/fg/cli.cpp
 - [[faces_8]] - code - apps/fg/cli.cpp
 - [[faces_not_exact_1]] - code - apps/fg/cli.cpp
-- [[file_1]] - code - apps/fg/cli.cpp
+- [[file_2]] - code - apps/fg/cli.cpp
 - [[not_drawn]] - code - apps/fg/cli.cpp
 - [[note_2]] - code - apps/fg/cli.cpp
 - [[page]] - code - apps/fg/cli.cpp
-- [[parts_4]] - code - apps/fg/cli.cpp
+- [[parts_5]] - code - apps/fg/cli.cpp
 - [[solids_7]] - code - apps/fg/cli.cpp
 - [[spline_edges]] - code - apps/fg/cli.cpp
-- [[status_7]] - code - apps/fg/cli.cpp
-- [[uint64_t_25]] - code
+- [[status_8]] - code - apps/fg/cli.cpp
+- [[uint64_t_30]] - code
 - [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,8 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
 - [[Viewed]] - degree 17, connects to 2 communities

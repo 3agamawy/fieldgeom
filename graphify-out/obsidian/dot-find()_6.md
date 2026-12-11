@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 146"
+community: "Community 25"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_25
 ---
 
 # .find()
@@ -62,6 +62,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:94](vscode://file/C:/Users/3agama
 - [[dot-slot()]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_25

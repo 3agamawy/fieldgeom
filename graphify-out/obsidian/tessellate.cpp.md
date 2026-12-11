@@ -484,7 +484,7 @@ Recent commits:
 - [[high()]] - `contains` [EXTRACTED]
 - [[holds_apex()]] - `contains` [EXTRACTED]
 - [[is_closed()]] - `contains` [EXTRACTED]
-- [[low()]] - `contains` [EXTRACTED]
+- [[low()_1]] - `contains` [EXTRACTED]
 - [[merge()_1]] - `contains` [EXTRACTED]
 - [[parameter_of()_1]] - `contains` [EXTRACTED]
 - [[point_at()_3]] - `contains` [EXTRACTED]

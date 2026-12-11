@@ -20,14 +20,14 @@ Where its members come from:
 - [[SideNode]] - code - bench/freeform_trial.h
 - [[a_3]] - code - bench/freeform_trial.h
 - [[after_1]] - code - bench/freeform_trial.h
-- [[b_2]] - code - bench/freeform_trial.h
+- [[b_3]] - code - bench/freeform_trial.h
 - [[band_2]] - code - bench/freeform_trial.h
 - [[band_3]] - code - bench/freeform_trial.h
 - [[before_1]] - code - bench/freeform_trial.h
-- [[centre_1]] - code - bench/freeform_trial.h
+- [[centre_2]] - code - bench/freeform_trial.h
 - [[child_3]] - code - bench/freeform_trial.h
 - [[child_4]] - code - bench/freeform_trial.h
-- [[count_8]] - code - bench/freeform_trial.h
+- [[count_9]] - code - bench/freeform_trial.h
 - [[first_7]] - code - bench/freeform_trial.h
 - [[hi_7]] - code - bench/freeform_trial.h
 - [[hi_8]] - code - bench/freeform_trial.h
@@ -38,7 +38,7 @@ Where its members come from:
 - [[side_nodes]] - code - bench/freeform_trial.h
 - [[sides_1]] - code - bench/freeform_trial.h
 - [[uint32_t_38]] - code
-- [[vector_54]] - code
+- [[vector_59]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,7 +48,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 267]]
 - 1 edge to [[_COMMUNITY_Community 277]]
 

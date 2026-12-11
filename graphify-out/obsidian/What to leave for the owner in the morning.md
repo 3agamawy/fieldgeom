@@ -1,12 +1,12 @@
 ---
 source_file: "docs/plans/VIEWER_FIXES.md"
 type: "document"
-community: "Community 250"
+community: "Community 72"
 location: "L223"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_72
 ---
 
 # What to leave for the owner in the morning
@@ -28,4 +28,4 @@ Open in VS Code: [docs/plans/VIEWER_FIXES.md:223](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[Plan the eleven fixes from the test of the web viewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_250
+#graphify/document #graphify/EXTRACTED #community/Community_72

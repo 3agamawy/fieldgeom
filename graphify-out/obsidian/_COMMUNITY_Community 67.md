@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 53
 ---
 
 # Community 67
 
-**Members:** 31 nodes
+**Members:** 53 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,37 +14,59 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-H()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-centre()_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-corners()_4]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-decide()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-face_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-faces_from()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-feet()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-is_open()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-on_patch()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-pad()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-parent_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-patch_near()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-pieces_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-ref_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-use_stays()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-uses_from()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-vote_stays()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-votes_from()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[dot-write()_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[Corners_4]] - code
-- [[FG_HD_6]] - code
-- [[FG_HD_7]] - code
-- [[Writer_2]] - code
-- [[centre_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[chunks()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[corner_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[grow()_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[half_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[low()_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[owners()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[u32]] - code - include/fieldgeom/brep/brick_tree.h
+- [[ABSplineFaceOfTooHighADegreeIsKeptAsTheBoxOfItsControlPoints]] - code
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
+- [[AFaceWithManyEdgesGivesTheSameAnswers]] - code
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
+- [[ALooseSeamWidensTheBoundOnlyNearIt]] - code
+- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
+- [[AnOpenShellIsNeverCertified]] - code
+- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
+- [[EveryTestModelIsPreparedInFull]] - code
+- [[Face_34]] - code
+- [[FaceCloud]] - code - tests/brep_support.h
+- [[FacePoint]] - code - tests/brep_support.h
+- [[InTrimAgreesWithTheSlowTest]] - code
+- [[Loop_4]] - code
+- [[LoopPoints]] - code - tests/brep_support.h
+- [[Model_30]] - code
+- [[NearestFace]] - code - tests/brep_support.h
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
+- [[SpecialPositionsKeepEveryPromise]] - code
+- [[Surface_24]] - code
+- [[TEST()_31]] - code - tests/face_set_test.cpp
+- [[TheBoxOfASolidReachesNoFartherThanTheSolid]] - code
+- [[TheContentIdNamesTheSolidAndNothingElse]] - code
+- [[TheFoldOfTheWedgeFallsBackToRays]] - code
+- [[TheHierarchyChangesNothing]] - code
+- [[Twin]] - code - tests/brep_support.h
+- [[chart()]] - code - tests/brep_support.h
+- [[cover_3]] - code - tests/brep_support.h
+- [[distance_7]] - code - tests/brep_support.h
+- [[face_33]] - code - tests/brep_support.h
+- [[face_35]] - code - tests/brep_support.h
+- [[face_cloud()]] - code - tests/brep_support.h
+- [[face_loops()]] - code - tests/brep_support.h
+- [[g_3]] - code - tests/brep_support.h
+- [[half_width()_1]] - code - tests/face_set_test.cpp
+- [[loop_points()]] - code - tests/brep_support.h
+- [[mt19937_64_13]] - code
+- [[nearest_face()]] - code - tests/brep_support.h
+- [[normal_6]] - code - tests/brep_support.h
+- [[on_edge]] - code - tests/brep_support.h
+- [[on_twin_surface()]] - code - tests/brep_support.h
+- [[other_3]] - code - tests/brep_support.h
+- [[point_10]] - code - tests/brep_support.h
+- [[points_16]] - code - tests/brep_support.h
+- [[root_9]] - code - tests/brep_support.h
+- [[solid_points()]] - code - tests/brep_support.h
+- [[surface_point()]] - code - tests/brep_support.h
+- [[to_boundary()]] - code - tests/brep_support.h
+- [[uint32_t_74]] - code
+- [[vector_109]] - code
+- [[winding()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,19 +76,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 66]]
-- 20 edges to [[_COMMUNITY_Community 39]]
-- 16 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 232]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-- 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 269]]
+- 19 edges to [[_COMMUNITY_Community 225]]
+- 11 edges to [[_COMMUNITY_Community 34]]
+- 8 edges to [[_COMMUNITY_Community 175]]
+- 8 edges to [[_COMMUNITY_Community 373]]
+- 7 edges to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Community 178]]
+- 4 edges to [[_COMMUNITY_Community 219]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 315]]
+- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 270]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[grow()_1]] - degree 35, connects to 5 communities
-- [[u32]] - degree 33, connects to 5 communities
-- [[dot-feet()]] - degree 10, connects to 3 communities
-- [[dot-pieces_of()]] - degree 9, connects to 3 communities
-- [[dot-use_stays()]] - degree 12, connects to 2 communities
+- [[TEST()_31]] - degree 44, connects to 9 communities
+- [[solid_points()]] - degree 14, connects to 8 communities
+- [[face_cloud()]] - degree 14, connects to 4 communities
+- [[FaceCloud]] - degree 11, connects to 4 communities
+- [[Twin]] - degree 11, connects to 4 communities

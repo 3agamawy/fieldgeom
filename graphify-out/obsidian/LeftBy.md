@@ -48,7 +48,7 @@ tags:
 - [[dot-operator+=()]] - `method` [EXTRACTED]
 - [[GpuUse]] - `contains` [EXTRACTED]
 - [[GpuUseLeftByoperator+=()]] - `references` [EXTRACTED]
-- [[box_10]] - `defines` [EXTRACTED]
+- [[box_9]] - `defines` [EXTRACTED]
 - [[count_left()]] - `references` [EXTRACTED]
 - [[dark]] - `defines` [EXTRACTED]
 - [[each()]] - `references` [EXTRACTED]
@@ -60,8 +60,8 @@ tags:
 - [[side_11]] - `defines` [EXTRACTED]
 - [[together]] - `defines` [EXTRACTED]
 - [[trim_1]] - `defines` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
-- [[unknown_4]] - `defines` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[unknown_3]] - `defines` [EXTRACTED]
 - [[wide_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

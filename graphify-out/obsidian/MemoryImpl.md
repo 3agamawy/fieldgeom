@@ -48,16 +48,16 @@ struct Memory::Impl {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_13]] - `references` [EXTRACTED]
+- [[Curve_11]] - `references` [EXTRACTED]
 - [[Kept]] - `contains` [EXTRACTED]
 - [[Split]] - `references` [EXTRACTED]
 - [[cuts_1]] - `defines` [EXTRACTED]
 - [[meets]] - `defines` [EXTRACTED]
 - [[mutex_13]] - `defines` [EXTRACTED]
-- [[mutex_7]] - `references` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[mutex_6]] - `references` [EXTRACTED]
+- [[string_68]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 - [[unordered_map_3]] - `references` [EXTRACTED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_278

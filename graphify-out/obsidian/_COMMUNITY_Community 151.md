@@ -1,11 +1,11 @@
 ---
 type: community
-members: 75
+members: 62
 ---
 
 # Community 151
 
-**Members:** 75 nodes
+**Members:** 62 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -31,64 +31,51 @@ Where its members come from:
 - [[ApexSide]] - code - src/brep/face_set_build.cpp
 - [[Builder_2]] - code - src/brep/face_set_build.cpp
 - [[CrossingSearch]] - code - src/brep/face_set_build.cpp
+- [[Dir2]] - code - include/fieldgeom/brep/kernel.h
 - [[E8 an edge keeps its own reason and its face says an edge of it ...; the test on real files adds up the faces not evaluated by reason]] - rationale - docs/DECISIONS.md
 - [[Edge_5]] - code
-- [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - rationale - docs/DECISIONS.md
 - [[Face_4]] - code
-- [[FaceSet_4]] - code
+- [[FaceSet_5]] - code
 - [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
 - [[FaceSetbuild_with()]] - code - src/brep/face_set_build.cpp
-- [[Model_7]] - code
-- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
-- [[NearEdges]] - code - src/brep/face_set_build.cpp
-- [[Nearest_3]] - code
-- [[Node_6]] - code
-- [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
+- [[Model_6]] - code
+- [[Node_7]] - code
 - [[TrimUse]] - code - src/brep/face_set_data.h
-- [[Two defects were found by the check on real files and fixed, each with a test of its own]] - concept - docs/reports/P2.md
 - [[along]] - code - src/brep/face_set_data.h
 - [[apex_side()]] - code - src/brep/face_set_build.cpp
 - [[arc_between()]] - code - src/brep/face_set_build.cpp
 - [[box_]] - code - src/brep/face_set_build.cpp
+- [[c_1]] - code - include/fieldgeom/brep/kernel.h
 - [[clear]] - code - src/brep/face_set_build.cpp
 - [[corner_middle()]] - code - src/brep/face_set_build.cpp
 - [[edge_6]] - code - src/brep/face_set_data.h
 - [[edge_box()]] - code - src/brep/face_set_build.cpp
-- [[edge_gap]] - code - include/fieldgeom/brep/check.h
 - [[edge_of]] - code - src/brep/face_set_build.cpp
 - [[edge_why]] - code - src/brep/face_set_build.cpp
 - [[exact__1]] - code - src/brep/face_set_build.cpp
-- [[extent_max]] - code - include/fieldgeom/brep/check.h
-- [[extent_min]] - code - include/fieldgeom/brep/check.h
 - [[face_box()]] - code - src/brep/face_set_build.cpp
 - [[face_gap()]] - code - src/brep/face_set_build.cpp
 - [[face_set_build.cpp]] - code - src/brep/face_set_build.cpp
 - [[faces__2]] - code - src/brep/face_set_build.cpp
 - [[grow()]] - code - src/brep/face_set_build.cpp
 - [[grown()]] - code - src/brep/face_set_build.cpp
-- [[has_extent]] - code - include/fieldgeom/brep/check.h
 - [[in_2]] - code - src/brep/face_set_build.cpp
+- [[inflate()]] - code - include/fieldgeom/core/ivec.h
 - [[leaves_]] - code - src/brep/face_set_build.cpp
 - [[make_stretch()]] - code - src/brep/face_set_build.cpp
-- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
-- [[near_4]] - code - src/brep/face_set_build.cpp
 - [[on_exact_]] - code - src/brep/face_set_build.cpp
 - [[on_faces_]] - code - src/brep/face_set_build.cpp
-- [[only]] - code - include/fieldgeom/brep/bezier.h
 - [[prepare_torus()]] - code - src/brep/face_set_build.cpp
 - [[ref()_1]] - code - src/brep/face_set_build.cpp
-- [[shared_ptr_11]] - code
+- [[s_1]] - code - include/fieldgeom/brep/kernel.h
+- [[shared_ptr_12]] - code
 - [[size_]] - code - src/brep/face_set_build.cpp
-- [[size_t_9]] - code
-- [[solids_3]] - code - include/fieldgeom/brep/check.h
-- [[string_20]] - code
+- [[size_t_12]] - code
+- [[string_24]] - code
 - [[travel()]] - code - src/brep/face_set_build.cpp
-- [[uint32_t_15]] - code
-- [[vector_26]] - code
+- [[uint32_t_16]] - code
+- [[vector_27]] - code
 - [[vertex_bad]] - code - src/brep/face_set_build.cpp
-- [[vertex_gap]] - code - include/fieldgeom/brep/check.h
-- [[way_1]] - code - include/fieldgeom/brep/bezier.h
-- [[ways]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -98,45 +85,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 12]]
-- 15 edges to [[_COMMUNITY_Community 322]]
+- 18 edges to [[_COMMUNITY_Community 322]]
+- 18 edges to [[_COMMUNITY_Community 12]]
 - 15 edges to [[_COMMUNITY_Community 141]]
 - 10 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 185]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 301]]
-- 4 edges to [[_COMMUNITY_Community 32]]
+- 8 edges to [[_COMMUNITY_Community 373]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 301]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 6]]
 - 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 61]]
 - 3 edges to [[_COMMUNITY_Community 153]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 129]]
+- 3 edges to [[_COMMUNITY_Community 55]]
 - 3 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 201]]
-- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 56]]
 - 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 241]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 356]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 353]]
-- 1 edge to [[_COMMUNITY_Community 311]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 230]]
+- 1 edge to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 356]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[face_set_build.cpp]] - degree 41, connects to 9 communities
-- [[FaceSetbuild_with()]] - degree 17, connects to 5 communities
-- [[ModelCheck]] - degree 16, connects to 5 communities
+- [[face_set_build.cpp]] - degree 41, connects to 12 communities
+- [[inflate()]] - degree 11, connects to 7 communities
+- [[FaceSetbuild_with()]] - degree 17, connects to 6 communities
 - [[apex_side()]] - degree 13, connects to 5 communities
 - [[dot-is_finite()]] - degree 8, connects to 5 communities

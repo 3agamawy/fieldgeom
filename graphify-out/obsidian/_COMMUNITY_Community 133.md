@@ -27,14 +27,14 @@ Where its members come from:
 - [[grid_level]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[nodes_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[patches_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[scale_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[scale_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[side_6]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[slack]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[words]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_4]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[x_5]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[x_6]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[y_4]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_5]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[z_4]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[z_5]] - code - include/fieldgeom/brep/brick_kernel.h
 

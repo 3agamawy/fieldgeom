@@ -35,9 +35,9 @@ struct Cell {
 - [[near_count]] - `defines` [EXTRACTED]
 - [[size_4]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
-- [[x_14]] - `defines` [EXTRACTED]
-- [[y_11]] - `defines` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[x_15]] - `defines` [EXTRACTED]
+- [[y_12]] - `defines` [EXTRACTED]
 - [[z_11]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

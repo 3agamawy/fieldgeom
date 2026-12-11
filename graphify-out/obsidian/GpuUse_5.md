@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 200"
+community: "Community 171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_171
 ---
 
 # GpuUse
@@ -17,8 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-get()_3]] - `references` [EXTRACTED]
-- [[GpuEvaluatoruse()]] - `references` [EXTRACTED]
-- [[impl__1]] - `references` [EXTRACTED]
+- [[gpu_json()]] - `references` [EXTRACTED]
+- [[slice_pack()]] - `references` [EXTRACTED]
+- [[surface_pack()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_171

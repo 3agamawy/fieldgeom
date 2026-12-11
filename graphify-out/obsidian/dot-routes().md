@@ -94,9 +94,9 @@ tags:
 
 ## Connections
 - [[dot-Impl()_1]] - `calls` [EXTRACTED]
-- [[dot-close()_1]] - `calls` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
 - [[dot-deviation()]] - `calls` [EXTRACTED]
-- [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[dot-drop()_2]] - `calls` [EXTRACTED]
 - [[dot-face()_5]] - `calls` [EXTRACTED]
 - [[dot-find()_8]] - `calls` [EXTRACTED]
 - [[dot-guard()]] - `calls` [EXTRACTED]

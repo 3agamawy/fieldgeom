@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 77"
+community: "Community 282"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_282
 ---
 
 # has_face
@@ -26,4 +26,4 @@ in [[scene.h]] · [include/fieldgeom/api/scene.h:148](vscode://file/C:/Users/3ag
 ## Connections
 - [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_282

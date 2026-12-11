@@ -97,8 +97,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:178](vscode://file/C:/Users/3agamawy
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Leaf_6]] - `references` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[grown()_2]] - `calls` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
-- [[unit()_2]] - `calls` [INFERRED]
+- [[unit()_6]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

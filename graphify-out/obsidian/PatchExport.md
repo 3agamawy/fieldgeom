@@ -125,7 +125,7 @@ class PatchExport {
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[Pieces]] - `references` [EXTRACTED]
-- [[Range_3]] - `contains` [EXTRACTED]
+- [[Range_4]] - `contains` [EXTRACTED]
 - [[Stretch2]] - `contains` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_side_]] - `defines` [EXTRACTED]
@@ -163,8 +163,8 @@ class PatchExport {
 - [[size_t_31]] - `references` [EXTRACTED]
 - [[solid_]] - `defines` [EXTRACTED]
 - [[steepest_]] - `defines` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 - [[uneven_]] - `defines` [EXTRACTED]
-- [[vector_59]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

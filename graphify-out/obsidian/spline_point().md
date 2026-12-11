@@ -47,7 +47,7 @@ def spline_point(data, t):
 
 ## Connections
 - [[De Boor's scheme. A parameter beyond the range continues from the curve's other…]] - `rationale_for` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Clock_10]] - code - bench/draw_check.cpp
-- [[draw_check.cpp]] - code - bench/draw_check.cpp
-- [[main()_9]] - code - bench/draw_check.cpp
-- [[since()_7]] - code - bench/draw_check.cpp
-- [[time_point_5]] - code
+- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
+- [[array_9]] - code
+- [[hash_1]] - code - include/fieldgeom/graph/graph.h
+- [[hex_of()]] - code - src/graph/shape.cpp
+- [[uint8_t_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 201]]
-- 2 edges to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[draw_check.cpp]] - degree 12, connects to 4 communities
+- [[ResourceId]] - degree 9, connects to 4 communities
+- [[hex_of()]] - degree 4, connects to 3 communities

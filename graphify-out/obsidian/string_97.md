@@ -27,7 +27,7 @@ tags:
 - [[label()_1]] - `references` [EXTRACTED]
 - [[node_text()_1]] - `references` [EXTRACTED]
 - [[spaced()]] - `references` [EXTRACTED]
-- [[text_of()_3]] - `references` [EXTRACTED]
+- [[text_of()_2]] - `references` [EXTRACTED]
 - [[write_json()]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `references` [EXTRACTED]
 

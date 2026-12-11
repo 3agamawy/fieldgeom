@@ -63,7 +63,7 @@ std::vector<Result> run_benchmarks(const Registry& registry, const Options& opti
 - [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - `implements` [INFERRED]
 - [[Options]] - `references` [EXTRACTED]
 - [[Registry]] - `references` [EXTRACTED]
-- [[Result_4]] - `references` [EXTRACTED]
+- [[Result_5]] - `references` [EXTRACTED]
 - [[T5 benchmarks use an in-house harness with JSON output]] - `rationale_for` [INFERRED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `calls` [EXTRACTED]

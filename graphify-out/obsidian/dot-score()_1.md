@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L699"
+location: "L871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:699](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:699)
+`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:871](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:871)
 
 ```text
   bool score(std::span<const Ball> body, const Poses& poses, float tolerance,
@@ -71,10 +71,8 @@ tags:
         }
         const Again again = none_again(some);
         const Looks looks{saved_.data(), again_count_.data() + 1};
-        const auto quick = with && places_ == 0 ? score_poses<kDesigns, false>
-                           : with               ? score_poses<kSolidsAndDesigns, false>
-                           : alone_             ? score_poses<kAloneSolid, false>
-                                                : score_poses<kSolids, false>;
+        const auto quick =
+            freeform_ ? score_of<false, true>(with) : score_of<false, false>(with);
         quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
                                              again, looks, 0U, some, static_cast<unsigned>(first),
                                              tolerance, board, said_.data());
@@ -89,16 +87,18 @@ tags:
                                                    said_.data());
           });
         }
-        const auto fine = with && places_ == 0 ? score_poses<kDesigns, true>
-                          : with               ? score_poses<kSolidsAndDesigns, true>
-                          : alone_             ? score_poses<kAloneSolid, true>
-                                               : score_poses<kSolids, true>;
+        const auto fine = freeform_ ? score_of<true, true>(with) : score_of<true, false>(with);
         in_pieces(again.count, 1U << 14, [&](unsigned from, unsigned n_again) {
           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
                                                  again, looks, from, n_again,
                                                  static_cast<unsigned>(first), tolerance, board,
+                                                 said_.data());
+        });
+        keep_nearest<<<(some + 127U) / 128U, 128>>>(there, base, some, board, said_.data());
+        run_.check(cudaGetLastError());
+        run_.check(cudaDeviceSynchronize());
 ```
-*… 28 more lines: [src/gpu/brick_engine.cu:699-806](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:699)*
+*… 23 more lines: [src/gpu/brick_engine.cu:871-973](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:871)*
 <!-- context:end -->
 
 ## Connections
@@ -109,6 +109,7 @@ tags:
 - [[dot-none_again()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
 - [[dot-put()_4]] - `calls` [INFERRED]
+- [[dot-score_of()]] - `calls` [EXTRACTED]
 - [[dot-solids()_1]] - `calls` [EXTRACTED]
 - [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
@@ -117,13 +118,16 @@ tags:
 - [[Open]] - `references` [EXTRACTED]
 - [[Poses_2]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
+- [[TEST()_26]] - `calls` [INFERRED]
 - [[TakePoses]] - `references` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
+- [[merge()]] - `calls` [INFERRED]
 - [[ordered()]] - `calls` [EXTRACTED]
+- [[simulate()]] - `calls` [INFERRED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[span_3]] - `references` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[span_2]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

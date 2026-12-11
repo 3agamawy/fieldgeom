@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 54"
+community: "Community 275"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_275
 ---
 
 # JobProgress
@@ -33,7 +33,7 @@ struct JobProgress {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[fraction]] - `defines` [EXTRACTED]
 - [[stage]] - `defines` [EXTRACTED]
-- [[state_9]] - `defines` [EXTRACTED]
-- [[string_63]] - `references` [EXTRACTED]
+- [[state_7]] - `defines` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_275

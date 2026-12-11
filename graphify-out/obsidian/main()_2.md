@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/main.cpp"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 169"
-location: "L13"
+community: "Community 199"
+location: "L1865"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_199
 ---
 
 # main()
@@ -14,27 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgmain.cpp]] · [apps/fg/main.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/main.cpp:13)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1865](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1865)
 
-```cpp
-int main(int argc, char** argv) {
-#ifdef _WIN32
-  // Reports are the same bytes on every platform: no translation of line ends.
-  _setmode(_fileno(stdout), _O_BINARY);
-#endif
-  std::vector<std::string> args;
-  for (int i = 1; i < argc; ++i) args.emplace_back(argv[i]);
-  std::string out;
-  std::string err;
-  const int code = fg::cli::run(args, out, err);
-  std::fwrite(out.data(), 1, out.size(), stdout);
-  std::fwrite(err.data(), 1, err.size(), stderr);
-  return code;
-}
+```python
+def main(argv):
+    if len(argv) != 2:
+        sys.exit('usage: gen_step_fixtures.py <output directory>')
+    os.makedirs(argv[1], exist_ok=True)
+    out = Out(argv[1])
+    write_parts(out)
+    write_assembly(out, 'assembly_nauo.stp', 'nauo')
+    write_assembly(out, 'assembly_mapped.stp', 'mapped')
+    write_assembly(out, 'assembly_swapped.stp', 'nauo', swapped=True)
+    write_assembly(out, 'assembly_cycle.stp', 'nauo', cycle=True)
+    out.finish()
+    print('%d files written to %s' % (out.count, argv[1]))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[fgmain.cpp]] - `contains` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [INFERRED]
+- [[Out]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[os]] - `calls` [EXTRACTED]
+- [[sys]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_199

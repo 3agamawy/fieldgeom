@@ -32,11 +32,11 @@ struct Edge {
 - [[array_10]] - `references` [EXTRACTED]
 - [[c0]] - `defines` [EXTRACTED]
 - [[c1_1]] - `defines` [EXTRACTED]
-- [[curve_16]] - `defines` [EXTRACTED]
-- [[t0_6]] - `defines` [EXTRACTED]
-- [[t1_5]] - `defines` [EXTRACTED]
+- [[curve_15]] - `defines` [EXTRACTED]
+- [[t0_5]] - `defines` [EXTRACTED]
+- [[t1_4]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
+- [[uint32_t_31]] - `references` [EXTRACTED]
 - [[use_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 301"
+community: "Community 117"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_117
 ---
 
 # brep/check.cpp
@@ -727,12 +727,12 @@ Recent commits:
 - [[distance_to()]] - `contains` [EXTRACTED]
 - [[join_vertices()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[number()]] - `contains` [EXTRACTED]
+- [[number()_1]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[parameter_of()]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[planar_area()]] - `contains` [EXTRACTED]
-- [[point_at()_1]] - `contains` [EXTRACTED]
+- [[point_at()]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
@@ -740,4 +740,4 @@ Recent commits:
 - [[utility]] - `imports` [EXTRACTED]
 - [[valid()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_117

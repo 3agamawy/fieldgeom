@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 373"
-location: "L39"
+community: "Community 9"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/Community_9
 ---
 
 # point
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:39)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:134](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:134)
 
 ```cpp
-  double distance = 0.0;  // to the element, or less
-  Vec3 point;             // the nearest point of the element
+  Vec3 point;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen]] - `defines` [EXTRACTED]
+- [[Vertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/EXTRACTED #community/Community_9

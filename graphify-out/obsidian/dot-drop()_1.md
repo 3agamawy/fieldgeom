@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 122"
-location: "L708"
+community: "Community 89"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_89
 ---
 
 # .drop()
@@ -14,23 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::drop` · in [[service.cpp]] · [apps/service/service.cpp:708](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:708)
+`fg::gpu::OnCard::Array::drop` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:172](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:172)
 
-```cpp
-  std::string drop(const std::shared_ptr<Work>& work) {
-    work->job().cancel();
-    const std::lock_guard<std::mutex> lock(mutex);
-    works.erase(work->id);
-    return "{}";
-  }
+```text
+    void drop() {
+      if (range_.at != 0) {
+        run_->close(range_);
+      } else {
+        run_->give_back(data_, room_ * sizeof(T));
+      }
+      data_ = nullptr;
+      room_ = 0;
+    }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-routes()]] - `calls` [EXTRACTED]
-- [[Work]] - `references` [EXTRACTED]
-- [[impl_]] - `method` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[dot-close()_1]] - `calls` [INFERRED]
+- [[dot-give_back()_1]] - `calls` [INFERRED]
+- [[dot-resize()_1]] - `calls` [EXTRACTED]
+- [[dot-~Array()]] - `calls` [EXTRACTED]
+- [[Array]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_89

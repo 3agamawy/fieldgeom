@@ -43,6 +43,6 @@ bool hex_to(std::string_view text, ResourceId& id) {
 - [[dot-node()]] - `calls` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

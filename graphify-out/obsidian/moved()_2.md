@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 190"
-location: "L51"
+community: "Community 178"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_178
 ---
 
 # moved()
@@ -14,19 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:51)
+in [[brep_support.h]] · [tests/brep_support.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:65)
 
 ```cpp
-Control moved(const Control& c, const Vec3& by) {
-  return {c.x + c.w * by.x, c.y + c.w * by.y, c.z + c.w * by.z, c.w};
+inline NodeId moved(Graph& g, NodeId n, Vec3 by) {
+  return g.add(Kind::Transform, {n}, {by.x, by.y, by.z});
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Control]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_24]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[from_extrusion()]] - `calls` [EXTRACTED]
-- [[patch.cpp]] - `contains` [EXTRACTED]
+- [[box_between()]] - `calls` [EXTRACTED]
+- [[brep_support.h]] - `contains` [EXTRACTED]
+- [[part_twin()]] - `calls` [INFERRED]
+- [[twin_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_178

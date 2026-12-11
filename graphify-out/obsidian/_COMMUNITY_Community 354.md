@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 56
 ---
 
 # Community 354
 
-**Members:** 46 nodes
+**Members:** 56 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,18 +20,19 @@ Where its members come from:
 - [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - code
 - [[ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide]] - code
 - [[As]] - code - tests/patch_test.cpp
+- [[BSplineSurface]] - code - include/fieldgeom/brep/model.h
 - [[Body]] - code - tests/patch_test.cpp
 - [[ExactSolidsThatOverlapOrTouchThemselvesAreFoundWhenEverySolidIsChecked]] - code
-- [[Face_30]] - code
-- [[FaceSet_17]] - code
+- [[Face_24]] - code
+- [[FaceSet_16]] - code
 - [[FreeformTwin]] - code - tests/patch_test.cpp
 - [[GivesTheDistancesOfTheExactSolid]] - code
-- [[Model_26]] - code
+- [[Model_24]] - code
 - [[Patch_8]] - code
 - [[PiecesThatOverlapAreOneBody]] - code
 - [[Splines]] - code - tests/patch_test.cpp
 - [[Swept]] - code - tests/patch_test.cpp
-- [[TEST()_26]] - code - tests/patch_test.cpp
+- [[TEST()_23]] - code - tests/patch_test.cpp
 - [[TEST_P()_2]] - code - tests/patch_test.cpp
 - [[TestWithParamconst char]] - code
 - [[TheCrossingsOfARayAreCountedAndCertain]] - code
@@ -42,24 +43,33 @@ Where its members come from:
 - [[basis()_1]] - code - tests/patch_test.cpp
 - [[boundary_2]] - code - tests/patch_test.cpp
 - [[brute()]] - code - tests/patch_test.cpp
-- [[cover_3]] - code - tests/patch_test.cpp
+- [[by_definition()]] - code - tests/patch_test.cpp
+- [[cover_1]] - code - tests/patch_test.cpp
+- [[degree_u]] - code - include/fieldgeom/brep/model.h
+- [[degree_v]] - code - include/fieldgeom/brep/model.h
 - [[draw()_1]] - code - tests/patch_test.cpp
 - [[expect_body()]] - code - tests/patch_test.cpp
 - [[expect_bricks()]] - code - tests/patch_test.cpp
-- [[function_8]] - code
+- [[full_tier()]] - code - tests/brep_support.h
+- [[function_9]] - code
 - [[inner]] - code - tests/patch_test.cpp
-- [[mt19937_64_11]] - code
+- [[knots_u]] - code - include/fieldgeom/brep/model.h
+- [[knots_v]] - code - include/fieldgeom/brep/model.h
+- [[mt19937_64_10]] - code
+- [[points_9]] - code - include/fieldgeom/brep/model.h
 - [[rewrite()]] - code - tests/patch_test.cpp
-- [[shared_ptr_28]] - code
+- [[rows]] - code - include/fieldgeom/brep/model.h
+- [[shared_ptr_27]] - code
 - [[sheet()]] - code - tests/patch_test.cpp
-- [[size_t_41]] - code
+- [[size_t_40]] - code
 - [[some_knots()]] - code - tests/patch_test.cpp
-- [[string_86]] - code
+- [[string_87]] - code
 - [[to_points()]] - code - tests/patch_test.cpp
 - [[two_boxes()]] - code - tests/patch_test.cpp
-- [[uint32_t_62]] - code
-- [[vector_84]] - code
+- [[uint32_t_65]] - code
+- [[vector_88]] - code
 - [[wavy_block()]] - code - tests/patch_test.cpp
+- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,28 +79,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 275]]
+- 19 edges to [[_COMMUNITY_Community 225]]
+- 7 edges to [[_COMMUNITY_Community 373]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 9]]
 - 3 edges to [[_COMMUNITY_Community 322]]
-- 3 edges to [[_COMMUNITY_Community 222]]
-- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 242]]
 
 ## Top bridge nodes
-- [[TEST()_26]] - degree 25, connects to 8 communities
+- [[full_tier()]] - degree 13, connects to 9 communities
+- [[TEST()_23]] - degree 25, connects to 6 communities
+- [[BSplineSurface]] - degree 17, connects to 5 communities
 - [[expect_bricks()]] - degree 12, connects to 5 communities
-- [[TEST_P()_2]] - degree 9, connects to 4 communities
 - [[brute()]] - degree 6, connects to 4 communities
-- [[two_boxes()]] - degree 5, connects to 3 communities

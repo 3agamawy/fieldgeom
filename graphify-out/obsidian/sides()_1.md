@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 66"
-location: "L937"
+location: "L938"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:937](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:937)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:938](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:938)
 
 ```cpp
 // The side of every cell that the surface does not enter. First the cell is asked itself, at up to
 // 27 points. A cell that cannot tell takes the side of a neighbour: no surface lies between two
 // such cells that touch. Beside freeform faces asking is slow, so there a cell is asked at its
 // centre only, and at all the points if its neighbours cannot tell either.
-template <class Exec>
-void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool freeform) {
+template <bool kPatches, class Exec>
+void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree) {
   const u32 n = tree.cell_count;
   typename Exec::template Array<u32> one(run), two(run), changed_(run);
   u32* now = one.resize(n);
@@ -35,10 +35,10 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool
     return;
   }
   for (const bool first : {true, false}) {
-    if (!first && !freeform) {
+    if (!first && !kPatches) {
       break;
     }
-    const int most = first && freeform ? 1 : 27;
+    const int most = first && kPatches ? 1 : 27;
     run(n, [=] FG_STEP(u32 i) {
       if (first) {
         now[i] = 0;
@@ -52,7 +52,7 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool
         const V3 p{half * static_cast<float>((k + 1) % 3 - 1),
                    half * static_cast<float>((k / 3 + 1) % 3 - 1),
                    half * static_cast<float>((k / 9 + 1) % 3 - 1)};
-        const Answer a = evaluate(view, cells[i], p);
+        const Answer a = evaluate<kPatches>(view, cells[i], p);
         if (a.state == kCertified && size(a.value) > a.bound + view.slack) {
           told = a.value > 0.0F ? 1U * kOutside : 1U * kInside;
         }
@@ -103,7 +103,7 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree, bool
 ## Connections
 - [[Plan]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
-- [[View_15]] - `references` [EXTRACTED]
+- [[View_16]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `calls` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [INFERRED]

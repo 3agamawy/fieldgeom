@@ -31,6 +31,6 @@ in [[service.cpp]] · [apps/service/service.cpp:113](vscode://file/C:/Users/3aga
 - [[dot-solid()_2]] - `calls` [EXTRACTED]
 - [[Model_2]] - `method` [EXTRACTED]
 - [[Scene_3]] - `references` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 282"
-location: "L99"
+community: "Community 195"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_195
 ---
 
 # map
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:99)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:52)
 
 ```cpp
-    Inst rep = kNoInst;         // the first representation that lists it
-    Inst map = kNoInst;         // its REPRESENTATION_MAP
+  std::vector<fg::prim::formula::Active> map;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Mapped]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_282
+#graphify/code #graphify/EXTRACTED #community/Community_195

@@ -53,13 +53,15 @@ Tally compare(const std::string& name, const Bricks& b, const std::vector<Vec3>&
       fail("the reference does not know this point");
       continue;
     }
-    // What the reference adds for the gaps of the file is the same on both sides.
-    const double own = std::max(0.0, s.value.rad() - b.slack);
-    const double off = std::fabs(static_cast<double>(a.value) - s.value.mid());
+    // What the reference adds for the gaps of the file (s.gaps: those of the faces near the point)
+    // is the same on both sides. Of a point that those gaps put on the surface it gives the
+    // largest distance only.
     const bool one_sided = s.sign_by == fg::brep::SignBy::Surface;
+    const double own = one_sided ? 0.0 : std::max(0.0, s.value.rad() - s.gaps);
+    const double off = std::fabs(static_cast<double>(a.value) - s.value.mid());
     const double size_off =
         std::fabs(std::fabs(static_cast<double>(a.value)) -
-                  (one_sided ? std::max(0.0, s.value.hi() - b.slack) : std::fabs(s.value.mid())));
+                  (one_sided ? std::max(0.0, s.value.hi() - s.gaps) : std::fabs(s.value.mid())));
     const double error = one_sided ? size_off : off;
     // Where the edges of a file miss each other, a spot as small as the gap is inside a face by
     // one rule and outside it by another. The two may then differ by what the gaps allow.
@@ -85,11 +87,11 @@ Tally compare(const std::string& name, const Bricks& b, const std::vector<Vec3>&
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[Tally_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

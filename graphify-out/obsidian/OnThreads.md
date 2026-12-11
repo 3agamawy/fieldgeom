@@ -20,6 +20,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:636](vscode://file/C:/User
 // Runs the steps of brick_tree.h on the processor's threads.
 class OnThreads {
  public:
+  static constexpr std::uint64_t kFaces = 1U << 20;  // at once (brick_tree.h)
   template <class T>
   class Array {
    public:
@@ -96,9 +97,8 @@ class OnThreads {
     return *at;
   }
   template <class T>
-  std::vector<T> copy(const T* at, std::size_t n) const {
 ```
-*… 40 more lines: [src/brep/bricks_build.cpp:635-754](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:635)*
+*… 41 more lines: [src/brep/bricks_build.cpp:635-755](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:635)*
 <!-- context:end -->
 
 ## Connections
@@ -117,19 +117,20 @@ class OnThreads {
 - [[busy_]] - `defines` [EXTRACTED]
 - [[condition_variable]] - `references` [EXTRACTED]
 - [[done_]] - `defines` [EXTRACTED]
-- [[function_8]] - `references` [EXTRACTED]
+- [[function_9]] - `references` [EXTRACTED]
 - [[job_]] - `defines` [EXTRACTED]
-- [[mutex_6]] - `references` [EXTRACTED]
+- [[kFaces]] - `defines` [EXTRACTED]
+- [[mutex_5]] - `references` [EXTRACTED]
 - [[mutex__7]] - `defines` [EXTRACTED]
 - [[pool_]] - `defines` [EXTRACTED]
 - [[round__1]] - `defines` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
+- [[size_t_43]] - `references` [EXTRACTED]
 - [[start_]] - `defines` [EXTRACTED]
 - [[stop_]] - `defines` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
 - [[thread_1]] - `references` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 - [[why__2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

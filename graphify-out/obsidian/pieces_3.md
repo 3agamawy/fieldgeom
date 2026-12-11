@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 224"
-location: "L46"
+community: "Community 235"
+location: "L1069"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_235
 ---
 
 # pieces
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:46)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1069](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1069)
 
 ```cpp
-  std::size_t pieces = 0;
+  // The freeform faces (brick_patch.h).
+  std::vector<Piece> pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_3]] - `defines` [EXTRACTED]
+- [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_235

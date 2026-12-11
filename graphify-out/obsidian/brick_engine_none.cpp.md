@@ -69,9 +69,9 @@ Opening comment:
 
 ## Connections
 - [[BrickEnginebuild()]] - `contains` [EXTRACTED]
-- [[BrickEnginecreate()]] - `contains` [EXTRACTED]
-- [[BrickEngineempty()]] - `contains` [EXTRACTED]
-- [[BrickEnginejoin()]] - `contains` [EXTRACTED]
+- [[BrickEnginecreate()_1]] - `contains` [EXTRACTED]
+- [[BrickEngineempty()_1]] - `contains` [EXTRACTED]
+- [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[devices()]] - `contains` [EXTRACTED]
 - [[free_memory()]] - `contains` [EXTRACTED]

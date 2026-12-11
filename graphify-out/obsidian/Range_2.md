@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 210"
-location: "L81"
+community: "Community 190"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/Community_190
 ---
 
 # Range
@@ -14,24 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::Range` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:81)
+in [[patch.cpp]] · [src/brep/patch.cpp:284](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:284)
 
 ```cpp
-  // A product of two derivatives: its value in the middle, the most it can differ from that, and
-  // how much of that goes with s and with t.
-  struct Range {
-    double middle = 0.0;
-    double off = 0.0;
-    double with[2] = {0.0, 0.0};
-  };
+struct Range {
+  double lo = kInf;
+  double hi = -kInf;
+  void add(double v) {
+    lo = std::min(lo, v);
+    hi = std::max(hi, v);
+  }
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-product()_1]] - `references` [EXTRACTED]
-- [[PatchExport_1]] - `contains` [EXTRACTED]
-- [[middle_1]] - `defines` [EXTRACTED]
-- [[off_2]] - `defines` [EXTRACTED]
-- [[with]] - `defines` [EXTRACTED]
+- [[dot-add()_6]] - `method` [EXTRACTED]
+- [[hi_5]] - `defines` [EXTRACTED]
+- [[lo_5]] - `defines` [EXTRACTED]
+- [[patch.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_210
+#graphify/code #graphify/EXTRACTED #community/Community_190

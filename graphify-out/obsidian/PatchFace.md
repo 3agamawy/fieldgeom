@@ -177,6 +177,6 @@ class PatchFace {
 - [[sides_]] - `defines` [EXTRACTED]
 - [[uint32_t_27]] - `references` [EXTRACTED]
 - [[uint8_t_9]] - `references` [EXTRACTED]
-- [[vector_100]] - `references` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

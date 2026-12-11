@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 89"
-location: "L202"
+community: "Community 131"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_131
 ---
 
 # .empty()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::empty` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:202](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:202)
+`fg::gpu::OnCard::empty` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:294](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:294)
 
 ```text
   void empty() {
@@ -30,9 +30,10 @@ tags:
 ## Connections
 - [[dot-make()_1]] - `calls` [INFERRED]
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
+- [[dot-stretch()_2]] - `calls` [EXTRACTED]
 - [[dot-swap()_1]] - `calls` [EXTRACTED]
 - [[dot-take()_5]] - `calls` [EXTRACTED]
 - [[dot-~OnCard()]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_131

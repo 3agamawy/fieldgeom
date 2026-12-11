@@ -33,9 +33,9 @@ Where its members come from:
 - [[dot-up()]] - code - src/brep/patch_pieces.cpp
 - [[dot-values()]] - code - src/brep/patch_pieces.cpp
 - [[Cubic_1]] - code - src/brep/patch_pieces.cpp
-- [[Leaf_12]] - code
+- [[Leaf_13]] - code
 - [[PatchExport]] - code - src/brep/patch_pieces.cpp
-- [[Range_3]] - code - src/brep/patch_pieces.cpp
+- [[Range_4]] - code - src/brep/patch_pieces.cpp
 - [[Stretch2]] - code - src/brep/patch_pieces.cpp
 - [[at_side_]] - code - src/brep/patch_pieces.cpp
 - [[at_u_]] - code - src/brep/patch_pieces.cpp
@@ -61,7 +61,7 @@ Where its members come from:
 - [[kUneven_1]] - code - src/brep/patch_pieces.cpp
 - [[leaf_]] - code - src/brep/patch_pieces.cpp
 - [[mid__1]] - code - src/brep/patch_pieces.cpp
-- [[middle_2]] - code - src/brep/patch_pieces.cpp
+- [[middle_1]] - code - src/brep/patch_pieces.cpp
 - [[off_4]] - code - src/brep/patch_pieces.cpp
 - [[over_]] - code - src/brep/patch_pieces.cpp
 - [[poles_]] - code - src/brep/patch_pieces.cpp
@@ -76,13 +76,13 @@ Where its members come from:
 - [[solid_]] - code - src/brep/patch_pieces.cpp
 - [[span_19]] - code
 - [[steepest_]] - code - src/brep/patch_pieces.cpp
-- [[u0_2]] - code - src/brep/patch_pieces.cpp
+- [[u0_3]] - code - src/brep/patch_pieces.cpp
 - [[u1_2]] - code - src/brep/patch_pieces.cpp
-- [[uint32_t_42]] - code
+- [[uint32_t_45]] - code
 - [[uneven_]] - code - src/brep/patch_pieces.cpp
-- [[v0_5]] - code - src/brep/patch_pieces.cpp
-- [[v1_5]] - code - src/brep/patch_pieces.cpp
-- [[vector_59]] - code
+- [[v0_4]] - code - src/brep/patch_pieces.cpp
+- [[v1_4]] - code - src/brep/patch_pieces.cpp
+- [[vector_64]] - code
 - [[with_1]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -93,10 +93,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 373]]
 - 5 edges to [[_COMMUNITY_Community 56]]
 - 3 edges to [[_COMMUNITY_Community 260]]
-- 2 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 301]]
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 157]]

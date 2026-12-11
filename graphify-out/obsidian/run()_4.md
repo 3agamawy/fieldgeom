@@ -29,7 +29,7 @@ Ran run(const std::vector<std::string>& args) {
 - [[Ran]] - `references` [EXTRACTED]
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_54]] - `references` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
+- [[vector_75]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_289

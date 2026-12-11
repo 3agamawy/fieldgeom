@@ -88,7 +88,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[number_at()]] - `calls` [EXTRACTED]
 - [[read_file()_3]] - `calls` [EXTRACTED]
 - [[run()_4]] - `calls` [EXTRACTED]
-- [[scene_17]] - `calls` [EXTRACTED]
+- [[scene_16]] - `calls` [EXTRACTED]
 - [[shape()_1]] - `calls` [EXTRACTED]
 - [[unbase64()]] - `calls` [EXTRACTED]
 - [[without_a_box()]] - `calls` [EXTRACTED]

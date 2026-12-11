@@ -41,11 +41,11 @@ struct Edge {
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[curve_19]] - `defines` [EXTRACTED]
 - [[same_sense_1]] - `defines` [EXTRACTED]
-- [[source_9]] - `defines` [EXTRACTED]
+- [[source_6]] - `defines` [EXTRACTED]
 - [[t0_7]] - `defines` [EXTRACTED]
 - [[t1_6]] - `defines` [EXTRACTED]
-- [[uint32_t_80]] - `references` [EXTRACTED]
-- [[v0_6]] - `defines` [EXTRACTED]
-- [[v1_6]] - `defines` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[v0_5]] - `defines` [EXTRACTED]
+- [[v1_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

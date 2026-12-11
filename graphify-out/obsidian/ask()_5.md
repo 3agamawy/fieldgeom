@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L262"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:262](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:262)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:434](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:434)
 
 ```text
 // The first run, kAgain false, takes `count` points. The second takes those on the list, from
 // `from` on.
-template <bool kAlone, bool kAgain>
+// kPatches: with the code for freeform faces. Solids without any go a good deal faster without it.
+template <bool kAlone, bool kAgain, bool kPatches>
 __global__ void ask(Solids solids, const double* points, Answer* out, Again again, unsigned from,
                     unsigned count) {
   const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
@@ -31,9 +32,9 @@ __global__ void ask(Solids solids, const double* points, Answer* out, Again agai
   Answer a;
   if constexpr (kAlone) {
     const Placed one = only(solids);
-    a = brep::brick::lookup<kAgain>(&one, 1, p[0], p[1], p[2]);
+    a = brep::brick::lookup<kAgain, kPatches>(&one, 1, p[0], p[1], p[2]);
   } else {
-    a = brep::brick::lookup<kAgain>(solids.list, solids.count, p[0], p[1], p[2]);
+    a = brep::brick::lookup<kAgain, kPatches>(solids.list, solids.count, p[0], p[1], p[2]);
   }
   out[i] = a;
   if (!kAgain && (kAlone ? may_look_again(solids.alone, a) : a.state == brep::brick::kAskReference)) {

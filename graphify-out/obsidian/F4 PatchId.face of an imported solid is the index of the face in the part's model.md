@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 77"
+community: "Community 282"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_77
+  - community/Community_282
 ---
 
 # F4: PatchId.face of an imported solid is the index of the face in the part's model
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:148](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[PatchInfo]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_77
+#graphify/rationale #graphify/INFERRED #community/Community_282

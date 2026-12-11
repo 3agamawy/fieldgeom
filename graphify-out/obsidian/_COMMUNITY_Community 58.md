@@ -28,7 +28,7 @@ Where its members come from:
 - [[Sample_22]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
 - [[Shape_24]] - code
-- [[TEST()_29]] - code - tests/shape_test.cpp
+- [[TEST()_27]] - code - tests/shape_test.cpp
 - [[TextReadsBackAsItWasWritten]] - code
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - code
@@ -42,9 +42,9 @@ Where its members come from:
 - [[points()]] - code - tests/shape_test.cpp
 - [[same_bits()_1]] - code - tests/shape_test.cpp
 - [[stored()_1]] - code - tests/shape_test.cpp
-- [[string_100]] - code
-- [[uint64_t_43]] - code
-- [[vector_101]] - code
+- [[string_101]] - code
+- [[uint64_t_44]] - code
+- [[vector_105]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,14 +55,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 294]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 256]]
+- 2 edges to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[TEST()_29]] - degree 22, connects to 2 communities
-- [[block_with_hole()_2]] - degree 6, connects to 2 communities
-- [[one_of_everything()]] - degree 6, connects to 2 communities
+- [[block_with_hole()_2]] - degree 6, connects to 3 communities
+- [[one_of_everything()]] - degree 6, connects to 3 communities
+- [[TEST()_27]] - degree 22, connects to 2 communities
 - [[points()]] - degree 5, connects to 2 communities
 - [[bits()_1]] - degree 4, connects to 1 community

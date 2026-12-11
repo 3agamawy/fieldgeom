@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L33"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:33)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:36)
 
 ```text
 inline double since(Clock::time_point from) {
@@ -29,6 +29,6 @@ inline double since(Clock::time_point from) {
 - [[dot-operator=()_5]] - `calls` [EXTRACTED]
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[time_point_1]] - `references` [EXTRACTED]
+- [[time_point]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

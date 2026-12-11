@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 39"
-location: "L149"
+location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:149)
+`fg::brep::brick::Batch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:150)
 
 ```cpp
 // Where everything of one batch is. Filled step by step.
+template <bool kPatches>
 struct Batch {
   Plan plan;
   PartsT<float> parts;
@@ -96,9 +97,8 @@ struct Batch {
     pieces_of(
         u, child, kTriesToFind, [&limit] { return limit; },
         [&](const PatchFootF& f) {
-          if (f.told == kHere && f.far < o.far) {
 ```
-*… 163 more lines: [include/fieldgeom/brep/brick_tree.h:148-390](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:148)*
+*… 164 more lines: [include/fieldgeom/brep/brick_tree.h:148-391](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:148)*
 <!-- context:end -->
 
 ## Connections
@@ -134,10 +134,10 @@ struct Batch {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[cell_4]] - `defines` [EXTRACTED]
 - [[exact_6]] - `defines` [EXTRACTED]
-- [[face_31]] - `defines` [EXTRACTED]
+- [[face_25]] - `defines` [EXTRACTED]
 - [[face0_1]] - `defines` [EXTRACTED]
 - [[fate_1]] - `defines` [EXTRACTED]
-- [[item_1]] - `defines` [EXTRACTED]
+- [[item]] - `defines` [EXTRACTED]
 - [[item0]] - `defines` [EXTRACTED]
 - [[item_of]] - `defines` [EXTRACTED]
 - [[keep]] - `defines` [EXTRACTED]
@@ -149,16 +149,16 @@ struct Batch {
 - [[new_vote]] - `defines` [EXTRACTED]
 - [[new_vote0]] - `defines` [EXTRACTED]
 - [[p0_2]] - `defines` [EXTRACTED]
-- [[parent_3]] - `defines` [EXTRACTED]
+- [[parent_2]] - `defines` [EXTRACTED]
 - [[parent_block]] - `defines` [EXTRACTED]
 - [[parent_upper]] - `defines` [EXTRACTED]
-- [[part_14]] - `defines` [EXTRACTED]
+- [[part_13]] - `defines` [EXTRACTED]
 - [[part0]] - `defines` [EXTRACTED]
 - [[part_of]] - `defines` [EXTRACTED]
-- [[parts_6]] - `defines` [EXTRACTED]
+- [[parts_7]] - `defines` [EXTRACTED]
 - [[patches_3]] - `defines` [EXTRACTED]
 - [[place_9]] - `defines` [EXTRACTED]
-- [[plan_1]] - `defines` [EXTRACTED]
+- [[plan_2]] - `defines` [EXTRACTED]
 - [[rim_1]] - `defines` [EXTRACTED]
 - [[seg]] - `defines` [EXTRACTED]
 - [[seg0]] - `defines` [EXTRACTED]

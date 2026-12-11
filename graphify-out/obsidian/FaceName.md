@@ -37,9 +37,9 @@ struct FaceName {
 - [[face_text()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[number_1]] - `defines` [EXTRACTED]
-- [[origin_3]] - `defines` [EXTRACTED]
-- [[role_5]] - `defines` [EXTRACTED]
+- [[origin_2]] - `defines` [EXTRACTED]
+- [[role_4]] - `defines` [EXTRACTED]
 - [[string_93]] - `references` [EXTRACTED]
-- [[uint32_t_66]] - `references` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

@@ -28,7 +28,7 @@ double distance_to_polyline(Vec3 p, const std::vector<Vec3>& line) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_33]] - `calls` [EXTRACTED]
+- [[TEST()_32]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[distance_to_segment()]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]

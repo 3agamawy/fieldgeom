@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 988 lines
+File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 1,167 lines
 
 Recent commits:
 
+- 2026-12-10 · `bf23d964c` · GPU: building the bricks takes half the memory it took
+- 2026-12-10 · `83dcecce9` · bricks: solids without freeform faces do not pay for them on the GPU
 - 2026-12-09 · `03d2f4833` · bricks: buffers grow by an eighth more than they need, and the bits of the test parts are kept
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
@@ -26,9 +28,7 @@ Recent commits:
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
-- 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
-- 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
-- and 1 earlier
+- and 3 earlier
 
 Opening comment:
 
@@ -39,18 +39,21 @@ Opening comment:
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
 ```
 
-> [!abstract]- Full source (988 lines)
+> [!abstract]- Full source (1,167 lines)
 > ```text
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
 > // The bricks on the graphics card: building them and asking them. Everything that decides an
 > // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
+> #include <cuda.h>
 > #include <cuda_runtime.h>
 >
 > #include <algorithm>
 > #include <chrono>
 > #include <map>
 > #include <string>
+> #include <type_traits>
+> #include <utility>
 > #include <vector>
 >
 > #include "fieldgeom/brep/brick_score.h"
@@ -95,45 +98,133 @@ Opening comment:
 >   }
 > }
 >
+> // The driver's calls that put memory behind addresses set aside beforehand, so that a piece of
+> // memory can grow where it is. They are looked up, not linked: the program must also start where
+> // there is no driver. `step`: pieces are multiples of it. 0: this GPU cannot do it.
+> struct Driver {
+>   decltype(&cuMemAddressReserve) reserve = nullptr;
+>   decltype(&cuMemAddressFree) unreserve = nullptr;
+>   decltype(&cuMemCreate) create = nullptr;
+>   decltype(&cuMemRelease) release = nullptr;
+>   decltype(&cuMemMap) map = nullptr;
+>   decltype(&cuMemUnmap) unmap = nullptr;
+>   decltype(&cuMemSetAccess) access = nullptr;
+>   CUmemAllocationProp kind{};
+>   std::size_t step = 0;
+>   std::size_t total = 0;  // the GPU's memory
+>
+>   static Driver of_this_gpu() {
+>     Driver d;
+>     decltype(&cuDeviceGet) get_device = nullptr;
+>     decltype(&cuDeviceGetAttribute) attribute = nullptr;
+>     decltype(&cuMemGetAllocationGranularity) granularity = nullptr;
+>     const auto find = [](const char* name, auto& call) {
+>       void* p = nullptr;
+>       if (cudaGetDriverEntryPoint(name, &p, cudaEnableDefault) != cudaSuccess || p == nullptr) {
+>         return false;
+>       }
+>       call = reinterpret_cast<std::remove_reference_t<decltype(call)>>(p);
+>       return true;
+>     };
+>     int number = 0;
+>     CUdevice device = 0;
+>     int can = 0;
+>     std::size_t step = 0;
+>     std::size_t free = 0;
+>     d.kind.type = CU_MEM_ALLOCATION_TYPE_PINNED;
+>     d.kind.location.type = CU_MEM_LOCATION_TYPE_DEVICE;
+>     if (find("cuDeviceGet", get_device) && find("cuDeviceGetAttribute", attribute) &&
+>         find("cuMemGetAllocationGranularity", granularity) &&
+>         find("cuMemAddressReserve", d.reserve) && find("cuMemAddressFree", d.unreserve) &&
+>         find("cuMemCreate", d.create) && find("cuMemRelease", d.release) &&
+>         find("cuMemMap", d.map) && find("cuMemUnmap", d.unmap) &&
+>         find("cuMemSetAccess", d.access) && cudaGetDevice(&number) == cudaSuccess &&
+>         get_device(&device, number) == CUDA_SUCCESS &&
+>         attribute(&can, CU_DEVICE_ATTRIBUTE_VIRTUAL_MEMORY_MANAGEMENT_SUPPORTED, device) ==
+>             CUDA_SUCCESS &&
+>         can != 0 && cudaMemGetInfo(&free, &d.total) == cudaSuccess) {
+>       d.kind.location.id = number;
+>       if (granularity(&step, &d.kind, CU_MEM_ALLOC_GRANULARITY_MINIMUM) == CUDA_SUCCESS) {
+>         d.step = step;
+>       }
+>     }
+>     return d;
+>   }
+> };
+>
 > // Runs the steps of brick_tree.h on the graphics card. Remembers the first thing that failed, and
 > // does nothing after it.
 > class OnCard {
+>   // Memory that grows where it is: addresses for all the GPU has, with memory behind the first
+>   // `bytes` of them.
+>   struct Range {
+>     CUdeviceptr at = 0;  // 0: none
+>     std::size_t bytes = 0;
+>     std::size_t addresses = 0;
+>     std::vector<std::pair<CUmemGenericAllocationHandle, std::size_t>> pieces;
+>   };
+>
 >  public:
+>   // At once (brick_tree.h): a quarter of what the processor takes. The lists in hand were most of
+>   // the memory that building took, and fewer of them cost it little time.
+>   static constexpr std::uint64_t kFaces = 1U << 18;
 >   template <class T>
 >   class Array {
 >    public:
 >     explicit Array(OnCard& run) : run_(&run) {}
 >     Array(const Array&) = delete;
 >     Array& operator=(const Array&) = delete;
->     ~Array() { run_->give_back(data_, room_ * sizeof(T)); }
+>     ~Array() { drop(); }
 >     T* data() { return data_; }
 >     const T* data() const { return data_; }
 >     std::size_t room() const { return room_; }
 >     T* resize(std::size_t n) {
 >       if (n > room_) {
->         run_->give_back(data_, room_ * sizeof(T));
->         data_ = nullptr;
->         room_ = 0;
+>         drop();
 >         take(n, n);
 >       }
 >       return data_;
 >     }
->     // Keeps what is there. The old and the new are held at once while it is copied, so it grows
->     // by an eighth more than it needs, not by half again (plans/P6.md, item 3).
+>     // Keeps what is there. A large one grows where it is: to copy it would hold the old and the
+>     // new at once, and that was most of what building a large part took (plans/P6.md, item 3).
 >     T* grow(std::size_t n) {
->       if (n > room_) {
->         T* old = data_;
->         const std::size_t had = room_;
->         take(had == 0 ? n : std::max(n, had + had / 8), n);
->         if (old != nullptr && run_->ok()) {
->           run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
->         }
->         run_->give_back(old, had * sizeof(T));
+>       if (n <= room_ || !run_->ok()) {
+>         return data_;
 >       }
+>       if (range_.at != 0) {
+>         stretch(n);
+>         return data_;
+>       }
+>       T* old = data_;
+>       const std::size_t had = room_;
+>       if (n * sizeof(T) >= kLarge && run_->open(range_)) {
+>         data_ = reinterpret_cast<T*>(range_.at);
+>         stretch(n);
+>       } else {
+>         take(had == 0 ? n : std::max(n, had + had / 2), n);
+>       }
+>       if (old != nullptr && run_->ok()) {
+>         run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
+>       }
+>       run_->give_back(old, had * sizeof(T));
 >       return data_;
 >     }
 >
 >    private:
+>     static constexpr std::size_t kLarge = std::size_t{16} << 20;
+>     void drop() {
+>       if (range_.at != 0) {
+>         run_->close(range_);
+>       } else {
+>         run_->give_back(data_, room_ * sizeof(T));
+>       }
+>       data_ = nullptr;
+>       room_ = 0;
+>     }
+>     void stretch(std::size_t n) {
+>       run_->stretch(range_, n * sizeof(T));
+>       room_ = range_.bytes / sizeof(T);
+>     }
 >     void take(std::size_t want, std::size_t need) {
 >       std::size_t bytes = want * sizeof(T);
 >       data_ = static_cast<T*>(run_->take(bytes, need * sizeof(T)));
@@ -142,6 +233,7 @@ Opening comment:
 >     OnCard* run_;
 >     T* data_ = nullptr;
 >     std::size_t room_ = 0;
+>     Range range_;
 >   };
 >
 >   OnCard() = default;
@@ -250,6 +342,55 @@ Opening comment:
 >     kept_.clear();
 >   }
 >
+>   // Sets addresses aside. False: this GPU cannot do it.
+>   bool open(Range& r) {
+>     if (!asked_) {
+>       driver_ = Driver::of_this_gpu();
+>       asked_ = true;
+>     }
+>     if (driver_.step == 0) {
+>       return false;
+>     }
+>     r.addresses = driver_.total / driver_.step * driver_.step;
+>     if (driver_.reserve(&r.at, r.addresses, 0, 0, 0) != CUDA_SUCCESS) {
+>       r.at = 0;
+>       return false;
+>     }
+>     return true;
+>   }
+>   // Puts memory behind them, for `need` bytes: an eighth more than there was when there is room
+>   // for it, else just enough.
+>   void stretch(Range& r, std::size_t need) {
+>     if (!ok()) {
+>       return;
+>     }
+>     const auto more = [&](std::size_t bytes) {
+>       return (bytes - r.bytes + driver_.step - 1) / driver_.step * driver_.step;
+>     };
+>     const std::size_t least = more(need);
+>     if (add(r, std::max(least, more(r.bytes + r.bytes / 8)))) {
+>       return;
+>     }
+>     empty();
+>     if (least > room()) {
+>       fail(kUsedUp);
+>     } else if (!add(r, least)) {
+>       check(cudaErrorMemoryAllocation);
+>     }
+>   }
+>   void close(Range& r) {
+>     cudaDeviceSynchronize();  // nothing may still be reading it
+>     CUdeviceptr at = r.at;
+>     for (const auto& [handle, bytes] : r.pieces) {
+>       driver_.unmap(at, bytes);
+>       driver_.release(handle);
+>       at += bytes;
+>     }
+>     driver_.unreserve(r.at, r.addresses);
+>     live_ -= r.bytes;
+>     r = {};
+>   }
+>
 >   // What may be taken in all, what is taken now, and what is left of the limit.
 >   void limit(std::size_t bytes) { limit_ = bytes; }
 >   std::size_t limit() const { return limit_; }
@@ -259,6 +400,34 @@ Opening comment:
 >   static constexpr const char* kUsedUp = "the bytes allowed on the graphics card are used up";
 >
 >  private:
+>   // One more piece of memory behind the addresses. False: there is no room for it.
+>   bool add(Range& r, std::size_t bytes) {
+>     if (bytes > room() || bytes > r.addresses - r.bytes) {
+>       return false;
+>     }
+>     CUmemGenericAllocationHandle handle = 0;
+>     if (driver_.create(&handle, bytes, &driver_.kind, 0) != CUDA_SUCCESS) {
+>       return false;
+>     }
+>     const CUdeviceptr at = r.at + r.bytes;
+>     if (driver_.map(at, bytes, 0, handle, 0) != CUDA_SUCCESS) {
+>       driver_.release(handle);
+>       return false;
+>     }
+>     CUmemAccessDesc access{};
+>     access.location = driver_.kind.location;
+>     access.flags = CU_MEM_ACCESS_FLAGS_PROT_READWRITE;
+>     if (driver_.access(at, bytes, &access, 1) != CUDA_SUCCESS) {
+>       driver_.unmap(at, bytes);
+>       driver_.release(handle);
+>       return false;
+>     }
+>     r.pieces.emplace_back(handle, bytes);
+>     r.bytes += bytes;
+>     live_ += bytes;
+>     return true;
+>   }
+>
 >   static constexpr std::size_t kKept = std::size_t{1} << 28;
 >   static std::size_t rounded(std::size_t bytes) {
 >     if (bytes > kKept) {
@@ -271,6 +440,8 @@ Opening comment:
 >     return n;
 >   }
 >   std::multimap<std::size_t, void*> kept_;
+>   Driver driver_;
+>   bool asked_ = false;  // what the driver can do
 >   std::string why_;
 >   std::size_t limit_ = kNoLimit;
 >   std::size_t live_ = 0;
@@ -301,7 +472,8 @@ Opening comment:
 >
 > // The first run, kAgain false, takes `count` points. The second takes those on the list, from
 > // `from` on.
-> template <bool kAlone, bool kAgain>
+> // kPatches: with the code for freeform faces. Solids without any go a good deal faster without it.
+> template <bool kAlone, bool kAgain, bool kPatches>
 > __global__ void ask(Solids solids, const double* points, Answer* out, Again again, unsigned from,
 >                     unsigned count) {
 >   const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
@@ -313,9 +485,9 @@ Opening comment:
 >   Answer a;
 >   if constexpr (kAlone) {
 >     const Placed one = only(solids);
->     a = brep::brick::lookup<kAgain>(&one, 1, p[0], p[1], p[2]);
+>     a = brep::brick::lookup<kAgain, kPatches>(&one, 1, p[0], p[1], p[2]);
 >   } else {
->     a = brep::brick::lookup<kAgain>(solids.list, solids.count, p[0], p[1], p[2]);
+>     a = brep::brick::lookup<kAgain, kPatches>(solids.list, solids.count, p[0], p[1], p[2]);
 >   }
 >   out[i] = a;
 >   if (!kAgain && (kAlone ? may_look_again(solids.alone, a) : a.state == brep::brick::kAskReference)) {
@@ -411,7 +583,7 @@ Opening comment:
 >   }
 > }
 >
-> template <Field kField, bool kAgain>
+> template <Field kField, bool kAgain, bool kPatches>
 > __global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
 >                             Poses poses, unsigned base, Again again, Looks looks, unsigned from,
 >                             unsigned n, unsigned first, float tolerance, Board board, Score* said) {
@@ -426,9 +598,9 @@ Opening comment:
 >   Later later;
 >   if constexpr (kField == kAloneSolid) {
 >     const Placed one = only(solids);
->     o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose, later);
+>     o = brep::brick::score_pose<kAgain, kPatches>(&one, 1, nullptr, body, balls, reach, pose, later);
 >   } else {
->     o = brep::brick::score_pose<kAgain>(
+>     o = brep::brick::score_pose<kAgain, kPatches>(
 >         kField == kDesigns ? nullptr : solids.list, kField == kDesigns ? 0U : solids.count,
 >         kField == kSolids ? nullptr : solids.designs, body, balls, reach, pose, later);
 >   }
@@ -705,11 +877,11 @@ Opening comment:
 >       const Clock::time_point kernel = Clock::now();
 >       const auto* at_points = reinterpret_cast<const double*>(points_.data());
 >       const Again again = none_again(count);
->       const auto quick = alone_ ? ask<true, false> : ask<false, false>;
+>       const auto quick = freeform_ ? ask_of<false, true>() : ask_of<false, false>();
 >       quick<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
 >           solids(), at_points, answers_.data(), again, 0U, static_cast<unsigned>(count));
 >       run_.check(cudaGetLastError());
->       const auto fine = alone_ ? ask<true, true> : ask<false, true>;
+>       const auto fine = freeform_ ? ask_of<true, true>() : ask_of<true, false>();
 >       in_pieces(again.count, 1U << 18, [&](unsigned from, unsigned some) {
 >         fine<<<(some + 255U) / 256U, 256>>>(solids(), at_points, answers_.data(), again, from, some);
 >       });
@@ -793,10 +965,8 @@ Opening comment:
 >         }
 >         const Again again = none_again(some);
 >         const Looks looks{saved_.data(), again_count_.data() + 1};
->         const auto quick = with && places_ == 0 ? score_poses<kDesigns, false>
->                            : with               ? score_poses<kSolidsAndDesigns, false>
->                            : alone_             ? score_poses<kAloneSolid, false>
->                                                 : score_poses<kSolids, false>;
+>         const auto quick =
+>             freeform_ ? score_of<false, true>(with) : score_of<false, false>(with);
 >         quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
 >                                              again, looks, 0U, some, static_cast<unsigned>(first),
 >                                              tolerance, board, said_.data());
@@ -811,10 +981,7 @@ Opening comment:
 >                                                    said_.data());
 >           });
 >         }
->         const auto fine = with && places_ == 0 ? score_poses<kDesigns, true>
->                           : with               ? score_poses<kSolidsAndDesigns, true>
->                           : alone_             ? score_poses<kAloneSolid, true>
->                                                : score_poses<kSolids, true>;
+>         const auto fine = freeform_ ? score_of<true, true>(with) : score_of<true, false>(with);
 >         in_pieces(again.count, 1U << 14, [&](unsigned from, unsigned n_again) {
 >           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
 >                                                  again, looks, from, n_again,
@@ -873,6 +1040,18 @@ Opening comment:
 >   void use() { run_.check(cudaSetDevice(device_)); }
 >
 >   // The pieces of the freeform faces.
+>   // The kernel for these solids. (Designs alone have no use for kPatches.)
+>   template <bool kAgain, bool kPatches>
+>   auto ask_of() const {
+>     return alone_ ? ask<true, kAgain, kPatches> : ask<false, kAgain, kPatches>;
+>   }
+>   template <bool kAgain, bool kPatches>
+>   auto score_of(bool with) const {
+>     return with && places_ == 0 ? score_poses<kDesigns, kAgain, false>
+>            : with               ? score_poses<kSolidsAndDesigns, kAgain, kPatches>
+>            : alone_             ? score_poses<kAloneSolid, kAgain, kPatches>
+>                                 : score_poses<kSolids, kAgain, kPatches>;
+>   }
 >   brep::brick::Patches patches(const brep::brick::Tables& t) {
 >     brep::brick::Patches o = t.view.patches;
 >     o.pieces = run_.put(pieces_, t.pieces);
@@ -1036,13 +1215,14 @@ Opening comment:
 - [[Again]] - `contains` [EXTRACTED]
 - [[Board]] - `contains` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `contains` [EXTRACTED]
-- [[BrickEnginecreate()_1]] - `contains` [EXTRACTED]
-- [[BrickEngineempty()_1]] - `contains` [EXTRACTED]
-- [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
-- [[Clock_11]] - `contains` [EXTRACTED]
+- [[BrickEnginecreate()]] - `contains` [EXTRACTED]
+- [[BrickEngineempty()]] - `contains` [EXTRACTED]
+- [[BrickEnginejoin()]] - `contains` [EXTRACTED]
+- [[Clock_10]] - `contains` [EXTRACTED]
+- [[Driver]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[Field_1]] - `contains` [EXTRACTED]
-- [[Formula_16]] - `contains` [EXTRACTED]
+- [[Formula_15]] - `contains` [EXTRACTED]
 - [[Looks]] - `contains` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
 - [[Saved]] - `contains` [EXTRACTED]
@@ -1055,6 +1235,7 @@ Opening comment:
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[card_there()]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
+- [[cuda]] - `imports` [EXTRACTED]
 - [[cuda_runtime]] - `imports` [EXTRACTED]
 - [[devices()_1]] - `contains` [EXTRACTED]
 - [[follow()]] - `contains` [EXTRACTED]
@@ -1062,7 +1243,7 @@ Opening comment:
 - [[keep_nearest()]] - `contains` [EXTRACTED]
 - [[key()]] - `contains` [EXTRACTED]
 - [[look_at_designs()]] - `contains` [EXTRACTED]
-- [[map_14]] - `imports` [EXTRACTED]
+- [[map_15]] - `imports` [EXTRACTED]
 - [[map_designs()]] - `contains` [EXTRACTED]
 - [[only()_1]] - `contains` [EXTRACTED]
 - [[ordered()]] - `contains` [EXTRACTED]
@@ -1073,8 +1254,10 @@ Opening comment:
 - [[since()]] - `contains` [EXTRACTED]
 - [[step()_1]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
+- [[type_traits]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
 - [[unpin()_1]] - `contains` [EXTRACTED]
+- [[utility]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

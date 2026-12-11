@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 317"
-location: "L96"
+community: "Community 291"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_291
 ---
 
 # open
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:96)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:138](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:138)
 
-```cpp
-  std::size_t open = 0;   // poses with a ball that only the reference can answer
+```text
+  bool open = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScoreReport]] - `defines` [EXTRACTED]
+- [[State]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_291

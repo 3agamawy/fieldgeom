@@ -24,7 +24,7 @@ FG_HD float cross2(const float* a, const float* b, const float* p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[inside_trim()]] - `calls` [EXTRACTED]
 

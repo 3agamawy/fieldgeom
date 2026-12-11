@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 67"
-location: "L435"
+community: "Community 66"
+location: "L436"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_67
+  - graphify/EXTRACTED
+  - community/Community_66
 ---
 
 # grow()
@@ -14,18 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:435](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:435)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:436](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:436)
 
 ```cpp
 // Builds the children of the parents [p0, p1). Cells that are done go into the tree, the others
 // into `next`.
-template <class Exec>
+template <bool kPatches, class Exec>
 void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<double>& exact,
           const Patches& patches, const Level<Exec>& from, u32 p0, u32 p1, Level<Exec>& next,
           Tree<Exec>& tree) {
   using Counts = typename Exec::template Array<u32>;
   const u32 children = 8 * (p1 - p0);
-  Batch b{};
+  Batch<kPatches> b{};
   b.plan = plan;
   b.parts = parts;
   b.exact = exact;
@@ -95,30 +95,13 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
       }
       const NearT<float> n = near_to(curve, u.n, c);
       const float err = curve.err + curve.off;
-      if (curve.kind == kPatch) {
+      if (is_patch<kPatches>(curve.kind)) {
         const float reach = smaller(s.upper, b.parent_upper[p] + 2.0F * b.H(child)) + b.pad(err);
 ```
-*… 323 more lines: [include/fieldgeom/brep/brick_tree.h:432-834](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:432)*
+*… 323 more lines: [include/fieldgeom/brep/brick_tree.h:433-835](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:433)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-H()]] - `calls` [INFERRED]
-- [[dot-centre()_1]] - `calls` [INFERRED]
-- [[dot-corners()_4]] - `calls` [INFERRED]
-- [[dot-decide()]] - `calls` [INFERRED]
-- [[dot-face_of()]] - `calls` [INFERRED]
-- [[dot-faces_from()]] - `calls` [INFERRED]
-- [[dot-feet()]] - `calls` [INFERRED]
-- [[dot-is_open()]] - `calls` [INFERRED]
-- [[dot-on_patch()]] - `calls` [INFERRED]
-- [[dot-pad()]] - `calls` [INFERRED]
-- [[dot-parent_of()]] - `calls` [INFERRED]
-- [[dot-ref_of()]] - `calls` [INFERRED]
-- [[dot-use_stays()]] - `calls` [INFERRED]
-- [[dot-uses_from()]] - `calls` [INFERRED]
-- [[dot-vote_stays()]] - `calls` [INFERRED]
-- [[dot-votes_from()]] - `calls` [INFERRED]
-- [[dot-write()_3]] - `calls` [INFERRED]
 - [[Level]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
@@ -128,14 +111,12 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 - [[build_tree()]] - `calls` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[chunks()]] - `calls` [EXTRACTED]
-- [[foot()]] - `calls` [INFERRED]
 - [[held()]] - `calls` [INFERRED]
-- [[larger()]] - `calls` [INFERRED]
+- [[is_patch()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
 - [[owners()]] - `calls` [EXTRACTED]
 - [[scan()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[spread()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_66

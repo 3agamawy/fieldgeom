@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/diagnostic.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 32"
-location: "L72"
+community: "Community 142"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_142
 ---
 
 # kept
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:72)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:142)
 
 ```cpp
-    std::uint64_t kept = 0;
+    std::array<Kept, 3> kept;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Counts]] - `defines` [EXTRACTED]
+- [[Held]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_142

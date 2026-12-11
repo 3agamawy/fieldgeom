@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 268
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_15]] - code
-- [[Named]] - code - apps/fg/probe.cpp
-- [[Node_11]] - code
-- [[Part_12]] - code
-- [[face_16]] - code - apps/fg/probe.cpp
-- [[feature_1]] - code - apps/fg/probe.cpp
-- [[info]] - code - apps/fg/probe.cpp
-- [[node_12]] - code - apps/fg/probe.cpp
-- [[occurrence_1]] - code - apps/fg/probe.cpp
-- [[owner_2]] - code - apps/fg/probe.cpp
-- [[part_11]] - code - apps/fg/probe.cpp
-- [[surface_13]] - code - apps/fg/probe.cpp
+- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
+- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
+- [[bound_only]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
+- [[closed_2]] - code - include/fieldgeom/brep/face_set.h
+- [[crossing_2]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_4]] - code - include/fieldgeom/brep/face_set.h
+- [[faces_7]] - code - include/fieldgeom/brep/face_set.h
+- [[freeform_1]] - code - include/fieldgeom/brep/face_set.h
+- [[id_10]] - code - include/fieldgeom/brep/face_set.h
+- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
+- [[tolerance_4]] - code - include/fieldgeom/brep/face_set.h
+- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +36,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Named]] - degree 17, connects to 4 communities
+- [[FaceSetInfo]] - degree 17, connects to 5 communities
+- [[FaceSetinfo()]] - degree 3, connects to 1 community

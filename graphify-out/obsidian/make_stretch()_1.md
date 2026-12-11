@@ -44,7 +44,7 @@ Stretch make_stretch(CurveKind kind, const Frame3& f, double a, double b, double
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[random_case()]] - `calls` [EXTRACTED]
 - [[sweep_of()_1]] - `calls` [EXTRACTED]

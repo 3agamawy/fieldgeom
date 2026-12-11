@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Answer_1]] - code - include/fieldgeom/prim/formula.h
-- [[face_18]] - code - include/fieldgeom/prim/formula.h
+- [[face_16]] - code - include/fieldgeom/prim/formula.h
 - [[gx]] - code - include/fieldgeom/prim/formula.h
 - [[gy]] - code - include/fieldgeom/prim/formula.h
 - [[gz]] - code - include/fieldgeom/prim/formula.h
@@ -32,8 +32,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 163]]
+- 2 edges to [[_COMMUNITY_Community 163]]
 - 1 edge to [[_COMMUNITY_Community 288]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[Answer_1]] - degree 12, connects to 2 communities
+- [[Answer_1]] - degree 12, connects to 3 communities

@@ -102,7 +102,7 @@ export class Viewport {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_19]] - `method` [EXTRACTED]
+- [[dot-add()_20]] - `method` [EXTRACTED]
 - [[dot-choose()]] - `method` [EXTRACTED]
 - [[dot-clear()_1]] - `method` [EXTRACTED]
 - [[dot-click()]] - `method` [EXTRACTED]

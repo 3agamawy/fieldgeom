@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 304
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-accuracy()]] - code - bench/harness.h
-- [[dot-reported_accuracy()]] - code - bench/harness.h
-- [[Accuracy]] - code - bench/harness.h
-- [[Context]] - code - bench/harness.h
-- [[bound_mm]] - code - bench/harness.h
-- [[error_mm]] - code - bench/harness.h
-- [[optional_1]] - code
+- [[Formula_7]] - code
+- [[Version_1]] - code - src/api/simulator.cpp
+- [[formula_8]] - code - src/api/simulator.cpp
+- [[make_version()]] - code - src/api/simulator.cpp
+- [[program_6]] - code - src/api/simulator.cpp
+- [[shared_ptr_24]] - code
+- [[size_t_39]] - code
+- [[why_4]] - code - src/api/simulator.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 310]]
-- 3 edges to [[_COMMUNITY_Community 377]]
-- 2 edges to [[_COMMUNITY_Community 251]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 353]]
-- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 241]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 
 ## Top bridge nodes
-- [[Context]] - degree 12, connects to 4 communities
-- [[Accuracy]] - degree 7, connects to 3 communities
-- [[dot-reported_accuracy()]] - degree 4, connects to 1 community
-- [[optional_1]] - degree 3, connects to 1 community
-- [[dot-accuracy()]] - degree 2, connects to 1 community
+- [[make_version()]] - degree 6, connects to 4 communities
+- [[Version_1]] - degree 9, connects to 3 communities

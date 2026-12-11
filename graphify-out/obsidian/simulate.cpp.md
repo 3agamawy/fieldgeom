@@ -383,7 +383,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Place_2]] - `contains` [EXTRACTED]
 - [[Wrong]] - `contains` [EXTRACTED]
 - [[add_motion()]] - `contains` [EXTRACTED]

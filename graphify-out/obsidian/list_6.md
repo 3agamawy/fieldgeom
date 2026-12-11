@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L240"
+location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:240](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:240)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:411](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:411)
 
 ```text
   const Placed* list;

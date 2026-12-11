@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L469"
+location: "L641"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::load` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:469](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:469)
+`fg::gpu::Engine::load` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:641](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:641)
 
 ```text
   bool load(const brep::Bricks& b) {
@@ -42,7 +42,7 @@ tags:
 - [[dot-patches()_1]] - `calls` [EXTRACTED]
 - [[dot-put()_4]] - `calls` [INFERRED]
 - [[dot-ready()]] - `calls` [EXTRACTED]
-- [[BrickEnginecreate()_1]] - `calls` [EXTRACTED]
+- [[BrickEnginecreate()]] - `calls` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 

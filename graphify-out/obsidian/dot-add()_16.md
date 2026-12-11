@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/pack.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 171"
-location: "L35"
+community: "Community 89"
+location: "L361"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_171
+  - graphify/EXTRACTED
+  - community/Community_89
 ---
 
 # .add()
@@ -14,31 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Pack::add` · in [[pack.h]] · [apps/service/pack.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/pack.h:35)
+`fg::gpu::OnCard::add` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:361](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:361)
 
-```cpp
-  template <typename T>
-  void add(std::string_view name, std::string_view type, std::span<const T> values) {
-    arrays_.key(name).begin_object(true);
-    arrays_.key("type").text(type);
-    arrays_.key("offset").count(data_.size());
-    arrays_.key("count").count(values.size());
-    arrays_.end_object();
-    if (!values.empty()) {
-      data_.append(reinterpret_cast<const char*>(values.data()), values.size_bytes());
+```text
+  // One more piece of memory behind the addresses. False: there is no room for it.
+  bool add(Range& r, std::size_t bytes) {
+    if (bytes > room() || bytes > r.addresses - r.bytes) {
+      return false;
     }
-    data_.resize((data_.size() + 7) / 8 * 8);
+    CUmemGenericAllocationHandle handle = 0;
+    if (driver_.create(&handle, bytes, &driver_.kind, 0) != CUDA_SUCCESS) {
+      return false;
+    }
+    const CUdeviceptr at = r.at + r.bytes;
+    if (driver_.map(at, bytes, 0, handle, 0) != CUDA_SUCCESS) {
+      driver_.release(handle);
+      return false;
+    }
+    CUmemAccessDesc access{};
+    access.location = driver_.kind.location;
+    access.flags = CU_MEM_ACCESS_FLAGS_PROT_READWRITE;
+    if (driver_.access(at, bytes, &access, 1) != CUDA_SUCCESS) {
+      driver_.unmap(at, bytes);
+      driver_.release(handle);
+      return false;
+    }
+    r.pieces.emplace_back(handle, bytes);
+    r.bytes += bytes;
+    live_ += bytes;
+    return true;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonWriter]] - `references` [INFERRED]
-- [[Pack]] - `method` [EXTRACTED]
-- [[add_samples()]] - `calls` [INFERRED]
-- [[map_pack()]] - `calls` [INFERRED]
-- [[span_7]] - `references` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
-- [[surface_pack()]] - `calls` [INFERRED]
+- [[dot-room()_4]] - `calls` [EXTRACTED]
+- [[dot-stretch()_2]] - `calls` [EXTRACTED]
+- [[Driver]] - `references` [INFERRED]
+- [[OnCard]] - `method` [EXTRACTED]
+- [[Range_1]] - `references` [EXTRACTED]
+- [[size_t_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_89

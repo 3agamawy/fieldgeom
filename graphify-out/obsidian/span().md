@@ -41,8 +41,6 @@ FG_HD int span(const CurveT<R>& k, const P<R>& c, R X) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-use_stays()]] - `calls` [INFERRED]
-- [[dot-vote_stays()]] - `calls` [INFERRED]
 - [[CurveT]] - `references` [EXTRACTED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]

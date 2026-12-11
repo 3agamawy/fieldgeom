@@ -1,0 +1,22 @@
+---
+source_file: ""
+type: "code"
+community: "Community 89"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_89
+---
+
+# CUmemAllocationProp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+<!-- context:end -->
+
+## Connections
+- [[Driver]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_89

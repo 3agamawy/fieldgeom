@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 282"
-location: "L101"
+community: "Community 320"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_320
 ---
 
 # origin
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:101)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:35)
 
 ```cpp
-    Inst map = kNoInst;         // its REPRESENTATION_MAP
-    Inst mapped_rep = kNoInst;  // the representation it places
-    Inst origin = kNoInst;
+  Vec3 origin{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Mapped]] - `defines` [EXTRACTED]
+- [[Frame3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_282
+#graphify/code #graphify/EXTRACTED #community/Community_320

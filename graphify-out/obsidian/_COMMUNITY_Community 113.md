@@ -26,7 +26,7 @@ Where its members come from:
 - [[measured_tolerance]] - code - src/io/report.cpp
 - [[open_shells]] - code - src/io/report.cpp
 - [[shells]] - code - src/io/report.cpp
-- [[solids_1]] - code - src/io/report.cpp
+- [[solids_2]] - code - src/io/report.cpp
 - [[uint64_t_2]] - code
 - [[unmeasured]] - code - src/io/report.cpp
 - [[vertices]] - code - src/io/report.cpp

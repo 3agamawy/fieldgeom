@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 223"
+community: "Community 182"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_182
 ---
 
 # brick_fine.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_fine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h) · 86 lines
+File [include/fieldgeom/brep/brick_fine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h) · 87 lines
 
 Recent commits:
 
+- 2026-12-10 · `83dcecce9` · bricks: solids without freeform faces do not pay for them on the GPU
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 
@@ -36,7 +37,7 @@ Opening comment:
 // make all the others a fifth slower (measured), although hardly any of them needs it.
 ```
 
-> [!abstract]- Full source (86 lines)
+> [!abstract]- Full source (87 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -109,13 +110,14 @@ Opening comment:
 >   }
 > };
 >
+> template <bool kPatches = true>
 > FG_HD Answer second_look(const View& view, double px, double py, double pz) {
 >   const std::uint32_t at = cell_at(view, px, py, pz);
 >   const Cell& cell = view.cells[at];
 >   const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
 >              static_cast<float>(pz - cell.z)};
->   const Answer o = evaluate(view, cell, p, FineVote{view.fine, P<double>{px, py, pz}});
->   return o.state == kSideOpen ? settle_side(view, px, py, pz, o) : o;
+>   const Answer o = evaluate<kPatches>(view, cell, p, FineVote{view.fine, P<double>{px, py, pz}});
+>   return o.state == kSideOpen ? settle_side<kPatches>(view, px, py, pz, o) : o;
 > }
 >
 > // Is it one of those points?
@@ -138,4 +140,4 @@ Opening comment:
 - [[may_look_again()]] - `contains` [EXTRACTED]
 - [[second_look()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_182

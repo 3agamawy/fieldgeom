@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 66"
-location: "L1050"
+community: "Community 235"
+location: "L1056"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_235
 ---
 
 # Tables
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Tables` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1050](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1050)
+`fg::brep::brick::Tables` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1056](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1056)
 
 ```cpp
 // A solid as tables, ready to be cut into bricks.
@@ -43,32 +43,32 @@ struct Tables {
 ## Connections
 - [[CurveT]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
-- [[Piece_9]] - `references` [EXTRACTED]
+- [[Piece_6]] - `references` [EXTRACTED]
 - [[PieceNode]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[TrimNode]] - `references` [EXTRACTED]
 - [[TrimSide]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
-- [[View_15]] - `references` [EXTRACTED]
+- [[View_16]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `references` [EXTRACTED]
 - [[curves_2]] - `defines` [EXTRACTED]
 - [[curves32]] - `defines` [EXTRACTED]
-- [[ends_5]] - `defines` [EXTRACTED]
-- [[entries_1]] - `defines` [EXTRACTED]
+- [[ends_3]] - `defines` [EXTRACTED]
+- [[entries]] - `defines` [EXTRACTED]
 - [[face_at_1]] - `defines` [EXTRACTED]
-- [[faces_14]] - `defines` [EXTRACTED]
+- [[faces_5]] - `defines` [EXTRACTED]
 - [[faces32]] - `defines` [EXTRACTED]
 - [[fine_of()]] - `references` [EXTRACTED]
 - [[piece_tree]] - `defines` [EXTRACTED]
-- [[pieces_10]] - `defines` [EXTRACTED]
-- [[plan_2]] - `defines` [EXTRACTED]
+- [[pieces_3]] - `defines` [EXTRACTED]
+- [[plan_1]] - `defines` [EXTRACTED]
 - [[trim_nodes]] - `defines` [EXTRACTED]
 - [[trim_sides]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[uses_4]] - `defines` [EXTRACTED]
+- [[uses_3]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_107]] - `references` [EXTRACTED]
-- [[view_16]] - `defines` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
+- [[view_11]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_235

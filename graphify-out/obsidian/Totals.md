@@ -41,7 +41,7 @@ struct Totals {
 - [[open_shells]] - `defines` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[shells]] - `defines` [EXTRACTED]
-- [[solids_1]] - `defines` [EXTRACTED]
+- [[solids_2]] - `defines` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
 - [[uint64_t_2]] - `references` [EXTRACTED]
 - [[unmeasured]] - `defines` [EXTRACTED]

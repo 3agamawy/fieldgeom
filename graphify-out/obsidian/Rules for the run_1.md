@@ -1,12 +1,12 @@
 ---
-source_file: "docs/plans/P6.md"
+source_file: "docs/plans/VIEWER_FIXES.md"
 type: "document"
-community: "Community 274"
+community: "Community 72"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/Community_72
 ---
 
 # Rules for the run
@@ -14,42 +14,72 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[P6|docs/plans/P6.md]] › Plan: P6, hardening on real files
+> [!quote] [[plansVIEWER_FIXES|docs/plans/VIEWER_FIXES.md]] › Plan: the eleven fixes from the test of the web viewer
 > **Rules for the run**
 >
-> Read `CLAUDE.md`, `docs/PROJECT_BRIEF.md` and `docs/reports/VIEWER_FIXES.md` first. Then:
+> Read `CLAUDE.md` and `docs/PROJECT_BRIEF.md` first. On top of them:
 >
 > 1. **The computer cannot take a full load.** Every build, test and program goes through
->    `tools/gentle.ps1`, one at a time, never two at once. No `grooved_shaft`. The cap is 10 GB, never
->    more than free memory less 3 GB. If `gentle` allows under 1 GB, wait and try again; if it stays
->    so, write that in the report and stop.
-> 2. **Before starting, end any running `fg_service.exe`**, so its memory is free.
+>    `tools/gentle.ps1`, one at a time. Never two runs at once. No `grooved_shaft` runs.
+> 2. **Before starting, free the memory.** A viewer service (`fg_service.exe`) and a Python bridge on
+>    port 8765 may still be running from the evening. End both (`Get-Process fg_service`, and the
+>    `python` process whose command line holds `share_bridge.py`). About 8 GB free is needed for a
+>    full test suite. If `gentle` says under 1 GB is allowed, stop and write that in the report.
 > 3. **Commit locally, never push.** Small commits, one concern each, message ending with the
 >    `Co-Authored-By` line of the model doing the work. After each commit run
->    `pwsh -NoProfile -File tools/gentle.ps1 pwsh -NoProfile -File graphify-out/refresh.ps1` and commit
->    it as "graphify: refresh after <sha>" (send git's output to a file: it prints a lot).
-> 4. **Tests before the change.** Write the test, see it fail, then fix. If a test cannot fail first,
->    say so in the commit.
-> 5. **Never state a number that was not measured. No silent failure.**
-> 6. **Do not loosen a pass mark.** If one cannot be met, stop that item, write what was measured, and
->    go on with the next item that does not depend on it.
-> 7. **Install nothing. No OpenCascade or other B-rep kernel in the engine.** Do not touch `README.md`.
-> 8. **The owner's STEP files are secret** (`samples/step/`, and the uploads named in the private
->    notes). Nothing measured on them goes into any committed file, commit message, test name or graph
->    note: no names, numbers, sizes, angles, face or edge ids, counts, codes, and no sentence such as
->    "a private part with ...". Their rows go only into `samples/P6_PRIVATE.md`. Never print a test
->    log of those files; read only pass or fail and the numbers needed. Before the last commit, search
->    every commit since the start of the run for the numbers in `samples/P6_PRIVATE.md`.
-> 9. **Stop after item 8.** Do not start Phase 2 or anything else.
+>    `pwsh -NoProfile -File tools/gentle.ps1 pwsh -NoProfile -File graphify-out/refresh.ps1` and
+>    commit the result as "graphify: refresh after <sha>". Do not update graph notes by hand.
+> 4. **Tests before the change.** Write the failing test first, see it fail, then fix.
+> 5. **Never state a number that was not measured.** No silent failure: what cannot be done on the
+>    GPU or cannot be proven must be said on the page and in the answer.
+> 6. **Do not change a pass mark to make it pass.** If a mark below cannot be met, stop that item,
+>    write what was measured, and go on with the next item that does not depend on it.
+> 7. **Install nothing.** Node.js is in `D:\node-v26.14.0`, CUDA in `D:\cuda-12.6.2`.
+> 8. **Engine-made test parts are fields** (shape files), not STEP. STEP only for supplied files.
+>    Public STEP files for tests are in `samples/benchcad` and `tests/data/step`.
+> 9. **Stop after item 11.** Do not start P6 or anything else.
 >
-> Commands, test filters and the browser test are as in `docs/plans/VIEWER_FIXES.md`, "Commands".
-> Full suites with both compilers: after item 3, after item 6, and after item 8.
+> **Commands**
+>
+> ```powershell
+> # whole build and tests (long; only at the three checkpoints below)
+> pwsh tools/gentle.ps1 pwsh -NoProfile -File tools/build.ps1
+> pwsh tools/gentle.ps1 pwsh -NoProfile -File tools/build.ps1 -Preset clang-cl
+>
+> # a group of tests of the default build (never a colon in the filter; one group per run)
+> pwsh tools/gentle.ps1 build/default/tests/fg_tests.exe --gtest_filter="Bricks.*"
+>
+> # the page
+> $env:Path = "D:\node-v26.14.0;" + $env:Path; $env:npm_config_cache = "D:/npm-cache"
+> cd apps/web; npm test; npm run build; cd ../..
+>
+> # the viewer in a real browser, without a window (pictures go to out/web)
+> $env:FG_GENTLE_PROCESSORS = 8
+> pwsh tools/gentle.ps1 D:/node-v26.14.0/node.exe apps/web/test/browser.mjs build/default/apps/fg_service.exe "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" out/web
+> ```
+>
+> To build one target only, load the compiler environment as `tools/build.ps1` does and run
+> `cmake --build build/default --target <name>` under `gentle` with `CMAKE_BUILD_PARALLEL_LEVEL=2`.
+> `gentle` does not pass on the child's error output: send it to a file. `.cu` files are not covered
+> by the format check. Format with the clang-format of the Visual Studio Build Tools.
+>
+> **Checkpoints for the full suites with both compilers:** after item 2, after item 5, after item 11.
+> Between them run only the test groups an item touches, the page tests and the browser test.
+>
+> **The table after each item**
+>
+> Add one row per item to `docs/reports/VIEWER_FIXES.md` (create it): the item, what was measured
+> before and after, and on one public freeform part and one public exact part: time to the solid,
+> share of points answered by the GPU, share left to the processor. Private parts are measured too,
+> but their rows go only into `samples/VIEWER_FIXES_PRIVATE.md`.
 >
 
-Open in VS Code: [docs/plans/P6.md:11](vscode://file/C:/Users/3agamawy/fieldgeom/docs/plans/P6.md:11)
+Open in VS Code: [docs/plans/VIEWER_FIXES.md:11](vscode://file/C:/Users/3agamawy/fieldgeom/docs/plans/VIEWER_FIXES.md:11)
 <!-- context:end -->
 
 ## Connections
-- [[Plan P6, hardening on real files]] - `contains` [EXTRACTED]
+- [[Commands]] - `contains` [EXTRACTED]
+- [[Plan the eleven fixes from the test of the web viewer]] - `contains` [EXTRACTED]
+- [[The table after each item_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_274
+#graphify/document #graphify/EXTRACTED #community/Community_72

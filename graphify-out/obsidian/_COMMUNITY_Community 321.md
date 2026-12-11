@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-cancelled()_1]] - code - tests/mesh_test.cpp
-- [[dot-report()_2]] - code - tests/mesh_test.cpp
-- [[Watched]] - code - tests/mesh_test.cpp
-- [[said]] - code - tests/mesh_test.cpp
-- [[string_view_24]] - code
-- [[vector_76]] - code
+- [[Hand]] - code - tests/prim_test.cpp
+- [[Shape_19]] - code
+- [[k_5]] - code - tests/prim_test.cpp
+- [[p_4]] - code - tests/prim_test.cpp
+- [[shape_20]] - code - tests/prim_test.cpp
+- [[value_8]] - code - tests/prim_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 241]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Watched]] - degree 8, connects to 4 communities
+- [[Hand]] - degree 8, connects to 3 communities

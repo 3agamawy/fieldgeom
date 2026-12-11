@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 38"
-location: "L43"
+community: "Community 88"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_88
 ---
 
 # gpu
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:43)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:44)
 
 ```cpp
-  int port = 0;          // 0: any free one
-  unsigned threads = 1;  // for the engine's jobs
+  // Surfaces are drawn with the graphics card, and it answers points that may be a little off
+  // (EvalOptions::within_mm). Without a card, or for a field it cannot take, the processor does it.
   bool gpu = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Config]] - `defines` [EXTRACTED]
+- [[EngineConfig]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_88

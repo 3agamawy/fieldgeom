@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 288"
-location: "L92"
+community: "Community 280"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Community_280
 ---
 
 # edges
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:92)
+in [[cli.cpp]] · [apps/fg/cli.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:109)
 
 ```cpp
-  const Edge* edges = nullptr;  // null: they are not known (formula_edges.h)
+  std::string note;    // what was left out, or why it failed
+  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_1]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_288
+#graphify/code #graphify/EXTRACTED #community/Community_280

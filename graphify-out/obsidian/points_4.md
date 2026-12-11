@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 123"
-location: "L40"
+community: "Community 127"
+location: "L534"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_127
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:40)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:534](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:534)
 
 ```cpp
-  std::size_t points = 0;
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_2]] - `defines` [EXTRACTED]
+- [[Form]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_127

@@ -43,7 +43,7 @@ def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=
 <!-- context:end -->
 
 ## Connections
-- [[dot-close()_2]] - `calls` [INFERRED]
+- [[dot-close()_3]] - `calls` [INFERRED]
 - [[dot-expected_part()]] - `calls` [INFERRED]
 - [[dot-text()_2]] - `calls` [INFERRED]
 - [[Shape_3]] - `calls` [EXTRACTED]

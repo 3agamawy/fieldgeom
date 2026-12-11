@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 212"
+community: "Community 25"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_25
 ---
 
 # shape_of()
@@ -49,8 +49,8 @@ Shape shape_of(const Leaf& leaf) {
 - [[dot-add()_9]] - `calls` [EXTRACTED]
 - [[dot-join()_1]] - `calls` [EXTRACTED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[Leaf_8]] - `references` [EXTRACTED]
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Leaf_11]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_25

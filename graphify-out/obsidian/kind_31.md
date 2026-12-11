@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 99"
-location: "L62"
+community: "Community 89"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_89
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:62)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:69](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:69)
 
-```cpp
-  LeafKind kind = LeafKind::Sphere;
+```text
+  CUmemAllocationProp kind{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[Driver]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_89

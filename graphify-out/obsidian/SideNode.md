@@ -31,7 +31,7 @@ struct SideNode {
 - [[View_2]] - `references` [EXTRACTED]
 - [[band_3]] - `defines` [EXTRACTED]
 - [[child_4]] - `defines` [EXTRACTED]
-- [[count_8]] - `defines` [EXTRACTED]
+- [[count_9]] - `defines` [EXTRACTED]
 - [[first_7]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[hi_8]] - `defines` [EXTRACTED]

@@ -33,6 +33,6 @@ bool read_file(const fs::path& path, std::string& out) {
 - [[path_3]] - `references` [EXTRACTED]
 - [[read_model()]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

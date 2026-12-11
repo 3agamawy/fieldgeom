@@ -63,7 +63,7 @@ struct State {
 - [[hi_15]] - `defines` [EXTRACTED]
 - [[lo_16]] - `defines` [EXTRACTED]
 - [[look()_1]] - `references` [EXTRACTED]
-- [[open_4]] - `defines` [EXTRACTED]
-- [[side_14]] - `defines` [EXTRACTED]
+- [[open_5]] - `defines` [EXTRACTED]
+- [[side_15]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_291

@@ -36,7 +36,7 @@ struct BallNoseTool {
 - [[holder_miss]] - `defines` [EXTRACTED]
 - [[holder_radius]] - `defines` [EXTRACTED]
 - [[length_1]] - `defines` [EXTRACTED]
-- [[miss_1]] - `defines` [EXTRACTED]
+- [[miss]] - `defines` [EXTRACTED]
 - [[radius_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_362

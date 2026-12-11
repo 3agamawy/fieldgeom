@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L372"
+location: "L544"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:372](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:372)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:544](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:544)
 
 ```text
-template <Field kField, bool kAgain>
+template <Field kField, bool kAgain, bool kPatches>
 __global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
                             Poses poses, unsigned base, Again again, Looks looks, unsigned from,
                             unsigned n, unsigned first, float tolerance, Board board, Score* said) {
@@ -32,9 +32,9 @@ __global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void sc
   Later later;
   if constexpr (kField == kAloneSolid) {
     const Placed one = only(solids);
-    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose, later);
+    o = brep::brick::score_pose<kAgain, kPatches>(&one, 1, nullptr, body, balls, reach, pose, later);
   } else {
-    o = brep::brick::score_pose<kAgain>(
+    o = brep::brick::score_pose<kAgain, kPatches>(
         kField == kDesigns ? nullptr : solids.list, kField == kDesigns ? 0U : solids.count,
         kField == kSolids ? nullptr : solids.designs, body, balls, reach, pose, later);
   }

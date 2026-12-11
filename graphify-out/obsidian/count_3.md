@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 17"
-location: "L42"
+community: "Community 163"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_163
 ---
 
 # count
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:42)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:90)
 
 ```cpp
   std::uint32_t count = 0;
@@ -22,6 +22,6 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:42](vscode://file/C:/Users/3agamaw
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_163

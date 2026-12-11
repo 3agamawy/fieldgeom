@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 132"
-location: "L605"
+community: "Community 131"
+location: "L777"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_131
 ---
 
 # .device()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::device` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:605](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:605)
+`fg::gpu::Engine::device` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:777](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:777)
 
 ```text
   std::string device() const override { return name_; }
@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[Engine]] - `method` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_131

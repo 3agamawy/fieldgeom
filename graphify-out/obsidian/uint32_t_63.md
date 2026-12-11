@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 37"
+community: "Community 334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_334
 ---
 
 # uint32_t
@@ -17,20 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-corner()]] - `references` [EXTRACTED]
-- [[dot-from()]] - `references` [EXTRACTED]
-- [[dot-join()_2]] - `references` [EXTRACTED]
-- [[dot-keep()_1]] - `references` [EXTRACTED]
-- [[dot-matters()]] - `references` [EXTRACTED]
-- [[dot-side()]] - `references` [EXTRACTED]
-- [[dot-split()_1]] - `references` [EXTRACTED]
-- [[dot-stretch()]] - `references` [EXTRACTED]
-- [[dot-to()]] - `references` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
-- [[Edge_3]] - `references` [EXTRACTED]
-- [[Face_1]] - `references` [EXTRACTED]
-- [[Half]] - `references` [EXTRACTED]
-- [[Side_2]] - `references` [EXTRACTED]
-- [[Use]] - `references` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
+- [[Tally]] - `references` [EXTRACTED]
+- [[face_count()_1]] - `references` [EXTRACTED]
+- [[face_exists()]] - `references` [EXTRACTED]
+- [[sample_leaf()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_334

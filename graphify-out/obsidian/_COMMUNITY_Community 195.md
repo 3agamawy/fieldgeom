@@ -19,17 +19,17 @@ Where its members come from:
 - [[dot-view()_1]] - code - include/fieldgeom/compile/formula.h
 - [[Formula_3]] - code
 - [[Quick]] - code - tests/boundary_test.cpp
-- [[Sample_13]] - code
-- [[View_8]] - code
+- [[Sample_12]] - code
+- [[View_9]] - code
 - [[asked]] - code - tests/boundary_test.cpp
 - [[exact_3]] - code - tests/boundary_test.cpp
 - [[exact_by_edges]] - code - tests/boundary_test.cpp
 - [[formula_4]] - code - tests/boundary_test.cpp
-- [[map_11]] - code - tests/boundary_test.cpp
+- [[map_12]] - code - tests/boundary_test.cpp
 - [[most]] - code - tests/boundary_test.cpp
 - [[other_bits]] - code - tests/boundary_test.cpp
 - [[side_12]] - code - tests/boundary_test.cpp
-- [[size_t_15]] - code
+- [[size_t_19]] - code
 - [[with_edges]] - code - tests/boundary_test.cpp
 - [[wrong_2]] - code - tests/boundary_test.cpp
 
@@ -41,12 +41,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 288]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 288]]
 - 1 edge to [[_COMMUNITY_Community 230]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 201]]

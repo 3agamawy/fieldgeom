@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 223"
+community: "Community 301"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_301
 ---
 
 # brick_scene.h
@@ -18,6 +18,7 @@ File [include/fieldgeom/brep/brick_scene.h](vscode://file/C:/Users/3agamawy/fiel
 
 Recent commits:
 
+- 2026-12-10 · `83dcecce9` · bricks: solids without freeform faces do not pay for them on the GPU
 - 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 
@@ -131,7 +132,7 @@ Opening comment:
 >
 > // The answer at a point of the world. Answer::solid says whose face it is. kFine: with the second
 > // look of brick_fine.h.
-> template <bool kFine>
+> template <bool kFine, bool kPatches = true>
 > FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double py, double pz) {
 >   Answer best;
 >   best.value = kFar;
@@ -151,10 +152,10 @@ Opening comment:
 >       other = smaller(other, away);
 >       continue;
 >     }
->     Answer a = lookup(s.view, q[0], q[1], q[2]);
+>     Answer a = lookup<kPatches>(s.view, q[0], q[1], q[2]);
 >     if constexpr (kFine) {
 >       if (may_look_again(s.view, a)) {
->         a = second_look(s.view, q[0], q[1], q[2]);
+>         a = second_look<kPatches>(s.view, q[0], q[1], q[2]);
 >       }
 >     }
 >     a.solid = i;
@@ -169,7 +170,7 @@ Opening comment:
 >       }
 >       const bool outside =
 >           away > 0.0F || (a.value > 0.0F && cell_at(s.view, q[0], q[1], q[2]) != kNoCell &&
->                           side_of(s.view, q[0], q[1], q[2], a) > 0.0F);
+>                           side_of<kPatches>(s.view, q[0], q[1], q[2], a) > 0.0F);
 >       other = smaller(other, outside ? larger(away, a.value - s.more) : -kFar);
 >       continue;
 >     }
@@ -229,8 +230,8 @@ Opening comment:
 - [[into()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[lookup()]] - `contains` [EXTRACTED]
-- [[placed()]] - `contains` [EXTRACTED]
+- [[placed()_1]] - `contains` [EXTRACTED]
 - [[turn_out()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_301

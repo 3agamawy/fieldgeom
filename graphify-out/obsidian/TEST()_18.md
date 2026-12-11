@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 254"
-location: "L191"
+community: "Community 30"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_30
 ---
 
 # TEST()
@@ -14,32 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:179](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ShapeFingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
-- [`ShapeFingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:215)
-- [`ShapeFingerprint.EveryNumberCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:233): Every number of every piece, 0.001 mm larger and smaller.
-- [`ShapeFingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:258)
-- [`ShapeFingerprint.TheFormulaHasTheSurfaceOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:273): The text alone against the engine: which side a point is on, also 0.001 mm from the surface, and never a longer distance than the true one.
-- [`ShapeFingerprint.WhatHasNoFormulaSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:308)
+- [`Kernel.NearestPointOfASegmentAnArcAndAnEllipticalArc`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
+- [`Kernel.NearestPointAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:195)
+- [`Kernel.TheBoxOfAStretchHoldsItAndIsNoBoxOfTheWholeCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:225)
+- [`Kernel.ADirectionIsOnAStretchOrNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:245)
+- [`Kernel.RootsOfAPolynomialAreAllEnclosed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:281)
+- [`Kernel.FootPointsOfTheFiveSurfaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:443)
+- [`Kernel.FootPointsAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:461)
+- [`Kernel.NormalsAtSurfacePoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:495)
+- [`Kernel.RaysCrossSurfacesWhereTheImplicitFunctionChangesSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:525)
+- [`Kernel.ARayMayStartOnASurfaceWhenTheCallerAsks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:589): A ray that starts on a surface is refused, unless the caller asks to be told: then the crossing at the start is reported and left out of the list, and what it means is the caller's to decide (the face set looks at the face there).
 <!-- context:end -->
 
 ## Connections
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - `references` [EXTRACTED]
-- [[AMovedOrTurnedPartKeepsIt_1]] - `references` [EXTRACTED]
-- [[EveryNumberCounts]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[ShapeFingerprint]] - `references` [EXTRACTED]
-- [[TheFormulaHasTheSurfaceOfTheEngine]] - `references` [EXTRACTED]
-- [[TheWayOfWritingDoesNotMatter_1]] - `references` [EXTRACTED]
-- [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
-- [[any_place()_1]] - `calls` [EXTRACTED]
-- [[everything()]] - `calls` [EXTRACTED]
-- [[part_of()_1]] - `calls` [EXTRACTED]
-- [[parts()]] - `calls` [EXTRACTED]
-- [[placed()_1]] - `calls` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[ADirectionIsOnAStretchOrNot]] - `references` [EXTRACTED]
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - `references` [EXTRACTED]
+- [[FootPointsAtSpecialPositions]] - `references` [EXTRACTED]
+- [[FootPointsOfTheFiveSurfaces]] - `references` [EXTRACTED]
+- [[Kernel]] - `references` [EXTRACTED]
+- [[NearestPointAtSpecialPositions]] - `references` [EXTRACTED]
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - `references` [EXTRACTED]
+- [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
+- [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
+- [[TheBoxOfAStretchHoldsItAndIsNoBoxOfTheWholeCurve]] - `references` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [EXTRACTED]
+- [[expect_nearest()]] - `calls` [EXTRACTED]
+- [[implicit()]] - `calls` [EXTRACTED]
+- [[kernel_test.cpp]] - `contains` [EXTRACTED]
+- [[make_stretch()_1]] - `calls` [EXTRACTED]
+- [[normal_at()]] - `calls` [INFERRED]
+- [[on_stretch()]] - `calls` [INFERRED]
+- [[poly()]] - `calls` [EXTRACTED]
+- [[prepare()]] - `calls` [INFERRED]
+- [[random_case()]] - `calls` [EXTRACTED]
+- [[random_direction()_1]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_surface()]] - `calls` [EXTRACTED]
+- [[ray_hits()]] - `calls` [INFERRED]
+- [[roots()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_30

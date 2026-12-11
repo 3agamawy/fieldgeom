@@ -210,9 +210,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Formula_10]] - `contains` [EXTRACTED]
+- [[Formula_9]] - `contains` [EXTRACTED]
 - [[Known]] - `contains` [EXTRACTED]
-- [[TEST()_23]] - `contains` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[box()_2]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]

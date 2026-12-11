@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 265"
+community: "Community 290"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_290
 ---
 
 # .point()
@@ -26,4 +26,4 @@ in [[face.cpp]] · [apps/service/face.cpp:35](vscode://file/C:/Users/3agamawy/fi
 - [[ToModel]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_290

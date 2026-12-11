@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 213"
-location: "L47"
+community: "Community 27"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_213
+  - community/Community_27
 ---
 
 # identity
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:47)
+in [[compile.cpp]] · [src/compile/compile.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:77)
 
 ```cpp
-  bool identity = true;   // no transform above the leaf: the two frames are the same
+  bool identity = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placement]] - `defines` [EXTRACTED]
+- [[Context_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_213
+#graphify/code #graphify/EXTRACTED #community/Community_27

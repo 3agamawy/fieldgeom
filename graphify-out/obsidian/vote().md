@@ -60,7 +60,7 @@ FG_HD int vote(std::uint32_t head, const float* v, V3 p, const FootF& f, float a
 
 ## Connections
 - [[dot-word()_1]] - `calls` [INFERRED]
-- [[FG_HD_8]] - `references` [EXTRACTED]
+- [[FG_HD_7]] - `references` [EXTRACTED]
 - [[FootF]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
@@ -68,7 +68,7 @@ FG_HD int vote(std::uint32_t head, const float* v, V3 p, const FootF& f, float a
 - [[nearby()]] - `calls` [EXTRACTED]
 - [[size_of()_1]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_79]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[v3()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

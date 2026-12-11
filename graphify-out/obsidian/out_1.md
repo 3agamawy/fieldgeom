@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/test/browser.mjs"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 112"
-location: "L11"
+community: "Community 100"
+location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_100
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[browser.mjs]] · [apps/web/test/browser.mjs:11](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:11)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:293)
 
-```text
-const out = resolve(outArg);
+```cpp
+  std::string out;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[browser.mjs]] - `contains` [EXTRACTED]
+- [[Writer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_100

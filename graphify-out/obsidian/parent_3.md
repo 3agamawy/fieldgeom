@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 39"
-location: "L155"
+community: "Community 52"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_52
 ---
 
 # parent
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:155](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:155)
+in [[reader_impl.h]] · [src/step/reader_impl.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:107)
 
 ```cpp
-  // The parents.
-  const Place* parent;
+    std::uint32_t parent = 0;  // components
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Usage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_52

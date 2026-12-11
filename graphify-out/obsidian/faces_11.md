@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
 community: "Community 45"
-location: "L76"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:76)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:61)
 
 ```cpp
-  std::string kind;             // a kind of the catalogue below: "hole"
-  std::vector<NodeId> makers;   // the nodes it owns: what makes its geometry
-  std::vector<FaceName> faces;  // its named faces
+  std::string where;   // on which node or face
+  std::string remedy;  // what to do about it
+  std::vector<FaceCheck> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Feature]] - `defines` [EXTRACTED]
+- [[Status]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

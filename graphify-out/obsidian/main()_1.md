@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L638"
+location: "L640"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:638](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:638)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:640](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:640)
 
 ```cpp
 int main(int argc, char** argv) {
@@ -60,7 +60,7 @@ int main(int argc, char** argv) {
 <!-- context:end -->
 
 ## Connections
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

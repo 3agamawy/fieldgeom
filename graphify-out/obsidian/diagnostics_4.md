@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 34"
-location: "L118"
+community: "Community 259"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_259
 ---
 
 # diagnostics
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:118)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:121)
 
 ```cpp
-  fg::Diagnostics diagnostics;
+  Diagnostics diagnostics;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_259

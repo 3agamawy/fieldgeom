@@ -24,6 +24,6 @@ std::uint64_t bits(double v) { return std::bit_cast<std::uint64_t>(v); }
 ## Connections
 - [[TEST_F()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_38]] - `references` [EXTRACTED]
+- [[uint64_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -49,11 +49,11 @@ IVec3 way_at(const PieceCurve& c, const Piece& piece, double t0, double t1) {
 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Piece_8]] - `references` [EXTRACTED]
+- [[Piece_10]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[hull_of()]] - `calls` [EXTRACTED]
-- [[nearest_on()_2]] - `calls` [EXTRACTED]
+- [[nearest_on()_1]] - `calls` [EXTRACTED]
 - [[restricted()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

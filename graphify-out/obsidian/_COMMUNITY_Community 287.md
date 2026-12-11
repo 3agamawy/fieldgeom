@@ -19,14 +19,14 @@ Where its members come from:
 - [[authorization]] - code - include/fieldgeom/step/part21.h
 - [[description]] - code - include/fieldgeom/step/part21.h
 - [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_24]] - code - include/fieldgeom/step/part21.h
+- [[name_22]] - code - include/fieldgeom/step/part21.h
 - [[organization]] - code - include/fieldgeom/step/part21.h
 - [[originating_system_1]] - code - include/fieldgeom/step/part21.h
 - [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
 - [[schemas_1]] - code - include/fieldgeom/step/part21.h
-- [[string_69]] - code
+- [[string_71]] - code
 - [[time_stamp_1]] - code - include/fieldgeom/step/part21.h
-- [[vector_66]] - code
+- [[vector_74]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,9 +37,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 239]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
 - [[Header]] - degree 14, connects to 2 communities
-- [[string_69]] - degree 2, connects to 1 community
-- [[vector_66]] - degree 2, connects to 1 community
+- [[string_71]] - degree 2, connects to 1 community
+- [[vector_74]] - degree 2, connects to 1 community

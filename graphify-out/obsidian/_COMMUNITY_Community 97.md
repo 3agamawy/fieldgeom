@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 97
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,7 +20,7 @@ Where its members come from:
 - [[Place_2]] - code - apps/fg/simulate.cpp
 - [[Wrong]] - code - apps/fg/simulate.cpp
 - [[add_motion()]] - code - apps/fg/simulate.cpp
-- [[at_31]] - code - apps/fg/simulate.cpp
+- [[at_32]] - code - apps/fg/simulate.cpp
 - [[axis_6]] - code - apps/fg/simulate.cpp
 - [[count_20]] - code - include/fieldgeom/core/json_value.h
 - [[flag_1]] - code - include/fieldgeom/core/json_value.h
@@ -35,13 +35,11 @@ Where its members come from:
 - [[numbers()]] - code - apps/fg/simulate.cpp
 - [[pair_7]] - code
 - [[place_of()]] - code - apps/fg/simulate.cpp
-- [[pose_of()]] - code - apps/fg/simulate.cpp
 - [[simulate()_1]] - code - apps/fg/simulate.cpp
 - [[string_112]] - code
 - [[text_4]] - code - include/fieldgeom/core/json_value.h
 - [[text_of()_4]] - code - apps/fg/simulate.cpp
-- [[uint32_t_84]] - code
-- [[uint64_t_50]] - code
+- [[uint64_t_51]] - code
 - [[vector_122]] - code
 - [[vector_123]] - code
 - [[why_7]] - code - apps/fg/simulate.cpp
@@ -60,17 +58,16 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 293]]
 - 5 edges to [[_COMMUNITY_Community 43]]
 - 5 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 352]]
-- 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 373]]
 - 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
 - [[JsonValue]] - degree 53, connects to 8 communities
 - [[simulate()_1]] - degree 14, connects to 4 communities
-- [[pose_of()]] - degree 5, connects to 3 communities
+- [[add_motion()]] - degree 7, connects to 2 communities
 - [[Place_2]] - degree 5, connects to 2 communities
-- [[add_motion()]] - degree 7, connects to 1 community
+- [[numbers()]] - degree 7, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 366"
+community: "Fixture Part Writers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_366
+  - community/Fixture_Part_Writers
 ---
 
 # string_view
@@ -17,15 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Parser()_1]] - `references` [EXTRACTED]
-- [[dot-expect_semicolon()]] - `references` [EXTRACTED]
-- [[dot-fail_eof()]] - `references` [EXTRACTED]
-- [[dot-intern()]] - `references` [EXTRACTED]
-- [[dot-lenient()]] - `references` [EXTRACTED]
-- [[dot-looking_at()]] - `references` [EXTRACTED]
-- [[dot-operator()()_4]] - `references` [EXTRACTED]
-- [[dot-operator()()_3]] - `references` [EXTRACTED]
-- [[dot-skip_section()]] - `references` [EXTRACTED]
-- [[parse_exchange_file()]] - `references` [EXTRACTED]
+- [[KindRule]] - `references` [EXTRACTED]
+- [[RoleRule]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_366
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Settings_1]] - code - bench/freeform_trial.cpp
-- [[check_3]] - code - bench/freeform_trial.cpp
-- [[points_11]] - code - bench/freeform_trial.cpp
-- [[size_t_40]] - code
-- [[timed()_1]] - code - bench/freeform_trial.cpp
+- [[Full]] - code - include/fieldgeom/brep/kernel.h
+- [[Half_1]] - code - include/fieldgeom/brep/kernel.h
+- [[Major]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 210]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[Settings_1]] - degree 6, connects to 3 communities
-- [[timed()_1]] - degree 4, connects to 3 communities
-- [[size_t_40]] - degree 3, connects to 1 community
+- [[Sweep]] - degree 6, connects to 2 communities

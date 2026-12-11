@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "bench/draw_check.cpp"
 type: "code"
-community: "Community 217"
-location: "L30"
+community: "Community 201"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_201
 ---
 
 # since()
@@ -14,20 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:30)
+in [[draw_check.cpp]] · [bench/draw_check.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp:26)
 
 ```cpp
-double since(Clock::time_point t) {
-  return std::chrono::duration<double>(Clock::now() - t).count();
+double since(Clock::time_point from) {
+  return std::chrono::duration<double>(Clock::now() - from).count();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-ask()]] - `calls` [EXTRACTED]
-- [[dot-run()_5]] - `calls` [EXTRACTED]
-- [[extract()]] - `calls` [EXTRACTED]
-- [[surface.cpp]] - `contains` [EXTRACTED]
-- [[time_point_2]] - `references` [EXTRACTED]
+- [[draw_check.cpp]] - `contains` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
+- [[time_point_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_201

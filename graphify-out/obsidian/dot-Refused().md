@@ -22,11 +22,11 @@ in [[service.cpp]] · [apps/service/service.cpp:47](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_17]] - `calls` [EXTRACTED]
+- [[dot-add()_18]] - `calls` [EXTRACTED]
 - [[dot-deviation()]] - `calls` [EXTRACTED]
 - [[dot-face()_5]] - `calls` [EXTRACTED]
 - [[dot-find()_8]] - `calls` [EXTRACTED]
-- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
 - [[dot-picture()_2]] - `calls` [EXTRACTED]
 - [[dot-probe()_3]] - `calls` [EXTRACTED]
@@ -36,8 +36,8 @@ in [[service.cpp]] · [apps/service/service.cpp:47](vscode://file/C:/Users/3agam
 - [[dot-solid()_2]] - `calls` [EXTRACTED]
 - [[Refused_2]] - `method` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
-- [[number()_1]] - `calls` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[number()_2]] - `calls` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

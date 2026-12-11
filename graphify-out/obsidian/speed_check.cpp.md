@@ -1,12 +1,12 @@
 ---
 source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 201"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_92
 ---
 
 # speed_check.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp) · 676 lines
+File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp) · 678 lines
 
 Recent commits:
 
+- 2026-12-10 · `fac9377f3` · bricks check: take off the gaps that the reference really added
 - 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
@@ -45,7 +46,7 @@ Opening comment:
 //                  ...
 ```
 
-> [!abstract]- Full source (676 lines)
+> [!abstract]- Full source (678 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -584,9 +585,11 @@ Opening comment:
 >         wrong[k] = (a.state == brick::kUnknown) == knows ? 1 : 0;
 >         return;
 >       }
->       const double own = std::max(0.0, s.value.rad() - bricks->slack);
+>       // `s.gaps`: what the range holds of the file's gaps. Of a point that they put on the surface
+>       // the reference gives the largest distance only.
 >       const bool on = s.sign_by == fg::brep::SignBy::Surface;
->       off[k] = on ? std::fabs(std::fabs(a.value) - std::max(0.0, s.value.hi() - bricks->slack))
+>       const double own = on ? 0.0 : std::max(0.0, s.value.rad() - s.gaps);
+>       off[k] = on ? std::fabs(std::fabs(a.value) - std::max(0.0, s.value.hi() - s.gaps))
 >                   : std::fabs(a.value - s.value.mid());
 >       gaps[k] = off[k] > a.bound + own ? 1 : 0;
 >       wrong[k] = off[k] > a.bound + own + bricks->slack ? 1 : 0;
@@ -727,8 +730,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_3]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Clock_11]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Runs]] - `contains` [EXTRACTED]
 - [[Settings]] - `contains` [EXTRACTED]
 - [[VoteWhy]] - `contains` [EXTRACTED]
@@ -747,14 +750,14 @@ Opening comment:
 - [[make_runs()]] - `contains` [EXTRACTED]
 - [[near_points()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate()]] - `contains` [EXTRACTED]
-- [[since()_1]] - `contains` [EXTRACTED]
+- [[since()_2]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[why_unsure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_92

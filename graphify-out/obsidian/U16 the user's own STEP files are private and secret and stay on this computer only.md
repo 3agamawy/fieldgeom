@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 84"
+community: "Community 173"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_173
 ---
 
 # U16: the user's own STEP files are private and secret and stay on this computer only
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:27](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[F15 the test on real files prints one line per folder under samples, never a line per file]] - `references` [EXTRACTED]
 - [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_84
+#graphify/rationale #graphify/EXTRACTED #community/Community_173

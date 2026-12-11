@@ -39,7 +39,7 @@ def curve_point(c, t):
 
 ## Connections
 - [[By the conventions of brepmodel.h. A hyperbola has the parameter tanh(u  2).]] - `rationale_for` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]

@@ -29,7 +29,7 @@ fg::Frame3 arc_frame(const Profile& profile, const Side& s) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Profile]] - `references` [EXTRACTED]
 - [[Side_3]] - `references` [EXTRACTED]
-- [[along()]] - `calls` [EXTRACTED]
+- [[along()_1]] - `calls` [EXTRACTED]
 - [[draw_out()]] - `calls` [EXTRACTED]
 - [[in_plane()_1]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]

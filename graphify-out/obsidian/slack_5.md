@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L445"
+location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:445](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:445)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:479](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:479)
 
 ```cpp
   std::vector<Vec3> points;  // near the solids, and near where they meet

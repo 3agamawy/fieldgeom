@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 355"
-location: "L284"
+community: "Community 89"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/Community_89
 ---
 
 # Range
@@ -14,24 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:284](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:284)
+`fg::gpu::OnCard::Range` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:117](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:117)
 
-```cpp
-struct Range {
-  double lo = kInf;
-  double hi = -kInf;
-  void add(double v) {
-    lo = std::min(lo, v);
-    hi = std::max(hi, v);
-  }
-};
+```text
+  // Memory that grows where it is: addresses for all the GPU has, with memory behind the first
+  // `bytes` of them.
+  struct Range {
+    CUdeviceptr at = 0;  // 0: none
+    std::size_t bytes = 0;
+    std::size_t addresses = 0;
+    std::vector<std::pair<CUmemGenericAllocationHandle, std::size_t>> pieces;
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `method` [EXTRACTED]
-- [[hi_18]] - `defines` [EXTRACTED]
-- [[lo_19]] - `defines` [EXTRACTED]
-- [[patch.cpp]] - `contains` [EXTRACTED]
+- [[dot-add()_16]] - `references` [EXTRACTED]
+- [[dot-close()_1]] - `references` [EXTRACTED]
+- [[dot-open()]] - `references` [EXTRACTED]
+- [[dot-stretch()_2]] - `references` [EXTRACTED]
+- [[Array]] - `references` [EXTRACTED]
+- [[CUdeviceptr]] - `references` [EXTRACTED]
+- [[CUmemGenericAllocationHandle]] - `references` [EXTRACTED]
+- [[OnCard]] - `contains` [EXTRACTED]
+- [[addresses]] - `defines` [EXTRACTED]
+- [[at_30]] - `defines` [EXTRACTED]
+- [[bytes_2]] - `defines` [EXTRACTED]
+- [[pair_3]] - `references` [EXTRACTED]
+- [[pieces_10]] - `defines` [EXTRACTED]
+- [[size_t_54]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/Community_89

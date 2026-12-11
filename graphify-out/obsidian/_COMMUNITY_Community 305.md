@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 171]]
 
 ## Top bridge nodes
 - [[dot-guard()]] - degree 7, connects to 1 community

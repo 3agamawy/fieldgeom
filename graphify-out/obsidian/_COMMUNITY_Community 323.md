@@ -17,7 +17,7 @@ Where its members come from:
 - [[Fate]] - code - include/fieldgeom/brep/brick_tree.h
 - [[count_13]] - code - include/fieldgeom/brep/brick_tree.h
 - [[error_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[side_15]] - code - include/fieldgeom/brep/brick_tree.h
+- [[side_16]] - code - include/fieldgeom/brep/brick_tree.h
 - [[split_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[words_1]] - code - include/fieldgeom/brep/brick_tree.h
 
@@ -29,9 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[Fate]] - degree 8, connects to 3 communities
+- [[Fate]] - degree 8, connects to 2 communities

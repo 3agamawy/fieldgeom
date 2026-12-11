@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 89"
-location: "L607"
+location: "L779"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::bytes` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:607](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:607)
+`fg::gpu::Engine::bytes` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:779](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:779)
 
 ```text
   std::size_t bytes() const override { return run_.live(); }

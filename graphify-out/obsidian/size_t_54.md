@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-add()_16]] - `references` [EXTRACTED]
 - [[dot-bytes()_2]] - `references` [EXTRACTED]
 - [[dot-copy()_4]] - `references` [EXTRACTED]
 - [[dot-designs()_1]] - `references` [EXTRACTED]
@@ -29,13 +30,17 @@ tags:
 - [[dot-room()_3]] - `references` [EXTRACTED]
 - [[dot-room()_4]] - `references` [EXTRACTED]
 - [[dot-rounded()_1]] - `references` [EXTRACTED]
+- [[dot-stretch()_1]] - `references` [EXTRACTED]
+- [[dot-stretch()_2]] - `references` [EXTRACTED]
 - [[dot-take()_4]] - `references` [EXTRACTED]
 - [[dot-take()_5]] - `references` [EXTRACTED]
 - [[Array]] - `references` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
-- [[BrickEnginecreate()_1]] - `references` [EXTRACTED]
+- [[BrickEnginecreate()]] - `references` [EXTRACTED]
+- [[Driver]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
+- [[Range_1]] - `references` [EXTRACTED]
 - [[follow()]] - `references` [EXTRACTED]
 - [[free_memory()_1]] - `references` [EXTRACTED]
 - [[pinned()_1]] - `references` [EXTRACTED]

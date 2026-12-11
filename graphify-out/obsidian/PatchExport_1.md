@@ -117,12 +117,12 @@ class PatchExport {
 - [[dot-up()_1]] - `method` [EXTRACTED]
 - [[Box_2]] - `contains` [EXTRACTED]
 - [[Cubic]] - `contains` [EXTRACTED]
-- [[Range_2]] - `contains` [EXTRACTED]
+- [[Range_3]] - `contains` [EXTRACTED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
 - [[kDeepest_2]] - `defines` [EXTRACTED]
 - [[kFit]] - `defines` [EXTRACTED]
 - [[kMost_2]] - `defines` [EXTRACTED]
 - [[kUneven]] - `defines` [EXTRACTED]
-- [[size_t_40]] - `references` [EXTRACTED]
+- [[size_t_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

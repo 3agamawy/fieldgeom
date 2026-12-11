@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 146
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-along()_2]] - code - src/compile/formula.cpp
-- [[dot-at()_3]] - code - src/compile/formula.cpp
-- [[dot-corners()_2]] - code - src/compile/formula.cpp
-- [[dot-crossed()]] - code - src/compile/formula.cpp
-- [[dot-deepen()]] - code - src/compile/formula.cpp
-- [[dot-face()_1]] - code - src/compile/formula.cpp
-- [[dot-find()_6]] - code - src/compile/formula.cpp
-- [[dot-find_one()]] - code - src/compile/formula.cpp
-- [[dot-is()_1]] - code - src/compile/formula.cpp
-- [[dot-rounded()]] - code - src/compile/formula.cpp
-- [[dot-same()]] - code - src/compile/formula.cpp
-- [[dot-same_turn()]] - code - src/compile/formula.cpp
-- [[dot-size_of()]] - code - src/compile/formula.cpp
-- [[dot-slot()]] - code - src/compile/formula.cpp
-- [[dot-turned()]] - code - src/compile/formula.cpp
-- [[dot-use()_4]] - code - src/compile/formula.cpp
-- [[Plate]] - code - src/compile/formula.cpp
-- [[Plates]] - code - src/compile/formula.cpp
-- [[Shape_9]] - code
-- [[faces_5]] - code - src/compile/formula.cpp
-- [[kSame]] - code - src/compile/formula.cpp
-- [[shape_10]] - code - src/compile/formula.cpp
-- [[size_t_7]] - code
-- [[vector_24]] - code
+- [[ACycleIsFoundAndNotFollowedForever]] - code
+- [[ASharedInputIsCheckedOnce]] - code
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
+- [[ClassesFollowTheTable]] - code
+- [[IdsGoUpAndAreNeverReused]] - code
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
+- [[SuppressedInputsOfABooleanAreLeftOut]] - code
+- [[TEST()_5]] - code - tests/graph_test.cpp
+- [[ValidateNamesWhatCannotBeBuilt]] - code
+- [[box()]] - code - tests/graph_test.cpp
+- [[codes()_1]] - code - tests/graph_test.cpp
+- [[graph_test.cpp]] - code - tests/graph_test.cpp
+- [[has()_1]] - code - tests/graph_test.cpp
+- [[kinds()]] - code - tests/graph_test.cpp
+- [[pair_2]] - code
+- [[sides()]] - code - tests/graph_test.cpp
+- [[sphere()]] - code - tests/graph_test.cpp
+- [[string_20]] - code
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,13 +44,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 212]]
-- 4 edges to [[_COMMUNITY_Community 332]]
-- 2 edges to [[_COMMUNITY_Community 25]]
+- 9 edges to [[_COMMUNITY_Community 178]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[Plates]] - degree 22, connects to 2 communities
-- [[Shape_9]] - degree 16, connects to 2 communities
-- [[Plate]] - degree 12, connects to 1 community
-- [[dot-find_one()]] - degree 10, connects to 1 community
-- [[dot-rounded()]] - degree 10, connects to 1 community
+- [[graph_test.cpp]] - degree 14, connects to 4 communities
+- [[TEST()_5]] - degree 19, connects to 2 communities
+- [[sides()]] - degree 6, connects to 2 communities
+- [[codes()_1]] - degree 6, connects to 1 community
+- [[box()]] - degree 4, connects to 1 community

@@ -38,7 +38,7 @@ struct Hint {
 - [[V]] - `references` [EXTRACTED]
 - [[e_2]] - `defines` [EXTRACTED]
 - [[greatest()]] - `references` [EXTRACTED]
-- [[grown()_3]] - `references` [EXTRACTED]
+- [[grown()_2]] - `references` [EXTRACTED]
 - [[has]] - `defines` [EXTRACTED]
 - [[least()_2]] - `references` [EXTRACTED]
 - [[line_3]] - `defines` [EXTRACTED]

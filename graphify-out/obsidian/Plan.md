@@ -43,7 +43,7 @@ struct Plan {
 - [[centre_of()]] - `references` [EXTRACTED]
 - [[corner_of()]] - `references` [EXTRACTED]
 - [[deepest]] - `defines` [EXTRACTED]
-- [[entries]] - `defines` [EXTRACTED]
+- [[entries_1]] - `defines` [EXTRACTED]
 - [[eps]] - `defines` [EXTRACTED]
 - [[far_error]] - `defines` [EXTRACTED]
 - [[grow()_1]] - `references` [EXTRACTED]

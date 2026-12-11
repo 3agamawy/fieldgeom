@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[BrickEnginebuild()]] - code - src/gpu/brick_engine_none.cpp
-- [[BrickEnginecreate()]] - code - src/gpu/brick_engine_none.cpp
-- [[BrickEngineempty()]] - code - src/gpu/brick_engine_none.cpp
-- [[BrickEnginejoin()]] - code - src/gpu/brick_engine_none.cpp
+- [[BrickEnginecreate()_1]] - code - src/gpu/brick_engine_none.cpp
+- [[BrickEngineempty()_1]] - code - src/gpu/brick_engine_none.cpp
+- [[BrickEnginejoin()_1]] - code - src/gpu/brick_engine_none.cpp
 - [[Place_6]] - code
 - [[Tables_3]] - code
 - [[brick_engine_none.cpp]] - code - src/gpu/brick_engine_none.cpp
@@ -26,12 +26,12 @@ Where its members come from:
 - [[pinned()]] - code - src/gpu/brick_engine_none.cpp
 - [[shared_ptr_19]] - code
 - [[short_of_memory()]] - code - src/gpu/brick_engine_none.cpp
-- [[size_t_18]] - code
-- [[span_12]] - code
-- [[string_43]] - code
+- [[size_t_22]] - code
+- [[span_13]] - code
+- [[string_48]] - code
 - [[unique_ptr_7]] - code
 - [[unpin()]] - code - src/gpu/brick_engine_none.cpp
-- [[vector_47]] - code
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,11 +43,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[BrickEnginecreate()]] - degree 6, connects to 2 communities
+- [[BrickEnginecreate()_1]] - degree 6, connects to 2 communities
 - [[brick_engine_none.cpp]] - degree 10, connects to 1 community
-- [[BrickEnginejoin()]] - degree 8, connects to 1 community
+- [[BrickEnginejoin()_1]] - degree 8, connects to 1 community
 - [[BrickEnginebuild()]] - degree 6, connects to 1 community
-- [[BrickEngineempty()]] - degree 4, connects to 1 community
+- [[BrickEngineempty()_1]] - degree 4, connects to 1 community

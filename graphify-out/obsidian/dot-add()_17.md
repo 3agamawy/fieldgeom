@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "apps/service/pack.h"
 type: "code"
-community: "Community 122"
-location: "L408"
+community: "Community 171"
+location: "L35"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_122
+  - graphify/INFERRED
+  - community/Community_171
 ---
 
 # .add()
@@ -14,31 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::add` · in [[service.cpp]] · [apps/service/service.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:408)
+`fg::service::Pack::add` · in [[pack.h]] · [apps/service/pack.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/pack.h:35)
 
 ```cpp
-  std::string add(std::shared_ptr<Work> work) {
-    const std::lock_guard<std::mutex> lock(mutex);
-    if (models.find(work->model->id) == models.end()) throw Refused(404, "the model was closed");
-    if (works.size() >= kMostJobs) throw Refused(429, "too many jobs are open");
-    work->id = next++;
-    const std::uint64_t id = work->id;
-    works.emplace(id, std::move(work));
-    return id_json(id);
+  template <typename T>
+  void add(std::string_view name, std::string_view type, std::span<const T> values) {
+    arrays_.key(name).begin_object(true);
+    arrays_.key("type").text(type);
+    arrays_.key("offset").count(data_.size());
+    arrays_.key("count").count(values.size());
+    arrays_.end_object();
+    if (!values.empty()) {
+      data_.append(reinterpret_cast<const char*>(values.data()), values.size_bytes());
+    }
+    data_.resize((data_.size() + 7) / 8 * 8);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-deviation()]] - `calls` [EXTRACTED]
-- [[dot-find()_8]] - `calls` [EXTRACTED]
-- [[dot-slice()]] - `calls` [EXTRACTED]
-- [[dot-surface()_6]] - `calls` [EXTRACTED]
-- [[Work]] - `references` [EXTRACTED]
-- [[id_json()]] - `calls` [EXTRACTED]
-- [[impl_]] - `method` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[JsonWriter]] - `references` [INFERRED]
+- [[Pack]] - `method` [EXTRACTED]
+- [[add_samples()]] - `calls` [INFERRED]
+- [[map_pack()]] - `calls` [INFERRED]
+- [[span_7]] - `references` [EXTRACTED]
+- [[string_view_7]] - `references` [EXTRACTED]
+- [[surface_pack()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/INFERRED #community/Community_171

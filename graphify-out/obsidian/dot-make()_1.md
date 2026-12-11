@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L486"
+location: "L658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::make` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:486](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:486)
+`fg::gpu::Engine::make` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:658](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:658)
 
 ```text
   bool make(const brep::brick::Tables& tables, double& seconds) {

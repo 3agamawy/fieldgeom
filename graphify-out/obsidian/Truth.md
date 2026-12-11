@@ -33,7 +33,7 @@ struct Truth {
 ## Connections
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[margin]] - `defines` [EXTRACTED]
-- [[nearest_7]] - `defines` [EXTRACTED]
+- [[nearest_6]] - `defines` [EXTRACTED]
 - [[second]] - `defines` [EXTRACTED]
 - [[size_t_52]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]

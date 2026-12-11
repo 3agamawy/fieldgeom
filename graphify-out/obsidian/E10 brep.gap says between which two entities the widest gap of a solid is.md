@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 301"
+community: "Community 117"
 location: "L212"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_301
+  - community/Community_117
 ---
 
 # E10: brep.gap says between which two entities the widest gap of a solid is
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:212](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[brepcheck.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_301
+#graphify/rationale #graphify/INFERRED #community/Community_117

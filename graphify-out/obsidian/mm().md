@@ -25,9 +25,9 @@ std::string mm(double v) { return number(v, 1e6); }
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[place()_2]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
 - [[points_text()]] - `calls` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 - [[swept_text()]] - `calls` [EXTRACTED]
 

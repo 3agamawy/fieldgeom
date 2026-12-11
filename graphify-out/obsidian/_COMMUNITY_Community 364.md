@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[data()_2]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
-- [[string_87]] - code
+- [[string_88]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +28,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Diagnostic Severity]]
 - 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 
 ## Top bridge nodes
 - [[report_of()]] - degree 4, connects to 3 communities

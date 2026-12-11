@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Status_8]] - code
-- [[digest_of()]] - code - tests/determinism_test.cpp
-- [[points_around()_1]] - code - tests/determinism_test.cpp
-- [[put()_3]] - code - tests/determinism_test.cpp
-- [[string_75]] - code
-- [[uint64_t_27]] - code
-- [[vector_73]] - code
+- [[dot-around()_1]] - code - bench/freeform_trial.cpp
+- [[dot-grow()_3]] - code - bench/freeform_trial.cpp
+- [[Box_2]] - code - bench/freeform_trial.cpp
+- [[hi_17]] - code - bench/freeform_trial.cpp
+- [[lo_18]] - code - bench/freeform_trial.cpp
+- [[span_25]] - code
+- [[uint32_t_57]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 343]]
+- 6 edges to [[_COMMUNITY_Community 210]]
+- 4 edges to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[put()_3]] - degree 10, connects to 5 communities
-- [[digest_of()]] - degree 7, connects to 4 communities
-- [[points_around()_1]] - degree 6, connects to 3 communities
+- [[dot-grow()_3]] - degree 10, connects to 2 communities
+- [[dot-around()_1]] - degree 6, connects to 2 communities
+- [[Box_2]] - degree 7, connects to 1 community
+- [[uint32_t_57]] - degree 3, connects to 1 community

@@ -37,6 +37,6 @@ std::string without_a_box(const fs::path& dir) {
 - [[data()_1]] - `calls` [EXTRACTED]
 - [[path_6]] - `references` [EXTRACTED]
 - [[read_file()_3]] - `calls` [EXTRACTED]
-- [[string_54]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

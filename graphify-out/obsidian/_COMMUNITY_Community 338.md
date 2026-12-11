@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 338
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Usage]] - code - src/step/reader_impl.h
-- [[child_7]] - code - src/step/reader_impl.h
-- [[parent_2]] - code - src/step/reader_impl.h
-- [[placed_5]] - code - src/step/reader_impl.h
-- [[valid_1]] - code - src/step/reader_impl.h
+- [[OnPatch]] - code - include/fieldgeom/brep/brick_tree.h
+- [[far_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_19]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[Usage]] - degree 6, connects to 2 communities
+- [[OnPatch]] - degree 4, connects to 2 communities

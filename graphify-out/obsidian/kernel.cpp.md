@@ -813,7 +813,7 @@ Opening comment:
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[local()]] - `contains` [EXTRACTED]
-- [[nearest_on()_1]] - `contains` [EXTRACTED]
+- [[nearest_on()]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `contains` [EXTRACTED]
 - [[nearest_on_line()]] - `contains` [EXTRACTED]

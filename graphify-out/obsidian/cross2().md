@@ -25,6 +25,6 @@ __device__ float cross2(const float* a, const float* b, const float* p) {
 
 ## Connections
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[inside()_2]] - `calls` [EXTRACTED]
+- [[inside()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_277

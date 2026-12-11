@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 207"
+community: "Community 195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_195
 ---
 
 # size_t
@@ -17,10 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-in_parts()]] - `references` [EXTRACTED]
-- [[GpuEvaluatorbatch()]] - `references` [EXTRACTED]
-- [[impl__1]] - `references` [EXTRACTED]
-- [[room_on_card()]] - `references` [EXTRACTED]
-- [[table_bytes()]] - `references` [EXTRACTED]
+- [[Quick]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_195

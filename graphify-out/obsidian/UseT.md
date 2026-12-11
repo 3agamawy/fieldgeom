@@ -44,7 +44,7 @@ struct UseT {
 - [[curve_2]] - `defines` [EXTRACTED]
 - [[curve()]] - `references` [EXTRACTED]
 - [[n]] - `defines` [EXTRACTED]
-- [[name_5]] - `defines` [EXTRACTED]
+- [[name_3]] - `defines` [EXTRACTED]
 - [[uint32_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

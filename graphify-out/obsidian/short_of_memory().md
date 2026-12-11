@@ -23,6 +23,6 @@ bool short_of_memory(const std::string&) { return false; }
 
 ## Connections
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

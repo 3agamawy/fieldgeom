@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 115"
+community: "Community 178"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_178
 ---
 
 # is_primitive()
@@ -22,9 +22,9 @@ inline bool is_primitive(Kind k) { return static_cast<int>(k) <= static_cast<int
 <!-- context:end -->
 
 ## Connections
-- [[Kind_8]] - `references` [EXTRACTED]
+- [[Kind_10]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_178

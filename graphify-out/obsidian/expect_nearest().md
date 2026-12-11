@@ -64,11 +64,11 @@ void expect_nearest(const Case& c, const Vec3& p, double tightness, const char* 
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Case_4]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at()_3]] - `calls` [EXTRACTED]
-- [[brute_nearest()]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[brute_nearest()_1]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[nearest_on()_1]] - `calls` [INFERRED]
+- [[nearest_on()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

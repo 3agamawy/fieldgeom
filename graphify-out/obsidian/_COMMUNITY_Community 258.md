@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 258
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AShortArcStaysWithinItsBound]] - code
-- [[AnEllipseInPiecesIsTheEllipse]] - code
-- [[Bezier]] - code
-- [[CrossingsOfAPlaneAreTheSignChanges]] - code
-- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - code
-- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - code
-- [[PointsWhereEveryPlaceIsAsNear]] - code
-- [[TEST()_20]] - code - tests/bezier_test.cpp
-- [[TheDistanceIntervalContainsTheSlowSearch]] - code
-- [[ThePiecesAreTheCurve]] - code
-- [[at_19]] - code - tests/bezier_test.cpp
-- [[circle_spline()]] - code - tests/bezier_test.cpp
-- [[to_segment()]] - code - tests/bezier_test.cpp
-- [[to_stand_in()]] - code - tests/bezier_test.cpp
+- [[CurveT]] - code - include/fieldgeom/brep/brick_parts.h
+- [[err_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[fat]] - code - include/fieldgeom/brep/brick_parts.h
+- [[flags]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_10]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_17]] - code - include/fieldgeom/brep/brick_parts.h
+- [[len]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_11]] - code - include/fieldgeom/brep/brick_parts.h
+- [[n0]] - code - include/fieldgeom/brep/brick_parts.h
+- [[n1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[o_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[off_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[radius_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[v0_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[v1_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_12]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 235]]
-- 2 edges to [[_COMMUNITY_Community 335]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 222]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 359]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 235]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes
-- [[TEST()_20]] - degree 28, connects to 7 communities
-- [[to_stand_in()]] - degree 5, connects to 3 communities
-- [[to_segment()]] - degree 4, connects to 2 communities
-- [[circle_spline()]] - degree 3, connects to 2 communities
-- [[at_19]] - degree 2, connects to 1 community
+- [[CurveT]] - degree 25, connects to 5 communities

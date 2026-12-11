@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 45"
-location: "L51"
+community: "Community 52"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_52
 ---
 
 # origin
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:51)
+in [[reader_impl.h]] · [src/step/reader_impl.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:101)
 
 ```cpp
-  FaceOrigin origin;
+    Inst map = kNoInst;         // its REPRESENTATION_MAP
+    Inst mapped_rep = kNoInst;  // the representation it places
+    Inst origin = kNoInst;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceName]] - `defines` [EXTRACTED]
+- [[Mapped]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_52

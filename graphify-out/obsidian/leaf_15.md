@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 332"
-location: "L77"
+community: "Community 325"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_332
+  - community/Community_325
 ---
 
 # leaf
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:77)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:50)
 
 ```cpp
-struct Group {  // shapes that are joined, or cut away, by one operation
-  std::uint32_t leaf = 0;
+  std::vector<std::uint32_t> leaf;  // of each place
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group_1]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_332
+#graphify/code #graphify/EXTRACTED #community/Community_325

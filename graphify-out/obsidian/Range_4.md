@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 200"
+community: "Community 26"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_26
 ---
 
 # Range
@@ -13,10 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+`fg::brep::PatchExport::Range` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:133)
+
+```cpp
+  // A product of two derivatives: its value in the middle, the most it can differ from that, and
+  // how much of that goes with s and with t.
+  struct Range {
+    double middle = 0.0;
+    double off = 0.0;
+    double with[2] = {0.0, 0.0};
+  };
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-range()_1]] - `references` [EXTRACTED]
+- [[dot-product()_2]] - `references` [EXTRACTED]
+- [[PatchExport]] - `contains` [EXTRACTED]
+- [[middle_1]] - `defines` [EXTRACTED]
+- [[off_4]] - `defines` [EXTRACTED]
+- [[with_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L833"
+location: "L1012"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::patches` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:833](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:833)
+`fg::gpu::Engine::patches` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1012](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1012)
 
 ```text
-  // The pieces of the freeform faces.
   brep::brick::Patches patches(const brep::brick::Tables& t) {
     brep::brick::Patches o = t.view.patches;
     o.pieces = run_.put(pieces_, t.pieces);

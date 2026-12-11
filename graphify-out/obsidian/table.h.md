@@ -100,7 +100,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Memory]] - `contains` [EXTRACTED]
 - [[Model_18]] - `imports` [EXTRACTED]
 - [[Table]] - `contains` [EXTRACTED]

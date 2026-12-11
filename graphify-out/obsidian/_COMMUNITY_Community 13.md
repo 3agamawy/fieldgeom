@@ -20,13 +20,13 @@ Where its members come from:
 - [[ARefusedCommandChangesNothingAndSaysWhy]] - code
 - [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - code
 - [[FeatureLayer]] - code
-- [[Features_1]] - code
+- [[Features_2]] - code
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
-- [[Sample_6]] - code
+- [[Sample_5]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
-- [[Shape_6]] - code
-- [[Status_4]] - code
-- [[TEST()_4]] - code - tests/feature_test.cpp
+- [[Shape_4]] - code
+- [[Status_3]] - code
+- [[TEST()_3]] - code - tests/feature_test.cpp
 - [[TheCatalogueHasEveryStandardKindOnce]] - code
 - [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
 - [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - code
@@ -36,12 +36,12 @@ Where its members come from:
 - [[must()]] - code - tests/feature_test.cpp
 - [[plate_with_two_holes()]] - code - tests/feature_test.cpp
 - [[same_bits()]] - code - tests/feature_test.cpp
-- [[shared_ptr_4]] - code
+- [[shared_ptr_5]] - code
 - [[status_of()]] - code - tests/feature_test.cpp
 - [[stored()]] - code - tests/feature_test.cpp
-- [[string_10]] - code
+- [[string_13]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_15]] - code
+- [[vector_16]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,16 +52,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 265]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 255]]
 - 1 edge to [[_COMMUNITY_Community 289]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[TEST()_4]] - degree 26, connects to 5 communities
+- [[TEST()_3]] - degree 26, connects to 5 communities
 - [[must()]] - degree 8, connects to 3 communities
-- [[block_with_hole()]] - degree 7, connects to 2 communities
+- [[block_with_hole()]] - degree 7, connects to 3 communities
 - [[compiled()]] - degree 5, connects to 2 communities
 - [[plate_with_two_holes()]] - degree 5, connects to 1 community

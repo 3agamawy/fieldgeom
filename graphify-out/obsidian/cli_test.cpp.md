@@ -984,7 +984,7 @@ Opening comment:
 ## Connections
 - [[Fingerprint_5]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]

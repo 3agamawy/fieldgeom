@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 11
 ---
 
 # Community 299
 
-**Members:** 3 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - rationale - docs/DECISIONS.md
-- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - rationale - docs/DECISIONS.md
-- [[Two defects found by the public files in part 2d, each fixed with a test a vertex just before a closed curve's seam read as its start, and small torus patches left unevaluated]] - concept - docs/reports/P2.md
+- [[dot-run()_10]] - code - src/api/engine.cpp
+- [[Core_1]] - code
+- [[ImportJobImpl]] - code - src/api/engine.cpp
+- [[SimulateJobImpl]] - code - src/api/engine.cpp
+- [[Simulator_2]] - code
+- [[result_3]] - code - src/api/engine.cpp
+- [[result_4]] - code - src/api/engine.cpp
+- [[simulation_1]] - code - src/api/engine.cpp
+- [[simulator_3]] - code - src/api/engine.cpp
+- [[source_5]] - code - src/api/engine.cpp
+- [[threads]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - degree 2, connects to 1 community
-- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - degree 2, connects to 1 community
+- [[SimulateJobImpl]] - degree 11, connects to 3 communities
+- [[ImportJobImpl]] - degree 7, connects to 3 communities
+- [[Core_1]] - degree 5, connects to 2 communities
+- [[dot-run()_10]] - degree 4, connects to 1 community

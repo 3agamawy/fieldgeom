@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L934"
+location: "L1113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:934](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:934)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1113](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1113)
 
 ```text
 bool short_of_memory(const std::string& why) {
@@ -25,6 +25,6 @@ bool short_of_memory(const std::string& why) {
 
 ## Connections
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

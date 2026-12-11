@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/face.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 265"
-location: "L28"
+community: "Community 27"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_27
 ---
 
 # scale
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:28)
+in [[compile.cpp]] · [src/compile/compile.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:79)
 
 ```cpp
-  double scale = 1.0;  // a model length is an own length times this
+  Interval scale{1.0};  // the product of the Scale factors above
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ToModel]] - `defines` [EXTRACTED]
+- [[Context_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_27

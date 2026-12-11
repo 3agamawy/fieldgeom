@@ -1,12 +1,12 @@
 ---
-source_file: "tests/service_test.cpp"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 201"
-location: "L627"
+community: "Community 230"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_230
 ---
 
 # TEST()
@@ -14,31 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:627](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:627)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:172](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:172)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ServiceTest.AProbeGivesTheEnginesOwnNumbersBitForBit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:152): Mark 43.
-- [`ServiceTest.AClickFindsTheFaceAndRespectsTheCut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:190)
-- [`ServiceTest.ACutAndTheSolidComeAsPacks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:229)
-- [`ServiceTest.TheMapFindsAStepOfATenthOfAMillimetre`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:291): Mark 47.
-- [`ServiceTest.WhatWasNotReadIsSaid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:315): Mark 48: what the reader did not convert is in what the page is given, with the reason.
-- [`ServiceTest.EverySolidIsSearchedForASurfaceThroughItself`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:356)
-- [`ServiceFreeformCheckTest.OnlyFreeformSolidsAreSearchedWhenSoConfigured`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:361)
-- [`ServiceTest.APickedFaceGivesTheNumbersOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:370): plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its edge, its faces and its gap, loosest first. The numbers of a picked face are the generator's (tools/gen_step_fixtures.py), at full precision (plans/VIEWER_FIXES.md, item 10).
-- [`ServiceTest.TheLoosestSeamsAreListed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:457)
-- [`ServiceTest.AClosedModelLeavesNothingBehind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:487): Mark 45.
-- [`ServiceCardTest.OpenFilesShareTheMemoryAndTheStateSaysHowMuch`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:533): The open files share the memory for bricks, the state says how much, and closing a file gives its memory back (plans/P6.md, item 1).
-- [`ServiceTest.OnlyItsOwnPageMayAsk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:569): Mark 46.
-- [`ServiceTest.WithoutAnAddressOnlyThisComputerIsServed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:610): Item 11 of docs/plans/VIEWER_FIXES.md. Without --listen: this computer only, as before (mark 46). 127.0.0.2 stands for an address on the network: Windows answers on all of 127.x.x.x.
-- [`ServiceListen.AnAddressToListenOnIsServedWithTheKeyOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:627): With --listen: that address, with the key, from a page of that address; nothing else.
-- [`ServiceListen.EveryAddressAtOnceIsNotTaken`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:673): Every address at once would answer on every network, and no Host could be checked.
+- [`Boundary.EveryDesignAgreesWithItsFormula`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:172)
+- [`Boundary.APocketDrawnInPiecesBecomesOneShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:191): Pockets that are drawn as boxes, cylinders, rings and balls become one shape in the formula, in whatever direction they go, and its answers are those of the table. With one piece a little off they stay as they are drawn, and are right too.
+- [`Boundary.ManyDesignsAreScoredByTheirFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:328): Designs on the GPU by their formulas alone, many at once, with a solid beside them whose bricks were made before: the GPU gives the bits of the processor, and the true least clearance of every motion is where its score says.
+- [`Boundary.AChangedSizeGivesTheSameTableAsStartingOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:521): A design with one size changed, again and again: with what is remembered from the version before, and on several threads, the table is the one that a fresh start gives, to the last bit.
+- [`Boundary.EdgesWithoutAClosedFormAreFitted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:580): Edges that are no line, circle or ellipse: two holes of different size that cross, a hole beside a ball, and a wall that cuts a ring.
+- [`Boundary.ADesignGivesTheDistancesOfItsStepVersion`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:603): The pass mark of the item: no wrong answer against the STEP version of the same part, which Open CASCADE wrote, and a distance within 0.001 mm at 99% of the points or more.
+- [`Boundary.ATableOfARandomDesignIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:693): A design may be refused, but a table that is given must be right.
+- [`Boundary.AFaceThatCannotBeEvaluatedLeavesTheRest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:782): Number 332 of them has a face that cannot be evaluated. The table is kept, and near that face the engine says no less than the formula does. The picture has no hole there.
+- [`Boundary.ADesignWithoutATableSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:833)
 <!-- context:end -->
 
 ## Connections
-- [[AnAddressToListenOnIsServedWithTheKeyOnly]] - `references` [EXTRACTED]
-- [[EveryAddressAtOnceIsNotTaken]] - `references` [EXTRACTED]
-- [[ServiceListen]] - `references` [EXTRACTED]
-- [[service_test.cpp]] - `contains` [EXTRACTED]
+- [[dot-plate()]] - `calls` [INFERRED]
+- [[AChangedSizeGivesTheSameTableAsStartingOver]] - `references` [EXTRACTED]
+- [[ADesignGivesTheDistancesOfItsStepVersion]] - `references` [EXTRACTED]
+- [[ADesignWithoutATableSaysWhy]] - `references` [EXTRACTED]
+- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - `references` [EXTRACTED]
+- [[APocketDrawnInPiecesBecomesOneShape]] - `references` [EXTRACTED]
+- [[ATableOfARandomDesignIsRight]] - `references` [EXTRACTED]
+- [[Boundary_1]] - `references` [EXTRACTED]
+- [[EdgesWithoutAClosedFormAreFitted]] - `references` [EXTRACTED]
+- [[EveryDesignAgreesWithItsFormula]] - `references` [EXTRACTED]
+- [[ManyDesignsAreScoredByTheirFormulas]] - `references` [EXTRACTED]
+- [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[boundary_test.cpp]] - `contains` [EXTRACTED]
+- [[design()]] - `calls` [EXTRACTED]
+- [[points_around()]] - `calls` [EXTRACTED]
+- [[put()_2]] - `calls` [INFERRED]
+- [[random_design()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_230

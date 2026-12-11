@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 25"
-location: "L34"
+community: "Community 163"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_163
 ---
 
 # spaces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:34)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:94)
 
 ```cpp
-  bool spaces = false;                    // some are kSpace
+  std::uint32_t spaces = 0;            // it has edges that are kSpace
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_163

@@ -22,9 +22,9 @@ Where its members come from:
 - [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
 - [[WholeImport]] - code
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_23]] - code
+- [[string_28]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_31]] - code
+- [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 201]]
+- 3 edges to [[_COMMUNITY_Community 276]]
 - 2 edges to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 

@@ -37,12 +37,12 @@ struct Profile {
 - [[drawn_out()]] - `references` [EXTRACTED]
 - [[function_4]] - `references` [EXTRACTED]
 - [[in_plane()_1]] - `references` [EXTRACTED]
-- [[inside_1]] - `defines` [EXTRACTED]
+- [[inside]] - `defines` [EXTRACTED]
 - [[regions]] - `defines` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sides]] - `defines` [EXTRACTED]
 - [[sweep_of()]] - `references` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

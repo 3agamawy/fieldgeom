@@ -18,6 +18,7 @@ File [docs/specs/FREEFORM_GPU.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs
 
 Recent commits:
 
+- 2026-12-10 · `d6d66ff1a` · docs: F6 of the freeform GPU plan, measured
 - 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `2e9e35cc4` · bench: the freeform trial as it passed, and its result
@@ -154,7 +155,7 @@ checks 20,000 of each against the processor's reference. The table gives "around
 | F3 | the bricks built on the card are the processor's bits on all 7 parts that went there, and 0 answers of 6.3 million differ | yes, on those 7 |
 | F4 | to the processor, the part in the middle (11 parts, a part without a number counted as the worst): 0.092% around, 0.097% near | yes |
 | F5 | whole answers a second against 8 threads, the part in the middle (counted the same way): 158 times around, 131 times near | yes |
-| F6 | not measured: it needs the build from before the freeform pieces (commit `74dccfc78`), which this run did not make | open |
+| F6 | 2026-12-10, against `2e9e35cc4` (the commit before the freeform pieces), four public parts, old and new in turns, the middle of 3 runs (5 for `t5hard_sprocket_U_a_orig`): whole answers -4.5% to +1.3%, building on the GPU -2.4% to +2.4%. The GPU's kernel alone is 6 to 7% slower on 2 of the 4 parts. Before the kernels were split by `kPatches`, whole answers were 14 to 32% slower | yes, for whole answers |
 | F7 | building on the card: at most 0.495 s on the 7 parts that went there | yes, on those 7 |
 
 | Part | Faces | On the card | To the processor, around / near | Why (near) | Times the reference, around / near |
