@@ -71,3 +71,8 @@ if(FG_CUDA_ROOT AND FG_NVCC AND MSVC AND NOT CMAKE_CXX_COMPILER_ID STREQUAL "Cla
   target_link_libraries(fg_freeform_trial PRIVATE fieldgeom::fieldgeom)
   fg_set_compiler_flags(fg_freeform_trial)
 endif()
+
+# Where the work of a drawing goes, by kind of face.
+add_executable(fg_face_work face_work.cpp)
+target_link_libraries(fg_face_work PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_face_work)
