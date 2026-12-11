@@ -140,8 +140,8 @@ where you check the views and `samples/step/` before anything of step 2 starts. 
 from the Phase 1 list below, `COST_PLAN.md` wins.
 
 **Current state (2026-12-11): steps #1 to #7 and the first part of #20 are built. Stopped at GATE
-1.** Marks 60 to 93 pass, except mark 74, the Linux build, which is written and has never run
-(`reports/STEPS_1_TO_7.md`). All 549 tests pass with both compilers. The three ways to form the
+1.** Marks 60 to 93 pass. Mark 74, the Linux build, ran on GitHub on 2026-12-11 and passes after
+its fixes: 551 of 551 tests (`reports/STEPS_1_TO_7.md`). All 549 tests pass with both compilers. The three ways to form the
 surface are kept as they are for step #8 (U41): the surface code changed in two lines, for the
 record of step #1. Your answers of 2026-12-11: the record stays 64 bits for now (U46), and the
 licence is dropped (U45). Nothing of these steps is committed or pushed. Nothing of Phase 1.5 is
@@ -275,8 +275,8 @@ None of these blocks P1 or P2.
     one header rounds outward for float32 and float64, by one float on the processor and by
     directed rounding on the GPU, and the build check refuses rounding anywhere else. Marks 70 to
     73 pass: 0 wrong ranges in 9.5 million on the processor and as many on the GPU, after a fault
-    of the GPU compiler was found and fixed (G61). Mark 74, the Linux build and its workflow, is
-    written and not run: there is no Linux here, so its first run is on GitHub after a push
+    of the GPU compiler was found and fixed (G61). Mark 74, the Linux build and its workflow, ran
+    on GitHub on 2026-12-11: 551 of 551 tests after its fixes (G66, G67)
   - [x] #4. Seam-free canonical primitives. Checked on 2026-12-10: marks 75 to 77 pass. The
     answers had no seam: 0 of 56,000 reference answers and 0 of 14,000 GPU answers differ when a
     primitive is moved or turned onto itself. The equation text of a design had one, and it is

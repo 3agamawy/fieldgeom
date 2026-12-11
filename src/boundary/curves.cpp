@@ -85,7 +85,7 @@ void meet_flat(const Outline& a, const Outline& b, std::vector<Flat>& out) {
   if (!a.round) {
     const double t = wp * a.dp + wz * a.dz;
     const Flat foot{a.p + t * a.dp, a.z + t * a.dz};
-    const double h = std::hypot(b.p - foot.p, b.z - foot.z);
+    const double h = hypot2(b.p - foot.p, b.z - foot.z);
     if (h > b.r + kTouch) return;
     if (h > b.r - kTouch) {
       out.push_back(foot);
@@ -96,7 +96,7 @@ void meet_flat(const Outline& a, const Outline& b, std::vector<Flat>& out) {
     out.push_back({foot.p - s * a.dp, foot.z - s * a.dz});
     return;
   }
-  const double d = std::hypot(wp, wz);
+  const double d = hypot2(wp, wz);
   const double apart = std::fabs(a.r - b.r);
   if (d < kSame || d > a.r + b.r + kTouch || d < apart - kTouch) return;
   const double up = wp / d;

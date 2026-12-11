@@ -244,8 +244,8 @@ Vec3 meet(const std::vector<Sheet>& sheets, const Vec3& m) {
       for (int q = p + 1; q < 3; ++q) {
         if (std::abs(a[p][q]) < 1e-18) continue;
         const double theta = (a[q][q] - a[p][p]) / (2.0 * a[p][q]);
-        const double t = (theta >= 0 ? 1.0 : -1.0) / (std::abs(theta) + std::hypot(theta, 1.0));
-        const double c = 1.0 / std::hypot(t, 1.0);
+        const double t = (theta >= 0 ? 1.0 : -1.0) / (std::abs(theta) + hypot2(theta, 1.0));
+        const double c = 1.0 / hypot2(t, 1.0);
         const double s = t * c;
         for (int k = 0; k < 3; ++k) {
           const double x = a[k][p];

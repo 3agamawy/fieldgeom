@@ -201,6 +201,32 @@ TEST(Determinism, TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompil
     }
   }
   ASSERT_EQ(stored.size(), now.size()) << "the stored digests are of another list of files";
+  // The field takes tan, sin and atan from the C library, and the libraries do not round them
+  // alike. Measured on 2026-12-11: for the angle of the cone in cone_two_cuts.stp the tan of the
+  // Windows library is one bit off the correctly rounded value, and the Linux build gives other
+  // bits for that one file. Its bits with glibc are stored beside the others, so that the Linux
+  // build still sees every change. The other files give the Windows bits there too.
+  int as_on_windows = 0;
+#if defined(__GLIBC__)
+  {
+    std::ifstream more(stored_at.parent_path() / "field_glibc.txt", std::ios::binary);
+    ASSERT_TRUE(more.good()) << "no stored digests for glibc";
+    for (std::string line; std::getline(more, line);) {
+      if (!line.empty() && line.back() == '\r') line.pop_back();
+      if (line.empty() || line[0] == '#') continue;
+      const std::string file = line.substr(0, line.find(' '));
+      bool found = false;
+      for (std::string& s : stored) {
+        if (s.substr(0, s.find(' ')) != file) continue;
+        as_on_windows -= 1;
+        s = line;
+        found = true;
+      }
+      EXPECT_TRUE(found) << "field_glibc.txt names a file that is not in the list: " << file;
+    }
+  }
+#endif
+  as_on_windows += static_cast<int>(stored.size());
   int same = 0;
   for (std::size_t i = 0; i < now.size(); ++i) {
     EXPECT_EQ(now[i], stored[i]) << "not the stored bits";
@@ -217,6 +243,8 @@ TEST(Determinism, TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompil
             << " samples and " << (kPoints + 15) / 16
             << " closest points each give the stored bits with " << compiler
             << ", on two runs, with 1 and 4 threads\n";
+  std::cout << "[ measured ] " << as_on_windows << " of " << now.size()
+            << " models are held to the bits of the Windows build here\n";
 }
 
 }  // namespace

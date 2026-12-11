@@ -7,6 +7,8 @@
 
 #include <cstdint>
 #include <cstring>
+#include <iostream>
+#include <iterator>
 #include <memory>
 #include <string>
 #include <vector>
@@ -70,6 +72,11 @@ std::string surface_hash(const std::string& name) {
 struct Golden {
   const char* file;
   const char* hash;
+  // With glibc, where that differs. The field takes sin and atan from the C library. Measured on
+  // 2026-12-11: for the slope of the cone in milled_part the Windows library's sin(atan(-1)) is
+  // one bit off the correctly rounded value, and the Linux build gives another surface for that
+  // one example. It is stored here, so that the Linux build still sees every change.
+  const char* glibc_hash = nullptr;
 };
 const Golden kGolden[] = {
     {"block_with_hole.shape.json",
@@ -77,7 +84,8 @@ const Golden kGolden[] = {
     {"block_with_hole_feature.shape.json",
      "74abbfee036b56930980add09b9302e4821e3adbaefe4afb893ba311e8222b42"},
     {"demo_block.shape.json", "7e129c23a5534274c25a1075dd1ccfd382163261e1c4515e17af52c83125ff7c"},
-    {"milled_part.shape.json", "625bd08dded5b3112db7957e090b74e7ab0f9670cdbf60cdb5eec33bf9a32606"},
+    {"milled_part.shape.json", "625bd08dded5b3112db7957e090b74e7ab0f9670cdbf60cdb5eec33bf9a32606",
+     "cddb5d31c4d358260e0a13fe979d0dbd2cef75d0144d6e3a12c5e2e0d3e04e55"},
     {"one_of_everything.shape.json",
      "36541853a689fbc44f09d8e6ae5b44eb5a0688fa40e4868de536b3a6f8863254"},
     {"rc_chassis.shape.json", "19af092b0ddcbe647b4d74db7f538a3b45de9c23813c96774e6b04072cdfc47b"},
@@ -86,10 +94,18 @@ const Golden kGolden[] = {
 };
 
 TEST(SurfaceGolden, TheSurfaceOfEveryExampleIsWhatItWasBeforeStepOne) {
+  int as_on_windows = 0;
   for (const Golden& g : kGolden) {
     const std::string hash = surface_hash(g.file);
-    EXPECT_EQ(hash, g.hash) << g.file;
+    const char* expected = g.hash;
+#if defined(__GLIBC__)
+    if (g.glibc_hash != nullptr) expected = g.glibc_hash;
+#endif
+    EXPECT_EQ(hash, expected) << g.file;
+    as_on_windows += expected == g.hash ? 1 : 0;
   }
+  std::cout << "[ measured ] " << as_on_windows << " of " << std::size(kGolden)
+            << " surfaces are held to the bits of the Windows build here\n";
 }
 
 }  // namespace

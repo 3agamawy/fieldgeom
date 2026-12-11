@@ -198,7 +198,7 @@ class PatchRay {
     }
     const patch::Jet mid = patch::evaluate(c, du, dv, 0.5, 0.5);
     const double det = mid.u.x * mid.v.y - mid.u.y * mid.v.x;
-    const double full = std::hypot(mid.u.x, mid.u.y) * std::hypot(mid.v.x, mid.v.y);
+    const double full = hypot2(mid.u.x, mid.u.y) * hypot2(mid.v.x, mid.v.y);
     if (!(std::fabs(det) > 1e-7 * full)) {
       return Look::Cut;
     }

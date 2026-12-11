@@ -93,6 +93,24 @@ if(bad GREATER 0)
   message(FATAL_ERROR "layering: ${bad} line(s) that ask for an angle")
 endif()
 
+# The same bits on every computer. The standard library's length of (x, y) is not rounded the same
+# way by every C library: the first Linux run, on 2026-12-11, gave other surfaces than Windows for
+# that reason. The engine calls hypot2 of fieldgeom/core/vec.h, a square root of a sum of squares,
+# which IEEE 754 fixes. Comments count here too.
+set(FG_LIBRARY_LENGTH "(^|[^A-Za-z_0-9])hypot[fl]?[ \t]*\\(")
+file(GLOB_RECURSE files "${FG_ROOT}/include/fieldgeom/*.h" "${FG_ROOT}/src/*.h"
+     "${FG_ROOT}/src/*.cpp" "${FG_ROOT}/src/*.inc")
+foreach(file IN LISTS files)
+  file(STRINGS "${file}" lines REGEX "${FG_LIBRARY_LENGTH}")
+  foreach(line IN LISTS lines)
+    message(SEND_ERROR "${file}: calls the library's hypot, use hypot2 of core/vec.h: ${line}")
+    math(EXPR bad "${bad} + 1")
+  endforeach()
+endforeach()
+if(bad GREATER 0)
+  message(FATAL_ERROR "layering: ${bad} call(s) of the library's hypot")
+endif()
+
 # The field is geometry alone (docs/specs/STEPS_1_TO_7.md, step #6). What a machine is told about
 # a cut, and how a tool moves in time, belong to `process` and `motion`. No geometry module holds
 # one of their terms, in code or in a comment: a field that knows no feed cannot depend on one.

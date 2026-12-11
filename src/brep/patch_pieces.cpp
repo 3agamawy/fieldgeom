@@ -413,8 +413,8 @@ class PatchExport {
     }
     // A little more than it is here, for a boundary that lies on the piece beside this one. Over
     // the side of a leaf it can be anything that it is elsewhere on the face.
-    o.stretch = up(1.01 * std::hypot((norm(du.c[0][0]) + spread(du)) / wide_u,
-                                     (norm(dv.c[0][0]) + spread(dv)) / wide_v));
+    o.stretch = up(1.01 * hypot2((norm(du.c[0][0]) + spread(du)) / wide_u,
+                                 (norm(dv.c[0][0]) + spread(dv)) / wide_v));
     steepest_ = std::max(steepest_, o.stretch);
     if (r.u0 <= leaf_.u0 || r.u1 >= leaf_.u1 || r.v0 <= leaf_.v0 || r.v1 >= leaf_.v1) {
       at_side_.push_back(out_.all.size());

@@ -590,8 +590,14 @@ TEST(Engine, LearnsHowMuchMemoryItMayGiveToBricks) {
   with.gpu = true;
   const auto engine = fg::api::Engine::create(with);
   const fg::api::MemoryUse m = engine->memory();
-  EXPECT_GT(m.allowed, 0U);
   EXPECT_FALSE(m.from.empty());
+  if (m.from.find("no graphics card") != std::string::npos) {
+    // A build or a computer without a GPU (the Linux build is one): nothing to give, and it says
+    // so.
+    EXPECT_EQ(m.allowed, 0U);
+    return;
+  }
+  EXPECT_GT(m.allowed, 0U);
   std::cout << "[ measured ] allowed for bricks " << m.allowed << " bytes, from " << m.from << "\n";
 }
 

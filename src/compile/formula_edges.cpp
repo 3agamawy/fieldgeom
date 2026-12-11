@@ -254,7 +254,7 @@ class Finder {
     const auto up_to = [&](double x, double end, std::uint32_t bit) {
       if (((open >> bit) & 1U) == 0U) off = std::max(off, x - end);
     };
-    const double rho = std::hypot(q[0], q[1]);
+    const double rho = hypot2(q[0], q[1]);
     switch (s.kind) {
       case 2:
         for (std::uint32_t i = 0; i < 3; ++i) {
@@ -281,7 +281,7 @@ class Finder {
     const double a = std::fabs(q[0]) - k[0];
     const double b = std::fabs(q[1]) - k[1];
     if (f.face < 2U) {
-      const double outline = (a > 0.0 && b > 0.0 ? std::hypot(a, b) : std::max(a, b)) - k[3];
+      const double outline = (a > 0.0 && b > 0.0 ? hypot2(a, b) : std::max(a, b)) - k[3];
       return std::max(0.0, outline + (f.face == 0U ? s.round : 0.0));
     }
     const bool round = f.face >= 10U;
@@ -467,12 +467,12 @@ class Finder {
       case Surface::kCylinder:
         return std::fabs(far - s.r);
       case Surface::kCone: {
-        const double len = std::hypot(s.r, 1.0);
+        const double len = hypot2(s.r, 1.0);
         const double along = (far * s.r + h) / len;
         return along > 0.0 ? std::fabs(far - h * s.r) / len : norm(p - s.c);
       }
       case Surface::kRing:
-        return std::fabs(std::hypot(far - s.r, h) - s.tube);
+        return std::fabs(hypot2(far - s.r, h) - s.tube);
     }
     return 0.0;
   }
@@ -616,7 +616,7 @@ class Finder {
       case Surface::kCylinder:
         return {false, s.r, 0.0, 0.0, 1.0, 0.0};
       case Surface::kCone: {
-        const double len = std::hypot(s.r, 1.0);
+        const double len = hypot2(s.r, 1.0);
         return {false, 0.0, z, s.r / len, (dot(s.n, n) > 0.0 ? 1.0 : -1.0) / len, 0.0};
       }
       case Surface::kRing:
@@ -647,7 +647,7 @@ class Finder {
     }
     const double dr = t.r - s.r;
     const double dz = t.z - s.z;
-    const double far = std::hypot(dr, dz);
+    const double far = hypot2(dr, dz);
     if (far < kTouch || far > s.radius + t.radius - kTouch ||
         far < std::fabs(s.radius - t.radius) + kTouch) {
       return;

@@ -83,10 +83,12 @@ set_tests_properties(
   layering.sees_rounding PROPERTIES LABELS unit PASS_REGULAR_EXPRESSION
                                     "planted.cpp:[ \r\n]+rounds outside fieldgeom/core/interval_math.h")
 # Step #4: a module that answers a point asks for no angle. Step #6: no geometry module includes
-# `process` or `motion`, and none holds one of their terms.
+# `process` or `motion`, and none holds one of their terms. The first Linux run: the engine does
+# not call the C library's length of (x, y).
 foreach(case "angles:asks for an angle where a point is answered"
              "process:module 'eval' must not include module 'process'"
-             "terms:module 'eval' holds a term of process or motion")
+             "terms:module 'eval' holds a term of process or motion"
+             "length:calls the library's hypot")
   string(REPLACE ":" ";" case "${case}")
   list(GET case 0 fault)
   list(GET case 1 said)

@@ -299,7 +299,7 @@ measured. The plan in full, with what is built and measured for each step, is in
 
 **Where it stands:** Phase 1 is built: P1 to P6, steps #1 to #7 and the first part of #20
 ([report](docs/reports/STEPS_1_TO_7.md)). It waits for the owner's review (Gate 1). Open in Phase 1: two items
-of P6 ([questions](docs/OPEN_QUESTIONS.md), A11) and the first run of the Linux build. Nothing of Phases 1.5 to 4 is started.
+of P6 ([questions](docs/OPEN_QUESTIONS.md), A11). The Linux build runs on GitHub since 2026-12-11. Nothing of Phases 1.5 to 4 is started.
 
 ### Phase 1: STEP in, distance-field engine, see it
 
@@ -323,7 +323,7 @@ reports STEP3 to STEP5 come from.
 | **P6** | **Hardening on real files.** Every public file with today's engine, larger assemblies, memory for large parts, the viewer's loose ends | run on 9 and 10 December 2026 ([report](docs/reports/P6.md)): five of seven items done, one half done, one stopped ([questions](docs/OPEN_QUESTIONS.md), A11) |
 | **#1** | **One provenance record for `Face ID`s.** A record of fixed size, `(surface_role, op_id, parent_a, parent_b)`, in place of today's face and instance numbers, with roles reserved for cuts, blends and the zones of a tool | done ([report](docs/reports/STEPS_1_TO_7.md)). One record of 64 bits on every answer |
 | **#2** | **A guard for float32 in local frames.** A point is moved into the frame of its brick or of its primitive before any float32 coordinate is squared. Tested with a part moved by +2,000 mm | done ([report](docs/reports/STEPS_1_TO_7.md)): 0 of 46,000 points outside the bound. The engine needed no change |
-| **#3** | **Directed rounding on the GPU, and Linux CI.** Rounding with a chosen direction behind one portable trait, and a headless Linux build that runs in CI | built ([report](docs/reports/STEPS_1_TO_7.md)). The trait is measured on the processor and on the GPU. The Linux build is written and has not run: its first run is on GitHub |
+| **#3** | **Directed rounding on the GPU, and Linux CI.** Rounding with a chosen direction behind one portable trait, and a headless Linux build that runs in CI | built ([report](docs/reports/STEPS_1_TO_7.md)). The trait is measured on the processor and on the GPU. The Linux build runs on GitHub since 2026-12-11: 551 of 551 tests, with two stored results held to bits of their own there |
 | **#4** | **Canonical primitives without seams,** defined by what does not depend on a coordinate system | done ([report](docs/reports/STEPS_1_TO_7.md)). The answers had no seam. The equation text of a design had one, and it is fixed |
 | **#5** | **`.shape.json` frozen as a wire format:** flat, versioned, with a published schema | done ([report](docs/reports/STEPS_1_TO_7.md), [the format](docs/specs/SHAPE_FORMAT.md), [its schema](docs/specs/shape_v1.schema.json)). 30 of 30 shape files are valid, 62 of 62 bad files are refused |
 | **#20, first part** | **Shapes written in Python.** Boxes, cylinders and the other basic shapes, joined and cut, with named parameters, saved as `.shape.json`. Moved up by the owner on 2026-12-10, so that the format of #5 is tried by a real user before the review | done ([report](docs/reports/STEPS_1_TO_7.md)). 17 files rebuilt from Python give the bytes the engine writes. Features and datums from Python stay in Phase 3 |

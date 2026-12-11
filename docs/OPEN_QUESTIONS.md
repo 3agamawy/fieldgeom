@@ -404,10 +404,15 @@ of the plan. What is open now:
   each. So a node id goes up to 1,048,575, a face number to 262,142, and there are at most 262,143
   placements. A record of 16 bytes would lift all three, at twice the size. It is cheap to change
   until a saved selection or a customer's file holds it.
-- **Step #3, CI: written for GitHub's own service, and not run.** There is no Linux on this
-  computer, so the first run comes with the first push of `.github/workflows/linux.yml`. It will
-  probably find things: the second path of every `_WIN32` branch was never compiled. Nothing
-  private can reach it, because sample files are never in the repository.
+- **Step #3, CI: runs on GitHub's own service since 2026-12-11, 551 of 551 tests.** Nothing
+  private can reach it, because sample files are never in the repository. **A question for you:**
+  two stored results have other bits on Linux than on Windows, one model of 25 and one surface of
+  7, because the field takes `tan`, `sin` and `atan` from the C library, and the two libraries
+  differ by one bit there (`DECISIONS.md`, G67). Today each system is held to its own bits for
+  those two. A trigonometry of the engine's own would give the same bits everywhere. It costs a
+  careful piece of numerical code with its own tests, and it changes the stored bits on Windows
+  once. If "the same fingerprint on every computer" is to hold across Linux and Windows for every
+  part, say so and it is planned.
 - **Step #5, what the frozen format promises: for your review at GATE 1** (`DECISIONS.md`, U44;
   `specs/SHAPE_FORMAT.md`). The engine reads version 1 and refuses every other version by name.
   The earlier spelling of the version member is still read and never written. It is cheap to

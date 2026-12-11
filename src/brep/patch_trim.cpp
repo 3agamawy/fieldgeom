@@ -126,7 +126,7 @@ class PatchTracer {
     return k == 0 ? point_at(s_, side, other).at : point_at(s_, other, side).at;
   }
   double scaled(const double* a, const double* b) const {
-    return std::hypot(f_.scale_[0] * (a[0] - b[0]), f_.scale_[1] * (a[1] - b[1]));
+    return hypot2(f_.scale_[0] * (a[0] - b[0]), f_.scale_[1] * (a[1] - b[1]));
   }
 
   // Moves a sample to the place of the surface near it that is nearest to x, and returns how far
@@ -439,7 +439,7 @@ class PatchTracer {
       }
     }
     const double wide[2] = {f_.scale_[0] * (hi_[0] - lo_[0]), f_.scale_[1] * (hi_[1] - lo_[1])};
-    const double most = 0.05 * std::hypot(wide[0], wide[1]);
+    const double most = 0.05 * hypot2(wide[0], wide[1]);
     const auto at_end = [&](const double* a) {
       for (const int k : {0, 1}) {
         const double off = std::min(a[k] - lo_[k], hi_[k] - a[k]);
@@ -798,7 +798,7 @@ Tri PatchFace::inside(double u, double v) const {
       const double len2 = d[0] * d[0] + d[1] * d[1];
       const double along = (p[0] - a[0]) * d[0] + (p[1] - a[1]) * d[1];
       const double at = len2 > 0.0 ? std::clamp(along / len2, 0.0, 1.0) : 0.0;
-      const double off = std::hypot(p[0] - a[0] - at * d[0], p[1] - a[1] - at * d[1]);
+      const double off = hypot2(p[0] - a[0] - at * d[0], p[1] - a[1] - at * d[1]);
       if (off <= e.band) {
         return Tri::Maybe;
       }

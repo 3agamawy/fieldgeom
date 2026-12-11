@@ -15,6 +15,8 @@
 
 namespace fg {
 
+struct JsonMember;  // one named member of an object: defined below
+
 struct JsonValue {
   enum class Type : std::uint8_t { Null, Bool, Number, String, Array, Object };
   Type type = Type::Null;
@@ -24,11 +26,18 @@ struct JsonValue {
   std::uint64_t count = 0;       // the digits, when is_count
   std::string text;              // String, as UTF-8
   std::vector<JsonValue> items;  // Array
-  std::vector<std::pair<std::string, JsonValue>> members;  // Object, in the order of the text
-  std::uint32_t line = 0;                                  // where the value starts, from 1
+  std::vector<JsonMember> members;  // Object, in the order of the text
+  std::uint32_t line = 0;           // where the value starts, from 1
 
   // The member of an object with this name, or null.
   const JsonValue* get(std::string_view name) const;
+};
+
+// A named type and not std::pair: a pair of a type that is still being defined does not compile
+// with every standard library.
+struct JsonMember {
+  std::string first;  // the name
+  JsonValue second;   // the value
 };
 
 struct JsonError {

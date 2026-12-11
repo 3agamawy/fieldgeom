@@ -815,7 +815,7 @@ ShortArc short_arc(const PieceCurve& c, std::uint32_t index, double t0, double t
   }
   const double across =
       (e + h * h) / (o.radius + std::sqrt(std::max(0.0, o.radius * o.radius - e - h * h)));
-  o.off = std::hypot(across, h) * (1.0 + 1e-9) + 1e-15 * (norm(o.centre) + o.radius);
+  o.off = hypot2(across, h) * (1.0 + 1e-9) + 1e-15 * (norm(o.centre) + o.radius);
   return o;
 }
 

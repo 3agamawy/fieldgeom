@@ -50,7 +50,7 @@ bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
   st.d0 = {from.x / st.a, from.y / st.b};
   st.d1 = {to.x / st.a, to.y / st.b};
   const auto usable = [](const Dir2& d) {
-    const double len = std::hypot(d.c, d.s);
+    const double len = hypot2(d.c, d.s);
     return std::isfinite(len) && len > 1e-6;
   };
   if (!usable(st.d0) || !usable(st.d1)) {
@@ -324,7 +324,7 @@ ApexSide apex_side(const Model& m, const FaceSet::Data& d,
         bool fits = box_distance(box, apex) > 0.0;
         for (const Vec3& p : points) {
           const Vec3 off = p - apex;
-          fits = fits && std::hypot(dot(off, f.x), dot(off, f.y)) > 1e-9 * (1.0 + norm(off));
+          fits = fits && hypot2(dot(off, f.x), dot(off, f.y)) > 1e-9 * (1.0 + norm(off));
           last = std::remainder(angle(p) - first, 2.0 * kPi);
           lo = std::min(lo, last);
           hi = std::max(hi, last);
@@ -428,7 +428,7 @@ Vec3 travel(const FaceSet::Data& d, const PEdge& e, bool at_end, bool along) {
     t = st.frame.x;
     if (st.kind != CurveKind::Line) {
       const Dir2 at = at_end ? st.d1 : st.d0;
-      const double len = std::hypot(at.c, at.s);
+      const double len = hypot2(at.c, at.s);
       t = (-st.a * at.s / len) * st.frame.x + (st.b * at.c / len) * st.frame.y;
       t = t / norm(t);
     }
@@ -670,7 +670,7 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
     }
     const Vec3 c = to_local(frame, st.frame.origin);
     const double tilt = dot(st.frame.z, frame.z);
-    const double off = std::hypot(c.x, c.y);
+    const double off = hypot2(c.x, c.y);
     const double go = use.along ? 1.0 : -1.0;
     int which = 0;
     bool start = false;
@@ -678,7 +678,7 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
     if (std::fabs(std::fabs(tilt) - 1.0) <= 1e-9 && off <= slop) {
       which = 1;
       at = {st.a - big, c.z};
-      if (std::fabs(std::hypot(at.c, at.s) - small) > slop) {
+      if (std::fabs(hypot2(at.c, at.s) - small) > slop) {
         return false;
       }
       // Seen from outside, with the turn about the axis to the right, the tube's angle grows

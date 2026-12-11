@@ -42,6 +42,11 @@ enum class ValueKind : std::uint8_t {
 //   Enum     aux: index into ExchangeFile::names
 //   List     span: first element and element count in ExchangeFile::values
 //   Typed    aux: index of the keyword in names. span.first: index of its parameter in values
+struct ValueSpan {
+  std::uint32_t first;
+  std::uint32_t count;
+};
+
 struct Value {
   ValueKind kind = ValueKind::Omitted;
   std::uint32_t aux = 0;
@@ -49,10 +54,7 @@ struct Value {
     std::int64_t integer;
     double real;
     std::uint64_t ref;
-    struct {
-      std::uint32_t first;
-      std::uint32_t count;
-    } span;
+    ValueSpan span;
   };
   Value() : ref(0) {}
 };

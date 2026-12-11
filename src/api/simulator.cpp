@@ -381,7 +381,7 @@ double fill(double radius, double from, double to, double miss, bool foot,
     }
     if (corner * r <= miss) break;
   }
-  return std::hypot(radius, 0.5 * (high - low) / steps) - radius * (kSmaller - 1e-6);
+  return hypot2(radius, 0.5 * (high - low) / steps) - radius * (kSmaller - 1e-6);
 }
 
 }  // namespace
@@ -407,7 +407,7 @@ ToolBalls balls(const BallNoseTool& tool) {
   constexpr int kSteps = 60;
   const double up = std::min(big, tool.holder_length) / kSteps;
   const double in = (big - r) / kSteps;
-  const double between = 0.5 * std::hypot(2.0 * std::numbers::pi / kTurns * big, std::max(up, in));
+  const double between = 0.5 * hypot2(2.0 * std::numbers::pi / kTurns * big, std::max(up, in));
   const auto look = [&](double x, double y, double z) {
     double least = 1e30;
     for (std::size_t i = out.holder; i < out.balls.size(); ++i) {

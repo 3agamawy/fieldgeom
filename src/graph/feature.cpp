@@ -322,13 +322,14 @@ std::vector<Diagnostic> validate(const Features& features, const Graph& graph) {
       continue;
     }
     // A direction must have a length: an axis, a normal, the three axes of a frame.
-    const auto length = [&](std::size_t at) {
-      return std::hypot(graph.value(d.args[at]), graph.value(d.args[at + 1]),
-                        graph.value(d.args[at + 2]));
+    // The numbers are finite here, so it has one when a number of the three is not zero.
+    const auto has_length = [&](std::size_t at) {
+      return graph.value(d.args[at]) != 0.0 || graph.value(d.args[at + 1]) != 0.0 ||
+             graph.value(d.args[at + 2]) != 0.0;
     };
     bool directed = true;
     for (std::size_t at = 3; at + 2 < d.args.size(); at += 3) {
-      directed = directed && length(at) > 0.0;
+      directed = directed && has_length(at);
     }
     if (!directed) {
       out.push_back(

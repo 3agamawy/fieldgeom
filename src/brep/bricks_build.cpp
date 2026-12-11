@@ -121,7 +121,7 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
         grows = travel_at(d.curves[e.pieces], end == 1);
       } else {
         const Dir2 at = end == 0 ? e.st.d0 : e.st.d1;
-        const double len = std::hypot(at.c, at.s);
+        const double len = hypot2(at.c, at.s);
         grows = unit((-e.st.a * at.s / len) * e.st.frame.x + (e.st.b * at.c / len) * e.st.frame.y);
       }
       ends.push_back({end == 0 ? e.v0 : e.v1, i, end, left_of(f, f.trim[i].along, x, grows),
@@ -156,7 +156,7 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 // How fast the normal of a surface may turn within L of a point of it, in radians per mm.
 double bend(const SurfaceGeom& g, const Vec3& x, double L) {
   const Vec3 l = to_local(g.frame, x);
-  const double least = std::hypot(l.x, l.y) - L;
+  const double least = hypot2(l.x, l.y) - L;
   switch (g.kind) {
     case SurfaceKind::Plane:
       return 0.0;
@@ -441,8 +441,7 @@ class Filler {
     };
     const Vec3 one = turned(st.d0);
     const Vec3 two = turned({-st.d0.s, st.d0.c});
-    const bool steady =
-        norm(one - two) < 1e-5 && std::fabs(std::hypot(one.x, one.y) - one.z) < 1e-5;
+    const bool steady = norm(one - two) < 1e-5 && std::fabs(hypot2(one.x, one.y) - one.z) < 1e-5;
     return steady ? Vec3{one.x, one.y, 0.0} : Vec3{};
   }
 

@@ -114,7 +114,7 @@ void Elements::add_leaf(const compile::Leaf& leaf, std::uint32_t index, double l
       const double r1 = k[0];
       const double r2 = cone ? k[1] : k[0];
       const double h = cone ? k[2] : k[1];
-      const double l = std::hypot(2.0 * h, r2 - r1);
+      const double l = hypot2(2.0 * h, r2 - r1);
       segment(r1, -h, r2, h, 2.0 * h / l, (r1 - r2) / l);
       if (r1 > 0.0) segment(0.0, -h, r1, -h, 0.0, -1.0);
       if (r2 > 0.0) segment(0.0, h, r2, h, 0.0, 1.0);
@@ -194,7 +194,7 @@ Seen Elements::see(std::uint32_t index, const Vec3& from) const {
     }
     if (axes > 1) radius = grow;
   } else {
-    const double rho = std::hypot(p.x, p.y);
+    const double rho = hypot2(p.x, p.y);
     const double cx = rho > 0.0 ? p.x / rho : 1.0;
     const double cy = rho > 0.0 ? p.y / rho : 0.0;
     double r = 0.0;
@@ -217,7 +217,7 @@ Seen Elements::see(std::uint32_t index, const Vec3& from) const {
       double dz = p.z - e.v[1];
       if (e.side[0] * dr < 0.0) dr = 0.0;
       if (e.side[1] * dz < 0.0) dz = 0.0;
-      const double l = std::hypot(dr, dz);
+      const double l = hypot2(dr, dz);
       nr = l > 0.0 ? dr / l : e.side[1] != 0 ? 0.0 : 1.0;
       nz = l > 0.0 ? dz / l : e.side[1];
       r = e.v[0] + e.v[2] * nr;

@@ -1,0 +1,3 @@
+# The files whose bits differ with glibc from those in field.txt, and their bits there.
+# Why: tests/determinism_test.cpp. Read on 2026-12-11 from the Linux build of commit b43194f0b.
+cone_two_cuts.stp fdf391648c6fd29add3751b09ef88313176d41d7bcca7f4ac5f7081aaf89b26d

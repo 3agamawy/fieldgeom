@@ -448,8 +448,7 @@ const char* keep_one_stretch(const Model& m, const Face& face, const Vec3& o, co
             len > 0.0 ? std::clamp(((r - line[i].first) * dr + (high - line[i].second) * dz) / len,
                                    0.0, 1.0)
                       : 0.0;
-        least =
-            std::min(least, std::hypot(line[i].first + t * dr - r, line[i].second + t * dz - high));
+        least = std::min(least, hypot2(line[i].first + t * dr - r, line[i].second + t * dz - high));
       }
       worst = std::max(worst, least);
     }

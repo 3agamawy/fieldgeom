@@ -9,7 +9,7 @@
 #include <system_error>
 #include <thread>
 
-#include "features.h"
+#include "features_command.h"
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/version.h"

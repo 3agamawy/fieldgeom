@@ -2,7 +2,7 @@
 
 **Status on 2026-12-10.** Phase 1 is built: P1 to P6, steps #1 to #7 and the first part of #20
 ([reports/STEPS_1_TO_7.md](reports/STEPS_1_TO_7.md)). It waits for the owner's review (Gate 1).
-Open in Phase 1: two items of P6 (A11) and the first run of the Linux build (#3). Nothing of Phases 1.5 to 4 is started.
+Open in Phase 1: two items of P6 (A11). The Linux build of #3 ran on GitHub on 2026-12-11. Nothing of Phases 1.5 to 4 is started.
 On 2026-12-11 the owner added five steps to Phase 1.5: #23 and #24 (U47), and #25, #26 and #27
 (U49). All five are planned.
 
@@ -57,7 +57,7 @@ does not bring them back).
 | P6 | Hardening on real files | run on 2026-12-09 and 2026-12-10. Two of seven items are open |
 | #1 | Face ID and tool-role provenance record | done, 2026-12-10: one record of 64 bits on every answer, marks 60 to 65 pass. The owner kept the 64 bits for now (U46) |
 | #2 | Local-frame float32 precision guard | done, 2026-12-10: checked 2,000 mm from the origin, 0 of 46,000 points outside the bound. The engine needed no change |
-| #3 | Directed rounding behind a trait, and Linux CI | built, 2026-12-10: marks 70 to 73 pass on the processor and on the GPU. The Linux build is written and has not run |
+| #3 | Directed rounding behind a trait, and Linux CI | built, 2026-12-10: marks 70 to 73 pass on the processor and on the GPU. The Linux build ran on GitHub on 2026-12-11: 551 of 551 tests (mark 74) |
 | #4 | Seam-free canonical primitives | done, 2026-12-10: marks 75 to 77 pass. The answers had no seam. The equation text of a design had one, and it is fixed |
 | #5 | `.shape.json` frozen as a wire format | done, 2026-12-10: `schema_version` 1, a published schema, marks 78 to 82 pass. What the format promises waits for the owner at Gate 1 (U44) |
 | #20, first part | Shapes written in Python, saved as `.shape.json` | done, 2026-12-10: `python/fieldgeom/shapes.py`, marks 83 to 87 pass. The rest of #20 stays in Phase 3 |
@@ -292,10 +292,11 @@ each still needs from the owner is in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md), B1
 ### #3. Directed rounding behind a trait, and Linux CI
 
 - **Goes with:** P0 and P3.
-- **Planned / Roadmap (Modelled, not yet measured):** the headless Linux preset for Clang and CMake
-  and its workflow are written and have not run: there is no Linux on the development computer, so
-  the first run is on GitHub after a push. The engine's own GPU kernels do not use the trait yet:
-  interval gradients (#18) and the exact distance through cuts (#19) will.
+- **Planned / Roadmap (Modelled, not yet measured):** the engine's own GPU kernels do not use the
+  trait yet: interval gradients (#18) and the exact distance through cuts (#19) will. A
+  trigonometry of the engine's own, so that every stored result has the same bits on Linux and on
+  Windows, is not built: it is a question for the owner ([OPEN_QUESTIONS.md](OPEN_QUESTIONS.md),
+  section B).
 - **Implemented & Measured:** since 2026-12-10 CUDA's arithmetic with a chosen rounding direction
   (`__fadd_rd`, `__fmul_ru` and the like) is behind one portable header trait, `IntervalMath`
   (`include/fieldgeom/core/interval_math.h`; [DECISIONS.md](DECISIONS.md), G60). Without CUDA it
@@ -308,13 +309,19 @@ each still needs from the owner is in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md), B1
   of the engine's GPU kernels come from one float32 kernel that gives the same bits on the GPU and
   on the processor, with an error budget per cell worked out in float64 (G1, G3, G11), and they
   are tested against the reference. The build has two presets on Windows, MSVC and clang-cl.
+  Since 2026-12-11 a third, `linux-clang`, builds with Clang on Ubuntu without a GPU and runs the
+  tests on GitHub at every push (mark 74): 551 of 551 pass. The first runs found four things the
+  Windows compilers accept and Clang on Linux does not, then one real difference: the C library's
+  length of (x, y) is not rounded alike everywhere, and surfaces came out with other bits. The
+  engine now takes its own, a square root of a sum of squares (G66). Two stored results still
+  differ, because the field takes `tan`, `sin` and `atan` from the C library: 24 of 25 models and 6
+  of 7 surfaces are held to the Windows bits on Linux, one model and one surface to Linux bits of
+  their own (G67).
 - **How it was checked:** on a seeded property test the two implementations of the trait enclose
   the same exact results, and the fallback is never narrower than the true result and at most one
-  unit in the last place wider per operation. Still to be checked: the Linux job builds without a
-  GPU, which the build already allows (G9), and runs the unit tests.
-- **Open:** the first run of the workflow (`.github/workflows/linux.yml`, GitHub's own service).
-  Expect it to find things: the second path of every `_WIN32` branch was never compiled. Sample
-  files are never in the repository, so nothing private can reach it.
+  unit in the last place wider per operation. The Linux job builds without a GPU and runs the
+  unit tests (`.github/workflows/linux.yml`, GitHub's own service). Sample files are never in the
+  repository, so nothing private can reach it.
 - **From the reading of 2026-12-10:** Knoll and others 2009 and Sharp and Jacobson 2022 both leave
   outward rounding out, and both say so. Their ranges are inclusions in exact arithmetic only.
   Ranges computed their way on the GPU count as bounds here only once this step is done

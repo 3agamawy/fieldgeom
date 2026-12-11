@@ -27,6 +27,7 @@ jobs:
       - name: Configure
         run: cmake --preset linux-clang
       - name: Build
-        run: cmake --build --preset linux-clang
+        # -k 0: go on after an error, so that one run lists every file that does not compile.
+        run: cmake --build --preset linux-clang -- -k 0
       - name: Test
         run: ctest --preset linux-clang

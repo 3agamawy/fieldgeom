@@ -1,4 +1,7 @@
 // `fg features`: what a shape is as a design.
+//
+// Not named features.h: this folder is on the include path, and a file of that name there is
+// taken for the features.h of the C library on Linux.
 #pragma once
 
 #include <string>
