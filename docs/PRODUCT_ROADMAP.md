@@ -10,8 +10,8 @@ sequence, is in [ROADMAP.md](ROADMAP.md). On that day you added 22 steps to it, 
 them stand in Phase 4 and are in section 2 below: #21 (derivatives by parameter, and boundary
 integrals) and #22 (meshes with a certified tolerance, and selective STEP export). A step of
 Phase 1.5 meets this page as well: #9 (scan read-outs by status, and coverage per face) prepares
-Q5.3. Step #22 goes against one line of section 2 below, and that is asked back as question C8 in
-`docs/OPEN_QUESTIONS.md`.
+Q5.3. Step #22 went against one line of section 2 below and against brief section 6. You confirmed
+it the same day (`docs/DECISIONS.md`, U39), and both are changed.
 
 **Sign convention: NEGATIVE inside (union = min). Units: millimetres.**
 
@@ -48,12 +48,13 @@ exist.
 
 Two consequences of decisions already made, stated here so they are not a surprise later:
 
-- **A design made in Q1 cannot be exported as STEP.** The brief rules out STEP export and a B-rep
-  kernel. It can be exported as a mesh, as drawings and as toolpaths. Customers who must hand an
-  editable model to someone else would need this revisited. **2026-12-10:** step #22 of the plan
-  ([ROADMAP.md](ROADMAP.md)) asks for exactly that revisit, as a selective export of the faces that
-  have an exact analytic form. Until you confirm it (`docs/OPEN_QUESTIONS.md`, C8), this line and
-  brief section 6 stand, and nothing of an export is built.
+- **A design made in Q1 leaves as STEP only for its faces of exact analytic form.** Until
+  2026-12-10 this line said that a design cannot be exported as STEP at all, because the brief
+  ruled out STEP export and a B-rep kernel. Step #22 of the plan ([ROADMAP.md](ROADMAP.md)) changed
+  that, and you confirmed it (`docs/DECISIONS.md`, U39): a selective export, written by the engine
+  itself, of the faces that have an exact analytic form. What other faces do in such a file is
+  settled in the step's spec. A design can also be exported as a mesh, as drawings and as
+  toolpaths. The B-rep kernel stays ruled out.
 - **Local edits of imported geometry are not available** (move this face, delete this fillet).
   Those are B-rep modeling operations. What works on an imported part is adding and removing
   material with field features.
@@ -100,7 +101,7 @@ Two consequences of decisions already made, stated here so they are not a surpri
 | Step | Delivers | Needs |
 |---|---|---|
 | #21 Derivatives by parameter, and boundary integrals | a model fitted to a cloud of scan points for Q5.3: the real diameter of a machined hole, a tool-wear offset, the tilt of an axis. Sensitivities for optimising mass, wall thickness and toolpaths in Q2 | named parameters (P2). The certified distance tier |
-| #22 Meshes with a certified tolerance, and selective STEP export | 3MF and STL meshes with a bound on their distance from the field, grouped by face, for Q1 and Q4. STEP export of the faces that have an exact analytic form, only if you confirm it (`docs/OPEN_QUESTIONS.md`, C8) | exporter plugins. M5 curve tracing for the loops of the faces |
+| #22 Meshes with a certified tolerance, and selective STEP export | 3MF and STL meshes with a bound on their distance from the field, grouped by face, for Q1 and Q4. STEP export of the faces that have an exact analytic form, confirmed by you on 2026-12-10 (`docs/DECISIONS.md`, U39) | exporter plugins. M5 curve tracing for the loops of the faces |
 
 ### Order
 
@@ -171,9 +172,8 @@ what lets a toolpath, a dimension or an inspection item say "my input changed" a
 
 - Which constraint solver the sketcher uses, written by us or licensed.
 - The order of Q1 to Q5.
-- Whether the lack of STEP export is acceptable for the CAD application. Since 2026-12-10 this is
-  question C8 in `docs/OPEN_QUESTIONS.md`: step #22 of the plan ([ROADMAP.md](ROADMAP.md)) proposes
-  a selective export.
+- What a STEP file written by step #22 holds for faces that have no exact analytic form. That
+  STEP export is planned at all was decided on 2026-12-10 (`docs/DECISIONS.md`, U39).
 - The Mazak control's options, and the program formats of our own controllers and of the measuring
   machines.
 - Multi-user editing. The command log makes it possible. Nothing else is designed for it.

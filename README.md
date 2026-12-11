@@ -33,8 +33,8 @@ still goes to the processor.
 
 **Hardening on real files (P6)** ran on 9 and 10 December 2026 ([report](docs/reports/P6.md)): five
 of its seven items are done, one is half done and one was stopped without a fix
-([what is open](docs/OPEN_QUESTIONS.md), A11). Next come steps #1 to #7 of Phase 1, and then the
-review of Phase 1 (Gate 1).
+([what is open](docs/OPEN_QUESTIONS.md), A11). Next come steps #1 to #7 of Phase 1, with the first part of
+#20 after #5, and then the review of Phase 1 (Gate 1).
 
 **Where it is going:** [what is new here and how it compares](#where-fieldgeom-sits), and the
 [roadmap](#roadmap-phases-and-steps): every phase and every step in one sequence, what is done and
@@ -413,7 +413,7 @@ measured. The plan in full, with what is built and measured for each step, is in
 [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 **Where it stands:** Phase 1 is built up to P6. Next come the open points of P6, then steps #1 to
-#7, then the owner's review of Phase 1 (Gate 1). Nothing of Phases 1.5 to 4 is started.
+#7 with the first part of #20, then the owner's review of Phase 1 (Gate 1). Nothing of Phases 1.5 to 4 is started.
 
 ### Phase 1: STEP in, distance-field engine, see it
 
@@ -440,6 +440,7 @@ reports STEP3 to STEP5 come from.
 | **#3** | **Directed rounding on the GPU, and Linux CI.** Rounding with a chosen direction behind one portable trait, and a headless Linux build that runs in CI | planned |
 | **#4** | **Canonical primitives without seams,** defined by what does not depend on a coordinate system | planned |
 | **#5** | **`.shape.json` frozen as a wire format:** flat, versioned, with a published schema | planned. The shape file of P2 is version 1 |
+| **#20, first part** | **Shapes written in Python.** Boxes, cylinders and the other basic shapes, joined and cut, with named parameters, saved as `.shape.json`. Moved up by the owner on 2026-12-10, so that the format of #5 is tried by a real user before the review | planned. Today Python loads parts and runs simulations |
 | **#6** | **Certification of the field kept apart** from process data and from machine motion | planned |
 | **#7** | **Onboarding.** A small shape file with a Python example, a script that fetches the public test files, a licence | planned. The licence is set aside by the owner ([questions](docs/OPEN_QUESTIONS.md), C9) |
 | **Gate 1** | The owner's review of Phase 1. Nothing of the later phases starts before it | after #7 |
@@ -470,7 +471,7 @@ Starts only after Phase 1 is approved.
 | **C4** | Simple toolpath generators: raster finishing and Z-level roughing | planned |
 | **#15** | **Cutter offsets for general cutters** (flat, bull-nose, barrel, tapered) in closed form, each location then checked against the field of the part | planned |
 | **#16** | **Integrals with bounds.** Volume, mass, inertia and removed stock, each as an interval | planned |
-| **#17** | **Tools that do not spin** (probes, broaches, the oriented retract of a boring bar), **and cutting force per flute** | planned. The force half waits for the owner's word (C8) |
+| **#17** | **Tools that do not spin** (probes, broaches, the oriented retract of a boring bar), **and cutting force per flute** | planned |
 | **Gate G1** | Thesis check: the GPU against an optimised CPU reference at equal error | planned |
 
 ### Phase 3: deeper engine
@@ -483,7 +484,7 @@ Starts only after Phase 1 is approved.
 | **M5** | Curve tracing as field intersection, and 3D constant engagement | planned |
 | **M6** | Accessibility and sequencing | planned |
 | **M7** | CAD modelling layer: parametric editing, sketches, blends, shells, patterns, mass properties, meshing | planned |
-| **#20** | **A Python layer that writes shapes:** geometry as code, compiled to `.shape.json` | planned. Today Python loads parts and runs simulations |
+| **#20, the rest** | **The full Python layer:** reusable sub-assemblies, constraints on parameters, bindings to processes. Its first part runs in Phase 1, after #5 | planned |
 
 ### Phase 4: the CAD/CAM product (built last)
 
@@ -498,7 +499,7 @@ Nothing built in Phases 1 to 3 should need to be thrown away or redesigned for P
 | **Q4** | Drawings (views, sections, dimensions) and 2D import | planned |
 | **Q5** | Inspection (CMM): planning, probe paths, deviation reports | planned |
 | **#21** | **Derivatives by parameter,** for fitting a model to a scan (Q5) and for optimising mass, wall thickness and toolpaths (Q2) | planned |
-| **#22** | **Meshes with a certified tolerance, and selective STEP export** | planned. STEP export waits for the owner's word (C8) |
+| **#22** | **Meshes with a certified tolerance, and selective STEP export** of the faces that have an exact form | planned |
 
 ### Notes to the plan
 
@@ -506,10 +507,11 @@ Nothing built in Phases 1 to 3 should need to be thrown away or redesigned for P
   each step needs, and it is confirmed with the owner when the phase starts.
 - **Measured and planned.** "Done" and "built" mean **Implemented & Measured**: the linked report
   holds the numbers. "Planned" means **Planned / Roadmap (Modelled, not yet measured)**.
-- **Two points wait for the owner's word.** The brief lists STEP export and cutting-force physics
-  as not planned. STEP export in #22 and the force half of #17 are in the plan as the owner gave
-  them, and nothing of them is built until the owner confirms it
-  ([open questions](docs/OPEN_QUESTIONS.md), C8).
+- **Two steps changed the brief.** The brief listed STEP export and cutting-force physics as not
+  planned. The owner confirmed both on 10 December 2026
+  ([`docs/DECISIONS.md`](docs/DECISIONS.md), U39): STEP export in #22, and cutting force, wall
+  deflection and chatter in #17, are planned, each in its phase. A B-rep modelling kernel stays
+  ruled out: the outlines of the faces are worked out only while a file is written.
 - **Ruled out,** so that later work does not bring it back
   ([`docs/DECISIONS.md`](docs/DECISIONS.md), X1 to X8): warping depth images for the live view,
   subtracting a raw fluted tool from the stock, sphere tracing made safe by a gradient at one

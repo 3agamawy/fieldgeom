@@ -63,12 +63,14 @@ to show you that number, as agreed, before stage 2.**
 review of Phase 1 (GATE 1). **The same day you added 22 steps to the plan** (`ROADMAP.md`;
 `DECISIONS.md`, U34 and U35), with the approaches that are ruled out (X1 to X8) and the sources they
 draw on (`REFERENCES.md`). None of the 22 is started. **Your answers of that day:** steps #1 to #7
-run before GATE 1 (U36), the licence is set aside (U37), and the nine sources you named are to be
+run before GATE 1 (U36), the first part of #20 runs with them, after #5 (U40), the licence is set aside (U37), and the nine sources you named are to be
 read (`OPEN_QUESTIONS.md`, D4): seven are read, and two could not be fetched by a program
 (`refs/MISSING.md`). **And your word that the roadmap is the project's one plan, not a part beside
 it** (U38): the 22 steps now stand in the phase lists below, each in its place, and `ROADMAP.md`
 holds every phase and step, the brief's and the added ones. Nothing that was in the plan before is
-dropped. Still open with you: the two points that go against the brief (C8).
+dropped. **And your "yes to both"** (U39) to the two points that went against the brief
+(`OPEN_QUESTIONS.md`, C8): STEP export (step #22, Phase 4) and cutting force, wall deflection and
+chatter (second half of step #17, Phase 2) are planned, and brief section 6 is changed to say so.
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
@@ -234,10 +236,12 @@ None of these blocks P1 or P2.
   - [ ] #3. Directed rounding behind a trait (`IntervalMath`), and Linux CI
   - [ ] #4. Seam-free canonical primitives
   - [ ] #5. `.shape.json` frozen as a versioned wire format
+  - [ ] #20, first part. Shapes written in Python and saved as `.shape.json`. Moved here by you
+    on 2026-12-10 (U40), so that the format of #5 is tried before the gate
   - [ ] #6. Field certification kept apart from process data and motion
   - [!] #7. Onboarding: an example with Python, a script that fetches the public test files, and a
     licence. The licence is set aside by you (U37), the rest does not wait for it
-- [ ] GATE 1. Stop for your review of Phase 1. It comes after P6 and after #1 to #7
+- [ ] GATE 1. Stop for your review of Phase 1. It comes after P6, after #1 to #7 and after the first part of #20
 
 ## Phase 1.5: live surface, inspection, DFM (after GATE 1, before Phase 2)
 
@@ -264,7 +268,8 @@ where they are needed. The order is confirmed with you when the phase starts.
 - [ ] C4. Simple toolpath generators
 - [ ] #15. Cutter offsets by support functions
 - [ ] #16. Integrals with bounds
-- [!] #17. Tools that do not spin, and force per flute. Its second half goes against the brief (C8)
+- [ ] #17. Tools that do not spin, and force per flute. The force half is confirmed by you (U39).
+  Its pass marks will need measurements from a real machine
 - [ ] Gate G1. Thesis check. The brief places it after C4. Whether it runs there or at the end of
   the phase is open with you (B17)
 
@@ -278,7 +283,8 @@ M4 to M7 are the brief's steps, in the brief's order. #18 to #20 were added by y
 - [ ] M5. Curve tracing and 3D constant engagement
 - [ ] M6. Accessibility and sequencing
 - [ ] M7. CAD modeling layer
-- [ ] #20. Python authoring layer
+- [ ] #20, the rest. Python authoring layer: sub-assemblies, constraints, bindings to processes.
+  Its first part is in Phase 1
 
 ## Phase 4: the product
 
@@ -292,5 +298,5 @@ when Q3 is planned:** driving our own controllers and 3D printers without G-code
 - [ ] Q4. Drawings and 2D import
 - [ ] Q5. Inspection (CMM)
 - [ ] #21. Derivatives by parameter, and boundary integrals
-- [!] #22. Meshes with a certified tolerance, and selective STEP export. The export goes against the
-  brief (C8)
+- [ ] #22. Meshes with a certified tolerance, and selective STEP export. The export is confirmed by
+  you (U39)

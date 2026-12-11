@@ -1346,7 +1346,9 @@ struct ImportResult {
   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
   investigation.
 - Exporters mirror this interface: meshes first (P4 uses one internally to send geometry to the
-  browser), drawings and others in Phase 4. A post-processor is not an exporter. It has its own
+  browser), drawings and others in Phase 4. Among the others, since the user's word of 2026-12-10
+  (`DECISIONS.md`, U39): a STEP exporter for faces of exact analytic form (step #22, planned, not
+  built). A post-processor is not an exporter. It has its own
   interface (section 14).
 
 ### 12.6 Service interface
