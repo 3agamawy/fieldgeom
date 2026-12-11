@@ -535,9 +535,11 @@ bool run(const std::string& file, const Settings& settings) {
         wrong[k] = (a.state == brick::kUnknown) == knows ? 1 : 0;
         return;
       }
-      const double own = std::max(0.0, s.value.rad() - bricks->slack);
+      // `s.gaps`: what the range holds of the file's gaps. Of a point that they put on the surface
+      // the reference gives the largest distance only.
       const bool on = s.sign_by == fg::brep::SignBy::Surface;
-      off[k] = on ? std::fabs(std::fabs(a.value) - std::max(0.0, s.value.hi() - bricks->slack))
+      const double own = on ? 0.0 : std::max(0.0, s.value.rad() - s.gaps);
+      off[k] = on ? std::fabs(std::fabs(a.value) - std::max(0.0, s.value.hi() - s.gaps))
                   : std::fabs(a.value - s.value.mid());
       gaps[k] = off[k] > a.bound + own ? 1 : 0;
       wrong[k] = off[k] > a.bound + own + bricks->slack ? 1 : 0;
