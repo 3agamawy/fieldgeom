@@ -28,8 +28,8 @@ Where its members come from:
 - [[mutex_7]] - code
 - [[mutex_13]] - code - src/boundary/table.cpp
 - [[now]] - code - src/boundary/table.cpp
-- [[slope]] - code - src/boundary/curves.h
-- [[string_72]] - code
+- [[slope_1]] - code - src/boundary/curves.h
+- [[string_71]] - code
 - [[t_4]] - code - src/boundary/curves.h
 - [[unordered_map_3]] - code
 
@@ -44,9 +44,9 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 20]]
 - 5 edges to [[_COMMUNITY_Community 74]]
 - 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 321]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
 - [[add()_1]] - degree 10, connects to 5 communities

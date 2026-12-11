@@ -17,13 +17,12 @@ tags:
 **Why:** That keeps a lower bound, not the same value
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.2 The witness check
-> Let `p` be the query point and let the winning leaf at `p` be `w`, with an EXACT class on the side
-> `p` is on. Let `q` be a closest point to `p` on the surface of `w`, which every leaf returns. Walk
-> from `w` up to the root. At each min node on the way, every other child must be positive at `q` by
-> more than a margin. At each max node, every other child must be negative at `q` by more than the
-> margin. The margin is the position error of `q` plus the error bounds of the sibling values.
+> This is the step that turns a bound into a certified distance. The idea of a per-query certificate
+> that may answer "unknown" is from Pei 2026. That paper proves it for hard union and for shapes
+> without sharp edges. The version below is my own derivation. It covers any min/max tree and needs
+> only exact leaves.
 
-Open in VS Code: [docs/ARCHITECTURE.md:806](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:806)
+Open in VS Code: [docs/ARCHITECTURE.md:805](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:805)
 <!-- context:end -->
 
 ## Connections

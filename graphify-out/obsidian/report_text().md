@@ -118,7 +118,7 @@ std::string report_text(const ImportResult& r, const ModelExtent& x) {
 - [[point()_3]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[small()]] - `calls` [EXTRACTED]
-- [[string_100]] - `references` [EXTRACTED]
+- [[string_96]] - `references` [EXTRACTED]
 - [[to_string()_2]] - `calls` [INFERRED]
 - [[totals_of()]] - `calls` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]

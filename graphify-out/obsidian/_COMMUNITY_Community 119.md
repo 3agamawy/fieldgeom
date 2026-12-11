@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
 - [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
-- [[Sample_4]] - code
+- [[Sample_5]] - code
 - [[SliceRequest_2]] - code
 - [[probe()]] - code - src/query/query.cpp
 - [[slice()]] - code - src/query/query.cpp
 - [[slice_points()]] - code - src/query/query.cpp
-- [[span_2]] - code
-- [[vector_8]] - code
+- [[span_1]] - code
+- [[vector_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,8 +33,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 321]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 221]]
 
 ## Top bridge nodes

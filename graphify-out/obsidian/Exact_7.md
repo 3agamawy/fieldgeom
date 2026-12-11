@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 40"
+community: "Community 54"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_54
 ---
 
 # Exact
@@ -25,4 +25,4 @@ in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:65](vscode://file/C:/Users/3a
 ## Connections
 - [[Way]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -19,9 +19,11 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
 > | Status | Promise |
 > |---|---|
+> | certified | `abs(value - d) <= error_bound` |
 > | bound-only | `d` has the sign of `value`, and `abs(d) >= abs(value) - error_bound`. Nothing is promised about how much larger `abs(d)` is |
+> | unknown | no distance is promised. The sign of `value` is meaningful only when `abs(value) > error_bound`. An infinite `error_bound` means that not even the sign is known, which is what a point near a bound-only face returns (section 4.6) |
 
-Open in VS Code: [docs/ARCHITECTURE.md:789](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:789)
+Open in VS Code: [docs/ARCHITECTURE.md:790](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:790)
 
 Groups it belongs to:
 

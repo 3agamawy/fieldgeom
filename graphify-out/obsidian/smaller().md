@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_math.h"
 type: "code"
-community: "Community 111"
+community: "Community 60"
 location: "L34"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_111
+  - community/Community_60
 ---
 
 # smaller()
@@ -40,4 +40,4 @@ FG_HD float smaller(float a, float b) { return a < b ? a : b; }
 - [[score_solid()]] - `calls` [INFERRED]
 - [[vote()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_111
+#graphify/code #graphify/INFERRED #community/Community_60

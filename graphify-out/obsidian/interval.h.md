@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_185
 ---
 
 # interval.h
@@ -262,6 +262,6 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sqr()]] - `contains` [EXTRACTED]
 - [[sqrt()]] - `contains` [EXTRACTED]
-- [[up()_1]] - `contains` [EXTRACTED]
+- [[up()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_185

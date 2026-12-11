@@ -20,20 +20,6 @@
         "a": 1,
         "rgb": 7780274
       }
-    },
-    {
-      "query": "tag:#community/B-spline_Forms",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/Real_Files_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
     }
   ]
 }

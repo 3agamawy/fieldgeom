@@ -16,12 +16,12 @@ tags:
 
 **Why:** Keeps the graph free of evaluation code and the cache, sweep method and backend replaceable
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
-> | # | Decision | Why | Cost to change |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
+> | Component | Licence | Planned for | Reaches customers |
 > |---|---|---|---|
-> | S1 | **The project lives in its own folder, `fieldgeom`, with namespace `fg`** | The session started in your home folder. A repository there would have captured unrelated files. You confirmed the names (U2) | Cheap now, grows with every file |
+> | NumPy | BSD-style licence text. GitHub does not classify the file because it also lists bundled components | arrays in the Python API, P2 | As a dependency of the Python module |
 
-Open in VS Code: [docs/DECISIONS.md:93](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:93)
+Open in VS Code: [docs/DECISIONS.md:81](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:81)
 <!-- context:end -->
 
 ## Connections

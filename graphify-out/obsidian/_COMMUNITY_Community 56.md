@@ -55,7 +55,7 @@ Where its members come from:
 - [[nodes_]] - code - include/fieldgeom/brep/patch.h
 - [[open_7]] - code - include/fieldgeom/brep/patch.h
 - [[patch_trim.cpp]] - code - src/brep/patch_trim.cpp
-- [[points_16]] - code - include/fieldgeom/brep/patch.h
+- [[points_14]] - code - include/fieldgeom/brep/patch.h
 - [[points__1]] - code - include/fieldgeom/brep/patch.h
 - [[rational_1]] - code - include/fieldgeom/brep/patch.h
 - [[reach__1]] - code - include/fieldgeom/brep/patch.h
@@ -63,12 +63,12 @@ Where its members come from:
 - [[side_nodes_]] - code - include/fieldgeom/brep/patch.h
 - [[side_order_]] - code - include/fieldgeom/brep/patch.h
 - [[sides_]] - code - include/fieldgeom/brep/patch.h
-- [[size_t_49]] - code
-- [[size_t_50]] - code
-- [[uint32_t_69]] - code
+- [[size_t_46]] - code
+- [[size_t_47]] - code
+- [[uint32_t_68]] - code
 - [[uint8_t_9]] - code
 - [[uneven()]] - code - src/brep/patch_trim.cpp
-- [[vector_105]] - code
+- [[vector_102]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,29 +80,30 @@ SORT file.name ASC
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_Community 155]]
 - 10 edges to [[_COMMUNITY_Community 190]]
-- 7 edges to [[_COMMUNITY_Community 17]]
 - 6 edges to [[_COMMUNITY_Community 153]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 321]]
+- 6 edges to [[_COMMUNITY_Community 17]]
 - 5 edges to [[_COMMUNITY_Community 188]]
+- 5 edges to [[_COMMUNITY_Community 185]]
+- 4 edges to [[_COMMUNITY_Community 74]]
 - 4 edges to [[_COMMUNITY_Community 158]]
 - 4 edges to [[_COMMUNITY_Community 210]]
 - 4 edges to [[_COMMUNITY_Community 116]]
-- 4 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 260]]
 - 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 277]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 156]]
 - 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[PatchFace]] - degree 76, connects to 16 communities
+- [[PatchFace]] - degree 76, connects to 17 communities
 - [[PatchSurface]] - degree 26, connects to 7 communities
-- [[patch_trim.cpp]] - degree 17, connects to 4 communities
 - [[PatchFacenormal_near()]] - degree 7, connects to 4 communities
+- [[patch_trim.cpp]] - degree 17, connects to 3 communities
 - [[PatchFacebuild()]] - degree 13, connects to 2 communities

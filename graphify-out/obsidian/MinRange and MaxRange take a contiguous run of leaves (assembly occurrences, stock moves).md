@@ -20,7 +20,7 @@ tags:
 >   leaves, and the cache stores, per region, the short list of indices that matter there. This is
 >   Sullivan's per-cell reference list.
 
-Open in VS Code: [docs/ARCHITECTURE.md:731](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:731)
+Open in VS Code: [docs/ARCHITECTURE.md:735](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:735)
 <!-- context:end -->
 
 ## Connections

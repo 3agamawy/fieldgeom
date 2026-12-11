@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "include/fieldgeom/brep/fingerprint.h"
 type: "code"
-community: "Community 300"
-location: "L450"
+community: "Community 320"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_320
 ---
 
 # code
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:450)
+in [[brepfingerprint.h]] · [include/fieldgeom/brep/fingerprint.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/fingerprint.h:21)
 
 ```cpp
-  const char* data;                   // goes between the standard head and tail
-  const char* code;                   // the diagnostic expected
+  std::string code;  // "FG1-" and 128 bits in hexadecimal. Not complete: "FG1-PART-" and the same
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `defines` [EXTRACTED]
+- [[Fingerprint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/Community_320

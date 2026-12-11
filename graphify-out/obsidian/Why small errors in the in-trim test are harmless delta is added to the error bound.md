@@ -23,7 +23,7 @@ tags:
 > the boundary has to be exact. `delta` is the computed width of the undecided band, plus the file's
 > tolerance where the boundary itself is uncertain (section 4.5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:356](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:356)
+Open in VS Code: [docs/ARCHITECTURE.md:360](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:360)
 <!-- context:end -->
 
 ## Connections

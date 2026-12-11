@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|---|
 > | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
 
-Open in VS Code: [docs/ARCHITECTURE.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:104)
+Open in VS Code: [docs/ARCHITECTURE.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:108)
 <!-- context:end -->
 
 ## Connections

@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
+> | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 
 Open in VS Code: [docs/ARCHITECTURE.md:99](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:99)
 <!-- context:end -->

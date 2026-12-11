@@ -34,8 +34,8 @@ in [[faces.cpp]] · [src/mesh/faces.cpp:128](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[dot-run()_8]] - `calls` [EXTRACTED]
 - [[Cutter]] - `method` [EXTRACTED]
-- [[Sample_8]] - `references` [EXTRACTED]
+- [[Sample_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

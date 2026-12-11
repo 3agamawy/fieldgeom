@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 218"
+community: "Community 183"
 location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_183
 ---
 
 # DesignFaces::failed()
@@ -27,6 +27,6 @@ std::string DesignFaces::failed() const {
 ## Connections
 - [[DesignFaces]] - `method` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_183

@@ -19,7 +19,7 @@ Where its members come from:
 - [[Bricks]] - code - include/fieldgeom/brep/bricks.h
 - [[Bricksbytes()]] - code - src/brep/bricks_build.cpp
 - [[Cell_5]] - code
-- [[FaceSet_20]] - code
+- [[FaceSet_18]] - code
 - [[Fine_6]] - code
 - [[Tables_1]] - code - include/fieldgeom/brep/bricks.h
 - [[View_15]] - code
@@ -33,12 +33,12 @@ Where its members come from:
 - [[part_bytes()]] - code - src/brep/bricks_build.cpp
 - [[set_8]] - code - include/fieldgeom/brep/bricks.h
 - [[shape_22]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_28]] - code
-- [[size_t_45]] - code
+- [[shared_ptr_29]] - code
+- [[size_t_42]] - code
 - [[slack_4]] - code - include/fieldgeom/brep/bricks.h
 - [[split_bricks()]] - code - src/brep/bricks_build.cpp
 - [[tables_5]] - code - include/fieldgeom/brep/bricks.h
-- [[vector_95]] - code
+- [[vector_94]] - code
 - [[word_ends()]] - code - src/brep/bricks_build.cpp
 - [[words_2]] - code - include/fieldgeom/brep/bricks.h
 
@@ -54,7 +54,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_Community 24]]
 - 5 edges to [[_COMMUNITY_Community 48]]
 - 4 edges to [[_COMMUNITY_Community 162]]
-- 4 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 132]]
 - 3 edges to [[_COMMUNITY_Community 96]]
 - 2 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_Community 92]]
@@ -68,7 +68,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Bricks]] - degree 51, connects to 13 communities
-- [[size_t_45]] - degree 9, connects to 2 communities
+- [[size_t_42]] - degree 9, connects to 2 communities
 - [[part_bytes()]] - degree 7, connects to 2 communities
 - [[word_ends()]] - degree 7, connects to 2 communities
 - [[split_bricks()]] - degree 6, connects to 2 communities

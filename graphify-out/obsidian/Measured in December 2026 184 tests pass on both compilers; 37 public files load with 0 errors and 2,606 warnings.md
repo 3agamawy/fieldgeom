@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 173"
+community: "Community 84"
 location: "L103"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_84
 ---
 
 # Measured in December 2026: 184 tests pass on both compilers; 37 public files load with 0 errors and 2,606 warnings
@@ -14,19 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › Step 1, done: reading and viewing STEP
-> Measured in December 2026, with details in [[reportsP1|`docs/reports/P1.md`]]: 184 tests
-> pass with MSVC and with clang-cl. The reader loads 37 public sample files (NIST and STEPcode test
-> files, which are not part of this repository) with 0 errors and 2,606 warnings: 42 solids, all
-> closed, 7,987 faces and 19,265 edges, the slowest file in 0.12 s. One of the files holds only
-> tessellated geometry, which is reported and not converted. 18.5% of the faces are not exact yet,
-> because they lie on a B-spline surface or have a B-spline edge.
+> [!quote] [[README|README.md]] › fieldgeom › Where fieldgeom sits › What is new: four points
+> - *Implemented & Measured:* the face named is the nearest one at between 2,480 and 100,000 points
+>   per test model, and 37,391 occurrences are right in each assembly file (step 2, criterion 12,
+>   [[reportsP2|report]]). Features name their faces by role, and a name survives the feature
+>   being rebuilt.
+> - *Planned / Roadmap (Modelled, not yet measured):* one provenance record,
+>   `(surface_role, op_id, parent_a, parent_b)`, that also covers the swept cuts of Phase 2, the
+>   zones of a tool assembly (`CUTTING_FLUTE`, `NON_CENTER_CORE`, `NECK_RELIEF`, `SHANK`,
+>   `HOLDER_TAPER`) and the blends of M7 (#1). Matching faces between two exports of one part is not
+>   built.
 
-Open in VS Code: [README.md:126](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:126)
+Open in VS Code: [README.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:103)
 <!-- context:end -->
 
 ## Connections
 - [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - `references` [EXTRACTED]
 - [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/concept #graphify/EXTRACTED #community/Community_84

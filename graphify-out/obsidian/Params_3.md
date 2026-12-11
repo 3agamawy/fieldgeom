@@ -34,7 +34,7 @@ using Params = std::array<double, 8>;
 - [[bounds()]] - `references` [EXTRACTED]
 - [[box_foot()]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `references` [EXTRACTED]
-- [[check()_3]] - `references` [EXTRACTED]
+- [[check()_2]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[eval()]] - `references` [EXTRACTED]

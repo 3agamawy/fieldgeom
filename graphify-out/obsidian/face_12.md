@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 25"
-location: "L20"
+community: "Community 20"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_20
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:20)
+in [[table.cpp]] · [src/boundary/table.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:113)
 
 ```cpp
-    std::uint32_t face = 0;
+  std::uint32_t face = 0;  // the face of the piece that lies on the surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[From]] - `defines` [EXTRACTED]
+- [[Side_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_20

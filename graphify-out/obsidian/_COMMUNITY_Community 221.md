@@ -22,7 +22,7 @@ Where its members come from:
 - [[EvalJobsamples()]] - code - src/api/engine.cpp
 - [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
 - [[Range_8]] - code
-- [[Sample_17]] - code
+- [[Sample_18]] - code
 - [[boxes_]] - code - src/api/engine.cpp
 - [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[design__1]] - code - src/api/engine.cpp
@@ -33,10 +33,10 @@ Where its members come from:
 - [[formula__1]] - code - src/api/engine.cpp
 - [[gradient_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[mutex_5]] - code
-- [[mutex__5]] - code - src/api/engine.cpp
+- [[mutex__6]] - code - src/api/engine.cpp
 - [[span_16]] - code
-- [[threads__2]] - code - src/api/engine.cpp
-- [[uint32_t_39]] - code
+- [[threads__3]] - code - src/api/engine.cpp
+- [[uint32_t_40]] - code
 - [[within_mm]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
@@ -47,18 +47,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 88]]
+- 8 edges to [[_COMMUNITY_Community 88]]
 - 3 edges to [[_COMMUNITY_Community 211]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 51]]
 - 2 edges to [[_COMMUNITY_Community 200]]
-- 2 edges to [[_COMMUNITY_Community 321]]
+- 2 edges to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 167]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 

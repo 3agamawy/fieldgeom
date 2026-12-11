@@ -16,13 +16,25 @@ tags:
 
 **Why:** A STEP file describes each boundary curve three times, and the three agree only to the exporter's tolerance
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> Why this carries over from triangles to curved faces (my own argument, to be tested): whether `p`
-> is inside depends only on the tangent planes of the faces at `q`, because the straight segment from
-> `q` to `p` meets no other part of the boundary. The curved faces can therefore be replaced by their
-> tangent planes at `q`, which is the triangle case.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
+> 8. **An imported solid is one leaf, a "face set".** Its value is the exact distance to the nearest
+>    point of its faces, found directly on the trimmed analytic surfaces. It is not converted to a
+>    Boolean expression and not tessellated (section 4).
+> 9. **The sign comes from the nearest face, edge or vertex**, using the topology that STEP states
+>    explicitly. A second, independent method checks it in the tests and takes over at the few
+>    features where the first cannot decide (section 4.4).
+> 10. **The tolerance of the file is measured on import and is part of every error bound**
+>     (section 4.5).
+> 11. **A face the engine cannot evaluate exactly yet is kept as a "bound-only" face. Nothing is
+>     dropped.** Results that could depend on such a face say so (section 4.6).
+> 12. **One engine facade with three faces (C++, Python, HTTP service).** Every change to a project
+>     is a command, and undo is a walk back through immutable revisions (section 12).
+> 13. **Web stack:** a small C++ service in front of the engine, and a browser UI in TypeScript with
+>     React and three.js. All proposed dependencies are permissively licensed (section 13).
+> 14. **Where the GPU runs for customers stays open.** Four options are laid out and the engine does
+>     not depend on the choice (section 13.5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:430](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:430)
+Open in VS Code: [docs/ARCHITECTURE.md:75](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:75)
 
 Groups it belongs to:
 

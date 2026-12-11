@@ -163,5 +163,6 @@ error as large as the distance. Put right, 40,000 points on ctc02 show 0 wrong a
 
 ## Connections
 - [[P6 report hardening on real files]] - `contains` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_275

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P4.md"
 type: "document"
-community: "Community 350"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_350
+  - community/Community_84
 ---
 
 # P4 report: the web viewer
@@ -42,4 +42,4 @@ Open in VS Code: [docs/reports/P4.md:1](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[reportsP4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_350
+#graphify/document #graphify/EXTRACTED #community/Community_84

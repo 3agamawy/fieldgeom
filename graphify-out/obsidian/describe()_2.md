@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/graph.cpp"
+source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 35"
-location: "L39"
+community: "Community 309"
+location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_309
 ---
 
 # describe()
@@ -14,25 +14,51 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:39)
+in [[scene.cpp]] · [src/api/scene.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:353)
 
 ```cpp
-std::string describe(const Node& n) {
-  std::string s = std::string(kind_name(n.kind)) + " #" + std::to_string(n.id.v);
-  if (!n.name.empty()) {
-    s += " \"" + n.name + "\"";
+PatchInfo describe(const Scene& scene, const eval::PatchId& patch) {
+  PatchInfo out;
+  // Nodes are numbered in the order they were made, so both tables are sorted by node.
+  const auto solid =
+      std::lower_bound(scene.solids.begin(), scene.solids.end(), patch.node,
+                       [](const SceneSolid& s, std::uint64_t node) { return s.node.v < node; });
+  if (solid == scene.solids.end() || solid->node.v != patch.node) return out;
+  if (scene.program == nullptr || patch.instance >= scene.program->instances.size()) return out;
+  for (const NodeId above : scene.program->instances[patch.instance].path) {
+    const auto o =
+        std::lower_bound(scene.occurrences.begin(), scene.occurrences.end(), above,
+                         [](const SceneOccurrence& a, NodeId node) { return a.node < node; });
+    if (o == scene.occurrences.end() || o->node != above) return PatchInfo{};
+    out.path.push_back(static_cast<std::uint32_t>(o - scene.occurrences.begin()));
   }
-  return s;
+  out.known = true;
+  out.part = solid->part;
+  out.solid = solid->solid;
+  out.face = patch.face;
+  out.has_face = patch.face < scene.import.parts[out.part].model.faces.size();
+  out.root = kNoComponent;
+  if (!out.path.empty()) {
+    out.root = scene.occurrences[out.path[0]].parent;
+  } else {
+    const io::Assembly& assembly = scene.import.assembly;
+    for (const std::uint32_t r : assembly.roots) {
+      if (r < assembly.components.size() &&
+          assembly.components[r].part == static_cast<std::int32_t>(out.part)) {
+        out.root = r;
+        break;
+      }
+    }
+  }
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_18]] - `references` [EXTRACTED]
-- [[check_node()]] - `calls` [EXTRACTED]
-- [[graph.cpp]] - `contains` [EXTRACTED]
-- [[kind_name()]] - `calls` [EXTRACTED]
-- [[string_91]] - `references` [EXTRACTED]
+- [[PatchId]] - `references` [EXTRACTED]
+- [[PatchInfo]] - `references` [EXTRACTED]
+- [[Scene_19]] - `references` [EXTRACTED]
+- [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_309

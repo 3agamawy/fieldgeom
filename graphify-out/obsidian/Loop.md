@@ -32,7 +32,7 @@ struct Loop {
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[coedges_1]] - `defines` [EXTRACTED]
 - [[uint32_t_34]] - `references` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 - [[vertex_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

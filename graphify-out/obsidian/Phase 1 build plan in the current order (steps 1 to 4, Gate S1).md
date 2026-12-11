@@ -14,24 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › Design principles
-> - **Analytic fields are the source of truth.** Grids and bricks are caches.
-> - **Every result carries an error bound.** Bounds and culling use interval arithmetic, not
->   sampling.
-> - **CPU reference first.** A float64 CPU implementation comes first. The GPU must match it within
->   the stated bound.
-> - **Our own STEP reader, read-only.** STEP files are parsed and converted to fields. There is no
->   B-rep modelling kernel.
-> - **Persistent identity.** Every surface patch maps back to the face and assembly instance it came
->   from, and that identity survives edits.
-> - **Engine and app are separate.** The engine exposes a versioned API (C++, Python and a service
->   interface). Every UI, including the first viewer, is a client of it. Long work runs as
->   cancellable jobs with progress.
-> - **Conventions:** distances are negative inside (union = min). Lengths are in millimetres
->   internally. Results are deterministic.
+> [!quote] [[README|README.md]] › fieldgeom › Roadmap: phases and steps
 >
+> This is the whole plan in one sequence: five phases, and in each phase the steps in the order they
+> are built. Steps with a letter (P, C, M, Q) and the gates are the original plan of the
+> [[docsPROJECT_BRIEF|brief]]. Steps with a number (#1 to #22) were added by the owner on
+> 10 December 2026. Both kinds are steps of the same plan, and each stands in the phase it belongs
+> to. Every step gets its pass marks confirmed before it starts and ends with a report of what was
+> measured. The plan in full, with what is built and measured for each step, is in
+> [[ROADMAP|`docs/ROADMAP.md`]].
 
-Open in VS Code: [README.md:239](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:239)
+Open in VS Code: [README.md:406](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:406)
 <!-- context:end -->
 
 ## Connections

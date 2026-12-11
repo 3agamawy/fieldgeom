@@ -25,6 +25,6 @@ tags:
 ## Connections
 - [[dot-batch()_2]] - `calls` [INFERRED]
 - [[Evaluator]] - `method` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
+- [[size_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

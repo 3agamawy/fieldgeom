@@ -27,6 +27,6 @@ __device__ float3 cross(float3 a, float3 b) {
 - [[dot-place()_2]] - `calls` [INFERRED]
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_277

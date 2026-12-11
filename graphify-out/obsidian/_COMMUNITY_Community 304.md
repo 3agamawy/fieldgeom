@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Formula_7]] - code
-- [[Version_1]] - code - src/api/simulator.cpp
-- [[formula_8]] - code - src/api/simulator.cpp
-- [[make_version()]] - code - src/api/simulator.cpp
-- [[program_5]] - code - src/api/simulator.cpp
-- [[shared_ptr_22]] - code
-- [[size_t_41]] - code
-- [[why_4]] - code - src/api/simulator.cpp
+- [[dot-add()_2]] - code - bench/harness.h
+- [[dot-metric()]] - code - bench/harness.h
+- [[dot-no_accuracy()]] - code - bench/harness.h
+- [[Context_3]] - code
+- [[function_7]] - code
+- [[main()_6]] - code - bench/main.cpp
+- [[probe_model()]] - code - bench/main.cpp
+- [[string_view_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 309]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 183]]
+- 3 edges to [[_COMMUNITY_Community 184]]
+- 3 edges to [[_COMMUNITY_Community 276]]
+- 2 edges to [[_COMMUNITY_Community 310]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 256]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[make_version()]] - degree 6, connects to 4 communities
-- [[Version_1]] - degree 9, connects to 3 communities
+- [[dot-add()_2]] - degree 5, connects to 3 communities
+- [[probe_model()]] - degree 6, connects to 2 communities
+- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[string_view_20]] - degree 4, connects to 1 community

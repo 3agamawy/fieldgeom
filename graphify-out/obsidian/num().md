@@ -33,6 +33,6 @@ std::string num(double v) {
 - [[point()_3]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_100]] - `references` [EXTRACTED]
+- [[string_96]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

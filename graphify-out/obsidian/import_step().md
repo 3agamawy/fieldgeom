@@ -35,7 +35,7 @@ inline fg::io::ImportResult import_step(const std::string& name) {
 - [[TEST()_25]] - `calls` [INFERRED]
 - [[TEST()_11]] - `calls` [INFERRED]
 - [[TEST()_26]] - `calls` [INFERRED]
-- [[TEST_P()_1]] - `calls` [INFERRED]
+- [[TEST_P()_2]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[bricks_of()_1]] - `calls` [INFERRED]
 - [[load()_2]] - `calls` [INFERRED]
@@ -43,7 +43,7 @@ inline fg::io::ImportResult import_step(const std::string& name) {
 - [[make_case()]] - `calls` [INFERRED]
 - [[model_of()]] - `calls` [INFERRED]
 - [[scene_of()]] - `calls` [INFERRED]
-- [[string_29]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 - [[tower()]] - `calls` [INFERRED]
 - [[two_boxes()]] - `calls` [INFERRED]
 

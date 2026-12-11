@@ -35,8 +35,8 @@ struct Assembly {
 - [[components]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[roots]] - `defines` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 - [[visit()]] - `references` [EXTRACTED]
 - [[write_assembly()_1]] - `references` [EXTRACTED]
 

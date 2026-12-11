@@ -19,7 +19,7 @@ tags:
 > a decision in Phase 1 or Phase 2.** The table says when each one starts to matter. Three of the
 > four are free to read and refuse only automated clients.
 
-Open in VS Code: [docs/refs/MISSING.md:9](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/MISSING.md:9)
+Open in VS Code: [docs/refs/MISSING.md:11](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/MISSING.md:11)
 <!-- context:end -->
 
 ## Connections

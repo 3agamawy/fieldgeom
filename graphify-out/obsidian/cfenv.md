@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "B-spline Forms"
+community: "Community 267"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_267
 ---
 
 # cfenv
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/concept #graphify/EXTRACTED #community/Community_267

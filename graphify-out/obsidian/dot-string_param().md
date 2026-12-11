@@ -27,6 +27,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:220](vscode://file/C:/Users/3agamawy/f
 - [[Record]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[size_t]] - `references` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

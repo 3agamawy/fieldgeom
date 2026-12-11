@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Community 267"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_267
 ---
 
 # interval_test.cpp
@@ -313,6 +313,6 @@ Opening comment:
 - [[random_interval()]] - `contains` [EXTRACTED]
 - [[random_value()]] - `contains` [EXTRACTED]
 - [[sign()]] - `contains` [EXTRACTED]
-- [[unit()_5]] - `contains` [EXTRACTED]
+- [[unit()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_267

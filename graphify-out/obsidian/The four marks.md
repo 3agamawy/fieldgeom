@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FINGERPRINT.md"
 type: "document"
-community: "Community 229"
+community: "Community 84"
 location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/Community_84
 ---
 
 # The four marks
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FINGERPRINT_4|docs/reports/FINGERPRINT.md]] › The fingerprint of a part
+> [!quote] `docs/reports/FINGERPRINT.md` › The fingerprint of a part
 > **The four marks**
 >
 > | Mark | Result |
@@ -61,4 +61,4 @@ Open in VS Code: [docs/reports/FINGERPRINT.md:29](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[The fingerprint of a part]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_229
+#graphify/document #graphify/EXTRACTED #community/Community_84

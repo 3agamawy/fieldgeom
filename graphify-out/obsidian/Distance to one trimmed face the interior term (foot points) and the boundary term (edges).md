@@ -14,55 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf
-> **4.2 Distance to one trimmed face**
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.1 What is imported, and what is deliberately not built
+> ```cpp
+> namespace fg::brep {
 >
-> The unsigned distance from a point `p` to the solid's boundary is the smallest distance to any of
-> its faces. One face `F` is a region of a surface `S`, bounded by loops of edges. The closest point
-> of `F` is either in the interior of the face or on its boundary. If it is in the interior, the line
-> from it to `p` is perpendicular to `S` there. Such a point is called a foot point. So:
+> struct SourceRef { std::uint64_t entity_id; std::string_view entity_type; };   // "#1234", "ADVANCED_FACE"
 >
+> enum class SurfaceKind : std::uint8_t { Plane, Cylinder, Cone, Sphere, Torus,      // exact in P2
+>                                         BSpline, Revolution, Extrusion,            // 4.10
+>                                         Unsupported };
+> enum class CurveKind : std::uint8_t { Line, Circle, Ellipse,                       // exact in P2
+>                                       BSpline,                                     // part 2d
+>                                       Unsupported };
+>
+> struct Surface { SurfaceKind kind; Frame3 frame; std::array<double, 4> params; SourceRef source; };
+> struct Curve   { CurveKind kind; Frame3 frame; std::array<double, 2> params; SourceRef source; };
+> struct Vertex  { Vec3 point; SourceRef source; };
+> struct Edge    { std::uint32_t curve, v0, v1; double t0, t1; bool same_sense; SourceRef source; };
+> struct CoEdge  { std::uint32_t edge; bool reversed; };       // one use of an edge by a face
+> struct Loop    { std::vector<CoEdge> coedges; };              // STEP orients it with the face on its left
+> struct Face    { std::uint32_t surface; bool same_sense; std::vector<Loop> loops;
+>                  std::string name; SourceRef source; };
+> struct Shell   { std::vector<std::uint32_t> faces; bool closed; bool is_void; };
+> struct Solid   { std::vector<Shell> shells; std::string name; SourceRef source; };
+>
+> struct Model {                      // one part, in millimetres, in its own frame
+>   std::vector<Surface> surfaces;  std::vector<Curve> curves;  std::vector<Vertex> vertices;
+>   std::vector<Edge> edges;        std::vector<Face> faces;    std::vector<Solid> solids;
+> };
+>
+> class FaceSet;                      // one solid prepared for evaluation: checked topology, per-edge and
+>                                     // per-vertex sign data, face hierarchy, measured tolerance
+>
+> }  // namespace fg::brep
 > ```
-> distance(p, F) = the smaller of
->     |p - q|  for each foot point q of S that lies inside F          (interior term)
->     distance from p to each boundary edge of F                      (boundary term)
-> ```
->
-> The foot points of the five analytic surfaces have closed forms:
->
-> | Surface | Foot points for a general `p` | Special positions of `p` |
-> |---|---|---|
-> | Plane | 1 | none |
-> | Sphere | 2 (near side and far side) | at the centre: every point |
-> | Cylinder | 2 (near side and far side, at the height of `p`) | on the axis: a whole circle |
-> | Cone | up to 2 (one per straight line of the cone in the plane through `p` and the axis), and the apex | on the axis: whole circles |
-> | Torus (ring) | 4 (two on each circular cross-section in the plane through `p` and the axis) | on the axis: whole circles. On the centre line of the tube: a whole cross-section circle |
->
-> Only some of these can be closest points, but all are tested. An extra candidate that passes the
-> in-trim test of section 4.3 is a real point of the face, so it can never make the result too small.
->
-> At a special position the foot points form a connected family, all at the same distance. One
-> representative is tested. If it is outside the face while another member is inside, the family
-> crosses the boundary of the face, and the crossing point is at the same distance and is found by
-> the boundary term. (My own argument.)
->
-> The boundary term needs the closest point on each edge curve:
->
-> | Edge curve | Method |
-> |---|---|
-> | Line segment | closed form |
-> | Circular arc | closed form: the nearest point of the full circle if it lies on the arc, otherwise the nearer end. Exact, because the distance grows steadily with the angle away from the nearest point |
-> | Elliptical arc | the stationary points are the roots of a quartic. They are isolated with interval arithmetic inside the arc's range, and the width of each isolating interval is added to the error bound |
-> | B-spline curve, hyperbola, parabola (part 2d) | the stretch of the edge is cut into Bezier pieces with boxes for control points (`brep/bezier.h`). The stationary points of the distance on a piece are roots of a polynomial, enclosed with interval arithmetic by subdivision. The width of each enclosure is added to the error bound |
-> | Other curves | the face is bound-only (section 4.6) |
->
-> Both terms use points that are really on the face, so the result is never below the true distance.
-> The true closest point is always among the candidates, so it is never above it either, apart from
-> rounding and the two terms that sections 4.3 and 4.5 add to the error bound. This is my own
-> derivation. The tests in section 4.11 are what make it usable.
->
 
-Open in VS Code: [docs/ARCHITECTURE.md:283](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:283)
+Open in VS Code: [docs/ARCHITECTURE.md:282](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:282)
 <!-- context:end -->
 
 ## Connections

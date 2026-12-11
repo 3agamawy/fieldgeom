@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Community 204"
+community: "Community 168"
 location: "L8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_168
 ---
 
 # Development machine: Windows 10, i7-8700K (6 cores), 16 GB RAM, GTX 1080 with 8 GB
@@ -50,4 +50,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:8](vscode://file/C:/Users/3agamawy/fieldge
 - [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - `references` [INFERRED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_168

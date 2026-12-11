@@ -20,7 +20,7 @@ tags:
 > 12. **One engine facade with three faces (C++, Python, HTTP service).** Every change to a project
 >     is a command, and undo is a walk back through immutable revisions (section 12).
 
-Open in VS Code: [docs/ARCHITECTURE.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:76)
+Open in VS Code: [docs/ARCHITECTURE.md:80](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:80)
 
 Groups it belongs to:
 

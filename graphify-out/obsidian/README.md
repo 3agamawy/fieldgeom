@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 383 lines
+File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 601 lines
 
 Recent commits:
 
+- 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
+- 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-08 · `b870099db` · README: the web viewer, the fingerprint, freeform faces on the GPU, the RTX 5070 run
 - 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
 - 2026-12-06 · `3693c6f36` · README: the shape file's node kinds as accepted today
 - 2026-12-06 · `c59db88bf` · README: step 2 done, with its interactive and measured results
-- 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-04 · `0b0d62616` · docs: research/references lists the reference papers with links
-- and 4 earlier
+- and 6 earlier
 
 ### Full text
 
@@ -50,24 +50,178 @@ surfaces of revolution and extrusion) are [[FREEFORM_2|read too]]. So are solids
 touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
 `fg simulate` and a Python package [[SIMULATE|run many toolpaths]] against a part and
 its fixture. `fg fingerprint` writes a part's field as an
-[[FINGERPRINT_4|equation and a short code]] that stay the same when the part is moved
+equation and a short code (`docs/reports/FINGERPRINT.md`) that stay the same when the part is moved
 or turned.
 
 **The web viewer** runs on your own computer: drop a STEP file on the page, turn the solid, click
 it for the distance and its error bound, cut it open, and lay an STL scan of the same part over it.
-It is built and is being tested on real files. More below.
+It is built and its marks are measured ([[reportsP4|report]]). The owner's own check is
+still to come. More below.
 
-**In progress:** near freeform faces the GPU still asks the processor. Moving that search to the
-GPU [[FREEFORM_GPU|passed its trial]] and is being built into the engine. In the
-trial, on the middle one of 11 public parts, the GPU was 12.1 times as fast as 8 processor threads,
-and there was no point where the two disagreed.
+**Freeform faces on the GPU** are built since 9 December 2026: near such a face the GPU gives the
+whole answer itself. On the middle one of 11 public parts it gave 158 times as many answers a
+second as 8 processor threads, and none of 600,000 checked answers was wrong
+([[FREEFORM_GPU|marks and results]]). A solid whose surface passes through itself
+still goes to the processor.
+
+**Hardening on real files (P6)** ran on 9 and 10 December 2026 ([[reportsP6|report]]): five
+of its seven items are done, one is half done and one was stopped without a fix
+([[docsOPEN_QUESTIONS|what is open]], A11). Next come steps #1 to #7 of Phase 1, and then the
+review of Phase 1 (Gate 1).
+
+**Where it is going:** what is new here and how it compares, and the
+roadmap: every phase and every step in one sequence, what is done and
+what is still to come.
 
 **Speed:** [[RACE|measured against Open CASCADE and CadQuery]]. To compare your own
 GPU with ours, run the [[speedtestREADME|speed test]]. It needs only Windows and an NVIDIA driver.
 On an RTX 5070 the GPU's part of a simulation ran 4.7 times as fast as on the GTX 1080 this is
 developed on, with the same answers. The whole job ran 4.1 times as fast, with that computer's
 processor slowed to about the speed of ours
-([[FORMULA_11|both runs]]).
+(both runs (`docs/reports/FORMULA.md`)).
+
+##### Where fieldgeom sits
+
+Two kinds of geometry kernel are in use today, and each lacks what the other has.
+
+- **Implicit field engines** evaluate one function everywhere. That is fast on a GPU, and a Boolean
+  is one `min` or `max` that cannot fail. But the function is an anonymous number. It does not say
+  which CAD face a point belongs to, and away from the surface it need not be the true distance,
+  with nothing in the answer to say so.
+- **Classical B-rep kernels** keep exact faces, edges and tolerances, which is what GD&T,
+  inspection and CAM refer to. But they walk a graph of pointers on the processor, their Booleans
+  rebuild that graph and can fail, and the picture is a separate copy in triangles.
+
+fieldgeom is built to close that split: a field engine whose every answer names the face it came
+from and says how far it can be trusted.
+
+Two labels are used from here on, and they are never mixed. **Implemented & Measured** means built,
+with a test or a benchmark that was run and a report that holds the numbers. **Planned / Roadmap
+(Modelled, not yet measured)** means not built: a figure there is arithmetic or an estimate. Step
+names such as P4 and #8 are those of the roadmap.
+
+###### What is new: four points
+
+**1. A field that says what it knows: certified distances apart from lower bounds.** In a field
+built from `min` and `max` the surface is exact, but the value away from it need not be the
+distance. Outside the opening of a cut, for example above a drilled hole, `max(A, -B)` is only a
+lower bound. A picture does not show that. A tool offset, a clearance or a measured deviation is
+wrong by it. In fieldgeom the status (certified, bound-only or unknown) is part of every answer,
+with an error bound, on the processor and on the GPU.
+
+- *Implemented & Measured:* the float64 reference encloses every value in outward-rounded
+  intervals, and its largest error bound on the test models is 1.87e-12 mm. On the GPU the largest
+  stated error on five public parts is 0.00065 mm, and 0 of 2,000,000 checked points are wrong
+  ([[reportsSTEP4|step 4]]). A bound becomes a certified distance only through a witness
+  check ([[docsARCHITECTURE|architecture]], section 6.2). For parts designed here the distance
+  is exact at all 6,000 test points of four designs, where the plain formula was exact at 4,412 to
+  5,938 ([[DESIGNS|designs]]).
+- *Planned / Roadmap (Modelled, not yet measured):* rounding with a chosen direction on the GPU
+  itself (#3), interval gradients (#18), the exact distance through every Boolean cut, offsets
+  included (#19), and scan read-outs split by status (#9).
+
+**2. The face survives the field.** Turning a B-rep into a function `f(x, y, z) = 0` normally
+dissolves its faces into anonymous points. With them go GD&T datums, scan coverage per face, and
+the answer to which move gouged which face. In fieldgeom every answer carries a `Face ID`
+(`PatchId` in the code): the node, the face of the STEP file and the assembly occurrence.
+
+- *Implemented & Measured:* the face named is the nearest one at between 2,480 and 100,000 points
+  per test model, and 37,391 occurrences are right in each assembly file (step 2, criterion 12,
+  [[reportsP2|report]]). Features name their faces by role, and a name survives the feature
+  being rebuilt.
+- *Planned / Roadmap (Modelled, not yet measured):* one provenance record,
+  `(surface_role, op_id, parent_a, parent_b)`, that also covers the swept cuts of Phase 2, the
+  zones of a tool assembly (`CUTTING_FLUTE`, `NON_CENTER_CORE`, `NECK_RELIEF`, `SHANK`,
+  `HOLDER_TAPER`) and the blends of M7 (#1). Matching faces between two exports of one part is not
+  built.
+
+**3. STEP goes straight into the field, with no voxels and no triangles in between.** A STEP file
+is usually tessellated first, which adds chord error, or sampled onto a grid of distances, which
+loses sharp edges below the grid and fills the GPU's memory. fieldgeom evaluates the faces as the
+file states them: planes, cylinders, cones, spheres and tori inside their trimmed boundaries, and
+freeform faces as Bezier patches. The GPU's bricks hold lists of that geometry, not sampled
+distances.
+
+- *Implemented & Measured:* 1,595 public STEP files load and none fails. At 3,442,897 points no
+  side disagrees with an independent ray count. Against brute force no distance lies outside its
+  bound, at 2,664,000 points on the reference and 2,225,415 on the GPU's bricks
+  ([[reportsP6|P6]]). Against Open CASCADE, 19 of 26,956,671 points disagree, each an
+  error of Open CASCADE's ([[reportsP2|step 2]]). Limits today: 23 kinds of entity are not
+  supported and are reported, and a solid whose surface passes through itself, or one that does
+  not fit the GPU's memory, is answered by the processor in whole or in part.
+- *Planned / Roadmap (Modelled, not yet measured):* a guard for float32 far from the origin, with a
+  test at +2,000 mm (#2), and canonical primitives without seams (#4).
+
+**4. One kernel of equations for viewing, editing, measuring and checking.** The usual split is an
+exact kernel on the processor and a throwaway triangle mesh for the screen. Here the same certified
+equations and `Face ID`s are meant to drive the live view, parameter edits such as dragging a hole
+until it breaks through the edge of a plate, cuts, the comparison of a scan with its CAD model, DFM
+checks and the verification of CAM programs on the shop floor. With a deterministic shape file
+under Python authoring, the engine can also referee designs written by programs and AI agents: it
+returns bounds on clearance, wall thickness and tolerances, not geometry that nobody checked.
+
+- *Implemented & Measured:* one engine answers the command line, Python and the web viewer. A click
+  in the viewer is a ray through the field, and the worst of 2,000 lands 3.3e-8 mm off
+  ([[reportsP4|P4]]). A step of 0.1 mm in an STL scan shows as 0.1 mm, within 0.001 mm. A
+  parameter edit is a command, after which the engine works out what became of every feature, for
+  example a hole that now breaks out. From Python, 837 versions of a design a second are simulated
+  against a fixture, with 100 tool motions each, on a simple block, and 209 on a milled test part
+  ([[SIMULATE|simulations]]). The same shape always gives the same bytes in its
+  file.
+- *Not there yet:* the picture is still a triangle mesh, which the engine draws from the field and
+  checks against it. It is the slow side: 839 ms, against 11 ms for Open CASCADE
+  ([[RACE|race]]).
+- *Planned / Roadmap (Modelled, not yet measured):* a live surface without a mesh, with edits by
+  dragging (#8), inspection and DFM queries (#9 to #11), calibrated tools and certified G-code
+  (#13, #14), and authoring in Python (#20).
+
+###### Implemented & Measured, in one table
+
+| What | Measured | Conditions | Report |
+|---|---|---|---|
+| Error bound of the float64 reference | 1.87e-12 mm at most | the test models | [[reportsP2\|P2]] |
+| Error stated on the GPU | 0.00065 mm at most, 0 of 2,000,000 checked points wrong | five public parts, GTX 1080 | [[reportsSTEP4\|step 4]] |
+| Inside or outside, against an independent ray count | 0 disagreements | 1,588 public STEP files at step 2, then 3,442,897 points on 1,595 files in P6 | [[reportsP2\|P2]], [[reportsP6\|P6]] |
+| Inside or outside, against Open CASCADE 7.9.3 | 19 disagreements in 26,956,671 points, each an error of Open CASCADE's | 1,490 files of the BenchCAD edit set | [[reportsP2\|P2]] |
+| Distances against brute force | 0 outside their bound | 2,664,000 points on the reference and 2,225,415 on the bricks, 1,493 files | [[reportsP6\|P6]] |
+| A part made ready, and 10,000 distances | 27 ms on the GPU, from STEP. Open CASCADE 7.9: 3,420 ms | average of 8 designs, i7-8700K and GTX 1080. Open CASCADE was called from Python over 8 processes, and it is not made for many single distances | [[RACE\|race]] |
+| The picture of the same parts | 839 ms. Open CASCADE: 11 ms | the same run. The picture is fieldgeom's weak side | [[RACE\|race]] |
+| Answers near freeform faces, GPU against 8 threads | 158 times as many a second, 0 of 600,000 checked wrong | the middle one of 11 public parts | [[FREEFORM_GPU\|marks and results]] |
+| Tests | 504 of 504 with MSVC and with clang-cl | after item 6 of P6 | [[reportsP6\|P6]] |
+
+###### Next to other systems
+
+| System | Kind | Strong at | What it leaves open for measuring and CAM, as far as we know |
+|---|---|---|---|
+| Open CASCADE, Parasolid | classical B-rep kernels | exact STEP topology and tolerances, with the face identity that GD&T and CAM refer to | queries on one or a few processor cores, Booleans that can fail, a separate tessellation for the display |
+| libfive, MPR, Fidget (Keeter) | implicit compilers | fast interval evaluation with pruned tapes: SIMD and a JIT on the processor, or the GPU | one anonymous function `f(x, y, z)`: no STEP reader, no face on an answer, nothing that tells an exact distance from a lower bound |
+| nTop | commercial implicit engineering | implicit modelling for many design variants: Booleans, fillets and large changes of parameters without repair. Its [platform page](https://www.ntop.com/platform/) lists STEP and Parasolid among its exports, besides STL, 3MF and meshes | that page names no bound on a query and no identity of imported CAD faces. Not examined further |
+| omega-core and unit gradient fields (Gradient Control Laboratories) | geometry as code, differentiable fields | programmatic authoring, differential geometry on fields, applications built on surface fields (LOOP, VEER). Its README names a certified interval evaluator | made for synthesis, differentiability and authoring by AI. Its README names no STEP or B-rep import and no face identity |
+| NeRF, 2D Gaussian splatting, neural SDFs | learned fields | rendering in real time on a GPU | statistical fits: no certified tolerance, edges blurred, no faces |
+| **fieldgeom, Implemented & Measured** | a field engine with identity and bounds | batches on the GPU with a stated bound and a status on every answer, STEP read without baking, a face on every answer, one kernel for probing, cuts, scan maps and simulations | the picture is a mesh and slow, nothing is cut yet, and the largest parts do not fit the GPU's memory in one piece |
+| **fieldgeom, Planned / Roadmap** | | a live view without a mesh, provenance for cuts and tool zones, inspection and DFM queries, calibrated tools, certified G-code | not built: [[ROADMAP\|the roadmap]] |
+
+Only Open CASCADE was run here: in tests, and in the speed comparison above. The other rows are our
+reading of public material, not a review. For libfive and nTop the review that the brief asks for
+before any claim of a difference is still owed ([[docsOPEN_QUESTIONS|open questions]], D3). What
+was checked, and when, is in [[REFERENCES_1|docs/REFERENCES.md]].
+
+###### Credit and scope
+
+The building blocks are prior art, and fieldgeom claims none of them:
+
+- interval evaluation of implicit surfaces, ray casting with intervals and the non-degeneracy test:
+  Snyder 1992 and Duff 1992;
+- pruning an expression by intervals over space: Keeter 2020;
+- the algebra of ray spans through CSG: Roth 1982 and BRL-CAD;
+- programmatic and relational engineering fields: Courter and Gradient Control Laboratories.
+
+What is fieldgeom's own is their combination, and what it is combined for: a status on every answer
+that tells a certified distance from a lower bound, so that the field can be used to measure
+(built); the faces of the STEP file carried through the field (built), and on to cuts and tool
+zones (planned); STEP evaluated without baking (built); and tools calibrated on the shop floor,
+with G-code checked against them before the machine runs (planned). Every source, with what is
+adopted from it and where fieldgeom differs, is in [[REFERENCES_1|docs/REFERENCES.md]].
 
 ##### Why fields, and why on the GPU
 
@@ -141,7 +295,7 @@ All fourteen interactives, with their explanations, are on one page:
 [fieldgeom explained](https://3agamawy.github.io/fieldgeom/interactives/). The last three show
 what step 2 built and what its tests measured.
 
-##### Step 1, done: reading and viewing STEP
+##### Step 1 (P1), done: reading and viewing STEP
 
 - **`fg inspect model.stp`** reads a STEP file (AP203, AP214 or AP242) and reports its units, its
   parts and assembly tree, its faces and edges by kind, whether each solid is a closed shell,
@@ -181,7 +335,7 @@ face it came from.
 than the closest face found so far, so it measures a handful of faces and still returns exactly
 the same answer.
 
-##### Step 2, done: files and shapes as fields
+##### Step 2 (P2), done: files and shapes as fields
 
 ![Step 2 in four tabs: a slice through an imported part with its nearest face, the shape file, the feature layer, and curved edges (`docs/interactives/img/step2.png`)](https://3agamawy.github.io/fieldgeom/interactives/#step2)
 
@@ -226,8 +380,9 @@ so and never calls it exact).
 
 ##### The web viewer
 
-Built on 8 December 2026 and now being tested on real files. What it must do, with its pass marks,
-is in [[specsP4|`docs/specs/P4.md`]]. Its report follows when that test is done.
+Built on 8 December 2026. What it must do, with its pass marks, is in
+[[specsP4|`docs/specs/P4.md`]], and what was measured against each mark is in
+[[reportsP4|`docs/reports/P4.md`]]. The owner's own check on real files is still to come.
 
 - **What runs.** `fg_service` is a small program around the engine that also serves the page. It
   listens on your own computer only, asks for a key that it makes new at each start, and connects
@@ -245,10 +400,18 @@ is in [[specsP4|`docs/specs/P4.md`]]. Its report follows when that test is done.
   millimetres. The map shows where the scan has too little material and where it has too much. It
   looks from the scan to the part, so a piece that is missing from the scan altogether shows only
   as a gap.
+- **Show and hide.** Every part and every face has a switch in the tree, and a face or a part can
+  be hidden from the picture with a click. This changes the picture only: distances still count
+  what is hidden.
 
-Parts with freeform faces work, but their solid and their cuts are slow today: near such faces the
-processor still does the work. [[FREEFORM_GPU|Freeform faces on the GPU]] is meant to
-change that.
+Parts with freeform faces are answered on the GPU as well since 9 December 2026
+([[FREEFORM_GPU|marks and results]]). The page says how many points the GPU answered
+and how many went to the processor. A solid whose surface passes through itself, and what does not
+fit the GPU's memory, still go to the processor and are slow.
+
+The picture is a triangle mesh today, and it is the slowest thing the viewer does. Replacing it by
+a live surface without a mesh is step #8 of the roadmap: planned,
+not built.
 
 To start it, build the engine and the page as [[RUNBOOK|`docs/RUNBOOK.md`]] says, then
 double-click `start_viewer.bat`.
@@ -269,74 +432,122 @@ double-click `start_viewer.bat`.
   cancellable jobs with progress.
 - **Conventions:** distances are negative inside (union = min). Lengths are in millimetres
   internally. Results are deterministic.
+- **Measured and planned are kept apart.** A number in these documents comes from a test or a
+  benchmark that was run, and names its report. What is only planned is labelled as planned.
 
-##### Phase 1 build plan (current order)
+##### Roadmap: phases and steps
 
-Phase 1 delivers this: load a STEP model, convert it to the engine's distance-field
-representation, and see, probe and check the result. To show real results early and allow a stop
-at each step, it is being built in this order (details in
-[[docsCOST_PLAN|`docs/COST_PLAN.md`]]):
+This is the whole plan in one sequence: five phases, and in each phase the steps in the order they
+are built. Steps with a letter (P, C, M, Q) and the gates are the original plan of the
+[[docsPROJECT_BRIEF|brief]]. Steps with a number (#1 to #22) were added by the owner on
+10 December 2026. Both kinds are steps of the same plan, and each stands in the phase it belongs
+to. Every step gets its pass marks confirmed before it starts and ends with a report of what was
+measured. The plan in full, with what is built and measured for each step, is in
+[[ROADMAP|`docs/ROADMAP.md`]].
 
-| Step | What it delivers | Status |
-|---|---|---|
-| **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
-| **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | passed |
-| **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
-| **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
-| **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_11\|formula]], [[DESIGNS\|designed parts exact]], [[SIMULATE\|simulations]], [[FREEFORM_2\|freeform faces]]) |
-| **P4. The web viewer** | Open a STEP file in the browser, see it as a solid, probe it with a click, cut it open, compare an STL scan with it | built, being tested on real files ([[specsP4\|what it must do]], [[RUNBOOK\|how to start it]]) |
-| **Freeform faces on the GPU** | Near a freeform face the GPU gives the whole answer itself (distance, nearest face, side) and no longer asks the processor | trial passed, engine work in progress ([[FREEFORM_GPU\|plan and trial result]]) |
-
-Next: the fixes from the test of the viewer, then hardening on real files (P6) and the review of
-Phase 1 (Gate 1).
-
-##### All phases
+**Where it stands:** Phase 1 is built up to P6. Next come the open points of P6, then steps #1 to
+#7, then the owner's review of Phase 1 (Gate 1). Nothing of Phases 1.5 to 4 is started.
 
 ###### Phase 1: STEP in, distance-field engine, see it
 
-| Item | Content | Status |
+Load a STEP model, convert it to the engine's distance-field representation, and see, probe and
+check the result. The steps are in the order they were built. Five of them were counted as
+build steps 1 to 5 ([[docsCOST_PLAN|`docs/COST_PLAN.md`]]), which is where the names of the
+reports STEP3 to STEP5 come from.
+
+| Step | What it delivers | Status |
 |---|---|---|
-| P0 | Repository, build, test runner, benchmark harness | done |
-| P1 | STEP reader: ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance | done ([[reportsP1\|report]]) |
-| P2 | B-rep to field: the CPU float64 reference with error bounds | done in its slimmed form, as step 2 ([[reportsP2\|report]]) |
-| P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | done ([[STEP5\|report]]) |
-| P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | built, being tested on real files ([[specsP4\|what it must do]], [[RUNBOOK\|runbook]]) |
-| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done on the CPU ([[FREEFORM_2\|report]]). Near such faces the GPU still asks the CPU: the search on the GPU passed its trial and is in progress ([[FREEFORM_GPU\|plan and trial result]]) |
-| P6 | Hardening on real files and larger assemblies | |
-| Gate 1 | Review of Phase 1 | |
+| **P0** | **Foundation.** Repository, build, test runner, benchmark harness | done |
+| **P1** | **STEP reader, with a first view** (build step 1). ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance. `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done ([[reportsP1\|report]]) |
+| **Gate S1** | Hard stop. The views and sample files are checked before P2 starts | passed |
+| **P2** | **B-rep to field, with slices** (build step 2). The CPU float64 reference with error bounds. `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done, in its slimmed form ([[reportsP2\|report]]) |
+| **View** | **Finish the view** (build step 3). Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
+| **P3** | **GPU speed check** (build step 4). GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
+| **P3** | **The engine on the GPU** (build step 5). Face hierarchy with lower-bound culling, brick cache, the GPU matching the CPU within the bound. Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[DESIGNS\|designed parts exact]], [[SIMULATE\|simulations]]) |
+| **P5** | **Freeform faces, on the processor.** Trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done ([[FREEFORM_2\|report]]) |
+| **P4** | **The web viewer,** the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map. Open a STEP file in the browser, see it as a solid, probe it with a click, cut it open, compare an STL scan with it | built, marks measured ([[reportsP4\|report]], [[specsP4\|what it must do]], [[RUNBOOK\|how to start it]]). The owner's own check is still to come |
+| **P5** | **Freeform faces, on the GPU.** Near a freeform face the GPU gives the whole answer itself (distance, nearest face, side) and no longer asks the processor | done ([[FREEFORM_GPU\|marks and results]]). Solids whose surface passes through itself stay on the processor |
+| **P6** | **Hardening on real files.** Every public file with today's engine, larger assemblies, memory for large parts, the viewer's loose ends | run on 9 and 10 December 2026 ([[reportsP6\|report]]): five of seven items done, one half done, one stopped ([[docsOPEN_QUESTIONS\|questions]], A11) |
+| **#1** | **One provenance record for `Face ID`s.** A record of fixed size, `(surface_role, op_id, parent_a, parent_b)`, in place of today's face and instance numbers, with roles reserved for cuts, blends and the zones of a tool | planned, next. Today every answer carries the face and the assembly occurrence |
+| **#2** | **A guard for float32 in local frames.** A point is moved into the frame of its brick or of its primitive before any float32 coordinate is squared. Tested with a part moved by +2,000 mm | planned |
+| **#3** | **Directed rounding on the GPU, and Linux CI.** Rounding with a chosen direction behind one portable trait, and a headless Linux build that runs in CI | planned |
+| **#4** | **Canonical primitives without seams,** defined by what does not depend on a coordinate system | planned |
+| **#5** | **`.shape.json` frozen as a wire format:** flat, versioned, with a published schema | planned. The shape file of P2 is version 1 |
+| **#6** | **Certification of the field kept apart** from process data and from machine motion | planned |
+| **#7** | **Onboarding.** A small shape file with a Python example, a script that fetches the public test files, a licence | planned. The licence is set aside by the owner ([[docsOPEN_QUESTIONS\|questions]], C9) |
+| **Gate 1** | The owner's review of Phase 1. Nothing of the later phases starts before it | after #7 |
 
-###### Phase 2: cuts (after Phase 1 is approved)
+###### Phase 1.5: live surface, inspection, DFM
 
-| Item | Content |
-|---|---|
-| C1 | Cusp test and the tool-sweep tests |
-| C2 | Guaranteed interval culling for tool sweeps, with a workload of 500,000 cutter locations |
-| C3 | Cut playback for 3-axis and 3+2: tools, stock, toolpaths, G-code reading, deviation and gouge display |
-| C4 | Simple toolpath generators: raster finishing and Z-level roughing |
-| Gate G1 | Thesis check: the GPU against an optimized CPU reference at equal error |
+Added on 10 December 2026. It sits between Gate 1 and Phase 2.
+
+| Step | What it delivers | Status |
+|---|---|---|
+| **#8** | **A live surface without a display mesh.** Two ways are measured against each other on the same GPU: evaluating the field directly for every view (Plan A), and a cache of surface points with normal and `Face ID` that is refilled only where an edit changed something (Plan B) | planned. Today the picture is a mesh drawn from the field |
+| **#9** | **Scan read-outs by status.** Certified deviations are kept apart from lower bounds, and a second pass reports how much of every face the scan covers | planned. Today the viewer compares a scan with the part in one direction |
+| **#10** | **Curvature and creases.** Principal curvatures in closed form on the face that wins, and the angle between two faces wherever the `Face ID` changes | planned |
+| **#11** | **Relations between bodies, and DFM queries.** Clearance and interference of part and fixture, wall thickness, the radius of internal corners against an endmill, what a setup can reach | planned. Today a simulation gives the least clearance of a tool |
+| **#12** | **Sharp edges in export meshes.** Where a mesh is asked for, a vertex on a crease comes from the faces that meet there, by `Face ID` | planned |
+
+###### Phase 2: cuts, and CAM for the shop floor
+
+Starts only after Phase 1 is approved.
+
+| Step | What it delivers | Status |
+|---|---|---|
+| **C1** | Cusp test and the tool-sweep tests | planned ([[specsC1\|spec]]) |
+| **C2** | Guaranteed interval culling for tool sweeps, with a workload of 500,000 cutter locations | planned |
+| **C3** | Cut playback for 3-axis and 3+2: tools, stock, toolpaths, G-code reading, deviation and gouge display | planned |
+| **#13** | **A calibrated tool twin.** A tool and its holder from the vendor's STEP file, spun to `(r, z)` as two envelopes, one for what cuts and one for what does not, and joined with a presetter's measurement and its runout | planned |
+| **#14** | **G-code certified before cycle start.** The calibrated tool is swept over stock and fixture before the program runs, and every finding names the zone of the tool and the move | planned |
+| **C4** | Simple toolpath generators: raster finishing and Z-level roughing | planned |
+| **#15** | **Cutter offsets for general cutters** (flat, bull-nose, barrel, tapered) in closed form, each location then checked against the field of the part | planned |
+| **#16** | **Integrals with bounds.** Volume, mass, inertia and removed stock, each as an interval | planned |
+| **#17** | **Tools that do not spin** (probes, broaches, the oriented retract of a boring bar), **and cutting force per flute** | planned. The force half waits for the owner's word (C8) |
+| **Gate G1** | Thesis check: the GPU against an optimised CPU reference at equal error | planned |
 
 ###### Phase 3: deeper engine
 
-| Item | Content |
-|---|---|
-| M4 | Continuous 5-axis swept volumes |
-| M5 | Curve tracing as field intersection, and 3D constant engagement |
-| M6 | Accessibility and sequencing |
-| M7 | CAD modelling layer: parametric editing, sketches, blends, shells, patterns, mass properties, meshing |
+| Step | What it delivers | Status |
+|---|---|---|
+| **M4** | Continuous 5-axis swept volumes | planned |
+| **#18** | **Interval gradients** that prove a piece of surface smooth and in one sheet: no hidden pinch, no missed tunnel | planned |
+| **#19** | **The exact distance through every Boolean cut,** not only a lower bound | planned. Exact today for parts designed here without offsets ([[DESIGNS\|report]]) |
+| **M5** | Curve tracing as field intersection, and 3D constant engagement | planned |
+| **M6** | Accessibility and sequencing | planned |
+| **M7** | CAD modelling layer: parametric editing, sketches, blends, shells, patterns, mass properties, meshing | planned |
+| **#20** | **A Python layer that writes shapes:** geometry as code, compiled to `.shape.json` | planned. Today Python loads parts and runs simulations |
 
-###### Phase 4: the CAD/CAM product (planned only, built last)
+###### Phase 4: the CAD/CAM product (built last)
 
-| Item | Content |
-|---|---|
-| Q1 | CAD application: sketcher, feature tree, parametric editing, assemblies |
-| Q2 | CAM application: setups, stock, tool library, operations, simulation, machine models and collision |
-| Q3 | Post-processors and G-code output, with simulation of the emitted program |
-| Q4 | Drawings (views, sections, dimensions) and 2D import |
-| Q5 | Inspection (CMM): planning, probe paths, deviation reports |
+Plan only. The breakdown is proposed in [[docsPRODUCT_ROADMAP|`docs/PRODUCT_ROADMAP.md`]].
+Nothing built in Phases 1 to 3 should need to be thrown away or redesigned for Phase 4.
 
-The breakdown is proposed in [[docsPRODUCT_ROADMAP|`docs/PRODUCT_ROADMAP.md`]]. Nothing built in
-Phases 1 to 3 should need to be thrown away or redesigned for Phase 4.
+| Step | What it delivers | Status |
+|---|---|---|
+| **Q1** | CAD application: sketcher, feature tree, parametric editing, assemblies | planned |
+| **Q2** | CAM application: setups, stock, tool library, operations, simulation, machine models and collision | planned |
+| **Q3** | Post-processors and G-code output, with simulation of the emitted program | planned |
+| **Q4** | Drawings (views, sections, dimensions) and 2D import | planned |
+| **Q5** | Inspection (CMM): planning, probe paths, deviation reports | planned |
+| **#21** | **Derivatives by parameter,** for fitting a model to a scan (Q5) and for optimising mass, wall thickness and toolpaths (Q2) | planned |
+| **#22** | **Meshes with a certified tolerance, and selective STEP export** | planned. STEP export waits for the owner's word (C8) |
+
+###### Notes to the plan
+
+- **Order.** In Phase 1 the order is the one that was built. In the later phases it follows what
+  each step needs, and it is confirmed with the owner when the phase starts.
+- **Measured and planned.** "Done" and "built" mean **Implemented & Measured**: the linked report
+  holds the numbers. "Planned" means **Planned / Roadmap (Modelled, not yet measured)**.
+- **Two points wait for the owner's word.** The brief lists STEP export and cutting-force physics
+  as not planned. STEP export in #22 and the force half of #17 are in the plan as the owner gave
+  them, and nothing of them is built until the owner confirms it
+  ([[docsOPEN_QUESTIONS|open questions]], C8).
+- **Ruled out,** so that later work does not bring it back
+  ([[docsDECISIONS|`docs/DECISIONS.md`]], X1 to X8): warping depth images for the live view,
+  subtracting a raw fluted tool from the stock, sphere tracing made safe by a gradient at one
+  point, Hessians through the whole tree on the GPU, third derivatives of the field, hole checks by
+  integrating curvature, voxel integrals with a smoothed step, and neural weights in the kernel.
 
 ##### Building
 
@@ -407,6 +618,13 @@ The web viewer: build its page as [[RUNBOOK|`docs/RUNBOOK.md`]] says, double-cli
 
 ##### Documents
 
+- [[docsPROJECT_BRIEF|`docs/PROJECT_BRIEF.md`]]: the brief, with its addendum of 10 December
+  2026 on positioning and the steps added to the plan
+- [[ROADMAP|`docs/ROADMAP.md`]]: the roadmap in full, every phase and step, each with what
+  is built and measured today
+- [[docsPRODUCT_ROADMAP|`docs/PRODUCT_ROADMAP.md`]]: the breakdown of Phase 4
+- [[REFERENCES_1|`docs/REFERENCES.md`]]: prior art, what is adopted from each source and where
+  fieldgeom differs
 - [[docsARCHITECTURE|`docs/ARCHITECTURE.md`]]: how the engine is built
 - `docs/specs/` (`docs/specs`): specifications and pass criteria per plan item
 - `docs/reports/` (`docs/reports`): what each finished plan item measured, starting with P1
@@ -420,10 +638,11 @@ The web viewer: build its page as [[RUNBOOK|`docs/RUNBOOK.md`]] says, double-cli
 - [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - `references` [EXTRACTED]
 - [[Building on Windows with toolsbuild.ps1]] - `references` [EXTRACTED]
 - [[Design principles]] - `references` [EXTRACTED]
-- [[FORMULA_11]] - `references` [EXTRACTED]
+- [[FORMULA_14]] - `references` [EXTRACTED]
 - [[FREEFORM_2]] - `references` [EXTRACTED]
 - [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - `references` [EXTRACTED]
 - [[RACE]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]
 - [[SIMULATE]] - `references` [EXTRACTED]
 - [[STEP3]] - `references` [EXTRACTED]

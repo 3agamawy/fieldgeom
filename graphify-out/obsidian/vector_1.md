@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[EntityInfo]] - `references` [EXTRACTED]
-- [[Schema]] - `references` [EXTRACTED]
+- [[words()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

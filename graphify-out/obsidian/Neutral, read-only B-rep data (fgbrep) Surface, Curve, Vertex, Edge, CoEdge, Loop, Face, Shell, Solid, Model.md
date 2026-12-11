@@ -15,41 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.1 What is imported, and what is deliberately not built
-> ```cpp
-> namespace fg::brep {
->
-> struct SourceRef { std::uint64_t entity_id; std::string_view entity_type; };   // "#1234", "ADVANCED_FACE"
->
-> enum class SurfaceKind : std::uint8_t { Plane, Cylinder, Cone, Sphere, Torus,      // exact in P2
->                                         BSpline, Revolution, Extrusion,            // 4.10
->                                         Unsupported };
-> enum class CurveKind : std::uint8_t { Line, Circle, Ellipse,                       // exact in P2
->                                       BSpline,                                     // part 2d
->                                       Unsupported };
->
-> struct Surface { SurfaceKind kind; Frame3 frame; std::array<double, 4> params; SourceRef source; };
-> struct Curve   { CurveKind kind; Frame3 frame; std::array<double, 2> params; SourceRef source; };
-> struct Vertex  { Vec3 point; SourceRef source; };
-> struct Edge    { std::uint32_t curve, v0, v1; double t0, t1; bool same_sense; SourceRef source; };
-> struct CoEdge  { std::uint32_t edge; bool reversed; };       // one use of an edge by a face
-> struct Loop    { std::vector<CoEdge> coedges; };              // STEP orients it with the face on its left
-> struct Face    { std::uint32_t surface; bool same_sense; std::vector<Loop> loops;
->                  std::string name; SourceRef source; };
-> struct Shell   { std::vector<std::uint32_t> faces; bool closed; bool is_void; };
-> struct Solid   { std::vector<Shell> shells; std::string name; SourceRef source; };
->
-> struct Model {                      // one part, in millimetres, in its own frame
->   std::vector<Surface> surfaces;  std::vector<Curve> curves;  std::vector<Vertex> vertices;
->   std::vector<Edge> edges;        std::vector<Face> faces;    std::vector<Solid> solids;
-> };
->
-> class FaceSet;                      // one solid prepared for evaluation: checked topology, per-edge and
->                                     // per-vertex sign data, face hierarchy, measured tolerance
->
-> }  // namespace fg::brep
-> ```
+> The STEP reader (P1) turns a file into neutral, read-only B-rep data. The engine never modifies a
+> B-rep. There are no B-rep Booleans, no healing and no fillets. The data is used to answer three
+> questions only: where is the closest point of this face, is this surface point inside the face's
+> boundary, and which faces meet at this edge or vertex.
 
-Open in VS Code: [docs/ARCHITECTURE.md:246](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:246)
+Open in VS Code: [docs/ARCHITECTURE.md:245](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:245)
 <!-- context:end -->
 
 ## Connections

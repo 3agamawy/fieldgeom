@@ -36,8 +36,8 @@ Where its members come from:
 - [[mirrored()]] - code - tests/fingerprint_test.cpp
 - [[model_of()]] - code - tests/fingerprint_test.cpp
 - [[stretched()]] - code - tests/fingerprint_test.cpp
-- [[string_29]] - code
-- [[string_30]] - code
+- [[string_31]] - code
+- [[string_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,24 +49,25 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 225]]
 - 4 edges to [[_COMMUNITY_Community 354]]
-- 3 edges to [[_COMMUNITY_Community 175]]
-- 3 edges to [[_COMMUNITY_Community 146]]
 - 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Community 178]]
 - 2 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 321]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 177]]
 - 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 
 ## Top bridge nodes
-- [[import_step()]] - degree 19, connects to 10 communities
-- [[TEST()_8]] - degree 26, connects to 6 communities
-- [[loaded()]] - degree 6, connects to 4 communities
+- [[import_step()]] - degree 19, connects to 9 communities
+- [[TEST()_8]] - degree 26, connects to 7 communities
+- [[loaded()]] - degree 6, connects to 5 communities
 - [[code_of()]] - degree 5, connects to 2 communities
 - [[stretched()]] - degree 4, connects to 2 communities

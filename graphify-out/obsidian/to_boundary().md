@@ -35,9 +35,9 @@ inline double to_boundary(const LoopPoints& loops, Vec3 q) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_29]] - `references` [EXTRACTED]
+- [[Face_32]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
-- [[Model_30]] - `references` [EXTRACTED]
+- [[Model_29]] - `references` [EXTRACTED]
 - [[TEST()_24]] - `calls` [INFERRED]
 - [[TEST()_10]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]

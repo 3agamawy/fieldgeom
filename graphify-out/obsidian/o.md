@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/trim.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 12"
-location: "L28"
+community: "Community 111"
+location: "L510"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_111
 ---
 
 # o
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:28)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:510](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:510)
 
-```cpp
-  IVec3 q;           // where the path starts
-  IVec3 d;           // Ray, Ruling: the way it runs. The arcs: from the centre to the start
-  IVec3 o;           // Ruling: a point of the axis. The arcs: the centre
+```text
+  PoseScore o;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Path]] - `defines` [EXTRACTED]
+- [[Saved]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_111

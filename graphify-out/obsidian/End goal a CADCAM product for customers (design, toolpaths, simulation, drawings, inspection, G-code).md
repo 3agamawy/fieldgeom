@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 47"
+community: "Community 9"
 location: "L13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # End goal: a CAD/CAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)
@@ -24,8 +24,8 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:13](vscode://file/C:/Users/3agamawy/fiel
 <!-- context:end -->
 
 ## Connections
-- [[Phase 4 the CADCAM product, built last]] - `conceptually_related_to` [EXTRACTED]
+- [[Phase 4 the CADCAM product, built last_1]] - `conceptually_related_to` [EXTRACTED]
 - [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - `conceptually_related_to` [INFERRED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_9

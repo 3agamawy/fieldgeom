@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4) › 3. Hooks: what each earlier item must leave in place
 > | Item | Hook | Used later by |
 > |---|---|---|
-> | C3 | The toolpath format keeps arcs as arcs and the tool axis as a direction. A tool is a record with a profile. Stock is a field node. A setup has a frame even while there is only one. The G-code reader sits behind an interface | Q2.1, Q2.2, Q3.1, Q3.3 |
+> | C1, C2 | A sweep is a leaf with the move index as its instance. Cells record the first move that cut them | Q2.4, Q3.3 |
 
-Open in VS Code: [docs/PRODUCT_ROADMAP.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:109)
+Open in VS Code: [docs/PRODUCT_ROADMAP.md:128](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:128)
 <!-- context:end -->
 
 ## Connections

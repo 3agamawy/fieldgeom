@@ -34,7 +34,7 @@ tags:
 > 14. **Where the GPU runs for customers stays open.** Four options are laid out and the engine does
 >     not depend on the choice (section 13.5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:75](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:75)
+Open in VS Code: [docs/ARCHITECTURE.md:79](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:79)
 <!-- context:end -->
 
 ## Connections

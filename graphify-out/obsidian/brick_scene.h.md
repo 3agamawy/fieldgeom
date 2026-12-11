@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 344"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_92
 ---
 
 # brick_scene.h
@@ -230,8 +230,8 @@ Opening comment:
 - [[into()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[lookup()]] - `contains` [EXTRACTED]
-- [[placed()]] - `contains` [EXTRACTED]
+- [[placed()_1]] - `contains` [EXTRACTED]
 - [[turn_out()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_92

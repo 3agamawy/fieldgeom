@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 122"
+community: "Community 19"
 location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_19
 ---
 
 # view_json()
@@ -97,7 +97,7 @@ std::string view_json(const api::Scene& scene) {
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[put()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[to_string()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_19

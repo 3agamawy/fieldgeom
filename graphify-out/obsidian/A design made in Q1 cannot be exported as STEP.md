@@ -15,9 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4) › 2. Proposed breakdown of Phase 4 › Q1. CAD application
-> - **A design made in Q1 cannot be exported as STEP.** The brief rules out STEP export and a B-rep
->   kernel. It can be exported as a mesh, as drawings and as toolpaths. Customers who must hand an
->   editable model to someone else would need this revisited.
+> | Step | Delivers | Needs |
+> |---|---|---|
+> | Q1.1 Feature tree | the graph shown as an ordered, named list of features: rename, suppress, reorder where valid, roll back | M7 history view |
+> | Q1.2 Sketcher | 2D sketches of lines, arcs and circles with constraints and dimensions, producing closed profiles | `Profile2D` (already needed for tools in C1). **A 2D constraint solver, which is the largest new component in Q1** |
+> | Q1.3 Features | extrude, revolve, hole, pattern, shell, blends between selected faces | M7 node kinds. Face selection by `PatchId` |
+> | Q1.4 Assemblies | parts placed by transforms, then by mates between selected faces | the assembly model of P1. A 3D mate solver later |
+> | Q1.5 Imported parts as a base | an imported STEP solid used as the first feature, with field features added to it (cuts, bosses, global offsets) | the face-set leaf of P2 |
 
 Open in VS Code: [docs/PRODUCT_ROADMAP.md:42](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:42)
 <!-- context:end -->

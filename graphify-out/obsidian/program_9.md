@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 51"
-location: "L133"
+community: "Community 75"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_75
 ---
 
 # program
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:133](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:133)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:58)
 
 ```cpp
-  std::shared_ptr<const Program> program;  // null when there are errors
+  std::shared_ptr<const Program> program;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Compiled]] - `defines` [EXTRACTED]
+- [[RefPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_75

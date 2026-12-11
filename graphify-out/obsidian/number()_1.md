@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 117"
-location: "L19"
+community: "Community 122"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_122
 ---
 
 # number()
@@ -14,20 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:19)
+in [[service.cpp]] · [apps/service/service.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:87)
 
 ```cpp
-std::string number(double v) {
-  char buf[32];
-  const auto r = std::to_chars(buf, buf + sizeof buf, v);
-  return std::string(buf, r.ptr);
+double number(const JsonValue* v, const char* what) {
+  if (v == nullptr || v->type != JsonValue::Type::Number || !std::isfinite(v->number)) {
+    throw Refused(400, std::string(what) + " is not a number");
+  }
+  return v->number;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[dot-Refused()]] - `calls` [EXTRACTED]
+- [[dot-slice()]] - `calls` [EXTRACTED]
+- [[dot-surface()_6]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
+- [[service.cpp]] - `contains` [EXTRACTED]
+- [[vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_122

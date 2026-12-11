@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_84
 ---
 
 # Reading-list rules: own words only, the sign convention of each paper, read status, phase it matters for
@@ -35,7 +35,8 @@ tags:
 > entry says whether the paper confirms or contradicts them.
 >
 > **Phase names.** The "Phase it matters for" field uses the plan of brief version 2 (P1 to P6, C1 to
-> C4, gate G1, M4 to M7, Q1 to Q5). Notes written during the first pass still use the first brief's
+> C4, gate G1, M4 to M7, Q1 to Q5) and, since 2026-12-10, the steps #1 to #22 that you added to it
+> (`../ROADMAP.md` holds them all). Notes written during the first pass still use the first brief's
 > names: M1 is now C1 (its non-sweep foundation moved into P2), M2 is now C2 (culling for imported
 > faces is in P3), and M3 is now P3 plus gate G1. M4 to M7 are unchanged.
 >
@@ -76,9 +77,8 @@ tags:
 > - **Sign convention:** POSITIVE inside. Their union is max and their difference is
 >   min(dA, -dB). Opposite to ours.
 > - **Summary:** The workpiece is never sampled into a grid. Each octree cell near the surface holds
->   a short list of references to the analytic distance fields (the stock primitives and one swept
 >
-> *… 1293 more lines in the source.*
+> *… 1576 more lines in the source.*
 
 Open in VS Code: [docs/refs/READING_LIST.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:1)
 <!-- context:end -->
@@ -87,4 +87,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1](vscode://file/C:/Users/3agamawy/f
 - [[Never copy text or figures from a paper into code or docs]] - `references` [INFERRED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_84

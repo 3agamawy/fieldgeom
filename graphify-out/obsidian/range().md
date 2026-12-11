@@ -44,7 +44,7 @@ Interval range(Shape s, const Params& k, const IVec3& b) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_11]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
 - [[cone_value()]] - `calls` [INFERRED]

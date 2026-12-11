@@ -21,7 +21,7 @@ tags:
 >   arbitrary formulas. Ours are made of whole leaves, because the things the brief requires per
 >   result (identity, closest point, distance class, error bound) are properties of leaves.
 
-Open in VS Code: [docs/ARCHITECTURE.md:722](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:722)
+Open in VS Code: [docs/ARCHITECTURE.md:726](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:726)
 <!-- context:end -->
 
 ## Connections

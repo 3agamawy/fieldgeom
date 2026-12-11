@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 18
 ---
 
 # Community 201
 
-**Members:** 11 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_10]] - code - include/fieldgeom/compile/program.h
-- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
-- [[Cone_2]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_13]] - code - include/fieldgeom/compile/program.h
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_4]] - code - include/fieldgeom/compile/program.h
-- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
-- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
-- [[Torus_2]] - code - include/fieldgeom/compile/program.h
+- [[Profile]] - code - tests/shell_test.cpp
+- [[Side_3]] - code - tests/shell_test.cpp
+- [[along()]] - code - tests/shell_test.cpp
+- [[arc_frame()]] - code - tests/shell_test.cpp
+- [[centre_1]] - code - tests/shell_test.cpp
+- [[corners_2]] - code - tests/shell_test.cpp
+- [[draw_out()]] - code - tests/shell_test.cpp
+- [[drawn_out()]] - code - tests/shell_test.cpp
+- [[from_1]] - code - tests/shell_test.cpp
+- [[in_plane()_1]] - code - tests/shell_test.cpp
+- [[inside]] - code - tests/shell_test.cpp
+- [[left_1]] - code - tests/shell_test.cpp
+- [[radius_1]] - code - tests/shell_test.cpp
+- [[regions]] - code - tests/shell_test.cpp
+- [[sides]] - code - tests/shell_test.cpp
+- [[sweep_of()]] - code - tests/shell_test.cpp
+- [[to_1]] - code - tests/shell_test.cpp
+- [[uint32_t_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +41,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 177]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[LeafKind]] - degree 17, connects to 5 communities
+- [[Profile]] - degree 16, connects to 3 communities
+- [[drawn_out()]] - degree 5, connects to 3 communities
+- [[Side_3]] - degree 11, connects to 2 communities
+- [[arc_frame()]] - degree 8, connects to 2 communities
+- [[draw_out()]] - degree 8, connects to 2 communities

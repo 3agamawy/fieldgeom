@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "rationale"
-community: "Community 173"
+community: "Community 84"
 location: "L44"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_173
+  - community/Community_84
 ---
 
 # The file is untrusted input: diagnostics, never a crash, a hang or unbounded memory
@@ -32,4 +32,4 @@ Open in VS Code: [docs/specs/P1.md:44](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `semantically_similar_to` [INFERRED]
 - [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_173
+#graphify/rationale #graphify/INFERRED #community/Community_84

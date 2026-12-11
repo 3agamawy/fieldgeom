@@ -119,9 +119,9 @@ void meet(const Carrier& first, const Carrier& second, const Box3& where, std::v
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
-- [[to_local]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 - [[unit()_6]] - `calls` [EXTRACTED]
 - [[value()_1]] - `calls` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[vector_114]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

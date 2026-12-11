@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Community 149"
+community: "Community 10"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_10
 ---
 
 # table_error()
@@ -30,6 +30,6 @@ in [[schema.cpp]] · [src/step/schema.cpp:60](vscode://file/C:/Users/3agamawy/fi
 - [[dot-attr()]] - `calls` [EXTRACTED]
 - [[SchemaSchema()]] - `calls` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_10

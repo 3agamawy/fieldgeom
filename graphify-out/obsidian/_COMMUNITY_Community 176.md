@@ -19,9 +19,9 @@ Where its members come from:
 - [[files]] - code - bench/census.cpp
 - [[ignored_1]] - code - bench/census.cpp
 - [[reported]] - code - bench/census.cpp
-- [[string_37]] - code
+- [[string_36]] - code
 - [[treatment_1]] - code - bench/census.cpp
-- [[uint64_t_17]] - code
+- [[uint64_t_13]] - code
 - [[used_1]] - code - bench/census.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -32,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[Kind]] - degree 9, connects to 1 community

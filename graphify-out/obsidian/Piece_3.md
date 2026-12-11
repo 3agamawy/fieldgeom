@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 321"
+community: "Community 20"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_321
+  - community/Community_20
 ---
 
 # Piece
@@ -30,8 +30,8 @@ struct Piece {
 - [[Builder_1]] - `references` [EXTRACTED]
 - [[Side_2]] - `references` [EXTRACTED]
 - [[any]] - `defines` [EXTRACTED]
-- [[box_16]] - `defines` [EXTRACTED]
+- [[box_9]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_321
+#graphify/code #graphify/EXTRACTED #community/Community_20

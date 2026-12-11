@@ -33,9 +33,9 @@ struct Twin {
 - [[ask_refused()]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
-- [[g_3]] - `defines` [EXTRACTED]
+- [[g_4]] - `defines` [EXTRACTED]
 - [[on_twin_surface()]] - `references` [EXTRACTED]
-- [[root_8]] - `defines` [EXTRACTED]
+- [[root_9]] - `defines` [EXTRACTED]
 - [[twin_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

@@ -982,9 +982,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_5]] - `imports` [EXTRACTED]
+- [[Fingerprint_4]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
@@ -1010,10 +1010,10 @@ Opening comment:
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()_2]] - `contains` [EXTRACTED]
+- [[read_file()_4]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_5]] - `contains` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
 - [[shape()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]

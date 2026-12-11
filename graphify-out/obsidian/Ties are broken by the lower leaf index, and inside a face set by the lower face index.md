@@ -17,10 +17,14 @@ tags:
 **Why:** Makes the winner, the patch id and the gradient deterministic
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.10 Freeform faces (P5)
-> **Trim.** Every edge of the face is followed on the surface, so it is known as a line in the
-> surface's two parameters, within a stated width. A place is inside, outside or too near to such a
-> line to tell. Seams and poles are crossed while following. "Too near to tell" never becomes a
-> guess: the place then counts for the lower bound and not for the upper one.
+> - The control points give a box and a plane that bound the distance to a piece from below. A place
+>   found on the surface by a few Newton steps bounds it from above.
+> - Around its nearest place the squared distance minus a constant is itself a polynomial. When the
+>   second differences of its control values prove it convex, the piece has one low point. If that
+>   point lies in the face, the piece is done. If it lies outside, the piece's nearest place is on the
+>   face's boundary, which the edges answer.
+> - Where neither holds, cutting goes on until the two bounds are within 5e-5 mm. The search stops
+>   after 4,000 cuts and then says how far it got: the answer's error bound is what is left.
 
 Open in VS Code: [docs/ARCHITECTURE.md:623](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:623)
 <!-- context:end -->

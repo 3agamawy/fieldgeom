@@ -15,9 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
-> Rules:
+> | Layer | Module | Namespace | Contents | Depends on |
+> |---|---|---|---|---|
+> | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
 
-Open in VS Code: [docs/ARCHITECTURE.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:109)
+Open in VS Code: [docs/ARCHITECTURE.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:108)
 <!-- context:end -->
 
 ## Connections

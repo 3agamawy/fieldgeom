@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 37"
-location: "L108"
+community: "Community 26"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_26
 ---
 
 # budget_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:108)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:536](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:536)
 
 ```cpp
-  std::shared_ptr<CardBudget> budget_;
+  std::size_t budget_ = kMostPieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DesignBricks]] - `defines` [EXTRACTED]
+- [[PatchExport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_26

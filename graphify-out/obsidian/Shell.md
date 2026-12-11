@@ -35,13 +35,13 @@ struct Shell {
 - [[any_same_way()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed_2]] - `defines` [EXTRACTED]
-- [[faces_8]] - `defines` [EXTRACTED]
+- [[closed_1]] - `defines` [EXTRACTED]
+- [[faces_7]] - `defines` [EXTRACTED]
 - [[is_void_1]] - `defines` [EXTRACTED]
 - [[source_6]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
 - [[uint32_t_34]] - `references` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

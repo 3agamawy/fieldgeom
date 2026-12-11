@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 204"
+community: "Community 9"
 location: "L1204"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_9
 ---
 
 # The web application (section 13)
@@ -32,7 +32,7 @@ tags:
 > 14. **Where the GPU runs for customers stays open.** Four options are laid out and the engine does
 >     not depend on the choice (section 13.5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:77](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:77)
+Open in VS Code: [docs/ARCHITECTURE.md:81](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:81)
 <!-- context:end -->
 
 ## Connections
@@ -44,4 +44,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:77](vscode://file/C:/Users/3agamawy/field
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_9

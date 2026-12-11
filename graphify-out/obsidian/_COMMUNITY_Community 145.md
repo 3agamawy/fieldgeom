@@ -25,7 +25,7 @@ Where its members come from:
 - [[dot-write()]] - code - src/mesh/faces.cpp
 - [[Cutter]] - code - src/mesh/faces.cpp
 - [[Key_1]] - code - src/core/own_frame.cpp
-- [[Sample_8]] - code
+- [[Sample_9]] - code
 - [[Side_7]] - code - src/mesh/faces.cpp
 - [[Triangle_2]] - code - src/mesh/faces.cpp
 - [[index_]] - code - src/mesh/faces.cpp
@@ -35,8 +35,8 @@ Where its members come from:
 - [[place_of_]] - code - src/mesh/faces.cpp
 - [[places__2]] - code - src/mesh/faces.cpp
 - [[split_]] - code - src/mesh/faces.cpp
-- [[uint32_t_20]] - code
-- [[vector_21]] - code
+- [[uint32_t_19]] - code
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,8 +46,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 321]]
-- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 344]]
 - 3 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 309]]

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Community 267"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_267
 ---
 
 # sign()
@@ -28,4 +28,4 @@ int sign(double x) { return (x > 0.0) - (x < 0.0); }
 - [[exact_sum()_1]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_267

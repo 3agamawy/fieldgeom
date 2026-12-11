@@ -24,6 +24,6 @@ using Formula = std::function<double(const Vec3&)>;
 ## Connections
 - [[Known]] - `references` [EXTRACTED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()_1]] - `references` [EXTRACTED]
+- [[walk()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_315

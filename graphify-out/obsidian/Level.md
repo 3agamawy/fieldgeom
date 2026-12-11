@@ -54,7 +54,7 @@ struct Level {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_tree()]] - `references` [EXTRACTED]
 - [[cells_1]] - `defines` [EXTRACTED]
-- [[face_10]] - `defines` [EXTRACTED]
+- [[face_14]] - `defines` [EXTRACTED]
 - [[face0]] - `defines` [EXTRACTED]
 - [[grow()_2]] - `references` [EXTRACTED]
 - [[place_7]] - `defines` [EXTRACTED]

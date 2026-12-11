@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 137"
-location: "L40"
+community: "Community 131"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_131
 ---
 
 # leaf
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[src/api/simulator.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:40)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:19)
 
 ```cpp
     std::uint32_t leaf = 0;
@@ -22,6 +22,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Stands]] - `defines` [EXTRACTED]
+- [[From]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_131

@@ -39,10 +39,10 @@ tags:
 ## Connections
 - [[dot-add()_12]] - `calls` [EXTRACTED]
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
-- [[Part_11]] - `references` [EXTRACTED]
+- [[Part_14]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_49]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 23
 ---
 
 # Community 152
 
-**Members:** 14 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-configure()]] - code - tests/service_test.cpp
-- [[Config]] - code - apps/service/service.h
-- [[ServiceFreeformCheckTest]] - code - tests/service_test.cpp
-- [[gpu_1]] - code - apps/service/service.h
-- [[gpu_memory_1]] - code - apps/service/service.h
-- [[listen]] - code - apps/service/service.h
-- [[most_bytes]] - code - apps/service/service.h
-- [[overlap_check_1]] - code - apps/service/service.h
-- [[port_1]] - code - apps/service/service.h
-- [[size_t_13]] - code
-- [[string_26]] - code
-- [[threads_1]] - code - apps/service/service.h
-- [[uint64_t_14]] - code
-- [[web_1]] - code - apps/service/service.h
+- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
+- [[Kind_10]] - code
+- [[LeafRange]] - code - include/fieldgeom/compile/program.h
+- [[Placement_3]] - code
+- [[Shape_7]] - code
+- [[Size]] - code - src/compile/compile.cpp
+- [[compile.cpp]] - code - src/compile/compile.cpp
+- [[finish_placement()]] - code - src/compile/compile.cpp
+- [[is_primitive()]] - code - src/compile/compile.cpp
+- [[leaf_eval()]] - code - src/compile/compile.cpp
+- [[leaf_range()]] - code - src/compile/compile.cpp
+- [[lower_ok]] - code - include/fieldgeom/compile/program.h
+- [[name_14]] - code - src/compile/compile.cpp
+- [[shape_of()]] - code - src/compile/compile.cpp
+- [[sizes_of()]] - code - src/compile/compile.cpp
+- [[span_3]] - code
+- [[string_view_7]] - code
+- [[to_own()]] - code - src/compile/compile.cpp
+- [[to_world()]] - code - src/compile/compile.cpp
+- [[uint32_t_21]] - code
+- [[upper_ok]] - code - include/fieldgeom/compile/program.h
+- [[value_2]] - code - include/fieldgeom/compile/program.h
+- [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +46,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 15 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 230]]
+- 2 edges to [[_COMMUNITY_Community 334]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Config]] - degree 19, connects to 5 communities
-- [[ServiceFreeformCheckTest]] - degree 4, connects to 2 communities
+- [[compile.cpp]] - degree 24, connects to 7 communities
+- [[leaf_eval()]] - degree 13, connects to 6 communities
+- [[leaf_range()]] - degree 12, connects to 4 communities
+- [[to_world()]] - degree 8, connects to 4 communities
+- [[LeafRange]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 235"
-location: "L1058"
+community: "Community 25"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Community_25
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1058](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1058)
+in [[formula.cpp]] · [src/compile/formula.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:89)
 
 ```cpp
-  std::vector<FaceT<double>> faces;
+    std::vector<Formula::From> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[Plate]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Community_25

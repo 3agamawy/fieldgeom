@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 294"
+community: "Community 234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_234
 ---
 
 # path
@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[read_file()_5]] - `references` [EXTRACTED]
+- [[fresh_folder()]] - `references` [EXTRACTED]
+- [[read_file()_4]] - `references` [EXTRACTED]
+- [[sample_files()]] - `references` [EXTRACTED]
+- [[top_folder()]] - `references` [EXTRACTED]
+- [[without_a_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_234

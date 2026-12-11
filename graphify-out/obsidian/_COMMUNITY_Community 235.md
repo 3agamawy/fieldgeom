@@ -18,10 +18,10 @@ Where its members come from:
 - [[Tables]] - code - include/fieldgeom/brep/brick_tree.h
 - [[curves_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[curves32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[ends_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[ends_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[entries]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face_at_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[faces_9]] - code - include/fieldgeom/brep/brick_tree.h
+- [[faces_8]] - code - include/fieldgeom/brep/brick_tree.h
 - [[faces32]] - code - include/fieldgeom/brep/brick_tree.h
 - [[piece_tree]] - code - include/fieldgeom/brep/brick_tree.h
 - [[pieces_3]] - code - include/fieldgeom/brep/brick_tree.h
@@ -30,8 +30,8 @@ Where its members come from:
 - [[trim_sides]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vector_55]] - code
-- [[view_12]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vector_60]] - code
+- [[view_11]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,7 +43,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 66]]
 - 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 260]]
+- 1 edge to [[_COMMUNITY_Community 330]]
 - 1 edge to [[_COMMUNITY_Community 269]]
 - 1 edge to [[_COMMUNITY_Community 258]]
 - 1 edge to [[_COMMUNITY_Community 106]]

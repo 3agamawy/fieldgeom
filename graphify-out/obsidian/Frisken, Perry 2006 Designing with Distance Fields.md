@@ -30,7 +30,7 @@ tags:
 > - **Brief section 4:** Consistent with "field-based modeling already exists".
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:910](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:910)
+Open in VS Code: [docs/refs/READING_LIST.md:911](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:911)
 <!-- context:end -->
 
 ## Connections

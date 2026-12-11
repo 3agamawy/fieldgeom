@@ -22,7 +22,7 @@ tags:
 > analytic surface with a B-spline edge it comes from the surface's own extent and the edge's control
 > points.
 
-Open in VS Code: [docs/ARCHITECTURE.md:494](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:494)
+Open in VS Code: [docs/ARCHITECTURE.md:495](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:495)
 
 Groups it belongs to:
 

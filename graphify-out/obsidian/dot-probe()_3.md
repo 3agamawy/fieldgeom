@@ -54,7 +54,7 @@ tags:
 - [[Request]] - `references` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

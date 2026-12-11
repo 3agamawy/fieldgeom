@@ -76,12 +76,12 @@ std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize
 - [[dot-threads()]] - `calls` [INFERRED]
 - [[Diagnostics]] - `references` [INFERRED]
 - [[NewSize]] - `references` [EXTRACTED]
-- [[Scene_25]] - `references` [EXTRACTED]
+- [[Scene_19]] - `references` [EXTRACTED]
 - [[TEST()_10]] - `calls` [INFERRED]
 - [[make_version()]] - `calls` [INFERRED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_18]] - `references` [EXTRACTED]
-- [[span_10]] - `references` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
+- [[shared_ptr_23]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_183

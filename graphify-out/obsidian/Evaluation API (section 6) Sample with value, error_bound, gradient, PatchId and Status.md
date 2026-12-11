@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 33"
+community: "Community 168"
 location: "L629"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_168
 ---
 
 # Evaluation API (section 6): Sample with value, error_bound, gradient, PatchId and Status
@@ -14,11 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.2 Rendering, picking and what the browser computes
-> - **Cross-sections.** The engine evaluates the field on a grid in the section plane and sends
->   value, error bound and patch id per sample. The browser maps them to colours.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.10 Freeform faces (P5)
+> **Trim.** Every edge of the face is followed on the surface, so it is known as a line in the
+> surface's two parameters, within a stated width. A place is inside, outside or too near to such a
+> line to tell. Seams and poles are crossed while following. "Too near to tell" never becomes a
+> guess: the place then counts for the lower bound and not for the upper one.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1428](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1428)
+Open in VS Code: [docs/ARCHITECTURE.md:629](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:629)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1428](vscode://file/C:/Users/3agamawy/fie
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Community_168

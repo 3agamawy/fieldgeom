@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 204"
+community: "Community 9"
 location: "L20"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_204
+  - community/Community_9
 ---
 
 # U9: the platform is a web application
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:20](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE]] - `conceptually_related_to` [INFERRED]
 - [[Platform a web application; the service runs locally in Phase 1]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_204
+#graphify/rationale #graphify/INFERRED #community/Community_9

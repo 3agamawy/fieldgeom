@@ -24,6 +24,6 @@ in [[face_work.cpp]] · [bench/face_work.cpp:54](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-batch()_4]] - `calls` [INFERRED]
 - [[Watch]] - `method` [EXTRACTED]
-- [[size_t_25]] - `references` [EXTRACTED]
+- [[size_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

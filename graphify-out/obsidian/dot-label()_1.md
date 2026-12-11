@@ -36,7 +36,7 @@ in [[faces.cpp]] · [src/mesh/faces.cpp:141](vscode://file/C:/Users/3agamawy/fie
 - [[dot-own()]] - `calls` [EXTRACTED]
 - [[dot-run()_8]] - `calls` [EXTRACTED]
 - [[Cutter]] - `method` [EXTRACTED]
-- [[Sample_8]] - `references` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[Sample_9]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

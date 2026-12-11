@@ -29,6 +29,6 @@ struct Refused : std::runtime_error {
 - [[dot-Refused()]] - `method` [EXTRACTED]
 - [[runtime_error]] - `inherits` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[status_8]] - `defines` [EXTRACTED]
+- [[status_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_268

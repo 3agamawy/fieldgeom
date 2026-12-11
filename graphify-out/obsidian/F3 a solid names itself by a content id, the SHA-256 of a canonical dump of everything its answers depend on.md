@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 344"
+community: "Community 225"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_344
+  - community/Community_225
 ---
 
 # F3: a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | F2 | **A face on a surface of revolution or of extrusion gets no box. Its solid then has no answer anywhere, and `face_set.unbounded` says so** | A box that is too small would certify wrong answers. The profile code these surfaces need comes with P5 or C1 | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:155](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:155)
+Open in VS Code: [docs/DECISIONS.md:160](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:160)
 <!-- context:end -->
 
 ## Connections
 - [[face_set.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_344
+#graphify/rationale #graphify/INFERRED #community/Community_225

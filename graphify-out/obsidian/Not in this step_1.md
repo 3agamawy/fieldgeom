@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P4.md"
 type: "document"
-community: "Community 307"
+community: "Community 84"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Community_84
 ---
 
 # Not in this step
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P4.md:55](vscode://file/C:/Users/3agamawy/fieldgeom
 ## Connections
 - [[P4 the web viewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_307
+#graphify/document #graphify/EXTRACTED #community/Community_84

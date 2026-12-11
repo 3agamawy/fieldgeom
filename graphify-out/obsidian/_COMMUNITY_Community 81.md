@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # Community 81
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -27,7 +27,6 @@ Where its members come from:
 - [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
 - [[add()_2]] - code - tools/gen_step_fixtures.py
 - [[box_void_solid()]] - code - tools/gen_step_fixtures.py
-- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
 - [[check_solid()]] - code - tools/gen_step_fixtures.py
 - [[circle_as_spline()]] - code - tools/gen_step_fixtures.py
 - [[cross()_5]] - code - tools/gen_step_fixtures.py
@@ -60,11 +59,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 48 edges to [[_COMMUNITY_Community 23]]
 - 30 edges to [[_COMMUNITY_Community 317]]
-- 14 edges to [[_COMMUNITY_Community 199]]
+- 15 edges to [[_COMMUNITY_Community 199]]
 
 ## Top bridge nodes
+- [[mul()]] - degree 23, connects to 3 communities
 - [[add()_2]] - degree 22, connects to 3 communities
 - [[math]] - degree 19, connects to 3 communities
 - [[check_solid()]] - degree 16, connects to 3 communities
 - [[sub()]] - degree 16, connects to 3 communities
-- [[sphere_bands_solid()]] - degree 15, connects to 3 communities

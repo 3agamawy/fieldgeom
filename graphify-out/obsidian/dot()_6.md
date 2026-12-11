@@ -26,7 +26,7 @@ def dot(a, b):
 - [[curve_param()]] - `calls` [EXTRACTED]
 - [[cut_cone_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[inverse()]] - `calls` [EXTRACTED]
+- [[inverse()_1]] - `calls` [EXTRACTED]
 - [[make_frame()_1]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]

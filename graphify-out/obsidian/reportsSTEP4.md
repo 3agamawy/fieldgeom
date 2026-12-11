@@ -87,6 +87,7 @@ How it is built: `DECISIONS.md`, G1 to G9.
 
 ## Connections
 - [[README]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Step 4 the GPU speed check_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_84

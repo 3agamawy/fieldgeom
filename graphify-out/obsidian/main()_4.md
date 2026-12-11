@@ -1,12 +1,12 @@
 ---
-source_file: "bench/engine_race.cpp"
+source_file: "tools/samples_census.py"
 type: "code"
-community: "Community 228"
-location: "L92"
+community: "Community 265"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/Community_265
 ---
 
 # main()
@@ -14,100 +14,70 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine_race.cpp]] · [bench/engine_race.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:92)
+in [[samples_census.py]] · [tools/samples_census.py:18](vscode://file/C:/Users/3agamawy/fieldgeom/tools/samples_census.py:18)
 
-```cpp
-int main(int argc, char** argv) {
-  if (argc < 4) {
-    std::fprintf(stderr, "fg_engine_race <folder> <threads> <file> ...\n");
-    return 1;
-  }
-  const std::string folder = argv[1];
-  if (folder == "--processor") {
-    return argc < 5 ? 1
-                    : processor(static_cast<unsigned>(std::max(1, std::atoi(argv[2]))), argv[3],
-                                argv[4]);
-  }
-  const bool alone = folder == "-";
-  fg::api::EngineConfig config;
-  config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[2])));
-  const auto cpu = fg::api::Engine::create(config);
-  config.gpu = true;
-  const auto gpu = fg::api::Engine::create(config);
-  bool warm = false;
-  for (int a = 3; a < argc; ++a) {
-    const std::filesystem::path file = argv[a];
-    const std::string name = file.stem().string();
-    std::shared_ptr<const fg::api::Scene> scene;
-    const auto open = [&] {
-      const auto job = cpu->load_file(file.string());
-      job->wait();
-      scene = job->scene();
-    };
-    const double opening = middle_of_three(open);
-    std::vector<fg::Vec3> points;
-    if (!alone) {
-      points = read_points(folder + "/" + name.substr(0, name.find(".shape")) + ".pts");
-    } else if (scene != nullptr && scene->program != nullptr) {
-      points = make_points(scene->program->bounds, 10000);
-    }
-    if (scene == nullptr || scene->program == nullptr || points.empty()) {
-      std::printf("{\"name\": \"%s\", \"ok\": false}\n", name.c_str());
-      continue;
-    }
-    fg::eval::EvalOptions quick;
-    quick.within_mm = 1e-3;
-    if (!warm) {  // starting the GPU is not part of any job
-      gpu->evaluate(scene, points, quick)->wait();
-      warm = true;
-    }
-    // A scene that is opened again is new to the GPU.
-    std::array<double, 3> preparing{};
-    bool used = true;
-    std::size_t left = 0;
-    std::size_t run = 0;
-    const double both_gpu = middle_of_three([&] {
-      open();
-      const auto job = gpu->evaluate(scene, points, quick);
-      job->wait();
-      preparing[run++] = job->gpu().preparing;
-      used = used && job->gpu().used;
-      left = job->gpu().left;
-    });
-    std::sort(preparing.begin(), preparing.end());
-    const bool table = scene->faces != nullptr && scene->faces->asked();
-    std::size_t alone_sure = 0;
-    const double alone_gpu = middle_of_three([&] {
-      open();
-      fg::eval::EvalOptions bound = quick;
-      bound.certify = fg::eval::Certify::None;
-      const auto job = gpu->evaluate(scene, points, bound);
-      job->wait();
-      alone_sure = static_cast<std::size_t>(
-          std::count_if(job->samples().begin(), job->samples().end(),
-                        [](const auto& s) { return s.status == fg::eval::Status::Certified; }));
-    });
-    const double both_cpu = middle_of_three([&] {
-      open();
-      cpu->evaluate(scene, points)->wait();
-    });
+```python
+def main(argv):
+    if len(argv) < 3:
+        print(__doc__)
+        return 1
+    fg, files = os.path.abspath(argv[1]), argv[2:]
+    faces, edges = collections.Counter(), collections.Counter()
+    types = collections.Counter()      # type -> instances reported
+    in_files = collections.Counter()   # type -> files it was reported in
+    codes = collections.Counter()
+    code_files = collections.Counter()
+    totals = collections.Counter()
+    slowest = (0.0, '')
+    for path in files:
+        start = time.perf_counter()
+        run = subprocess.run([fg, 'inspect', path, '--json'], capture_output=True)
+        took = time.perf_counter() - start
+        slowest = max(slowest, (took, path))
+        if run.returncode not in (0, 2):
+            print('FAILED (exit %d): %s: %s' % (run.returncode, path,
+                                               run.stderr.decode('utf-8', 'replace').strip()))
+            totals['files that could not be read'] += 1
+            continue
+        report = json.loads(run.stdout.decode('utf-8'))
+        s = report['summary']
+        totals['files'] += 1
+        for key in ('parts', 'solids', 'solids_closed', 'faces', 'edges', 'faces_not_exact',
+                    'errors', 'warnings'):
+            totals[key] += s[key]
+        totals['files without a solid'] += 1 if s['solids'] == 0 else 0
+        totals['edges not measured'] += s['box']['edges_not_measured']
+        faces.update(s['faces_by_kind'])
+        edges.update(s['edges_by_kind'])
+        for c in report['census']:
+            if c['treatment'] in ('unsupported', 'unknown', 'deferred') and c['reported']:
+                name = '%s (%s)' % (c['type'], c['treatment'])
+                types[name] += c['reported']
+                in_files[name] += 1
+        for c in report['diagnostics']['by_code']:
+            codes[c['code']] += c['count']
+            code_files[c['code']] += 1
 
-    std::vector<fg::eval::Sample> slow;
-    std::vector<fg::eval::Sample> fast;
-    const auto ask = [&](const auto& engine, const fg::eval::EvalOptions& options, auto& out) {
-      const auto job = engine->evaluate(scene, points, options);
-      job->wait();
+    print('totals: ' + ', '.join('%d %s' % (v, k) for k, v in totals.items()))
+    for title, kinds in (('faces', faces), ('edges', edges)):
+        n = sum(kinds.values()) or 1
+        print('%s by kind: ' % title + ', '.join(
+            '%s %d (%.1f%%)' % (k, v, 100.0 * v / n) for k, v in kinds.most_common() if v))
+    print('slowest file: %.2f s for %s (the whole tool run, starting the program included)' % slowest)
+    print('reported instead of converted (instances, files):')
+    for name, n in types.most_common():
+        print('  %7d  %3d  %s' % (n, in_files[name], name))
+    print('diagnostics (count, files):')
+    for code, n in codes.most_common():
+        print('  %7d  %3d  %s' % (n, code_files[code], code))
+    return 0
 ```
-*… 50 more lines: [bench/engine_race.cpp:92-221](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:92)*
 <!-- context:end -->
 
 ## Connections
-- [[DesignFaces]] - `references` [INFERRED]
-- [[engine_race.cpp]] - `contains` [EXTRACTED]
-- [[make_points()_1]] - `calls` [EXTRACTED]
-- [[middle_of_three()]] - `calls` [EXTRACTED]
-- [[once()]] - `calls` [EXTRACTED]
-- [[processor()]] - `calls` [EXTRACTED]
-- [[read_points()_1]] - `calls` [EXTRACTED]
+- [[collections]] - `calls` [EXTRACTED]
+- [[samples_census.py]] - `contains` [EXTRACTED]
+- [[subprocess]] - `calls` [EXTRACTED]
+- [[time]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_228
+#graphify/code #graphify/EXTRACTED #community/Community_265

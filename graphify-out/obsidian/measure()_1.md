@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 50"
-location: "L375"
+community: "Community 95"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_95
 ---
 
 # measure()
@@ -14,75 +14,90 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:375](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:375)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:450)
 
 ```cpp
-ModelExtent measure(const ImportResult& r, double chord_tolerance) {
-  ModelExtent out;
-  out.chord_tolerance = chord_tolerance;
-  std::vector<std::vector<brep::Reach>> reach(r.parts.size());
-  out.solids.resize(r.parts.size());
-  for (std::size_t p = 0; p < r.parts.size(); ++p) {
-    const brep::Model& m = r.parts[p].model;
-    for (const brep::Solid& s : m.solids) {
-      reach[p].push_back(brep::reach_of(m, s, chord_tolerance));
-      out.solids[p].push_back(brep::extent_of(reach[p].back(), Transform{}));
+bool measure(const fg::brep::FaceSet& set, const fg::trial::Part& part,
+             const std::vector<const PatchFace*>& faces,
+             const std::vector<fg::trial::Query>& points, const Settings& settings,
+             const char* where) {
+  std::vector<fg::trial::Answer> card;
+  double kernel = 0.0;
+  double total = 0.0;
+  std::string why;
+  if (!fg::trial::search(part, points, card, kernel, total, why)) {
+    std::printf("  the GPU failed: %s\n", why.c_str());
+    return false;
+  }
+  const std::size_t n = std::min(points.size(), settings.check);
+  std::vector<Foot> feet(n);
+  const double search = timed(n, [&](std::size_t i) { feet[i] = nearest(faces, points[i]); });
+  std::vector<double> whole_of(n);
+  const double whole = timed(n, [&](std::size_t i) { whole_of[i] = set.eval(points[i].at).clear; });
+
+  std::vector<std::size_t> back;
+  std::size_t open = 0;
+  double looks = 0.0;
+  for (std::size_t i = 0; i < card.size(); ++i) {
+    looks += card[i].looks;
+    open += card[i].open;
+    if (card[i].open != 0 && back.size() < n) {
+      back.push_back(i);
     }
   }
-  // Every part wherever the assembly places it. A part that is placed very often is taken by
-  // the corners of its solids' boxes once the budget is spent.
-  std::uint64_t budget = kPlacingBudget;
-  std::vector<char> placed(r.parts.size(), 0);
-  const auto place = [&](std::size_t p, const Transform& t) {
-    placed[p] = 1;
-    if (!reach[p].empty()) ++out.placed_parts;
-    for (std::size_t s = 0; s < reach[p].size(); ++s) {
-      const brep::Reach& rc = reach[p][s];
-      const std::uint64_t cost = rc.points.size() + 8 * rc.arcs.size() + 1;
-      if (cost <= budget) {
-        budget -= cost;
-        brep::merge(out.total, brep::extent_of(rc, t));
-        continue;
-      }
-      out.tight = false;
-      const brep::Extent& own = out.solids[p][s];
-      if (!own.valid) continue;
-      brep::Reach corners;
-      for (int i = 0; i < 8; ++i) {
-        corners.points.push_back({(i & 1) ? own.max.x : own.min.x, (i & 2) ? own.max.y : own.min.y,
-                                  (i & 4) ? own.max.z : own.min.z});
-      }
-      brep::merge(out.total, brep::extent_of(corners, t));
-    }
-  };
-  out.complete = visit(r.assembly, kMaxNodes, [&](const Placed& node) {
-    const std::int32_t part = r.assembly.components[node.component].part;
-    if (part >= 0 && static_cast<std::size_t>(part) < r.parts.size()) {
-      place(static_cast<std::size_t>(part), node.to_root);
-    }
+  // The same few over and over when there are few, so that starting the threads does not count.
+  std::vector<double> redone(back.empty() ? 0 : std::max<std::size_t>(back.size(), 2000));
+  const double again = timed(redone.size(), [&](std::size_t i) {
+    redone[i] = nearest(faces, points[back[i % back.size()]]).lo;
   });
-  // A part that no component places stands where it is.
-  for (std::size_t p = 0; p < r.parts.size(); ++p) {
-    if (!placed[p]) place(p, Transform{});
-  }
-  // The counts of the total take every solid once, however often it is placed.
-  out.total.faces_beyond_edges = 0;
-  out.total.edges_not_measured = 0;
-  for (const std::vector<brep::Extent>& part : out.solids) {
-    for (const brep::Extent& e : part) {
-      out.total.faces_beyond_edges += e.faces_beyond_edges;
-      out.total.edges_not_measured += e.edges_not_measured;
+  const double one = back.empty() ? 0.0 : again / static_cast<double>(redone.size());
+  std::size_t apart = 0;
+  std::size_t sides = 0;
+  double worst = 0.0;
+  double widest = 0.0;
+  for (std::size_t i = 0; i < n; ++i) {
+    const fg::trial::Answer& a = card[i];
+    const Foot& f = feet[i];
+    if (a.open != 0) {
+      continue;
     }
+    const double lo = a.lo;
+    const double hi = a.hi;
+    const double off = std::max(lo - f.hi, f.lo - hi);
+    apart += off > 0.0 ? 1 : 0;
+    worst = std::max(worst, off);
+    widest = std::max(widest, hi - lo);
+    sides += a.side * f.side < 0 ? 1 : 0;
   }
-  return out;
+  const double per = 1.0 / static_cast<double>(n);
+  const double all = static_cast<double>(points.size());
+  const double gpu = total / all + one * static_cast<double>(open) / all;
+  std::printf(
+      "  %-6s GPU %.2f M/s (kernel %.2f), with those handed back %.3f M/s | 8 threads %.3f M/s, "
+      "whole answer %.3f M/s | %.1fx\n",
+      where, 1e-6 * all / total, 1e-6 * all / kernel, 1e-6 / gpu, 1e-6 / (search * per),
+      1e-6 / (whole * per), search * per / gpu);
+  std::printf(
+      "         apart %zu (%.1e), sides %zu, widest %.1e, handed back %.3f%%, %.1f "
+      "looks\n",
+      apart, worst, sides, widest, 100.0 * static_cast<double>(open) / all, looks / all);
+  std::fflush(stdout);
+  return apart == 0;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImportResult]] - `references` [EXTRACTED]
-- [[ModelExtent]] - `references` [EXTRACTED]
-- [[report.cpp]] - `contains` [EXTRACTED]
-- [[visit()]] - `calls` [INFERRED]
+- [[FaceSet_20]] - `references` [EXTRACTED]
+- [[FaceSet_1]] - `references` [INFERRED]
+- [[Part_14]] - `references` [EXTRACTED]
+- [[PatchFace]] - `references` [EXTRACTED]
+- [[Query]] - `references` [EXTRACTED]
+- [[Settings_1]] - `references` [EXTRACTED]
+- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
+- [[nearest()_2]] - `calls` [EXTRACTED]
+- [[run()_8]] - `calls` [EXTRACTED]
+- [[timed()_1]] - `calls` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_95

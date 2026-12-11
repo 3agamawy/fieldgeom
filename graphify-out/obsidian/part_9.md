@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 183"
-location: "L41"
+community: "Community 139"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_139
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:41)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:92)
 
 ```cpp
-  std::uint32_t part = 0;   // index into ImportResult::parts
+  const char* part;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SceneSolid]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_139

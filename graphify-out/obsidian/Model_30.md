@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 67"
+community: "Community 83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_83
 ---
 
 # Model
@@ -17,16 +17,11 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[brepmodel.cpp]] - `imports` [EXTRACTED]
-- [[brep_support.h]] - `imports` [EXTRACTED]
-- [[face.cpp]] - `imports` [EXTRACTED]
-- [[face_cloud()]] - `references` [EXTRACTED]
-- [[face_loops()]] - `references` [EXTRACTED]
-- [[loop_points()]] - `references` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[solid_points()]] - `references` [EXTRACTED]
-- [[to_boundary()]] - `references` [EXTRACTED]
-- [[winding()]] - `references` [EXTRACTED]
-- [[with_unevaluated_splines()]] - `references` [EXTRACTED]
+- [[edge_polyline()]] - `references` [EXTRACTED]
+- [[extent_of()]] - `references` [EXTRACTED]
+- [[holds_apex()]] - `references` [EXTRACTED]
+- [[point_on()]] - `references` [EXTRACTED]
+- [[reach_of()_1]] - `references` [EXTRACTED]
+- [[steps_along()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_83

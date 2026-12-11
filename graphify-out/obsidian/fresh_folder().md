@@ -29,7 +29,7 @@ fs::path fresh_folder(const std::string& name) {
 ## Connections
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_4]] - `references` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
+- [[path_6]] - `references` [EXTRACTED]
+- [[string_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

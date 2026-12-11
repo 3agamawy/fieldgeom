@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Community 267"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_267
 ---
 
 # rounded
@@ -24,4 +24,4 @@ in [[interval_test.cpp]] · [tests/interval_test.cpp:61](vscode://file/C:/Users/
 ## Connections
 - [[Exact]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_267

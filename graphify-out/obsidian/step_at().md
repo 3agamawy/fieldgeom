@@ -40,7 +40,7 @@ FG_HOT Step step_at(const View& v, std::uint32_t i) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[active_in()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
@@ -49,6 +49,6 @@ FG_HOT Step step_at(const View& v, std::uint32_t i) {
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

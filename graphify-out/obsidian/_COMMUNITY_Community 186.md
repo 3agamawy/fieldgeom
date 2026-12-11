@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_10]] - code
+- [[FaceSet_9]] - code
 - [[Fingerprint_3]] - code
-- [[Model_14]] - code
-- [[Scene_10]] - code
+- [[Model_13]] - code
+- [[Scene_13]] - code
 - [[check()_1]] - code - apps/fg/fingerprint.cpp
 - [[fingerprint()_1]] - code - apps/fg/fingerprint.cpp
 - [[shape()]] - code - apps/fg/fingerprint.cpp
 - [[short_number()]] - code - apps/fg/fingerprint.cpp
-- [[string_40]] - code
-- [[uint32_t_29]] - code
-- [[vector_41]] - code
+- [[string_41]] - code
+- [[uint32_t_28]] - code
+- [[vector_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 150]]

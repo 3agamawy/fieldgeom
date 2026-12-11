@@ -39,7 +39,7 @@ tags:
 >   here. Engagement-controlled volumetric paths with guaranteed clearance have not been found.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:680](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:680)
+Open in VS Code: [docs/refs/READING_LIST.md:681](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:681)
 <!-- context:end -->
 
 ## Connections

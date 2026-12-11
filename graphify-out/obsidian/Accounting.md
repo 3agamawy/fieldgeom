@@ -33,9 +33,9 @@ struct Accounting {
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `rationale_for` [INFERRED]
 - [[ignored_3]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[instances_3]] - `defines` [EXTRACTED]
+- [[instances_2]] - `defines` [EXTRACTED]
 - [[reported_2]] - `defines` [EXTRACTED]
-- [[uint64_t_45]] - `references` [EXTRACTED]
+- [[uint64_t_43]] - `references` [EXTRACTED]
 - [[used_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

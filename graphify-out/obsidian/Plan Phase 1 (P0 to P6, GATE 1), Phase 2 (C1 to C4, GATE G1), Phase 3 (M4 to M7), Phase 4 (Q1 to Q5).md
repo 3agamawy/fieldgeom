@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "concept"
-community: "Community 47"
+community: "Community 9"
 location: "L53"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # Plan: Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5)
@@ -23,8 +23,8 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v2_step_first_draft.md:53](vscode:/
 ## Connections
 - [[Phase 1 STEP in, SDF engine, see it]] - `semantically_similar_to` [INFERRED]
 - [[Phase 2 cuts (only after Phase 1 is approved)]] - `semantically_similar_to` [INFERRED]
-- [[Phase 3 deeper engine]] - `semantically_similar_to` [INFERRED]
-- [[Phase 4 the CADCAM product, built last]] - `semantically_similar_to` [INFERRED]
+- [[Phase 3 deeper engine_1]] - `semantically_similar_to` [INFERRED]
+- [[Phase 4 the CADCAM product, built last_1]] - `semantically_similar_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_47
+#graphify/concept #graphify/INFERRED #community/Community_9

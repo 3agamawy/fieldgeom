@@ -25,7 +25,7 @@ Where its members come from:
 - [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
 - [[Exact_8]] - code - include/fieldgeom/core/distance_class.h
 - [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
-- [[Unknown_6]] - code - include/fieldgeom/core/distance_class.h
+- [[Unknown_7]] - code - include/fieldgeom/core/distance_class.h
 - [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
 - [[complete_6]] - code - include/fieldgeom/core/distance_class.h
 - [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
@@ -35,9 +35,9 @@ Where its members come from:
 - [[memo_]] - code - src/graph/graph.cpp
 - [[no_promise()]] - code - src/graph/graph.cpp
 - [[outside_2]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_55]] - code
+- [[size_t_52]] - code
 - [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_47]] - code
+- [[uint64_t_46]] - code
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
@@ -48,15 +48,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 11 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
+- [[distance_class.h]] - degree 8, connects to 3 communities
 - [[DistanceClass]] - degree 16, connects to 2 communities
-- [[Classifier]] - degree 13, connects to 2 communities
-- [[distance_class.h]] - degree 8, connects to 2 communities
 - [[dot-of()]] - degree 7, connects to 2 communities
+- [[Classifier]] - degree 13, connects to 1 community
 - [[DistanceKind]] - degree 10, connects to 1 community

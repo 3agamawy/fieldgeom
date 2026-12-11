@@ -20,8 +20,8 @@ Where its members come from:
 - [[extract_ref_text.py]] - code - tools/extract_ref_text.py
 - [[fetch()]] - code - tools/fetch_refs.py
 - [[fetch_refs.py]] - code - tools/fetch_refs.py
-- [[main()_12]] - code - tools/extract_ref_text.py
-- [[main()_13]] - code - tools/fetch_refs.py
+- [[main()_9]] - code - tools/extract_ref_text.py
+- [[main()_10]] - code - tools/fetch_refs.py
 - [[pypdf]] - concept
 - [[read_manifest()]] - code - tools/fetch_refs.py
 - [[urllib_error]] - concept
@@ -36,14 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 32]]
 - 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 265]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 317]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[fetch_refs.py]] - degree 12, connects to 3 communities
-- [[extract_ref_text.py]] - degree 7, connects to 2 communities
-- [[main()_13]] - degree 6, connects to 2 communities
-- [[main()_12]] - degree 3, connects to 1 community
+- [[fetch_refs.py]] - degree 12, connects to 4 communities
+- [[extract_ref_text.py]] - degree 7, connects to 3 communities
+- [[main()_10]] - degree 6, connects to 2 communities
+- [[main()_9]] - degree 3, connects to 1 community

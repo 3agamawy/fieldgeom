@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 18
 ---
 
 # Community 187
 
-**Members:** 12 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-face()_2]] - code - src/feature/check.cpp
-- [[dot-of()_1]] - code - src/feature/check.cpp
-- [[State_7]] - code
-- [[Status_6]] - code
-- [[check()_2]] - code - src/feature/check.cpp
-- [[face_text()]] - code - src/feature/check.cpp
-- [[node_text()]] - code - src/feature/check.cpp
-- [[note()]] - code - src/feature/check.cpp
-- [[rank()]] - code - src/feature/check.cpp
-- [[state_name()]] - code - src/feature/check.cpp
-- [[string_41]] - code
-- [[string_view_10]] - code
+- [[Brute_1]] - code - tests/bezier_test.cpp
+- [[Ref]] - code - tests/bezier_test.cpp
+- [[at_14]] - code - tests/bezier_test.cpp
+- [[brute_nearest()]] - code - tests/bezier_test.cpp
+- [[distance_2]] - code - tests/bezier_test.cpp
+- [[first_2]] - code - tests/bezier_test.cpp
+- [[function_4]] - code
+- [[pair_4]] - code
+- [[pieces_1]] - code - tests/bezier_test.cpp
+- [[pts]] - code - tests/bezier_test.cpp
+- [[size_t_15]] - code
+- [[spans]] - code - tests/bezier_test.cpp
+- [[string_42]] - code
+- [[t_3]] - code - tests/bezier_test.cpp
+- [[to_ref]] - code - tests/bezier_test.cpp
+- [[ts]] - code - tests/bezier_test.cpp
+- [[vector_46]] - code
+- [[what_2]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +41,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 301]]
-- 5 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 251]]
+- 12 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[check()_2]] - degree 7, connects to 4 communities
-- [[dot-face()_2]] - degree 11, connects to 3 communities
-- [[dot-of()_1]] - degree 10, connects to 3 communities
-- [[node_text()]] - degree 6, connects to 2 communities
-- [[face_text()]] - degree 5, connects to 2 communities
+- [[Ref]] - degree 24, connects to 3 communities
+- [[brute_nearest()]] - degree 5, connects to 2 communities
+- [[Brute_1]] - degree 4, connects to 1 community
+- [[at_14]] - degree 2, connects to 1 community

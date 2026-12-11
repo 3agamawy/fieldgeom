@@ -29,7 +29,7 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:83](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[C4 the Mazak machine control options and sample programs are needed for Q3]] - `references` [EXTRACTED]
 - [[First post-processor target Mazak ISO on a VARIAXIS 630-5X with an M640M]] - `references` [EXTRACTED]
-- [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
+- [[Phase 4 the CADCAM product, built last_1]] - `references` [EXTRACTED]
 - [[Post-processors one per target controller behind one interface; the G-code reader is the inverse]] - `references` [EXTRACTED]
 - [[Q3.1 Post-processor framework]] - `references` [EXTRACTED]
 - [[Q3.2 Mazak ISO post]] - `references` [EXTRACTED]

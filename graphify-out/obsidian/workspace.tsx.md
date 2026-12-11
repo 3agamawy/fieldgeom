@@ -546,7 +546,7 @@ Opening comment:
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
 - [[BOUND_2]] - `imports` [EXTRACTED]
-- [[CLOSED_3]] - `imports` [EXTRACTED]
+- [[CLOSED_2]] - `imports` [EXTRACTED]
 - [[Camera]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]

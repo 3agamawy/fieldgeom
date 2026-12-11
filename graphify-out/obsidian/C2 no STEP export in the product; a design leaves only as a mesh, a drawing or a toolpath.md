@@ -21,7 +21,7 @@ tags:
 > from decisions already made. Recorded here so they are a choice and not a surprise. No action
 > needed now.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:391](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:391)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:421](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:421)
 <!-- context:end -->
 
 ## Connections

@@ -52,9 +52,9 @@ tags:
 - [[Request]] - `references` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()_1]] - `calls` [EXTRACTED]
 - [[shared_ptr_1]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

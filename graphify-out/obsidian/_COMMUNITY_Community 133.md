@@ -31,12 +31,12 @@ Where its members come from:
 - [[side_6]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[slack]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[words]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[x_4]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[x_5]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_6]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[y_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_5]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[z_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[z_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_5]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 

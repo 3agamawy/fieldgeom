@@ -1,11 +1,11 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "document"
-community: "Community 47"
+community: "Community 9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # archive/PROJECT_BRIEF_v2_step_first_draft.md
@@ -191,4 +191,4 @@ Groups it belongs to:
 - [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - `references` [EXTRACTED]
 - [[archivePROJECT_BRIEF_v1]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_9

@@ -176,7 +176,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_8]] - `contains` [EXTRACTED]
+- [[Clock_10]] - `contains` [EXTRACTED]
 - [[Key_2]] - `contains` [EXTRACTED]
 - [[Watch]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -186,7 +186,7 @@ Opening comment:
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[key()_1]] - `contains` [EXTRACTED]
-- [[main()_15]] - `contains` [EXTRACTED]
+- [[main()_13]] - `contains` [EXTRACTED]
 - [[map_15]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]

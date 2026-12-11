@@ -15,10 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> `p` is outside when `(p - q) . normal > 0`. STEP states which faces share each edge and vertex, so
-> nothing has to be searched for or inferred.
+> | The closest point is | Normal used |
+> |---|---|
+> | inside a face | the face's outward normal at `q` |
 
-Open in VS Code: [docs/ARCHITECTURE.md:425](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:425)
+Open in VS Code: [docs/ARCHITECTURE.md:424](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:424)
 <!-- context:end -->
 
 ## Connections

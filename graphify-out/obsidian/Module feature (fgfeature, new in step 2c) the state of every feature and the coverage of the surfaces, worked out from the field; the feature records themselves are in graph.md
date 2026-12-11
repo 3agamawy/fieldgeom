@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |
+> | kernel | compile | `fg::compile` | lowering a graph to a program (tape), pruned sub-programs | graph, prim, brep, sweep |
 
 Open in VS Code: [docs/ARCHITECTURE.md:96](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:96)
 <!-- context:end -->

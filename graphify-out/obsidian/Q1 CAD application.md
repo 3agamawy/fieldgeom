@@ -31,7 +31,7 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:81](vscode://file/C:/Users/3agamawy/fiel
 - [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - `references` [INFERRED]
 - [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - `conceptually_related_to` [EXTRACTED]
 - [[Local edits of imported geometry are not available]] - `references` [EXTRACTED]
-- [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
+- [[Phase 4 the CADCAM product, built last_1]] - `references` [EXTRACTED]
 - [[Q1.1 Feature tree]] - `references` [EXTRACTED]
 - [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - `references` [EXTRACTED]
 - [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - `references` [EXTRACTED]

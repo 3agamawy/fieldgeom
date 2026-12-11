@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 146"
-location: "L54"
+community: "Community 175"
+location: "L1073"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_175
 ---
 
 # hole
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:54)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1073](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1073)
 
 ```cpp
-  NodeId hole;
+  static constexpr double kHalf = 4.0;  // half the height
+  std::vector<Vec3> corner;             // z = 0
+  std::vector<Vec3> hole;               // the centre, with the radius in z
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Block]] - `defines` [EXTRACTED]
+- [[Star]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_175

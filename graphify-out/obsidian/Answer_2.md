@@ -28,13 +28,13 @@ struct Answer {
 
 ## Connections
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[hi_20]] - `defines` [EXTRACTED]
+- [[hi_19]] - `defines` [EXTRACTED]
 - [[int8_t]] - `references` [EXTRACTED]
-- [[lo_21]] - `defines` [EXTRACTED]
+- [[lo_20]] - `defines` [EXTRACTED]
 - [[looks_1]] - `defines` [EXTRACTED]
 - [[open_6]] - `defines` [EXTRACTED]
 - [[side_17]] - `defines` [EXTRACTED]
 - [[uint16_t_2]] - `references` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_331

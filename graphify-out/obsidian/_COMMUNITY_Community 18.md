@@ -28,9 +28,9 @@ Where its members come from:
 - [[dot-small()]] - code - src/graph/shape.cpp
 - [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - rationale - docs/DECISIONS.md
 - [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
-- [[Node_8]] - code
+- [[Node_9]] - code
 - [[Reader_1]] - code - src/graph/shape.cpp
-- [[Shape_9]] - code
+- [[Shape_10]] - code
 - [[from_json()]] - code - src/graph/shape.cpp
 - [[hex_to()]] - code - src/graph/shape.cpp
 - [[initializer_list]] - code
@@ -38,12 +38,12 @@ Where its members come from:
 - [[looks_like_shape()]] - code - src/graph/shape.cpp
 - [[node_lines_]] - code - src/graph/shape.cpp
 - [[ok_]] - code - src/graph/shape.cpp
-- [[string_38]] - code
-- [[string_view_9]] - code
+- [[string_37]] - code
+- [[string_view_10]] - code
 - [[type_name()]] - code - src/graph/shape.cpp
-- [[uint32_t_25]] - code
-- [[uint64_t_18]] - code
-- [[vector_40]] - code
+- [[uint32_t_24]] - code
+- [[uint64_t_14]] - code
+- [[vector_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,22 +54,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 344]]
 - 3 edges to [[_COMMUNITY_Community 129]]
-- 3 edges to [[_COMMUNITY_Community 146]]
 - 3 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 266]]
+- 2 edges to [[_COMMUNITY_Community 101]]
 - 2 edges to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 212]]
 - 1 edge to [[_COMMUNITY_Community 141]]
 
 ## Top bridge nodes
-- [[dot-read()_2]] - degree 13, connects to 4 communities
-- [[Reader_1]] - degree 20, connects to 3 communities
+- [[dot-read()_2]] - degree 13, connects to 3 communities
 - [[dot-datum()]] - degree 10, connects to 3 communities
 - [[dot-feature()]] - degree 10, connects to 3 communities
 - [[from_json()]] - degree 7, connects to 3 communities
+- [[Reader_1]] - degree 20, connects to 2 communities

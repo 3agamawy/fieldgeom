@@ -48,7 +48,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_5]] - `imports` [EXTRACTED]
+- [[Fingerprint_4]] - `imports` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]

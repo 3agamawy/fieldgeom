@@ -28,7 +28,7 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:75](vscode://file/C:/Users/3agamawy/fiel
 - [[Abdel-Malek, Blackmore, Joy 2006 Swept Volumes review]] - `conceptually_related_to` [EXTRACTED]
 - [[Hook M4 motion is expressed as tool poses over time, independent of any machine]] - `references` [EXTRACTED]
 - [[Peternell et al. 2005 Swept Volumes]] - `conceptually_related_to` [EXTRACTED]
-- [[Phase 3 deeper engine]] - `references` [EXTRACTED]
+- [[Phase 3 deeper engine_1]] - `references` [EXTRACTED]
 - [[Sellán, Aigerman, Jacobson 2021 Swept Volumes via Spacetime Numerical Continuation]] - `conceptually_related_to` [EXTRACTED]
 - [[Sweep methods LinearMoveSweep (C1), InvertedTrajectorySweep (C3, M4), alternatives in M4]] - `references` [EXTRACTED]
 - [[Wang et al. 2024 Implicit Swept Volume SDF]] - `conceptually_related_to` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 260"
+community: "Community 330"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_330
 ---
 
 # child
@@ -25,4 +25,4 @@ in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:50](vscode://file/
 ## Connections
 - [[TrimNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_330

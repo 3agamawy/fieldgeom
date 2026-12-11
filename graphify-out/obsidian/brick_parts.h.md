@@ -817,7 +817,7 @@ Opening comment:
 - [[held()]] - `contains` [EXTRACTED]
 - [[least()]] - `contains` [EXTRACTED]
 - [[length()]] - `contains` [EXTRACTED]
-- [[most()_1]] - `contains` [EXTRACTED]
+- [[most()]] - `contains` [EXTRACTED]
 - [[near_to()]] - `contains` [EXTRACTED]
 - [[norm()]] - `contains` [EXTRACTED]
 - [[operator+()]] - `contains` [EXTRACTED]

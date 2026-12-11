@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 122"
-location: "L87"
+community: "Community 130"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_130
 ---
 
 # number()
@@ -14,24 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:87)
+in [[probe.cpp]] · [apps/fg/probe.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:35)
 
 ```cpp
-double number(const JsonValue* v, const char* what) {
-  if (v == nullptr || v->type != JsonValue::Type::Number || !std::isfinite(v->number)) {
-    throw Refused(400, std::string(what) + " is not a number");
-  }
-  return v->number;
+// A finite number that is the whole of `text`.
+bool number(std::string_view text, double& out) {
+  if (!text.empty() && text.front() == '+') text.remove_prefix(1);
+  if (text.empty()) return false;
+  const auto r = std::from_chars(text.data(), text.data() + text.size(), out);
+  return r.ec == std::errc() && r.ptr == text.data() + text.size() && std::isfinite(out);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-slice()]] - `calls` [EXTRACTED]
-- [[dot-surface()_6]] - `calls` [EXTRACTED]
-- [[JsonValue]] - `references` [EXTRACTED]
-- [[service.cpp]] - `contains` [EXTRACTED]
-- [[vec()]] - `calls` [EXTRACTED]
+- [[probe()_1]] - `calls` [EXTRACTED]
+- [[probe.cpp]] - `contains` [EXTRACTED]
+- [[read_points()]] - `calls` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_130

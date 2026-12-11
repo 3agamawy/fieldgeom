@@ -36,7 +36,7 @@ Groups it belongs to:
 - [[Harabin, Behandish 2022 Hybrid Manufacturing Process Planning for Arbitrary Part and Tool Shapes]] - `conceptually_related_to` [EXTRACTED]
 - [[Hook M6 accessibility is a query with a bound, not a voxel map]] - `references` [EXTRACTED]
 - [[Kurfess et al. 2018 Multi-Axis Voxel-Based CNC Machining of Centrifugal Compressor Assemblies]] - `conceptually_related_to` [EXTRACTED]
-- [[Phase 3 deeper engine]] - `references` [EXTRACTED]
+- [[Phase 3 deeper engine_1]] - `references` [EXTRACTED]
 - [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - `references` [EXTRACTED]
 - [[Q5.2 Probe paths]] - `references` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 28
 ---
 
 # Community 210
 
-**Members:** 32 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,23 +29,19 @@ Where its members come from:
 - [[Box_2]] - code - bench/freeform_trial.cpp
 - [[Cubic]] - code - bench/freeform_trial.cpp
 - [[Leaf_7]] - code
-- [[Part_11]] - code
+- [[Part_14]] - code
 - [[PatchExport_1]] - code - bench/freeform_trial.cpp
-- [[Range_3]] - code - bench/freeform_trial.cpp
-- [[c_1]] - code - bench/freeform_trial.cpp
+- [[c_2]] - code - bench/freeform_trial.cpp
 - [[dot()_3]] - code - bench/freeform_trial.cu
-- [[hi_7]] - code - bench/freeform_trial.cpp
+- [[hi_6]] - code - bench/freeform_trial.cpp
 - [[kDeepest_2]] - code - bench/freeform_trial.cpp
 - [[kFit]] - code - bench/freeform_trial.cpp
 - [[kMost_2]] - code - bench/freeform_trial.cpp
 - [[kUneven]] - code - bench/freeform_trial.cpp
-- [[lo_7]] - code - bench/freeform_trial.cpp
-- [[middle_1]] - code - bench/freeform_trial.cpp
-- [[off_2]] - code - bench/freeform_trial.cpp
-- [[span_14]] - code
+- [[lo_6]] - code - bench/freeform_trial.cpp
+- [[span_12]] - code
 - [[uint32_t_35]] - code
-- [[vector_49]] - code
-- [[with]] - code - bench/freeform_trial.cpp
+- [[vector_53]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,16 +52,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 95]]
 - 4 edges to [[_COMMUNITY_Community 277]]
-- 4 edges to [[_COMMUNITY_Community 321]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 364]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[PatchExport_1]] - degree 22, connects to 3 communities
+- [[PatchExport_1]] - degree 22, connects to 4 communities
 - [[dot-cut()]] - degree 18, connects to 2 communities
 - [[dot-add()_12]] - degree 10, connects to 2 communities
 - [[dot-part()]] - degree 7, connects to 2 communities
-- [[vector_49]] - degree 7, connects to 2 communities
+- [[dot-fit()]] - degree 5, connects to 2 communities

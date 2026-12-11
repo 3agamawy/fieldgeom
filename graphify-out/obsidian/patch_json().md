@@ -72,7 +72,7 @@ void patch_json(const api::Scene& scene, const eval::PatchId& p, JsonWriter& j) 
 - [[Graph]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_6]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

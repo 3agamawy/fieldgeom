@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "apps/web/src/look.ts"
 type: "code"
-community: "B-spline Forms"
-location: "L21"
+community: "Community 4"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_4
 ---
 
 # unit()
@@ -14,20 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:21)
+in [[look.ts]] · [apps/web/src/look.ts:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:134)
 
-```cpp
-double unit(std::mt19937_64& rng) {
-  // 53 random bits: the same sequence on every compiler, unlike the standard distributions.
-  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
-}
+```text
+  const unit = (k: number): Vec => [0, 1, 2].map((i) => (i === k ? 1 : 0)) as Vec;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_12]] - `references` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[random_value()]] - `calls` [EXTRACTED]
+- [[plane()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P4.md"
 type: "document"
-community: "Community 307"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Community_84
 ---
 
 # specs/P4.md
@@ -86,5 +86,6 @@ the cuts are slow: that work comes right after this step, starting with a small 
 
 ## Connections
 - [[P4 the web viewer]] - `contains` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_307
+#graphify/document #graphify/EXTRACTED #community/Community_84

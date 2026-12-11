@@ -47,7 +47,7 @@ struct BSplineSurface {
 - [[rows]] - `defines` [EXTRACTED]
 - [[sheet()]] - `references` [EXTRACTED]
 - [[uint32_t_34]] - `references` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 - [[weights_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

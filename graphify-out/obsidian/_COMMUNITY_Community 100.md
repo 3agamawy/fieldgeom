@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 100
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-build()_3]] - code - src/graph/fingerprint.cpp
-- [[dot-comment()]] - code - src/graph/fingerprint.cpp
-- [[dot-is_sum()]] - code - src/graph/fingerprint.cpp
-- [[dot-leaf()_1]] - code - src/graph/fingerprint.cpp
-- [[dot-write()_1]] - code - src/graph/fingerprint.cpp
-- [[Builder_3]] - code - src/graph/fingerprint.cpp
-- [[Node_4]] - code
-- [[Writer]] - code - src/graph/fingerprint.cpp
-- [[along()]] - code - src/graph/fingerprint.cpp
-- [[fingerprint()]] - code - src/graph/fingerprint.cpp
-- [[frame_of()]] - code - src/graph/fingerprint.cpp
-- [[from_axis()]] - code - src/graph/fingerprint.cpp
-- [[graphfingerprint.cpp]] - code - src/graph/fingerprint.cpp
-- [[inside()]] - code - src/graph/fingerprint.cpp
-- [[most()]] - code - src/graph/fingerprint.cpp
-- [[no_cone]] - code - src/graph/fingerprint.cpp
-- [[number()]] - code - src/graph/fingerprint.cpp
-- [[out_1]] - code - src/graph/fingerprint.cpp
-- [[pieces_1]] - code - src/graph/fingerprint.cpp
-- [[place_text()]] - code - src/graph/fingerprint.cpp
-- [[plus()]] - code - src/graph/fingerprint.cpp
-- [[size_t_1]] - code
-- [[solids_1]] - code - src/graph/fingerprint.cpp
-- [[squared()]] - code - src/graph/fingerprint.cpp
-- [[string_2]] - code
-- [[too_many]] - code - src/graph/fingerprint.cpp
-- [[turned()]] - code - src/graph/fingerprint.cpp
+- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
+- [[dot-curve()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-f64()]] - code - src/brep/face_set_build.cpp
+- [[dot-first()]] - code - src/brep/face_set_build.cpp
+- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-known()]] - code - src/brep/face_set_build.cpp
+- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-surface()_3]] - code - src/brep/face_set_build.cpp
+- [[dot-u32()]] - code - src/brep/face_set_build.cpp
+- [[dot-u8()]] - code - src/brep/face_set_build.cpp
+- [[dot-vec()]] - code - src/brep/face_set_build.cpp
+- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
+- [[Curve_2]] - code
+- [[Dump]] - code - src/brep/face_set_build.cpp
+- [[Solid_4]] - code
+- [[bytes_]] - code - src/brep/face_set_build.cpp
+- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
+- [[hash_]] - code - src/brep/face_set_build.cpp
+- [[next_edge_]] - code - src/brep/face_set_build.cpp
+- [[next_vertex_]] - code - src/brep/face_set_build.cpp
+- [[uint8_t]] - code
+- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,20 +47,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 224]]
-- 6 edges to [[_COMMUNITY_Community 320]]
-- 5 edges to [[_COMMUNITY_Community 146]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 321]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 184]]
+- 13 edges to [[_COMMUNITY_Community 151]]
+- 4 edges to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 349]]
 
 ## Top bridge nodes
-- [[graphfingerprint.cpp]] - degree 28, connects to 5 communities
-- [[fingerprint()]] - degree 11, connects to 3 communities
-- [[dot-build()_3]] - degree 9, connects to 3 communities
-- [[frame_of()]] - degree 6, connects to 2 communities
-- [[inside()]] - degree 6, connects to 2 communities
+- [[Dump]] - degree 28, connects to 2 communities
+- [[dot-surface()_3]] - degree 12, connects to 2 communities
+- [[dot-u8()]] - degree 9, connects to 1 community
+- [[dot-solid()_1]] - degree 9, connects to 1 community
+- [[dot-edge()_1]] - degree 9, connects to 1 community

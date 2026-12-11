@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 187"
+community: "Community 334"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_334
 ---
 
 # face_text()
@@ -28,6 +28,6 @@ std::string face_text(const FaceName& n) {
 - [[dot-of()_1]] - `calls` [EXTRACTED]
 - [[FaceName]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
+- [[string_83]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_334

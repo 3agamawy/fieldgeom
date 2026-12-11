@@ -103,6 +103,7 @@ be trusted. Those designs are answered by their formula, exact at 2,154 of 2,400
 
 ## Connections
 - [[README]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Small changes with a fixture, and simulations an AI can call]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_84

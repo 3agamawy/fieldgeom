@@ -101,7 +101,7 @@ struct IVec3 {
 - [[nearest_on_circle()]] - `references` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
 - [[nearest_on_line()]] - `references` [EXTRACTED]
-- [[norm()_1]] - `references` [EXTRACTED]
+- [[norm()_3]] - `references` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offer_ends()]] - `references` [EXTRACTED]
@@ -132,8 +132,8 @@ struct IVec3 {
 - [[turned()_2]] - `references` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
-- [[x_15]] - `defines` [EXTRACTED]
-- [[y_12]] - `defines` [EXTRACTED]
-- [[z_11]] - `defines` [EXTRACTED]
+- [[x_12]] - `defines` [EXTRACTED]
+- [[y_9]] - `defines` [EXTRACTED]
+- [[z_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

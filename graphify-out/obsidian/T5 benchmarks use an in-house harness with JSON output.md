@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 310"
+community: "Community 355"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_310
+  - community/Community_355
 ---
 
 # T5: benchmarks use an in-house harness with JSON output
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | T4 | **Property tests: a small in-house seeded generator, no property-testing library** | The properties need domain-specific generators (random field graphs) and domain-specific failure output (the scene). A library would add a dependency for little | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:53](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:53)
+Open in VS Code: [docs/DECISIONS.md:58](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:58)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:53](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[run_benchmarks()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_310
+#graphify/rationale #graphify/INFERRED #community/Community_355

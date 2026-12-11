@@ -28,6 +28,6 @@ struct RemoveFeature {  // "feature.remove"
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[FeatureId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[id_13]] - `defines` [EXTRACTED]
+- [[id_12]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

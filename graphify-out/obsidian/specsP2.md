@@ -388,6 +388,7 @@ plus the viewer's list of the loosest seams. So the item goes on.
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - `references` [EXTRACTED]
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]
 - [[The error bound of a face-set result rounding + in-trim + file tolerance (2 x tau)]] - `references` [EXTRACTED]
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]

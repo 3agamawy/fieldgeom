@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 152"
+community: "Community 43"
 location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_43
 ---
 
 # ServiceFreeformCheckTest
@@ -34,4 +34,4 @@ class ServiceFreeformCheckTest : public ServiceTest {
 - [[TEST_F()]] - `references` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_43

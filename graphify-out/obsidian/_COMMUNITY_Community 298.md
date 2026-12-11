@@ -17,11 +17,11 @@ Where its members come from:
 - [[Crossing_1]] - code - src/mesh/surface.cpp
 - [[Triangle_1]] - code - src/mesh/surface.cpp
 - [[array_10]] - code
-- [[c_6]] - code - src/mesh/surface.cpp
+- [[c_8]] - code - src/mesh/surface.cpp
 - [[cells_2]] - code - src/mesh/surface.cpp
 - [[crossing_3]] - code - src/mesh/surface.cpp
 - [[n_3]] - code - src/mesh/surface.cpp
-- [[p_3]] - code - src/mesh/surface.cpp
+- [[p_4]] - code - src/mesh/surface.cpp
 - [[patch_6]] - code - src/mesh/surface.cpp
 - [[suspect_1]] - code - src/mesh/surface.cpp
 
@@ -36,9 +36,9 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 217]]
 - 2 edges to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 321]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
 - [[Crossing_1]] - degree 10, connects to 5 communities

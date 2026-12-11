@@ -33,7 +33,7 @@ struct XEdge {
 - [[same_1]] - `defines` [EXTRACTED]
 - [[t0_2]] - `defines` [EXTRACTED]
 - [[t1_2]] - `defines` [EXTRACTED]
-- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
 - [[v0_1]] - `defines` [EXTRACTED]
 - [[v1_1]] - `defines` [EXTRACTED]
 

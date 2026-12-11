@@ -52,17 +52,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 217]]
-- 5 edges to [[_COMMUNITY_Community 263]]
+- 19 edges to [[_COMMUNITY_Community 217]]
 - 4 edges to [[_COMMUNITY_Community 250]]
+- 3 edges to [[_COMMUNITY_Community 263]]
 - 2 edges to [[_COMMUNITY_Community 298]]
 - 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 321]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 309]]
+- 1 edge to [[_COMMUNITY_Community 316]]
 - 1 edge to [[_COMMUNITY_Community 369]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[Builder]] - degree 59, connects to 9 communities
+- [[Builder]] - degree 59, connects to 10 communities
 - [[dot-say()_1]] - degree 4, connects to 2 communities
 - [[dot-begin()]] - degree 3, connects to 1 community

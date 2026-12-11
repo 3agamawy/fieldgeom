@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|---|
 > | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 
-Open in VS Code: [docs/ARCHITECTURE.md:95](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:95)
+Open in VS Code: [docs/ARCHITECTURE.md:99](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:99)
 <!-- context:end -->
 
 ## Connections

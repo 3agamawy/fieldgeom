@@ -16,12 +16,12 @@ tags:
 
 **Why:** The ISO text is paywalled; a table that a script can check does not depend on memory
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
-> | # | Decision | Why | Cost to change |
-> |---|---|---|---|
-> | N12 | **A face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume. Results that could depend on it report status unknown** | Real files load and are exact where they can be. Nothing is dropped or guessed | Moderate |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
+> | # | Decision | Why |
+> |---|---|---|
+> | P5 | **Each plan item gets a spec with pass criteria in plain language before it starts, and a report with every measured number when it ends** | Brief sections 5 and 8 |
 
-Open in VS Code: [docs/DECISIONS.md:118](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:118)
+Open in VS Code: [docs/DECISIONS.md:135](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:135)
 <!-- context:end -->
 
 ## Connections

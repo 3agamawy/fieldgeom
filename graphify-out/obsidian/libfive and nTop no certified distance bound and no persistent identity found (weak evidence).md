@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 9"
+community: "Community 2"
 location: "L1057"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_9
+  - community/Community_2
 ---
 
 # libfive and nTop: no certified distance bound and no persistent identity found (weak evidence)
@@ -15,6 +15,17 @@ tags:
 ## Context
 
 > [!quote] [[refsREADING_LIST|docs/refs/READING_LIST.md]] › Reading list › Added by Claude › Keeter. Implicit kernels for solid modeling
+> - **Venue / year:** Talk slides, January 2018, author's site.
+> - **Link:** https://www.mattkeeter.com/research/kernels.pdf
+> - **File:** `Keeter-ImplicitKernelsSolidModeling.pdf`
+> - **Status:** Skimmed (slide text only).
+> - **Phase it matters for:** Phase 3: M7, and the review of libfive that the brief requires before
+>   any external claim.
+> - **Sign convention:** Negative inside, same as ours.
+> - **Summary:** Design notes for the libfive kernel: shapes are trees of arithmetic operations,
+>   deduplicated and simplified, flattened into tapes for evaluation, with interval evaluation used
+>   to prune the tree per region. It lists "features are implicit" and the difficulty of working
+>   with B-rep tools as the downsides.
 > - **What it means for our design, and for the libfive/nTop check the brief asks for:** In the
 >   material I could reach (these slides, the MPR paper, and search summaries of the libfive and
 >   Fidget documentation and of nTop's public pages) interval arithmetic is used for pruning and
@@ -32,4 +43,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1057](vscode://file/C:/Users/3agamaw
 - [[Differentiator analytic fields + certified bounds + provenance, not GPU alone]] - `references` [INFERRED]
 - [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_9
+#graphify/concept #graphify/INFERRED #community/Community_2

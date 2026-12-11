@@ -102,7 +102,7 @@ Model wavy_block(std::mt19937_64& rng, std::uint32_t degree, double wave, bool t
 <!-- context:end -->
 
 ## Connections
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[TEST()_25]] - `calls` [EXTRACTED]
 - [[draw()_1]] - `calls` [EXTRACTED]
 - [[mt19937_64_10]] - `references` [EXTRACTED]

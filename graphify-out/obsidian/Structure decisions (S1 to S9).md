@@ -15,9 +15,8 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | Component | Licence | Planned for | Reaches customers |
-> |---|---|---|---|
-> | NumPy | BSD-style licence text. GitHub does not classify the file because it also lists bundled components | arrays in the Python API, P2 | As a dependency of the Python module |
+> Planned, or in use where the table says so. Licences were read from each project's repository through the GitHub API
+> on 2026-12-03. Versions are pinned when each is adopted.
 
 Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:76)
 <!-- context:end -->

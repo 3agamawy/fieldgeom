@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 111"
+community: "Community 29"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_29
 ---
 
 # Ball
@@ -31,14 +31,14 @@ struct Ball {
 - [[Motions]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
 - [[ToolBalls]] - `references` [EXTRACTED]
-- [[ask()_3]] - `references` [EXTRACTED]
+- [[ask()_4]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check_poses()]] - `references` [EXTRACTED]
 - [[fill()]] - `references` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
 - [[look_closer()]] - `references` [EXTRACTED]
-- [[radius]] - `defines` [EXTRACTED]
+- [[radius_4]] - `defines` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
@@ -51,8 +51,8 @@ struct Ball {
 - [[tool()]] - `references` [EXTRACTED]
 - [[versions()]] - `references` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
-- [[x_1]] - `defines` [EXTRACTED]
-- [[y_1]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[x_16]] - `defines` [EXTRACTED]
+- [[y_13]] - `defines` [EXTRACTED]
+- [[z_15]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_29

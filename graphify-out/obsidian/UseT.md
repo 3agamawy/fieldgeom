@@ -41,10 +41,10 @@ struct UseT {
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[by]] - `defines` [EXTRACTED]
 - [[by_count]] - `defines` [EXTRACTED]
-- [[curve_2]] - `defines` [EXTRACTED]
+- [[curve_3]] - `defines` [EXTRACTED]
 - [[curve()]] - `references` [EXTRACTED]
 - [[n]] - `defines` [EXTRACTED]
-- [[name_2]] - `defines` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[name_4]] - `defines` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

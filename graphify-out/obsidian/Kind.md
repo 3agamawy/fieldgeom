@@ -30,9 +30,9 @@ struct Kind {
 - [[files]] - `defines` [EXTRACTED]
 - [[ignored_1]] - `defines` [EXTRACTED]
 - [[reported]] - `defines` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 - [[treatment_1]] - `defines` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_13]] - `references` [EXTRACTED]
 - [[used_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_176

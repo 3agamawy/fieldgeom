@@ -36,6 +36,6 @@ Slot max_of(const Slot& a, const Slot& b) {
 ## Connections
 - [[Slot_2]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_7]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

@@ -71,8 +71,8 @@ bool visit(const Assembly& assembly, std::uint64_t max_nodes,
 - [[compose()_1]] - `calls` [INFERRED]
 - [[function_9]] - `references` [EXTRACTED]
 - [[importer.cpp]] - `contains` [EXTRACTED]
-- [[measure()_1]] - `calls` [INFERRED]
+- [[measure()]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[uint64_t_41]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

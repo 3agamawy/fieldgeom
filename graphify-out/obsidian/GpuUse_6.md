@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 40"
+community: "Community 88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_88
 ---
 
 # GpuUse
@@ -25,4 +25,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[SurfaceJobImpl]] - `references` [EXTRACTED]
 - [[SurfaceJobgpu()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_88

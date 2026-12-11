@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Community 267
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FileSourceread_at()]] - code - src/io/source.cpp
-- [[MemorySourceread_at()]] - code - src/io/source.cpp
-- [[size_t_36]] - code
-- [[span_22]] - code
-- [[uint64_t_26]] - code
+- [[Exact]] - code - tests/interval_test.cpp
+- [[cfenv]] - concept
+- [[encloses()]] - code - tests/interval_test.cpp
+- [[err_sign]] - code - tests/interval_test.cpp
+- [[exact_product()]] - code - tests/interval_test.cpp
+- [[exact_quotient()]] - code - tests/interval_test.cpp
+- [[exact_sqrt()]] - code - tests/interval_test.cpp
+- [[exact_sum()_1]] - code - tests/interval_test.cpp
+- [[interval_test.cpp]] - code - tests/interval_test.cpp
+- [[rounded_1]] - code - tests/interval_test.cpp
+- [[sign()]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 215]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 212]]
+- 7 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 361]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 313]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[FileSourceread_at()]] - degree 5, connects to 2 communities
-- [[MemorySourceread_at()]] - degree 5, connects to 2 communities
-- [[uint64_t_26]] - degree 3, connects to 1 community
+- [[interval_test.cpp]] - degree 20, connects to 5 communities
+- [[encloses()]] - degree 4, connects to 2 communities
+- [[Exact]] - degree 9, connects to 1 community
+- [[exact_product()]] - degree 4, connects to 1 community
+- [[exact_quotient()]] - degree 4, connects to 1 community

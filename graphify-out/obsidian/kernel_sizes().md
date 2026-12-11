@@ -30,7 +30,7 @@ inline Params kernel_sizes(const Graph& g, const Node& n) {
 
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
-- [[Node_6]] - `references` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
 - [[Params_3]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]

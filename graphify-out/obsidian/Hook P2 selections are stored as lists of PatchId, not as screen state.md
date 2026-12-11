@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4) › 3. Hooks: what each earlier item must leave in place
 > | Item | Hook | Used later by |
 > |---|---|---|
-> | P2 | Selections are stored in the project as lists of `PatchId`, not as screen state | Q2.3, Q4.2, Q5.1 |
+> | P2 | Every result carries a `PatchId`. Each imported solid has a face table with a geometric signature. The graph has a canonical text form | Q1.3 face selection, Q2.3 target faces, Q4.2, Q5.1 |
 
-Open in VS Code: [docs/PRODUCT_ROADMAP.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:103)
+Open in VS Code: [docs/PRODUCT_ROADMAP.md:122](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:122)
 <!-- context:end -->
 
 ## Connections

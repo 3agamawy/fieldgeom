@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 303
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-create()_1]] - code - src/api/formula_evaluator.h
-- [[dot-get()_3]] - code - src/api/gpu_evaluator.h
-- [[dot-load()_1]] - code - src/api/formula_evaluator.h
-- [[dot-use()_1]] - code - src/api/gpu_evaluator.h
-- [[CardEvaluator]] - code - src/api/gpu_evaluator.h
-- [[GpuEvaluatoruse()]] - code - src/api/gpu_evaluator.cpp
-- [[GpuUse_5]] - code
-- [[Scene_16]] - code
-- [[Scene_17]] - code
-- [[shared_ptr_21]] - code
-- [[string_81]] - code
+- [[Answer_1]] - code - include/fieldgeom/prim/formula.h
+- [[face_22]] - code - include/fieldgeom/prim/formula.h
+- [[gx_1]] - code - include/fieldgeom/prim/formula.h
+- [[gy_1]] - code - include/fieldgeom/prim/formula.h
+- [[gz_1]] - code - include/fieldgeom/prim/formula.h
+- [[hi_16]] - code - include/fieldgeom/prim/formula.h
+- [[lo_17]] - code - include/fieldgeom/prim/formula.h
+- [[state_8]] - code - include/fieldgeom/prim/formula.h
+- [[step_5]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 200]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 325]]
+- 3 edges to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 288]]
 
 ## Top bridge nodes
-- [[CardEvaluator]] - degree 8, connects to 6 communities
-- [[dot-create()_1]] - degree 9, connects to 4 communities
-- [[dot-get()_3]] - degree 9, connects to 4 communities
-- [[dot-load()_1]] - degree 5, connects to 4 communities
-- [[GpuEvaluatoruse()]] - degree 3, connects to 2 communities
+- [[Answer_1]] - degree 12, connects to 2 communities

@@ -34,6 +34,6 @@ struct JobProgress {
 - [[fraction]] - `defines` [EXTRACTED]
 - [[stage]] - `defines` [EXTRACTED]
 - [[state_10]] - `defines` [EXTRACTED]
-- [[string_78]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

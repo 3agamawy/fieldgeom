@@ -52,17 +52,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 11 edges to [[_COMMUNITY_Community 294]]
 - 10 edges to [[_COMMUNITY_Community 18]]
-- 10 edges to [[_COMMUNITY_Community 294]]
 - 7 edges to [[_COMMUNITY_Community 122]]
 - 5 edges to [[_COMMUNITY_Community 141]]
 - 5 edges to [[_COMMUNITY_Community 43]]
 - 5 edges to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 321]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 150]]
 

@@ -27,7 +27,7 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:82](vscode://file/C:/Users/3agamawy/fiel
 <!-- context:end -->
 
 ## Connections
-- [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
+- [[Phase 4 the CADCAM product, built last_1]] - `references` [EXTRACTED]
 - [[Q2.1 Setups (the stock may be the result of the previous setup)]] - `references` [EXTRACTED]
 - [[Q2.2 Tool library]] - `references` [EXTRACTED]
 - [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - `references` [EXTRACTED]

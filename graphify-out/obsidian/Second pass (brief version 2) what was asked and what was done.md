@@ -38,7 +38,7 @@ tags:
 > ---
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:25](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:25)
+Open in VS Code: [docs/refs/READING_LIST.md:26](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:26)
 <!-- context:end -->
 
 ## Connections

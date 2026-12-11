@@ -157,5 +157,6 @@ item. Update `docs/TASKS.md`, `docs/DECISIONS.md` (items 1, 3, 4), `docs/RUNBOOK
 
 ## Connections
 - [[Plan P6, hardening on real files]] - `contains` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_274

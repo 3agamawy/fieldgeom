@@ -34,7 +34,7 @@ FG_HOT std::uint32_t face_count(const Step& l) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 

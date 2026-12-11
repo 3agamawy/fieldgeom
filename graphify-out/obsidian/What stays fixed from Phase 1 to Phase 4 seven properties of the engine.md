@@ -15,21 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4)
-> **1. What stays fixed from Phase 1 to Phase 4**
->
-> These are the properties of the engine that the product is built on. Each is in
-> `docs/ARCHITECTURE.md`.
->
-> | Property | Where | Why the product needs it |
-> |---|---|---|
-> | One geometric model: the field graph | sections 3 to 5 | design, stock, tools, fixtures and machine parts are the same kind of object, so every query works on all of them |
-> | Every result has an error bound and a status | section 6 | simulation, collision and inspection results can be trusted or are marked as not certified |
-> | Identity on every result (`PatchId`) | section 9 | selecting faces, attaching dimensions, tracing a surface point to the move that cut it |
-> | Every change is a command, every state a revision | section 12.3 | undo and redo, history, scripts, later collaboration |
-> | Long work runs as cancellable jobs | section 12.2 | the interface never freezes |
-> | Clients contain no geometry code | section 2 | the Phase 1 viewer and the Phase 4 applications are different front ends of one engine |
-> | Importers, exporters and post-processors are plugins | sections 12.5, 14 | a new CAD format or a new controller is an addition, not a change |
->
+> **2026-12-10.** This page breaks down Phase 4 only. The whole plan, every phase and step in one
+> sequence, is in [[ROADMAP|ROADMAP.md]]. On that day you added 22 steps to it, #1 to #22. Two of
+> them stand in Phase 4 and are in section 2 below: #21 (derivatives by parameter, and boundary
+> integrals) and #22 (meshes with a certified tolerance, and selective STEP export). A step of
+> Phase 1.5 meets this page as well: #9 (scan read-outs by status, and coverage per face) prepares
+> Q5.3. Step #22 goes against one line of section 2 below, and that is asked back as question C8 in
+> `docs/OPEN_QUESTIONS.md`.
 
 Open in VS Code: [docs/PRODUCT_ROADMAP.md:10](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:10)
 <!-- context:end -->

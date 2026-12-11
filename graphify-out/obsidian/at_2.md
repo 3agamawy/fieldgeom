@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 111"
-location: "L288"
+community: "Community 116"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_116
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:288](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:288)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:66)
 
 ```cpp
-  float at[3];
+  Vec3 at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[QuickPlace]] - `defines` [EXTRACTED]
+- [[SurfacePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_116

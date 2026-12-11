@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 21
 ---
 
 # Community 94
 
-**Members:** 26 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,23 +22,18 @@ Where its members come from:
 - [[Cylinder_3]] - code - include/fieldgeom/brep/model.h
 - [[Ellipse]] - code - include/fieldgeom/brep/model.h
 - [[Extrusion]] - code - include/fieldgeom/brep/model.h
-- [[Face_38]] - code
 - [[Hyperbola]] - code - include/fieldgeom/brep/model.h
 - [[Line_7]] - code - include/fieldgeom/brep/model.h
-- [[Model_31]] - code
 - [[Parabola]] - code - include/fieldgeom/brep/model.h
 - [[Plane_6]] - code - include/fieldgeom/brep/model.h
 - [[Revolution]] - code - include/fieldgeom/brep/model.h
 - [[Sphere_3]] - code - include/fieldgeom/brep/model.h
-- [[Surface_27]] - code
 - [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
 - [[Torus_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
-- [[brepmodel.cpp]] - code - src/brep/model.cpp
-- [[is_exact()]] - code - include/fieldgeom/brep/model.h
-- [[is_exact()_1]] - code - src/brep/model.cpp
-- [[is_freeform()]] - code - src/brep/model.cpp
+- [[has_frame()]] - code - tests/reader_test.cpp
+- [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
 - [[to_string()_5]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -49,25 +44,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 80]]
 - 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 261]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 349]]
 
 ## Top bridge nodes
-- [[CurveKind]] - degree 19, connects to 10 communities
-- [[SurfaceKind]] - degree 18, connects to 7 communities
-- [[is_freeform()]] - degree 9, connects to 4 communities
-- [[is_exact()_1]] - degree 10, connects to 2 communities
-- [[brepmodel.cpp]] - degree 5, connects to 2 communities
+- [[CurveKind]] - degree 19, connects to 8 communities
+- [[SurfaceKind]] - degree 18, connects to 5 communities
+- [[to_string()_5]] - degree 4, connects to 2 communities
+- [[has_frame()]] - degree 4, connects to 2 communities
+- [[is_exact()_1]] - degree 3, connects to 1 community

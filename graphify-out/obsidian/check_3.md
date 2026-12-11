@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 170"
-location: "L40"
+community: "Community 95"
+location: "L447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_95
 ---
 
 # check
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:40)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:447](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:447)
 
 ```cpp
-  double stated_tolerance = -1.0;  // millimetres. Negative: the file states none
-  brep::ModelCheck check;          // topology and measured tolerance of each solid
+  std::size_t check = 20000;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Part]] - `defines` [EXTRACTED]
+- [[Settings_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_95

@@ -19,7 +19,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | S8 | **An importer cannot skip an entity silently: every instance is used, ignored by a stated rule, or reported, and the three counts must add up** | The brief's "never fail silently", enforced by a test instead of by care | Cheap |
+> | S3 | **The graph is an immutable value. An edit returns a new version** | No hidden state, safe to share across threads, old versions stay valid for diff and undo | Moderate |
 
 Open in VS Code: [docs/DECISIONS.md:100](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:100)
 <!-- context:end -->

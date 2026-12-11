@@ -15,9 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
-> The foot points of the five analytic surfaces have closed forms:
+> ```
+> distance(p, F) = the smaller of
+>     |p - q|  for each foot point q of S that lies inside F          (interior term)
+>     distance from p to each boundary edge of F                      (boundary term)
+> ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:296](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:296)
+Open in VS Code: [docs/ARCHITECTURE.md:295](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:295)
 <!-- context:end -->
 
 ## Connections

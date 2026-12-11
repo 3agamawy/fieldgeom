@@ -33,7 +33,7 @@ tags:
 >   ours needs a separate certification pass using interval evaluation over each triangle.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:1066](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:1066)
+Open in VS Code: [docs/refs/READING_LIST.md:1067](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:1067)
 <!-- context:end -->
 
 ## Connections

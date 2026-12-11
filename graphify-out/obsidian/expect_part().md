@@ -102,15 +102,15 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
 <!-- context:end -->
 
 ## Connections
-- [[Part_6]] - `references` [EXTRACTED]
-- [[TEST_P()_2]] - `calls` [EXTRACTED]
+- [[Part_8]] - `references` [EXTRACTED]
+- [[TEST_P()]] - `calls` [EXTRACTED]
 - [[XPart]] - `references` [EXTRACTED]
 - [[by_entity()]] - `calls` [EXTRACTED]
 - [[expect_geometry()]] - `calls` [EXTRACTED]
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `calls` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

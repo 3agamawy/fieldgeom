@@ -74,7 +74,7 @@ Bricks part_bricks(const Bricks& whole, int level, std::size_t part) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[can_split()]] - `calls` [EXTRACTED]
 - [[entry_of()]] - `calls` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
+- [[size_t_42]] - `references` [EXTRACTED]
 - [[split_bricks()]] - `calls` [EXTRACTED]
 - [[word_ends()]] - `calls` [EXTRACTED]
 

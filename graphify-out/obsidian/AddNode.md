@@ -26,8 +26,8 @@ struct AddNode {  // "graph.add_node": node.id is not used, the node gets the gr
 ## Connections
 - [[dot-operator()()_1]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
-- [[Node_12]] - `references` [EXTRACTED]
+- [[Node_14]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[node_11]] - `defines` [EXTRACTED]
+- [[node_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

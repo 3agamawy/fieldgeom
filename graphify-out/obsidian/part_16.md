@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 73"
-location: "L145"
+community: "Community 39"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_39
 ---
 
 # part
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:145)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:184](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:184)
 
 ```cpp
-  bool known = false;       // false: the patch does not belong to a solid of this scene
-  std::uint32_t part = 0;   // index into ImportResult::parts
+  VoteSum* part;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[Batch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_39

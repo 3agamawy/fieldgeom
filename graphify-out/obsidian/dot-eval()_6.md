@@ -34,9 +34,9 @@ in [[mesh_test.cpp]] · [tests/mesh_test.cpp:370](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[dot-eval()_3]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[Sample_15]] - `references` [EXTRACTED]
+- [[Sample_16]] - `references` [EXTRACTED]
 - [[SlowOnOneSide]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[span_15]] - `references` [EXTRACTED]
+- [[span_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

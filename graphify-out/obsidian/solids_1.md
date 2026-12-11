@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 100"
-location: "L48"
+community: "Community 113"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_113
 ---
 
 # solids
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:48)
+in [[report.cpp]] · [src/io/report.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:15)
 
 ```cpp
-  std::size_t solids = 0;
+  std::uint64_t solids = 0, shells = 0, closed_solids = 0, open_shells = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_3]] - `defines` [EXTRACTED]
+- [[Totals]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_113

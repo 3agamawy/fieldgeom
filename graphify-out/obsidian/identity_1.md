@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/face.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 290"
-location: "L25"
+community: "Community 27"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_27
 ---
 
 # identity
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:25)
+in [[compile.cpp]] · [src/compile/compile.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:77)
 
 ```cpp
   bool identity = true;
@@ -22,6 +22,6 @@ in [[face.cpp]] · [apps/service/face.cpp:25](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[ToModel]] - `defines` [EXTRACTED]
+- [[Context_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -26,7 +26,7 @@ std::string megabytes(std::uint64_t bytes) {
 ## Connections
 - [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[string_49]] - `references` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
+- [[uint64_t_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

@@ -15,9 +15,10 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
+>
 > The positions that need your approval, each explained in the section named.
 
-Open in VS Code: [docs/ARCHITECTURE.md:43](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:43)
+Open in VS Code: [docs/ARCHITECTURE.md:46](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:46)
 <!-- context:end -->
 
 ## Connections

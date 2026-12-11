@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 318"
-location: "L190"
+community: "Community 308"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_308
 ---
 
 # stretch
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:190](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:190)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:260](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:260)
 
 ```cpp
-  R rho;      // from the axis, or from the centre of a sphere
-  R stretch;  // how much an error across the axis grows on the way to the surface
+  float off;      // the distance along n
+  float sense;    // +1: n points out of the solid. -1: into it
+  float stretch;  // how much a small error across an axis grows on the way to the surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FootT]] - `defines` [EXTRACTED]
+- [[FootF]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_318
+#graphify/code #graphify/EXTRACTED #community/Community_308

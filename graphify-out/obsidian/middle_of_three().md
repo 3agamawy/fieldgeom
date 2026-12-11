@@ -28,7 +28,7 @@ double middle_of_three(const Work& work) {
 
 ## Connections
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
-- [[main()_4]] - `calls` [EXTRACTED]
+- [[main()_3]] - `calls` [EXTRACTED]
 - [[once()]] - `calls` [EXTRACTED]
 - [[processor()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 204"
+community: "Community 36"
 location: "L210"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_36
 ---
 
 # Building on Windows with tools/build.ps1
@@ -19,7 +19,7 @@ tags:
 > Windows with Visual Studio Build Tools 2022 (MSVC, with CMake, Ninja and clang-cl). The script
 > loads the compiler environment itself:
 
-Open in VS Code: [README.md:309](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:309)
+Open in VS Code: [README.md:520](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:520)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [README.md:309](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_36

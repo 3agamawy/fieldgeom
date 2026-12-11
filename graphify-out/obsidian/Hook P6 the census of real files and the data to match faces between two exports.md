@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4) › 3. Hooks: what each earlier item must leave in place
 > | Item | Hook | Used later by |
 > |---|---|---|
-> | P6 | The census of your real files, and the data needed to match faces between two exports of the same part | Q1.5, re-import of revised designs under existing toolpaths |
+> | P5 | B-spline faces become evaluated faces, so real parts are complete | Q2 on real customer parts |
 
-Open in VS Code: [docs/PRODUCT_ROADMAP.md:107](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:107)
+Open in VS Code: [docs/PRODUCT_ROADMAP.md:126](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:126)
 <!-- context:end -->
 
 ## Connections

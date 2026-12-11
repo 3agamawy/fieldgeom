@@ -36,8 +36,8 @@ in [[service.cpp]] · [apps/service/service.cpp:47](vscode://file/C:/Users/3agam
 - [[dot-solid()_2]] - `calls` [EXTRACTED]
 - [[Refused_2]] - `method` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[number()_1]] - `calls` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

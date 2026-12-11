@@ -120,7 +120,7 @@ class Reader {
 - [[node_lines_]] - `defines` [EXTRACTED]
 - [[ok_]] - `defines` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

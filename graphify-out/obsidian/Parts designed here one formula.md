@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FINGERPRINT.md"
 type: "document"
-community: "Community 229"
+community: "Community 84"
 location: "L68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/Community_84
 ---
 
 # Parts designed here: one formula
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FINGERPRINT_4|docs/reports/FINGERPRINT.md]] › The fingerprint of a part
+> [!quote] `docs/reports/FINGERPRINT.md` › The fingerprint of a part
 > **Parts designed here: one formula**
 >
 > A shape file is a field from the start, so nothing has to be worked out (U32). `fg fingerprint
@@ -50,4 +50,4 @@ Open in VS Code: [docs/reports/FINGERPRINT.md:68](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[The fingerprint of a part]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_229
+#graphify/document #graphify/EXTRACTED #community/Community_84

@@ -20,10 +20,10 @@ Where its members come from:
 - [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - rationale - docs/DECISIONS.md
 - [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - rationale - docs/DECISIONS.md
 - [[F18 the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess]] - rationale - docs/DECISIONS.md
-- [[Scene_6]] - code
+- [[Scene_7]] - code
 - [[Slices]] - code - apps/fg/view.h
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - concept - apps/fg/view_page.html
-- [[Surface_7]] - code
+- [[Surface_8]] - code
 - [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - concept - apps/fg/view_page.html
 - [[base64()]] - code - apps/fg/view_slices.cpp
 - [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
@@ -35,10 +35,10 @@ Where its members come from:
 - [[put_f32()]] - code - apps/fg/view_slices.cpp
 - [[put_f32_up()]] - code - apps/fg/view_slices.cpp
 - [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_5]] - code
+- [[shared_ptr_6]] - code
 - [[string_21]] - code
 - [[string_22]] - code
-- [[vector_20]] - code
+- [[vector_24]] - code
 - [[vector()_1]] - code - apps/fg/view_slices.cpp
 - [[view_slices.cpp]] - code - apps/fg/view_slices.cpp
 - [[view_slices_json()]] - code - apps/fg/view_slices.cpp
@@ -52,24 +52,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 280]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 321]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[view_slices.cpp]] - degree 21, connects to 5 communities
+- [[view_slices.cpp]] - degree 21, connects to 7 communities
 - [[view_slices_json()]] - degree 18, connects to 5 communities
 - [[Slices]] - degree 10, connects to 3 communities
 - [[patch_json()]] - degree 6, connects to 3 communities

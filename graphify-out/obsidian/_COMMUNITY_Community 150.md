@@ -27,10 +27,10 @@ Where its members come from:
 - [[load_model()]] - code - apps/fg/model.cpp
 - [[overlap_check]] - code - include/fieldgeom/api/engine.h
 - [[overlap_check()]] - code - apps/fg/model.cpp
-- [[string_24]] - code
+- [[string_26]] - code
 - [[text_of()_2]] - code - apps/fg/model.cpp
 - [[threads]] - code - include/fieldgeom/api/engine.h
-- [[vector_26]] - code
+- [[vector_27]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,22 +40,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 88]]
-- 5 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 212]]
+- 2 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 293]]
 - 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 309]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 280]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[load_model()]] - degree 12, connects to 6 communities
-- [[EngineConfig]] - degree 10, connects to 3 communities
+- [[load_model()]] - degree 12, connects to 7 communities
+- [[EngineConfig]] - degree 10, connects to 4 communities
 - [[OverlapCheck]] - degree 7, connects to 3 communities
 - [[edited()]] - degree 7, connects to 3 communities
 - [[overlap_check()]] - degree 5, connects to 3 communities

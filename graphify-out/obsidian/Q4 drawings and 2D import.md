@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 9"
+community: "Community 2"
 location: "L84"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_2
 ---
 
 # Q4: drawings and 2D import
@@ -28,10 +28,10 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:84](vscode://file/C:/Users/3agamawy/fiel
 
 ## Connections
 - [[Drawing generation views from patch-id changes, sections as 2D fields, dimensions attached by PatchId]] - `references` [INFERRED]
-- [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
+- [[Phase 4 the CADCAM product, built last_1]] - `references` [EXTRACTED]
 - [[Q4.1 Views and sections]] - `references` [EXTRACTED]
 - [[Q4.2 Dimensions and annotations]] - `references` [EXTRACTED]
 - [[Q4.3 Drawing output (DXF and PDF)]] - `references` [EXTRACTED]
 - [[Q4.4 DXF, DWG and PDF import]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_9
+#graphify/concept #graphify/EXTRACTED #community/Community_2

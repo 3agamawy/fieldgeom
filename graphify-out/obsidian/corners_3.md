@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 177"
+community: "Community 301"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_301
 ---
 
 # corners
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:48)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:48)
 
 ```cpp
-  std::vector<Vec3> corners;
+  double grow = 0.0;       // refining the octree until no cell can hide anything
+  double crossings = 0.0;  // where the surface crosses the edges of the cells
+  double corners = 0.0;    // a corner in each cell
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Profile]] - `defines` [EXTRACTED]
+- [[SurfaceTimes]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_301

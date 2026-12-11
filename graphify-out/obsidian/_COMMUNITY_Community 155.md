@@ -35,7 +35,7 @@ Where its members come from:
 - [[e_1]] - code - src/brep/patch_trim.cpp
 - [[f_1]] - code - src/brep/patch_trim.cpp
 - [[function_2]] - code
-- [[g_2]] - code - src/brep/patch_trim.cpp
+- [[g_1]] - code - src/brep/patch_trim.cpp
 - [[hi_]] - code - src/brep/patch_trim.cpp
 - [[lo_]] - code - src/brep/patch_trim.cpp
 - [[near_]] - code - src/brep/patch_trim.cpp
@@ -44,10 +44,10 @@ Where its members come from:
 - [[point_]] - code - src/brep/patch_trim.cpp
 - [[samples_]] - code - src/brep/patch_trim.cpp
 - [[sense_]] - code - src/brep/patch_trim.cpp
-- [[span_7]] - code
-- [[steps]] - code - include/fieldgeom/brep/patch.h
+- [[span_5]] - code
+- [[steps_1]] - code - include/fieldgeom/brep/patch.h
 - [[t]] - code - src/brep/patch_trim.cpp
-- [[vector_30]] - code
+- [[vector_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,8 +59,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_Community 56]]
 - 4 edges to [[_COMMUNITY_Community 322]]
-- 2 edges to [[_COMMUNITY_Community 321]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[dot-at_side()]] - degree 6, connects to 3 communities

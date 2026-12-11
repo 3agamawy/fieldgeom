@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 10"
+community: "Community 149"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_149
 ---
 
 # Reader::is()
@@ -32,8 +32,8 @@ bool Reader::is(Inst i, Ent e) const {
 - [[dot-is_a()]] - `calls` [INFERRED]
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[Ent]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_149

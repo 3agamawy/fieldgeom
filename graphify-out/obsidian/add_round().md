@@ -36,11 +36,11 @@ void add_round(CurveKind kind, const Frame3& f, double a, double b, const Box3& 
 - [[Frame3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
-- [[grown()_3]] - `calls` [EXTRACTED]
+- [[grown()_2]] - `calls` [EXTRACTED]
 - [[holds()_1]] - `calls` [EXTRACTED]
 - [[meet()_1]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[vector_114]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

@@ -26,6 +26,6 @@ def fetch(url: str) -> tuple[bytes, str, str]:
 
 ## Connections
 - [[fetch_refs.py]] - `contains` [EXTRACTED]
-- [[main()_13]] - `calls` [EXTRACTED]
+- [[main()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_64

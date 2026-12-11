@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 173"
+community: "Community 84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_84
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 318 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 341 lines
 
 Recent commits:
 
+- 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
+- 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-10 · `96a9aa885` · docs: the reports of P6 and of the viewer's marks (P4)
 - 2026-12-10 · `bf23d964c` · GPU: building the bricks takes half the memory it took
 - 2026-12-10 · `408a338ec` · docs: the overlap check's load times, measured again on a quiet computer
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
-- 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
-- 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
-- and 32 earlier
+- and 34 earlier
 
 ### Full text
 
@@ -75,6 +75,11 @@ From brief version 2, section 10, unless another source is named.
 | U31 | **The four marks for the fingerprint, agreed on 2026-12-07.** 1. The same part, moved or turned, gives the same one. 2. A change of 0.001 mm or more gives another one, and so does a mirrored part. 3. The equation gives the engine's distances within 0.001 mm. 4. A part with faces that are not evaluated is marked as incomplete. Report: `reports/FINGERPRINT.md` |
 | U32 | **A part that is designed here gives its field as one formula, straight from the design and without a STEP file, 2026-12-07.** The viewer shows it. STEP files, where the formula has to be worked out from the faces, come after |
 | U33 | **The engine may work out the faces, edges and corners of a part that is designed here, 2026-12-07.** Chosen over a second GPU engine that works on the formula alone. The formula stays the design. The table is made from it, made again after every change, only read, and never healed: where it cannot be made, the engine says so and gives the marked bounds it gives today. So it is no B-rep modeling tool, which the brief rules out |
+| U34 | **22 steps added to the plan, 2026-12-10** (#1 to #22 in [[ROADMAP\|ROADMAP.md]]). You gave the steps, their phases (1, 1.5, 2, 3 and 4), the approaches ruled out (X1 to X8 below) and the references ([[REFERENCES_1\|REFERENCES.md]]) in one message, as a pass over the documents only. I take the steps as planned: none is started, and each still has its pass marks confirmed with you first. Two go beyond brief section 6 and U29: the second half of step #17 (cutting force, deflection, chatter) and step #22 (STEP export). I take them as your later word and ask both back as question C8 in [[docsOPEN_QUESTIONS\|OPEN_QUESTIONS.md]]. They are steps of the one plan, not a plan beside it (U38) |
+| U35 | **Measured and planned are never mixed, and prior art is credited, 2026-12-10.** Every document keeps "Implemented & Measured" apart from "Planned / Roadmap (Modelled, not yet measured)". The README says where fieldgeom sits next to other systems, with the four points you gave, a comparison table and a paragraph of credit. Written with two limits of mine: under each point, what is built and what is planned are stated separately, and the rows about other systems say only what their public pages show, because the review of libfive and nTop is still owed (`OPEN_QUESTIONS.md`, D3). Where your text and a report or a public page differed, the report or the page was followed, and [[REFERENCES_1\|REFERENCES.md]] lists those places |
+| U36 | **Steps #1 to #7 run in Phase 1, before the GATE 1 review, 2026-12-10.** Your words: "any items stated in phase 1 should run in phase 1 ie before the gate" (`OPEN_QUESTIONS.md`, B17). I had recommended the review first. GATE 1 now comes after P6 and after steps #1 to #7 ([[ROADMAP\|ROADMAP.md]]). As for every step of the plan, the pass marks of each are confirmed with you before it starts, and step #1 gets a spec of its own first |
+| U37 | **The licence is set aside, 2026-12-10.** Your words: "not sure disregard for now, but notify me if it comes up again" (`OPEN_QUESTIONS.md`, C9). No `LICENSE` file is added and U13 stands. The rest of step #7 does not wait for it. I raise it again when something makes it matter: when step #7 is otherwise done, when someone asks to reuse or contribute code, or when a dependency's licence constrains ours |
+| U38 | **The roadmap is the project's one plan, 2026-12-10.** I had written the 22 steps of U34 as a roadmap beside the plan: a section of their own in the README, a list of their own at the end of `TASKS.md`, a table of their own for their sources. Your words: "all this should be set as one continous section of phases and steps, the original tasks plus the new additions", "you are treating the roadmap as some other part of the project it is not", "those new papers should just be added to the full list not a new table", and then "anything that was originally mentioned completed/not yet completed still holds, its an addition". So the README has one section with every phase and step in order, [[ROADMAP\|ROADMAP.md]] holds the brief's steps and the added ones in one sequence, `TASKS.md` lists them in its phase lists, and the nine sources are rows of the one reference list and entries of the one reading list. Nothing that the plan held before is dropped or changed. The rule from here on: an addition goes into the list, table or section that already exists, at its place, and never into a separate one. Mine, and open with you (`OPEN_QUESTIONS.md`, B17): where the added steps stand among the brief's steps in Phases 2 to 4, which I ordered by what each needs, and Gate G1 at the end of Phase 2 |
 
 ##### Tooling
 
@@ -349,6 +354,24 @@ commercial licence.
 | G56 | **In a union, as of an assembly, the reference asks first the solid whose box is nearest, and then only those whose box is not certainly farther** (`src/eval/reference.cpp`, item 6). Only of solids that are closed, with every face evaluated and not passing through themselves | It asked every placed solid at every point, so a cut through five parts took 19 s. No bit of an answer changes, and a test compares them | Cheap: `EvalOptions::every_solid` |
 | G57 | **The GPU's code is compiled once with and once without what freeform faces need** (`kPatches`, item 7) | In one kernel it made parts without such faces 14 to 32% slower in whole answers, though they never ran it | Cheap: one template parameter |
 | G58 | **Where the processor answers a drawing, a piece of a question takes points from all over it, and the first piece is small** (`src/mesh/surface.cpp`, item 7) | Points that take long lie together, so one piece could hold thousands of them and the bar stood still. With the GPU the order stays, because spreading the points made drawings up to 13% slower | Cheap |
+
+##### Approaches ruled out, 2026-12-10 ([[ROADMAP|ROADMAP.md]])
+
+Given by you with the 22 added steps (U34), so that later work does not bring back a known way to fail.
+None of these was built and then removed. Where a row holds a figure, it says whether the figure is
+arithmetic or an estimate. None is a measurement of ours. The same list, in short, is in
+[[docsARCHITECTURE|ARCHITECTURE.md]], section 17.
+
+| # | Decision | Why | Cost to undo |
+|---|---|---|---|
+| X1 | **The live view is not made by warping depth images in 2D, and whole frames are not streamed to the page for it.** Turning and cutting the view come from surface witnesses in object space (Plan B) or from direct evaluation of the field (Plan A), whichever step #8 measures as better | A frame of 1,920 by 1,080 pixels with colour (4 bytes), float32 depth (4) and a face id (4) is 24.9 MB. At 60 frames a second that is 1.49 GB a second through the read-back from the GPU and the local connection. Without the id it is 1.00 GB a second, and with a 64-bit id 1.99 GB. This is arithmetic, not a measurement. Frames then arrive unevenly. And where a surface comes into view that no rendered frame holds, a warped image stretches like a rubber sheet, which shows on the rim of every bore. Mark, McMillan and Bishop 1997 name this artefact themselves, give remedies for it and call their result an approximation (read on 2026-12-10, `refs/READING_LIST.md`). Witnesses and direct evaluation keep outlines sharp | Cheap: nothing is built |
+| X2 | **A vendor's fluted 3D tool model is never subtracted from the stock of a spinning tool.** The tool is spun about its axis into envelopes in `(r, z)`, one for what cuts and one for what does not, and joined with a presetter's silhouette (step #13). The raw 3D solid is kept for tools that do not spin (step #17) | A tool that spins removes its solid of revolution. A fluted solid that stands still leaves helical ridges in the simulated stock that no real cut leaves. It also spends the GPU on coolant holes and clamp screws that never cut: about 50 times the work for a model of 200 to 800 faces, by your estimate, which was not measured here. The spun envelope is quicker, and it is exact for a spinning tool | Cheap: nothing is built |
+| X3 | **A step of sphere tracing is made safe by a bound that holds over the whole step, never by the size of the gradient at one point** | Where the field underestimates the distance (a rate of change of at most 1), marching slows down and cannot overshoot. Where the rate is above 1 it overshoots. The gradient at one point says nothing about a spike further along the ray. Only a range over the segment, by intervals or affine arithmetic, certifies the step. Today's ray already steps by what the field certifies as free (`query/query.h`): of 2,000 rays none went through a wall (`reports/P4.md`, mark 44). Sharp and Jacobson 2022 step along a ray in the same way, only when a range over the whole step excludes zero (read on 2026-12-10) | Costly to weaken: a ray could pass through a wall |
+| X4 | **No Hessian is carried through the whole tree on the GPU.** Curvature is read in closed form on the analytic leaf that wins, a second-order jet is worked out only at a hit point on a blend or a freeform face, and creases are found where the `Face ID` changes (step #10) | Ten to twenty more floats for every value do not fit the registers of a GPU thread and spill to memory (your estimate, not measured here). On a plane, a cylinder, a cone, a sphere or a torus the closed form costs almost nothing | Cheap |
+| X5 | **No third derivatives of the field in space** | They jump across the knots of a cubic B-spline and across the seam of a fillet that is only tangent-continuous. Where a feature ends is already known exactly from the change of `Face ID` | Cheap |
+| X6 | **Holes are not counted by integrating Gaussian curvature over smooth faces (Gauss-Bonnet)** | On planes, cylinders and cones the Gaussian curvature is zero everywhere inside the face. All the curvature of such a part sits in its edges and corners, so the integral over its faces is zero with or without a drilled hole | Cheap |
+| X7 | **No integrals over voxels with a smoothed step (a sigmoid in place of inside and outside)** | The smoothing adds a bias at the boundary that depends on its width, and that bias is not small against the tolerances asked for here (not measured here). Volume and mass come from an octree pruned by intervals, with the divergence theorem (step #16), and sensitivities from integrals over the surface `f = 0` (step #21) | Cheap |
+| X8 | **No neural network stands in for the field** | Its weights give no bound of micrometres, round off sharp edges and hold no `Face ID`. Papers on neural fields stay in the reading list as sources of ideas. One of them, Müller and others 2022, reports a grainy surface on its own learned distance functions (read on 2026-12-10) | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -356,9 +379,11 @@ commercial licence.
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
+- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_173
+#graphify/document #graphify/EXTRACTED #community/Community_84

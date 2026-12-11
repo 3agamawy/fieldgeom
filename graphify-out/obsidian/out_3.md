@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 120"
-location: "L127"
+community: "Community 20"
+location: "L625"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_20
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:127)
+in [[table.cpp]] · [src/boundary/table.cpp:625](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:625)
 
 ```cpp
-  float lowest, nearest, in, out, tau;
+    bool out = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[VoteSum]] - `defines` [EXTRACTED]
+- [[Face_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_20

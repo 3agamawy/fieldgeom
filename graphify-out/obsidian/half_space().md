@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 146"
+community: "Community 178"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_178
 ---
 
 # half_space()
@@ -31,4 +31,4 @@ inline NodeId half_space(Graph& g, Vec3 at, Vec3 normal) {
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_178

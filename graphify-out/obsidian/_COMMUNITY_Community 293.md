@@ -17,8 +17,8 @@ Where its members come from:
 - [[MemoryUse]] - code - include/fieldgeom/api/engine.h
 - [[allowed]] - code - include/fieldgeom/api/engine.h
 - [[from_4]] - code - include/fieldgeom/api/engine.h
-- [[string_78]] - code
-- [[uint64_t_30]] - code
+- [[string_76]] - code
+- [[uint64_t_26]] - code
 - [[used_4]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
@@ -36,6 +36,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 189]]
 
 ## Top bridge nodes
-- [[uint64_t_30]] - degree 4, connects to 3 communities
-- [[string_78]] - degree 3, connects to 2 communities
+- [[uint64_t_26]] - degree 4, connects to 3 communities
+- [[string_76]] - degree 3, connects to 2 communities
 - [[MemoryUse]] - degree 6, connects to 1 community

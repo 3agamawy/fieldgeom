@@ -1,12 +1,12 @@
 ---
-source_file: "tools/extract_ref_text.py"
+source_file: "bench/census.cpp"
 type: "code"
-community: "Community 64"
-location: "L22"
+community: "Community 92"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_92
 ---
 
 # main()
@@ -14,42 +14,95 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[extract_ref_text.py]] · [tools/extract_ref_text.py:22](vscode://file/C:/Users/3agamawy/fieldgeom/tools/extract_ref_text.py:22)
+in [[census.cpp]] · [bench/census.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:38)
 
-```python
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--only", default="")
-    args = ap.parse_args()
-    OUT.mkdir(parents=True, exist_ok=True)
-    for pdf in sorted(REFS.glob("*.pdf")):
-        if args.only and args.only.lower() not in pdf.name.lower():
-            continue
-        dest = OUT / (pdf.stem + ".txt")
-        if dest.exists() and dest.stat().st_mtime >= pdf.stat().st_mtime:
-            continue
-        try:
-            reader = PdfReader(str(pdf))
-            parts = []
-            for i, page in enumerate(reader.pages, start=1):
-                try:
-                    text = page.extract_text() or ""
-                except Exception as e:  # noqa: BLE001
-                    text = f"[page {i}: extraction failed: {e}]"
-                parts.append(f"\n===== page {i} =====\n{text}")
-            body = "".join(parts)
-            dest.write_text(body, encoding="utf-8", errors="replace")
-            title = (reader.metadata.title if reader.metadata else None) or ""
-            print(f"{pdf.name}: {len(reader.pages)} pages, {len(body)} chars, title={title!r}")
-        except Exception as e:  # noqa: BLE001
-            print(f"{pdf.name}: FAILED {type(e).__name__}: {e}")
-    return 0
+```cpp
+int main(int argc, char** argv) {
+  fg::api::EngineConfig config;
+  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
+  config.threads = std::min(8U, all > 4 ? all - 4 : 1U);
+  std::vector<std::string> files;
+  for (int i = 1; i < argc; ++i) {
+    const std::string arg = argv[i];
+    if (arg == "--overlap-check" && i + 1 < argc) {
+      const std::string way = argv[++i];
+      if (way != "all" && way != "freeform") {
+        std::fputs("--overlap-check takes all or freeform\n", stderr);
+        return 1;
+      }
+      config.overlap_check =
+          way == "all" ? fg::brep::OverlapCheck::All : fg::brep::OverlapCheck::Freeform;
+    } else if (arg == "--threads" && i + 1 < argc) {
+      config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[++i])));
+    } else if (arg == "--list" && i + 1 < argc) {
+      std::ifstream in(argv[++i]);
+      for (std::string line; std::getline(in, line);) {
+        if (!line.empty() && line.back() == '\r') line.pop_back();
+        if (!line.empty()) files.push_back(line);
+      }
+    } else if (!arg.empty() && arg[0] == '-') {
+      std::fputs(
+          "fg_census [--overlap-check all|freeform] [--threads n] [--list file] <file> ...\n",
+          stderr);
+      return 1;
+    } else {
+      files.push_back(arg);
+    }
+  }
+  const auto engine = fg::api::Engine::create(config);
+  std::map<std::string, Kind> kinds;
+  std::map<std::string, std::uint64_t> codes;  // files with each diagnostic code
+  int failed = 0;
+  for (std::size_t k = 0; k < files.size(); ++k) {
+    const Clock::time_point start = Clock::now();
+    const auto load = engine->load_file(files[k]);
+    const fg::api::JobState state = load->wait();
+    const double seconds = since(start);
+    if (state != fg::api::JobState::Succeeded) {
+      std::printf("file %zu | %s | failed | %.3f s | %s\n", k + 1, files[k].c_str(), seconds,
+                  load->failure().c_str());
+      ++failed;
+      continue;
+    }
+    const auto scene = load->scene();
+    std::size_t faces = 0;
+    std::size_t crossing = 0;
+    std::size_t freeform = 0;
+    for (const fg::api::SceneSolid& s : scene->solids) {
+      faces += s.set->info().faces;
+      crossing += s.set->info().crossing ? 1 : 0;
+      freeform += s.set->info().freeform != 0 ? 1 : 0;
+    }
+    std::map<std::string, int> here;
+    for (const fg::Diagnostic& d : scene->diagnostics.items()) {
+      here[d.code] += 1;
+      // Where the surface was found to pass through itself, to be checked (plans/P6.md, item 4).
+      if (d.code == "face_set.crossing") {
+        std::printf("crossing | file %zu | %s\n", k + 1, d.message.c_str());
+      }
+    }
+    for (const fg::Diagnostic& d : scene->import.diagnostics.items()) here[d.code] += 1;
+    std::string list;
+    for (const auto& [code, n] : here) {
+      codes[code] += 1;
+      list += " " + code + "=" + std::to_string(n);
+    }
+    for (const fg::io::CensusEntry& e : scene->import.census) {
+      Kind& kind = kinds[e.type];
+      kind.treatment = fg::io::to_string(e.treatment);
+      kind.files += 1;
+      kind.count += e.count;
+      kind.used += e.used;
+      kind.ignored += e.ignored;
+      kind.reported += e.reported;
+    }
+    std::printf(
 ```
+*… 20 more lines: [bench/census.cpp:38-137](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:38)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-e()]] - `indirect_call` [INFERRED]
-- [[argparse]] - `calls` [EXTRACTED]
-- [[extract_ref_text.py]] - `contains` [EXTRACTED]
+- [[census.cpp]] - `contains` [EXTRACTED]
+- [[since()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_92

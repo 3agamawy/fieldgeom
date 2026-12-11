@@ -32,8 +32,8 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[formula_10]] - `calls` [EXTRACTED]
 - [[known()]] - `calls` [EXTRACTED]
 - [[load()_1]] - `calls` [EXTRACTED]
-- [[normal_4]] - `calls` [INFERRED]
+- [[normal_6]] - `calls` [INFERRED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()_1]] - `calls` [EXTRACTED]
+- [[walk()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_315

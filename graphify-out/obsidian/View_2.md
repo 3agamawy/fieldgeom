@@ -28,16 +28,16 @@ struct View {
 <!-- context:end -->
 
 ## Connections
-- [[Node_17]] - `references` [EXTRACTED]
+- [[Node_19]] - `references` [EXTRACTED]
 - [[Piece_8]] - `references` [EXTRACTED]
 - [[Side_14]] - `references` [EXTRACTED]
 - [[SideNode]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
-- [[ask()_2]] - `references` [EXTRACTED]
+- [[ask()_3]] - `references` [EXTRACTED]
 - [[centre_4]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[inside()_3]] - `references` [EXTRACTED]
-- [[look()_1]] - `references` [EXTRACTED]
+- [[look()]] - `references` [EXTRACTED]
 - [[nodes_4]] - `defines` [EXTRACTED]
 - [[pieces_5]] - `defines` [EXTRACTED]
 - [[side_nodes_1]] - `defines` [EXTRACTED]

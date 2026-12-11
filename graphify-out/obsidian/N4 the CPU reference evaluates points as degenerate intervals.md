@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N3 | **Intervals round outward with `nextafter`. The rounding mode is never changed** | No hidden global state, safe with threads and optimizers. Costs at most one extra unit in the last place per operation | Cheap, it is inside one class |
 
-Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:109)
+Open in VS Code: [docs/DECISIONS.md:114](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:114)
 <!-- context:end -->
 
 ## Connections

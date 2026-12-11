@@ -182,5 +182,6 @@ processor.
 
 ## Connections
 - [[Freeform faces on the GPU]] - `contains` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_351

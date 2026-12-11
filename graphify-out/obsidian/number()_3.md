@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 130"
-location: "L35"
+community: "Community 22"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_22
 ---
 
 # number()
@@ -14,23 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:35)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:197)
 
 ```cpp
-// A finite number that is the whole of `text`.
-bool number(std::string_view text, double& out) {
-  if (!text.empty() && text.front() == '+') text.remove_prefix(1);
-  if (text.empty()) return false;
-  const auto r = std::from_chars(text.data(), text.data() + text.size(), out);
-  return r.ec == std::errc() && r.ptr == text.data() + text.size() && std::isfinite(out);
+std::string number(double x) {
+  char buffer[40];
+  std::snprintf(buffer, sizeof buffer, "%.17g", x);
+  return buffer;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[probe()_1]] - `calls` [EXTRACTED]
-- [[probe.cpp]] - `contains` [EXTRACTED]
-- [[read_points()]] - `calls` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
+- [[primitive.cpp]] - `contains` [EXTRACTED]
+- [[size_error()]] - `calls` [EXTRACTED]
+- [[string_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_22

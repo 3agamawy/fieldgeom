@@ -24,6 +24,6 @@ std::size_t GpuEvaluator::batch() const { return std::size_t{1} << 18; }
 ## Connections
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[size_t_23]] - `references` [EXTRACTED]
+- [[size_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

@@ -727,7 +727,7 @@ Recent commits:
 - [[distance_to()]] - `contains` [EXTRACTED]
 - [[join_vertices()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[number()_1]] - `contains` [EXTRACTED]
+- [[number()]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[parameter_of()]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]

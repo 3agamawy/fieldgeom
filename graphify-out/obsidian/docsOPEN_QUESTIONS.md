@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 459 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 552 lines
 
 Recent commits:
 
+- 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
+- 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-10 · `7d8a50b7c` · bench: fg_face_work counts the work of a drawing by kind of face; open question A11
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
-- 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
-- 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
-- and 22 earlier
+- and 24 earlier
 
 ### Full text
 
@@ -396,6 +396,36 @@ engine without a GPU, or with `--no-gpu`, asks the reference about every point. 
 engine not to depend on where the GPU runs (C1). An evaluator on the bricks of the processor would
 close that.
 
+**B17. The 22 steps you added to the plan on 2026-12-10: their order, and what each needs from
+you.** They are steps #1 to #22 of `ROADMAP.md` (`DECISIONS.md`, U34 and U38). None is started.
+Before any of them starts, its pass marks are explained and confirmed with you, as for every step
+of the plan. What is open now:
+
+- **When steps #1 to #7 run. Answered on 2026-12-10: in Phase 1, before the gate** (`DECISIONS.md`,
+  U36). I had recommended the Gate 1 review first. Within the seven, my proposal is #1 and #5
+  first, because the binary form of an identity and the shape file are the two contracts that
+  everything later will depend on. #2, #3, #4, #6 and #7 can follow in any order.
+- **Where the added steps stand among the brief's steps in Phases 2 to 4.** You gave the phase of
+  each. Inside a phase I ordered them by what each needs (`ROADMAP.md`, "All steps in order"):
+  C1, C2, C3, #13, #14, C4, #15, #16, #17 in Phase 2; M4, #18, #19, M5, M6, M7, #20 in Phase 3; Q1
+  to Q5, #21, #22 in Phase 4. This is a proposal. It costs nothing to change until a phase starts,
+  and it is confirmed with you then.
+- **Gate G1.** The brief places the thesis check right after C4. I have listed it at the end of
+  Phase 2, after #13 to #17, by your rule for Phase 1 that the steps of a phase run before its
+  gate (U36). If it should run right after C4, so that the check comes before the work of #15 to
+  #17, say so and I move it.
+- **Step #1, the provenance record.** The widths of its four fields and how today's
+  `(node, face, instance)` maps into them. Expensive to undo once saved selections and the service
+  hold it, so it gets a spec of its own for you to approve.
+- **Step #3, CI.** Which service runs the Linux build. Nothing private can reach it, because sample
+  files are never in the repository.
+- **Step #8, the live surface.** On which GPU the two plans are measured (the GTX 1080 here, or the
+  one a customer would have), and what counts as a pass for the time from an edit to the picture.
+- **Step #13, the tool twin.** Two files of yours would be needed: a vendor's STEP of a tool with
+  its holder, and what your presetter exports for the same tool. Both would be private and stay on
+  this computer (U16).
+- **The open points of P6** (A11) come before all of this or beside it, as you choose.
+
 ##### C. Product questions that do not block Phase 1
 
 **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
@@ -431,6 +461,8 @@ needed now.
   as STEP from there. A script did that for the RC chassis with CadQuery (Open CASCADE), outside
   the repo, and the two agreed at 20,000 points. A product route of that kind would change the
   brief's rule and is your decision, at the latest before Q1.
+- 2026-12-10: the plan now holds STEP export as step #22, which you added that day, written by the
+  engine itself and without an outside kernel. Whether that changes the brief's rule is question C8.
 
 **C3. NanoVDB licence (the brief asked for a report before anything is built on it).** The OpenVDB
 repository, which contains NanoVDB, carries the Apache License 2.0, read from the repository on
@@ -465,6 +497,32 @@ was answered on 2026-12-07 (`DECISIONS.md`, U27 to U29).
 exports again, entity ids change. Whether faces can be matched by names in the file depends on the
 exporting system (question A2). I will report what your files contain after P6.
 
+**C8. Two of the steps you added on 2026-12-10 go against the brief. Please confirm each.** Brief
+section 6 says "Not planned at all: STEP export, B-rep modeling operations, a B-rep kernel, force
+and wear physics, error compensation, controller firmware". The 22 steps you added have both of
+these. I have written them into `ROADMAP.md` as you gave them and marked them there. Neither is
+started, and neither starts before you confirm it in so many words.
+
+- **Step #22, selective analytic STEP export (Phase 4).** What it means: a design made here could
+  leave as a STEP file with real faces, where today it can leave only as a mesh, a drawing or a
+  toolpath (C2). The loops of the faces would be rebuilt when the file is written, by tracing where
+  fields meet (M5), and nothing is modelled on them, so the rule against a B-rep kernel is not
+  touched. If you say yes: brief section 6 and `PRODUCT_ROADMAP.md` are changed to say so, and C2 is
+  closed. If you say no: step #22 keeps only its meshes with a certified tolerance.
+- **Step #17, cutting force, deflection of thin walls and chatter (Phase 2).** On 2026-12-07 you
+  kept cutting physics out "for now" (`DECISIONS.md`, U29). The first half of step #17, tools that do
+  not spin (probes, broaching, oriented retracts), is geometry and fits the brief. The second half
+  is physics. If you say yes: brief section 6 loses "force and wear physics" and U29 is closed. If
+  you say no, or later: step #17 keeps its first half, and the plan of U29 stands, in which the
+  cutting simulation of Phase 2 keeps how much material the tool is in. A force model would start
+  from that.
+
+**C9. A licence for the project (step #7).** The code has none (`DECISIONS.md`, U13; brief
+section 10, C5), and step #7 asks for an explicit `LICENSE`. Which one is your decision. Nothing is
+added until you choose. **Set aside by you on 2026-12-10** ("not sure disregard for now, but notify
+me if it comes up again"; `DECISIONS.md`, U37). The rest of step #7 goes on without it, and I raise
+this again when it comes up.
+
 ##### D. What I needed and could not get
 
 **D1. The text of the ISO STEP standards.** Paywalled and not used. What was obtained instead is in
@@ -490,6 +548,41 @@ Farjana matter for M7. `refs/MISSING.md` has the links and file names.
 
 **D3. Review of libfive and nTop.** Still owed before any external claim of a differentiator on the
 CAD side, at the latest before M7, as the brief says.
+
+- 2026-12-10: at your request the README now says where fieldgeom sits next to other systems, with
+  a comparison table (`DECISIONS.md`, U35). The review is still owed, and the README says so under
+  the table. It should now also cover Fidget and GCL's omega-core. What a quick look at public
+  pages found that day, and that the first wording of the table did not have: nTop's platform page
+  lists STEP and Parasolid among its exports, besides meshes, so the table does not say that it
+  rests on meshes. And the README of omega-core names a "certified spatial and interval evaluator",
+  so the table claims no difference from it on that point. What their certificates cover, how an
+  implicit body becomes a STEP file in nTop, and whether any of these systems keeps the identity of
+  imported CAD faces, was not examined (`REFERENCES.md`, "Other systems").
+
+**D4. The nine sources you named on 2026-12-10. Answered that day ("yes read"): seven are read,
+two need your browser.** Fetched from open copies and read: Kensler 2006, Knoll and others 2009,
+Mark, McMillan and Bishop 1997, Sharp and Jacobson 2022, Müller and others 2022, Huang and others
+2024, Fayolle and Maltsev 2025. The notes are in `refs/READING_LIST.md`, "Added on 2026-12-10,
+named by you", and `REFERENCES.md` says for each what is in use, what is planned and where
+fieldgeom differs. **Still wanted from you:** Duff 1992 and Roth 1982 could not be fetched by a
+program. `refs/MISSING.md` has the links and the file names: opened in your browser and saved
+into `docs/refs/`, they are read at the next pass. Roth matters before step #8 gets its spec, Duff
+is background only. What the reading changed, in short:
+
+- Kensler's method is not the algebra of ray spans, it is the alternative to it. Plan A of step #8
+  therefore has two ways to combine leaves along a ray, and both should be tried.
+- Neither Knoll nor Sharp and Jacobson rounds outward, and both say so. Ranges computed their way
+  count as bounds here only with the directed rounding of step #3.
+- A hit in Knoll's tracer may hold a surface, it is not a proof of one. A narrow gap can be drawn
+  closed, which is what the spring case of step #8 tests.
+- The occupancy bits of Müller and others are estimates from random samples, and their paper has
+  no update of only the boxes that changed. Bits that are cleared only on proof, and that update,
+  are the plan's own design in step #8.
+- Fayolle and Maltsev use POSITIVE inside, the opposite of ours.
+- Mark, McMillan and Bishop name the "rubber sheet" themselves. The wording of X1 now says so.
+
+The pages of Courter and of Gradient Control Laboratories were read on 2026-12-10, and nothing of
+theirs was run.
 <!-- context:end -->
 
 ## Connections
@@ -512,6 +605,8 @@ CAD side, at the latest before M7, as the brief says.
 - [[D3 the review of libfive and nTop is still owed before M7]] - `references` [EXTRACTED]
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
+- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_9

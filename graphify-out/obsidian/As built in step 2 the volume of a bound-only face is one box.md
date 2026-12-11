@@ -15,8 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
-> For a query at `p`, let `u` be the distance to the nearest exact-kind face and `l` the smallest
-> distance from `p` to the bounding volume of any bound-only face.
+> A face is **exact-kind** when its surface, every one of its edge curves and its loop structure are
+> of kinds the kernel evaluates exactly. In P2 that means the surfaces and curves of sections 4.2 and
+> 4.3. Every other face is kept as a **bound-only face**: a certified bounding volume that contains
+> the face, and nothing else. For a B-spline surface the volume comes from its control points. For an
+> analytic surface with a B-spline edge it comes from the surface's own extent and the edge's control
+> points.
 
 Open in VS Code: [docs/ARCHITECTURE.md:498](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:498)
 <!-- context:end -->

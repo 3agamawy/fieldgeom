@@ -27,10 +27,10 @@ Where its members come from:
 - [[near_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[near_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[nearest_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[out_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[out_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tau]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x_3]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -26,6 +26,6 @@ __device__ float dot(float3 a, float3 b) { return a.x * b.x + a.y * b.y + a.z * 
 - [[dot-product()_1]] - `calls` [INFERRED]
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

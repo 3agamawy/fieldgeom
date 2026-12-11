@@ -19,7 +19,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[dot-Checker()]] - `references` [EXTRACTED]
 - [[Checker]] - `references` [EXTRACTED]
-- [[check()_2]] - `references` [EXTRACTED]
+- [[check()_3]] - `references` [EXTRACTED]
 - [[coverage()]] - `references` [EXTRACTED]
 - [[shape_of()_2]] - `references` [EXTRACTED]
 

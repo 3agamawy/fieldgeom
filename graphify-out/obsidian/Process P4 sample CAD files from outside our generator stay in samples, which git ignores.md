@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
-> | # | Decision | Why | Cost to change |
-> |---|---|---|---|
-> | N10 | **The sign of an imported solid comes from the nearest face, edge or vertex (Bærentzen and Aanæs 2005). Ray crossing parity is the fallback where that rule cannot decide, and the independent check in tests** | Local, exact for a valid shell, and uses the topology STEP states. Winding numbers are global, approximate and slow, and are kept as the replacement fallback if real files need them  …
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
+> | # | Decision | Why |
+> |---|---|---|
+> | P3 | **Legal and patent observations are reported in chat only** | Brief section 7 |
 
-Open in VS Code: [docs/DECISIONS.md:116](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:116)
+Open in VS Code: [docs/DECISIONS.md:133](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:133)
 <!-- context:end -->
 
 ## Connections

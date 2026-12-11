@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 30
 ---
 
 # Community 116
 
-**Members:** 31 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,8 +18,8 @@ Where its members come from:
 - [[Jet]] - code - src/brep/patch_math.h
 - [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
 - [[add()]] - code - src/brep/patch_math.h
-- [[at_3]] - code - include/fieldgeom/brep/patch.h
-- [[at_4]] - code - src/brep/patch_math.h
+- [[at_2]] - code - include/fieldgeom/brep/patch.h
+- [[at_3]] - code - src/brep/patch_math.h
 - [[divided()]] - code - src/brep/patch_math.h
 - [[evaluate()]] - code - src/brep/patch_math.h
 - [[halve()]] - code - src/brep/patch_math.h
@@ -27,7 +27,6 @@ Where its members come from:
 - [[longer()]] - code - src/brep/patch_math.h
 - [[low_point()]] - code - src/brep/patch_math.h
 - [[minus()]] - code - src/brep/patch_math.h
-- [[moved()]] - code - src/brep/patch.cpp
 - [[one_low_point()]] - code - src/brep/patch_math.h
 - [[place()]] - code - src/brep/patch_math.h
 - [[times()_2]] - code - src/brep/patch_math.h
@@ -42,9 +41,9 @@ Where its members come from:
 - [[vv]] - code - include/fieldgeom/brep/patch.h
 - [[vv_1]] - code - src/brep/patch_math.h
 - [[w]] - code - include/fieldgeom/brep/patch.h
-- [[x_3]] - code - include/fieldgeom/brep/patch.h
-- [[y_3]] - code - include/fieldgeom/brep/patch.h
-- [[z_3]] - code - include/fieldgeom/brep/patch.h
+- [[x_2]] - code - include/fieldgeom/brep/patch.h
+- [[y_2]] - code - include/fieldgeom/brep/patch.h
+- [[z_2]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,9 +53,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 344]]
-- 7 edges to [[_COMMUNITY_Community 190]]
-- 5 edges to [[_COMMUNITY_Community 321]]
+- 14 edges to [[_COMMUNITY_Community 185]]
+- 6 edges to [[_COMMUNITY_Community 190]]
+- 4 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 56]]
 - 4 edges to [[_COMMUNITY_Community 153]]
 - 2 edges to [[_COMMUNITY_Community 26]]

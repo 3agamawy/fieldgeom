@@ -14,19 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Case_3]] - code - tests/oracle_test.cpp
-- [[OutsideCheck]] - code
-- [[TEST()_17]] - code - tests/oracle_test.cpp
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
-- [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi_11]] - code - tests/oracle_test.cpp
-- [[id_12]] - code - tests/oracle_test.cpp
-- [[lo_11]] - code - tests/oracle_test.cpp
-- [[path_1]] - code
-- [[read_file()_3]] - code - tests/oracle_test.cpp
-- [[string_65]] - code
-- [[volume]] - code - tests/oracle_test.cpp
+- [[Instr]] - code - include/fieldgeom/compile/program.h
+- [[Leaf_11]] - code - include/fieldgeom/compile/program.h
+- [[Max_1]] - code - include/fieldgeom/compile/program.h
+- [[MaxRange]] - code - include/fieldgeom/compile/program.h
+- [[Min_1]] - code - include/fieldgeom/compile/program.h
+- [[MinRange]] - code - include/fieldgeom/compile/program.h
+- [[Neg]] - code - include/fieldgeom/compile/program.h
+- [[Offset_1]] - code - include/fieldgeom/compile/program.h
+- [[Op_1]] - code - include/fieldgeom/compile/program.h
+- [[a_4]] - code - include/fieldgeom/compile/program.h
+- [[b_4]] - code - include/fieldgeom/compile/program.h
+- [[c_5]] - code - include/fieldgeom/compile/program.h
+- [[op_7]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[Case_3]] - degree 6, connects to 1 community
-- [[TEST()_17]] - degree 6, connects to 1 community
-- [[file_of()]] - degree 4, connects to 1 community
-- [[read_file()_3]] - degree 4, connects to 1 community
+- [[Instr]] - degree 9, connects to 4 communities
+- [[Op_1]] - degree 9, connects to 1 community

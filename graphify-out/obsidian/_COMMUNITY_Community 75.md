@@ -33,17 +33,17 @@ Where its members come from:
 - [[margin]] - code - tests/assembly_test.cpp
 - [[nearest_6]] - code - tests/assembly_test.cpp
 - [[part_18]] - code - tests/assembly_test.cpp
-- [[path_9]] - code - tests/assembly_test.cpp
-- [[program_10]] - code - tests/assembly_test.cpp
+- [[path_8]] - code - tests/assembly_test.cpp
+- [[program_9]] - code - tests/assembly_test.cpp
 - [[reference()]] - code - tests/assembly_test.cpp
 - [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr_33]] - code
-- [[size_t_54]] - code
+- [[shared_ptr_32]] - code
+- [[size_t_51]] - code
 - [[tower()]] - code - tests/assembly_test.cpp
 - [[truth()]] - code - tests/assembly_test.cpp
 - [[uint32_t_78]] - code
 - [[value_11]] - code - tests/assembly_test.cpp
-- [[vector_118]] - code
+- [[vector_115]] - code
 - [[with_unevaluated_splines()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
@@ -54,16 +54,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 321]]
+- 10 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 46]]
 - 3 edges to [[_COMMUNITY_Community 67]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Community 178]]
 - 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 354]]

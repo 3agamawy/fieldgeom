@@ -43,7 +43,7 @@ struct Path {
 - [[cross_pieces()]] - `references` [EXTRACTED]
 - [[d]] - `defines` [EXTRACTED]
 - [[m_1]] - `defines` [EXTRACTED]
-- [[o]] - `defines` [EXTRACTED]
+- [[o_1]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[on_arc()]] - `references` [EXTRACTED]
 - [[on_path()]] - `references` [EXTRACTED]

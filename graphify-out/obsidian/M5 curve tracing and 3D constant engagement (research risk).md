@@ -29,7 +29,7 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:76](vscode://file/C:/Users/3agamawy/fiel
 - [[Hook M5 curves traced on fields are a reusable result type with identity]] - `references` [EXTRACTED]
 - [[Ibaraki et al. 2004 Constant Engagement Tool Path Generation for 2D End Milling]] - `conceptually_related_to` [EXTRACTED]
 - [[Jacso et al. 2019 The fast constant engagement offsetting method]] - `conceptually_related_to` [EXTRACTED]
-- [[Phase 3 deeper engine]] - `references` [EXTRACTED]
+- [[Phase 3 deeper engine_1]] - `references` [EXTRACTED]
 - [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - `references` [EXTRACTED]
 - [[Q4.1 Views and sections]] - `references` [EXTRACTED]
 - [[Qu et al. 2025 INF-3DP, Implicit Neural Fields for Collision-Free Multi-Axis 3D Printing]] - `conceptually_related_to` [EXTRACTED]

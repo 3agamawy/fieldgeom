@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 111"
+community: "Community 82"
 location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_82
 ---
 
 # add_pose()
@@ -38,6 +38,6 @@ FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bo
 - [[post()_2]] - `calls` [INFERRED]
 - [[score()]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_82

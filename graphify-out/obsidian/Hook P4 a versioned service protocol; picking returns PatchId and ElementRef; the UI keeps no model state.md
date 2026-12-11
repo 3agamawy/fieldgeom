@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4) › 3. Hooks: what each earlier item must leave in place
 > | Item | Hook | Used later by |
 > |---|---|---|
-> | P4 | The service protocol is versioned from its first release. Picking returns `PatchId` and `ElementRef`. Meshes carry patch ids. The UI keeps no model state of its own | the Q1 to Q5 front ends |
+> | P3 | Nothing above the backend interface knows which GPU technology is used. Cache builds are jobs and can be cancelled | every option for where the GPU runs |
 
-Open in VS Code: [docs/PRODUCT_ROADMAP.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:105)
+Open in VS Code: [docs/PRODUCT_ROADMAP.md:124](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:124)
 <!-- context:end -->
 
 ## Connections

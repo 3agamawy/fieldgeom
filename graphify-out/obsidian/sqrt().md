@@ -50,7 +50,7 @@ inline Interval sqrt(const Interval& a) {
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[plane_value()]] - `calls` [INFERRED]
 - [[point_at()_2]] - `calls` [INFERRED]
@@ -61,6 +61,6 @@ inline Interval sqrt(const Interval& a) {
 - [[sqrt()]] - `calls` [EXTRACTED]
 - [[stretch_box()]] - `calls` [INFERRED]
 - [[torus_value()]] - `calls` [INFERRED]
-- [[up()_1]] - `calls` [EXTRACTED]
+- [[up()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_322

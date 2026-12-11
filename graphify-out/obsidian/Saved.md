@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 111"
 location: "L509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_111
 ---
 
 # Saved
@@ -33,7 +33,7 @@ struct Saved {
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[later_1]] - `defines` [EXTRACTED]
-- [[o_4]] - `defines` [EXTRACTED]
-- [[pose_3]] - `defines` [EXTRACTED]
+- [[o]] - `defines` [EXTRACTED]
+- [[pose_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_111

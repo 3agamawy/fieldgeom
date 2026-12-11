@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 180"
-location: "L50"
+community: "Community 155"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/Community_155
 ---
 
 # steps
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:50)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:103)
 
 ```cpp
-  double within = 0.0;  // the surface is no farther from `point` than this, mm
-  eval::Sample sample;  // the field there
-  std::uint32_t steps = 0;
+  std::function<bool(double, Vec3&)> at;  // the point at t, from 0 at the start to 1 at the end
+  int steps = 16;                         // how many equal steps show its shape
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RayHit]] - `defines` [EXTRACTED]
+- [[BoundaryRun]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/Community_155

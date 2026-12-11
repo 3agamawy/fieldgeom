@@ -640,7 +640,7 @@ Recent commits:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[kinds()_1]] - `contains` [EXTRACTED]
 - [[many()]] - `contains` [EXTRACTED]
-- [[measure()_1]] - `contains` [EXTRACTED]
+- [[measure()]] - `contains` [EXTRACTED]
 - [[num()]] - `contains` [EXTRACTED]
 - [[point()_3]] - `contains` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]

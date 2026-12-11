@@ -17,7 +17,7 @@ Where its members come from:
 - [[Answer_7]] - code
 - [[Placed_6]] - code
 - [[evaluate()_3]] - code - src/brep/bricks_build.cpp
-- [[span_28]] - code
+- [[span_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +28,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 321]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes

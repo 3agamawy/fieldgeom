@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 229"
 location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_229
 ---
 
 # bounded_
@@ -24,4 +24,4 @@ in [[formula.cpp]] · [src/compile/formula.cpp:502](vscode://file/C:/Users/3agam
 ## Connections
 - [[Maker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_229

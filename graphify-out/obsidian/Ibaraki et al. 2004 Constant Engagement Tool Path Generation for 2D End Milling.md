@@ -30,7 +30,7 @@ tags:
 >   extension to ball-end finishing as future work.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:664](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:664)
+Open in VS Code: [docs/refs/READING_LIST.md:665](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:665)
 <!-- context:end -->
 
 ## Connections

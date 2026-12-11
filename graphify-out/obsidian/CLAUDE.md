@@ -1,11 +1,11 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 47"
+community: "Community 9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # CLAUDE.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 116 lines
+File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 129 lines
 
 Recent commits:
 
+- 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
+- 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-07 · `1540b687a` · tools: gentle.ps1 runs a command with few processors and a memory cap
 - 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
@@ -50,6 +52,14 @@ are in `docs/TASKS.md`.
 - Out of scope until their phase: cutting, toolpaths and machining simulation (Phase 2), everything
   in Phase 4. Not planned at all: STEP export, B-rep modeling operations, a B-rep kernel, force and
   wear physics, error compensation, controller firmware.
+- The plan in full, every phase and step in one sequence, is in `docs/ROADMAP.md`: the brief's
+  steps (P, C, M, Q and the gates) and the 22 steps the user added on 2026-12-10, #1 to #22
+  (`docs/DECISIONS.md`, U34). The added steps are part of the one plan, never a track beside it:
+  an addition goes into the list, table or section that already exists, at its place (U38). They
+  are planned only: no step starts without its pass criteria confirmed. Step #22 (STEP export) and
+  the second half of step #17 (cutting force) go against the "not planned at all" line above.
+  Build nothing of them until the user confirms in so many words (`docs/OPEN_QUESTIONS.md`, C8).
+  The approaches ruled out with them are in `docs/DECISIONS.md`, X1 to X8.
 
 ##### Decisions already made (brief section 2)
 
@@ -91,6 +101,9 @@ are in `docs/TASKS.md`.
 - Tests before implementation. Every accuracy or speed claim comes from a test or benchmark that was
   actually run, with the numbers shown.
 - Never state a number that was not measured. Say what could not be verified.
+- Keep what is built apart from what is planned, in every document: **Implemented & Measured**, with
+  the report and its date, against **Planned / Roadmap (Modelled, not yet measured)**. Credit prior
+  art for each building block (`docs/REFERENCES.md`; `docs/DECISIONS.md`, U35).
 - Keep `docs/DECISIONS.md` (engineering rationale), `docs/OPEN_QUESTIONS.md` and `docs/TASKS.md`
   current.
 - Small commits, one concern each.
@@ -104,7 +117,9 @@ are in `docs/TASKS.md`.
   approved until the user says so, and P1 does not start before that. Passed on 2026-12-03: what
   the user's approval is taken to cover is in `docs/DECISIONS.md` (U15).
 - After that approval, P1 to P6 run in order without waiting between items. Stop only when a pass
-  criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6).
+  criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6). By the user's
+  word of 2026-12-10, steps #1 to #7 of the plan (`docs/ROADMAP.md`) also run before GATE 1
+  (`docs/DECISIONS.md`, U36), each with its pass criteria confirmed first.
 - Each stop ends with a summary of at most 15 lines: what exists, what the reading changed, and the
   questions.
 
@@ -163,4 +178,4 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[docsTASKS]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_9

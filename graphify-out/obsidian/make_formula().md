@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 229"
 location: "L507"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_229
 ---
 
 # make_formula()
@@ -58,6 +58,6 @@ bool make_formula(const Program& program, Formula& out, std::string& why) {
 - [[Formula_5]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_229

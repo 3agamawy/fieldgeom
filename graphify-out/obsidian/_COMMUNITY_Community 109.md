@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 109
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,7 +18,6 @@ Where its members come from:
 - [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
 - [[Entity]] - code - tools/express_attrs.py
 - [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
-- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
 - [[cmd_check()]] - code - tools/express_attrs.py
 - [[cmd_show()]] - code - tools/express_attrs.py
 - [[describe()]] - code - tools/express_attrs.py
@@ -39,9 +38,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[express_attrs.py]] - degree 14, connects to 2 communities
-- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - degree 2, connects to 1 community
+- [[express_attrs.py]] - degree 14, connects to 3 communities

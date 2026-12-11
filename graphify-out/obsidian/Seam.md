@@ -33,6 +33,6 @@ struct Seam {
 - [[edge_19]] - `defines` [EXTRACTED]
 - [[faces_16]] - `defines` [EXTRACTED]
 - [[gap]] - `defines` [EXTRACTED]
-- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_61

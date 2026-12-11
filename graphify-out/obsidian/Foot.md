@@ -33,8 +33,8 @@ struct Foot {
 - [[apex_2]] - `defines` [EXTRACTED]
 - [[distance_4]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[normal_5]] - `defines` [EXTRACTED]
-- [[point_8]] - `defines` [EXTRACTED]
+- [[normal_4]] - `defines` [EXTRACTED]
+- [[point_7]] - `defines` [EXTRACTED]
 - [[side_18]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_345

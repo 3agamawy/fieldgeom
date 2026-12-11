@@ -137,8 +137,8 @@ class OnCard {
 - [[kUsedUp]] - `defines` [EXTRACTED]
 - [[kept__1]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[size_t_53]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[uint64_t_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

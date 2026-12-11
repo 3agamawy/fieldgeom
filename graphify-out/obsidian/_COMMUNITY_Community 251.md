@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Community 251
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
-- [[imported_samples]] - code - include/fieldgeom/feature/check.h
-- [[samples_1]] - code - include/fieldgeom/feature/check.h
-- [[sectors]] - code - include/fieldgeom/feature/check.h
-- [[seed]] - code - include/fieldgeom/feature/check.h
-- [[uint32_t_48]] - code
-- [[uint64_t_25]] - code
+- [[Header]] - code - include/fieldgeom/step/part21.h
+- [[author]] - code - include/fieldgeom/step/part21.h
+- [[authorization]] - code - include/fieldgeom/step/part21.h
+- [[description]] - code - include/fieldgeom/step/part21.h
+- [[implementation_level]] - code - include/fieldgeom/step/part21.h
+- [[name_24]] - code - include/fieldgeom/step/part21.h
+- [[organization]] - code - include/fieldgeom/step/part21.h
+- [[originating_system_1]] - code - include/fieldgeom/step/part21.h
+- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
+- [[schemas_1]] - code - include/fieldgeom/step/part21.h
+- [[string_64]] - code
+- [[time_stamp_1]] - code - include/fieldgeom/step/part21.h
+- [[vector_66]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 3 edges to [[_COMMUNITY_Community 239]]
 - 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[CheckOptions]] - degree 11, connects to 4 communities
-- [[uint32_t_48]] - degree 2, connects to 1 community
+- [[Header]] - degree 14, connects to 2 communities
+- [[string_64]] - degree 2, connects to 1 community
+- [[vector_66]] - degree 2, connects to 1 community

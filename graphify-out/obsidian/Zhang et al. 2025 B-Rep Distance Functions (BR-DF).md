@@ -31,7 +31,7 @@ tags:
 > - **Brief section 4:** No claim concerns it.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:842](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:842)
+Open in VS Code: [docs/refs/READING_LIST.md:843](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:843)
 <!-- context:end -->
 
 ## Connections

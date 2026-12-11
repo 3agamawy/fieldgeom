@@ -78,7 +78,7 @@ tags:
 >
 > *… 276 more lines in the source.*
 
-Open in VS Code: [docs/refs/READING_LIST.md:47](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:47)
+Open in VS Code: [docs/refs/READING_LIST.md:48](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:48)
 <!-- context:end -->
 
 ## Connections

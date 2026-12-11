@@ -115,7 +115,7 @@ class Builder {
 - [[FaceSetOptions]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_25]] - `references` [EXTRACTED]
+- [[Scene_19]] - `references` [EXTRACTED]
 - [[options__2]] - `defines` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
@@ -123,7 +123,7 @@ class Builder {
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_79]] - `references` [EXTRACTED]
-- [[uint64_t_46]] - `references` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
+- [[uint64_t_45]] - `references` [EXTRACTED]
+- [[vector_116]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

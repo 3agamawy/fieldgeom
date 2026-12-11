@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # Community 350
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P4 report the web viewer]] - document - docs/reports/P4.md
-- [[reportsP4]] - document - docs/reports/P4.md
+- [[Arc_3]] - code - src/mesh/elements.h
+- [[Blob]] - code - src/mesh/elements.h
+- [[BoxPart]] - code - src/mesh/elements.h
+- [[Kind_5]] - code - src/mesh/elements.h
+- [[Plane_4]] - code - src/mesh/elements.h
+- [[Segment]] - code - src/mesh/elements.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +27,9 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_350
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 103]]
+
+## Top bridge nodes
+- [[Kind_5]] - degree 6, connects to 1 community

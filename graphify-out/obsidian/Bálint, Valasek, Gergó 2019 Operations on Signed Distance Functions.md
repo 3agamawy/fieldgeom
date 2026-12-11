@@ -32,7 +32,7 @@ tags:
 > - **Brief section 4:** Supports "min/max composition gives bounds elsewhere" for the offset case.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:995](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:995)
+Open in VS Code: [docs/refs/READING_LIST.md:996](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:996)
 <!-- context:end -->
 
 ## Connections

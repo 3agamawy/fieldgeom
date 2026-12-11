@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | Node.js 26.14.0 with npm | MIT. Two setup scripts of its ICU part mention the GPL, with an exception for such use | in use since P4: running the UI build tools and tests | No |
 
-Open in VS Code: [docs/DECISIONS.md:83](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:83)
+Open in VS Code: [docs/DECISIONS.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:88)
 <!-- context:end -->
 
 ## Connections

@@ -24,7 +24,7 @@ Where its members come from:
 - [[P]] - code - include/fieldgeom/brep/brick_parts.h
 - [[across()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[anchors_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[at_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[at]] - code - include/fieldgeom/brep/brick_parts.h
 - [[away()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[axial()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[beaten()]] - code - include/fieldgeom/brep/brick_parts.h
@@ -40,7 +40,7 @@ Where its members come from:
 - [[held()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[least()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[length()]] - code - include/fieldgeom/brep/brick_parts.h
-- [[most()_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[most()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[near_to()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[norm()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[operator+()]] - code - include/fieldgeom/brep/brick_parts.h
@@ -76,7 +76,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 338]]
 - 1 edge to [[_COMMUNITY_Community 205]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes

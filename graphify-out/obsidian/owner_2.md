@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 45"
-location: "L81"
+community: "Community 149"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_149
 ---
 
 # owner
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:81)
+in [[schema.h]] · [src/step/schema.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:43)
 
 ```cpp
-    graph::Owner owner;  // feature id 0 in `unrecognised`
+  Ent owner = Ent::None;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face_2]] - `defines` [EXTRACTED]
+- [[Attr]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_149

@@ -15,9 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
-> The boundary term needs the closest point on each edge curve:
+> At a special position the foot points form a connected family, all at the same distance. One
+> representative is tested. If it is outside the face while another member is inside, the family
+> crosses the boundary of the face, and the crossing point is at the same distance and is found by
+> the boundary term. (My own argument.)
 
-Open in VS Code: [docs/ARCHITECTURE.md:314](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:314)
+Open in VS Code: [docs/ARCHITECTURE.md:313](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:313)
 <!-- context:end -->
 
 ## Connections

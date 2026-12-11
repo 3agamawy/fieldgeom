@@ -77,6 +77,7 @@ How it is built: `DECISIONS.md`, V1 to V6.
 
 ## Connections
 - [[README]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Step 3 the view, finished]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_84

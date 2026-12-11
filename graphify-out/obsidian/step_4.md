@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 271"
-location: "L131"
+community: "Community 28"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_28
 ---
 
 # step
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:131)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:34)
 
 ```cpp
-  float gx, gy, gz;    // the way in which the distance grows
-  std::uint32_t step;  // whose shape is nearest
+  std::uint32_t step = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_1]] - `defines` [EXTRACTED]
+- [[Surface_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_28

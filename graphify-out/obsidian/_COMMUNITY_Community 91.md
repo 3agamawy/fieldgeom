@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 44
 ---
 
 # Community 91
 
-**Members:** 45 nodes
+**Members:** 44 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -31,8 +31,8 @@ Where its members come from:
 - [[decided]] - code - src/brep/face_set_data.h
 - [[edges_8]] - code - src/brep/face_set_data.h
 - [[exact_9]] - code - src/brep/face_set_data.h
-- [[face_36]] - code - src/brep/face_set_data.h
 - [[face_37]] - code - src/brep/face_set_data.h
+- [[face_38]] - code - src/brep/face_set_data.h
 - [[faces_18]] - code - src/brep/face_set_data.h
 - [[first_11]] - code - src/brep/face_set_data.h
 - [[flip_1]] - code - src/brep/face_set_data.h
@@ -52,7 +52,6 @@ Where its members come from:
 - [[seam_2]] - code - src/brep/face_set_data.h
 - [[slack_7]] - code - src/brep/face_set_data.h
 - [[st_2]] - code - src/brep/face_set_data.h
-- [[travel()]] - code - src/brep/face_set_build.cpp
 - [[uint32_t_83]] - code
 - [[uint8_t_11]] - code
 - [[uses_4]] - code - src/brep/face_set_data.h
@@ -68,20 +67,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 321]]
-- 6 edges to [[_COMMUNITY_Community 344]]
+- 11 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 185]]
 - 4 edges to [[_COMMUNITY_Community 157]]
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[PEdge]] - degree 26, connects to 6 communities
+- [[PEdge]] - degree 26, connects to 7 communities
 - [[FaceSetData]] - degree 23, connects to 4 communities
-- [[travel()]] - degree 6, connects to 4 communities
 - [[Node_1]] - degree 9, connects to 3 communities
 - [[PVertex]] - degree 7, connects to 3 communities
+- [[KnownPoint]] - degree 7, connects to 3 communities

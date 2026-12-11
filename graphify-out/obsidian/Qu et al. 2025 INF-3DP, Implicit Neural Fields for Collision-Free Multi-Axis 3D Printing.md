@@ -31,7 +31,7 @@ tags:
 > - **Brief section 4:** No claim concerns it directly. It is additive, not subtractive.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:703](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:703)
+Open in VS Code: [docs/refs/READING_LIST.md:704](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:704)
 <!-- context:end -->
 
 ## Connections

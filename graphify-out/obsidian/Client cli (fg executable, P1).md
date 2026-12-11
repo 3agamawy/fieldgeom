@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|---|
 > | client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34) | api |
 
-Open in VS Code: [docs/ARCHITECTURE.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:105)
+Open in VS Code: [docs/ARCHITECTURE.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:109)
 <!-- context:end -->
 
 ## Connections

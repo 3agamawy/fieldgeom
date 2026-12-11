@@ -17,10 +17,10 @@ Where its members come from:
 - [[dot-operator+=()]] - code - include/fieldgeom/api/engine.h
 - [[GpuUseLeftByoperator+=()]] - code - src/api/engine.cpp
 - [[LeftBy]] - code - include/fieldgeom/api/engine.h
-- [[box_9]] - code - include/fieldgeom/api/engine.h
+- [[box_8]] - code - include/fieldgeom/api/engine.h
 - [[dark]] - code - include/fieldgeom/api/engine.h
 - [[each()]] - code - src/api/engine.cpp
-- [[exact_3]] - code - include/fieldgeom/api/engine.h
+- [[exact_2]] - code - include/fieldgeom/api/engine.h
 - [[failed]] - code - include/fieldgeom/api/engine.h
 - [[no_list]] - code - include/fieldgeom/api/engine.h
 - [[nothing_1]] - code - include/fieldgeom/api/engine.h
@@ -28,7 +28,7 @@ Where its members come from:
 - [[side_11]] - code - include/fieldgeom/api/engine.h
 - [[together]] - code - include/fieldgeom/api/engine.h
 - [[trim_1]] - code - include/fieldgeom/api/engine.h
-- [[unknown_3]] - code - include/fieldgeom/api/engine.h
+- [[unknown_4]] - code - include/fieldgeom/api/engine.h
 - [[wide_1]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)

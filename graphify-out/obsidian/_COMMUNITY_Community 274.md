@@ -33,3 +33,9 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_274
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 84]]
+
+## Top bridge nodes
+- [[plansP6]] - degree 2, connects to 1 community

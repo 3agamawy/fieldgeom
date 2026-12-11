@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[App()]] - code - apps/web/src/app.tsx
-- [[CLOSED_3]] - code - apps/web/src/data.ts
+- [[CLOSED_2]] - code - apps/web/src/data.ts
 - [[Drawing]] - code - apps/web/src/workspace.tsx
 - [[GpuUse_1]] - code - apps/web/src/gpu.ts
 - [[JobStatus]] - code - apps/web/src/data.ts

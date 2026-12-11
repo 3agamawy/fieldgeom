@@ -37,6 +37,6 @@ struct Patch {
 - [[patches()]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[rect()]] - `references` [EXTRACTED]
-- [[turned()_1]] - `references` [EXTRACTED]
+- [[turned()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

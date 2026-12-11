@@ -15,10 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
-> As built with the freeform faces (item 3, 2026-12-08): faces on B-spline surfaces and on surfaces of
-> revolution and of linear extrusion are evaluated (section 4.10). What stays bound-only is a face
-> whose surface is refused there, and a face whose loops do not close. Offset surfaces and the other
-> kinds in `SurfaceKind::Unsupported` still have no box.
+> As built in part 2d: a face is no longer bound-only because of a B-spline, hyperbola or parabola
+> edge. What remains is an edge whose curve is refused: a B-spline curve above degree 16, with a
+> weight that is not positive, with knots that decrease, or without its data. The diagnostic names
+> the reason ("an edge of it ..."). A refused curve whose numbers are sound is boxed by its control
+> points and its face is bound-only. One whose numbers are not sound has no box: on a sphere or a
+> torus the surface bounds the face, on a plane, cylinder or cone the face counts as unbounded and
+> the whole solid has no answer (`DECISIONS.md`, E7).
 
 Open in VS Code: [docs/ARCHITECTURE.md:527](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:527)
 <!-- context:end -->

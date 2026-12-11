@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 314
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Trace]] - code - src/compile/formula_edges.cpp
-- [[dr]] - code - src/compile/formula_edges.cpp
-- [[dz]] - code - src/compile/formula_edges.cpp
-- [[r_3]] - code - src/compile/formula_edges.cpp
-- [[radius_4]] - code - src/compile/formula_edges.cpp
-- [[round_2]] - code - src/compile/formula_edges.cpp
-- [[z_15]] - code - src/compile/formula_edges.cpp
+- [[21. Derivatives by parameter, and Reynolds transport boundary integrals]] - document - docs/ROADMAP.md
+- [[22. Meshes with a certified tolerance, and selective analytic STEP export]] - document - docs/ROADMAP.md
+- [[Phase 4 the CADCAM product, built last]] - document - docs/ROADMAP.md
+- [[Q1. CAD application]] - document - docs/ROADMAP.md
+- [[Q2. CAM application]] - document - docs/ROADMAP.md
+- [[Q3. Output post-processors and G-code]] - document - docs/ROADMAP.md
+- [[Q4. Drawings and import]] - document - docs/ROADMAP.md
+- [[Q5. Inspection (CMM)]] - document - docs/ROADMAP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 321]]
+- 1 edge to [[_COMMUNITY_Community 292]]
 
 ## Top bridge nodes
-- [[Trace]] - degree 9, connects to 2 communities
+- [[Phase 4 the CADCAM product, built last]] - degree 8, connects to 1 community

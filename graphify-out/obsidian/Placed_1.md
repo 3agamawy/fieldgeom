@@ -32,14 +32,14 @@ struct Placed {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_7]] - `references` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
 - [[frame_1]] - `defines` [EXTRACTED]
-- [[k_1]] - `defines` [EXTRACTED]
-- [[node_7]] - `defines` [EXTRACTED]
+- [[k_2]] - `defines` [EXTRACTED]
+- [[node_8]] - `defines` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
 - [[scale_2]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
-- [[shape_8]] - `defines` [EXTRACTED]
+- [[shape_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

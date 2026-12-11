@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 69"
-location: "L571"
+community: "Community 92"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_92
 ---
 
 # main()
@@ -14,45 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:571](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:571)
+in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:122)
 
 ```cpp
 int main(int argc, char** argv) {
-  std::size_t runs = 2000;
-  double seconds = 0.0;
-  std::vector<std::string> files;
+  std::size_t count = 20000;
   for (int i = 1; i < argc; ++i) {
-    if (std::strcmp(argv[i], "--runs") == 0 && i + 1 < argc) {
-      runs = std::max<std::size_t>(1, std::strtoul(argv[++i], nullptr, 10));
-    } else if (std::strcmp(argv[i], "--gpu") == 0 && i + 1 < argc) {
-      seconds = std::strtod(argv[++i], nullptr);
+    if (std::strcmp(argv[i], "--points") == 0 && i + 1 < argc) {
+      count = static_cast<std::size_t>(std::atoll(argv[++i]));
     } else {
-      files.emplace_back(argv[i]);
+      look(argv[i], count);
     }
   }
-  std::string why;
-  const auto engine = fg::gpu::BrickEngine::empty(why);
-  if (engine == nullptr || files.empty()) {
-    std::printf("%s\n", engine == nullptr ? why.c_str() : "which designs?");
-    return 2;
-  }
-  const unsigned threads = std::min(8U, std::max(1U, std::thread::hardware_concurrency()));
-  if (seconds > 0.0) {
-    return compare(files, runs, seconds, *engine, threads);
-  }
-  std::printf("%s\n", engine->device().c_str());
-  bool good = true;
-  for (const std::string& f : files) {
-    good = check(f, runs, *engine, threads) && good;
-  }
-  return good ? 0 : 1;
+  return 0;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[check()_4]] - `calls` [EXTRACTED]
-- [[compare()_2]] - `calls` [EXTRACTED]
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
+- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
+- [[look()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_92

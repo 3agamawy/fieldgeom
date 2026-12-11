@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | T11 | **Web stack, in use since P4 (2026-12-08): a C++ service with cpp-httplib, and a browser UI in TypeScript with React and three.js, bundled by esbuild** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout (64 npm packages, all MIT or Apache-2.0). Changed from the plan: esbuild instead of Vite and Vitest, because Vite 8 brings lightningcs …
+> | T6 | **Python bindings: nanobind** | Smaller and faster-compiling than pybind11, with direct support for exchanging arrays without copies, including arrays on a GPU, which fits the batch API. BSD-3-Clause. Used from P2 | Moderate once bindings exist |
 
 Open in VS Code: [docs/DECISIONS.md:60](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:60)
 <!-- context:end -->

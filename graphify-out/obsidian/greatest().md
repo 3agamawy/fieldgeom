@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 147"
 location: "L453"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_147
 ---
 
 # greatest()
@@ -24,11 +24,11 @@ FG_HOT Slot greatest(const Slot& a, const Slot& b) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Hint]] - `references` [EXTRACTED]
 - [[Plain]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
-- [[least()_2]] - `calls` [EXTRACTED]
+- [[least()_1]] - `calls` [EXTRACTED]
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[negated()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ FG_HOT Slot greatest(const Slot& a, const Slot& b) {
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[wedge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_147

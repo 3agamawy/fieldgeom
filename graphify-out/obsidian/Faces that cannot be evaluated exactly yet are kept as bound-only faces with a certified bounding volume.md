@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 9"
+community: "Community 168"
 location: "L453"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_168
 ---
 
 # Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume
@@ -17,13 +17,15 @@ tags:
 **Why:** A model with a few unsupported faces loads and says unknown only near them
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> **The walk (since the freeform faces, 4.10).** A ray is also given up when it may meet a freeform
-> face, because such a face has no ray test. The leaf then walks from `p` along a straight line: every
-> step is 0.9 times the distance that is certainly clear of the surface, so no step can cross it and
-> every place on the way has the same side as `p`. The walk ends at the first place whose side is
-> certain from its nearest face. When no direction ends at such a place, the side stays open.
+> As built: six fixed directions are tried in turn, and a ray is given up when it touches a surface,
+> when the in-trim test cannot decide, or when it crosses a face's surface within `4 x tau` of that
+> face's edges (section 4.5), on the face or just beside it. In a file with gaps two faces may
+> disagree about where their common edge runs, so a ray that close to it may go through both or
+> through neither. When all six are given up there is no answer from rays. What is not covered: a
+> ray that runs almost along a face of a file with large gaps can cross the surface farther from the
+> edge than `4 x tau` and still pass through the gap (`OPEN_QUESTIONS.md`).
 
-Open in VS Code: [docs/ARCHITECTURE.md:454](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:454)
+Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:453)
 <!-- context:end -->
 
 ## Connections
@@ -38,4 +40,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:454](vscode://file/C:/Users/3agamawy/fiel
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/Community_168

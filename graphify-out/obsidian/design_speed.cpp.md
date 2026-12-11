@@ -1,12 +1,12 @@
 ---
 source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 69"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_92
 ---
 
 # design_speed.cpp
@@ -648,7 +648,7 @@ Opening comment:
 
 ## Connections
 - [[Case_2]] - `contains` [EXTRACTED]
-- [[Clock_6]] - `contains` [EXTRACTED]
+- [[Clock_9]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
@@ -666,12 +666,12 @@ Opening comment:
 - [[history.h]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
 - [[load()_3]] - `contains` [EXTRACTED]
-- [[main()_14]] - `contains` [EXTRACTED]
+- [[main()_11]] - `contains` [EXTRACTED]
 - [[on_gpu()]] - `contains` [EXTRACTED]
 - [[passes()]] - `contains` [EXTRACTED]
 - [[prepare()_1]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[since()_7]] - `contains` [EXTRACTED]
+- [[since()_6]] - `contains` [EXTRACTED]
 - [[steady()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
@@ -681,4 +681,4 @@ Opening comment:
 - [[versions()]] - `contains` [EXTRACTED]
 - [[whole()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_92

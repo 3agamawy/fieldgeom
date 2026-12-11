@@ -21,7 +21,7 @@ tags:
 > - **Phase it matters for:** Phase 2: gate G1 (context for the voxel baseline). Blocks no decision.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:569](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:569)
+Open in VS Code: [docs/refs/READING_LIST.md:570](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:570)
 <!-- context:end -->
 
 ## Connections

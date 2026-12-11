@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "tools/race.py"
 type: "code"
-community: "Community 277"
-location: "L370"
+community: "Community 265"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_265
 ---
 
 # ask()
@@ -14,22 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:370](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:370)
+in [[race.py]] · [tools/race.py:196](vscode://file/C:/Users/3agamawy/fieldgeom/tools/race.py:196)
 
-```text
-__global__ void ask(View v, const double4* points, Answer* out, int n) {
-  const int i = int(blockIdx.x * blockDim.x + threadIdx.x);
-  if (i < n) {
-    out[i] = answer(v, points[i]);
-  }
-}
+```python
+def ask(pool, which, path, points):
+    # Not before all of them are there: with little memory some fail to start, and are tried again.
+    while len(set(pool.map(worker, [(which, path, None)] * WORKERS, 1))) < WORKERS:
+        pass
+    size = 25
+    jobs = [(which, path, points[i:i + size]) for i in range(0, len(points), size)]
+    start = time.perf_counter()
+    answers = pool.map(worker, jobs, 1)
+    return time.perf_counter() - start, [d for part in answers for d in part]
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_2]] - `references` [EXTRACTED]
-- [[answer()]] - `calls` [EXTRACTED]
-- [[double4]] - `references` [EXTRACTED]
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[race.py]] - `contains` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
+- [[time]] - `calls` [EXTRACTED]
+- [[worker()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_265

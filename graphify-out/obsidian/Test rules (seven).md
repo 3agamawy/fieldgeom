@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Community 173"
+community: "Community 16"
 location: "L10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_16
 ---
 
 # Test rules (seven)
@@ -47,4 +47,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:10](vscode://file/C:/Users/3agamawy/fi
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/concept #graphify/EXTRACTED #community/Community_16

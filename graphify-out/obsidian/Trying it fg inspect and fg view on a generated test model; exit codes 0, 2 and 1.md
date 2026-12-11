@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 294"
+community: "Community 353"
 location: "L224"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_294
+  - community/Community_353
 ---
 
 # Trying it: fg inspect and fg view on a generated test model; exit codes 0, 2 and 1
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › Trying it
-> Open the written page in a browser. `fg view` takes several files at once and then also writes an
-> index page. `fg inspect` ends with exit code 0 when the model was read, 2 when it was read and has
-> errors, and 1 when it could not be read at all.
+> [!quote] [[README|README.md]] › fieldgeom › Roadmap: phases and steps › Phase 1: STEP in, distance-field engine, see it
+> | Step | What it delivers | Status |
+> |---|---|---|
+> | **P0** | **Foundation.** Repository, build, test runner, benchmark harness | done |
 
-Open in VS Code: [README.md:344](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:344)
+Open in VS Code: [README.md:427](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:427)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [README.md:344](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[gen_step_fixtures.py]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_294
+#graphify/concept #graphify/INFERRED #community/Community_353

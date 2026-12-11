@@ -19,7 +19,7 @@ Where its members come from:
 - [[ok_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[q_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[rho]] - code - include/fieldgeom/brep/brick_parts.h
-- [[stretch_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[stretch_4]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

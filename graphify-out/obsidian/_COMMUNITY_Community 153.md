@@ -28,7 +28,7 @@ Where its members come from:
 - [[dot-settle()_1]] - code - src/brep/patch.cpp
 - [[Found]] - code - src/brep/patch.cpp
 - [[Item 5. Every public file with today's engine]] - document - docs/reports/P6.md
-- [[Leaf_4]] - code
+- [[Leaf_5]] - code
 - [[Part_2]] - code - src/brep/patch.cpp
 - [[PatchFacenearest()]] - code - src/brep/patch.cpp
 - [[PatchFacenearest_untrimmed()]] - code - src/brep/patch.cpp
@@ -36,7 +36,7 @@ Where its members come from:
 - [[PatchSolver]] - code - src/brep/patch.cpp
 - [[at_7]] - code - include/fieldgeom/brep/patch.h
 - [[best__1]] - code - src/brep/patch.cpp
-- [[budget__1]] - code - src/brep/patch.cpp
+- [[budget__2]] - code - src/brep/patch.cpp
 - [[cut_1]] - code - src/brep/patch.cpp
 - [[depth]] - code - src/brep/patch.cpp
 - [[err_]] - code - src/brep/patch.cpp
@@ -58,8 +58,8 @@ Where its members come from:
 - [[u_4]] - code - src/brep/patch.cpp
 - [[u0]] - code - src/brep/patch.cpp
 - [[u1]] - code - src/brep/patch.cpp
-- [[v_6]] - code - include/fieldgeom/brep/patch.h
-- [[v_7]] - code - src/brep/patch.cpp
+- [[v_5]] - code - include/fieldgeom/brep/patch.h
+- [[v_6]] - code - src/brep/patch.cpp
 - [[v0]] - code - src/brep/patch.cpp
 - [[v1]] - code - src/brep/patch.cpp
 
@@ -71,12 +71,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 321]]
+- 8 edges to [[_COMMUNITY_Community 28]]
 - 6 edges to [[_COMMUNITY_Community 56]]
 - 5 edges to [[_COMMUNITY_Community 190]]
 - 4 edges to [[_COMMUNITY_Community 116]]
 - 3 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 275]]

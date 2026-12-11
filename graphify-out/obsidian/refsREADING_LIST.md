@@ -1,11 +1,11 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "document"
-community: "Community 2"
+community: "Community 84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_84
 ---
 
 # refs/READING_LIST.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/refs/READING_LIST.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md) · 1,353 lines
+File [docs/refs/READING_LIST.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md) · 1,636 lines
 
 Recent commits:
 
+- 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
+- 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-04 · `ade89c4d7` · docs: two references retrieved in a third try; four still missing
 - 2026-12-03 · `a80458497` · Record the second reading pass
 - 2026-12-03 · `c125a6c1b` · Add reading list and list of missing references
@@ -41,7 +43,8 @@ sections relevant to us and the results were read. *Not read*: not opened beyond
 entry says whether the paper confirms or contradicts them.
 
 **Phase names.** The "Phase it matters for" field uses the plan of brief version 2 (P1 to P6, C1 to
-C4, gate G1, M4 to M7, Q1 to Q5). Notes written during the first pass still use the first brief's
+C4, gate G1, M4 to M7, Q1 to Q5) and, since 2026-12-10, the steps #1 to #22 that you added to it
+(`../ROADMAP.md` holds them all). Notes written during the first pass still use the first brief's
 names: M1 is now C1 (its non-sweep foundation moved into P2), M2 is now C2 (culling for imported
 faces is in P3), and M3 is now P3 plus gate G1. M4 to M7 are unchanged.
 
@@ -1355,6 +1358,288 @@ One paper. It was looked for in the second pass, when its download failed, and w
 
 ---
 
+##### Added on 2026-12-10, named by you
+
+Nine documents that you named on 2026-12-10, with the 22 steps you added to the plan that day
+(#1 to #22 in `../ROADMAP.md`). On your word of the same day ("yes read", `../OPEN_QUESTIONS.md`,
+D4) seven were fetched from open copies and read: four from arXiv, two from their first authors'
+own pages (one of them as kept by the Internet Archive) and one from the wiki of a renderer that
+uses its method. Two could not be fetched by a program and are in `MISSING.md`: Duff 1992 and Roth
+1982. The nine were named by you, so they do not count against the 15 additions of brief section
+11, of which five are still open. No claim of brief section 4 concerns any of them, because the
+brief was written before they were named. `../REFERENCES.md` states for each what is in use, what
+is planned and where fieldgeom differs.
+
+**What the reading changed, in short.** The detail is under each entry.
+
+1. Kensler's method is not the algebra of ray spans. It is the alternative to it. Plan A of step #8
+   therefore has two ways to combine leaves along a ray, and they ask different things of a
+   leaf.
+2. Neither Knoll 2009 nor Sharp and Jacobson 2022 rounds outward, and both say so. Their guarantees
+   hold in exact arithmetic. Step #3 is what would turn such ranges into bounds.
+3. A hit in Knoll's tracer is a short piece of the ray that may hold a root, not a proven root. A
+   narrow gap can be drawn closed. The spring case of step #8 measures exactly this.
+4. The occupancy bits of Müller 2022 are estimates from random samples, and the paper has no update
+   of only the boxes that changed. That part of step #8 is the plan's own design.
+5. Drawing one splat per sample left pinholes in Mark 1997, and Huang 2024 keeps an edge-on disc
+   alive with a blur on the screen. The witnesses of Plan B need their coverage proven from the
+   field.
+6. Fayolle and Maltsev 2025 use POSITIVE inside. Their fit minimises the raw value of the field,
+   and gradient descent alone ended far from the data in their example.
+7. Mark 1997 names the "rubber sheet" itself and calls its own result an approximation. The wording
+   of decision X1 was made exact after reading it.
+
+###### Kensler. Ray Tracing CSG Objects Using Single Hit Intersections
+
+- **Venue / year:** A note of three pages, dated 10 April 2006. It carries no report series and no
+  number.
+- **Link:** None at the author's address, which no longer serves it. The copy read is attached to
+  the wiki of the XRT renderer, which uses the method: http://xrt.wikidot.com/doc:csg (the same
+  page lists corrections to the note's tables).
+- **File:** `Kensler-2006-CSGSingleHitIntersections.pdf`, retrieved on 2026-12-10.
+- **Status:** Read.
+- **Phase it matters for:** Phase 1.5 (step #8, Plan A).
+- **Sign convention:** None. The note has no field: a solid is known by where a ray enters and
+  leaves it.
+- **Summary:** Finds the nearest hit of a ray on the union, the difference or the intersection of
+  two solids by asking each solid only for its nearest hit beyond a given distance. Each hit is
+  classed as entering, leaving or missing, from the direction of the ray against the normal. For
+  each operation a table of three by three cases then says what to do: return this hit, report a
+  miss, or move one solid past its hit and ask again. Nothing is stored or sorted along the ray.
+  The tables are given without a derivation.
+- **What it means for our design:**
+  - It is not the algebra of ray spans, and its introduction argues against that approach: all
+    crossings have to be found, kept and ordered. You named it beside Roth 1982 as one
+    precedent. They are two different ways to do Plan A. Spans need every crossing of every leaf,
+    stored for each ray. This method needs one question per leaf, "your nearest hit beyond `t`",
+    and no storage, which suits a GPU thread with few registers.
+  - Its stated condition: both solids are closed, do not pass through themselves and have normals
+    that point one way. The ten coil springs of the P6 census whose surface passes through itself
+    do not meet it (`../reports/P6.md`).
+  - A returned hit belongs to one of the two solids, so the face of the hit comes with it.
+  - The published tables hold errors, by the account of the XRT wiki. They would be derived again
+    and tested against the field, not taken over.
+  - It treats two operands. Our `min` and `max` nodes take many, so the tables would be nested or
+    generalised.
+
+###### Knoll, Hijazi, Kensler, Schott, Hansen, Hagen. Fast Ray Tracing of Arbitrary Implicit Surfaces with Interval and Affine Arithmetic
+
+- **Venue / year:** Computer Graphics Forum 28(1), 2009, 26-40.
+- **Link:** https://doi.org/10.1111/j.1467-8659.2008.01189.x (the copy read is the first author's
+  own, the version submitted in July 2008, see `sources.tsv`)
+- **File:** `Knoll-2009-ImplicitsIntervalAffineArithmetic.pdf`, retrieved on 2026-12-10.
+- **Status:** Skimmed (abstract, introduction, the background on interval and affine arithmetic,
+  the GPU library and its numerical notes, the traversal, the results on speed and error, the
+  conclusion).
+- **Phase it matters for:** Phase 1.5 (step #8, Plan A), and step #3.
+- **Sign convention:** None that matters. A surface is the zero set of a general formula, and only
+  "zero may lie in this range" is used.
+- **Summary:** Traces rays against any implicit surface given as a formula, by halving the ray and
+  dropping every piece on which a range of the formula excludes zero. Besides intervals it uses a
+  reduced affine form of three numbers: a centre, one term that stays tied to the position along
+  the ray, and one term that gathers everything else as a magnitude. The tie is what lets errors
+  cancel where a variable occurs several times. On its GPU of 2008 the reduced form was 1.5 to 2
+  times as fast as intervals on typical surfaces and 3 to 4 times on formulas with many products.
+  On superquadrics intervals stayed faster, because they have an exact rule for powers. These are
+  the paper's figures on its hardware.
+- **What it means for our design:**
+  - It confirms what the plan takes from it: a reduced affine form is small enough for a GPU
+    thread and narrows the ranges of products. For us that concerns leaves in which a coordinate
+    occurs many times, freeform patches and blends. Planes and quadrics have closed forms and do
+    not need it.
+  - It leaves out outward rounding on purpose and says so. Its ranges are inclusions in exact
+    arithmetic only. Ours would need the directed rounding of step #3 to count as bounds.
+  - Square roots, division and transcendental functions in affine form were not reliable in
+    float32 on its GPU, and it falls back to intervals for them. Our distance kernels are full of
+    square roots, so that fallback would be the common case until measured otherwise.
+  - A hit is declared when a piece of the ray shorter than the tolerance still cannot exclude
+    zero. That never misses a surface. It is not a proof that a surface is there: a narrow gap can
+    be drawn closed. The spring case of step #8 tests exactly this, and a hit drawn this way must
+    not be shown as a certified one.
+  - At small tolerances the affine form is worse conditioned than intervals and the picture
+    speckles.
+  - It names Booleans of several implicits as future work. Our tree of `min` and `max` over leaves
+    is that case.
+
+###### Mark, McMillan, Bishop. Post-Rendering 3D Warping
+
+- **Venue / year:** Proceedings of the 1997 Symposium on Interactive 3D Graphics, 7-16.
+- **Link:** https://doi.org/10.1145/253284.253292 (the copy read is the first author's own of 1997,
+  as kept by the Internet Archive, see `sources.tsv`)
+- **File:** `Mark-1997-PostRendering3DWarping.pdf`, retrieved on 2026-12-10.
+- **Status:** Skimmed (abstract, introduction, reconstruction and compositing, the choice of
+  reference viewpoints, discussion, limitations, conclusion). Not read: the related work and the
+  details of the test bed.
+- **Phase it matters for:** None. It is the approach that decision X1 rules out
+  (`../DECISIONS.md`).
+- **Sign convention:** Not applicable.
+- **Summary:** Makes most frames by moving the pixels of a few fully rendered frames to the new
+  viewpoint, using their depth. Two rendered frames are warped and combined, one near a past
+  viewpoint and one near a predicted future one, so that what one does not see the other may. In a
+  simulation this raised 5 frames a second to 60. The work depends on the number of pixels and not
+  on the scene. Your first citation gave the title of the first author's later
+  dissertation. The paper's own title is the one above.
+- **What it means for our design:**
+  - It supports X1 and made its wording exact. The paper names the artefact itself: a mesh laid
+    over a rendered frame stretches "rubber sheets" from the edge of a near object to the
+    background. Its remedies are a test that marks such triangles, a second reference frame, and a
+    heuristic fill for what neither frame saw. It calls its result an approximation.
+  - Its guarantee is narrow: nothing is missing behind one convex occluder when the new viewpoint
+    lies on the line through the two reference viewpoints. A bore, a pocket and the coils of a
+    spring are not that case.
+  - Its handling of outlines trims half a pixel from the edge of every object, so something one
+    pixel wide can vanish. For a thin wall or a gap seen edge-on that is the wrong failure.
+  - A caution for Plan B of step #8: drawing one splat per sample left pinholes and rough
+    edges on surfaces seen at a slant. Witnesses drawn as discs carry the same risk and need their
+    coverage proven from the field, not assumed.
+  - Its aim is frame rate and latency in walkthroughs. It makes no claim about measuring.
+
+###### Sharp, Jacobson. Spelunking the Deep: Guaranteed Queries on General Neural Implicit Surfaces via Range Analysis
+
+- **Venue / year:** ACM Transactions on Graphics 41(4), Article 107, SIGGRAPH 2022.
+- **Link:** https://arxiv.org/abs/2202.02444
+- **File:** `Sharp-2022-SpelunkingTheDeep.pdf`, retrieved on 2026-12-10.
+- **Status:** Skimmed (abstract, range analysis and its recommendation, the definition of
+  correctness, ray casting, empty spheres, spatial hierarchies, bulk properties, intersection,
+  closest points, conclusion). Not read: the application to inverse rendering and the appendices.
+- **Phase it matters for:** Background for steps #8, #11 and #16.
+- **Sign convention:** Negative inside, as ours: a box proven negative is inside the shape.
+- **Summary:** Bounds the output of a neural network over a box by range arithmetic and builds
+  queries on that one primitive, which answers positive, negative or unknown: ray casting with
+  steps that are taken only when proven free, empty spheres, a tree over space, volume and
+  inertia, the intersection of two shapes, closest points. On networks plain intervals were close
+  to useless and affine forms worked: a cheap variant for rays, the full one for boxes in space.
+- **What it means for our design:**
+  - Its three-valued answer over a box and its branch and bound are the scheme we already have
+    from Snyder 1992 (`../ARCHITECTURE.md`, section 6.3). It is independent support for decision
+    X3: a step along a ray is taken only when a range over the whole step excludes zero.
+  - Its volume and inertia are what step #16 plans: cells proven inside are added up, and
+    the cells that stay unknown give the largest and the smallest possible value. One difference:
+    for its estimate it samples the unknown cells. Step #16 would report the interval.
+  - Its guarantee is of another kind than ours. An answer is right for some surface within a small
+    distance of the true one, and floating-point rounding is not treated, which it states as a
+    limit. It gives no distance with an error bound and no status on an answer.
+  - That intervals fail and affine forms work is a finding about networks, where every input feeds
+    every unit. Our leaves are closed forms, on which intervals are tight. Where affine forms
+    could pay for us is the same place as in Knoll 2009: freeform patches and blends.
+
+###### Müller, Evans, Schied, Keller. Instant Neural Graphics Primitives with a Multiresolution Hash Encoding
+
+- **Venue / year:** ACM Transactions on Graphics 41(4), Article 102, SIGGRAPH 2022.
+- **Link:** https://arxiv.org/abs/2201.05989
+- **File:** `Mueller-2022-InstantNeuralGraphicsPrimitives.pdf`, retrieved on 2026-12-10.
+- **Status:** Skimmed (abstract, the section on signed distance functions, the discussion, the
+  appendix on ray marching and occupancy grids). Not read: the encoding in detail and the other
+  experiments.
+- **Phase it matters for:** Phase 1.5 (step #8).
+- **Sign convention:** Not checked. Nothing of its distance functions is used.
+- **Summary:** Trains small networks quickly by giving them features looked up in hash tables at
+  several resolutions. To skip empty space while marching rays it keeps occupancy grids: up to
+  five, each of 128 cells a side with one bit a cell, each covering twice the extent of the one
+  before, stored along a space-filling curve. A sample is skipped when the bit of its cell is off.
+  During training the bits are refreshed from densities sampled at random places, decayed and
+  compared with a threshold.
+- **What it means for our design:**
+  - The structure that step #8 takes is there as described: one bit a cell, several scales,
+    cheap to walk. One grid is 128^3 bits, which is 256 KiB (arithmetic).
+  - Its bits are estimates. A cell counts as empty because random samples found little in it. For
+    us a bit may be cleared only when a range proves that the field stays away from zero over the
+    whole cell. Otherwise a thin wall can be skipped.
+  - Updating only the boxes that an edit changed is not in the paper. Its grids are refreshed all
+    over, at random, while training. That part of step #8 is the plan's own design and has no
+    measured precedent here.
+  - The paper notes that detail finer than a cell keeps the space around it from being skipped.
+    The cell size has to follow the smallest gap that matters.
+  - It reports a grainy surface on its learned distance functions, from hash collisions. That is
+    the paper's own evidence for decision X8.
+
+###### Huang, Yu, Chen, Geiger, Gao. 2D Gaussian Splatting for Geometrically Accurate Radiance Fields
+
+- **Venue / year:** ACM SIGGRAPH 2024 Conference Papers.
+- **Link:** https://arxiv.org/abs/2403.17888
+- **File:** `Huang-2024-2DGaussianSplatting.pdf`, retrieved on 2026-12-10.
+- **Status:** Skimmed (abstract, introduction, the model of a disc, the meeting of a ray with a
+  disc, the two training terms, limitations). Not read: the experiments and comparisons.
+- **Phase it matters for:** Phase 1.5 (step #8, Plan B).
+- **Sign convention:** Not applicable.
+- **Summary:** Represents a scene by flat elliptical discs, each with a centre, two tangent
+  directions and two sizes, so that a disc has a normal. The ray of a pixel meets a disc at one
+  point, found in closed form as the meeting of three planes. That stays correct in perspective,
+  where the usual projected blob does not. The discs are fitted to photographs, and two further
+  terms pull them onto one thin surface and align their normals.
+- **What it means for our design:**
+  - The primitive is what Plan B needs and no more: a disc in the tangent plane, met by a ray in
+    closed form, with its own normal. Ours would be placed from the exact field, with the gradient
+    as its normal and the face it lies on.
+  - The rest is fitting and does not carry over. The discs are partly transparent and blended, and
+    the surface is taken where the blended opacity reaches a half. A witness is opaque and lies
+    where the field says.
+  - A disc seen edge-on shrinks to a line and can be missed. The paper keeps it alive with a fixed
+    blur on the screen. For us an outline has to come from asking the field again where a surface
+    comes into view.
+  - Its stated limits: fine geometric structure is sometimes lost, because discs are added where
+    the picture has texture, and its smoothing terms can round things off. Both follow from
+    fitting to pictures (decision X8).
+
+###### Fayolle, Maltsev. PyFRep: Shape Modeling with Differentiable Function Representation
+
+- **Venue / year:** arXiv preprint 2504.14216, April 2025.
+- **Link:** https://arxiv.org/abs/2504.14216
+- **File:** `Fayolle-2025-PyFRep.pdf`, retrieved on 2026-12-10.
+- **Status:** Read, except the section on related work.
+- **Phase it matters for:** Q5 and Q2 (step #21). Step #10, as a cross-check.
+- **Sign convention:** POSITIVE inside. The opposite of ours.
+- **Summary:** A Python framework in which a solid is a program for a function, built from
+  primitives and operations, and every derivative comes from automatic differentiation: in space,
+  or with respect to the parameters of the shape. It shows four uses: curvature from second
+  derivatives, two classical normalisations that approximate the distance near the surface, a
+  distance function learned by a network, and fitting the parameters of a model to a cloud of
+  points.
+- **What it means for our design:**
+  - It confirms the point that step #21 takes from it: derivatives in space and derivatives
+    by parameter are separate things, and a field can have the second where it lacks the first, as
+    on a crease.
+  - Its fit minimises the squared value of the field at the measured points. That value is a
+    distance only for a true distance function, which the paper itself says a mixed model is not.
+    Our residual would be the certified distance with its status.
+  - In its example gradient descent alone ended far from the data, and an evolutionary search had
+    to find the starting point first. Fitting a machined part starts from the nominal design,
+    which is close. Step #21 should still test a start that is not.
+  - Its curvature comes from differentiating through the whole tree. Decision X4 rules that out
+    for the GPU kernels. On the processor it is a convenient independent check for the closed-form
+    curvatures of step #10.
+  - It gives no bounds. Its distance estimates are approximations, one of them a trained network,
+    and its picture is a marching-cubes mesh.
+
+###### Duff. Interval Arithmetic and Recursive Subdivision for Implicit Functions and Constructive Solid Geometry
+
+- **Venue / year:** ACM SIGGRAPH Computer Graphics 26(2), 1992, 131-138. The publisher's record
+  gives the title without its first "and".
+- **Link:** https://doi.org/10.1145/142920.134027
+- **File:** None. See `MISSING.md`.
+- **Status:** Not read. The publisher's site refuses automated requests. Its articles of that year
+  are free to read in a browser, by its announcement of 2022.
+- **Phase it matters for:** P3, as background. Culling by ranges is built, and its method was
+  taken from Snyder 1992 and Keeter 2020, which are in this list, not from this paper.
+- **Why it is listed:** By its title, intervals and recursive subdivision applied to CSG. It
+  appeared in the same proceedings as Snyder 1992. Sharp and Jacobson 2022, which was read, name it
+  as an early use of range arithmetic for casting rays at implicit surfaces.
+
+###### Roth. Ray Casting for Modeling Solids
+
+- **Venue / year:** Computer Graphics and Image Processing 18(2), 1982, 109-144.
+- **Link:** https://doi.org/10.1016/0146-664X%2882%2990169-1
+- **File:** None. See `MISSING.md`.
+- **Status:** Not read. No open copy was found, and the publisher's site refuses automated
+  requests.
+- **Phase it matters for:** Phase 1.5 (step #8, Plan A).
+- **Why it is listed:** You named it for the set algebra of the spans a ray spends inside
+  each solid. What is known here is second-hand: Kensler 2006, which was read, describes the
+  classical approach as finding every crossing of a ray with each primitive and combining the
+  intervals, and argues that this costs memory and sorting.
+
+---
+
 ##### Brief section 4, claim by claim
 
 Claims as worded in brief version 2.
@@ -1386,6 +1671,8 @@ Claims as worded in brief version 2.
 - [[Papers the brief expected to be local already]] - `references` [EXTRACTED]
 - [[Priority A papers]] - `references` [EXTRACTED]
 - [[Priority B papers]] - `references` [EXTRACTED]
+- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Reading list in priority A (read fully) and B (skim)]] - `references` [INFERRED]
 - [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - `references` [INFERRED]
 - [[Reading-list rules own words only, the sign convention of each paper, read status, phase it matters for]] - `references` [EXTRACTED]
@@ -1394,4 +1681,4 @@ Claims as worded in brief version 2.
 - [[referencesREADME]] - `references` [EXTRACTED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2
+#graphify/document #graphify/EXTRACTED #community/Community_84

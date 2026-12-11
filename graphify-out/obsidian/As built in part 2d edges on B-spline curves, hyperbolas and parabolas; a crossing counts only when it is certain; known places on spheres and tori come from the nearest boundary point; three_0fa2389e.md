@@ -15,19 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.3 Is a surface point inside the face?
-> **The box of a face** (`plans/VIEWER_FIXES.md`, item 1) is the box of its edges: of the stretch
-> each edge covers, never of its whole curve, since a short edge on a long ellipse was found to give
-> a box metres tall. A cylinder or a cone face is also cut down to the band of its surface between
-> its lowest and highest boundary point. The box takes in the apex of a cone only when the apex may
-> belong to the face. That is decided once, when the solid is prepared: when the boundary keeps well
-> clear of the apex and lies on one half of the cone, the apex belongs to the face exactly when the
-> boundary goes around the axis an odd number of times, counted on pieces of the edges that each turn
-> less than half a turn about the axis. The same answer serves the in-trim test for every point of
-> the surface nearer to the apex than half that clearance (fixture `cone_two_cuts.stp`, whose cut
-> takes the apex away). Otherwise the apex is taken in unless the in-trim test says for certain that
-> it is outside. The box is grown by the solid's gap and the rounding of frames, as the slack is
-> (section 4.5), and the box that `fg inspect` reports also adds the apex when the face's loops go
-> around the axis an odd number of times. Spheres and tori still get the box of the whole surface.
+> **A cone face that holds its apex with nothing there.** Some exporters write the side of a cone
+> with the base circle as its only boundary: the face runs to the tip, and no vertex or edge marks
+> it. Plane, cylinder and cone faces otherwise stay within the hull of their edges, and this is the
+> one exception. At the apex every straight line of the cone starts, so the in-trim test follows one
+> of three fixed ones and takes the first that can be decided. The check against real files found
+> this case (fixture `cone_bare_apex.stp`).
 
 Open in VS Code: [docs/ARCHITECTURE.md:381](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:381)
 <!-- context:end -->

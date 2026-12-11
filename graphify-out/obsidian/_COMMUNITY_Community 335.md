@@ -19,7 +19,7 @@ Where its members come from:
 - [[box_17]] - code - include/fieldgeom/brep/bezier.h
 - [[centre_7]] - code - include/fieldgeom/brep/bezier.h
 - [[from_5]] - code - include/fieldgeom/brep/bezier.h
-- [[off_7]] - code - include/fieldgeom/brep/bezier.h
+- [[off_6]] - code - include/fieldgeom/brep/bezier.h
 - [[on_stand_in()]] - code - tests/bezier_test.cpp
 - [[radius_5]] - code - include/fieldgeom/brep/bezier.h
 - [[to_5]] - code - include/fieldgeom/brep/bezier.h
@@ -33,12 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 321]]
 - 3 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[ShortArc]] - degree 15, connects to 5 communities
+- [[ShortArc]] - degree 15, connects to 6 communities
 - [[on_stand_in()]] - degree 4, connects to 2 communities

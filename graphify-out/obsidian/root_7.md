@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 60"
-location: "L35"
+community: "Community 255"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_255
 ---
 
 # root
@@ -14,18 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:35)
+in [[history.h]] · [include/fieldgeom/graph/history.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:45)
 
 ```cpp
-  float stretch;       // a step of 1 in the plane of the parameters is at most this long
-  float sense;         // +1: the cross product of the derivatives points out of the solid
-  std::uint32_t root;  // in Patches::nodes. kNoTrim: all of the piece is inside the face
+struct SetRoot {  // "graph.set_root"
+  NodeId root;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_2]] - `defines` [EXTRACTED]
-- [[inside_trim()]] - `calls` [EXTRACTED]
-- [[patch_foot()]] - `calls` [EXTRACTED]
+- [[SetRoot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_255

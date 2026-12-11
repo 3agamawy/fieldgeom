@@ -29,21 +29,21 @@ struct Placed {
 <!-- context:end -->
 
 ## Connections
-- [[View_10]] - `references` [EXTRACTED]
+- [[View_14]] - `references` [EXTRACTED]
 - [[answer_at()]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[from_box()]] - `references` [EXTRACTED]
-- [[hi_8]] - `defines` [EXTRACTED]
+- [[hi_7]] - `defines` [EXTRACTED]
 - [[into()_1]] - `references` [EXTRACTED]
-- [[lo_8]] - `defines` [EXTRACTED]
+- [[lo_7]] - `defines` [EXTRACTED]
 - [[lookup()]] - `references` [EXTRACTED]
 - [[more]] - `defines` [EXTRACTED]
 - [[move]] - `defines` [EXTRACTED]
-- [[placed()]] - `references` [EXTRACTED]
+- [[placed()_1]] - `references` [EXTRACTED]
 - [[still]] - `defines` [EXTRACTED]
-- [[turn_4]] - `defines` [EXTRACTED]
+- [[turn_5]] - `defines` [EXTRACTED]
 - [[turn_out()]] - `references` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
-- [[view_11]] - `defines` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[view_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

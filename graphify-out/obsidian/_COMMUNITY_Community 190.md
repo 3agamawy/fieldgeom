@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 190
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,12 +16,12 @@ Where its members come from:
 ## Members
 - [[dot-add()_6]] - code - src/brep/patch.cpp
 - [[Curve_8]] - code
-- [[Face_7]] - code
-- [[Model_15]] - code
+- [[Face_11]] - code
+- [[Model_14]] - code
 - [[PatchFacemiddle()]] - code - src/brep/patch.cpp
 - [[Profile_1]] - code - src/brep/patch.cpp
 - [[Range_2]] - code - src/brep/patch.cpp
-- [[Surface_9]] - code
+- [[Surface_10]] - code
 - [[boundary_corners()]] - code - src/brep/patch.cpp
 - [[boundary_points()]] - code - src/brep/patch.cpp
 - [[cuts]] - code - src/brep/patch.cpp
@@ -31,19 +31,20 @@ Where its members come from:
 - [[from_extrusion()]] - code - src/brep/patch.cpp
 - [[from_revolution()]] - code - src/brep/patch.cpp
 - [[from_spline()]] - code - src/brep/patch.cpp
-- [[hi_6]] - code - src/brep/patch.cpp
+- [[hi_5]] - code - src/brep/patch.cpp
 - [[keep_one_stretch()]] - code - src/brep/patch.cpp
-- [[lo_6]] - code - src/brep/patch.cpp
+- [[lo_5]] - code - src/brep/patch.cpp
 - [[mix()]] - code - src/brep/patch.cpp
+- [[moved()_2]] - code - src/brep/patch.cpp
 - [[patch.cpp]] - code - src/brep/patch.cpp
 - [[patches_of()]] - code - src/brep/patch.cpp
 - [[point_at()_1]] - code - src/brep/patch.cpp
-- [[points_9]] - code - src/brep/patch.cpp
+- [[points_7]] - code - src/brep/patch.cpp
 - [[profile_of()]] - code - src/brep/patch.cpp
-- [[size_t_18]] - code
+- [[size_t_17]] - code
 - [[sound()]] - code - src/brep/patch.cpp
 - [[to_pieces()]] - code - src/brep/patch.cpp
-- [[vector_43]] - code
+- [[vector_48]] - code
 - [[weighted()]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -55,21 +56,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 56]]
-- 7 edges to [[_COMMUNITY_Community 116]]
+- 6 edges to [[_COMMUNITY_Community 116]]
+- 6 edges to [[_COMMUNITY_Community 28]]
 - 5 edges to [[_COMMUNITY_Community 153]]
-- 5 edges to [[_COMMUNITY_Community 321]]
 - 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 - 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[patch.cpp]] - degree 29, connects to 7 communities
+- [[patch.cpp]] - degree 29, connects to 6 communities
 - [[boundary_points()]] - degree 9, connects to 2 communities
-- [[from_extrusion()]] - degree 9, connects to 2 communities
 - [[from_spline()]] - degree 8, connects to 2 communities
 - [[patches_of()]] - degree 8, connects to 2 communities
+- [[PatchFacemiddle()]] - degree 6, connects to 2 communities

@@ -32,8 +32,8 @@ struct Piece {
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[box_14]] - `defines` [EXTRACTED]
 - [[degree_2]] - `defines` [EXTRACTED]
-- [[first_10]] - `defines` [EXTRACTED]
+- [[first_9]] - `defines` [EXTRACTED]
 - [[rational]] - `defines` [EXTRACTED]
-- [[uint32_t_57]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_283

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TASKS.md"
 type: "document"
-community: "Community 47"
+community: "Community 9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # docs/TASKS.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 237 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 296 lines
 
 Recent commits:
 
+- 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
+- 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-10 · `96a9aa885` · docs: the reports of P6 and of the viewer's marks (P4)
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `d2d05e375` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
-- 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
-- 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
-- and 36 earlier
+- and 38 earlier
 
 ### Full text
 
@@ -90,6 +90,18 @@ against all 12 threads.
 **2026-12-07, later: step 5, the engine on the GPU** (`DECISIONS.md`, U25; `reports/STEP5.md`).
 Stage 1 is built: preparing a part takes 0.26 to 1.6 s on the GPU (7 to 63 s before). **Stopped here
 to show you that number, as agreed, before stage 2.**
+
+**2026-12-10: P6 has ended and is on GitHub** (`reports/P6.md`). Its items 2 and 3 are open
+(`OPEN_QUESTIONS.md`, A11). The viewer has switches that show and hide parts and faces. Next is your
+review of Phase 1 (GATE 1). **The same day you added 22 steps to the plan** (`ROADMAP.md`;
+`DECISIONS.md`, U34 and U35), with the approaches that are ruled out (X1 to X8) and the sources they
+draw on (`REFERENCES.md`). None of the 22 is started. **Your answers of that day:** steps #1 to #7
+run before GATE 1 (U36), the licence is set aside (U37), and the nine sources you named are to be
+read (`OPEN_QUESTIONS.md`, D4): seven are read, and two could not be fetched by a program
+(`refs/MISSING.md`). **And your word that the roadmap is the project's one plan, not a part beside
+it** (U38): the 22 steps now stand in the phase lists below, each in its place, and `ROADMAP.md`
+holds every phase and step, the brief's and the added ones. Nothing that was in the plan before is
+dropped. Still open with you: the two points that go against the brief (C8).
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
@@ -230,44 +242,91 @@ None of these blocks P1 or P2.
   (`reports/STEP5.md`, `reports/SIMULATE.md`). Open: several GPUs, and memory for the largest parts
 - [~] P4. The web viewer (`specs/P4.md`), started 2026-12-08
   - [x] The eleven fixes from your test of the viewer (`plans/VIEWER_FIXES.md`), run unattended on
-    the night of 2026-12-08 to 2026-12-09: committed on this computer, nothing pushed. Results and
-    what was not verified: `reports/VIEWER_FIXES.md`
+    the night of 2026-12-08 to 2026-12-09, and pushed on 2026-12-09. Results and what was not
+    verified: `reports/VIEWER_FIXES.md`
   - [x] From that night: the bar without the GPU, the test assembly's points, F6 (P6, item 7). The
     questions about your own files are in the private notes
   - [x] The marks, with what was measured (`reports/P4.md`)
   - [ ] Your own check of the viewer
-- [ ] Right after P4, by your word of 2026-12-08: freeform faces on the GPU. First a trial of about $5
+- [~] Right after P4, by your word of 2026-12-08: freeform faces on the GPU. First a trial of about $5
   that measures the gain, then the search itself, then solids that run through themselves. Guess: $20
-  to $45 together
-- [x] P5. Freeform faces, on the processor (`reports/FREEFORM.md`). Open: the search on the GPU itself
+  to $45 together. The trial and the search are done (2026-12-09, `specs/FREEFORM_GPU.md`, marks F1
+  to F7). Open: solids that run through themselves, which stay on the processor
+- [x] P5. Freeform faces, on the processor (`reports/FREEFORM.md`) and, since 2026-12-09, on the GPU
+  (`specs/FREEFORM_GPU.md`)
 - [~] P6. Hardening on real files (`plans/P6.md`, `reports/P6.md`), run unattended on 2026-12-09 and
-  2026-12-10: committed on this computer, nothing pushed. Items 1 and 4 to 7 done, item 2 stopped
+  2026-12-10, and pushed on 2026-12-10. Items 1 and 4 to 7 done, item 2 stopped
   - [~] Memory for large parts (item 3): buffers grow where they are, and building takes half the GPU
     memory it took. Open: building the bricks a part of space at a time, with finer cells
   - [ ] Your answers to the questions at the top of `reports/P6.md`
-- [ ] GATE 1. Stop for your review of Phase 1
+- Steps #1 to #7, added by you on 2026-12-10. They run before the gate by your word of the same day
+  (U36). None is started. Each has its pass marks confirmed with you first (`ROADMAP.md`; what each
+  needs from you: `OPEN_QUESTIONS.md`, B17)
+  - [ ] #1. Face ID and tool-role provenance record. A spec of its own for you to approve first
+  - [ ] #2. Local-frame float32 precision guard, with the test at +2,000 mm
+  - [ ] #3. Directed rounding behind a trait (`IntervalMath`), and Linux CI
+  - [ ] #4. Seam-free canonical primitives
+  - [ ] #5. `.shape.json` frozen as a versioned wire format
+  - [ ] #6. Field certification kept apart from process data and motion
+  - [!] #7. Onboarding: an example with Python, a script that fetches the public test files, and a
+    licence. The licence is set aside by you (U37), the rest does not wait for it
+- [ ] GATE 1. Stop for your review of Phase 1. It comes after P6 and after #1 to #7
 
-##### Phase 2: cuts (only after you approve Phase 1)
+##### Phase 1.5: live surface, inspection, DFM (after GATE 1, before Phase 2)
+
+Added by you on 2026-12-10. None is started.
+
+- [ ] #8. Live surface without a mesh: Plan A against Plan B. Open with you: on which GPU, and the
+  pass mark (B17)
+- [ ] #9. Scan read-outs by status, and scan coverage per face
+- [ ] #10. Curvature on the winning leaf, and crease checks by Face ID
+- [ ] #11. Relations between bodies, and DFM queries
+- [ ] #12. Sharp edges in export meshes from Face IDs
+
+##### Phase 2: cuts, and CAM for the shop floor (only after you approve Phase 1)
+
+C1 to C4 and Gate G1 are the brief's steps. #13 to #17 were added by you on 2026-12-10 and stand
+where they are needed. The order is confirmed with you when the phase starts.
 
 - [ ] C1. Cusp test and sweep tests (`specs/C1.md`). Criteria confirmed with you first
 - [ ] C2. Guaranteed culling for sweeps, 500,000-move workload
 - [ ] C3. Cut playback, 3-axis and 3+2. **Reminder for you before it starts:** what the toolpath
   format keeps (`OPEN_QUESTIONS.md`, B10)
+- [ ] #13. Calibrated tool twin with two envelopes. Needs two files of yours (B17)
+- [ ] #14. G-code certifier before cycle start
 - [ ] C4. Simple toolpath generators
-- [ ] Gate G1. Thesis check
+- [ ] #15. Cutter offsets by support functions
+- [ ] #16. Integrals with bounds
+- [!] #17. Tools that do not spin, and force per flute. Its second half goes against the brief (C8)
+- [ ] Gate G1. Thesis check. The brief places it after C4. Whether it runs there or at the end of
+  the phase is open with you (B17)
 
 ##### Phase 3: deeper engine
 
+M4 to M7 are the brief's steps, in the brief's order. #18 to #20 were added by you on 2026-12-10.
+
 - [ ] M4. Continuous 5-axis swept volumes
+- [ ] #18. Interval gradients
+- [ ] #19. Exact distance through Boolean cuts. Partly there for designs (`reports/DESIGNS.md`)
 - [ ] M5. Curve tracing and 3D constant engagement
 - [ ] M6. Accessibility and sequencing
 - [ ] M7. CAD modeling layer
+- [ ] #20. Python authoring layer
 
 ##### Phase 4: the product
 
 Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3. **Reminder for you
 when Q3 is planned:** driving our own controllers and 3D printers without G-code
-(`OPEN_QUESTIONS.md`, C6).
+(`OPEN_QUESTIONS.md`, C6). #21 and #22 were added by you on 2026-12-10.
+
+- [ ] Q1. CAD application
+- [ ] Q2. CAM application
+- [ ] Q3. Post-processors and G-code output
+- [ ] Q4. Drawings and 2D import
+- [ ] Q5. Inspection (CMM)
+- [ ] #21. Derivatives by parameter, and boundary integrals
+- [!] #22. Meshes with a certified tolerance, and selective STEP export. The export goes against the
+  brief (C8)
 <!-- context:end -->
 
 ## Connections
@@ -275,11 +334,12 @@ when Q3 is planned:** driving our own controllers and 3D printers without G-code
 - [[Current state step 1 is done, stopped at GATE S1]] - `references` [EXTRACTED]
 - [[Phase 1 STEP in, SDF engine, see it]] - `references` [EXTRACTED]
 - [[Phase 2 cuts (only after Phase 1 is approved)]] - `references` [EXTRACTED]
-- [[Phase 3 deeper engine]] - `references` [EXTRACTED]
-- [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
+- [[Phase 3 deeper engine_1]] - `references` [EXTRACTED]
+- [[Phase 4 the CADCAM product, built last_1]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
+- [[ROADMAP]] - `references` [EXTRACTED]
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_9

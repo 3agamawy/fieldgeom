@@ -254,7 +254,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[CLOSED_3]] - `contains` [EXTRACTED]
+- [[CLOSED_2]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `contains` [EXTRACTED]
 - [[Fingerprint_2]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `contains` [EXTRACTED]

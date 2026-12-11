@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 9"
+community: "Community 2"
 location: "L1044"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_2
 ---
 
 # Keeter 2018: Implicit kernels for solid modeling (libfive talk slides)
@@ -38,7 +38,7 @@ tags:
 >   must be checked properly before any public claim of a differentiator.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:1044](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:1044)
+Open in VS Code: [docs/refs/READING_LIST.md:1045](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:1045)
 <!-- context:end -->
 
 ## Connections
@@ -47,4 +47,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1044](vscode://file/C:/Users/3agamaw
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
 - [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_9
+#graphify/paper #graphify/EXTRACTED #community/Community_2

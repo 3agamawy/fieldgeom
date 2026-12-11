@@ -19,7 +19,7 @@ tags:
 >   result is the rounding error, reported in `error_bound`. It costs a small constant factor, which
 >   is acceptable for a reference whose job is to be right.
 
-Open in VS Code: [docs/ARCHITECTURE.md:858](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:858)
+Open in VS Code: [docs/ARCHITECTURE.md:862](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:862)
 
 Groups it belongs to:
 

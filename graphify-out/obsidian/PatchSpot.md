@@ -26,7 +26,7 @@ struct PatchSpot {
 
 ## Connections
 - [[V3]] - `references` [EXTRACTED]
-- [[at_26]] - `defines` [EXTRACTED]
+- [[at_24]] - `defines` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[u_6]] - `defines` [EXTRACTED]
 - [[uu_3]] - `defines` [EXTRACTED]

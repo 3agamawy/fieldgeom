@@ -29,7 +29,7 @@ std::string json_string(std::string_view value) {
 - [[dot-routes()]] - `calls` [INFERRED]
 - [[append_string()]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
 - [[string_view_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

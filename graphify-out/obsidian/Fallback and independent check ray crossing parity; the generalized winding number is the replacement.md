@@ -24,7 +24,7 @@ tags:
 > approximate and slow: one accelerated example in Spainhour 2026 takes about two seconds for 125,000
 > points on 14 CPU threads.
 
-Open in VS Code: [docs/ARCHITECTURE.md:440](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:440)
+Open in VS Code: [docs/ARCHITECTURE.md:444](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:444)
 <!-- context:end -->
 
 ## Connections

@@ -30,7 +30,7 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:85](vscode://file/C:/Users/3agamawy/fiel
 - [[A defect traces straight to the design face, its STEP entity and instance, with its own error bound]] - `conceptually_related_to` [INFERRED]
 - [[Inspection (CMM) probe contact is a sphere cast followed by the certified distance at the contact]] - `references` [INFERRED]
 - [[Liu et al. 2020 Optimal Path Planning for Automated Dimensional Inspection]] - `conceptually_related_to` [EXTRACTED]
-- [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
+- [[Phase 4 the CADCAM product, built last_1]] - `references` [EXTRACTED]
 - [[Q5.1 Inspection plan]] - `references` [EXTRACTED]
 - [[Q5.2 Probe paths]] - `references` [EXTRACTED]
 - [[Q5.3 Deviation reports]] - `references` [EXTRACTED]

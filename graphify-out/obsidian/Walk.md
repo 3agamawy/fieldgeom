@@ -31,8 +31,8 @@ struct Walk {
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `references` [EXTRACTED]
 - [[follow()_1]] - `references` [EXTRACTED]
-- [[points_20]] - `defines` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[points_18]] - `defines` [EXTRACTED]
+- [[vector_114]] - `references` [EXTRACTED]
 - [[ways_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

@@ -33,7 +33,7 @@ tags:
 - [[Simulator]] - `method` [EXTRACTED]
 - [[Stands]] - `references` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_82]] - `references` [EXTRACTED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
+- [[vector_88]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_309

@@ -46,7 +46,7 @@ std::vector<unsigned char> unbase64(std::string_view text) {
 ## Connections
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_21]] - `references` [EXTRACTED]
-- [[vector_75]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
+- [[vector_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_289

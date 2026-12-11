@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 195"
+community: "Community 132"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_132
 ---
 
 # Formula
@@ -13,10 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:33)
+
+```text
+using Formula = prim::formula::View;
+```
 <!-- context:end -->
 
 ## Connections
-- [[Quick]] - `references` [EXTRACTED]
+- [[dot-designs()_1]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
+- [[Solids]] - `references` [EXTRACTED]
+- [[ask_design()]] - `references` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[map_designs()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_132

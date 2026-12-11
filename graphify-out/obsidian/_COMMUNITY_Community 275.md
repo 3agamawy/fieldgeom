@@ -32,6 +32,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
 - [[P6 report hardening on real files]] - degree 8, connects to 1 community
+- [[reportsP6]] - degree 2, connects to 1 community

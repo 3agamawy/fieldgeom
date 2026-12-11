@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 2"
+community: "Community 84"
 location: "L1333"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_84
 ---
 
 # Brief section 4, claim by claim: confirmed, confirmed in part, or narrowed
@@ -15,33 +15,74 @@ tags:
 ## Context
 
 > [!quote] [[refsREADING_LIST|docs/refs/READING_LIST.md]] › Reading list
-> **Brief section 4, claim by claim**
+> **Added on 2026-12-10, named by you**
 >
-> Claims as worded in brief version 2.
+> Nine documents that you named on 2026-12-10, with the 22 steps you added to the plan that day
+> (#1 to #22 in `../ROADMAP.md`). On your word of the same day ("yes read", `../OPEN_QUESTIONS.md`,
+> D4) seven were fetched from open copies and read: four from arXiv, two from their first authors'
+> own pages (one of them as kept by the Internet Archive) and one from the wiki of a renderer that
+> uses its method. Two could not be fetched by a program and are in `MISSING.md`: Duff 1992 and Roth
+> 1982. The nine were named by you, so they do not count against the 15 additions of brief section
+> 11, of which five are still open. No claim of brief section 4 concerns any of them, because the
+> brief was written before they were named. `../REFERENCES.md` states for each what is in use, what
+> is planned and where fieldgeom differs.
 >
-> | Claim in the brief | Result |
-> |---|---|
-> | Sullivan 2012: cusp accuracy near float precision on one CPU core | Confirmed. About 4 nm, read from a rendered depth buffer. Precision type not stated |
-> | Sullivan 2012: 25-ray culling differed from a 625-ray reference by up to 2 um | Confirmed. The counts are per direction |
-> | Hasegawa 2018: Boolean operations about 1.4% of runtime; swept-volume creation 59.8%, of which 94% is distance sampling, so about 56% of the total | Confirmed for the one case the paper profiles (2048 cells per side, one CPU). The 56% is derived, as the brief says |
-> | Schnös 2021: about 25x (big tool) and 18x (small tool) on a Tesla V100 over sequential CPU code; about 1.8x on a laptop GPU; 0.66x on one small part | Confirmed against the paper's two timing tables. The times give 62.54 s / 2.55 s = 24.5, 34.61 s / 1.82 s = 19.0 (the paper's text says about 18), 62.54 s / 33.99 s = 1.8 and 0.40 s / 0.61 s = 0.66 |
-> | Kurfess/Saldana GPU voxel CAM uses 5-axis accessibility maps | Confirmed (Kurfess 2018) |
-> | Keeter MPR: intervals over a hierarchy with a per-region expression; C0 only; no distance exactness | Confirmed |
-> | Pei 2026: per-query certificates that can return Unknown; proves hard union only | Confirmed |
-> | B-rep to field: BR-DF is approximate and ML-focused; the winding-number paper addresses inside/outside; neither gives certified distance | Confirmed for both (Zhang 2025, Spainhour 2026). Exact distance to trimmed analytic faces is our own work |
-> | libfive and nTop: what they do for error bounds and persistent identity | Partly checked. Nothing found for either. Evidence is weak, see the Keeter slides entry |
-> | R-functions give smoother Booleans with guaranteed differential properties | Confirmed (Shapiro 2007). The "notes" file is the Acta Numerica survey itself |
-> | Constant-engagement toolpaths only in 2D/2.5D (Ibaraki, Jacso) | Confirmed for both papers |
-> | Dutta 2025 shows sampled, unguaranteed field-based 5-axis roughing layers; volumetric toolpaths with certified bounds or engagement control are not established in the sources found | Agrees with the reading. This is the narrower wording the first pass asked for |
-> | PARC: C-space accessibility by FFT convolution on voxels | Confirmed |
-> | PARC: A*/IDA* over Boolean plans | Confirmed across two papers: A* in the 2018 paper, IDA* in Harabin and Behandish 2022 |
-> | No distance-field CMM prior work was found | Nothing in the listed papers contradicts it. No further search was done |
+> **What the reading changed, in short.** The detail is under each entry.
+>
+> 1. Kensler's method is not the algebra of ray spans. It is the alternative to it. Plan A of step #8
+>    therefore has two ways to combine leaves along a ray, and they ask different things of a
+>    leaf.
+> 2. Neither Knoll 2009 nor Sharp and Jacobson 2022 rounds outward, and both say so. Their guarantees
+>    hold in exact arithmetic. Step #3 is what would turn such ranges into bounds.
+> 3. A hit in Knoll's tracer is a short piece of the ray that may hold a root, not a proven root. A
+>    narrow gap can be drawn closed. The spring case of step #8 measures exactly this.
+> 4. The occupancy bits of Müller 2022 are estimates from random samples, and the paper has no update
+>    of only the boxes that changed. That part of step #8 is the plan's own design.
+> 5. Drawing one splat per sample left pinholes in Mark 1997, and Huang 2024 keeps an edge-on disc
+>    alive with a blur on the screen. The witnesses of Plan B need their coverage proven from the
+>    field.
+> 6. Fayolle and Maltsev 2025 use POSITIVE inside. Their fit minimises the raw value of the field,
+>    and gradient descent alone ended far from the data in their example.
+> 7. Mark 1997 names the "rubber sheet" itself and calls its own result an approximation. The wording
+>    of decision X1 was made exact after reading it.
+>
+> **Kensler. Ray Tracing CSG Objects Using Single Hit Intersections**
+>
+> - **Venue / year:** A note of three pages, dated 10 April 2006. It carries no report series and no
+>   number.
+> - **Link:** None at the author's address, which no longer serves it. The copy read is attached to
+>   the wiki of the XRT renderer, which uses the method: http://xrt.wikidot.com/doc:csg (the same
+>   page lists corrections to the note's tables).
+> - **File:** `Kensler-2006-CSGSingleHitIntersections.pdf`, retrieved on 2026-12-10.
+> - **Status:** Read.
+> - **Phase it matters for:** Phase 1.5 (step #8, Plan A).
+> - **Sign convention:** None. The note has no field: a solid is known by where a ray enters and
+>   leaves it.
+> - **Summary:** Finds the nearest hit of a ray on the union, the difference or the intersection of
+>   two solids by asking each solid only for its nearest hit beyond a given distance. Each hit is
+>   classed as entering, leaving or missing, from the direction of the ray against the normal. For
+>   each operation a table of three by three cases then says what to do: return this hit, report a
+>   miss, or move one solid past its hit and ask again. Nothing is stored or sorted along the ray.
+>   The tables are given without a derivation.
+> - **What it means for our design:**
+>   - It is not the algebra of ray spans, and its introduction argues against that approach: all
+>     crossings have to be found, kept and ordered. You named it beside Roth 1982 as one
+>     precedent. They are two different ways to do Plan A. Spans need every crossing of every leaf,
+>     stored for each ray. This method needs one question per leaf, "your nearest hit beyond `t`",
+>     and no storage, which suits a GPU thread with few registers.
+>   - Its stated condition: both solids are closed, do not pass through themselves and have normals
+>     that point one way. The ten coil springs of the P6 census whose surface passes through itself
+>     do not meet it (`../reports/P6.md`).
+>   - A returned hit belongs to one of the two solids, so the face of the hit comes with it.
+>   - The published tables hold errors, by the account of the XRT wiki. They would be derived again
+>
+> *… 222 more lines in the source.*
 
-Open in VS Code: [docs/refs/READING_LIST.md:1333](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:1333)
+Open in VS Code: [docs/refs/READING_LIST.md:1334](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:1334)
 <!-- context:end -->
 
 ## Connections
 - [[Literature context, as verified against the papers (brief section 4)]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_84

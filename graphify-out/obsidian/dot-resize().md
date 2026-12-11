@@ -25,6 +25,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:645](vscode://file/C:/User
 - [[dot-all()_1]] - `calls` [EXTRACTED]
 - [[dot-grow()_2]] - `calls` [EXTRACTED]
 - [[Array_1]] - `method` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
+- [[size_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

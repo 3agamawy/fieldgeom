@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 187"
+community: "Community 334"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_334
 ---
 
 # .of()
@@ -105,12 +105,12 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:214](vscode://file/C:/Users/3a
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[Checker]] - `method` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[Status_6]] - `references` [EXTRACTED]
-- [[check()_2]] - `calls` [EXTRACTED]
+- [[Status_9]] - `references` [EXTRACTED]
+- [[check()_3]] - `calls` [EXTRACTED]
 - [[face_text()]] - `calls` [EXTRACTED]
 - [[node_text()]] - `calls` [EXTRACTED]
 - [[nodes_under()]] - `calls` [EXTRACTED]
 - [[note()]] - `calls` [EXTRACTED]
 - [[rank()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_334

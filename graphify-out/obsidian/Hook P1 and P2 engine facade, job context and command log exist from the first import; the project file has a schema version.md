@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 47"
+community: "Community 168"
 location: "L101"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_168
 ---
 
 # Hook P1 and P2: engine facade, job context and command log exist from the first import; the project file has a schema version
@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4) › 3. Hooks: what each earlier item must leave in place
 > | Item | Hook | Used later by |
 > |---|---|---|
-> | P1, P2 | The engine facade, the job context and the command log exist from the first import, even while "import" is the only command. The project file carries a schema version | everything |
+> | P1 | The importer interface returns diagnostics, an entity census, units, the assembly tree and the source entity of every face. Face names in the file are kept | Q1.4, Q1.5, Q4.4, every later importer |
 
-Open in VS Code: [docs/PRODUCT_ROADMAP.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:101)
+Open in VS Code: [docs/PRODUCT_ROADMAP.md:120](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:120)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:101](vscode://file/C:/Users/3agamawy/f
 - [[P1 STEP reader (own, read-only)]] - `references` [EXTRACTED]
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_168

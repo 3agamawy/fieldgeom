@@ -51,7 +51,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:49](vscode://file/C:/Use
 - [[dot-put()_2]] - `calls` [EXTRACTED]
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Face_23]] - `references` [EXTRACTED]
+- [[Face_27]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Numbers_3]] - `references` [EXTRACTED]
 

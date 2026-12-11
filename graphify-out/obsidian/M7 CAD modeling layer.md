@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 9"
+community: "Community 2"
 location: "L78"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_2
 ---
 
 # M7: CAD modeling layer
@@ -35,7 +35,7 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:78](vscode://file/C:/Users/3agamawy/fiel
 - [[Mass properties as enclosures computed from ranges]] - `references` [EXTRACTED]
 - [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - `references` [EXTRACTED]
 - [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - `references` [EXTRACTED]
-- [[Phase 3 deeper engine]] - `references` [EXTRACTED]
+- [[Phase 3 deeper engine_1]] - `references` [EXTRACTED]
 - [[Q1.1 Feature tree]] - `references` [EXTRACTED]
 - [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - `references` [EXTRACTED]
 - [[Q4.1 Views and sections]] - `references` [EXTRACTED]
@@ -45,4 +45,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:78](vscode://file/C:/Users/3agamawy/fiel
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - `references` [EXTRACTED]
 - [[U1 the CAD user model is API-first first; feature history comes later as a view over the same graph]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_9
+#graphify/concept #graphify/EXTRACTED #community/Community_2

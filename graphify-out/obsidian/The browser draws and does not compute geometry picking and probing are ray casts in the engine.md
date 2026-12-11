@@ -20,7 +20,7 @@ tags:
 >
 > The browser draws. It does not compute geometry.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1419](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1419)
+Open in VS Code: [docs/ARCHITECTURE.md:1433](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1433)
 <!-- context:end -->
 
 ## Connections

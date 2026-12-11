@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_1]] - `references` [EXTRACTED]
+- [[TEST()_2]] - `references` [EXTRACTED]
 - [[__init__.py]] - `imports` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]

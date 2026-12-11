@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 173"
+community: "Community 84"
 location: "L88"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_84
 ---
 
 # Step 1 done: fg inspect, fg view and the engine API
@@ -14,19 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › Phase 1 build plan (current order)
-> | Step | What it delivers | Status |
-> |---|---|---|
-> | **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
-> | **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | passed |
-> | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
-> | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
-> | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-> | **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_11\|formula]], [[DESIGNS\|designed parts exact]], [[SIMULATE\|simulations]], [[FREEFORM_2\|freeform faces]]) |
-> | **P4. The web viewer** | Open a STEP file in the browser, see it as a solid, probe it with a click, cut it open, compare an STL scan with it | built, being tested on real files ([[specsP4\|what it must do]], [[RUNBOOK\|how to start it]]) |
-> | **Freeform faces on the GPU** | Near a freeform face the GPU gives the whole answer itself (distance, nearest face, side) and no longer asks the processor | trial passed, engine work in progress ([[FREEFORM_GPU\|plan and trial result]]) |
+> [!quote] [[README|README.md]] › fieldgeom › Where fieldgeom sits › What is new: four points
+> - *Implemented & Measured:* the float64 reference encloses every value in outward-rounded
+>   intervals, and its largest error bound on the test models is 1.87e-12 mm. On the GPU the largest
+>   stated error on five public parts is 0.00065 mm, and 0 of 2,000,000 checked points are wrong
+>   ([[reportsSTEP4|step 4]]). A bound becomes a certified distance only through a witness
+>   check ([[docsARCHITECTURE|architecture]], section 6.2). For parts designed here the distance
+>   is exact at all 6,000 test points of four designs, where the plain formula was exact at 4,412 to
+>   5,938 ([[DESIGNS|designs]]).
+> - *Planned / Roadmap (Modelled, not yet measured):* rounding with a chosen direction on the GPU
+>   itself (#3), interval gradients (#18), the exact distance through every Boolean cut, offsets
+>   included (#19), and scan read-outs split by status (#9).
 
-Open in VS Code: [README.md:248](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:248)
+Open in VS Code: [README.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:88)
 <!-- context:end -->
 
 ## Connections
@@ -36,4 +36,4 @@ Open in VS Code: [README.md:248](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[reportsP1]] - `references` [EXTRACTED]
 - [[view()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/concept #graphify/EXTRACTED #community/Community_84

@@ -47,7 +47,7 @@ struct SurfaceGeom {
 - [[kind_22]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[prepare()]] - `references` [EXTRACTED]
-- [[r_2]] - `defines` [EXTRACTED]
+- [[r_3]] - `defines` [EXTRACTED]
 - [[ray_hits()]] - `references` [EXTRACTED]
 - [[ring_point()]] - `references` [EXTRACTED]
 

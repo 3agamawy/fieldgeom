@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|---|
 > | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
 
-Open in VS Code: [docs/ARCHITECTURE.md:90](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:90)
+Open in VS Code: [docs/ARCHITECTURE.md:94](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:94)
 <!-- context:end -->
 
 ## Connections

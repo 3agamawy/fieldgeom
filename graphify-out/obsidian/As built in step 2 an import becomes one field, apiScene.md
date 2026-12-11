@@ -14,21 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.8 What a result from a face set promises
-> - A face set that is complete and passed the shell checks is EXACT on both sides. A sample from it
->   is `certified`, with an error bound made of rounding, the in-trim term `delta` and the tolerance
->   term. No witness check is needed when the face set is the whole model.
-> - Inside a larger expression (an assembly, or later a stock) it behaves like a primitive. It
->   returns its closest point, which is what the witness check of section 6.2 asks of every leaf.
-> - The gradient is the unit vector from the closest point to `p`, with the sign applied. On the
->   surface itself it is the normal used in section 4.4.
-> - Identity: `PatchId.face` is the index of the face in the part's model (`brep::Model::faces`),
->   the same number for every solid and every use of the part. The model maps it to the STEP entity
->   id, the face's name if the file gives one, and its surface kind (section 9).
-> - A face set names itself by a content id: the SHA-256 of a canonical dump of everything its
->   answers depend on. A `FaceSet` node of the graph refers to its solid by this id.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.9 Assemblies
+> - Outside all parts, the union's value is the smallest part distance, which is the true distance
+>   to the assembly. It is certified wherever the witness check passes.
+> - Where two parts touch face to face, which is normal in an assembly, the closest point of one part
+>   lies on the other. The witness check fails there by design and the result is bound-only. These
+>   places are listed in the P6 report, as the brief decides.
+> - Every occurrence is also a node of its own, so the viewer can evaluate, mesh and show one part
+>   without its neighbours.
+> - At a point the reference asks the part whose box is nearest, and then only those whose box is not
+>   certainly farther than what it found (since P6, `src/eval/reference.cpp`, decision G56). No bit of
+>   an answer changes by it: `EvalOptions::every_solid` asks them all, for the test.
+>
+> As built in step 2 (`api::Scene`, `include/fieldgeom/api/scene.h`): an import becomes one field.
+> Each solid is one `FaceSet` node, stored once. A part is the union of its solids, a component is
+> the union of its part and one `Transform` node per child occurrence over the child's shared
+> node, and the root is the union of the root components. `describe(scene, patch)` turns a `PatchId`
+> back into part, solid, face and the path of occurrences. Nothing is dropped in silence:
 
-Open in VS Code: [docs/ARCHITECTURE.md:568](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:568)
+Open in VS Code: [docs/ARCHITECTURE.md:592](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:592)
 <!-- context:end -->
 
 ## Connections

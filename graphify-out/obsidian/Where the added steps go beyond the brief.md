@@ -1,0 +1,42 @@
+---
+source_file: "docs/ROADMAP.md"
+type: "document"
+community: "Community 292"
+location: "L771"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Community_292
+---
+
+# Where the added steps go beyond the brief
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+> [!quote] [[ROADMAP|docs/ROADMAP.md]] › Roadmap: every phase and step of the plan
+> **Where the added steps go beyond the brief**
+>
+> The steps added on 2026-12-10 are part of the plan. This table lists the points where they say
+> more than the brief or an earlier decision did, and how each point stands.
+>
+> | Point | The brief or an earlier decision | The added step | Standing |
+> |---|---|---|---|
+> | STEP export | Brief section 6: not planned at all. [[docsPRODUCT_ROADMAP\|PRODUCT_ROADMAP.md]], section 2. [[docsOPEN_QUESTIONS\|OPEN_QUESTIONS.md]], C2 | #22: selective analytic STEP export in Phase 4 | Taken as the owner's later word. Asked back in C8 |
+> | Cutting force, deflection, chatter | Brief section 6: force and wear physics not planned. U29: out for now, can be added later | #17: force per flute, thin-wall deflection and chatter in Phase 2 | Asked back in C8 |
+> | A phase between Gate 1 and Phase 2 | Brief section 5: Phase 2 follows Gate 1 | Phase 1.5, #8 to #12 | New |
+> | Steps #1 to #7 before Gate 1 | Brief section 9: Gate 1 follows P6 | #1 to #7 run in Phase 1 | Decided by the owner on 2026-12-10 (U36) |
+> | Gate G1 | Brief section 5: after C4 | Listed after #13 to #17, at the end of Phase 2 | Asked in B17 |
+> | A licence | U13: no licence yet | #7: an explicit `LICENSE` | Set aside by the owner on 2026-12-10 (U37, C9) |
+> | Linux and CI | T2: MSVC and clang-cl on Windows | #3: a headless Linux preset and CI | New |
+> | Tool geometry | Brief section 3: a tool is a revolved 2D profile | #13 keeps that for spinning tools. #17 adds the raw 3D solid for tools that do not spin | Consistent |
+> | B-rep kernel | Brief section 2: no B-rep modelling kernel | Unchanged. #22 rebuilds loops only at export | Consistent. U33 draws the same line |
+>
+
+Open in VS Code: [docs/ROADMAP.md:771](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:771)
+<!-- context:end -->
+
+## Connections
+- [[Roadmap every phase and step of the plan]] - `contains` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Community_292

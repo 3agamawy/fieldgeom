@@ -33,7 +33,7 @@ Vec3 vec(const JsonValue* v, const char* what) {
 - [[dot-slice()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

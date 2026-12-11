@@ -14,15 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4)
-> **5. Not decided, and not needed before Phase 4**
+> [!quote] [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]] › Product roadmap (Phase 4) › 4. Data-model sketches for the later records
+> ```
+> Selection      id, name, items: [ PatchId, optional ElementRef ]
 >
-> - Which constraint solver the sketcher uses, written by us or licensed.
-> - The order of Q1 to Q5.
-> - Whether the lack of STEP export is acceptable for the CAD application.
-> - The Mazak control's options, and the program formats of our own controllers and of the measuring
->   machines.
-> - Multi-user editing. The command log makes it possible. Nothing else is designed for it.
+> Sketch         id, plane (frame), entities: [ line | arc | circle, by parameter ids ],
+>                constraints: [ kind, entity refs, optional dimension parameter ],
+>                output: Profile2D node
+> Feature        id, name, kind, node ids it owns, input selections, suppressed
+>
+> Stock          id, base (NodeId), material name
+> Setup          id, target (part or assembly), stock, wcs (frame), fixture (NodeId), machine id
+> Tool           id, name, cutting profile (Profile2D), holder profile, flutes, defaults
+> Operation      id, setup, tool, strategy name, parameters, targets (Selection), order index
+> Toolpath       id, operation, source revision, moves: [ Move ]         (architecture section 14)
+> Post           id, controller name, options
+>
+> Machine        id, name, axes: [ name, linear | rotary, direction, limits, parent ],
+>                links: [ axis, solid (NodeId) ], tool-side chain, table-side chain
+>
+> Drawing        id, sheets: [ size, views: [ model revision, direction, scale, section plane ],
+>                dimensions: [ kind, references (PatchId, ElementRef), placement ] ]
+>
+> InspectionPlan id, target, items: [ Selection, characteristic, nominal, tolerance ],
+>                probe (radius, stylus), points: [ position, approach direction, PatchId ]
+> InspectionRun  id, plan, measured points, deviations with bounds
+> ```
 
 Open in VS Code: [docs/PRODUCT_ROADMAP.md:150](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:150)
 <!-- context:end -->

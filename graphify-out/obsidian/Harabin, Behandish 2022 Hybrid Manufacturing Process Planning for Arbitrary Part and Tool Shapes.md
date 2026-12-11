@@ -34,7 +34,7 @@ tags:
 >   GPUs.
 >
 
-Open in VS Code: [docs/refs/READING_LIST.md:596](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:596)
+Open in VS Code: [docs/refs/READING_LIST.md:597](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/READING_LIST.md:597)
 
 Groups it belongs to:
 

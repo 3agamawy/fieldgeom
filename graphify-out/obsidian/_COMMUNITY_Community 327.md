@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 327
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[In]] - code - bench/freeform_trial.cu
-- [[kMaybe]] - code - bench/freeform_trial.cu
-- [[kNo]] - code - bench/freeform_trial.cu
-- [[kYes]] - code - bench/freeform_trial.cu
+- [[Box_1]] - code - tests/report_test.cpp
+- [[Transform_3]] - code
+- [[max_2]] - code - tests/report_test.cpp
+- [[min_2]] - code - tests/report_test.cpp
+- [[placed_5]] - code - tests/report_test.cpp
+- [[uint32_t_59]] - code
+- [[uint64_t_28]] - code
+- [[walk()_1]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 277]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 124]]
 
 ## Top bridge nodes
-- [[In]] - degree 4, connects to 1 community
+- [[walk()_1]] - degree 8, connects to 3 communities
+- [[Box_1]] - degree 7, connects to 2 communities

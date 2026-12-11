@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/test/browser.mjs"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 112"
-location: "L11"
+community: "Community 120"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_120
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[browser.mjs]] · [apps/web/test/browser.mjs:11](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:11)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:127)
 
-```text
-const out = resolve(outArg);
+```cpp
+  float lowest, nearest, in, out, tau;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[browser.mjs]] - `contains` [EXTRACTED]
+- [[VoteSum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_120

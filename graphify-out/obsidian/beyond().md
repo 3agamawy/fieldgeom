@@ -25,7 +25,7 @@ FG_HOT float beyond(const Step& l, float x, float k, std::uint32_t face) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
 - [[beside()]] - `calls` [EXTRACTED]
@@ -33,7 +33,7 @@ FG_HOT float beyond(const Step& l, float x, float k, std::uint32_t face) {
 - [[foot()_1]] - `calls` [EXTRACTED]
 - [[foot_on()]] - `calls` [INFERRED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
 - [[within()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147
