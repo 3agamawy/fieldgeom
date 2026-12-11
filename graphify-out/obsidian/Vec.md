@@ -27,6 +27,7 @@ export type Vec = [number, number, number];
 - [[dot-setBox()]] - `references` [EXTRACTED]
 - [[dot-setMark()]] - `references` [EXTRACTED]
 - [[Cut]] - `references` [EXTRACTED]
+- [[Seen_2]] - `references` [EXTRACTED]
 - [[Spot_1]] - `references` [EXTRACTED]
 - [[Viewport]] - `references` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]

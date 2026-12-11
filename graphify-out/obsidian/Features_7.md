@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_45
 ---
 
 # Features
@@ -22,4 +22,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[resolve()]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_45

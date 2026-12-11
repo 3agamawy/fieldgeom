@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_fuzz_test.cpp"
+source_file: "tests/smoke_test.cpp"
 type: "code"
-community: "Community 256"
-location: "L72"
+community: "Community 294"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_294
 ---
 
 # TEST()
@@ -14,19 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+in [[smoke_test.cpp]] · [tests/smoke_test.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom/tests/smoke_test.cpp:8)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ReaderFuzz.TenThousandCorruptedCopiesNeitherCrashNorHang`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+- [`Smoke.VersionMatchesBuild`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/smoke_test.cpp:8)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ReaderFuzz]] - `references` [EXTRACTED]
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
-- [[corrupt()]] - `calls` [EXTRACTED]
-- [[read_file()_4]] - `calls` [EXTRACTED]
-- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
+- [[Smoke]] - `references` [EXTRACTED]
+- [[VersionMatchesBuild]] - `references` [EXTRACTED]
+- [[smoke_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_294

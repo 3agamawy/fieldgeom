@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 330"
+community: "Community 322"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_330
+  - community/Community_322
 ---
 
 # distance
@@ -24,4 +24,4 @@ in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:71](vscode://file/C:/Users/3
 ## Connections
 - [[Nearest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_330
+#graphify/code #graphify/EXTRACTED #community/Community_322

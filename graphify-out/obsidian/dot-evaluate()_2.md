@@ -72,8 +72,8 @@ tags:
 - [[Vec3]] - `references` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[span_2]] - `references` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
+- [[span_3]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

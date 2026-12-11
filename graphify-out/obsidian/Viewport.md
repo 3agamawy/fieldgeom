@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L38"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:38)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:40](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:40)
 
 ```text
 export class Viewport {
-  onClick: (ray: { origin: Vec; direction: Vec }, onMap: Vec | null) => void = () => undefined;
+  // `seen`: what is there with the hidden faces away. null: nothing. undefined: ask the engine.
+  onClick: (ray: { origin: Vec; direction: Vec }, onMap: Vec | null, seen: Seen | null | undefined) => void = () => undefined;
 
   private renderer: THREE.WebGLRenderer;
   private scene = new THREE.Scene();
@@ -34,6 +35,9 @@ export class Viewport {
   private edgeOf: { instance: number; part: number; faces: number[] }[] = [];  // per piece
   private solid: THREE.Mesh | null = null;
   private patchOf: Uint32Array = new Uint32Array();
+  private triangles: Uint32Array = new Uint32Array();  // all of them, hidden or not
+  private slicePatch: ArrayLike<number> = [];
+  private hidden: Hidden = { faces: new Set(), places: new Set(), edge: () => false };
   private map: THREE.Mesh | null = null;
   private slice: THREE.Mesh<THREE.BufferGeometry, THREE.ShaderMaterial> | null = null;
   private mark: Vec | null = null;
@@ -93,12 +97,8 @@ export class Viewport {
   private material(vertex: string, fragment: string, more: THREE.ShaderMaterialParameters = {}) {
     return new THREE.ShaderMaterial({
       glslVersion: THREE.GLSL3, side: THREE.DoubleSide, ...more,
-      uniforms: { ...this.cutUniforms, ...more.uniforms },
-      vertexShader: PLACE_GLSL + vertex,
-      fragmentShader: CUT_GLSL + LIGHT_GLSL + HUE_GLSL + '\nout vec4 colour;\n' + fragment,
-    });
 ```
-*… 299 more lines: [apps/web/src/viewport.ts:38-416](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:38)*
+*… 320 more lines: [apps/web/src/viewport.ts:40-439](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:40)*
 <!-- context:end -->
 
 ## Connections
@@ -112,6 +112,7 @@ export class Viewport {
 - [[dot-draw()_1]] - `method` [EXTRACTED]
 - [[dot-getCamera()]] - `method` [EXTRACTED]
 - [[dot-look()_3]] - `method` [EXTRACTED]
+- [[dot-mask()]] - `method` [EXTRACTED]
 - [[dot-material()]] - `method` [EXTRACTED]
 - [[dot-onClick()]] - `method` [EXTRACTED]
 - [[dot-paint()]] - `method` [EXTRACTED]
@@ -122,6 +123,7 @@ export class Viewport {
 - [[dot-setCamera()]] - `method` [EXTRACTED]
 - [[dot-setColours()]] - `method` [EXTRACTED]
 - [[dot-setCut()]] - `method` [EXTRACTED]
+- [[dot-setHidden()]] - `method` [EXTRACTED]
 - [[dot-setLook()]] - `method` [EXTRACTED]
 - [[dot-setMap()]] - `method` [EXTRACTED]
 - [[dot-setMark()]] - `method` [EXTRACTED]
@@ -130,6 +132,8 @@ export class Viewport {
 - [[dot-setSlice()]] - `method` [EXTRACTED]
 - [[dot-setSolid()]] - `method` [EXTRACTED]
 - [[dot-show()]] - `method` [EXTRACTED]
+- [[dot-trim()_1]] - `method` [EXTRACTED]
+- [[Hidden]] - `references` [EXTRACTED]
 - [[Vec]] - `references` [EXTRACTED]
 - [[Workspace()]] - `calls` [EXTRACTED]
 - [[viewport.ts]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 301"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_344
 ---
 
 # vec.h
@@ -126,7 +126,7 @@ Opening comment:
 - [[brick_scene.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compose()]] - `contains` [EXTRACTED]
+- [[compose()_1]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cross()_4]] - `contains` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
@@ -139,11 +139,11 @@ Opening comment:
 - [[formula_edges.cpp]] - `imports` [EXTRACTED]
 - [[freeform_trial.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[inverse()]] - `contains` [EXTRACTED]
+- [[inverse()_1]] - `contains` [EXTRACTED]
 - [[is_finite()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_3]] - `contains` [EXTRACTED]
 - [[operator+()_2]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
@@ -152,14 +152,14 @@ Opening comment:
 - [[query.h]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[rotate()]] - `contains` [EXTRACTED]
+- [[rotate()_1]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_local()]] - `contains` [EXTRACTED]
-- [[to_world()_1]] - `contains` [EXTRACTED]
+- [[to_world()_2]] - `contains` [EXTRACTED]
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_344

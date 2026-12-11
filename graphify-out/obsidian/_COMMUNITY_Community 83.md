@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 25
 ---
 
 # Community 83
 
-**Members:** 23 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
 - [[Extent]] - code - include/fieldgeom/brep/tessellate.h
-- [[Face_36]] - code
-- [[Model_31]] - code
 - [[Reach]] - code - include/fieldgeom/brep/tessellate.h
 - [[Solid_14]] - code
-- [[Surface_26]] - code
 - [[Transform_6]] - code
+- [[a_9]] - code - include/fieldgeom/brep/tessellate.h
 - [[arcs]] - code - include/fieldgeom/brep/tessellate.h
+- [[at_29]] - code - src/brep/patch.cpp
+- [[b_8]] - code - include/fieldgeom/brep/tessellate.h
 - [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[edges_not_measured_2]] - code - include/fieldgeom/brep/tessellate.h
 - [[extent_of()]] - code - src/brep/tessellate.cpp
 - [[faces_beyond_edges_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[faces_beyond_edges_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[frame_9]] - code - include/fieldgeom/brep/tessellate.h
 - [[grow()_3]] - code - src/brep/tessellate.cpp
-- [[holds_apex()]] - code - src/brep/tessellate.cpp
-- [[max_3]] - code - include/fieldgeom/brep/tessellate.h
+- [[max_2]] - code - include/fieldgeom/brep/tessellate.h
 - [[merge()_1]] - code - src/brep/tessellate.cpp
-- [[min_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_20]] - code - include/fieldgeom/brep/tessellate.h
-- [[reach_of()_1]] - code - src/brep/tessellate.cpp
-- [[uint32_t_76]] - code
+- [[min_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_21]] - code - include/fieldgeom/brep/tessellate.h
+- [[t0_7]] - code - include/fieldgeom/brep/tessellate.h
+- [[t1_6]] - code - include/fieldgeom/brep/tessellate.h
+- [[uint32_t_80]] - code
 - [[valid_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_116]] - code
+- [[vector_120]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,20 +48,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 321]]
 - 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 299]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
 - [[Extent]] - degree 15, connects to 4 communities
-- [[extent_of()]] - degree 13, connects to 4 communities
+- [[extent_of()]] - degree 13, connects to 3 communities
 - [[Reach]] - degree 11, connects to 3 communities
-- [[holds_apex()]] - degree 7, connects to 2 communities
 - [[grow()_3]] - degree 5, connects to 2 communities
+- [[Arc]] - degree 7, connects to 1 community

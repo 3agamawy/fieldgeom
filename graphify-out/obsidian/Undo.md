@@ -43,8 +43,8 @@ struct Undo {
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[box_20]] - `defines` [EXTRACTED]
-- [[pieces_8]] - `defines` [EXTRACTED]
-- [[points_16]] - `defines` [EXTRACTED]
+- [[pieces_7]] - `defines` [EXTRACTED]
+- [[points_17]] - `defines` [EXTRACTED]
 - [[size_t_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

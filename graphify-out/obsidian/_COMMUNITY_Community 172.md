@@ -35,7 +35,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
 - [[XSolid]] - degree 12, connects to 6 communities

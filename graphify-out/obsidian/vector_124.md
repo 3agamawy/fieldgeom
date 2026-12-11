@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 344"
+community: "Community 225"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_225
 ---
 
 # vector
@@ -55,6 +55,7 @@ tags:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
+- [[face_work.cpp]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
@@ -126,4 +127,4 @@ tags:
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_344
+#graphify/concept #graphify/EXTRACTED #community/Community_225

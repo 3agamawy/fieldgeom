@@ -29,8 +29,8 @@ std::string read_file(const fs::path& path) {
 ## Connections
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_7]] - `references` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
+- [[path_4]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
 - [[without_a_box()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

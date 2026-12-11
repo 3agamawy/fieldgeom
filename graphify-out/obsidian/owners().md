@@ -31,7 +31,7 @@ void owners(Exec& run, const u32* first, u32 n, u32* out) {
 
 ## Connections
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[grow()_1]] - `calls` [EXTRACTED]
+- [[grow()_2]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

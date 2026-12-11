@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 114"
-location: "L370"
+community: "Community 148"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_148
 ---
 
 # threads_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:370](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:370)
+in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:45)
 
 ```cpp
-  unsigned threads_;
+  unsigned threads_ = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Reference]] - `defines` [EXTRACTED]
+- [[FormulaEvaluator]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_148

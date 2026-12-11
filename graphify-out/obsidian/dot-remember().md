@@ -26,12 +26,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readercurve_at()]] - `calls` [EXTRACTED]
 - [[Readeredge()]] - `calls` [EXTRACTED]
 - [[Readersurface()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint32_t_68]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

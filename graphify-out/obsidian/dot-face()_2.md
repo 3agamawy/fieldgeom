@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 334"
+community: "Community 187"
 location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_334
+  - community/Community_187
 ---
 
 # .face()
@@ -106,7 +106,7 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:299](vscode://file/C:/Users/3a
 - [[dot-sampled_leaf()]] - `calls` [EXTRACTED]
 - [[Checker]] - `method` [EXTRACTED]
 - [[FaceCheck]] - `references` [EXTRACTED]
-- [[Status_9]] - `references` [EXTRACTED]
+- [[Status_6]] - `references` [EXTRACTED]
 - [[face_count()_1]] - `calls` [EXTRACTED]
 - [[face_exists()]] - `calls` [EXTRACTED]
 - [[face_text()]] - `calls` [EXTRACTED]
@@ -114,4 +114,4 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:299](vscode://file/C:/Users/3a
 - [[node_text()]] - `calls` [EXTRACTED]
 - [[note()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_334
+#graphify/code #graphify/EXTRACTED #community/Community_187

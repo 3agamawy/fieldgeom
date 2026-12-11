@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 225"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_92
 ---
 
 # bricks.h
@@ -138,7 +138,7 @@ Opening comment:
 ## Connections
 - [[BrickOptions]] - `contains` [EXTRACTED]
 - [[Bricks]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Tables_1]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
@@ -160,4 +160,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_92

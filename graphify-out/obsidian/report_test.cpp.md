@@ -334,7 +334,7 @@ Opening comment:
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[StoredReport]] - `contains` [EXTRACTED]
 - [[TEST()_1]] - `contains` [EXTRACTED]
-- [[TEST_P()_1]] - `contains` [EXTRACTED]
+- [[TEST_P()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]

@@ -1,8 +1,8 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 153"
-location: "L672"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:672](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:672)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:82)
 
 ```cpp
-    Vec3 at;
+  Vec3 at;      // the nearest place found. It is inside the face when `hi` is finite
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
-- [[extent_of()]] - `calls` [INFERRED]
+- [[PatchFoot]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

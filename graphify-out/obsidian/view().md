@@ -116,8 +116,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[overlap_check()]] - `calls` [INFERRED]
 - [[plan_slices()]] - `calls` [INFERRED]
 - [[run()_4]] - `calls` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
-- [[vector_74]] - `references` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
+- [[vector_73]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 

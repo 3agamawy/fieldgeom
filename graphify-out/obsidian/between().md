@@ -25,11 +25,11 @@ inline double between(std::mt19937_64& rng, double lo, double hi) {
 
 ## Connections
 - [[TEST()_35]] - `calls` [INFERRED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
 - [[TEST()_15]] - `calls` [INFERRED]
 - [[TEST()_24]] - `calls` [INFERRED]
-- [[TEST()_13]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[TEST()_21]] - `calls` [INFERRED]
 - [[TEST()_4]] - `calls` [INFERRED]
 - [[TEST()_26]] - `calls` [INFERRED]
@@ -37,7 +37,7 @@ inline double between(std::mt19937_64& rng, double lo, double hi) {
 - [[assembly_points()]] - `calls` [INFERRED]
 - [[expect_distance()]] - `calls` [INFERRED]
 - [[hyperbola_ref()]] - `calls` [INFERRED]
-- [[mt19937_64_2]] - `references` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[parabola_ref()]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[query_point()]] - `calls` [INFERRED]

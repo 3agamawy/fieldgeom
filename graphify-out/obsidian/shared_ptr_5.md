@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 131"
+community: "Community 144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_144
 ---
 
 # shared_ptr
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-stand()]] - `references` [EXTRACTED]
-- [[BrickEnginejoin()]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
+- [[evaluate_slices()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_144

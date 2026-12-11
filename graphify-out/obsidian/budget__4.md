@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 322"
-location: "L269"
+community: "Community 37"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_37
 ---
 
 # budget_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:269](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:269)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:108)
 
 ```cpp
-  int budget_ = kBudget;
+  std::shared_ptr<CardBudget> budget_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Isolator]] - `defines` [EXTRACTED]
+- [[DesignBricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_37

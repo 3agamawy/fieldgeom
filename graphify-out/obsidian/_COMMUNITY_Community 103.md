@@ -40,7 +40,7 @@ Where its members come from:
 - [[stretch_1]] - code - src/mesh/elements.h
 - [[uint32_t_1]] - code
 - [[v_1]] - code - src/mesh/elements.h
-- [[vector_5]] - code
+- [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,9 +50,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 321]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 

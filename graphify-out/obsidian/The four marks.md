@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FINGERPRINT.md` › The fingerprint of a part
+> [!quote] [[FINGERPRINT_4|docs/reports/FINGERPRINT.md]] › The fingerprint of a part
 > **The four marks**
 >
 > | Mark | Result |

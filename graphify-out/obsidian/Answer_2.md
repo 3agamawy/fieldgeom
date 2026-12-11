@@ -28,11 +28,11 @@ struct Answer {
 
 ## Connections
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[hi_18]] - `defines` [EXTRACTED]
+- [[hi_20]] - `defines` [EXTRACTED]
 - [[int8_t]] - `references` [EXTRACTED]
-- [[lo_19]] - `defines` [EXTRACTED]
+- [[lo_21]] - `defines` [EXTRACTED]
 - [[looks_1]] - `defines` [EXTRACTED]
-- [[open_7]] - `defines` [EXTRACTED]
+- [[open_6]] - `defines` [EXTRACTED]
 - [[side_17]] - `defines` [EXTRACTED]
 - [[uint16_t_2]] - `references` [EXTRACTED]
 - [[uint8_t_7]] - `references` [EXTRACTED]

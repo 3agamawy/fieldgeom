@@ -28,9 +28,9 @@ fg::io::ImportResult read_model(const std::string& name) {
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[TEST()_1]] - `calls` [EXTRACTED]
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST_P()]] - `calls` [EXTRACTED]
 - [[read_file()_5]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

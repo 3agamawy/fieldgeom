@@ -23,9 +23,9 @@ Where its members come from:
 - [[WholeImport]] - code
 - [[brute()]] - code - tests/patch_test.cpp
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_30]] - code
+- [[string_28]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_36]] - code
+- [[vector_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 294]]
 - 2 edges to [[_COMMUNITY_Community 354]]
 - 2 edges to [[_COMMUNITY_Community 234]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 321]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[brute()]] - degree 6, connects to 4 communities

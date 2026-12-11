@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 143"
+community: "Community 32"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_32
 ---
 
 # Tool
@@ -33,10 +33,10 @@ class Tool:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_2]] - `references` [EXTRACTED]
-- [[dot-__init__()_5]] - `method` [EXTRACTED]
+- [[dot-__init__()_9]] - `references` [EXTRACTED]
+- [[dot-__init__()_10]] - `method` [EXTRACTED]
 - [[A tool as balls x, y, z and radius, with the tip at 0 and the axis along z.…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 - [[ball_nose()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_32

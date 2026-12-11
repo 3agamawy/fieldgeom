@@ -48,7 +48,7 @@ tags:
 - [[dot-operator+=()]] - `method` [EXTRACTED]
 - [[GpuUse]] - `contains` [EXTRACTED]
 - [[GpuUseLeftByoperator+=()]] - `references` [EXTRACTED]
-- [[box_6]] - `defines` [EXTRACTED]
+- [[box_9]] - `defines` [EXTRACTED]
 - [[count_left()]] - `references` [EXTRACTED]
 - [[dark]] - `defines` [EXTRACTED]
 - [[each()]] - `references` [EXTRACTED]
@@ -60,7 +60,7 @@ tags:
 - [[side_11]] - `defines` [EXTRACTED]
 - [[together]] - `defines` [EXTRACTED]
 - [[trim_1]] - `defines` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[uint64_t_30]] - `references` [EXTRACTED]
 - [[unknown_3]] - `defines` [EXTRACTED]
 - [[wide_1]] - `defines` [EXTRACTED]
 

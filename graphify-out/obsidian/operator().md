@@ -51,6 +51,6 @@ struct Poses {
 
 ## Connections
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[size_t_6]] - `references` [EXTRACTED]
+- [[size_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

@@ -31,7 +31,7 @@ using Scalar = std::variant<double, ParamId>;
 - [[TEST()_15]] - `calls` [INFERRED]
 - [[TEST()_3]] - `calls` [INFERRED]
 - [[TEST()_5]] - `calls` [INFERRED]
-- [[TEST()_19]] - `calls` [INFERRED]
+- [[TEST()_18]] - `calls` [INFERRED]
 - [[block_with_hole()]] - `calls` [INFERRED]
 - [[block_with_hole()_2]] - `calls` [INFERRED]
 - [[graph.h]] - `contains` [EXTRACTED]

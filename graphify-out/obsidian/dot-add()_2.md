@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 268"
+community: "Community 310"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_310
 ---
 
 # .add()
@@ -33,7 +33,7 @@ void Registry::add(std::string name, std::function<void(Context&)> body) {
 - [[Registry]] - `method` [EXTRACTED]
 - [[function_6]] - `references` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
-- [[main()_8]] - `calls` [INFERRED]
-- [[string_65]] - `references` [EXTRACTED]
+- [[main()_10]] - `calls` [INFERRED]
+- [[string_83]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_310

@@ -55,8 +55,8 @@ Foot nearest(const std::vector<const PatchFace*>& faces, const fg::trial::Query&
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Query]] - `references` [EXTRACTED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[measure()_1]] - `calls` [EXTRACTED]
+- [[measure()]] - `calls` [EXTRACTED]
 - [[nearest()_2]] - `calls` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

@@ -27,7 +27,7 @@ Where its members come from:
 - [[ends_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[faces]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[size_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[to]] - code - include/fieldgeom/brep/brick_parts.h
 - [[uint32_t_4]] - code

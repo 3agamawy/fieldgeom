@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 23
 ---
 
 # Community 57
 
-**Members:** 28 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-operator()()]] - code - src/graph/history.cpp
-- [[dot-operator()()_1]] - code - src/graph/history.cpp
-- [[AddDatum]] - code - include/fieldgeom/graph/history.h
-- [[AddNode]] - code - include/fieldgeom/graph/history.h
-- [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
-- [[Node_19]] - code
-- [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
-- [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
-- [[RemoveNode]] - code - include/fieldgeom/graph/history.h
-- [[SetFeature]] - code - include/fieldgeom/graph/history.h
-- [[SetNode]] - code - include/fieldgeom/graph/history.h
-- [[SetParam]] - code - include/fieldgeom/graph/history.h
-- [[SetRoot]] - code - include/fieldgeom/graph/history.h
-- [[SetSuppressed]] - code - include/fieldgeom/graph/history.h
-- [[datum_1]] - code - include/fieldgeom/graph/history.h
-- [[feature_5]] - code - include/fieldgeom/graph/history.h
-- [[feature_6]] - code - include/fieldgeom/graph/history.h
-- [[id_16]] - code - include/fieldgeom/graph/history.h
-- [[id_17]] - code - include/fieldgeom/graph/history.h
-- [[id_18]] - code - include/fieldgeom/graph/history.h
-- [[node_18]] - code - include/fieldgeom/graph/history.h
-- [[node_20]] - code - include/fieldgeom/graph/history.h
-- [[node_21]] - code - include/fieldgeom/graph/history.h
-- [[node_22]] - code - include/fieldgeom/graph/history.h
-- [[root_7]] - code - include/fieldgeom/graph/history.h
-- [[string_97]] - code
-- [[suppressed_2]] - code - include/fieldgeom/graph/history.h
-- [[value_11]] - code - include/fieldgeom/graph/history.h
+- [[dot-index()]] - code - apps/fg/view.h
+- [[dot-list()_3]] - code - apps/fg/view.h
+- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
+- [[PatchTable]] - code - apps/fg/view.h
+- [[PatchTableindex()]] - code - apps/fg/view_slices.cpp
+- [[Sample_21]] - code
+- [[Slice]] - code - apps/fg/view.h
+- [[SliceRequest_3]] - code
+- [[at_28]] - code - apps/fg/view.h
+- [[axis_5]] - code - apps/fg/view.h
+- [[describe()_3]] - code - src/api/scene.cpp
+- [[face_27]] - code - include/fieldgeom/eval/evaluator.h
+- [[instance_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[map_9]] - code
+- [[node_20]] - code - include/fieldgeom/eval/evaluator.h
+- [[request_1]] - code - apps/fg/view.h
+- [[samples_5]] - code - apps/fg/view.h
+- [[tuple_1]] - code
+- [[uint32_t_70]] - code
+- [[uint32_t_71]] - code
+- [[uint64_t_42]] - code
+- [[uint64_t_43]] - code
+- [[vector_106]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,16 +46,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 344]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 3 edges to [[_COMMUNITY_Community 255]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 369]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 218]]
 
 ## Top bridge nodes
-- [[SetParam]] - degree 6, connects to 2 communities
-- [[SetSuppressed]] - degree 6, connects to 2 communities
-- [[AddDatum]] - degree 5, connects to 2 communities
-- [[DeclareFeature]] - degree 5, connects to 2 communities
-- [[SetFeature]] - degree 5, connects to 2 communities
+- [[PatchId]] - degree 23, connects to 14 communities
+- [[PatchTable]] - degree 12, connects to 3 communities
+- [[describe()_3]] - degree 4, connects to 3 communities
+- [[Slice]] - degree 9, connects to 2 communities
+- [[PatchTableindex()]] - degree 4, connects to 1 community

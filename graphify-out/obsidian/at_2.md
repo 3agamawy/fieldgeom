@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_math.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 116"
-location: "L39"
+community: "Community 111"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_111
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_math.h]] · [src/brep/patch_math.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:39)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:288](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:288)
 
 ```cpp
-  Control at, u, v, uu, uv, vv;
+  float at[3];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Jet]] - `defines` [EXTRACTED]
+- [[QuickPlace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_111

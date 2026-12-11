@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 116"
+community: "Community 344"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_344
 ---
 
 # cell()
@@ -29,7 +29,7 @@ inline std::size_t cell(const std::vector<double>& cuts, double t, double& in) {
 
 ## Connections
 - [[patch_math.h]] - `contains` [EXTRACTED]
-- [[size_t_7]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[size_t_42]] - `references` [EXTRACTED]
+- [[vector_88]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_344

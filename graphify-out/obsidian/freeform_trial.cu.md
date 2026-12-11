@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 301"
+community: "Community 277"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_277
 ---
 
 # freeform_trial.cu
@@ -493,7 +493,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_7]] - `contains` [EXTRACTED]
+- [[Clock_2]] - `contains` [EXTRACTED]
 - [[In]] - `contains` [EXTRACTED]
 - [[Memory_2]] - `contains` [EXTRACTED]
 - [[Spot]] - `contains` [EXTRACTED]
@@ -514,6 +514,6 @@ Opening comment:
 - [[look()_1]] - `contains` [EXTRACTED]
 - [[operator-()]] - `contains` [EXTRACTED]
 - [[search()]] - `contains` [EXTRACTED]
-- [[since()_6]] - `contains` [EXTRACTED]
+- [[since()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_277

@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L120"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:120](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:120)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:126](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:126)
 
 ```text
   setOutline(parts: OutlinePart[], instances: Instance[]) {
@@ -39,9 +39,11 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:120](vscode://file/C:/Users/3aga
     const g = new THREE.BufferGeometry();
     g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(places), 3));
     g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(places.length), 3));
+    g.setIndex(new THREE.BufferAttribute(new Uint32Array(2 * this.edgeOf.length), 1));
     this.edges = this.add(new THREE.LineSegments(g, this.material(
       'in vec3 color; flat out vec3 vColour; void main() { vColour = color; place(); }',
       'flat in vec3 vColour; void main() { cut(); colour = vec4(vColour, 1.); }')));
+    this.trim();
     this.paint();
   }
 ```
@@ -52,6 +54,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:120](vscode://file/C:/Users/3aga
 - [[dot-material()]] - `calls` [EXTRACTED]
 - [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-remove()]] - `calls` [EXTRACTED]
+- [[dot-trim()_1]] - `calls` [EXTRACTED]
 - [[Instance_1]] - `references` [EXTRACTED]
 - [[OutlinePart]] - `references` [EXTRACTED]
 - [[Viewport]] - `method` [EXTRACTED]

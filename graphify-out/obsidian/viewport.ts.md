@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/viewport.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts) · 416 lines
+File [apps/web/src/viewport.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts) · 485 lines
 
 Recent commits:
 
+- 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `3f84a12b6` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
@@ -28,7 +29,7 @@ Opening comment:
 // engine computed and measures nothing: a click leaves here as a ray.
 ```
 
-> [!abstract]- Full source (416 lines)
+> [!abstract]- Full source (485 lines)
 > ```text
 > // The picture: the outline, the solid, a cut and a map, drawn with three.js. It draws what the
 > // engine computed and measures nothing: a click leaves here as a ray.
@@ -37,12 +38,14 @@ Opening comment:
 >
 > import type { Instance, OutlinePart, SliceRequest, Unpacked, Vec } from './data.ts';
 > import { BOUND, CAP, HUE_GLSL, INSIDE, LESS, MORE, OUTSIDE, PICKED, PLAIN, RIGHT, STATUS, glsl, hue } from './look.ts';
-> import type { Rgb } from './look.ts';
+> import type { Hidden, Rgb } from './look.ts';
 >
 > export type Layer = 'distance' | 'bound' | 'face' | 'status';
 > export const LAYERS: Layer[] = ['distance', 'bound', 'face', 'status'];
 > export interface Cut { point: Vec; normal: Vec }  // the side the normal points to is kept
 > export interface Chosen { part?: number; face?: number; instance?: number; patches: Set<number> }
+> // What is seen at a click while faces are hidden: a place close to the surface, and its face.
+> export interface Seen { point: Vec; patch: number }
 > export interface Camera { position: number[]; target: number[]; up: number[]; zoom: number; near: number; far: number }
 >
 > const CUT_GLSL = `
@@ -68,7 +71,8 @@ Opening comment:
 > }`;
 >
 > export class Viewport {
->   onClick: (ray: { origin: Vec; direction: Vec }, onMap: Vec | null) => void = () => undefined;
+>   // `seen`: what is there with the hidden faces away. null: nothing. undefined: ask the engine.
+>   onClick: (ray: { origin: Vec; direction: Vec }, onMap: Vec | null, seen: Seen | null | undefined) => void = () => undefined;
 >
 >   private renderer: THREE.WebGLRenderer;
 >   private scene = new THREE.Scene();
@@ -84,6 +88,9 @@ Opening comment:
 >   private edgeOf: { instance: number; part: number; faces: number[] }[] = [];  // per piece
 >   private solid: THREE.Mesh | null = null;
 >   private patchOf: Uint32Array = new Uint32Array();
+>   private triangles: Uint32Array = new Uint32Array();  // all of them, hidden or not
+>   private slicePatch: ArrayLike<number> = [];
+>   private hidden: Hidden = { faces: new Set(), places: new Set(), edge: () => false };
 >   private map: THREE.Mesh | null = null;
 >   private slice: THREE.Mesh<THREE.BufferGeometry, THREE.ShaderMaterial> | null = null;
 >   private mark: Vec | null = null;
@@ -171,9 +178,11 @@ Opening comment:
 >     const g = new THREE.BufferGeometry();
 >     g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(places), 3));
 >     g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(places.length), 3));
+>     g.setIndex(new THREE.BufferAttribute(new Uint32Array(2 * this.edgeOf.length), 1));
 >     this.edges = this.add(new THREE.LineSegments(g, this.material(
 >       'in vec3 color; flat out vec3 vColour; void main() { vColour = color; place(); }',
 >       'flat in vec3 vColour; void main() { cut(); colour = vec4(vColour, 1.); }')));
+>     this.trim();
 >     this.paint();
 >   }
 >
@@ -186,7 +195,8 @@ Opening comment:
 >       g.setAttribute('position', new THREE.BufferAttribute(points, 3));
 >       g.setAttribute('normal', new THREE.BufferAttribute(r.arrays.normals as Int8Array, 4, true));
 >       g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(points.length), 3));
->       g.setIndex(new THREE.BufferAttribute(r.arrays.triangles as Uint32Array, 1));
+>       this.triangles = r.arrays.triangles as Uint32Array;
+>       g.setIndex(new THREE.BufferAttribute(this.triangles.slice(), 1));
 >       this.patchOf = r.arrays.patch as Uint32Array;
 >       // Where a cut opens the part, the first thing behind the cut is the inside of a wall: painted
 >       // flat it looks like the cut face it stands for.
@@ -201,6 +211,7 @@ Opening comment:
 >            else colour = vec4(lit(vColour, gl_FrontFacing ? n : -n), 1.);
 >          }`,
 >         { polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 2 })));
+>       this.trim();
 >     }
 >     this.paint();
 >   }
@@ -269,8 +280,9 @@ Opening comment:
 >       data[4 * i] = r.arrays.value![i]!;
 >       data[4 * i + 1] = Math.min(r.arrays.bound![i]!, 3e38);
 >       data[4 * i + 2] = r.arrays.status![i]!;
->       data[4 * i + 3] = r.arrays.patch![i]!;
 >     }
+>     this.slicePatch = r.arrays.patch!;
+>     this.mask(data);
 >     const texture = new THREE.DataTexture(data, s.nx, s.ny, THREE.RGBAFormat, THREE.FloatType);
 >     texture.needsUpdate = true;
 >     const g = new THREE.BufferGeometry();
@@ -299,6 +311,7 @@ Opening comment:
 >         float v = mix(mix(a.x, b.x, f.x), mix(d.x, e.x, f.x), f.y);
 >         float worst = max(max(a.z, b.z), max(d.z, e.z));
 >         float width = fwidth(v), steps = fwidth(v / stride);
+>         if (near.w < 0.) discard;  // of a part that is hidden
 >         bool known = abs(near.x) > near.y || near.y < 1.;
 >         if (!outside && v > 0. && known) discard;
 >         vec3 k;
@@ -339,6 +352,52 @@ Opening comment:
 >   }
 >   setColours(byFace: boolean) { this.byFace = byFace; this.paint(); }
 >   choose(chosen: Chosen) { this.chosen = chosen; this.paint(); }
+>   // Faces that are hidden are left out of the triangles and the edges, and parts out of the cut.
+>   setHidden(hidden: Hidden) {
+>     this.hidden = hidden;
+>     this.trim();
+>     const texture = this.slice?.material.uniforms.data?.value as THREE.DataTexture | undefined;
+>     if (texture) {
+>       this.mask(texture.image.data as Float32Array);
+>       texture.needsUpdate = true;
+>     }
+>     this.draw();
+>   }
+>   private trim() {
+>     const { faces, edge } = this.hidden;
+>     const drawn = { triangles: 0, edges: 0 };
+>     if (this.solid) {
+>       const index = this.solid.geometry.index!;
+>       let n = 0;
+>       for (let i = 0; i < this.triangles.length; i += 3) {
+>         if (faces.has(this.patchOf[this.triangles[i]!]!)) continue;
+>         for (let k = 0; k < 3; ++k) index.array[n++] = this.triangles[i + k]!;
+>       }
+>       index.needsUpdate = true;
+>       this.solid.geometry.setDrawRange(0, n);
+>       drawn.triangles = n / 3;
+>     }
+>     if (this.edges) {
+>       const index = this.edges.geometry.index!;
+>       let n = 0;
+>       this.edgeOf.forEach((e, i) => {
+>         if (edge(e.instance, e.faces)) return;
+>         index.array[n++] = 2 * i;
+>         index.array[n++] = 2 * i + 1;
+>       });
+>       index.needsUpdate = true;
+>       this.edges.geometry.setDrawRange(0, n);
+>       drawn.edges = n / 2;
+>     }
+>     this.canvas.dataset.drawn = JSON.stringify(drawn);  // for the browser test
+>   }
+>   private mask(data: Float32Array) {
+>     const { places } = this.hidden;
+>     for (let i = 0; 4 * i < data.length; ++i) {
+>       const p = this.slicePatch[i]!;
+>       data[4 * i + 3] = places.has(p) ? -1 : p;
+>     }
+>   }
 >   setMark(p: Vec | null) { this.mark = p; this.draw(); }
 >
 >   private paint() {
@@ -434,6 +493,17 @@ Opening comment:
 >     const at = new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2);
 >     this.camera.updateMatrixWorld();
 >     let onMap: Vec | null = null;
+>     let seen: Seen | null | undefined;
+>     if (!this.map && this.hidden.faces.size && this.solid?.visible) {
+>       // The engine's ray would stop at what is hidden: the triangles tell what is seen instead.
+>       const ray = new THREE.Raycaster();
+>       ray.setFromCamera(at, this.camera);
+>       const u = this.cutUniforms;
+>       const hit = ray.intersectObject(this.solid).find((h) => !u.cutting.value || u.cutNormal.value.dot(h.point) >= u.cutAt.value);
+>       seen = hit ? { point: hit.point.toArray() as Vec, patch: this.patchOf[hit.face!.a]! } : null;
+>       // The inside of a wall behind a cut stands for the material at the cut: the engine's.
+>       if (hit && u.cutting.value && hit.face!.normal.dot(ray.ray.direction) > 0) seen = undefined;
+>     }
 >     if (this.map) {
 >       // The map is triangles: they are what was measured, so the click is followed in them.
 >       const ray = new THREE.Raycaster();
@@ -443,7 +513,7 @@ Opening comment:
 >       onMap = hit ? (hit.point.toArray() as Vec) : null;
 >     }
 >     const origin = new THREE.Vector3(at.x, at.y, -1).unproject(this.camera).toArray() as Vec;
->     this.onClick({ origin, direction: this.direction() }, onMap);
+>     this.onClick({ origin, direction: this.direction() }, onMap, seen);
 >   }
 > }
 > ```
@@ -456,6 +526,7 @@ Opening comment:
 - [[Chosen_1]] - `contains` [EXTRACTED]
 - [[Cut]] - `contains` [EXTRACTED]
 - [[HUE_GLSL]] - `imports` [EXTRACTED]
+- [[Hidden]] - `imports` [EXTRACTED]
 - [[INSIDE_1]] - `imports` [EXTRACTED]
 - [[Instance_1]] - `imports` [EXTRACTED]
 - [[LAYERS]] - `contains` [EXTRACTED]
@@ -469,6 +540,7 @@ Opening comment:
 - [[RIGHT]] - `imports` [EXTRACTED]
 - [[Rgb]] - `imports` [EXTRACTED]
 - [[STATUS_10]] - `imports` [EXTRACTED]
+- [[Seen_2]] - `contains` [EXTRACTED]
 - [[SliceRequest_1]] - `imports` [EXTRACTED]
 - [[Unpacked_1]] - `imports` [EXTRACTED]
 - [[Vec]] - `imports` [EXTRACTED]

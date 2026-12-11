@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_trim.cpp"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L34"
+community: "Community 75"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_75
 ---
 
 # box_of()
@@ -14,28 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:34)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:119)
 
 ```cpp
-Box3 box_of(const Control* c, std::size_t size, double grow) {
-  Box3 b{{kInf, kInf, kInf}, {-kInf, -kInf, -kInf}};
-  for (std::size_t i = 0; i < size; ++i) {
-    const Vec3 q = patch::place(c[i]);
-    b.lo = {std::min(b.lo.x, q.x), std::min(b.lo.y, q.y), std::min(b.lo.z, q.z)};
-    b.hi = {std::max(b.hi.x, q.x), std::max(b.hi.y, q.y), std::max(b.hi.z, q.z)};
-  }
-  const Vec3 by{grow, grow, grow};
-  return {b.lo - by, b.hi + by};
+Box3 box_of(const std::vector<RefPart>& parts) {
+  Box3 all = parts.at(0).program->bounds;
+  for (const RefPart& part : parts) all = fg::hull(all, part.program->bounds);
+  return all;
 }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[Control]] - `references` [EXTRACTED]
-- [[PatchFacebuild()]] - `calls` [EXTRACTED]
-- [[PatchFacegrow()]] - `calls` [EXTRACTED]
-- [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[size_t_50]] - `references` [EXTRACTED]
+- [[RefPart]] - `references` [EXTRACTED]
+- [[assembly_points()]] - `calls` [EXTRACTED]
+- [[assembly_test.cpp]] - `contains` [EXTRACTED]
+- [[vector_118]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_75

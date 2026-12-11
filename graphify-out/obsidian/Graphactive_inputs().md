@@ -33,9 +33,9 @@ std::vector<NodeId> Graph::active_inputs(const Node& node) const {
 ## Connections
 - [[dot-find()_2]] - `calls` [EXTRACTED]
 - [[Graph]] - `method` [EXTRACTED]
-- [[Node_16]] - `references` [EXTRACTED]
+- [[Node_18]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[vector_88]] - `references` [EXTRACTED]
+- [[vector_89]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

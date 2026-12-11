@@ -67,7 +67,7 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -78,7 +78,7 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
 - [[moved()_2]] - `calls` [EXTRACTED]
-- [[near_of()]] - `calls` [EXTRACTED]
+- [[near_of()_1]] - `calls` [EXTRACTED]
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]

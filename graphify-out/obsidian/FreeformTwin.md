@@ -22,7 +22,7 @@ class FreeformTwin : public testing::TestWithParam<const char*> {};
 <!-- context:end -->
 
 ## Connections
-- [[TEST_P()_2]] - `references` [EXTRACTED]
+- [[TEST_P()_1]] - `references` [EXTRACTED]
 - [[TestWithParamconst char]] - `inherits` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 

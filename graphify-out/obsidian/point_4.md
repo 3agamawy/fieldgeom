@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 22"
-location: "L18"
+community: "Community 180"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_180
 ---
 
 # point
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:18)
+in [[query.h]] · [include/fieldgeom/query/query.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:47)
 
 ```cpp
-  IVec3 point;
+  bool started_inside = false;  // the ray starts in the material: the hit is its start
+  double t = 0.0;               // how far along the ray, mm
+  Vec3 point;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_2]] - `defines` [EXTRACTED]
+- [[RayHit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_180

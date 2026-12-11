@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 183"
-location: "L147"
+community: "Community 232"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_232
 ---
 
 # face
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:147)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:93)
 
 ```cpp
-  std::uint32_t part = 0;   // index into ImportResult::parts
-  std::uint32_t solid = 0;  // index into the part's Model::solids
-  std::uint32_t face = 0;   // index into the part's Model::faces
+  Array<u32> block;        // where the entries of its eight children are, in eights
+  Array<u32> face0, use0;  // where its lists start, with one more at the end
+  Array<u32> face;         // index, with kInBit
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[Level]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_232

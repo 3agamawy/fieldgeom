@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L89"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:89](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:89)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:90](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:90)
 
 ```text
 function Swatch({ colour, children }: { colour: string; children: ReactNode }) {

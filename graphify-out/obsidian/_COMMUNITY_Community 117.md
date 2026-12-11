@@ -39,11 +39,11 @@ Where its members come from:
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
 - [[turn_loops()]] - code - src/brep/check.cpp
-- [[uint32_t_8]] - code
-- [[uint8_t_1]] - code
+- [[uint32_t_9]] - code
+- [[uint8_t]] - code
 - [[uses_1]] - code - src/brep/check.cpp
 - [[valid()]] - code - src/brep/check.cpp
-- [[vector_11]] - code
+- [[vector_7]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -54,28 +54,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 301]]
-- 4 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 21]]
 - 4 edges to [[_COMMUNITY_Community 129]]
 - 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 270]]
-- 2 edges to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 321]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 - 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
 - [[check()]] - degree 21, connects to 9 communities
-- [[brepcheck.cpp]] - degree 25, connects to 4 communities
+- [[brepcheck.cpp]] - degree 25, connects to 6 communities
 - [[check_shell()]] - degree 9, connects to 3 communities
 - [[turn_loops()]] - degree 11, connects to 2 communities
 - [[distance_to()]] - degree 5, connects to 2 communities

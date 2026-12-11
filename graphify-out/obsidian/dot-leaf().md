@@ -56,6 +56,6 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:184](vscode://file/C:/
 - [[Term]] - `references` [EXTRACTED]
 - [[points_of()]] - `calls` [EXTRACTED]
 - [[steps()_1]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
+- [[to_local]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_224

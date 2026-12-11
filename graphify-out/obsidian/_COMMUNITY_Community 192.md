@@ -28,7 +28,7 @@ Where its members come from:
 - [[strict]] - code - apps/web/tsconfig.json
 - [[target]] - code - apps/web/tsconfig.json
 - [[tsconfig.json]] - code - apps/web/tsconfig.json
-- [[types_1]] - code - apps/web/tsconfig.json
+- [[types]] - code - apps/web/tsconfig.json
 - [[verbatimModuleSyntax]] - code - apps/web/tsconfig.json
 
 ## Live Query (requires Dataview plugin)

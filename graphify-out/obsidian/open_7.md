@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 331"
-location: "L68"
+community: "Community 56"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_331
+  - community/Community_56
 ---
 
 # open
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:68)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:52)
 
 ```cpp
-  float lo, hi;         // the distance to the faces, their edges included
-  std::int8_t side;     // +1: on the side the surface's normal points to. 0: not certain
-  std::uint8_t open;    // handed back: no answer
+  // Ends that are only there because a surface without an end was cut off: at the first and last u
+  // and v, as bits 0 to 3. A face that reaches one of them is not bounded.
+  std::uint8_t open = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_2]] - `defines` [EXTRACTED]
+- [[PatchSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_331
+#graphify/code #graphify/EXTRACTED #community/Community_56

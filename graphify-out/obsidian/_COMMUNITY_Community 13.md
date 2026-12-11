@@ -22,7 +22,7 @@ Where its members come from:
 - [[FeatureLayer]] - code
 - [[Features_1]] - code
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
-- [[Sample_6]] - code
+- [[Sample_5]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
 - [[Shape_4]] - code
 - [[Status_3]] - code
@@ -36,12 +36,12 @@ Where its members come from:
 - [[must()]] - code - tests/feature_test.cpp
 - [[plate_with_two_holes()]] - code - tests/feature_test.cpp
 - [[same_bits()]] - code - tests/feature_test.cpp
-- [[shared_ptr_4]] - code
+- [[shared_ptr_2]] - code
 - [[status_of()]] - code - tests/feature_test.cpp
 - [[stored()]] - code - tests/feature_test.cpp
-- [[string_15]] - code
+- [[string_16]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_18]] - code
+- [[vector_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,11 +54,11 @@ SORT file.name ASC
 - 10 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 255]]
 - 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 289]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
 - [[TEST()_3]] - degree 26, connects to 5 communities

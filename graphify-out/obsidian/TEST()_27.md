@@ -45,7 +45,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[farthest_true_point()]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[open_sides()]] - `calls` [EXTRACTED]
-- [[scene_25]] - `calls` [EXTRACTED]
+- [[scene_23]] - `calls` [EXTRACTED]
 - [[shape()_2]] - `calls` [EXTRACTED]
 - [[triangle()_1]] - `calls` [EXTRACTED]
 - [[volume()]] - `calls` [EXTRACTED]

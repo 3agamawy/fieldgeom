@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 330"
+community: "Community 322"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_330
+  - community/Community_322
 ---
 
 # Nearest
@@ -34,4 +34,4 @@ struct Nearest {
 - [[uint8_t_6]] - `references` [EXTRACTED]
 - [[where_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_330
+#graphify/code #graphify/EXTRACTED #community/Community_322

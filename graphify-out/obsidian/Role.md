@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 10"
+community: "Community 149"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_149
 ---
 
 # Role
@@ -33,11 +33,11 @@ enum class Role : std::uint8_t {
 - [[Deferred]] - `case_of` [EXTRACTED]
 - [[EntityInfo]] - `references` [EXTRACTED]
 - [[Ignored]] - `case_of` [EXTRACTED]
-- [[Known_1]] - `case_of` [EXTRACTED]
+- [[Known_3]] - `case_of` [EXTRACTED]
 - [[RawClass]] - `references` [EXTRACTED]
 - [[Readerrole()]] - `references` [EXTRACTED]
-- [[Unknown]] - `case_of` [EXTRACTED]
+- [[Unknown_2]] - `case_of` [EXTRACTED]
 - [[Unsupported]] - `case_of` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_149

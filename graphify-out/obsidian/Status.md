@@ -38,7 +38,7 @@ struct Status {
 - [[remedy]] - `defines` [EXTRACTED]
 - [[state_6]] - `defines` [EXTRACTED]
 - [[string_8]] - `references` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 - [[what]] - `defines` [EXTRACTED]
 - [[where]] - `defines` [EXTRACTED]
 

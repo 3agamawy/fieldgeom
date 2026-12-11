@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 204"
+community: "Community 9"
 location: "L185"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_9
 ---
 
 # Equal accuracy needs a definition before the voxel baseline is built
@@ -29,4 +29,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:185](vscode://file/C:/Users/3agamawy
 - [[Schnös et al. 2021 GPU accelerated voxel-based machining simulation]] - `references` [EXTRACTED]
 - [[U11 the three thesis-check definitions are settled before gate G1]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_9

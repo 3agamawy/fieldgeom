@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 334"
+community: "Fixture Part Writers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_334
+  - community/Fixture_Part_Writers
 ---
 
 # string_view
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[state_name()]] - `references` [EXTRACTED]
+- [[KindRule]] - `references` [EXTRACTED]
+- [[RoleRule]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_334
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

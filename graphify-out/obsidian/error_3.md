@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 184"
-location: "L54"
+community: "Community 182"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_182
 ---
 
 # error
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:54)
+in [[brick_fine.h]] · [include/fieldgeom/brep/brick_fine.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h:27)
 
 ```cpp
-  // Every point of the surface is within this of the exact one.
-  double error = 0.0;
+  P<double> mid;  // everything in `parts` is relative to this
+  double error;   // how far a piece may be off: rounding and the gaps of the file
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchSurface]] - `defines` [EXTRACTED]
+- [[Fine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_182

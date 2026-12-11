@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 10
 ---
 
 # Community 218
 
-**Members:** 14 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()_1]] - code - tests/face_set_test.cpp
-- [[box_9]] - code - tests/face_set_test.cpp
-- [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_3]] - code - tests/face_set_test.cpp
-- [[file_1]] - code - tests/face_set_test.cpp
-- [[model_17]] - code - tests/face_set_test.cpp
-- [[program_5]] - code - tests/face_set_test.cpp
-- [[result_3]] - code - tests/face_set_test.cpp
-- [[set_4]] - code - tests/face_set_test.cpp
-- [[shared_ptr_19]] - code
-- [[string_49]] - code
-- [[tolerance_2]] - code - tests/face_set_test.cpp
-- [[twin_1]] - code - tests/face_set_test.cpp
+- [[DesignFacesDesignFaces()]] - code - src/api/scene.cpp
+- [[DesignFacesfailed()]] - code - src/api/scene.cpp
+- [[DesignFacesget()]] - code - src/api/scene.cpp
+- [[Model_19]] - code
+- [[occurrence()]] - code - src/api/scene.cpp
+- [[path_text()]] - code - src/api/scene.cpp
+- [[scene.cpp]] - code - src/api/scene.cpp
+- [[shared_ptr_18]] - code
+- [[string_53]] - code
+- [[table.h]] - code - include/fieldgeom/boundary/table.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +33,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 8 edges to [[_COMMUNITY_Community 183]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 7 edges to [[_COMMUNITY_Community 344]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 195]]
+- 3 edges to [[_COMMUNITY_Community 309]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 8 communities
-- [[at()_1]] - degree 5, connects to 3 communities
+- [[scene.cpp]] - degree 23, connects to 7 communities
+- [[table.h]] - degree 13, connects to 6 communities
+- [[shared_ptr_18]] - degree 5, connects to 3 communities
+- [[string_53]] - degree 5, connects to 3 communities
+- [[Model_19]] - degree 4, connects to 3 communities

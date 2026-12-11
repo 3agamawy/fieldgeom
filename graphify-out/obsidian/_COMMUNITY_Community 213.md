@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 10
 ---
 
 # Community 213
 
-**Members:** 14 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[KindRule]] - code - include/fieldgeom/graph/feature.h
-- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
-- [[catalogue()]] - code - src/graph/feature.cpp
-- [[expect_1]] - code - include/fieldgeom/graph/feature.h
-- [[kind_15]] - code - include/fieldgeom/graph/feature.h
-- [[meaning]] - code - include/fieldgeom/graph/feature.h
-- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
-- [[needs_source]] - code - include/fieldgeom/graph/feature.h
-- [[required]] - code - include/fieldgeom/graph/feature.h
-- [[role_4]] - code - include/fieldgeom/graph/feature.h
-- [[roles]] - code - include/fieldgeom/graph/feature.h
-- [[span_15]] - code
-- [[span_16]] - code
-- [[string_view_15]] - code
+- [[Declaring, not designing a feature is declared on nodes or faces that exist; building and recognising features are later steps]] - concept - docs/specs/P2.md
+- [[Every feature has a status after every edit ok, changed, broken, not checked, waiting or missing]] - concept - docs/specs/P2.md
+- [[Face names are stored as data; a name that cannot be found never falls back to the nearest face]] - concept - docs/specs/P2.md
+- [[L2 the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show somewhere, all the way round, or nowhere]] - rationale - docs/DECISIONS.md
+- [[L3 the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do]] - rationale - docs/DECISIONS.md
+- [[L7 a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins]] - rationale - docs/DECISIONS.md
+- [[Later, as their own steps commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads]] - concept - docs/COST_PLAN.md
+- [[Part 2c is done a shape file says what its geometry is (features, named faces, datums), every feature has a state worked out from the field, edits are commands with undo; criteria 25 to 29 pass]] - concept - docs/TASKS.md
+- [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - concept - docs/specs/P2.md
+- [[The feature catalogue holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more]] - concept - docs/specs/P2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,10 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
-- [[KindRule]] - degree 10, connects to 2 communities
-- [[RoleRule]] - degree 8, connects to 2 communities
-- [[catalogue()]] - degree 3, connects to 1 community
+- [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - degree 7, connects to 2 communities
+- [[Part 2c is done a shape file says what its geometry is (features, named faces, datums), every feature has a state worked out from the field, edits are commands with undo; criteria 25 to 29 pass]] - degree 2, connects to 1 community
+- [[L2 the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show somewhere, all the way round, or nowhere]] - degree 2, connects to 1 community
+- [[L3 the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do]] - degree 2, connects to 1 community
+- [[L7 a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins]] - degree 2, connects to 1 community

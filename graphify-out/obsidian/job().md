@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L51"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:51](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:51)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:52](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:52)
 
 ```text
   // After a reload the service may still be at it, or have the finished solid: it keeps it while

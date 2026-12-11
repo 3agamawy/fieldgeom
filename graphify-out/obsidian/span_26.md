@@ -17,7 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-eval()_7]] - `references` [EXTRACTED]
 - [[dot-eval()_5]] - `references` [EXTRACTED]
+- [[dot-range()_6]] - `references` [EXTRACTED]
 - [[dot-range()_4]] - `references` [EXTRACTED]
 - [[horner()]] - `references` [EXTRACTED]
 - [[horner_slope()]] - `references` [EXTRACTED]

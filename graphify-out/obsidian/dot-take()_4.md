@@ -30,6 +30,6 @@ tags:
 - [[dot-resize()_1]] - `calls` [EXTRACTED]
 - [[dot-take()_5]] - `calls` [INFERRED]
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_55]] - `references` [EXTRACTED]
+- [[size_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

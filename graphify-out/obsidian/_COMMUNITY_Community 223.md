@@ -20,9 +20,9 @@ Where its members come from:
 - [[View_10]] - code
 - [[answer_at()]] - code - include/fieldgeom/brep/brick_scene.h
 - [[from_box()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[hi_7]] - code - include/fieldgeom/brep/brick_scene.h
+- [[hi_8]] - code - include/fieldgeom/brep/brick_scene.h
 - [[into()_1]] - code - include/fieldgeom/brep/brick_scene.h
-- [[lo_7]] - code - include/fieldgeom/brep/brick_scene.h
+- [[lo_8]] - code - include/fieldgeom/brep/brick_scene.h
 - [[lookup()]] - code - include/fieldgeom/brep/brick_scene.h
 - [[more]] - code - include/fieldgeom/brep/brick_scene.h
 - [[move]] - code - include/fieldgeom/brep/brick_scene.h
@@ -31,7 +31,7 @@ Where its members come from:
 - [[still]] - code - include/fieldgeom/brep/brick_scene.h
 - [[turn_4]] - code - include/fieldgeom/brep/brick_scene.h
 - [[turn_out()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[uint32_t_36]] - code
+- [[uint32_t_40]] - code
 - [[view_11]] - code - include/fieldgeom/brep/brick_scene.h
 
 ## Live Query (requires Dataview plugin)
@@ -42,13 +42,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 301]]
+- 7 edges to [[_COMMUNITY_Community 344]]
 - 3 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 182]]
-- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 321]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[lookup()]] - degree 14, connects to 4 communities

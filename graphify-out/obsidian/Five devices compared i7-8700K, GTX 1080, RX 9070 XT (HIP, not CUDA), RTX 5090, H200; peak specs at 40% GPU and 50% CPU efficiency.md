@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w09-gpu-generations.html"
 type: "concept"
-community: "Community 204"
+community: "Community 5"
 location: "L40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_5
 ---
 
 # Five devices compared: i7-8700K, GTX 1080, RX 9070 XT (HIP, not CUDA), RTX 5090, H200; peak specs at 40% GPU and 50% CPU efficiency
@@ -51,4 +51,4 @@ function draw(){document.getElementById('fv').textContent=facesN().toLocaleStrin
 - [[Race any two of five chips on the same field, with precision, resolution and face count]] - `references` [INFERRED]
 - [[interactivesw09-gpu-generations.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_5

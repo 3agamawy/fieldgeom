@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 171"
+community: "Community 122"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_122
 ---
 
 # new_key()
@@ -31,4 +31,4 @@ std::string new_key() {
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_122

@@ -111,9 +111,9 @@ bool check(const std::string& file, std::size_t runs, fg::gpu::BrickEngine& form
 - [[full_score()]] - `calls` [INFERRED]
 - [[main()_14]] - `calls` [EXTRACTED]
 - [[passes()]] - `calls` [EXTRACTED]
-- [[since()_8]] - `calls` [EXTRACTED]
+- [[since()_7]] - `calls` [EXTRACTED]
 - [[size_t_52]] - `references` [EXTRACTED]
-- [[string_101]] - `references` [EXTRACTED]
+- [[string_105]] - `references` [EXTRACTED]
 - [[tool()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

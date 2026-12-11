@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 114"
-location: "L102"
+community: "Community 185"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_185
 ---
 
 # bounds
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:102)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:39)
 
 ```cpp
-  Box3 bounds;  // a world box that contains the whole shape, infinite when it has no end
+  bool inside_out = false;  // the faces point into the material: read the other way round
+  double tolerance = 0.0;   // the largest gap measured in the solid, in mm
+  Box3 bounds;              // contains the whole surface. Infinite when a face has no box
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Program]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_185

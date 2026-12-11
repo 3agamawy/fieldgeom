@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 107"
+community: "Community 248"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_248
 ---
 
 # post()
@@ -25,4 +25,4 @@ const post = <T>(path: string, body: BodyInit | object) =>
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_248

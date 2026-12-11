@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 230"
+community: "Community 195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_195
 ---
 
 # AFaceThatCannotBeEvaluatedLeavesTheRest
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_17]] - `references` [EXTRACTED]
+- [[TEST()_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_195

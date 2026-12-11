@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 6
 ---
 
 # Community 259
 
-**Members:** 10 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Result_4]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()_1]] - code - bench/harness.cpp
-- [[int64_t_6]] - code
-- [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[string_65]] - code
-- [[to_json()]] - code - bench/harness.cpp
-- [[uint64_t_24]] - code
-- [[vector_67]] - code
+- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - concept - docs/TASKS.md
+- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - rationale - docs/DECISIONS.md
+- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - concept - apps/fg/view_page.html
+- [[StoredReport]] - code - tests/report_test.cpp
+- [[TestWithParamstdstring]] - code
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - concept - tests/CMakeLists.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +29,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 169]]
-- 4 edges to [[_COMMUNITY_Community 310]]
-- 3 edges to [[_COMMUNITY_Community 268]]
-- 2 edges to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 265]]
+- 4 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 280]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[to_json()]] - degree 12, connects to 4 communities
-- [[string_65]] - degree 6, connects to 2 communities
-- [[append_key()]] - degree 5, connects to 2 communities
-- [[append_string()_1]] - degree 5, connects to 2 communities
-- [[peak_memory_bytes()]] - degree 3, connects to 2 communities
+- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - degree 6, connects to 3 communities
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - degree 5, connects to 2 communities
+- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - degree 5, connects to 2 communities
+- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - degree 4, connects to 2 communities
+- [[StoredReport]] - degree 5, connects to 1 community

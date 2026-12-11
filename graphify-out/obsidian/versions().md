@@ -109,9 +109,9 @@ double versions(const Case& c, bool table, std::size_t count, fg::gpu::BrickEngi
 - [[compare()_2]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[on_gpu()]] - `calls` [EXTRACTED]
-- [[since()_8]] - `calls` [EXTRACTED]
+- [[since()_7]] - `calls` [EXTRACTED]
 - [[size_t_52]] - `references` [EXTRACTED]
-- [[span_31]] - `references` [EXTRACTED]
-- [[string_101]] - `references` [EXTRACTED]
+- [[span_32]] - `references` [EXTRACTED]
+- [[string_105]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

@@ -27,7 +27,7 @@ Where its members come from:
 - [[add_line()]] - code - src/boundary/curves.cpp
 - [[add_round()]] - code - src/boundary/curves.cpp
 - [[big_3]] - code - src/boundary/curves.h
-- [[closed_6]] - code - src/boundary/curves.cpp
+- [[closed_7]] - code - src/boundary/curves.cpp
 - [[common_point()]] - code - src/boundary/curves.cpp
 - [[crossings()_2]] - code - src/boundary/curves.cpp
 - [[curves.cpp]] - code - src/boundary/curves.cpp
@@ -39,7 +39,7 @@ Where its members come from:
 - [[grown()_3]] - code - src/boundary/curves.cpp
 - [[holds()_1]] - code - src/boundary/curves.cpp
 - [[k_6]] - code - src/boundary/curves.h
-- [[kind_29]] - code - src/boundary/curves.h
+- [[kind_30]] - code - src/boundary/curves.h
 - [[meet()_1]] - code - src/boundary/curves.cpp
 - [[meet_flat()]] - code - src/boundary/curves.cpp
 - [[normal()]] - code - src/boundary/curves.cpp
@@ -47,9 +47,9 @@ Where its members come from:
 - [[p_8]] - code - src/boundary/curves.cpp
 - [[parallel()]] - code - src/boundary/curves.cpp
 - [[pipe_and_bend()]] - code - src/boundary/curves.cpp
-- [[place()_3]] - code - src/boundary/curves.cpp
+- [[place()_4]] - code - src/boundary/curves.cpp
 - [[plane_cylinder()]] - code - src/boundary/curves.cpp
-- [[points_19]] - code - src/boundary/curves.cpp
+- [[points_20]] - code - src/boundary/curves.cpp
 - [[r_6]] - code - src/boundary/curves.h
 - [[ring()]] - code - src/boundary/curves.cpp
 - [[roundness()]] - code - src/boundary/curves.cpp
@@ -57,15 +57,15 @@ Where its members come from:
 - [[settle()_2]] - code - src/boundary/curves.cpp
 - [[size_of()]] - code - src/boundary/curves.cpp
 - [[solve()]] - code - src/boundary/curves.cpp
-- [[string_105]] - code
+- [[string_107]] - code
 - [[to_chord()]] - code - src/boundary/curves.cpp
-- [[to_local_1]] - code - src/compile/compile.cpp
+- [[to_local]] - code - src/compile/compile.cpp
 - [[touching_point()]] - code - src/boundary/curves.cpp
 - [[unit()_6]] - code - src/boundary/curves.cpp
 - [[value()_1]] - code - src/boundary/curves.cpp
-- [[vector_113]] - code
+- [[vector_117]] - code
 - [[ways_1]] - code - src/boundary/curves.cpp
-- [[z_20]] - code - src/boundary/curves.cpp
+- [[z_21]] - code - src/boundary/curves.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,20 +75,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 32 edges to [[_COMMUNITY_Community 321]]
 - 31 edges to [[_COMMUNITY_Community 20]]
-- 20 edges to [[_COMMUNITY_Community 28]]
-- 10 edges to [[_COMMUNITY_Community 246]]
-- 7 edges to [[_COMMUNITY_Community 278]]
+- 5 edges to [[_COMMUNITY_Community 278]]
 - 4 edges to [[_COMMUNITY_Community 261]]
 - 4 edges to [[_COMMUNITY_Community 320]]
 - 3 edges to [[_COMMUNITY_Community 328]]
 - 2 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 344]]
-- 2 edges to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 224]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
 - [[curves.cpp]] - degree 40, connects to 5 communities

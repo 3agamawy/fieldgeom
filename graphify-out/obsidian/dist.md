@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 198"
-location: "L291"
+community: "Community 140"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/Community_140
 ---
 
 # dist
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:291](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:291)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:162](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:162)
 
 ```cpp
-  R dist;
+  float dist;  // kFar: the nearest point of the curve is not on the edge
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NearT]] - `defines` [EXTRACTED]
+- [[Near]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/Community_140

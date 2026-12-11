@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/main.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 294"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_294
 ---
 
 # open_browser()
@@ -28,8 +28,8 @@ void open_browser(const std::string& url) {
 <!-- context:end -->
 
 ## Connections
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[main()_7]] - `calls` [EXTRACTED]
 - [[servicemain.cpp]] - `contains` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[string_79]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_294

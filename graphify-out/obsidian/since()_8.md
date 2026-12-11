@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 69"
-location: "L43"
+community: "Community 92"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_92
 ---
 
 # since()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:43)
+in [[face_work.cpp]] · [bench/face_work.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:30)
 
 ```cpp
 double since(Clock::time_point from) {
@@ -24,10 +24,9 @@ double since(Clock::time_point from) {
 <!-- context:end -->
 
 ## Connections
-- [[check()_4]] - `calls` [EXTRACTED]
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
-- [[steady()]] - `calls` [EXTRACTED]
+- [[dot-eval()_7]] - `calls` [EXTRACTED]
+- [[face_work.cpp]] - `contains` [EXTRACTED]
+- [[main()_15]] - `calls` [EXTRACTED]
 - [[time_point_7]] - `references` [EXTRACTED]
-- [[versions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_92

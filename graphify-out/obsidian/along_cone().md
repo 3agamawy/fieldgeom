@@ -26,7 +26,7 @@ FG_HOT float along_cone(const Step& l, float t) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
 - [[foot()_1]] - `calls` [EXTRACTED]

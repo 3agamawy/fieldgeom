@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 344"
+community: "Community 53"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_344
+  - community/Community_53
 ---
 
 # L13: fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:203](vscode://file/C:/Users/3agamawy/fieldge
 - [[features.cpp]] - `rationale_for` [INFERRED]
 - [[fgmodel.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_344
+#graphify/rationale #graphify/INFERRED #community/Community_53

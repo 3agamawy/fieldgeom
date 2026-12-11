@@ -113,6 +113,6 @@ std::vector<Diagnostic> Graph::validate(NodeId root) const {
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[is_boolean()]] - `calls` [EXTRACTED]
-- [[vector_88]] - `references` [EXTRACTED]
+- [[vector_89]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 184"
+community: "Community 196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_196
 ---
 
 # uint8_t
@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[PatchFace]] - `references` [EXTRACTED]
-- [[PatchSurface]] - `references` [EXTRACTED]
+- [[Sha256block()]] - `references` [EXTRACTED]
+- [[Sha256update()]] - `references` [EXTRACTED]
+- [[sha256()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_196

@@ -797,7 +797,7 @@ Opening comment:
 - [[finish_hit()]] - `contains` [EXTRACTED]
 - [[follow_ray()]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `contains` [EXTRACTED]
-- [[near_of()_1]] - `contains` [EXTRACTED]
+- [[near_of()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
 - [[sign_of()]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]

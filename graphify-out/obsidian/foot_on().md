@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 159"
+community: "Community 147"
 location: "L161"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_159
+  - community/Community_147
 ---
 
 # foot_on()
@@ -102,7 +102,7 @@ FG_HOT bool foot_on(const Step& l, V q, std::uint32_t face, float e, Foot& out) 
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Foot_4]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
@@ -114,6 +114,6 @@ FG_HOT bool foot_on(const Step& l, V q, std::uint32_t face, float e, Foot& out) 
 - [[length()_1]] - `calls` [INFERRED]
 - [[max_of()]] - `calls` [INFERRED]
 - [[outline()]] - `calls` [INFERRED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_159
+#graphify/code #graphify/INFERRED #community/Community_147

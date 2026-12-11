@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 9"
-location: "L156"
+community: "Community 61"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_61
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:156)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:56)
 
 ```cpp
-  std::uint32_t edge = kNoIndex;
+  std::uint32_t edge = kNoIndex;  // index into Model::edges
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CoEdge]] - `defines` [EXTRACTED]
+- [[Seam]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_61

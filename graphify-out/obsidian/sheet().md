@@ -50,6 +50,6 @@ BSplineSurface sheet(std::mt19937_64& rng, std::uint32_t du, std::uint32_t dv, s
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[size_t_43]] - `references` [EXTRACTED]
 - [[some_knots()]] - `calls` [EXTRACTED]
-- [[uint32_t_59]] - `references` [EXTRACTED]
+- [[uint32_t_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 217"
+community: "Community 20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_20
 ---
 
 # uint32_t
@@ -17,23 +17,20 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-centre()]] - `references` [EXTRACTED]
-- [[dot-check_triangles()]] - `references` [EXTRACTED]
-- [[dot-grow()_1]] - `references` [EXTRACTED]
-- [[dot-locate()_1]] - `references` [EXTRACTED]
-- [[dot-look()_1]] - `references` [EXTRACTED]
-- [[dot-split()]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
-- [[Cell_1]] - `references` [EXTRACTED]
-- [[Crossing_1]] - `references` [EXTRACTED]
-- [[FaceSetface_gaps()]] - `references` [EXTRACTED]
-- [[FaceSetin_trim()]] - `references` [EXTRACTED]
-- [[Hit]] - `references` [EXTRACTED]
-- [[Memory_3]] - `references` [EXTRACTED]
-- [[Scratch_1]] - `references` [EXTRACTED]
-- [[Sheet]] - `references` [EXTRACTED]
-- [[Triangle_1]] - `references` [EXTRACTED]
-- [[hit_face()]] - `references` [EXTRACTED]
-- [[vertex_sign()]] - `references` [EXTRACTED]
+- [[dot-corner()]] - `references` [EXTRACTED]
+- [[dot-from()]] - `references` [EXTRACTED]
+- [[dot-join()_2]] - `references` [EXTRACTED]
+- [[dot-keep()_1]] - `references` [EXTRACTED]
+- [[dot-matters()]] - `references` [EXTRACTED]
+- [[dot-side()]] - `references` [EXTRACTED]
+- [[dot-split()_1]] - `references` [EXTRACTED]
+- [[dot-stretch()]] - `references` [EXTRACTED]
+- [[dot-to()]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
+- [[Edge_3]] - `references` [EXTRACTED]
+- [[Face_1]] - `references` [EXTRACTED]
+- [[Half]] - `references` [EXTRACTED]
+- [[Side_2]] - `references` [EXTRACTED]
+- [[Use]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_20

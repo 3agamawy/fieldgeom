@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 32"
+community: "Community 21"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_21
 ---
 
 # Vertex
@@ -29,7 +29,7 @@ struct Vertex {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[point_6]] - `defines` [EXTRACTED]
-- [[source_6]] - `defines` [EXTRACTED]
+- [[point_5]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_21

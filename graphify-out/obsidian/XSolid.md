@@ -40,7 +40,7 @@ struct XSolid {
 - [[name_15]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[shells_1]] - `defines` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

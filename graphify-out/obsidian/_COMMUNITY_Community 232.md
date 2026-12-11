@@ -19,7 +19,7 @@ Where its members come from:
 - [[Place_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[block_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cells_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_14]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_10]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[level_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_7]] - code - include/fieldgeom/brep/brick_tree.h
@@ -28,9 +28,9 @@ Where its members come from:
 - [[use0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_14]] - code - include/fieldgeom/brep/brick_tree.h
-- [[y_10]] - code - include/fieldgeom/brep/brick_tree.h
-- [[z_10]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_16]] - code - include/fieldgeom/brep/brick_tree.h
+- [[y_13]] - code - include/fieldgeom/brep/brick_tree.h
+- [[z_12]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 

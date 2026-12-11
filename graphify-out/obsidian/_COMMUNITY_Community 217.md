@@ -30,19 +30,19 @@ Where its members come from:
 - [[dot-write()_2]] - code - src/mesh/surface.cpp
 - [[Cell_1]] - code - src/mesh/surface.cpp
 - [[Surface_12]] - code
-- [[child_2]] - code - src/mesh/surface.cpp
-- [[int64_t_4]] - code
+- [[child_3]] - code - src/mesh/surface.cpp
+- [[int64_t_3]] - code
 - [[live]] - code - src/mesh/surface.cpp
 - [[meet()]] - code - src/mesh/surface.cpp
 - [[near_7]] - code - src/mesh/surface.cpp
 - [[near_count]] - code - src/mesh/surface.cpp
 - [[part_of()]] - code - src/brep/bricks_build.cpp
 - [[size_4]] - code - src/mesh/surface.cpp
-- [[uint32_t_33]] - code
+- [[uint32_t_36]] - code
 - [[unit()_1]] - code - src/mesh/surface.cpp
-- [[x_12]] - code - src/mesh/surface.cpp
-- [[y_8]] - code - src/mesh/surface.cpp
-- [[z_8]] - code - src/mesh/surface.cpp
+- [[x_14]] - code - src/mesh/surface.cpp
+- [[y_11]] - code - src/mesh/surface.cpp
+- [[z_10]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,17 +55,17 @@ SORT file.name ASC
 - 18 edges to [[_COMMUNITY_Community 179]]
 - 7 edges to [[_COMMUNITY_Community 263]]
 - 6 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 321]]
 - 3 edges to [[_COMMUNITY_Community 298]]
 - 3 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 369]]
-- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 250]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes
-- [[uint32_t_33]] - degree 18, connects to 5 communities
+- [[uint32_t_36]] - degree 18, connects to 5 communities
 - [[meet()]] - degree 5, connects to 4 communities
 - [[dot-write()_2]] - degree 6, connects to 3 communities
 - [[part_of()]] - degree 4, connects to 3 communities

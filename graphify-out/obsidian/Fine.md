@@ -32,11 +32,11 @@ struct Fine {
 - [[P]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[brick_fine.h]] - `contains` [EXTRACTED]
-- [[error_2]] - `defines` [EXTRACTED]
+- [[error_3]] - `defines` [EXTRACTED]
 - [[face_at]] - `defines` [EXTRACTED]
 - [[mid]] - `defines` [EXTRACTED]
 - [[names]] - `defines` [EXTRACTED]
 - [[parts_2]] - `defines` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_182

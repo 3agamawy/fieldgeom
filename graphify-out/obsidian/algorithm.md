@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 301"
+community: "Community 225"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_225
 ---
 
 # algorithm
@@ -49,6 +49,7 @@ tags:
 - [[face_set.cpp]] - `imports` [EXTRACTED]
 - [[face_set_build.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
+- [[face_work.cpp]] - `imports` [EXTRACTED]
 - [[faces.cpp]] - `imports` [EXTRACTED]
 - [[feature.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
@@ -119,4 +120,4 @@ tags:
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_301
+#graphify/concept #graphify/EXTRACTED #community/Community_225

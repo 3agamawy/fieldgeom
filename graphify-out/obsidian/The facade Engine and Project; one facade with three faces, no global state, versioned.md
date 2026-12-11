@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 3"
+community: "Community 168"
 location: "L1010"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_168
 ---
 
 # The facade: Engine and Project; one facade with three faces, no global state, versioned
@@ -50,4 +50,4 @@ Groups it belongs to:
 - [[Stable, versioned engine API (C++, Python, service interface)]] - `references` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/Community_168

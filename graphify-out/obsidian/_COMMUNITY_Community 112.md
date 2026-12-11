@@ -26,7 +26,7 @@ Where its members come from:
 - [[mouse()]] - code - apps/web/test/browser.mjs
 - [[open()]] - code - apps/web/test/browser.mjs
 - [[out_2]] - code - apps/web/test/browser.mjs
-- [[pause()_1]] - code - apps/web/test/browser.mjs
+- [[pause()]] - code - apps/web/test/browser.mjs
 - [[picture()]] - code - apps/web/test/browser.mjs
 - [[press()]] - code - apps/web/test/browser.mjs
 - [[profile_2]] - code - apps/web/test/browser.mjs

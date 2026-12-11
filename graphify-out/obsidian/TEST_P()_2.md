@@ -1,12 +1,12 @@
 ---
-source_file: "tests/patch_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 354"
-location: "L1188"
+community: "Community 80"
+location: "L449"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_80
 ---
 
 # TEST_P()
@@ -14,31 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:1188](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1188)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:449](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:449)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Patch.ASurfaceInPatchesIsTheSurfaceOfTheDefinition`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
-- [`Patch.TheNearestPointOfASheetAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:208)
-- [`Patch.ASmallFaceGetsFewPiecesHoweverItsParameterRuns`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:269): A face whose parameter crawls at one end and races at the other, as on a blend, wants many pieces before their second derivatives change little. When it is small against its solid it gets about as many as its share, and those still make up all of it.
-- [`Patch.ASolidWithAWavyTopAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:433)
-- [`Patch.TheCrossingsOfARayAreCountedAndCertain`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:507): The crossings of a ray with a wavy surface, against the places where the ray passes through its height, looked for in many small steps.
-- [`Patch.TheTopOfADomeDoesNotGuessASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:589): A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small tip. The surface shrinks to a point there and has no normal of its own. From inside, the bottom of the dimple is the nearest place for everything near the axis.
-- [`Patch.ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:763): The block's wavy top dips through its bottom. Below the bottom the surface is inside out.
-- [`Patch.ExactSolidsThatOverlapOrTouchThemselvesAreFoundWhenEverySolidIsChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:865): The overlap check on every solid (plans/P6.md, item 4): solids with exact faces alone that overlap or touch themselves are found when every solid is checked, as the default does, and not when only solids with freeform faces are, the way before.
-- [`Patch.PiecesThatOverlapAreOneBody`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:899): Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
-- [`FreeformTwin.GivesTheDistancesOfTheExactSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1188): A solid is written again with freeform surfaces, all of them or half of them, and must give the same distances as with its exact ones.
+- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:449)
+- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:484): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
+- [`Reader.ABSplineSurfaceIsReadWithTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:555)
+- [`Reader.ARationalBSplineSurfaceIsReadWithItsWeights`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:622)
+- [`Reader.ABSplineSurfaceOfTooHighADegreeKeepsOnlyItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:639)
+- [`Reader.SweptSurfacesAreReadWithTheirCurveAndWay`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:661)
+- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:686): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
+- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:722)
+- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:745)
 <!-- context:end -->
 
 ## Connections
-- [[dot-items()]] - `calls` [INFERRED]
-- [[FreeformTwin]] - `references` [EXTRACTED]
-- [[GivesTheDistancesOfTheExactSolid]] - `references` [EXTRACTED]
-- [[draw()_1]] - `calls` [EXTRACTED]
-- [[expect_bricks()]] - `calls` [EXTRACTED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[rewrite()]] - `calls` [EXTRACTED]
+- [[GeneratedFile]] - `references` [EXTRACTED]
+- [[ReadsAsWritten]] - `references` [EXTRACTED]
+- [[expect_accounting()]] - `calls` [EXTRACTED]
+- [[expect_assembly()]] - `calls` [EXTRACTED]
+- [[expect_diagnostics()]] - `calls` [EXTRACTED]
+- [[expect_part()]] - `calls` [EXTRACTED]
+- [[expected_files()]] - `calls` [EXTRACTED]
+- [[import()]] - `calls` [EXTRACTED]
+- [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_80

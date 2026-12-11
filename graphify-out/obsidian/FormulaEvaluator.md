@@ -55,7 +55,7 @@ class FormulaEvaluator final : public CardEvaluator {
 <!-- context:end -->
 
 ## Connections
-- [[dot-batch()_2]] - `method` [EXTRACTED]
+- [[dot-batch()_3]] - `method` [EXTRACTED]
 - [[dot-create()_1]] - `method` [EXTRACTED]
 - [[dot-eval()]] - `method` [EXTRACTED]
 - [[dot-load()_1]] - `method` [EXTRACTED]
@@ -68,7 +68,7 @@ class FormulaEvaluator final : public CardEvaluator {
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[FormulaEvaluatoruse()]] - `method` [EXTRACTED]
 - [[GpuUse_3]] - `references` [EXTRACTED]
-- [[Scene_8]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[card__1]] - `defines` [EXTRACTED]
 - [[exact_]] - `defines` [EXTRACTED]
 - [[faces__1]] - `defines` [EXTRACTED]
@@ -79,10 +79,10 @@ class FormulaEvaluator final : public CardEvaluator {
 - [[mutex__3]] - `defines` [EXTRACTED]
 - [[reference_]] - `defines` [EXTRACTED]
 - [[scene_]] - `defines` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
-- [[threads__1]] - `defines` [EXTRACTED]
-- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
+- [[threads_]] - `defines` [EXTRACTED]
+- [[uint64_t_13]] - `references` [EXTRACTED]
 - [[unique_ptr_3]] - `references` [EXTRACTED]
 - [[waited_]] - `defines` [EXTRACTED]
 

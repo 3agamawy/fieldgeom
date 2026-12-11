@@ -23,6 +23,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-eval()_7]] - `calls` [INFERRED]
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[dot-eval()_6]] - `calls` [INFERRED]
 - [[dot-run()_9]] - `calls` [INFERRED]

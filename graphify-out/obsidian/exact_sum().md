@@ -28,7 +28,7 @@ FG_HOT float exact_sum(float a, float b, float& rest) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[moved()_2]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 

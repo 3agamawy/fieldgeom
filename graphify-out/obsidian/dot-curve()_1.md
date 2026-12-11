@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 151"
 location: "L1290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_151
 ---
 
 # .curve()
@@ -55,4 +55,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1290](vscode://file/C:
 - [[Curve_6]] - `references` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_151

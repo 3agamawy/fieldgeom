@@ -1,12 +1,11 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 185"
-location: "L57"
+community: "Community 294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_294
 ---
 
 # path
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:57)
-
-```cpp
-  std::vector<const fg::io::Occurrence*> path;
-```
+`std::path` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[RefPart]] - `defines` [EXTRACTED]
+- [[read_file()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_294

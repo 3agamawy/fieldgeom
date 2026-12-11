@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 104
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,7 +24,7 @@ Where its members come from:
 - [[TEST()]] - code - tests/stl_test.cpp
 - [[TriangleMesh]] - code - include/fieldgeom/io/stl.h
 - [[area()]] - code - tests/stl_test.cpp
-- [[array_4]] - code
+- [[array_3]] - code
 - [[binary()]] - code - tests/stl_test.cpp
 - [[finite()]] - code - src/io/stl.cpp
 - [[map]] - code
@@ -35,16 +35,14 @@ Where its members come from:
 - [[refine()]] - code - src/io/stl.cpp
 - [[seen_]] - code - src/io/stl.cpp
 - [[size_t_3]] - code
-- [[stl.cpp]] - code - src/io/stl.cpp
-- [[stl_test.cpp]] - code - tests/stl_test.cpp
-- [[string_2]] - code
 - [[string_3]] - code
+- [[string_4]] - code
 - [[string_view_3]] - code
 - [[triangle()]] - code - src/io/stl.cpp
 - [[triangles]] - code - include/fieldgeom/io/stl.h
 - [[uint32_t_2]] - code
 - [[uint32_t_3]] - code
-- [[vector_6]] - code
+- [[vector_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,18 +52,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 344]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 301]]
+- 7 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 321]]
 - 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[stl.cpp]] - degree 15, connects to 5 communities
 - [[TriangleMesh]] - degree 16, connects to 3 communities
-- [[stl_test.cpp]] - degree 9, connects to 3 communities
-- [[triangle()]] - degree 6, connects to 1 community
-- [[area()]] - degree 4, connects to 1 community
+- [[triangle()]] - degree 6, connects to 2 communities
+- [[area()]] - degree 4, connects to 2 communities
+- [[finite()]] - degree 3, connects to 2 communities
+- [[Corners_1]] - degree 9, connects to 1 community

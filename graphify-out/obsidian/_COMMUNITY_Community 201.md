@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 201
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Clock]] - code - bench/census.cpp
-- [[census.cpp]] - code - bench/census.cpp
-- [[main()_4]] - code - bench/census.cpp
-- [[since()_3]] - code - bench/census.cpp
-- [[since()_4]] - code - src/api/formula_evaluator.cpp
-- [[time_point_3]] - code
+- [[Box_10]] - code - include/fieldgeom/compile/program.h
+- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
+- [[Cone_2]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_13]] - code - include/fieldgeom/compile/program.h
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
+- [[Plane_4]] - code - include/fieldgeom/compile/program.h
+- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
+- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
+- [[Torus_2]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 301]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 200]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[census.cpp]] - degree 16, connects to 5 communities
-- [[since()_4]] - degree 4, connects to 3 communities
+- [[LeafKind]] - degree 17, connects to 5 communities

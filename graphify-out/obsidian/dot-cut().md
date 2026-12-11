@@ -113,11 +113,11 @@ tags:
 - [[dot-up()_1]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
 - [[Leaf_7]] - `references` [EXTRACTED]
-- [[Part_19]] - `references` [EXTRACTED]
+- [[Part_11]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

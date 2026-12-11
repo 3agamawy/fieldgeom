@@ -26,8 +26,8 @@ in [[mesh_test.cpp]] · [tests/mesh_test.cpp:381](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[dot-range()_2]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Range_6]] - `references` [EXTRACTED]
+- [[Range_7]] - `references` [EXTRACTED]
 - [[SlowOnOneSide]] - `method` [EXTRACTED]
-- [[span_14]] - `references` [EXTRACTED]
+- [[span_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

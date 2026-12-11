@@ -109,6 +109,6 @@ struct Writer {
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[no_cone]] - `defines` [EXTRACTED]
 - [[out_1]] - `defines` [EXTRACTED]
-- [[string_1]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

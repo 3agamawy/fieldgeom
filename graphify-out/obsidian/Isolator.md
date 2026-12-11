@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 322"
+community: "Community 6"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_6
 ---
 
 # Isolator
@@ -108,7 +108,7 @@ class Isolator {
 - [[dot-solve()]] - `method` [EXTRACTED]
 - [[Zero]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[budget__4]] - `defines` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[budget__5]] - `defines` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_6

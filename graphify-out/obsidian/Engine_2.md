@@ -103,7 +103,7 @@ class Engine:
 
 ## Connections
 - [[dot-__del__()]] - `method` [EXTRACTED]
-- [[dot-__init__()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `method` [EXTRACTED]
 - [[dot-distances()]] - `method` [EXTRACTED]
 - [[dot-load()_4]] - `method` [EXTRACTED]
 - [[dot-load_bytes()]] - `method` [EXTRACTED]

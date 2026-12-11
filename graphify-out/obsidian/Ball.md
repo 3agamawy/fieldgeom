@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 29"
+community: "Community 111"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_111
 ---
 
 # Ball
@@ -38,7 +38,7 @@ struct Ball {
 - [[full_score()]] - `references` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
 - [[look_closer()]] - `references` [EXTRACTED]
-- [[radius_3]] - `defines` [EXTRACTED]
+- [[radius]] - `defines` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
@@ -51,8 +51,8 @@ struct Ball {
 - [[tool()]] - `references` [EXTRACTED]
 - [[versions()]] - `references` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
-- [[x_16]] - `defines` [EXTRACTED]
-- [[y_12]] - `defines` [EXTRACTED]
-- [[z_14]] - `defines` [EXTRACTED]
+- [[x_1]] - `defines` [EXTRACTED]
+- [[y_1]] - `defines` [EXTRACTED]
+- [[z_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_111

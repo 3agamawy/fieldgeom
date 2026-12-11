@@ -35,8 +35,8 @@ std::string without_a_box(const fs::path& dir) {
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[data()_1]] - `calls` [EXTRACTED]
-- [[path_7]] - `references` [EXTRACTED]
+- [[path_4]] - `references` [EXTRACTED]
 - [[read_file()_2]] - `calls` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

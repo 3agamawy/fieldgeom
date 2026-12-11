@@ -19,6 +19,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[dot-read()_2]] - `references` [EXTRACTED]
 - [[from_json()]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
+- [[to_json()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

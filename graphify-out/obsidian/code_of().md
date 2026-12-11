@@ -26,6 +26,6 @@ std::string code_of(const std::string& file) { return fingerprint(model_of(file)
 - [[TEST()_26]] - `calls` [INFERRED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[model_of()]] - `calls` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_161

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 152"
+community: "Community 61"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_61
 ---
 
 # ShellCheck
@@ -47,21 +47,21 @@ struct ShellCheck {
 - [[boundary_edges]] - `defines` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed_1]] - `defines` [EXTRACTED]
-- [[edges_2]] - `defines` [EXTRACTED]
-- [[faces_5]] - `defines` [EXTRACTED]
+- [[closed_6]] - `defines` [EXTRACTED]
+- [[edges_6]] - `defines` [EXTRACTED]
+- [[faces_17]] - `defines` [EXTRACTED]
 - [[genus_1]] - `defines` [EXTRACTED]
 - [[incomplete_faces]] - `defines` [EXTRACTED]
-- [[int32_t_1]] - `references` [EXTRACTED]
-- [[loops_1]] - `defines` [EXTRACTED]
+- [[int32_t_3]] - `references` [EXTRACTED]
+- [[loops_3]] - `defines` [EXTRACTED]
 - [[misoriented_edges]] - `defines` [EXTRACTED]
 - [[nonmanifold_edges]] - `defines` [EXTRACTED]
 - [[open_loops_1]] - `defines` [EXTRACTED]
-- [[pieces_2]] - `defines` [EXTRACTED]
+- [[pieces_9]] - `defines` [EXTRACTED]
 - [[shared_edges]] - `defines` [EXTRACTED]
 - [[turned_loops]] - `defines` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
-- [[vertices_2]] - `defines` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[vertices_3]] - `defines` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_61

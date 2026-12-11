@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/__init__.py"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 143"
-location: "L260"
+community: "Community 136"
+location: "L978"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_136
 ---
 
 # .__init__()
@@ -14,19 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:260](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:260)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:978](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:978)
 
 ```python
-    def __init__(self, threads: int | None = None, gpu: bool = True):
-        why = c.create_string_buffer(_ROOM)
-        self._handle = _lib.fg_engine(threads or min(8, os.cpu_count() or 1), gpu, why, _ROOM)
-        if not self._handle:
-            raise Error(_said(why))
+    def __init__(self, title, ap='AP214'):
+        self.title, self.ap = title, ap
+        self.items = []
+        self.next = 10
+        self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
+                     "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
+                     "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
+                     "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
+        app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
+        self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
+        if ap == 'AP203':
+            self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
+            self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
+        else:
+            self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
+            self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Engine_2]] - `method` [EXTRACTED]
-- [[_said()]] - `calls` [EXTRACTED]
+- [[dot-add()_19]] - `calls` [EXTRACTED]
+- [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_136

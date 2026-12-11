@@ -24,7 +24,7 @@ FG_HOT V scaled_sum(float a, V u, float b, V v) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [INFERRED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]

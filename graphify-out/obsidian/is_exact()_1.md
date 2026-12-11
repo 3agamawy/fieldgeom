@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/brep/model.cpp"
 type: "code"
 community: "Community 94"
-location: "L70"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:70)
+in [[brepmodel.cpp]] · [src/brep/model.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:65)
 
 ```cpp
-constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus; }
+bool is_exact(const Model& m, const Face& f) noexcept {
+  if (!f.complete || f.surface >= m.surfaces.size()) return false;
+  const Surface& s = m.surfaces[f.surface];
+  if (!is_exact(s.kind) && !is_freeform(m, s)) return false;
+  for (const Loop& loop : f.loops) {
+    for (const CoEdge& ce : loop.coedges) {
+      if (ce.edge >= m.edges.size()) return false;
+      const Edge& e = m.edges[ce.edge];
+      if (e.curve >= m.curves.size()) return false;
+      const Curve& c = m.curves[e.curve];
+      if (is_conic(c.kind)) continue;
+      // A B-spline curve is evaluated when its numbers were read and its degree is in range.
+      if (c.kind != CurveKind::BSpline || c.spline >= m.splines.size()) return false;
+      const std::uint32_t degree = m.splines[c.spline].degree;
+      if (degree < 1 || degree > kMaxCurveDegree) return false;
+    }
+  }
+  return true;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveKind]] - `references` [EXTRACTED]
-- [[SurfaceKind]] - `references` [EXTRACTED]
-- [[brepmodel.h]] - `contains` [EXTRACTED]
+- [[dot-surface()_4]] - `calls` [INFERRED]
+- [[Face_38]] - `references` [EXTRACTED]
+- [[Model_31]] - `references` [EXTRACTED]
+- [[brepmodel.cpp]] - `contains` [EXTRACTED]
+- [[check()]] - `calls` [INFERRED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
+- [[is_conic()]] - `calls` [INFERRED]
+- [[is_exact()_1]] - `calls` [EXTRACTED]
+- [[is_freeform()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

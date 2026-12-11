@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[PatchSpot]] - code - include/fieldgeom/brep/brick_patch.h
-- [[at_27]] - code - include/fieldgeom/brep/brick_patch.h
+- [[at_26]] - code - include/fieldgeom/brep/brick_patch.h
 - [[u_6]] - code - include/fieldgeom/brep/brick_patch.h
 - [[uu_3]] - code - include/fieldgeom/brep/brick_patch.h
 - [[uv_4]] - code - include/fieldgeom/brep/brick_patch.h
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes

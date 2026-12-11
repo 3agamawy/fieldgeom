@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 320"
-location: "L44"
+community: "Community 317"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_317
 ---
 
 # to_world()
@@ -14,20 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:44)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:75](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:75)
 
-```cpp
-// A point given in the frame's coordinates, in world coordinates. As a transform: applies it.
-constexpr Vec3 to_world(const Frame3& f, Vec3 local) {
-  return f.origin + local.x * f.x + local.y * f.y + local.z * f.z;
-}
+```python
+def to_world(f, p):
+    o, x, y, z = f
+    return tuple(o[i] + p[0] * x[i] + p[1] * y[i] + p[2] * z[i] for i in range(3))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
 - [[compose()]] - `calls` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_317

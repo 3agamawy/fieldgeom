@@ -18,8 +18,8 @@ Where its members come from:
 - [[ACreaseIsNotClaimedExact]] - code
 - [[DeclaredClassesAreTrue]] - code
 - [[Eval_1]] - code
-- [[Kind_12]] - code
-- [[Node_9]] - code
+- [[Kind_11]] - code
+- [[Node_6]] - code
 - [[OffsetsScaleAndComplement]] - code
 - [[Placed_1]] - code - tests/scene_support.h
 - [[RangesContainTheFieldOverABox]] - code
@@ -27,7 +27,7 @@ Where its members come from:
 - [[SceneOptions]] - code - tests/scene_support.h
 - [[Shape_7]] - code
 - [[SurfaceCloud]] - code - tests/scene_support.h
-- [[TEST()_13]] - code - tests/eval_test.cpp
+- [[TEST()_12]] - code - tests/eval_test.cpp
 - [[TheBlockWithAHole]] - code
 - [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
 - [[TouchingPartsReportABoundOnly]] - code
@@ -45,15 +45,15 @@ Where its members come from:
 - [[is_primitive()]] - code - tests/scene_support.h
 - [[k_1]] - code - tests/scene_support.h
 - [[kernel_sizes()]] - code - tests/scene_support.h
-- [[mt19937_64]] - code
+- [[mt19937_64_2]] - code
 - [[nearest()_1]] - code - tests/scene_support.h
-- [[node_10]] - code - tests/scene_support.h
+- [[node_7]] - code - tests/scene_support.h
 - [[offsets]] - code - tests/scene_support.h
 - [[placed_primitives()]] - code - tests/scene_support.h
 - [[plain_field()]] - code - tests/scene_support.h
 - [[plain_value()]] - code - tests/scene_support.h
 - [[planes]] - code - tests/scene_support.h
-- [[points_7]] - code - tests/scene_support.h
+- [[points_8]] - code - tests/scene_support.h
 - [[random_frame()]] - code - tests/scene_support.h
 - [[random_part()]] - code - tests/scene_support.h
 - [[random_scene()]] - code - tests/scene_support.h
@@ -64,7 +64,7 @@ Where its members come from:
 - [[scene_support.h]] - code - tests/scene_support.h
 - [[shape_8]] - code - tests/scene_support.h
 - [[surface_cloud()]] - code - tests/scene_support.h
-- [[vector_45]] - code
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,15 +74,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 146]]
-- 11 edges to [[_COMMUNITY_Community 35]]
+- 23 edges to [[_COMMUNITY_Community 146]]
+- 8 edges to [[_COMMUNITY_Community 225]]
 - 7 edges to [[_COMMUNITY_Community 219]]
 - 6 edges to [[_COMMUNITY_Community 320]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 321]]
 - 3 edges to [[_COMMUNITY_Community 22]]
 - 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 301]]
 - 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 222]]
 - 2 edges to [[_COMMUNITY_Community 34]]
@@ -92,8 +90,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 322]]
 
 ## Top bridge nodes
-- [[plain_field()]] - degree 18, connects to 7 communities
-- [[scene_support.h]] - degree 31, connects to 5 communities
-- [[surface_cloud()]] - degree 13, connects to 5 communities
-- [[random_part()]] - degree 10, connects to 4 communities
-- [[TEST()_13]] - degree 20, connects to 3 communities
+- [[plain_field()]] - degree 18, connects to 6 communities
+- [[scene_support.h]] - degree 31, connects to 4 communities
+- [[surface_cloud()]] - degree 13, connects to 4 communities
+- [[TEST()_12]] - degree 20, connects to 3 communities
+- [[Placed_1]] - degree 12, connects to 3 communities

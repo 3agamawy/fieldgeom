@@ -112,7 +112,7 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[distance_to()]] - `calls` [EXTRACTED]
-- [[is_exact()]] - `calls` [INFERRED]
+- [[is_exact()_1]] - `calls` [INFERRED]
 - [[is_freeform()]] - `calls` [INFERRED]
 - [[join_vertices()]] - `calls` [EXTRACTED]
 - [[number()_1]] - `calls` [EXTRACTED]

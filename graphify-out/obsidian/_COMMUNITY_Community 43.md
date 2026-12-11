@@ -14,9 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-SetUp()]] - code - tests/service_test.cpp
 - [[dot-array()_1]] - code - tests/service_test.cpp
-- [[dot-configure()]] - code - tests/service_test.cpp
 - [[dot-configure()_1]] - code - tests/service_test.cpp
+- [[dot-configure()_2]] - code - tests/service_test.cpp
 - [[dot-drop()]] - code - tests/service_test.cpp
 - [[dot-ended()]] - code - tests/service_test.cpp
 - [[dot-get()_6]] - code - tests/service_test.cpp
@@ -36,7 +37,6 @@ Where its members come from:
 - [[OnlyItsOwnPageMayAsk]] - code
 - [[OpenFilesShareTheMemoryAndTheStateSaysHowMuch]] - code
 - [[ServiceCardTest]] - code - tests/service_test.cpp
-- [[ServiceFreeformCheckTest]] - code - tests/service_test.cpp
 - [[ServiceTest]] - code - tests/service_test.cpp
 - [[TEST_F()]] - code - tests/service_test.cpp
 - [[TheLoosestSeamsAreListed]] - code
@@ -51,18 +51,18 @@ Where its members come from:
 - [[header_3]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
 - [[number()_7]] - code - tests/service_test.cpp
-- [[parse()_1]] - code - tests/service_test.cpp
+- [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
-- [[size_t_45]] - code
+- [[size_t_44]] - code
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_91]] - code
+- [[string_96]] - code
 - [[testingTest]] - code
-- [[uint64_t_35]] - code
-- [[unique_ptr_13]] - code
+- [[uint64_t_36]] - code
+- [[unique_ptr_15]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_93]] - code
+- [[vector_94]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,14 +72,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 225]]
+- 13 edges to [[_COMMUNITY_Community 225]]
 - 5 edges to [[_COMMUNITY_Community 97]]
-- 5 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 152]]
+- 4 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[ServiceTest]] - degree 19, connects to 2 communities
+- [[ServiceTest]] - degree 19, connects to 3 communities
+- [[TEST_F()]] - degree 31, connects to 2 communities
 - [[Unpacked]] - degree 9, connects to 2 communities
-- [[parse()_1]] - degree 7, connects to 2 communities
+- [[parse()]] - degree 7, connects to 2 communities
 - [[crossings()]] - degree 5, connects to 2 communities
-- [[number()_7]] - degree 3, connects to 2 communities

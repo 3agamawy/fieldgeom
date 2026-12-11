@@ -27,6 +27,7 @@ export interface Patch {
 
 ## Connections
 - [[data.ts]] - `contains` [EXTRACTED]
+- [[look.ts]] - `imports` [EXTRACTED]
 - [[panels.tsx]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 

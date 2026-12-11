@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/formula_evaluator.h"
+source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 148"
-location: "L33"
+community: "Community 211"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_211
 ---
 
 # .batch()
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::FormulaEvaluator::batch` · in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:33)
+in [[face_work.cpp]] · [bench/face_work.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:54)
 
 ```cpp
-  std::size_t batch() const override { return std::size_t{1} << 18; }
+  std::size_t batch() const override { return within.batch(); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FormulaEvaluator]] - `method` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
+- [[dot-batch()_4]] - `calls` [INFERRED]
+- [[Watch]] - `method` [EXTRACTED]
+- [[size_t_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_211

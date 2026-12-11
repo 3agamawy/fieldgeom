@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Sheet]] - code - src/mesh/surface.cpp
-- [[count_12]] - code - src/mesh/surface.cpp
+- [[count_14]] - code - src/mesh/surface.cpp
 - [[flat_2]] - code - src/mesh/surface.cpp
 - [[n_6]] - code - src/mesh/surface.cpp
 - [[p_7]] - code - src/mesh/surface.cpp
@@ -30,8 +30,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 321]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 

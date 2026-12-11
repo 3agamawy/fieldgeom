@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.h"
 type: "code"
-community: "Community 344"
+community: "Community 294"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_294
 ---
 
 # fingerprint_text.h
@@ -48,9 +48,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_4]] - `imports` [EXTRACTED]
+- [[Fingerprint_5]] - `imports` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_294

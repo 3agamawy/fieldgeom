@@ -80,7 +80,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[dump()_1]] - `calls` [EXTRACTED]
 - [[first()]] - `calls` [EXTRACTED]
 - [[many_instances()]] - `calls` [EXTRACTED]
-- [[parse()]] - `calls` [EXTRACTED]
+- [[parse()_1]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[wrap()]] - `calls` [EXTRACTED]
 

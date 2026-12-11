@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 323"
-location: "L145"
+community: "Community 56"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/Community_56
 ---
 
 # error
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:145)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:54)
 
 ```cpp
-  float error;
+  // Every point of the surface is within this of the exact one.
+  double error = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fate]] - `defines` [EXTRACTED]
+- [[PatchSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_323
+#graphify/code #graphify/EXTRACTED #community/Community_56

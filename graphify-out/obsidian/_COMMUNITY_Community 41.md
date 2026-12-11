@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 40
 ---
 
 # Community 41
 
-**Members:** 41 nodes
+**Members:** 40 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,7 +16,6 @@ Where its members come from:
 ## Members
 - [[dot-Counter()]] - code - src/brep/fingerprint.cpp
 - [[dot-curve()_2]] - code - src/brep/fingerprint.cpp
-- [[dot-direction()]] - code - src/brep/fingerprint.cpp
 - [[dot-edge()_2]] - code - src/brep/fingerprint.cpp
 - [[dot-face()_4]] - code - src/brep/fingerprint.cpp
 - [[dot-knots()]] - code - src/brep/fingerprint.cpp
@@ -32,11 +31,11 @@ Where its members come from:
 - [[dot-weights()]] - code - src/brep/fingerprint.cpp
 - [[Counter]] - code - src/brep/fingerprint.cpp
 - [[Curve_17]] - code
-- [[Edge_14]] - code
-- [[Face_28]] - code
+- [[Edge_16]] - code
+- [[Face_23]] - code
 - [[Model_25]] - code
 - [[Numbers_3]] - code - src/brep/fingerprint.cpp
-- [[Surface_21]] - code
+- [[Surface_19]] - code
 - [[brepfingerprint.cpp]] - code - src/brep/fingerprint.cpp
 - [[code_of()_1]] - code - src/brep/fingerprint.cpp
 - [[edges__2]] - code - src/brep/fingerprint.cpp
@@ -49,12 +48,12 @@ Where its members come from:
 - [[reach_]] - code - src/brep/fingerprint.cpp
 - [[seams_of()]] - code - src/brep/fingerprint.cpp
 - [[seen_from()]] - code - src/brep/fingerprint.cpp
-- [[string_89]] - code
+- [[string_94]] - code
 - [[to__1]] - code - src/brep/fingerprint.cpp
-- [[uint32_t_61]] - code
-- [[uint64_t_34]] - code
+- [[uint32_t_65]] - code
+- [[uint64_t_35]] - code
 - [[upper_half()]] - code - src/brep/fingerprint.cpp
-- [[vector_91]] - code
+- [[vector_92]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,25 +63,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 321]]
 - 6 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 94]]
 - 5 edges to [[_COMMUNITY_Community 320]]
 - 5 edges to [[_COMMUNITY_Community 154]]
-- 5 edges to [[_COMMUNITY_Community 270]]
 - 4 edges to [[_COMMUNITY_Community 243]]
-- 4 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 161]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[brepfingerprint.cpp]] - degree 17, connects to 4 communities
-- [[is_conic()]] - degree 10, connects to 4 communities
-- [[dot-direction()]] - degree 14, connects to 3 communities
+- [[dot-surface()_4]] - degree 17, connects to 3 communities
 - [[fingerprint()_2]] - degree 11, connects to 3 communities
-- [[dot-surface()_4]] - degree 17, connects to 2 communities
+- [[is_conic()]] - degree 10, connects to 3 communities
+- [[Counter]] - degree 27, connects to 2 communities

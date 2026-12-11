@@ -69,7 +69,7 @@ inline NodeId random_part(Graph& g, std::mt19937_64& rng, const SceneOptions& op
 - [[SceneOptions]] - `references` [EXTRACTED]
 - [[TEST()_15]] - `calls` [INFERRED]
 - [[between()]] - `calls` [INFERRED]
-- [[mt19937_64]] - `references` [EXTRACTED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
 - [[random_frame()]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 - [[random_tree()]] - `calls` [EXTRACTED]

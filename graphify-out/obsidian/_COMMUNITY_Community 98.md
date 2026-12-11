@@ -24,6 +24,7 @@ Where its members come from:
 - [[dot-draw()_1]] - code - apps/web/src/viewport.ts
 - [[dot-getCamera()]] - code - apps/web/src/viewport.ts
 - [[dot-look()_3]] - code - apps/web/src/viewport.ts
+- [[dot-mask()]] - code - apps/web/src/viewport.ts
 - [[dot-material()]] - code - apps/web/src/viewport.ts
 - [[dot-onClick()]] - code - apps/web/src/viewport.ts
 - [[dot-paint()]] - code - apps/web/src/viewport.ts
@@ -34,6 +35,7 @@ Where its members come from:
 - [[dot-setCamera()]] - code - apps/web/src/viewport.ts
 - [[dot-setColours()]] - code - apps/web/src/viewport.ts
 - [[dot-setCut()]] - code - apps/web/src/viewport.ts
+- [[dot-setHidden()]] - code - apps/web/src/viewport.ts
 - [[dot-setLook()]] - code - apps/web/src/viewport.ts
 - [[dot-setMap()]] - code - apps/web/src/viewport.ts
 - [[dot-setMark()]] - code - apps/web/src/viewport.ts
@@ -42,9 +44,7 @@ Where its members come from:
 - [[dot-setSlice()]] - code - apps/web/src/viewport.ts
 - [[dot-setSolid()]] - code - apps/web/src/viewport.ts
 - [[dot-show()]] - code - apps/web/src/viewport.ts
-- [[Cut]] - code - apps/web/src/viewport.ts
-- [[OutlinePart]] - code - apps/web/src/data.ts
-- [[SliceRequest_1]] - code - apps/web/src/data.ts
+- [[dot-trim()_1]] - code - apps/web/src/viewport.ts
 - [[Unpacked_1]] - code - apps/web/src/data.ts
 - [[Vec]] - code - apps/web/src/data.ts
 - [[Viewport]] - code - apps/web/src/viewport.ts
@@ -58,13 +58,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 107]]
+- 16 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 248]]
 - 3 edges to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[Viewport]] - degree 32, connects to 2 communities
-- [[Vec]] - degree 11, connects to 2 communities
+- [[Viewport]] - degree 36, connects to 2 communities
+- [[Vec]] - degree 12, connects to 2 communities
+- [[dot-setOutline()]] - degree 8, connects to 2 communities
 - [[Unpacked_1]] - degree 7, connects to 2 communities
-- [[SliceRequest_1]] - degree 3, connects to 2 communities
-- [[OutlinePart]] - degree 3, connects to 2 communities
+- [[dot-setSlice()]] - degree 9, connects to 1 community

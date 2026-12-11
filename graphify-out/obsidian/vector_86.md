@@ -20,6 +20,6 @@ tags:
 - [[Checker]] - `references` [EXTRACTED]
 - [[LeafTally]] - `references` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
-- [[check()_3]] - `references` [EXTRACTED]
+- [[check()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

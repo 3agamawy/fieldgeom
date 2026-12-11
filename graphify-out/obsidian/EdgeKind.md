@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 329"
+community: "Community 28"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_329
+  - community/Community_28
 ---
 
 # EdgeKind
@@ -32,4 +32,4 @@ enum EdgeKind : std::uint32_t {
 - [[kLine_1]] - `case_of` [EXTRACTED]
 - [[kSpace]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_329
+#graphify/code #graphify/EXTRACTED #community/Community_28

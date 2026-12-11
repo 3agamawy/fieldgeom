@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Line()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-done()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-fail()_4]] - code - src/brep/fingerprint_text.cpp
-- [[dot-good()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-index()_1]] - code - src/brep/fingerprint_text.cpp
-- [[dot-list()_2]] - code - src/brep/fingerprint_text.cpp
-- [[dot-need()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-number()_2]] - code - src/brep/fingerprint_text.cpp
-- [[dot-read()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-skip()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-take()_3]] - code - src/brep/fingerprint_text.cpp
-- [[dot-vector()]] - code - src/brep/fingerprint_text.cpp
-- [[Line]] - code - src/brep/fingerprint_text.cpp
-- [[s_]] - code - src/brep/fingerprint_text.cpp
-- [[size_t_11]] - code
-- [[string_view_7]] - code
-- [[uint32_t_14]] - code
+- [[dot-__init__()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_19]] - code - tools/gen_step_fixtures.py
+- [[dot-context()]] - code - tools/gen_step_fixtures.py
+- [[dot-direction()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
+- [[dot-placement()]] - code - tools/gen_step_fixtures.py
+- [[dot-point()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-product()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()_2]] - code - tools/gen_step_fixtures.py
+- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
+- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
+- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
+- [[Writer_1]] - code - tools/gen_step_fixtures.py
+- [[extrusion()]] - code - tools/gen_step_fixtures.py
+- [[rational_curve()]] - code - tools/gen_step_fixtures.py
+- [[real()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,13 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 7 edges to [[_COMMUNITY_Community 199]]
+- 4 edges to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[Line]] - degree 22, connects to 2 communities
-- [[string_view_7]] - degree 9, connects to 1 community
-- [[dot-number()_2]] - degree 8, connects to 1 community
-- [[dot-list()_2]] - degree 6, connects to 1 community
-- [[dot-vector()]] - degree 3, connects to 1 community
+- [[Writer_1]] - degree 17, connects to 2 communities
+- [[real()]] - degree 9, connects to 1 community
+- [[dot-point()_3]] - degree 5, connects to 1 community
+- [[extrusion()]] - degree 2, connects to 1 community
+- [[rational_curve()]] - degree 2, connects to 1 community

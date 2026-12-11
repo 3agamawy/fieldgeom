@@ -31,7 +31,7 @@ std::string node_text(const graph::Graph& g, graph::NodeId id) {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[face_text()_1]] - `calls` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_96]] - `references` [EXTRACTED]
+- [[string_101]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

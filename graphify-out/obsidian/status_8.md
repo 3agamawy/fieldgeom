@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/cli.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 280"
-location: "L107"
+community: "Community 268"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_268
 ---
 
 # status
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:107)
+in [[service.cpp]] · [apps/service/service.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:48)
 
 ```cpp
-  std::string file;    // as given
-  std::string page;    // the page's file name, empty when none was written
-  std::string status;  // "loaded", "partly", "no solid", "failed" (could not be read or written)
+  int status;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `defines` [EXTRACTED]
+- [[Refused_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_280
+#graphify/code #graphify/EXTRACTED #community/Community_268

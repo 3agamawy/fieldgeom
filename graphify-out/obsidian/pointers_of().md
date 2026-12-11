@@ -110,6 +110,6 @@ OwnVectors pointers_of(const Model& m, const std::vector<char>& seam) {
 - [[is_conic()]] - `calls` [INFERRED]
 - [[is_freeform()]] - `calls` [INFERRED]
 - [[set_origin()]] - `calls` [INFERRED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

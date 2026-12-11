@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 4"
-location: "L14"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:14](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:14)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:16](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:16)
 
 ```text
 export interface Camera { position: number[]; target: number[]; up: number[]; zoom: number; near: number; far: number }

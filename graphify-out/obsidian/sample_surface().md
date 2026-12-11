@@ -36,7 +36,7 @@ inline Cloud sample_surface(const Case& c, int n) {
 - [[Case]] - `references` [EXTRACTED]
 - [[Cloud]] - `references` [EXTRACTED]
 - [[TEST()_4]] - `calls` [INFERRED]
-- [[at_4]] - `calls` [EXTRACTED]
+- [[at_6]] - `calls` [EXTRACTED]
 - [[patches()]] - `calls` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 

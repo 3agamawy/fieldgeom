@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 221"
-location: "L90"
+community: "Community 92"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_92
 ---
 
 # .eval()
@@ -14,35 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:90)
+in [[face_work.cpp]] · [bench/face_work.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:42)
 
 ```cpp
-  void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
-            std::span<eval::Sample> out) const override {
-    formula_->eval(points, options, out);
-    std::vector<std::size_t> open;
-    std::vector<Vec3> at;
-    for (std::size_t k = 0; k < points.size(); ++k) {
-      if (out[k].status == eval::Status::Certified) continue;
-      open.push_back(k);
-      at.push_back(points[k]);
-    }
-    if (open.empty() || !known()) return;
-    std::vector<eval::Sample> answers(open.size());
-    faces_->eval(at, options, answers);
-    for (std::size_t k = 0; k < open.size(); ++k) {
-      if (answers[k].status == eval::Status::Certified) out[open[k]] = answers[k];
-    }
+  void eval(std::span<const fg::Vec3> p, const fg::eval::EvalOptions& options,
+            std::span<fg::eval::Sample> out) const override {
+    const Clock::time_point start = Clock::now();
+    within.eval(p, options, out);
+    seconds += since(start);
+    last = options;
+    points.insert(points.end(), p.begin(), p.end());
+    for (const fg::eval::Sample& s : out) patches.push_back(s.patch);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-known()_2]] - `calls` [EXTRACTED]
-- [[DesignEvaluator]] - `method` [EXTRACTED]
+- [[dot-eval()_3]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[Sample_19]] - `references` [EXTRACTED]
+- [[Sample_20]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[span_18]] - `references` [EXTRACTED]
+- [[Watch]] - `method` [EXTRACTED]
+- [[main()_15]] - `calls` [EXTRACTED]
+- [[since()_8]] - `calls` [EXTRACTED]
+- [[span_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_92

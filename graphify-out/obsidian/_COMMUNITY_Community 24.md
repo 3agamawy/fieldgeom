@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 32
 ---
 
 # Community 24
 
-**Members:** 22 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Array()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[dot-all()]] - code - src/brep/bricks_build.cpp
+- [[dot-copy()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
+- [[dot-grow()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-ok()]] - code - src/brep/bricks_build.cpp
+- [[dot-operator=()]] - code - src/brep/bricks_build.cpp
+- [[dot-put()_1]] - code - src/brep/bricks_build.cpp
 - [[dot-read()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-resize()]] - code - src/brep/bricks_build.cpp
 - [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
 - [[dot-~OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[Array_1]] - code - src/brep/bricks_build.cpp
 - [[OnThreads]] - code - src/brep/bricks_build.cpp
 - [[busy_]] - code - src/brep/bricks_build.cpp
 - [[condition_variable]] - code
@@ -32,9 +40,11 @@ Where its members come from:
 - [[round__1]] - code - src/brep/bricks_build.cpp
 - [[start_]] - code - src/brep/bricks_build.cpp
 - [[stop_]] - code - src/brep/bricks_build.cpp
-- [[string_57]] - code
+- [[string_62]] - code
 - [[thread_1]] - code
-- [[uint64_t_22]] - code
+- [[uint64_t_23]] - code
+- [[v_]] - code - src/brep/bricks_build.cpp
+- [[vector_57]] - code
 - [[why__1]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -45,10 +55,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 8 edges to [[_COMMUNITY_Community 157]]
+- 7 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[OnThreads]] - degree 30, connects to 4 communities
+- [[OnThreads]] - degree 30, connects to 3 communities
+- [[vector_57]] - degree 13, connects to 2 communities
+- [[dot-resize()]] - degree 4, connects to 2 communities
+- [[Array_1]] - degree 9, connects to 1 community
+- [[dot-grow()_2]] - degree 3, connects to 1 community

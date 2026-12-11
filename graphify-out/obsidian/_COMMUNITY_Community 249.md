@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 249
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-impl()]] - code - include/fieldgeom/boundary/table.h
-- [[Impl_2]] - code
-- [[Memory]] - code - include/fieldgeom/boundary/table.h
-- [[Memory_6]] - code
-- [[build()_1]] - code - src/boundary/table.cpp
-- [[unique_ptr_9]] - code
+- [[Array_11]] - code - include/fieldgeom/core/json_value.h
+- [[Bool]] - code - include/fieldgeom/core/json_value.h
+- [[Null]] - code - include/fieldgeom/core/json_value.h
+- [[Number]] - code - include/fieldgeom/core/json_value.h
+- [[Object]] - code - include/fieldgeom/core/json_value.h
+- [[String_113]] - code - include/fieldgeom/core/json_value.h
+- [[Type]] - code - include/fieldgeom/core/json_value.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[build()_1]] - degree 6, connects to 4 communities
-- [[Memory]] - degree 4, connects to 1 community
+- [[Type]] - degree 9, connects to 2 communities

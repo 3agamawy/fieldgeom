@@ -39,9 +39,9 @@ Where its members come from:
 - [[dot-source()]] - code - include/fieldgeom/compile/formula.h
 - [[dot-turned()]] - code - src/compile/formula.cpp
 - [[dot-use()_4]] - code - src/compile/formula.cpp
-- [[Edge_11]] - code
+- [[Edge_12]] - code
 - [[Formula]] - code - include/fieldgeom/compile/formula.h
-- [[Formula_6]] - code
+- [[Formula_5]] - code
 - [[From]] - code - include/fieldgeom/compile/formula.h
 - [[Group_1]] - code - src/compile/formula.cpp
 - [[Leaf_11]] - code
@@ -51,18 +51,18 @@ Where its members come from:
 - [[Plates]] - code - src/compile/formula.cpp
 - [[Shape_1]] - code - include/fieldgeom/compile/formula.h
 - [[Shape_12]] - code
-- [[at_19]] - code - include/fieldgeom/compile/formula.h
+- [[at_18]] - code - include/fieldgeom/compile/formula.h
 - [[bounded_]] - code - src/compile/formula.cpp
 - [[cell_2]] - code - include/fieldgeom/compile/formula.h
 - [[centre_3]] - code - include/fieldgeom/compile/formula.h
-- [[edges_4]] - code - include/fieldgeom/compile/formula.h
-- [[face_16]] - code - include/fieldgeom/compile/formula.h
-- [[faces_9]] - code - src/compile/formula.cpp
+- [[edges_3]] - code - include/fieldgeom/compile/formula.h
+- [[face_12]] - code - include/fieldgeom/compile/formula.h
+- [[faces_10]] - code - src/compile/formula.cpp
 - [[grown_1]] - code - include/fieldgeom/compile/formula.h
 - [[k_3]] - code - include/fieldgeom/compile/formula.h
 - [[kPlateFrom]] - code - include/fieldgeom/compile/formula.h
 - [[kSame]] - code - src/compile/formula.cpp
-- [[kind_18]] - code - include/fieldgeom/compile/formula.h
+- [[kind_17]] - code - include/fieldgeom/compile/formula.h
 - [[leaf_10]] - code - include/fieldgeom/compile/formula.h
 - [[leaf_12]] - code - src/compile/formula.cpp
 - [[make_formula()]] - code - src/compile/formula.cpp
@@ -72,17 +72,17 @@ Where its members come from:
 - [[shape_14]] - code - src/compile/formula.cpp
 - [[shape_of()]] - code - src/compile/formula.cpp
 - [[shapes]] - code - include/fieldgeom/compile/formula.h
-- [[size_t_31]] - code
+- [[size_t_30]] - code
 - [[spaces]] - code - include/fieldgeom/compile/formula.h
 - [[step_of()]] - code - src/compile/formula.cpp
 - [[steps_2]] - code - include/fieldgeom/compile/formula.h
-- [[string_61]] - code
+- [[string_66]] - code
 - [[turn_5]] - code - include/fieldgeom/compile/formula.h
-- [[uint32_t_40]] - code
-- [[uint32_t_41]] - code
+- [[uint32_t_45]] - code
+- [[uint32_t_46]] - code
 - [[used_3]] - code - src/compile/formula.cpp
-- [[vector_63]] - code
-- [[vector_64]] - code
+- [[vector_61]] - code
+- [[vector_62]] - code
 - [[with_edges_1]] - code - include/fieldgeom/compile/formula.h
 
 ## Live Query (requires Dataview plugin)
@@ -93,8 +93,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 301]]
-- 3 edges to [[_COMMUNITY_Community 114]]
+- 7 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 51]]
 - 3 edges to [[_COMMUNITY_Community 214]]
 - 3 edges to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 195]]

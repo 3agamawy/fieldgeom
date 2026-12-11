@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 171"
+community: "Community 268"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_268
 ---
 
 # Refused
@@ -29,6 +29,6 @@ struct Refused : std::runtime_error {
 - [[dot-Refused()]] - `method` [EXTRACTED]
 - [[runtime_error]] - `inherits` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[status_4]] - `defines` [EXTRACTED]
+- [[status_8]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_268

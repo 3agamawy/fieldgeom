@@ -54,12 +54,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 322]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[interval_test.cpp]] - degree 20, connects to 4 communities
+- [[interval_test.cpp]] - degree 20, connects to 3 communities
 - [[TEST()_32]] - degree 24, connects to 1 community
 - [[pick()]] - degree 5, connects to 1 community
 - [[random_interval()]] - degree 5, connects to 1 community

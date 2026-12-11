@@ -59,6 +59,6 @@ tags:
 - [[FG_HD_3]] - `references` [EXTRACTED]
 - [[FineVote]] - `method` [EXTRACTED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_182

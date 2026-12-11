@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 35
 ---
 
 # Community 248
 
-**Members:** 16 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,21 +15,40 @@ Where its members come from:
 
 ## Members
 - [[App()]] - code - apps/web/src/app.tsx
+- [[CLOSED_3]] - code - apps/web/src/data.ts
+- [[Drawing]] - code - apps/web/src/workspace.tsx
 - [[GpuUse_1]] - code - apps/web/src/gpu.ts
+- [[JobStatus]] - code - apps/web/src/data.ts
 - [[MemoryUse_1]] - code - apps/web/src/gpu.ts
+- [[ModelState]] - code - apps/web/src/data.ts
+- [[Numbers]] - code - apps/web/src/data.ts
+- [[OutlineEdge]] - code - apps/web/src/data.ts
+- [[OutlinePart]] - code - apps/web/src/data.ts
+- [[Pick]] - code - apps/web/src/data.ts
+- [[Progress]] - code - apps/web/src/data.ts
+- [[Seam_1]] - code - apps/web/src/data.ts
+- [[SliceRequest_1]] - code - apps/web/src/data.ts
 - [[State_5]] - code - apps/web/src/data.ts
+- [[TYPES_1]] - code - apps/web/src/data.ts
 - [[api]] - code - apps/web/src/data.ts
 - [[app.tsx]] - code - apps/web/src/app.tsx
+- [[ask()_1]] - code - apps/web/src/data.ts
 - [[close()]] - code - apps/web/src/app.tsx
+- [[data.ts]] - code - apps/web/src/data.ts
+- [[finished()]] - code - apps/web/src/data.ts
 - [[forget()]] - code - apps/web/src/workspace.tsx
 - [[gpu.test.ts]] - code - apps/web/test/gpu.test.ts
 - [[gpu.ts]] - code - apps/web/src/gpu.ts
 - [[gpuLine()]] - code - apps/web/src/gpu.ts
-- [[loaded()]] - code - apps/web/src/data.ts
+- [[json()]] - code - apps/web/src/data.ts
+- [[loaded()_1]] - code - apps/web/src/data.ts
 - [[megabytes()_1]] - code - apps/web/src/gpu.ts
 - [[memoryLine()]] - code - apps/web/src/gpu.ts
 - [[opened()]] - code - apps/web/src/workspace.tsx
+- [[pause()_1]] - code - apps/web/src/data.ts
+- [[post()]] - code - apps/web/src/data.ts
 - [[shares()]] - code - apps/web/test/gpu.test.ts
+- [[unpack()]] - code - apps/web/src/data.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,15 +58,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 107]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 252]]
+- 24 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 107]]
+- 5 edges to [[_COMMUNITY_Community 98]]
+- 5 edges to [[_COMMUNITY_Community 252]]
 - 2 edges to [[_COMMUNITY_Community 93]]
 - 2 edges to [[_COMMUNITY_Community 240]]
 
 ## Top bridge nodes
-- [[app.tsx]] - degree 14, connects to 4 communities
-- [[gpu.ts]] - degree 9, connects to 2 communities
+- [[data.ts]] - degree 37, connects to 3 communities
+- [[app.tsx]] - degree 14, connects to 3 communities
+- [[finished()]] - degree 7, connects to 2 communities
 - [[gpuLine()]] - degree 5, connects to 2 communities
-- [[api]] - degree 3, connects to 2 communities
-- [[App()]] - degree 6, connects to 1 community
+- [[SliceRequest_1]] - degree 3, connects to 2 communities

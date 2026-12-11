@@ -22,6 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-range()_6]] - `calls` [INFERRED]
 - [[dot-range()]] - `calls` [INFERRED]
 - [[dot-range()_5]] - `calls` [INFERRED]
 - [[Evaluator]] - `method` [EXTRACTED]

@@ -43,12 +43,12 @@ struct XPart {
 - [[faces_3]] - `defines` [EXTRACTED]
 - [[length]] - `defines` [EXTRACTED]
 - [[measured]] - `defines` [EXTRACTED]
-- [[name_7]] - `defines` [EXTRACTED]
+- [[name_6]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[solids_3]] - `defines` [EXTRACTED]
 - [[stated]] - `defines` [EXTRACTED]
 - [[surfaces]] - `defines` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 - [[vertices_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_126

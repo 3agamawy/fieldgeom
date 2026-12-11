@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 185
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[RefPart]] - code - tests/assembly_test.cpp
-- [[Truth]] - code - tests/assembly_test.cpp
-- [[assembly_points()]] - code - tests/assembly_test.cpp
-- [[box_of()]] - code - tests/assembly_test.cpp
-- [[margin]] - code - tests/assembly_test.cpp
-- [[nearest_4]] - code - tests/assembly_test.cpp
-- [[part_13]] - code - tests/assembly_test.cpp
-- [[path_6]] - code - tests/assembly_test.cpp
-- [[program_4]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr_15]] - code
-- [[size_t_18]] - code
-- [[truth()]] - code - tests/assembly_test.cpp
-- [[value_3]] - code - tests/assembly_test.cpp
-- [[vector_49]] - code
+- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
+- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
+- [[bound_only]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds]] - code - include/fieldgeom/brep/face_set.h
+- [[closed_1]] - code - include/fieldgeom/brep/face_set.h
+- [[crossing_2]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_2]] - code - include/fieldgeom/brep/face_set.h
+- [[faces_6]] - code - include/fieldgeom/brep/face_set.h
+- [[freeform_1]] - code - include/fieldgeom/brep/face_set.h
+- [[id_9]] - code - include/fieldgeom/brep/face_set.h
+- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
+- [[tolerance_2]] - code - include/fieldgeom/brep/face_set.h
+- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,20 +36,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 321]]
+- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[RefPart]] - degree 13, connects to 5 communities
-- [[assembly_points()]] - degree 8, connects to 5 communities
-- [[truth()]] - degree 6, connects to 3 communities
-- [[vector_49]] - degree 6, connects to 2 communities
-- [[box_of()]] - degree 5, connects to 2 communities
+- [[FaceSetInfo]] - degree 17, connects to 5 communities
+- [[FaceSetinfo()]] - degree 3, connects to 1 community

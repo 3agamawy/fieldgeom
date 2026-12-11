@@ -725,7 +725,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[ServiceCardTest]] - `contains` [EXTRACTED]
 - [[ServiceFreeformCheckTest]] - `contains` [EXTRACTED]
 - [[ServiceTest]] - `contains` [EXTRACTED]
@@ -752,7 +752,7 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_15]] - `imports` [EXTRACTED]
 - [[number()_7]] - `contains` [EXTRACTED]
-- [[parse()_1]] - `contains` [EXTRACTED]
+- [[parse()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
 - [[slurp()]] - `contains` [EXTRACTED]

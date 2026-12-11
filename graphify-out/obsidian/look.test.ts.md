@@ -14,21 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/look.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/look.test.ts) · 108 lines
+File [apps/web/test/look.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/look.test.ts) · 147 lines
 
 Recent commits:
 
+- 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
-> [!abstract]- Full source (108 lines)
+> [!abstract]- Full source (147 lines)
 > ```text
 > import assert from 'node:assert/strict';
 > import { test } from 'node:test';
 >
 > import { unpack } from '../src/data.ts';
-> import { bound, faceLines, hue, mm, niceStep, plane, point, readPoint, seamLine, tree } from '../src/look.ts';
+> import { bound, faceLines, hidden, hue, isOff, mm, niceStep, partlyOff, plane, point, readPoint, seamLine, switchGroup, switchMember, tree } from '../src/look.ts';
+> import type { Off } from '../src/look.ts';
 >
 > test('a pack comes apart as apps/service/pack.h puts it together', () => {
 >   let header = JSON.stringify({
@@ -132,24 +134,69 @@ Recent commits:
 >   const spline = faceLines({ ...base, edges: [], neighbours: [], placed: true, surface: { kind: 'b_spline', degrees: [3, 2], counts: [8, 6], rational: true } });
 >   assert.deepEqual(spline, ['B-spline surface, degrees 3 and 2, 8 by 6 control points, with weights', "Moved from the part's own frame to the model's"]);
 > });
+>
+> test('parts and faces go off and on', () => {
+>   const none: Off = new Set();
+>   const faces = [0, 1, 2];
+>   let off = switchMember(none, '3', faces, 1, false);
+>   assert.deepEqual([isOff(off, '3', 0), isOff(off, '3', 1), isOff(off, '3')], [false, true, false]);
+>   assert.ok(partlyOff(off, '3') && !partlyOff(off, '31'));
+>   // The last face that goes off takes the part with it.
+>   off = switchMember(switchMember(off, '3', faces, 0, false), '3', faces, 2, false);
+>   assert.deepEqual([...off], ['3']);
+>   assert.ok(!partlyOff(off, '3') && isOff(off, '3', 2));
+>   // A face of a part that is off goes on alone.
+>   off = switchMember(off, '3', faces, 2, true);
+>   assert.deepEqual([...off].sort(), ['3/0', '3/1']);
+>   // The part goes on with all of its faces, and off whatever its faces were. Others stay.
+>   off = switchGroup(new Set([...off, '31', '4/0']), '3', true);
+>   assert.deepEqual([...off].sort(), ['31', '4/0']);
+>   assert.deepEqual([...switchGroup(new Set(['3/0']), '3', false)], ['3']);
+> });
+>
+> test('what is off is found among the faces of the picture', () => {
+>   const matrix = [0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1];
+>   const places = [{ part: 0, path: 'top / a', matrix }, { part: 0, path: 'top / b', matrix }, { part: 1, path: 'top / c', matrix }];
+>   const patches = [null, { part_index: 0, path: 'top/a', face: 0 }, { part_index: 0, path: 'top/a', face: 1 },
+>     { part_index: 0, path: 'top/b', face: 0 }, { part_index: 1, path: 'elsewhere', face: 0 }];
+>   let h = hidden(new Set(['0']), patches, places);
+>   assert.deepEqual([[...h.faces], [...h.places]], [[1, 2], [1, 2]]);  // one place of a part, not the other
+>   h = hidden(new Set(['1/0']), patches, places);
+>   assert.deepEqual([[...h.faces], [...h.places]], [[3], []]);
+>   h = hidden(new Set(['2']), patches, places);
+>   assert.deepEqual([...h.faces], [4]);  // a part in one place only
+>   // An edge goes with its place, or with the last of its faces.
+>   h = hidden(new Set(['0/1', '1']), patches, places);
+>   assert.deepEqual([h.edge(0, [0, 1]), h.edge(0, [1]), h.edge(0, []), h.edge(1, [0, 1])], [false, true, false, true]);
+>   // The shapes of a design.
+>   const shapes = [null, { path: '', node: 5 }, { path: '', node: 5 }, { path: '', node: 6 }];
+>   assert.deepEqual([...hidden(new Set(['n5/2', 'n6']), shapes, []).faces], [2, 3]);
+> });
 > ```
 <!-- context:end -->
 
 ## Connections
 - [[BOUND_2]] - `imports` [EXTRACTED]
+- [[Hidden]] - `imports` [EXTRACTED]
+- [[Off]] - `imports` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[faceLines()]] - `imports` [EXTRACTED]
+- [[hidden()]] - `imports` [EXTRACTED]
 - [[hue()]] - `imports` [EXTRACTED]
+- [[isOff()]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `indirect_call` [INFERRED]
+- [[partlyOff()]] - `imports` [EXTRACTED]
 - [[plane()]] - `imports` [EXTRACTED]
 - [[point()_2]] - `imports` [EXTRACTED]
 - [[readPoint()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[seamLine()]] - `imports` [EXTRACTED]
+- [[switchGroup()]] - `imports` [EXTRACTED]
+- [[switchMember()]] - `imports` [EXTRACTED]
 - [[tree()]] - `imports` [EXTRACTED]
 - [[unpack()]] - `imports` [EXTRACTED]
 

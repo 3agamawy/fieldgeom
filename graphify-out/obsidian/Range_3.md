@@ -30,8 +30,8 @@ tags:
 ## Connections
 - [[dot-product()_1]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
-- [[middle]] - `defines` [EXTRACTED]
-- [[off_1]] - `defines` [EXTRACTED]
+- [[middle_1]] - `defines` [EXTRACTED]
+- [[off_2]] - `defines` [EXTRACTED]
 - [[with]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

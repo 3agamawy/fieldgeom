@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 92"
+community: "Community 294"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_294
 ---
 
 # engine.h
@@ -327,7 +327,7 @@ Opening comment:
 - [[JobProgress]] - `contains` [EXTRACTED]
 - [[JobState]] - `contains` [EXTRACTED]
 - [[LoadJob]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[MemoryUse]] - `contains` [EXTRACTED]
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `implements` [INFERRED]
 - [[SimulateJob]] - `contains` [EXTRACTED]
@@ -345,6 +345,7 @@ Opening comment:
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[engine_race.cpp]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[face_work.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
@@ -372,4 +373,4 @@ Opening comment:
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_294

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 238
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-place()_2]] - code - bench/freeform_trial.cpp
-- [[Spot]] - code - bench/freeform_trial.cu
-- [[at_18]] - code - bench/freeform_trial.cu
-- [[cross()_3]] - code - bench/freeform_trial.cu
-- [[evaluate()_2]] - code - bench/freeform_trial.cu
-- [[float3]] - code
-- [[operator-()]] - code - bench/freeform_trial.cu
-- [[u_4]] - code - bench/freeform_trial.cu
-- [[uu_1]] - code - bench/freeform_trial.cu
-- [[uv_1]] - code - bench/freeform_trial.cu
-- [[v_8]] - code - bench/freeform_trial.cu
-- [[vv_1]] - code - bench/freeform_trial.cu
+- [[Tally]] - code - src/feature/check.cpp
+- [[bound_only_1]] - code - src/feature/check.cpp
+- [[covered]] - code - src/feature/check.cpp
+- [[has]] - code - src/feature/check.cpp
+- [[samples]] - code - src/feature/check.cpp
+- [[shown_1]] - code - src/feature/check.cpp
+- [[shows_1]] - code - src/feature/check.cpp
+- [[uint8_t_4]] - code
+- [[unknown_4]] - code - src/feature/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 301]]
-- 2 edges to [[_COMMUNITY_Community 210]]
-- 2 edges to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 334]]
 
 ## Top bridge nodes
-- [[dot-place()_2]] - degree 5, connects to 4 communities
-- [[cross()_3]] - degree 4, connects to 2 communities
-- [[evaluate()_2]] - degree 3, connects to 2 communities
-- [[Spot]] - degree 8, connects to 1 community
-- [[float3]] - degree 5, connects to 1 community
+- [[Tally]] - degree 12, connects to 2 communities

@@ -40,7 +40,7 @@ bool spline_polyline(const BSplineCurve& s, const Edge& e, double tol, std::vect
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[Edge_15]] - `references` [EXTRACTED]
+- [[Edge_17]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[high()]] - `calls` [EXTRACTED]
@@ -48,6 +48,6 @@ bool spline_polyline(const BSplineCurve& s, const Edge& e, double tol, std::vect
 - [[point_at()_3]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_102]] - `references` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

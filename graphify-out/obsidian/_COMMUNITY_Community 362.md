@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 362
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,12 +15,9 @@ Where its members come from:
 
 ## Members
 - [[BallNoseTool]] - code - include/fieldgeom/api/simulate.h
-- [[MotionScore]] - code - include/fieldgeom/api/simulate.h
-- [[Motions]] - code - include/fieldgeom/api/simulate.h
 - [[ToolBalls]] - code - include/fieldgeom/api/simulate.h
 - [[balls]] - code - include/fieldgeom/api/simulate.h
 - [[balls()]] - code - src/api/simulator.cpp
-- [[body_2]] - code - include/fieldgeom/api/simulate.h
 - [[fill()]] - code - src/api/simulator.cpp
 - [[holder]] - code - include/fieldgeom/api/simulate.h
 - [[holder_length]] - code - include/fieldgeom/api/simulate.h
@@ -30,14 +27,8 @@ Where its members come from:
 - [[length_1]] - code - include/fieldgeom/api/simulate.h
 - [[miss]] - code - include/fieldgeom/api/simulate.h
 - [[miss_1]] - code - include/fieldgeom/api/simulate.h
-- [[patch_8]] - code - include/fieldgeom/api/simulate.h
-- [[poses_2]] - code - include/fieldgeom/api/simulate.h
 - [[radius_6]] - code - include/fieldgeom/api/simulate.h
-- [[runs_3]] - code - include/fieldgeom/api/simulate.h
-- [[score_1]] - code - include/fieldgeom/api/simulate.h
-- [[uint32_t_60]] - code
-- [[vector_90]] - code
-- [[what_3]] - code - include/fieldgeom/api/simulate.h
+- [[vector_91]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,18 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 194]]
 - 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 309]]
 
 ## Top bridge nodes
-- [[Motions]] - degree 9, connects to 4 communities
-- [[MotionScore]] - degree 8, connects to 4 communities
-- [[fill()]] - degree 4, connects to 3 communities
-- [[ToolBalls]] - degree 9, connects to 2 communities
+- [[ToolBalls]] - degree 9, connects to 3 communities
+- [[fill()]] - degree 4, connects to 2 communities
+- [[vector_91]] - degree 3, connects to 2 communities
 - [[BallNoseTool]] - degree 8, connects to 1 community
+- [[balls()]] - degree 4, connects to 1 community

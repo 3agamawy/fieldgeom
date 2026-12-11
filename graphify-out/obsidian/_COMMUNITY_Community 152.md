@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 152
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ShellCheck]] - code - include/fieldgeom/brep/check.h
-- [[boundary_edges]] - code - include/fieldgeom/brep/check.h
-- [[closed_1]] - code - include/fieldgeom/brep/check.h
-- [[edges_2]] - code - include/fieldgeom/brep/check.h
-- [[faces_5]] - code - include/fieldgeom/brep/check.h
-- [[genus_1]] - code - include/fieldgeom/brep/check.h
-- [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
-- [[int32_t_1]] - code
-- [[loops_1]] - code - include/fieldgeom/brep/check.h
-- [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
-- [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
-- [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces_2]] - code - include/fieldgeom/brep/check.h
-- [[shared_edges]] - code - include/fieldgeom/brep/check.h
-- [[turned_loops]] - code - include/fieldgeom/brep/check.h
-- [[vertices_2]] - code - include/fieldgeom/brep/check.h
+- [[dot-configure()]] - code - tests/service_test.cpp
+- [[Config]] - code - apps/service/service.h
+- [[ServiceFreeformCheckTest]] - code - tests/service_test.cpp
+- [[gpu_1]] - code - apps/service/service.h
+- [[gpu_memory_1]] - code - apps/service/service.h
+- [[listen]] - code - apps/service/service.h
+- [[most_bytes]] - code - apps/service/service.h
+- [[overlap_check_1]] - code - apps/service/service.h
+- [[port_1]] - code - apps/service/service.h
+- [[size_t_13]] - code
+- [[string_26]] - code
+- [[threads_1]] - code - apps/service/service.h
+- [[uint64_t_14]] - code
+- [[web_1]] - code - apps/service/service.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,10 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[ShellCheck]] - degree 20, connects to 4 communities
+- [[Config]] - degree 19, connects to 5 communities
+- [[ServiceFreeformCheckTest]] - degree 4, connects to 2 communities

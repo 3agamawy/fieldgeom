@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 57"
-location: "L36"
+community: "Community 73"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_73
 ---
 
 # node
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:36)
+in [[probe.cpp]] · [apps/fg/probe.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:107)
 
 ```cpp
-struct SetSuppressed {  // "graph.suppress"
-  NodeId node;
+  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetSuppressed]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_73

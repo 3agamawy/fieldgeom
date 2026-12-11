@@ -19,6 +19,7 @@ tags:
 ## Connections
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
+- [[face_work.cpp]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]

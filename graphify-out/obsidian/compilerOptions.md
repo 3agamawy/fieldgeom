@@ -38,7 +38,7 @@ in [[tsconfig.json]] · [apps/web/tsconfig.json:2](vscode://file/C:/Users/3agama
 - [[strict]] - `contains` [EXTRACTED]
 - [[target]] - `contains` [EXTRACTED]
 - [[tsconfig.json]] - `contains` [EXTRACTED]
-- [[types_1]] - `contains` [EXTRACTED]
+- [[types]] - `contains` [EXTRACTED]
 - [[verbatimModuleSyntax]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_192

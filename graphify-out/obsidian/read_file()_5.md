@@ -29,10 +29,10 @@ bool read_file(const fs::path& path, std::string& out) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
-- [[path_9]] - `references` [EXTRACTED]
+- [[TEST_P()]] - `calls` [EXTRACTED]
+- [[path_6]] - `references` [EXTRACTED]
 - [[read_model()]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

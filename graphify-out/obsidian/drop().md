@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L73"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:73](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:73)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:74](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:74)
 
 ```text
   // One that was cancelled or failed starts anew when it is asked for again.

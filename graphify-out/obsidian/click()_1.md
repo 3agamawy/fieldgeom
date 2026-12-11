@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L330"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:330](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:330)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:350](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:350)
 
 ```text
-  const click = async (ray: { origin: Vec; direction: Vec }, onMap: Vec | null) => {
+  const click = async (ray: { origin: Vec; direction: Vec }, onMap: Vec | null, seen: Seen | null | undefined) => {
     if (!view?.field.solid) return;
     setBusy(true);
     try {
@@ -26,6 +26,25 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:330](vscode://file/C:/Users/
         return;
       }
       if (map) return;
+      if (seen === null) {
+        setSpot(null);
+        setChosen({});
+        port.current?.setMark(null);
+        return;
+      }
+      if (seen) {
+        // The place on the surface beside the triangle that was clicked.
+        const near = await api.probe(model, seen.point);
+        const s = near.closest ? await api.probe(model, near.closest) : near;
+        const p = patches[seen.patch];
+        setChosen({ part: p?.part_index, face: p?.face, patch: seen.patch });
+        say({ sample: s, what: 'On the surface', certain: true, within: s.value !== null && s.error_bound !== null ? Math.abs(s.value) + s.error_bound : undefined });
+        if (p?.part_index !== undefined) {
+          const numbers = await api.face(model, seen.patch);
+          setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+        }
+        return;
+      }
       const p: Pick = await api.pick(model, cut ? { ...ray, keep: cut } : ray);
       if (!p.hit) {
         setSpot(null);

@@ -109,7 +109,7 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
 - [[Scene_6]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [INFERRED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[Surface_8]] - `references` [EXTRACTED]
+- [[Surface_7]] - `references` [EXTRACTED]
 - [[base64()]] - `calls` [EXTRACTED]
 - [[patch_json()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]

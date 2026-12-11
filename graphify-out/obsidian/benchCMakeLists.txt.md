@@ -1,11 +1,11 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "document"
-community: "Community 36"
+community: "Community 310"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_310
 ---
 
 # bench/CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 73 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 78 lines
 
 Recent commits:
 
+- 2026-12-10 · `7d8a50b7c` · bench: fg_face_work counts the work of a drawing by kind of face; open question A11
 - 2026-12-09 · `12e58a19c` · bench: fg_census loads many files through one engine
 - 2026-12-09 · `2bbc8dd9c` · bench: fg_draw_check, a drawing as the viewer makes it and where its points went
 - 2026-12-08 · `2e9e35cc4` · bench: the freeform trial as it passed, and its result
@@ -33,7 +34,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (73 lines)
+> [!abstract]- Full source (78 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -108,6 +109,11 @@ Opening comment:
 >   target_link_libraries(fg_freeform_trial PRIVATE fieldgeom::fieldgeom)
 >   fg_set_compiler_flags(fg_freeform_trial)
 > endif()
+>
+> # Where the work of a drawing goes, by kind of face.
+> add_executable(fg_face_work face_work.cpp)
+> target_link_libraries(fg_face_work PRIVATE fieldgeom::fieldgeom)
+> fg_set_compiler_flags(fg_face_work)
 > ```
 <!-- context:end -->
 
@@ -117,4 +123,4 @@ Opening comment:
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[The harness records the compiler and the build type with every run]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_36
+#graphify/document #graphify/EXTRACTED #community/Community_310

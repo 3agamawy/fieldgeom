@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 147"
+community: "Community 163"
 location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_163
 ---
 
 # least()
@@ -31,7 +31,7 @@ FG_HOT Slot least(const Slot& a, const Slot& b) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Hint]] - `references` [EXTRACTED]
 - [[Plain]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
@@ -42,4 +42,4 @@ FG_HOT Slot least(const Slot& a, const Slot& b) {
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_163

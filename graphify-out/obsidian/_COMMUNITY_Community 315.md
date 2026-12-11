@@ -29,14 +29,14 @@ Where its members come from:
 - [[Tube_2]] - code - src/brep/trim.cpp
 - [[box()_2]] - code - tests/ray_test.cpp
 - [[centre_6]] - code - tests/ray_test.cpp
-- [[file_3]] - code - tests/ray_test.cpp
+- [[file_2]] - code - tests/ray_test.cpp
 - [[formula_10]] - code - tests/ray_test.cpp
 - [[known()]] - code - tests/ray_test.cpp
 - [[load()_1]] - code - tests/ray_test.cpp
 - [[normal_4]] - code - tests/brep_support.h
 - [[reach_4]] - code - tests/ray_test.cpp
-- [[shared_ptr_24]] - code
-- [[string_77]] - code
+- [[shared_ptr_23]] - code
+- [[string_85]] - code
 - [[vector_83]] - code
 - [[walk()_1]] - code - tests/ray_test.cpp
 
@@ -49,7 +49,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 321]]
 - 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 12]]
 

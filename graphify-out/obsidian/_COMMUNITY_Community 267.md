@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 5
 ---
 
 # Community 267
 
-**Members:** 9 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FREEFORM_2]] - document - docs/reports/FREEFORM.md
-- [[Freeform faces (item 3, P5)]] - document - docs/reports/FREEFORM.md
-- [[Later the same day]] - document - docs/reports/FREEFORM.md
-- [[Speed]] - document - docs/reports/FREEFORM.md
-- [[Springs that run through themselves]] - document - docs/reports/FREEFORM.md
-- [[The checks]] - document - docs/reports/FREEFORM.md
-- [[The three marks]] - document - docs/reports/FREEFORM.md
-- [[The top of a dome]] - document - docs/reports/FREEFORM.md
-- [[What is refused, with a reason]] - document - docs/reports/FREEFORM.md
+- [[FileSourceread_at()]] - code - src/io/source.cpp
+- [[MemorySourceread_at()]] - code - src/io/source.cpp
+- [[size_t_36]] - code
+- [[span_22]] - code
+- [[uint64_t_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 215]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[FREEFORM_2]] - degree 2, connects to 1 community
+- [[FileSourceread_at()]] - degree 5, connects to 2 communities
+- [[MemorySourceread_at()]] - degree 5, connects to 2 communities
+- [[uint64_t_26]] - degree 3, connects to 1 community

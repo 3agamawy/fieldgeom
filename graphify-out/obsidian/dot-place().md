@@ -30,11 +30,11 @@ tags:
 - [[Scene_5]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
 - [[Stands]] - `references` [EXTRACTED]
-- [[compose()]] - `calls` [INFERRED]
+- [[compose()_1]] - `calls` [INFERRED]
 - [[frame_of()_1]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[string_82]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[vector_91]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

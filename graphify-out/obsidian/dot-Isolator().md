@@ -25,6 +25,6 @@ in [[bezier.cpp]] · [src/brep/bezier.cpp:135](vscode://file/C:/Users/3agamawy/f
 - [[Isolator]] - `method` [EXTRACTED]
 - [[Zero]] - `references` [EXTRACTED]
 - [[isolate()]] - `calls` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

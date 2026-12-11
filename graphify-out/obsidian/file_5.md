@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 48"
-location: "L446"
+community: "Community 50"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_50
 ---
 
 # file
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:446](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:446)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:116)
 
 ```cpp
-    const char* file;
+  FileInfo file;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[One]] - `defines` [EXTRACTED]
+- [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_50

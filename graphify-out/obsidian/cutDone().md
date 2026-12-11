@@ -25,7 +25,7 @@ const cutDone = async () => { await pause(120); await until(`!${has('computing t
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
 - [[has()]] - `calls` [EXTRACTED]
-- [[pause()_1]] - `calls` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
 - [[until()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_112

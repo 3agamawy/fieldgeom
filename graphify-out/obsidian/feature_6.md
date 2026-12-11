@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 57"
-location: "L51"
+community: "Community 73"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_73
 ---
 
 # feature
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:51)
+in [[probe.cpp]] · [apps/fg/probe.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:108)
 
 ```cpp
-struct SetFeature {  // "feature.set": replaces the feature that has feature.id
-  Feature feature;
+  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
+  const graph::Feature* feature = nullptr;  // the feature the surface belongs to, if any
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetFeature]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_73

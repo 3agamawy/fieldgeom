@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 199"
+community: "Community 136"
 location: "L1066"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_136
 ---
 
 # .product()
@@ -37,4 +37,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1066](vscode://file/C
 - [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - `rationale_for` [EXTRACTED]
 - [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_136

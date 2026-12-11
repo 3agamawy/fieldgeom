@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[FG_HD_7]] - `references` [EXTRACTED]
 - [[NoVote]] - `method` [EXTRACTED]
-- [[uint32_t_78]] - `references` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

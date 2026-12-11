@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 265"
+community: "Community 310"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_310
 ---
 
 # Metric
@@ -30,9 +30,9 @@ struct Metric {
 - [[Context]] - `references` [EXTRACTED]
 - [[Result]] - `references` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
-- [[name_21]] - `defines` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[name_28]] - `defines` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
 - [[unit]] - `defines` [EXTRACTED]
-- [[value_5]] - `defines` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_310

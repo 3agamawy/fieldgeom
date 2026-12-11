@@ -26,7 +26,7 @@ const picture = async (name) => {
 
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
-- [[pause()_1]] - `calls` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
 - [[send()]] - `calls` [EXTRACTED]
 - [[until()]] - `calls` [EXTRACTED]
 

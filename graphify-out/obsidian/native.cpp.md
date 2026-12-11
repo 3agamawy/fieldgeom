@@ -320,9 +320,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Motions_5]] - `contains` [EXTRACTED]
-- [[Scene_28]] - `contains` [EXTRACTED]
+- [[Scene_26]] - `contains` [EXTRACTED]
 - [[Text]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]

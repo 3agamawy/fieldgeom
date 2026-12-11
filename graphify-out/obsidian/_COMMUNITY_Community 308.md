@@ -16,10 +16,10 @@ Where its members come from:
 ## Members
 - [[FootF]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[n_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[off_5]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[off_6]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[s_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[sense_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[stretch_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[stretch_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[valid]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
@@ -30,7 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 
 ## Top bridge nodes
-- [[FootF]] - degree 9, connects to 1 community
+- [[FootF]] - degree 9, connects to 2 communities

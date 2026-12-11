@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 107"
+community: "Community 248"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_248
 ---
 
 # data.ts
@@ -254,7 +254,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[CLOSED_4]] - `contains` [EXTRACTED]
+- [[CLOSED_3]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `contains` [EXTRACTED]
 - [[Fingerprint_2]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `contains` [EXTRACTED]
@@ -272,24 +272,24 @@ Opening comment:
 - [[Seam_1]] - `contains` [EXTRACTED]
 - [[SliceRequest_1]] - `contains` [EXTRACTED]
 - [[State_5]] - `contains` [EXTRACTED]
-- [[TYPES]] - `contains` [EXTRACTED]
+- [[TYPES_1]] - `contains` [EXTRACTED]
 - [[Unpacked_1]] - `contains` [EXTRACTED]
 - [[Vec]] - `contains` [EXTRACTED]
 - [[View_3]] - `contains` [EXTRACTED]
 - [[api]] - `contains` [EXTRACTED]
 - [[app.tsx]] - `imports_from` [EXTRACTED]
-- [[ask()]] - `contains` [EXTRACTED]
+- [[ask()_1]] - `contains` [EXTRACTED]
 - [[finished()]] - `contains` [EXTRACTED]
 - [[gpu.ts]] - `imports_from` [EXTRACTED]
 - [[json()]] - `contains` [EXTRACTED]
-- [[loaded()]] - `contains` [EXTRACTED]
+- [[loaded()_1]] - `contains` [EXTRACTED]
 - [[look.test.ts]] - `imports_from` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[panels.tsx]] - `imports_from` [EXTRACTED]
-- [[pause()]] - `contains` [EXTRACTED]
+- [[pause()_1]] - `contains` [EXTRACTED]
 - [[post()]] - `contains` [EXTRACTED]
 - [[unpack()]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_248

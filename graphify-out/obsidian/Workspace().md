@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L126"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:126](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:126)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:127](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:127)
 
 ```text
 export function Workspace({ model, addMap, fail }: {
@@ -35,13 +35,14 @@ export function Workspace({ model, addMap, fail }: {
   const [byFace, setByFace] = useState(was?.byFace ?? true);
   const [showSolid, setShowSolid] = useState(was?.showSolid ?? true);
   const [showEdges, setShowEdges] = useState(was?.showEdges ?? true);
+  const [off, setOff] = useState<Off>(was?.off ?? new Set());  // parts and faces that are hidden
   const [axis, setAxis] = useState<number | null>(was?.axis ?? null);
   const [share, setShare] = useState(was?.share ?? 0.5);  // where the cut is, from 0 to 1 along its axis
   const [flip, setFlip] = useState(was?.flip ?? 1);
   const [layer, setLayer] = useState<Layer | 'none'>(was?.layer ?? 'distance');
   const [outside, setOutside] = useState(was?.outside ?? false);
   const now = useRef<Kept>(null);
-  now.current = { axis, share, flip, layer, outside, byFace, showSolid, showEdges };
+  now.current = { axis, share, flip, layer, outside, byFace, showSolid, showEdges, off };
   const [cutting, setCutting] = useState(false);
   const [map, setMap] = useState<Unpacked | null>(null);
   const [mapping, setMapping] = useState<Progress | null>(null);
@@ -96,9 +97,8 @@ export function Workspace({ model, addMap, fail }: {
       port.current = new Viewport(canvas.current!, cross.current!);
     } catch (e) {
       fail('This browser cannot draw in 3D (WebGL 2): ' + (e as Error).message);
-      return;
 ```
-*… 256 more lines: [apps/web/src/workspace.tsx:126-461](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:126)*
+*… 299 more lines: [apps/web/src/workspace.tsx:127-505](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:127)*
 <!-- context:end -->
 
 ## Connections
@@ -118,6 +118,8 @@ export function Workspace({ model, addMap, fail }: {
 - [[dropMap()]] - `contains` [EXTRACTED]
 - [[finished()]] - `calls` [EXTRACTED]
 - [[gpuLine()]] - `calls` [EXTRACTED]
+- [[groupsOf()]] - `calls` [EXTRACTED]
+- [[hidden()]] - `calls` [EXTRACTED]
 - [[learn()]] - `contains` [EXTRACTED]
 - [[mm()_1]] - `calls` [EXTRACTED]
 - [[niceStep()]] - `calls` [EXTRACTED]
@@ -127,6 +129,8 @@ export function Workspace({ model, addMap, fail }: {
 - [[reason()]] - `calls` [EXTRACTED]
 - [[say()]] - `contains` [EXTRACTED]
 - [[seconds()]] - `contains` [EXTRACTED]
+- [[switchGroup()]] - `calls` [EXTRACTED]
+- [[switchMember()]] - `calls` [EXTRACTED]
 - [[turnCut()]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 - [[wrong()]] - `contains` [EXTRACTED]

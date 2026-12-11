@@ -34,6 +34,6 @@ FG_HD P<double> centre_of(const Plan& plan, const Place& at) {
 - [[Place_1]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[grow()_1]] - `calls` [EXTRACTED]
+- [[grow()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_39

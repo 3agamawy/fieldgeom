@@ -31,11 +31,11 @@ struct Viewed {
 
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[edges_5]] - `defines` [EXTRACTED]
+- [[edges_4]] - `defines` [EXTRACTED]
 - [[errors]] - `defines` [EXTRACTED]
 - [[faces_11]] - `defines` [EXTRACTED]
 - [[faces_not_exact_1]] - `defines` [EXTRACTED]
-- [[file_2]] - `defines` [EXTRACTED]
+- [[file_1]] - `defines` [EXTRACTED]
 - [[index_page()]] - `references` [EXTRACTED]
 - [[not_drawn]] - `defines` [EXTRACTED]
 - [[note_2]] - `defines` [EXTRACTED]
@@ -43,9 +43,9 @@ struct Viewed {
 - [[parts_4]] - `defines` [EXTRACTED]
 - [[solids_7]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
-- [[status_8]] - `defines` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[status_9]] - `defines` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_280

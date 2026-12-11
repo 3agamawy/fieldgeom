@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 187"
-location: "L50"
+community: "Community 17"
+location: "L447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_17
 ---
 
 # check
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:50)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:447](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:447)
 
 ```cpp
-  double corners = 0.0;    // a corner in each cell
-  double triangles = 0.0;  // making the triangles
-  double check = 0.0;      // probing them
+  std::size_t check = 20000;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceTimes]] - `defines` [EXTRACTED]
+- [[Settings_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_17

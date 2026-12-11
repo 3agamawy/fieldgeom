@@ -579,7 +579,7 @@ Opening comment:
 - [[Stand]] - `contains` [EXTRACTED]
 - [[add_pose()]] - `contains` [EXTRACTED]
 - [[apisimulate.h]] - `imports` [EXTRACTED]
-- [[ask()_1]] - `contains` [EXTRACTED]
+- [[ask()]] - `contains` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]

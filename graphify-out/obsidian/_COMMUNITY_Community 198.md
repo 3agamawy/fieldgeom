@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[NearT]] - code - include/fieldgeom/brep/brick_parts.h
-- [[dist]] - code - include/fieldgeom/brep/brick_parts.h
+- [[dist_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[on]] - code - include/fieldgeom/brep/brick_parts.h
-- [[w_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[x_11]] - code - include/fieldgeom/brep/brick_parts.h
+- [[w_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x_13]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

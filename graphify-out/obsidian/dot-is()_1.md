@@ -29,7 +29,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:132](vscode://file/C:/Users/3agam
 - [[dot-find()_6]] - `calls` [EXTRACTED]
 - [[dot-find_one()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_31]] - `references` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[size_t_30]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

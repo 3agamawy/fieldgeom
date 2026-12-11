@@ -65,6 +65,6 @@ bool for_edges(const std::vector<PEdge>& edges, const PFace& f, const Skip& skip
 - [[finish_hit()]] - `calls` [INFERRED]
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[odd()]] - `calls` [INFERRED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 108
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,24 +18,28 @@ Where its members come from:
 - [[dot-Ring()]] - code - tests/spline_test.cpp
 - [[dot-with()]] - code - tests/spline_test.cpp
 - [[Box]] - code - tests/spline_test.cpp
+- [[Fault]] - code - tests/spline_test.cpp
 - [[Ring]] - code - tests/spline_test.cpp
 - [[a]] - code - tests/spline_test.cpp
-- [[all_diagnostics()]] - code - tests/spline_test.cpp
+- [[at]] - code - tests/spline_test.cpp
 - [[b]] - code - tests/spline_test.cpp
 - [[circle()]] - code - tests/spline_test.cpp
+- [[code]] - code - tests/spline_test.cpp
 - [[count_at()]] - code - tests/spline_test.cpp
 - [[curve_3]] - code - tests/spline_test.cpp
 - [[curve_4]] - code - tests/spline_test.cpp
 - [[find_curve()]] - code - tests/spline_test.cpp
 - [[import_text()]] - code - tests/spline_test.cpp
+- [[name_3]] - code - tests/spline_test.cpp
 - [[read_file()]] - code - tests/spline_test.cpp
 - [[replace_all()]] - code - tests/spline_test.cpp
-- [[string_4]] - code
+- [[string_5]] - code
 - [[text_1]] - code - tests/spline_test.cpp
 - [[text_2]] - code - tests/spline_test.cpp
 - [[uint64_t_2]] - code
 - [[vertex_1]] - code - tests/spline_test.cpp
 - [[was]] - code - tests/spline_test.cpp
+- [[written]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,17 +49,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 344]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 294]]
+- 6 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 321]]
 - 2 edges to [[_COMMUNITY_Community 193]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 316]]
+- 2 edges to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
 - [[count_at()]] - degree 6, connects to 4 communities
-- [[all_diagnostics()]] - degree 5, connects to 4 communities
 - [[find_curve()]] - degree 5, connects to 4 communities
 - [[Ring]] - degree 10, connects to 3 communities
 - [[circle()]] - degree 5, connects to 3 communities
+- [[import_text()]] - degree 5, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 235"
-location: "L1061"
+community: "Community 230"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Community_230
 ---
 
 # ends
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1061](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1061)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:35)
 
 ```cpp
-  std::vector<u32> ends;
+  std::uint32_t root;  // the nodes over the sides of its face. kNone: the boundary is not near
+  std::uint32_t ends;  // where the surface ends at a side of the piece, as bits 0 to 3
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[Piece_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Community_230

@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 52"
-location: "L108"
+community: "Community 245"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_245
 ---
 
 # child
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:108)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:53)
 
 ```cpp
-    std::uint32_t parent = 0;  // components
-    std::uint32_t child = 0;
+  std::uint32_t child[2];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Usage]] - `defines` [EXTRACTED]
+- [[SideNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_245

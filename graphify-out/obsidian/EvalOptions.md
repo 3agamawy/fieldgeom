@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 119"
+community: "Community 221"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_221
 ---
 
 # EvalOptions
@@ -35,6 +35,7 @@ struct EvalOptions {
 
 ## Connections
 - [[dot-eval()_7]] - `references` [EXTRACTED]
+- [[dot-eval()_8]] - `references` [EXTRACTED]
 - [[dot-eval()]] - `references` [EXTRACTED]
 - [[dot-eval()_1]] - `references` [EXTRACTED]
 - [[dot-eval()_5]] - `references` [EXTRACTED]
@@ -42,6 +43,7 @@ struct EvalOptions {
 - [[Certify]] - `references` [EXTRACTED]
 - [[Engineevaluate()]] - `references` [EXTRACTED]
 - [[EvalJobImpl]] - `references` [EXTRACTED]
+- [[Watch]] - `references` [EXTRACTED]
 - [[certify_1]] - `defines` [EXTRACTED]
 - [[evaluate()_4]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
@@ -51,7 +53,7 @@ struct EvalOptions {
 - [[exact_tolerance_mm]] - `defines` [EXTRACTED]
 - [[gradient_1]] - `defines` [EXTRACTED]
 - [[probe()]] - `references` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 - [[within_mm]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_221

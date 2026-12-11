@@ -31,7 +31,7 @@ const until = async (code, what = code, seconds = 60) => {
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
 - [[cutDone()]] - `calls` [EXTRACTED]
-- [[pause()_1]] - `calls` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
 - [[picture()]] - `calls` [EXTRACTED]
 - [[run()]] - `calls` [EXTRACTED]
 

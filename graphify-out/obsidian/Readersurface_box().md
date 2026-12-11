@@ -113,7 +113,7 @@ bool Reader::surface_box(Inst s, std::string_view face_text, brep::BSplineSurfac
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[BSplineSurface]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 - [[string_view_35]] - `references` [EXTRACTED]

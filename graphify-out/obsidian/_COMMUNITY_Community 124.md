@@ -30,8 +30,8 @@ Where its members come from:
 - [[max]] - code - tests/report_test.cpp
 - [[min]] - code - tests/report_test.cpp
 - [[placed_4]] - code - tests/report_test.cpp
-- [[uint32_t_9]] - code
-- [[uint64_t_6]] - code
+- [[uint32_t_10]] - code
+- [[uint64_t_7]] - code
 - [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -44,9 +44,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 321]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 265]]
 
 ## Top bridge nodes
 - [[TEST()_1]] - degree 16, connects to 3 communities

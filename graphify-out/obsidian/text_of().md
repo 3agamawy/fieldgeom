@@ -28,6 +28,6 @@ std::string text_of(const fg::feature::Status& s) {
 - [[Status_3]] - `references` [EXTRACTED]
 - [[TEST()_3]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

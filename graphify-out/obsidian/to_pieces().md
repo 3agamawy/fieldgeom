@@ -55,7 +55,7 @@ void to_pieces(const Control* line, std::size_t step, std::size_t count, int deg
 - [[mix()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
-- [[size_t_20]] - `references` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[size_t_18]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

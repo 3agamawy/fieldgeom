@@ -20,7 +20,7 @@ Where its members come from:
 - [[allow]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[cells]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[count_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[error_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[error_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[fine_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[first]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[grid]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -31,12 +31,12 @@ Where its members come from:
 - [[side_6]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[slack]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[words]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_4]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[x_5]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[x_6]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[y_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_5]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[z_4]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[z_5]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 

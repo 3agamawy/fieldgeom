@@ -43,10 +43,10 @@ struct SimulateJob::Impl final : Job::Core {
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[Simulator_2]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[result_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_28]] - `references` [EXTRACTED]
+- [[result_3]] - `defines` [EXTRACTED]
+- [[shared_ptr_35]] - `references` [EXTRACTED]
 - [[simulation_1]] - `defines` [EXTRACTED]
 - [[simulator_3]] - `defines` [EXTRACTED]
-- [[threads_2]] - `defines` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_194

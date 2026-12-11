@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 322"
+community: "Community 6"
 location: "L52"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_322
+  - community/Community_6
 ---
 
 # .box()
@@ -30,4 +30,4 @@ tags:
 - [[short_arc()]] - `calls` [INFERRED]
 - [[stretch_box()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_322
+#graphify/code #graphify/INFERRED #community/Community_6

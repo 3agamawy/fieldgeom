@@ -22,11 +22,11 @@ Where its members come from:
 - [[left_by]] - code - include/fieldgeom/api/engine.h
 - [[memory_5]] - code - include/fieldgeom/api/engine.h
 - [[needed]] - code - include/fieldgeom/api/engine.h
-- [[points_10]] - code - include/fieldgeom/api/engine.h
+- [[points_11]] - code - include/fieldgeom/api/engine.h
 - [[preparing_1]] - code - include/fieldgeom/api/engine.h
-- [[uint32_t_38]] - code
+- [[uint32_t_42]] - code
 - [[used_2]] - code - include/fieldgeom/api/engine.h
-- [[why_2]] - code - include/fieldgeom/api/engine.h
+- [[why_3]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,7 +37,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 293]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 189]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 

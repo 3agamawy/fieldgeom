@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 165 lines
+File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 221 lines
 
 Recent commits:
 
+- 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
@@ -28,10 +29,10 @@ Opening comment:
 // Colours, numbers and the tree: everything that can be tested without a screen.
 ```
 
-> [!abstract]- Full source (165 lines)
+> [!abstract]- Full source (221 lines)
 > ```text
 > // Colours, numbers and the tree: everything that can be tested without a screen.
-> import type { FaceNumbers, Instance, Seam, Vec } from './data.ts';
+> import type { FaceNumbers, Instance, Patch, Seam, Vec } from './data.ts';
 >
 > export type Rgb = [number, number, number];  // each from 0 to 1
 >
@@ -195,6 +196,62 @@ Opening comment:
 >   });
 >   return root;
 > }
+>
+> // ------------------------------------------------------------------------- what is switched off
+> // A group is a place of a part ("3", by its number) or a shape of a design ("n5", by its node).
+> // Its members are its faces: of a part by their number in it, of a shape by the patch. Off holds
+> // "3" when all of it is off, and "3/12" when that face is.
+> export type Off = ReadonlySet<string>;
+> export const isOff = (off: Off, group: string, member?: number) =>
+>   off.has(group) || (member !== undefined && off.has(`${group}/${member}`));
+> export const partlyOff = (off: Off, group: string) => [...off].some((k) => k.startsWith(group + '/'));
+> export function switchGroup(off: Off, group: string, on: boolean): Off {
+>   const out = new Set([...off].filter((k) => k !== group && !k.startsWith(group + '/')));
+>   if (!on) out.add(group);
+>   return out;
+> }
+> export function switchMember(off: Off, group: string, members: number[], member: number, on: boolean): Off {
+>   const now = members.filter((m) => (m === member ? !on : isOff(off, group, m)));
+>   if (now.length === members.length) return switchGroup(off, group, false);
+>   return new Set([...switchGroup(off, group, true), ...now.map((m) => `${group}/${m}`)]);
+> }
+>
+> // The group a face of a result belongs to. More than one when places cannot be told apart.
+> export function groupsOf(instances: Instance[]): (p: Patch) => string[] {
+>   const byPath = new Map<string, string[]>();
+>   const byPart = new Map<number, string[]>();
+>   instances.forEach(({ part, path }, i) => {
+>     const key = `${part}|${path.split(' / ').join('/')}`;
+>     byPath.set(key, [...(byPath.get(key) ?? []), `${i}`]);
+>     byPart.set(part, [...(byPart.get(part) ?? []), `${i}`]);
+>   });
+>   return (p) => {
+>     if (p.node !== undefined) return [`n${p.node}`];
+>     if (p.part_index === undefined) return [];
+>     const alone = byPart.get(p.part_index) ?? [];
+>     return byPath.get(`${p.part_index}|${p.path}`) ?? (alone.length === 1 ? alone : []);
+>   };
+> }
+>
+> export interface Hidden {
+>   faces: Set<number>;   // every patch that is off
+>   places: Set<number>;  // those of them whose whole part or shape is off
+>   edge: (instance: number, faces: number[]) => boolean;
+> }
+> export function hidden(off: Off, patches: (Patch | null)[], instances: Instance[]): Hidden {
+>   const faces = new Set<number>();
+>   const places = new Set<number>();
+>   if (off.size) {
+>     const groups = groupsOf(instances);
+>     patches.forEach((p, i) => {
+>       const of = p ? groups(p) : [];
+>       if (!p || !of.length) return;
+>       if (of.every((g) => isOff(off, g))) places.add(i);
+>       if (of.every((g) => isOff(off, g, p.node !== undefined ? i : p.face))) faces.add(i);
+>     });
+>   }
+>   return { faces, places, edge: (instance, of) => off.has(`${instance}`) || (of.length > 0 && of.every((f) => isOff(off, `${instance}`, f))) };
+> }
 > ```
 <!-- context:end -->
 
@@ -204,13 +261,16 @@ Opening comment:
 - [[CAP]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `imports` [EXTRACTED]
 - [[HUE_GLSL]] - `contains` [EXTRACTED]
+- [[Hidden]] - `contains` [EXTRACTED]
 - [[INSIDE_1]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `imports` [EXTRACTED]
 - [[LESS_1]] - `contains` [EXTRACTED]
 - [[MORE_1]] - `contains` [EXTRACTED]
 - [[OUTSIDE_1]] - `contains` [EXTRACTED]
+- [[Off]] - `contains` [EXTRACTED]
 - [[PICKED]] - `contains` [EXTRACTED]
 - [[PLAIN_1]] - `contains` [EXTRACTED]
+- [[Patch_1]] - `imports` [EXTRACTED]
 - [[RIGHT]] - `contains` [EXTRACTED]
 - [[Rgb]] - `contains` [EXTRACTED]
 - [[STATUS_10]] - `contains` [EXTRACTED]
@@ -221,16 +281,22 @@ Opening comment:
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[faceLines()]] - `contains` [EXTRACTED]
 - [[glsl()]] - `contains` [EXTRACTED]
+- [[groupsOf()]] - `contains` [EXTRACTED]
 - [[hex()]] - `contains` [EXTRACTED]
+- [[hidden()]] - `contains` [EXTRACTED]
 - [[hue()]] - `contains` [EXTRACTED]
+- [[isOff()]] - `contains` [EXTRACTED]
 - [[look.test.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `contains` [EXTRACTED]
 - [[niceStep()]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports_from` [EXTRACTED]
+- [[partlyOff()]] - `contains` [EXTRACTED]
 - [[plane()]] - `contains` [EXTRACTED]
 - [[point()_2]] - `contains` [EXTRACTED]
 - [[readPoint()]] - `contains` [EXTRACTED]
 - [[seamLine()]] - `contains` [EXTRACTED]
+- [[switchGroup()]] - `contains` [EXTRACTED]
+- [[switchMember()]] - `contains` [EXTRACTED]
 - [[tree()]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]

@@ -46,7 +46,7 @@ enum class CurveKind : std::uint8_t {
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[has_frame()]] - `references` [EXTRACTED]
 - [[is_conic()]] - `references` [EXTRACTED]
-- [[is_exact()_1]] - `references` [EXTRACTED]
+- [[is_exact()]] - `references` [EXTRACTED]
 - [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
 - [[to_string()_5]] - `references` [EXTRACTED]

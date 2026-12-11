@@ -28,12 +28,12 @@ struct Side {
 
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
-- [[a_2]] - `defines` [EXTRACTED]
-- [[after]] - `defines` [EXTRACTED]
+- [[a_3]] - `defines` [EXTRACTED]
+- [[after_1]] - `defines` [EXTRACTED]
 - [[b_2]] - `defines` [EXTRACTED]
-- [[band_1]] - `defines` [EXTRACTED]
-- [[before]] - `defines` [EXTRACTED]
+- [[band_2]] - `defines` [EXTRACTED]
+- [[before_1]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

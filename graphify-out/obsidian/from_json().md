@@ -39,6 +39,6 @@ bool from_json(std::string_view text, Shape& out, Diagnostics& found) {
 - [[Shape_9]] - `references` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

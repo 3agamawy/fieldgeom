@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 207"
+community: "Community 92"
 location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_92
 ---
 
 # DesignBricks::~DesignBricks()
@@ -24,4 +24,4 @@ DesignBricks::~DesignBricks() { budget_->give_back(this); }
 ## Connections
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_92

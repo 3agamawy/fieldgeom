@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 107"
+community: "Community 248"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_248
 ---
 
 # json()
@@ -22,8 +22,8 @@ const json = async <T>(path: string, init?: RequestInit) => (await (await ask(pa
 <!-- context:end -->
 
 ## Connections
-- [[ask()]] - `calls` [EXTRACTED]
+- [[ask()_1]] - `calls` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[post()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_248

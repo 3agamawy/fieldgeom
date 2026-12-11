@@ -45,7 +45,7 @@ struct SurfaceOptions {
 - [[on_round]] - `defines` [EXTRACTED]
 - [[picture_every]] - `defines` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]
-- [[tolerance_3]] - `defines` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
+- [[tolerance_4]] - `defines` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_250

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 410 lines
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 450 lines
 
 Recent commits:
 
+- 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
@@ -37,7 +38,7 @@ Opening comment:
 //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
 ```
 
-> [!abstract]- Full source (410 lines)
+> [!abstract]- Full source (450 lines)
 > ```text
 > // The viewer as a person uses it: starts the service, opens the page in a real browser without a
 > // window, does everything the page offers and checks what it says. Pictures go to the output folder.
@@ -322,6 +323,46 @@ Opening comment:
 >     await run(`[...document.querySelectorAll('#tree button.row')].at(0).click()`);
 >     await picture('10_assembly');
 >
+>     // Its parts and faces go off and on, in the picture only.
+>     const drawn = async () => { await pause(200); return JSON.parse(await run(`document.querySelector('canvas').dataset.drawn`)); };
+>     const tick = (n) => run(`document.querySelectorAll('#tree .tick[data-what="place"]')[${n}].click()`);
+>     const ticks = () => run(`[...document.querySelectorAll('#tree .tick[data-what="place"]')].map((b) => b.getAttribute('aria-checked'))`);
+>     const everything = await drawn();
+>     const count0 = (await ticks()).length;
+>     assert.ok(count0 > 1 && everything.triangles > 0 && everything.edges > 0, 'an assembly of some parts');
+>     await tick(0);
+>     const without = await drawn();
+>     assert.ok(without.triangles < everything.triangles && without.edges < everything.edges, 'a part that is off is not drawn');
+>     assert.ok(await run(has('1 part is hidden', '#hidden')), 'and the page says so');
+>     await picture('10_part_off');
+>     for (let i = 1; i < count0; ++i) await tick(i);
+>     assert.deepEqual(await drawn(), { triangles: 0, edges: 0 }, 'all parts off');
+>     await click(0.5, 0.5);
+>     await pause(500);
+>     assert.equal(await readout(), '', 'a click finds nothing where nothing is shown');
+>     await press('Show all', '#hidden');
+>     assert.deepEqual(await drawn(), everything, 'all of it back');
+>     await run(`document.querySelectorAll('#tree .tick[data-what="place"]')[0].closest('details').open = true`);
+>     await until(`document.querySelector('#tree .tick[data-what="face"]') !== null`, 'the faces of a part');
+>     // The second face: the first lies against another part, where there is no surface to draw.
+>     await run(`document.querySelectorAll('#tree .tick[data-what="face"]')[1].click()`);
+>     const faceless = await drawn();
+>     assert.ok(faceless.triangles < everything.triangles && faceless.triangles > without.triangles, 'a face that is off is not drawn');
+>     assert.equal((await ticks())[0], 'mixed', 'its part says that some of it is off');
+>     await press('Show all', '#hidden');
+>     // A part that is pointed at is hidden, and a click then finds what stood behind it or nothing.
+>     await click(0.5, 0.5);
+>     await until(`${has('On the surface', '#readout')}`, 'a part under the pointer');
+>     const before = await run(`[...document.querySelectorAll('#readout tr')].find((r) => r.innerText.startsWith('Part'))?.innerText`);
+>     await press('Hide this part');
+>     assert.ok((await drawn()).triangles < everything.triangles, 'the part that was pointed at is off');
+>     await click(0.5, 0.5);
+>     await pause(800);
+>     const after = await run(`[...document.querySelectorAll('#readout tr')].find((r) => r.innerText.startsWith('Part'))?.innerText ?? ''`);
+>     assert.notEqual(after, before, 'and is not found by a click');
+>     await press('Show all', '#hidden');
+>     assert.deepEqual(await drawn(), everything, 'all of it back again');
+>
 >     // A design: no STEP, no outline, the field from the start.
 >     await open(resolve(data, 'shape/milled_part.shape.json'));
 >     await until(`${has('milled_part', 'aside h1')} && ${has('solid after')}`, 'the design');
@@ -464,7 +505,7 @@ Opening comment:
 - [[mouse()]] - `contains` [EXTRACTED]
 - [[open()]] - `contains` [EXTRACTED]
 - [[out_2]] - `contains` [EXTRACTED]
-- [[pause()_1]] - `contains` [EXTRACTED]
+- [[pause()]] - `contains` [EXTRACTED]
 - [[picture()]] - `contains` [EXTRACTED]
 - [[press()]] - `contains` [EXTRACTED]
 - [[profile_2]] - `contains` [EXTRACTED]

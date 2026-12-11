@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 9"
-location: "L171"
+community: "Community 79"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_79
 ---
 
 # complete
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:171](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:171)
+in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:20)
 
 ```cpp
-  bool complete = true;  // false: part of its boundary could not be read
+  double lipschitz = 1.0;  // the field changes by at most this much per mm
+  bool complete = true;    // false when part of the boundary is known only by a bounding volume
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face]] - `defines` [EXTRACTED]
+- [[DistanceClass]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_79

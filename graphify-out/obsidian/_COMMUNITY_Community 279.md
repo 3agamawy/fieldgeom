@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 2
 ---
 
 # Community 279
 
-**Members:** 11 nodes
+**Members:** 2 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[Status_7]] - code
-- [[closest_point()]] - code - src/query/query.cpp
-- [[distance_1]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_4]] - code - include/fieldgeom/query/query.h
-- [[patch_4]] - code - include/fieldgeom/query/query.h
-- [[point_5]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_6]] - code - include/fieldgeom/query/query.h
+- [[dot-ends()]] - code - tools/gen_step_fixtures.py
+- [[Start and end vertex of one use of an edge.]] - rationale - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 4 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
+- [[dot-ends()]] - degree 2, connects to 1 community

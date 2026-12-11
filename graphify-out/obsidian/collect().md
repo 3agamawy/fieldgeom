@@ -50,8 +50,8 @@ inline void collect(const Graph& g, NodeId id, const Frame3& frame, double scale
 - [[is_primitive()]] - `calls` [EXTRACTED]
 - [[kernel_sizes()]] - `calls` [EXTRACTED]
 - [[placed_primitives()]] - `calls` [EXTRACTED]
-- [[rotate()]] - `calls` [INFERRED]
+- [[rotate()_1]] - `calls` [INFERRED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

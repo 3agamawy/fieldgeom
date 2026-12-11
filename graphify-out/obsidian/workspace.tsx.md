@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 461 lines
+File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 505 lines
 
 Recent commits:
 
+- 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `3f84a12b6` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
@@ -32,7 +33,7 @@ Opening comment:
 // One model on the screen: the picture, its controls, and what the engine says about a spot.
 ```
 
-> [!abstract]- Full source (461 lines)
+> [!abstract]- Full source (505 lines)
 > ```text
 > // One model on the screen: the picture, its controls, and what the engine says about a spot.
 > import { useEffect, useMemo, useRef, useState } from 'react';
@@ -40,13 +41,14 @@ Opening comment:
 >
 > import { CLOSED, api, finished } from './data.ts';
 > import type { FaceNumbers, JobStatus, Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
-> import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, faceLines, mm, niceStep, plane, point, readPoint } from './look.ts';
+> import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, faceLines, groupsOf, hidden, mm, niceStep, plane, point, readPoint, switchGroup, switchMember } from './look.ts';
+> import type { Off } from './look.ts';
 > import { gpuLine } from './gpu.ts';
 > import type { GpuUse } from './gpu.ts';
 > import { Report, Tree } from './panels.tsx';
 > import { Timings } from './timing.ts';
 > import { Viewport } from './viewport.ts';
-> import type { Camera, Chosen, Layer } from './viewport.ts';
+> import type { Camera, Chosen, Layer, Seen } from './viewport.ts';
 >
 > // What stays when another file is shown and this one comes back. A drawing goes on meanwhile.
 > interface Drawing {
@@ -63,7 +65,7 @@ Opening comment:
 > // And what the tab looked like: the camera, the cut and the colours.
 > interface Kept {
 >   camera?: Camera; axis: number | null; share: number; flip: number; layer: Layer | 'none'; outside: boolean;
->   byFace: boolean; showSolid: boolean; showEdges: boolean;
+>   byFace: boolean; showSolid: boolean; showEdges: boolean; off: Off;
 > }
 > const kept = new Map<number, Kept>();
 > const timings = new Timings();
@@ -177,13 +179,14 @@ Opening comment:
 >   const [byFace, setByFace] = useState(was?.byFace ?? true);
 >   const [showSolid, setShowSolid] = useState(was?.showSolid ?? true);
 >   const [showEdges, setShowEdges] = useState(was?.showEdges ?? true);
+>   const [off, setOff] = useState<Off>(was?.off ?? new Set());  // parts and faces that are hidden
 >   const [axis, setAxis] = useState<number | null>(was?.axis ?? null);
 >   const [share, setShare] = useState(was?.share ?? 0.5);  // where the cut is, from 0 to 1 along its axis
 >   const [flip, setFlip] = useState(was?.flip ?? 1);
 >   const [layer, setLayer] = useState<Layer | 'none'>(was?.layer ?? 'distance');
 >   const [outside, setOutside] = useState(was?.outside ?? false);
 >   const now = useRef<Kept>(null);
->   now.current = { axis, share, flip, layer, outside, byFace, showSolid, showEdges };
+>   now.current = { axis, share, flip, layer, outside, byFace, showSolid, showEdges, off };
 >   const [cutting, setCutting] = useState(false);
 >   const [map, setMap] = useState<Unpacked | null>(null);
 >   const [mapping, setMapping] = useState<Progress | null>(null);
@@ -359,11 +362,29 @@ Opening comment:
 >   useEffect(() => port.current?.show({ solid: showSolid, edges: showEdges }), [showSolid, showEdges, solid, map]);
 >   useEffect(() => port.current?.setColours(byFace), [byFace, solid]);
 >
+>   useEffect(() => { if (view) port.current?.setHidden(hidden(off, patches, view.outline.instances)); }, [off, patches, view]);
+>   // What "Hide this" means: the part or shape that is chosen, and its face.
+>   const aim = useMemo(() => {
+>     if (!view) return null;
+>     const p = chosen.patch === undefined ? null : patches[chosen.patch];
+>     if (p) {
+>       const group = groupsOf(view.outline.instances)(p)[0];
+>       if (group === undefined) return null;
+>       if (p.node === undefined) return { group, member: p.face, members: view.outline.parts[p.part_index!]!.faces.map((_, i) => i) };
+>       return { group, member: chosen.patch, members: patches.flatMap((q, i) => (q?.node === p.node ? [i] : [])) };
+>     }
+>     if (chosen.node !== undefined) return { group: `n${chosen.node}`, member: undefined, members: [] };
+>     if (chosen.instance === undefined) return null;
+>     const part = view.outline.instances[chosen.instance]!.part;
+>     return { group: `${chosen.instance}`, member: chosen.face, members: view.outline.parts[part]!.faces.map((_, i) => i) };
+>   }, [chosen, patches, view]);
+>   const [hiddenParts, hiddenFaces] = [[...off].filter((k) => !k.includes('/')).length, [...off].filter((k) => k.includes('/')).length];
+>
 >   const say = (s: Omit<Spot, 'from'>) => {
 >     setSpot((before) => ({ ...s, from: before?.sample.point }));
 >     port.current?.setMark(s.sample.point);
 >   };
->   const click = async (ray: { origin: Vec; direction: Vec }, onMap: Vec | null) => {
+>   const click = async (ray: { origin: Vec; direction: Vec }, onMap: Vec | null, seen: Seen | null | undefined) => {
 >     if (!view?.field.solid) return;
 >     setBusy(true);
 >     try {
@@ -372,6 +393,25 @@ Opening comment:
 >         return;
 >       }
 >       if (map) return;
+>       if (seen === null) {
+>         setSpot(null);
+>         setChosen({});
+>         port.current?.setMark(null);
+>         return;
+>       }
+>       if (seen) {
+>         // The place on the surface beside the triangle that was clicked.
+>         const near = await api.probe(model, seen.point);
+>         const s = near.closest ? await api.probe(model, near.closest) : near;
+>         const p = patches[seen.patch];
+>         setChosen({ part: p?.part_index, face: p?.face, patch: seen.patch });
+>         say({ sample: s, what: 'On the surface', certain: true, within: s.value !== null && s.error_bound !== null ? Math.abs(s.value) + s.error_bound : undefined });
+>         if (p?.part_index !== undefined) {
+>           const numbers = await api.face(model, seen.patch);
+>           setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+>         }
+>         return;
+>       }
 >       const p: Pick = await api.pick(model, cut ? { ...ray, keep: cut } : ray);
 >       if (!p.hit) {
 >         setSpot(null);
@@ -395,7 +435,7 @@ Opening comment:
 >       setBusy(false);
 >     }
 >   };
->   useEffect(() => { if (port.current) port.current.onClick = (ray, onMap) => void click(ray, onMap); });
+>   useEffect(() => { if (port.current) port.current.onClick = (ray, onMap, seen) => void click(ray, onMap, seen); });
 >
 >   const goTo = readPoint(typed);
 >   const meta = solid?.meta as { note: string; tolerance: number; farthest: number; open: number; suspect: number; limited: boolean; no_bound: number; gpu?: GpuUse } | undefined;
@@ -406,7 +446,7 @@ Opening comment:
 >     <div className="workspace">
 >       <aside>
 >         {view && <Report view={view} />}
->         {view && <Tree view={view} patches={patches} chosen={chosen} choose={setChosen} />}
+>         {view && <Tree view={view} patches={patches} chosen={chosen} choose={setChosen} off={off} setOff={setOff} />}
 >       </aside>
 >       <main>
 >         <div className="stage"><canvas ref={canvas} /><div ref={cross} className="cross" hidden /></div>
@@ -443,6 +483,8 @@ Opening comment:
 >         </div>
 >         <div className="foot">
 >           <div className="card">
+>             {off.size > 0 && <div id="hidden" className="work"><span className="warn">{[hiddenParts && `${hiddenParts} ${hiddenParts === 1 ? 'part' : 'parts'}`, hiddenFaces && `${hiddenFaces} ${hiddenFaces === 1 ? 'face' : 'faces'}`].filter(Boolean).join(' and ')} {hiddenParts + hiddenFaces === 1 ? 'is' : 'are'} hidden, in the picture only: distances still count them.</span>
+>               <button onClick={() => setOff(new Set())}>Show all</button></div>}
 >             {drawing && <div className="work"><span>Drawing the solid: {drawing.stage}</span><progress value={drawing.fraction} max={1} />
 >               <button onClick={() => { drawings.get(model)?.stop.abort(); setDrawing(null); }}>Cancel</button></div>}
 >             {!drawing && view?.field.solid && !solid && <div className="work">The solid is not drawn. <button onClick={() => void draw()}>Draw it</button></div>}
@@ -482,6 +524,9 @@ Opening comment:
 >           </div>
 >           <div className="card spot">
 >             {spot ? <Readout spot={spot} /> : <div className="dim">{busy ? 'asking the engine…' : 'Click the part: the engine says what is there. Drag turns, the wheel zooms, the right button moves.'}</div>}
+>             {aim && <div className="hide">
+>               {aim.member !== undefined && <button onClick={() => setOff(switchMember(off, aim.group, aim.members, aim.member!, false))}>Hide this face</button>}{' '}
+>               <button onClick={() => setOff(switchGroup(off, aim.group, false))}>{view?.field.design ? 'Hide this shape' : 'Hide this part'}</button></div>}
 >             <form onSubmit={(e) => {
 >               e.preventDefault();
 >               if (goTo) api.probe(model, goTo).then((sample) => say({ sample, what: 'At the place you typed', certain: true }), wrong);
@@ -501,12 +546,13 @@ Opening comment:
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
 - [[BOUND_2]] - `imports` [EXTRACTED]
-- [[CLOSED_4]] - `imports` [EXTRACTED]
+- [[CLOSED_3]] - `imports` [EXTRACTED]
 - [[Camera]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `imports` [EXTRACTED]
 - [[GpuUse_1]] - `imports` [EXTRACTED]
+- [[Hidden]] - `imports` [EXTRACTED]
 - [[INSIDE_1]] - `imports` [EXTRACTED]
 - [[JobStatus]] - `imports` [EXTRACTED]
 - [[Kept_2]] - `contains` [EXTRACTED]
@@ -515,6 +561,7 @@ Opening comment:
 - [[Layer]] - `imports` [EXTRACTED]
 - [[MORE_1]] - `imports` [EXTRACTED]
 - [[OUTSIDE_1]] - `imports` [EXTRACTED]
+- [[Off]] - `imports` [EXTRACTED]
 - [[Patch_1]] - `imports` [EXTRACTED]
 - [[Pick]] - `imports` [EXTRACTED]
 - [[Progress]] - `imports` [EXTRACTED]
@@ -524,6 +571,7 @@ Opening comment:
 - [[STATUS_10]] - `imports` [EXTRACTED]
 - [[Sample_3]] - `imports` [EXTRACTED]
 - [[Scale()]] - `contains` [EXTRACTED]
+- [[Seen_2]] - `imports` [EXTRACTED]
 - [[Spot_1]] - `contains` [EXTRACTED]
 - [[Swatch()]] - `contains` [EXTRACTED]
 - [[Timings]] - `imports` [EXTRACTED]
@@ -546,6 +594,8 @@ Opening comment:
 - [[forget()]] - `contains` [EXTRACTED]
 - [[gpu.ts]] - `imports_from` [EXTRACTED]
 - [[gpuLine()]] - `imports` [EXTRACTED]
+- [[groupsOf()]] - `imports` [EXTRACTED]
+- [[hidden()]] - `imports` [EXTRACTED]
 - [[kept_6]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
@@ -557,6 +607,8 @@ Opening comment:
 - [[react]] - `imports_from` [EXTRACTED]
 - [[readPoint()]] - `imports` [EXTRACTED]
 - [[reason()]] - `contains` [EXTRACTED]
+- [[switchGroup()]] - `imports` [EXTRACTED]
+- [[switchMember()]] - `imports` [EXTRACTED]
 - [[timing.ts]] - `imports_from` [EXTRACTED]
 - [[timings_1]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]

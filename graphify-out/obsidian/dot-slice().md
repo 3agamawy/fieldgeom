@@ -53,7 +53,7 @@ tags:
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
 - [[number()_2]] - `calls` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[shared_ptr_1]] - `references` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 

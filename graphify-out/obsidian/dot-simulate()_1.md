@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 137"
+community: "Community 309"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_309
 ---
 
 # .simulate()
@@ -35,7 +35,7 @@ tags:
 - [[Simulator]] - `method` [EXTRACTED]
 - [[make_version()]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[since()_1]] - `calls` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
+- [[since()_6]] - `calls` [EXTRACTED]
+- [[string_82]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_309

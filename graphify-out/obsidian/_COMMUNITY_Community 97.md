@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 97
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -35,12 +35,10 @@ Where its members come from:
 - [[numbers()]] - code - apps/fg/simulate.cpp
 - [[pair_7]] - code
 - [[place_of()]] - code - apps/fg/simulate.cpp
-- [[pose_of()]] - code - apps/fg/simulate.cpp
 - [[simulate()_1]] - code - apps/fg/simulate.cpp
 - [[string_111]] - code
 - [[text_4]] - code - include/fieldgeom/core/json_value.h
 - [[text_of()_4]] - code - apps/fg/simulate.cpp
-- [[uint32_t_84]] - code
 - [[uint64_t_51]] - code
 - [[vector_122]] - code
 - [[vector_123]] - code
@@ -54,21 +52,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 18]]
-- 11 edges to [[_COMMUNITY_Community 301]]
-- 10 edges to [[_COMMUNITY_Community 110]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 294]]
 - 7 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 141]]
 - 5 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 321]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[JsonValue]] - degree 53, connects to 6 communities
+- [[JsonValue]] - degree 53, connects to 8 communities
 - [[simulate()_1]] - degree 14, connects to 4 communities
-- [[pose_of()]] - degree 5, connects to 3 communities
+- [[add_motion()]] - degree 7, connects to 2 communities
 - [[Place_2]] - degree 5, connects to 2 communities
-- [[add_motion()]] - degree 7, connects to 1 community
+- [[numbers()]] - degree 7, connects to 1 community

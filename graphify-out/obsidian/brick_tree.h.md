@@ -1206,7 +1206,7 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[fine_of()]] - `contains` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
-- [[grow()_1]] - `contains` [EXTRACTED]
+- [[grow()_2]] - `contains` [EXTRACTED]
 - [[half_of()]] - `contains` [EXTRACTED]
 - [[lay_out()]] - `contains` [EXTRACTED]
 - [[low()]] - `contains` [EXTRACTED]

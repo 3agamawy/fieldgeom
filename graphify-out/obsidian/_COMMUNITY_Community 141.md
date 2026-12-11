@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 15
 ---
 
 # Community 141
 
-**Members:** 27 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
-- [[dot-curve()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-f64()]] - code - src/brep/face_set_build.cpp
-- [[dot-finish()_3]] - code - src/brep/face_set_build.cpp
-- [[dot-first()]] - code - src/brep/face_set_build.cpp
-- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
-- [[dot-flush()]] - code - src/brep/face_set_build.cpp
-- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-known()]] - code - src/brep/face_set_build.cpp
-- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-surface()_3]] - code - src/brep/face_set_build.cpp
-- [[dot-u32()]] - code - src/brep/face_set_build.cpp
-- [[dot-u8()]] - code - src/brep/face_set_build.cpp
-- [[dot-vec()]] - code - src/brep/face_set_build.cpp
-- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
-- [[Curve_6]] - code
-- [[Dump]] - code - src/brep/face_set_build.cpp
-- [[Solid_4]] - code
-- [[bytes_]] - code - src/brep/face_set_build.cpp
-- [[clear]] - code - src/brep/face_set_build.cpp
-- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
-- [[hash_]] - code - src/brep/face_set_build.cpp
-- [[next_edge_]] - code - src/brep/face_set_build.cpp
-- [[next_vertex_]] - code - src/brep/face_set_build.cpp
-- [[uint8_t_2]] - code
-- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
+- [[dot-Parser()]] - code - src/core/json_value.cpp
+- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
+- [[JsonError]] - code - include/fieldgeom/core/json_value.h
+- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValueget()]] - code - src/core/json_value.cpp
+- [[column]] - code - include/fieldgeom/core/json_value.h
+- [[line_2]] - code - include/fieldgeom/core/json_value.h
+- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
+- [[max_depth]] - code - include/fieldgeom/core/json_value.h
+- [[message_1]] - code - include/fieldgeom/core/json_value.h
+- [[parse_json()]] - code - src/core/json_value.cpp
+- [[size_t_10]] - code
+- [[string_20]] - code
+- [[string_view_6]] - code
+- [[uint32_t_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,15 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 270]]
+- 6 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[Dump]] - degree 28, connects to 2 communities
-- [[dot-surface()_3]] - degree 12, connects to 2 communities
-- [[dot-finish()_3]] - degree 4, connects to 2 communities
-- [[dot-solid()_1]] - degree 9, connects to 1 community
-- [[dot-edge()_1]] - degree 9, connects to 1 community
+- [[parse_json()]] - degree 10, connects to 5 communities
+- [[JsonError]] - degree 9, connects to 2 communities
+- [[JsonLimits]] - degree 8, connects to 2 communities
+- [[JsonValueget()]] - degree 3, connects to 2 communities
+- [[string_view_6]] - degree 5, connects to 1 community

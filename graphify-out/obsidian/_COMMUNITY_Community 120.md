@@ -30,7 +30,7 @@ Where its members come from:
 - [[out_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tau]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x_4]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

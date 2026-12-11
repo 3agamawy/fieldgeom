@@ -18,7 +18,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[bounds()]] - `references` [EXTRACTED]
-- [[check()_2]] - `references` [EXTRACTED]
+- [[check()_3]] - `references` [EXTRACTED]
 - [[eval()]] - `references` [EXTRACTED]
 - [[face_count()]] - `references` [EXTRACTED]
 - [[face_name()]] - `references` [EXTRACTED]

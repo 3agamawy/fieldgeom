@@ -2,7 +2,7 @@
 source_file: "bench/freeform_trial.h"
 type: "code"
 community: "Community 245"
-location: "L52"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:52)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:47)
 
 ```cpp
   float band;
@@ -22,6 +22,6 @@ in [[freeform_trial.h]] · [bench/freeform_trial.h:52](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[SideNode]] - `defines` [EXTRACTED]
+- [[Side]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

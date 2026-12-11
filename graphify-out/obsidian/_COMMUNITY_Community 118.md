@@ -18,7 +18,7 @@ Where its members come from:
 - [[Certified]] - code - include/fieldgeom/eval/evaluator.h
 - [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Unknown_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Unknown]] - code - include/fieldgeom/eval/evaluator.h
 - [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
 - [[gradient]] - code - include/fieldgeom/eval/evaluator.h
 - [[patch_2]] - code - include/fieldgeom/eval/evaluator.h
@@ -34,10 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 321]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes

@@ -24,7 +24,7 @@ double extent(double a, double b, double xi, double yi) {
 <!-- context:end -->
 
 ## Connections
-- [[box_of()_1]] - `calls` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]

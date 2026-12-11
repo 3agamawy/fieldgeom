@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 301"
-location: "L377"
+community: "Community 82"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_82
 ---
 
 # Clock
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:377](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:377)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:34)
 
 ```text
 using Clock = std::chrono::steady_clock;
@@ -22,6 +22,6 @@ using Clock = std::chrono::steady_clock;
 <!-- context:end -->
 
 ## Connections
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_82

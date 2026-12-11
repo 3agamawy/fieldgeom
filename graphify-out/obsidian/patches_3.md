@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 39"
-location: "L154"
+community: "Community 211"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_211
 ---
 
 # patches
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:154](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:154)
+in [[face_work.cpp]] · [bench/face_work.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:38)
 
 ```cpp
-  Patches patches;
+  mutable std::vector<fg::eval::PatchId> patches;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Watch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_211

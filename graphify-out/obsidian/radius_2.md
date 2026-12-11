@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 258"
-location: "L91"
+community: "Community 177"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_177
 ---
 
 # radius
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:91)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:42)
 
 ```cpp
-  P<R> n1, v1;  // and its end
-  P<R> lo, hi;  // a box around it
-  R radius;
+  double radius = 0.0;  // 0: straight
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveT]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_177

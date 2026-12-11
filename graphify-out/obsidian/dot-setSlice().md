@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L227"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:227](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:227)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:237](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:237)
 
 ```text
   setSlice(s: SliceRequest | null, r: Unpacked | null) {
@@ -30,8 +30,9 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:227](vscode://file/C:/Users/3aga
       data[4 * i] = r.arrays.value![i]!;
       data[4 * i + 1] = Math.min(r.arrays.bound![i]!, 3e38);
       data[4 * i + 2] = r.arrays.status![i]!;
-      data[4 * i + 3] = r.arrays.patch![i]!;
     }
+    this.slicePatch = r.arrays.patch!;
+    this.mask(data);
     const texture = new THREE.DataTexture(data, s.nx, s.ny, THREE.RGBAFormat, THREE.FloatType);
     texture.needsUpdate = true;
     const g = new THREE.BufferGeometry();
@@ -60,6 +61,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:227](vscode://file/C:/Users/3aga
         float v = mix(mix(a.x, b.x, f.x), mix(d.x, e.x, f.x), f.y);
         float worst = max(max(a.z, b.z), max(d.z, e.z));
         float width = fwidth(v), steps = fwidth(v / stride);
+        if (near.w < 0.) discard;  // of a part that is hidden
         bool known = abs(near.x) > near.y || near.y < 1.;
         if (!outside && v > 0. && known) discard;
         vec3 k;
@@ -97,6 +99,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:227](vscode://file/C:/Users/3aga
 ## Connections
 - [[dot-add()_20]] - `calls` [EXTRACTED]
 - [[dot-draw()_1]] - `calls` [EXTRACTED]
+- [[dot-mask()]] - `calls` [EXTRACTED]
 - [[dot-material()]] - `calls` [EXTRACTED]
 - [[dot-remove()]] - `calls` [EXTRACTED]
 - [[SliceRequest_1]] - `references` [EXTRACTED]

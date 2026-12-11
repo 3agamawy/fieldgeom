@@ -23,7 +23,7 @@ FG_HOT bool off_surface(const Slot& s, float e) { return s.lo > e || s.hi < -e; 
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]

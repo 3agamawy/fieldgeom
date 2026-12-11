@@ -196,7 +196,7 @@ Opening comment:
 - [[FormulaCard]] - `contains` [EXTRACTED]
 - [[GpuEvaluator]] - `contains` [EXTRACTED]
 - [[GpuKeeper]] - `contains` [EXTRACTED]
-- [[Memory_4]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Way]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]

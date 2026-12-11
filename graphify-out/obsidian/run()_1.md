@@ -114,9 +114,9 @@ bool run(const std::string& file, const Settings& settings) {
 - [[make_points()]] - `calls` [EXTRACTED]
 - [[near_points()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [EXTRACTED]
-- [[since()_2]] - `calls` [EXTRACTED]
+- [[since()_1]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 - [[why_unsure()]] - `calls` [EXTRACTED]
 

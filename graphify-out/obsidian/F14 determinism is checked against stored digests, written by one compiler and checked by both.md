@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 225"
+community: "Community 294"
 location: "L158"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_225
+  - community/Community_294
 ---
 
 # F14: determinism is checked against stored digests, written by one compiler and checked by both
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:158](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[determinism_test.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_225
+#graphify/rationale #graphify/INFERRED #community/Community_294

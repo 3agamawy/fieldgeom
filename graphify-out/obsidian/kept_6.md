@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 4"
-location: "L32"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:32](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:32)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:33](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:33)
 
 ```text
 const kept = new Map<number, Kept>();

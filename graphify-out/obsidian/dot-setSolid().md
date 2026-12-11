@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L148"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:148](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:148)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:156](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:156)
 
 ```text
   setSolid(r: Unpacked | null) {
@@ -26,7 +26,8 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:148](vscode://file/C:/Users/3aga
       g.setAttribute('position', new THREE.BufferAttribute(points, 3));
       g.setAttribute('normal', new THREE.BufferAttribute(r.arrays.normals as Int8Array, 4, true));
       g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(points.length), 3));
-      g.setIndex(new THREE.BufferAttribute(r.arrays.triangles as Uint32Array, 1));
+      this.triangles = r.arrays.triangles as Uint32Array;
+      g.setIndex(new THREE.BufferAttribute(this.triangles.slice(), 1));
       this.patchOf = r.arrays.patch as Uint32Array;
       // Where a cut opens the part, the first thing behind the cut is the inside of a wall: painted
       // flat it looks like the cut face it stands for.
@@ -41,6 +42,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:148](vscode://file/C:/Users/3aga
            else colour = vec4(lit(vColour, gl_FrontFacing ? n : -n), 1.);
          }`,
         { polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 2 })));
+      this.trim();
     }
     this.paint();
   }
@@ -52,6 +54,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:148](vscode://file/C:/Users/3aga
 - [[dot-material()]] - `calls` [EXTRACTED]
 - [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-remove()]] - `calls` [EXTRACTED]
+- [[dot-trim()_1]] - `calls` [EXTRACTED]
 - [[Unpacked_1]] - `references` [EXTRACTED]
 - [[Viewport]] - `method` [EXTRACTED]
 - [[glsl()]] - `calls` [EXTRACTED]

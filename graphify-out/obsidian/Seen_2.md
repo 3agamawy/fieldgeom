@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "apps/web/src/viewport.ts"
 type: "code"
-community: "Community 28"
+community: "Community 4"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_4
 ---
 
 # Seen
@@ -13,10 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[viewport.ts]] · [apps/web/src/viewport.ts:15](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:15)
+
+```text
+// What is seen at a click while faces are hidden: a place close to the surface, and its face.
+export interface Seen { point: Vec; patch: number }
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-see()]] - `references` [EXTRACTED]
+- [[Vec]] - `references` [EXTRACTED]
+- [[viewport.ts]] - `contains` [EXTRACTED]
+- [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_4

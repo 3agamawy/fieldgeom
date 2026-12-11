@@ -22,7 +22,7 @@ FG_HOT float length(float a, float b) { return sqrtf(a * a + b * b); }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
 - [[beside()]] - `calls` [EXTRACTED]

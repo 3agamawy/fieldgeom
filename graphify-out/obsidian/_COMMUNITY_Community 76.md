@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 16
 ---
 
 # Community 76
 
-**Members:** 19 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered]] - concept - apps/fg/view_page.html
-- [[A slice has four layers distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)]] - concept - apps/fg/view_page.html
-- [[F18 the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess]] - rationale - docs/DECISIONS.md
 - [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
 - [[The page writes its counts and status into data attributes of the body for checks from outside]] - concept - apps/fg/view_page.html
 - [[Transform_5]] - code
@@ -29,7 +26,7 @@ Where its members come from:
 - [[instances_complete]] - code - apps/fg/view.h
 - [[matrix()]] - code - apps/fg/view.cpp
 - [[segments]] - code - apps/fg/view.h
-- [[string_107]] - code
+- [[string_108]] - code
 - [[string_view_36]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
@@ -42,15 +39,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 294]]
 - 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 344]]
-- 3 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 78]]
 - 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 280]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
 - [[view_page()]] - degree 12, connects to 5 communities

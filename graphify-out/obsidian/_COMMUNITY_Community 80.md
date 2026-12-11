@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 18
 ---
 
 # Community 80
 
-**Members:** 32 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-empty()_2]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
-- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
-- [[ByName]] - code - include/fieldgeom/graph/feature.h
-- [[Datum]] - code - include/fieldgeom/graph/feature.h
-- [[DatumId]] - code - include/fieldgeom/graph/feature.h
-- [[Features]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
-- [[Found_2]] - code - include/fieldgeom/graph/feature.h
-- [[Missing_3]] - code - include/fieldgeom/graph/feature.h
-- [[NotFound]] - code - include/fieldgeom/graph/feature.h
-- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
-- [[Resolved]] - code - include/fieldgeom/graph/feature.h
-- [[Waiting_2]] - code - include/fieldgeom/graph/feature.h
-- [[args_2]] - code - include/fieldgeom/graph/feature.h
-- [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[datums]] - code - include/fieldgeom/graph/feature.h
-- [[faces_16]] - code - include/fieldgeom/graph/feature.h
-- [[how]] - code - include/fieldgeom/graph/feature.h
-- [[id_19]] - code - include/fieldgeom/graph/feature.h
-- [[kind_30]] - code - include/fieldgeom/graph/feature.h
-- [[list_3]] - code - include/fieldgeom/graph/feature.h
-- [[missing_4]] - code - include/fieldgeom/graph/feature.h
-- [[name_34]] - code - include/fieldgeom/graph/feature.h
-- [[next_datum]] - code - include/fieldgeom/graph/feature.h
-- [[next_feature]] - code - include/fieldgeom/graph/feature.h
-- [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_47]] - code
-- [[v_13]] - code - include/fieldgeom/graph/feature.h
-- [[vector_115]] - code
-- [[waiting_3]] - code - include/fieldgeom/graph/feature.h
+- [[E14 the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file]] - rationale - docs/DECISIONS.md
+- [[GeneratedFile]] - code - tests/reader_test.cpp
+- [[P1 criterion 10 determinism across runs, thread counts and compilers]] - concept - docs/specs/P1.md
+- [[P1 criterion 1 exchange-file parsing]] - concept - docs/specs/P1.md
+- [[P1 criterion 3 geometry within one unit in the last place]] - concept - docs/specs/P1.md
+- [[P1 criterion 4 units (the mm, inch and metre models agree)]] - concept - docs/specs/P1.md
+- [[P1 criterion 5 topology checks (closed, oriented, genus; damaged models report their defect)]] - concept - docs/specs/P1.md
+- [[P1 criterion 6 assemblies (tree and transforms, both mechanisms)]] - concept - docs/specs/P1.md
+- [[P1 criterion 8 the measured tolerance equals the constructed displacement]] - concept - docs/specs/P1.md
+- [[P1 pass criteria (twelve checks)]] - concept - docs/specs/P1.md
+- [[ReadsAsWritten]] - code
+- [[TEST_P()_2]] - code - tests/reader_test.cpp
+- [[expect_accounting()]] - code - tests/reader_test.cpp
+- [[expect_assembly()]] - code - tests/reader_test.cpp
+- [[expect_diagnostics()]] - code - tests/reader_test.cpp
+- [[expected_models.inc]] - code - tests/data/step/expected_models.inc
+- [[reader_test.cpp]] - code - tests/reader_test.cpp
+- [[testingTestWithParamstdsize_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,19 +41,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 6 edges to [[_COMMUNITY_Community 344]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 15 edges to [[_COMMUNITY_Community 294]]
+- 10 edges to [[_COMMUNITY_Community 138]]
+- 8 edges to [[_COMMUNITY_Community 128]]
+- 7 edges to [[_COMMUNITY_Community 102]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 237]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 204]]
 
 ## Top bridge nodes
-- [[Datum]] - degree 14, connects to 6 communities
-- [[Features]] - degree 18, connects to 5 communities
-- [[ReferenceCount]] - degree 9, connects to 3 communities
-- [[Resolved]] - degree 7, connects to 3 communities
-- [[DatumId]] - degree 6, connects to 2 communities
+- [[reader_test.cpp]] - degree 64, connects to 15 communities
+- [[P1 pass criteria (twelve checks)]] - degree 15, connects to 4 communities
+- [[expect_diagnostics()]] - degree 6, connects to 4 communities
+- [[TEST_P()_2]] - degree 9, connects to 3 communities
+- [[expect_accounting()]] - degree 4, connects to 2 communities

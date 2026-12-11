@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 59
 ---
 
 # Community 89
 
-**Members:** 62 nodes
+**Members:** 59 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,8 +21,6 @@ Where its members come from:
 - [[dot-bytes()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-close()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-drop()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-empty()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-fail()_6]] - code - src/gpu/brick_engine.cu
 - [[dot-give_back()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-grow()_5]] - code - src/gpu/brick_engine.cu
 - [[dot-limit()]] - code - src/gpu/brick_engine.cu
@@ -37,7 +35,6 @@ Where its members come from:
 - [[dot-stretch()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-stretch()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-take()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_5]] - code - src/gpu/brick_engine.cu
 - [[dot-~Array()]] - code - src/gpu/brick_engine.cu
 - [[dot-~OnCard()]] - code - src/gpu/brick_engine.cu
 - [[Array]] - code - src/gpu/brick_engine.cu
@@ -50,7 +47,7 @@ Where its members come from:
 - [[access]] - code - src/gpu/brick_engine.cu
 - [[addresses]] - code - src/gpu/brick_engine.cu
 - [[asked_]] - code - src/gpu/brick_engine.cu
-- [[at_30]] - code - src/gpu/brick_engine.cu
+- [[at_31]] - code - src/gpu/brick_engine.cu
 - [[bytes_2]] - code - src/gpu/brick_engine.cu
 - [[create]] - code - src/gpu/brick_engine.cu
 - [[driver_]] - code - src/gpu/brick_engine.cu
@@ -70,10 +67,10 @@ Where its members come from:
 - [[release]] - code - src/gpu/brick_engine.cu
 - [[reserve]] - code - src/gpu/brick_engine.cu
 - [[run__1]] - code - src/gpu/brick_engine.cu
-- [[size_t_55]] - code
+- [[size_t_56]] - code
 - [[step_6]] - code - src/gpu/brick_engine.cu
 - [[total_4]] - code - src/gpu/brick_engine.cu
-- [[uint64_t_49]] - code
+- [[uint64_t_50]] - code
 - [[unmap]] - code - src/gpu/brick_engine.cu
 - [[unreserve]] - code - src/gpu/brick_engine.cu
 
@@ -85,14 +82,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 131]]
+- 34 edges to [[_COMMUNITY_Community 131]]
 - 5 edges to [[_COMMUNITY_Community 132]]
 - 4 edges to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
 - [[OnCard]] - degree 38, connects to 3 communities
-- [[size_t_55]] - degree 27, connects to 2 communities
+- [[size_t_56]] - degree 27, connects to 2 communities
 - [[Array]] - degree 18, connects to 2 communities
 - [[Range_1]] - degree 15, connects to 2 communities
 - [[dot-Engine()]] - degree 3, connects to 2 communities

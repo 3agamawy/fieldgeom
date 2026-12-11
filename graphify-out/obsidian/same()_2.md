@@ -48,6 +48,6 @@ bool same(const Carrier& a, const Carrier& b, double& sign) {
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[parallel()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
+- [[to_local]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

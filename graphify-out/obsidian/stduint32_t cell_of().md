@@ -38,6 +38,6 @@ FG_HD std::uint32_t cell_of(const View& view, std::uint32_t ix, std::uint32_t iy
 - [[FG_HD_7]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[uint32_t_78]] - `references` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

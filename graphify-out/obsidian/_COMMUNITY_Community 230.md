@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 230
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AChangedSizeGivesTheSameTableAsStartingOver]] - code
-- [[ADesignGivesTheDistancesOfItsStepVersion]] - code
-- [[ADesignWithoutATableSaysWhy]] - code
-- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - code
-- [[APocketDrawnInPiecesBecomesOneShape]] - code
-- [[ATableOfARandomDesignIsRight]] - code
-- [[Boundary_1]] - code
-- [[EdgesWithoutAClosedFormAreFitted]] - code
-- [[EveryDesignAgreesWithItsFormula]] - code
-- [[ManyDesignsAreScoredByTheirFormulas]] - code
-- [[TEST()_17]] - code - tests/boundary_test.cpp
-- [[design()]] - code - tests/boundary_test.cpp
-- [[mt19937_64_6]] - code
-- [[random_design()]] - code - tests/boundary_test.cpp
-- [[shared_ptr_20]] - code
+- [[Piece_1]] - code - bench/freeform_trial.h
+- [[c_2]] - code - bench/freeform_trial.h
+- [[centre_1]] - code - bench/freeform_trial.h
+- [[ends_3]] - code - bench/freeform_trial.h
+- [[err_1]] - code - bench/freeform_trial.h
+- [[loss]] - code - bench/freeform_trial.h
+- [[root_4]] - code - bench/freeform_trial.h
+- [[uv_2]] - code - bench/freeform_trial.h
+- [[vary]] - code - bench/freeform_trial.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,18 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 195]]
-- 1 edge to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[TEST()_17]] - degree 18, connects to 6 communities
-- [[design()]] - degree 5, connects to 3 communities
-- [[random_design()]] - degree 5, connects to 3 communities
+- [[Piece_1]] - degree 11, connects to 2 communities

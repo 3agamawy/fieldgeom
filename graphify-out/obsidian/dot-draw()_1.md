@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L382"
+location: "L440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:382](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:382)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:440](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:440)
 
 ```text
   draw() {
@@ -44,6 +44,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:382](vscode://file/C:/Users/3aga
 - [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-resize()_2]] - `calls` [EXTRACTED]
 - [[dot-setCut()]] - `calls` [EXTRACTED]
+- [[dot-setHidden()]] - `calls` [EXTRACTED]
 - [[dot-setLook()]] - `calls` [EXTRACTED]
 - [[dot-setMark()]] - `calls` [EXTRACTED]
 - [[dot-setRange()]] - `calls` [EXTRACTED]

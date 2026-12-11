@@ -44,7 +44,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[DifferentPartsHaveDifferentOnes]] - `references` [EXTRACTED]
 - [[EveryControlPointOfAFreeformFaceCounts]] - `references` [EXTRACTED]
 - [[EveryNumberOfThePartCounts]] - `references` [EXTRACTED]
-- [[Fingerprint_4]] - `references` [EXTRACTED]
+- [[Fingerprint_5]] - `references` [EXTRACTED]
 - [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - `references` [EXTRACTED]
 - [[TheEquationGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
 - [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
