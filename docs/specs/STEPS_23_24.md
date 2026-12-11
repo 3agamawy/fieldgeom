@@ -1,9 +1,11 @@
 # Steps #23 and #24: draft pass marks
 
-**Status: a draft, not confirmed.** The owner added both steps to Phase 1.5 on 2026-12-11
-([ROADMAP.md](../ROADMAP.md); `DECISIONS.md`, U47). Both are **Planned / Roadmap (Modelled, not yet
-measured)**. Neither starts before Gate 1 is passed and the marks below are confirmed. The marks
-get their numbers when they are confirmed.
+**Status: taken over by [PHASE_1_5.md](PHASE_1_5.md).** The owner added both steps to Phase 1.5
+on 2026-12-11 ([ROADMAP.md](../ROADMAP.md); `DECISIONS.md`, U47) and ordered them built the same
+day (U51). The marks of this draft became marks 122 to 130 there, with the writer's choices for
+the five open questions, and the results are in
+[reports/PHASE_1_5.md](../reports/PHASE_1_5.md). This page is kept as the draft it was: what it
+calls planned below was written before the steps were built.
 
 **Sign convention: NEGATIVE inside (union = min). Units: millimetres.**
 

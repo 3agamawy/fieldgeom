@@ -260,7 +260,9 @@ answers changed by other node ids (#6).
 
 ## What waits for the owner at GATE 1
 
-- **The review of Phase 1 itself.** Nothing of Phase 1.5 starts before it.
+- **The review of Phase 1 itself.** Nothing of Phase 1.5 starts before it. Later the same day, on
+  2026-12-11, the owner ordered Phase 1.5 built. That order is read as this gate passed
+  (`DECISIONS.md`, U51; `reports/PHASE_1_5.md`). The review itself is still the owner's to give.
 - **Two items of P6 and the drawing of flat faces** (`OPEN_QUESTIONS.md`, A11).
 - **The Linux build of step #3** ran on GitHub on 2026-12-11 and passes, 551 of 551 tests. Open
   with it: whether the engine gets a trigonometry of its own, so that the two results with Linux

@@ -366,9 +366,17 @@ close that.
 
 **B17. The 22 steps you added to the plan on 2026-12-10: their order, and what each needs from
 you.** They are steps #1 to #22 of `ROADMAP.md` (`DECISIONS.md`, U34 and U38). Steps #1 to #7 and
-the first part of #20 were built on 2026-12-10 (`reports/STEPS_1_TO_7.md`), and none of the others
-is started. Before any of them starts, its pass marks are explained and confirmed with you, as for every step
+the first part of #20 were built on 2026-12-10 (`reports/STEPS_1_TO_7.md`). Steps #8 to #12 and
+#23 to #27, all of Phase 1.5, were built on 2026-12-11 on your order (`reports/PHASE_1_5.md`).
+None of the others is started. Before any of them starts, its pass marks are explained and confirmed with you, as for every step
 of the plan. What is open now:
+
+- **Your order of 2026-12-11 for Phase 1.5, and how I read it** (`DECISIONS.md`, U51). Three
+  readings, each told to you and not answered yet: that GATE 1 is passed; that the pass marks, 94
+  to 141, are written by me before each step and reviewed by you afterwards
+  (`specs/PHASE_1_5.md`); and that "read and fix it" covers the pushes the Linux fix needed.
+  Nothing of Phase 1.5 is committed or pushed. If a reading is wrong, say which, and I change
+  what follows from it.
 
 - **When steps #1 to #7 run. Answered on 2026-12-10: in Phase 1, before the gate** (`DECISIONS.md`,
   U36). I had recommended the Gate 1 review first. Within the seven, my proposal is #1 and #5
@@ -377,19 +385,23 @@ of the plan. What is open now:
   shapes written in Python, to right after #5** (`DECISIONS.md`, U40).
 - **Where the added steps stand among the brief's steps in Phases 2 to 4.** You gave the phase of
   each. Inside a phase I ordered them by what each needs (`ROADMAP.md`, "All steps in order"):
-  C1, C2, C3, #13, #14, C4, #15, #16, #17 in Phase 2; M4, #18, #19, M5, M6, M7, the rest of #20 in Phase 3; Q1
+  #31, #32, C1, C2, #33, C3, #13, #14, C4, #15, #16, #17, #29, #30 in Phase 2 (#29 to #33 were
+  added on 2026-12-11, `DECISIONS.md`, U55 and U56); M4, #18, #19, M5, M6, M7, the rest of #20 in Phase 3; Q1
   to Q5, #21, #22 in Phase 4. This is a proposal. It costs nothing to change until a phase starts,
   and it is confirmed with you then.
 - **Steps #23 and #24, added by you on 2026-12-11** (`DECISIONS.md`, U47): round features
   recognised on an imported part, and edits of them as field operations with undo, both in Phase
-  1.5. Open before either starts: the draft pass marks, where the true list of features of the
-  counted files comes from, the values for precision and recall, whether an edit that reaches a
-  neighbour is refused or applied and reported, how an edited part is saved, and the width of the
-  provenance record (`specs/STEPS_23_24.md`).
+  1.5. Built on 2026-12-11 (`reports/PHASE_1_5.md`, marks 122 to 130). Still open: where the true
+  list of features of the public files comes from, and the values for precision and recall (today
+  both are counted on generated parts only, whose features are known); whether an edit that
+  reaches a neighbour is refused (today it is applied, reported as `ambiguous`, and the faces it
+  reaches are named); how an edited part is saved (not built); and how a counterbore and a
+  drilled point should be read (today: a recognized narrow hole with an unsupported wide wall,
+  and unsupported). The width of the provenance record is answered: 64 bits (U46).
 - **Steps #25 to #27, added by you on 2026-12-11** (`DECISIONS.md`, U49): the engine's controls in
   the viewer, a parameter change evaluated in place, and a mark on results that an edit made
-  stale. Open before any of them starts: the pass marks (a proposal stands under each step in
-  `ROADMAP.md`). **Answered on 2026-12-11 for #27:** after an undo back to the state a result was
+  stale. Built on 2026-12-11 (`reports/PHASE_1_5.md`, marks 131 to 141). Open: your review of the
+  marks. **Answered on 2026-12-11 for #27:** after an undo back to the state a result was
   made on, the result stays marked (`DECISIONS.md`, U50).
 - **Gate G1.** The brief places the thesis check right after C4. I have listed it at the end of
   Phase 2, after #13 to #17, by your rule for Phase 1 that the steps of a phase run before its
@@ -412,13 +424,17 @@ of the plan. What is open now:
   those two. A trigonometry of the engine's own would give the same bits everywhere. It costs a
   careful piece of numerical code with its own tests, and it changes the stored bits on Windows
   once. If "the same fingerprint on every computer" is to hold across Linux and Windows for every
-  part, say so and it is planned.
+  part, say so and it is planned. **Answered on 2026-12-11 (`DECISIONS.md`, U55):** yes, ideally
+  the same bits and fingerprints on every operating system. It is planned as step #29, at the end
+  of Phase 2 (`ROADMAP.md`). Not built.
 - **Step #5, what the frozen format promises: for your review at GATE 1** (`DECISIONS.md`, U44;
   `specs/SHAPE_FORMAT.md`). The engine reads version 1 and refuses every other version by name.
   The earlier spelling of the version member is still read and never written. It is cheap to
   reword until a file outside this repository depends on it.
-- **Step #8, the three surface paths.** On which GPU today's triangles and the two plans are measured (the GTX 1080 here, or the
-  one a customer would have), and what counts as a pass for the time from an edit to the picture.
+- **Step #8, the three surface paths.** Built and measured on 2026-12-11 on the GTX 1080 here
+  (`reports/PHASE_1_5.md`, marks 94 to 102). Open: whether they are measured again on the GPU a
+  customer would have, what counts as a pass for the time from an edit to the picture and for
+  memory, and which path the page starts with. All three stay either way (U41).
 - **Step #13, the tool twin.** Two files of yours would be needed: a vendor's STEP of a tool with
   its holder, and what your presetter exports for the same tool. Both would be private and stay on
   this computer (U16).

@@ -144,13 +144,28 @@ returns bounds on clearance, wall thickness and tolerances, not geometry that no
   file, and the file is frozen as version 1 with a published schema (#5). A design is written in
   Python as functions and saved as that file: 17 files rebuilt that way give the bytes the engine
   writes (#20, first part, [report](docs/reports/STEPS_1_TO_7.md)).
-- *Not there yet:* the picture is still a triangle mesh, which the engine draws from the field and
-  checks against it. It is the slow side: 839 ms, against 11 ms for Open CASCADE
-  ([race](docs/reports/RACE.md)).
-- *Planned / Roadmap (Modelled, not yet measured):* two live ways to form the surface, measured
-  beside today's checked triangles, with edits by dragging (#8), inspection and DFM queries (#9 to
-  #11), calibrated tools and certified G-code (#13, #14), and the rest of authoring in Python: features,
-  datums, profiles and revolves (#20).
+- *Implemented & Measured, Phase 1.5* ([report](docs/reports/PHASE_1_5.md), 11 December 2026; its pass marks still wait for the
+  owner's review). The surface is formed in three ways that can be chosen side by side: today's
+  checked triangles, a direct view straight from the field, and kept surface points that are
+  filled again only where an edit changed something (#8). On a hole dragged across the edge of
+  a plate, the time from the edit to the picture is 0.039 s for the triangles, 0.013 s for the
+  direct view and 0.015 s for the points, on a GTX 1080 at 160 x 120 pixels. Against rays of the
+  float64 reference the direct view has 0 wrong pixels there and on a public torsion spring. Each
+  point is drawn as its own piece of the surface, cut where its face ends: on the plate no gap is
+  drawn closed, on the thin wire of the spring 188 to 265 pixels a picture still are. The direct
+  view follows the page's cut. A size changed in the page is
+  evaluated in place: 0.0011 s through the service, against 0.053 s for the same file opened cold
+  (#26), and earlier results are marked stale until they are run again (#27). A scan is read by
+  status, with the share of every face it covers (#9). Curvature, wall thickness, corner radius
+  against a tool, reach and clearance are queries of the engine (#10, #11). Round holes, bosses
+  and cones of an imported STEP part are recognised by the side the material is on, and a
+  recognised one is resized, moved or removed with undo, as an operation on the field: the STEP
+  file is never written (#23, #24).
+- *Not there yet:* no path is chosen as the page's first, and the targets for edit time and
+  memory are open. The triangle picture of a STEP part is the slow side: 839 ms, against 11 ms
+  for Open CASCADE ([race](docs/reports/RACE.md)). An edited import cannot be saved yet.
+- *Planned / Roadmap (Modelled, not yet measured):* calibrated tools and certified G-code (#13,
+  #14), and the rest of authoring in Python: features, datums, profiles and revolves (#20).
 
 ### Implemented & Measured, in one table
 
@@ -164,7 +179,11 @@ returns bounds on clearance, wall thickness and tolerances, not geometry that no
 | A part made ready, and 10,000 distances | 27 ms on the GPU, from STEP. Open CASCADE 7.9: 3,420 ms | average of 8 designs, i7-8700K and GTX 1080. Open CASCADE was called from Python over 8 processes, and it is not made for many single distances | [race](docs/reports/RACE.md) |
 | The picture of the same parts | 839 ms. Open CASCADE: 11 ms | the same run. The picture is fieldgeom's weak side | [race](docs/reports/RACE.md) |
 | Answers near freeform faces, GPU against 8 threads | 158 times as many a second, 0 of 600,000 checked wrong | the middle one of 11 public parts | [marks and results](docs/specs/FREEFORM_GPU.md) |
-| Tests | 504 of 504 with MSVC and with clang-cl | after item 6 of P6 | [P6](docs/reports/P6.md) |
+| From an edit to the picture, three ways | triangles 0.040 s, direct view 0.015 s, kept points 0.005 s | a hole dragged across the edge of a plate, mean of 7 steps, 160 x 120 pixels, GTX 1080 | [Phase 1.5](docs/reports/PHASE_1_5.md) |
+| Wrong pixels against rays of the float64 reference | direct view 0. Triangles 0 to 2 a picture. Kept points 160 to 565 a picture, drawn over the outline | 15 pictures of the plate and of a public torsion spring, 19,200 pixels each | [Phase 1.5](docs/reports/PHASE_1_5.md) |
+| A size changed in place, through the service | 0.0011 s. The same file opened cold: 0.053 s | two sizes of a milled test part; the bits of the cold file at 2,000 points | [Phase 1.5](docs/reports/PHASE_1_5.md) |
+| An edit of an imported hole, as a field operation | 0 of 4,000 answers outside their bound, 0 certified and wrong | a hole resized, moved and removed on a generated STEP part | [Phase 1.5](docs/reports/PHASE_1_5.md) |
+| Tests | 604 of 604 with MSVC and with clang-cl. On Linux 551 of 551, before Phase 1.5, which has not run there yet | after Phase 1.5 | [Phase 1.5](docs/reports/PHASE_1_5.md) |
 
 ### Next to other systems
 
@@ -176,7 +195,7 @@ returns bounds on clearance, wall thickness and tolerances, not geometry that no
 | omega-core and unit gradient fields (Gradient Control Laboratories) | geometry as code, differentiable fields | programmatic authoring, differential geometry on fields, applications built on surface fields (LOOP, VEER). Its README names a certified interval evaluator | made for synthesis, differentiability and authoring by AI. Its README names no STEP or B-rep import and no face identity |
 | NeRF, 2D Gaussian splatting, neural SDFs | learned fields | rendering in real time on a GPU | statistical fits: no certified tolerance, edges blurred, no faces |
 | **fieldgeom, Implemented & Measured** | a field engine with identity and bounds | batches on the GPU with a stated bound and a status on every answer, STEP read without baking, a face on every answer, one kernel for probing, cuts, scan maps and simulations | the picture is a mesh and slow, nothing is cut yet, and the largest parts do not fit the GPU's memory in one piece |
-| **fieldgeom, Planned / Roadmap** | | two live ways to form the surface, measured beside today's triangles, provenance for cuts and tool zones, inspection and DFM queries, calibrated tools, certified G-code | not built: [the roadmap](docs/ROADMAP.md) |
+| **fieldgeom, Planned / Roadmap** | | cuts and toolpaths, provenance for cuts and tool zones, calibrated tools, certified G-code | not built: [the roadmap](docs/ROADMAP.md) |
 
 Only Open CASCADE was run here: in tests, and in the speed comparison above. The other rows are our
 reading of public material, not a review. For libfive and nTop the review that the brief asks for
@@ -292,14 +311,16 @@ typical examples, not measurements.
 This is the whole plan in one sequence: five phases, and in each phase the steps in the order they
 are built. Steps with a letter (P, C, M, Q) and the gates are the original plan of the
 [brief](docs/PROJECT_BRIEF.md). Steps with a number were added by the owner: #1 to #22 on
-10 December 2026, and #23 to #27 on 11 December 2026. Both kinds are steps of the same plan, and each stands in the phase it belongs
+10 December 2026, and #23 to #33 on 11 December 2026. Both kinds are steps of the same plan, and each stands in the phase it belongs
 to. Every step gets its pass marks confirmed before it starts and ends with a report of what was
 measured. The plan in full, with what is built and measured for each step, is in
 [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 **Where it stands:** Phase 1 is built: P1 to P6, steps #1 to #7 and the first part of #20
-([report](docs/reports/STEPS_1_TO_7.md)). It waits for the owner's review (Gate 1). Open in Phase 1: two items
-of P6 ([questions](docs/OPEN_QUESTIONS.md), A11). The Linux build runs on GitHub since 2026-12-11. Nothing of Phases 1.5 to 4 is started.
+([report](docs/reports/STEPS_1_TO_7.md)). Open in Phase 1: two items
+of P6 ([questions](docs/OPEN_QUESTIONS.md), A11). The Linux build runs on GitHub since 2026-12-11.
+Phase 1.5 is built too, all ten steps ([report](docs/reports/PHASE_1_5.md), 11 December 2026): the owner ordered them in one go,
+and their pass marks wait for the owner's review. Nothing of Phases 2 to 4 is started.
 
 ### Phase 1: STEP in, distance-field engine, see it
 
@@ -329,26 +350,27 @@ reports STEP3 to STEP5 come from.
 | **#20, first part** | **Shapes written in Python.** Boxes, cylinders and the other basic shapes, joined and cut, with named parameters, saved as `.shape.json`. Moved up by the owner on 2026-12-10, so that the format of #5 is tried by a real user before the review | done ([report](docs/reports/STEPS_1_TO_7.md)). 17 files rebuilt from Python give the bytes the engine writes. Features and datums from Python stay in Phase 3 |
 | **#6** | **Certification of the field kept apart** from process data and from machine motion | done ([report](docs/reports/STEPS_1_TO_7.md)). The build check refuses a process or motion term in the geometry modules, and 0 of 24,000 answers change when the node ids change |
 | **#7** | **Onboarding.** A small shape file with a Python example, a script that fetches the public test files, a licence | done without the licence ([report](docs/reports/STEPS_1_TO_7.md)): the example above is run by a test, and the script got 1,596 of 1,596 public files with the right SHA-256. There is no licence file: the owner dropped that part ([questions](docs/OPEN_QUESTIONS.md), C9) |
-| **Gate 1** | The owner's review of Phase 1. Nothing of the later phases starts before it | **reached on 10 December 2026: waiting for the owner** |
+| **Gate 1** | The owner's review of Phase 1. Nothing of the later phases starts before it | reached on 10 December 2026. On 11 December 2026 the owner ordered Phase 1.5 built, which is read as the gate passed |
 
 ### Phase 1.5: live surface, inspection, DFM
 
 Added on 10 December 2026. It sits between Gate 1 and Phase 2. Steps #23 to #27 were added on
-11 December 2026. Every step of this phase is planned until it is built and tested, and none starts
-before Gate 1 is passed and its pass marks are confirmed.
+11 December 2026. **All ten steps were built on 11 December 2026** ([report](docs/reports/PHASE_1_5.md)), on the owner's order.
+The pass marks, 94 to 141, are in the [spec](docs/specs/PHASE_1_5.md) and wait for the owner's
+review. This phase has not run on Linux yet.
 
 | Step | What it delivers | Status |
 |---|---|---|
-| **#8** | **Three ways to form the surface, side by side.** Measured on the same parts, turns of the camera, parameter edits and error tolerances, on the same GPU. **Today's path (built and measured):** triangles drawn from the field and checked against it, kept as they are. **Plan A (planned):** the field evaluated directly for every view, with empty space skipped and ranges and rays taken from the field's own equations. **Plan B (planned):** a cache of 3D surface points with normal, `Face ID`, bound, status and footprint, refilled only where an edit or a newly seen region changed something | planned. All three paths are kept for the test. Today the picture is the checked triangle surface |
-| **#9** | **Scan read-outs by status.** Certified deviations are kept apart from lower bounds, and a second pass reports how much of every face the scan covers | planned. Today the viewer compares a scan with the part in one direction |
-| **#10** | **Curvature and creases.** Principal curvatures in closed form on the face that wins, and the angle between two faces wherever the `Face ID` changes | planned |
-| **#11** | **Relations between bodies, and DFM queries.** Clearance and interference of part and fixture, wall thickness, the radius of internal corners against an endmill, what a setup can reach | planned. Today a simulation gives the least clearance of a tool |
-| **#12** | **Sharp edges in export meshes.** Where a mesh is asked for, a vertex on a crease comes from the faces that meet there, by `Face ID` | planned |
-| **#23** | **Round features recognised on an imported part.** Holes, bores and conical features such as countersinks are found on the faces of a STEP part, in the engine and not in the viewer. A hole is told from a boss, a pin or a spigot by the side the material lies on, not by its round rims. Every answer is `recognized`, `ambiguous` or `unsupported`, with its reason | planned, added on 11 December 2026 ([draft pass marks](docs/specs/STEPS_23_24.md)). Today the engine gives every face of an imported part with its surface, edges and neighbours, and recognises no feature on it |
-| **#24** | **Edits of a recognised feature, with undo.** A new size, a new place, or removal, done as operations on the field: the STEP file and its faces are never changed, and no B-rep kernel is built. After each edit every feature has a state (`ok`, `changed`, `broken`, or `ambiguous` with the boundary it reaches), certified distances are kept apart from lower bounds near the cut, and the `Face ID` record tells edited faces from untouched ones | planned, added on 11 December 2026 ([draft pass marks](docs/specs/STEPS_23_24.md)). Today named sizes and edits with undo work for designed parts only |
-| **#25** | **The engine's controls in the viewer.** What the engine can already do with one open model is reached through the service and shown in the page: named sizes and a change of one, the sizes of the shape behind a clicked face, declared features with their state, reason and remedy, undo and redo, the full 64-bit `Face ID` record, the fingerprint check beside the code and the equation, datums and design notes. Heavy sweeps over many versions, full tool sweeps against a fixture and bulk point batches stay in the command line, Python or background jobs | planned, added on 11 December 2026. Today every one of these works in the engine, and the viewer shows the sizes of the shape behind a clicked face |
-| **#26** | **A parameter change evaluated in place.** A loaded model is evaluated again when a parameter changes, with what is loaded kept warm: no cold reload from disk, and no reload of the page | planned, added on 11 December 2026. Today Python and C++ get the same design with other sizes, and the viewer shows another size only after the file is opened again |
-| **#27** | **A "dirty, re-check needed" mark after edits.** After a parameter or a feature is edited, earlier comparisons, overlays and checks, such as a scan overlay or a clearance check, are marked stale until they are run again | planned, added on 11 December 2026. Today nothing marks an earlier result as stale |
+| **#8** | **Three ways to form the surface, side by side.** Measured on the same parts, turns of the camera, parameter edits and error tolerances, on the same GPU. **Today's path (built and measured):** triangles drawn from the field and checked against it, kept as they are. **Plan A (built):** the field evaluated directly for every view, with empty space skipped and ranges and rays taken from the field's own equations. **Plan B (built):** a cache of 3D surface points with normal, `Face ID`, bound, status and footprint, refilled only where an edit or a newly seen region changed something | built ([report](docs/reports/PHASE_1_5.md)): all three are requests of one engine and a switch in the page. On a dragged hole, from the edit to the picture: 0.040 s for the triangles, 0.015 s direct, 0.005 s for the points. On a public torsion spring the first picture takes 2.48 s, 0.14 s and 0.12 s. Against the reference's rays the direct view has 0 wrong pixels, the triangles 1 to 2 in some pictures, and the points draw 160 to 565 pixels a picture over the outline. A public coil spring was not measured: its triangles were not finished after 24 minutes. None is removed, and the targets are open with the owner |
+| **#9** | **Scan read-outs by status.** Certified deviations are kept apart from lower bounds, and a second pass reports how much of every face the scan covers | built ([report](docs/reports/PHASE_1_5.md)): certified numbers come from certified samples only. On a scan of a test part with one boss left out, the 2 faces of the boss are at 0% and flagged, every other face at 99% or more |
+| **#10** | **Curvature and creases.** Principal curvatures in closed form on the face that wins, and the angle between two faces wherever the `Face ID` changes | built ([report](docs/reports/PHASE_1_5.md)): closed forms within 1.9e-16 of the radii the test shapes were made with, second derivatives of one freeform face within 1.2e-8, and every concave edge of a test pocket at 90 degrees. Never a Hessian through the tree on the GPU |
+| **#11** | **Relations between bodies, and DFM queries.** Clearance and interference of part and fixture, wall thickness, the radius of internal corners against an endmill, what a setup can reach | built ([report](docs/reports/PHASE_1_5.md)), geometry only: a gap of 0.75 mm between plate and block is answered as [0.700608, 0.75], a tray's 2 mm wall and 1.5 mm floor are found, a tool of radius 4 is refused at exactly the four 3 mm corners of a pocket, and undercut faces are at 0% reach from above |
+| **#12** | **Sharp edges in export meshes.** Where a mesh is asked for, a vertex on a crease comes from the faces that meet there, by `Face ID` | built ([report](docs/reports/PHASE_1_5.md)): `fg mesh` puts 780 corners on the edges of a test box and 8 on its corners, with 0 open sides. A crease of 5 degrees between two faces stays sharp, and a tight round of one face gets no edge. The display mesh is untouched |
+| **#23** | **Round features recognised on an imported part.** Holes, bores and conical features such as countersinks are found on the faces of a STEP part, in the engine and not in the viewer. A hole is told from a boss, a pin or a spigot by the side the material lies on, not by its round rims. Every answer is `recognized`, `ambiguous` or `unsupported`, with its reason | built ([report](docs/reports/PHASE_1_5.md)): on a generated test part 8 of the 8 clean round features are recognized and 3 walls are `unsupported` with their reason. No boss or half of a split wall is taken for a hole. Not counted yet: precision and recall on the public files, which have no true feature lists here |
+| **#24** | **Edits of a recognised feature, with undo.** A new size, a new place, or removal, done as operations on the field: the STEP file and its faces are never changed, and no B-rep kernel is built. After each edit every feature has a state (`ok`, `changed`, `broken`, or `ambiguous` with the boundary it reaches), certified distances are kept apart from lower bounds near the cut, and the `Face ID` record tells edited faces from untouched ones | built ([report](docs/reports/PHASE_1_5.md)): at 4,000 points near each edit, 0 answers outside their bound and 0 certified and wrong; untouched faces keep their record bit for bit; five edits undone and redone give the earlier bits. An edited import cannot be saved yet |
+| **#25** | **The engine's controls in the viewer.** What the engine can already do with one open model is reached through the service and shown in the page: named sizes and a change of one, the sizes of the shape behind a clicked face, declared features with their state, reason and remedy, undo and redo, the full 64-bit `Face ID` record, the fingerprint check beside the code and the equation, datums and design notes. Heavy sweeps over many versions, full tool sweeps against a fixture and bulk point batches stay in the command line, Python or background jobs | built ([report](docs/reports/PHASE_1_5.md)): for the same file the service gives what the engine and the command line give, and three edits undone and redone through it give the same bits at 600 points |
+| **#26** | **A parameter change evaluated in place.** A loaded model is evaluated again when a parameter changes, with what is loaded kept warm: no cold reload from disk, and no reload of the page | built ([report](docs/reports/PHASE_1_5.md)): 0.0011 s through the service against 0.053 s for the file opened cold, with the bits of the cold file at 2,000 points and, on the GPU, 0 of 4,000 points outside the bound |
+| **#27** | **A "dirty, re-check needed" mark after edits.** After a parameter or a feature is edited, earlier comparisons, overlays and checks, such as a scan overlay or a clearance check, are marked stale until they are run again | built ([report](docs/reports/PHASE_1_5.md)): after an edit 3 of 3 earlier results are marked and none is shown as current. After an undo they stay marked until they are run again |
 
 ### Phase 2: cuts, and CAM for the shop floor
 
@@ -356,8 +378,11 @@ Starts only after Phase 1 is approved.
 
 | Step | What it delivers | Status |
 |---|---|---|
+| **#31** | **Stock state during sweeps and cuts.** How the stock is held, and which answers are exact and which are only a lower bound, said with every answer. Added on 11 December 2026 | planned |
+| **#32** | **Frames of several bodies.** Explicit transforms and precision rules from machine zero over fixture and stock to the tool, so large coordinates lose no precision and frames are never mixed. Added on 11 December 2026 | planned |
 | **C1** | Cusp test and the tool-sweep tests | planned ([spec](docs/specs/C1.md)) |
 | **C2** | Guaranteed interval culling for tool sweeps, with a workload of 500,000 cutter locations | planned |
+| **#33** | **GPU memory and time limits.** A large part or a heavy sweep that does not fit is tiled or falls back to the processor, and says so. It never fails silently. Added on 11 December 2026 | planned |
 | **C3** | Cut playback for 3-axis and 3+2: tools, stock, toolpaths, G-code reading, deviation and gouge display | planned |
 | **#13** | **A calibrated tool twin.** A tool and its holder from the vendor's STEP file, spun to `(r, z)` as two envelopes, one for what cuts and one for what does not, and joined with a presetter's measurement and its runout | planned |
 | **#14** | **G-code certified before cycle start.** The calibrated tool is swept over stock and fixture before the program runs, and every finding names the zone of the tool and the move | planned |
@@ -365,6 +390,8 @@ Starts only after Phase 1 is approved.
 | **#15** | **Cutter offsets for general cutters** (flat, bull-nose, barrel, tapered) in closed form, each location then checked against the field of the part | planned |
 | **#16** | **Integrals with bounds.** Volume, mass, inertia and removed stock, each as an interval | planned |
 | **#17** | **Tools that do not spin** (probes, broaches, the oriented retract of a boring bar), **and cutting force per flute** | planned |
+| **#29** | **A trigonometry of the engine's own,** so that every operating system gives the same bits and the same fingerprint. Today two stored results have bits of their own on Linux. Added on 11 December 2026 | planned |
+| **#30** | **One panel for both kinds of part.** An imported part lists the sizes of its recognised round features the way a design lists its named sizes. Added on 11 December 2026 | planned |
 | **Gate G1** | Thesis check: the GPU against an optimised CPU reference at equal error | planned |
 
 ### Phase 3: deeper engine
@@ -378,6 +405,7 @@ Starts only after Phase 1 is approved.
 | **M6** | Accessibility and sequencing | planned |
 | **M7** | CAD modelling layer: parametric editing, sketches, blends, shells, patterns, mass properties, meshing | planned |
 | **#20, the rest** | **The full Python layer:** reusable sub-assemblies, constraints on parameters, bindings to processes. Its first part runs in Phase 1, after #5 | planned |
+| **#28** | **A code for each feature.** The record under a click also shows a short code for the feature, made the way the code of a whole part is made: on a design from the node of the feature, on an imported part from its faces. For matching a new revision of a file, proving that an edit changed one feature only, finding equal features, and keeping results for what did not change. Added on 11 December 2026, for later | planned |
 
 ### Phase 4: the CAD/CAM product (built last)
 
