@@ -63,3 +63,11 @@ Karras-2012-ParallelBVHConstruction.pdf	https://research.nvidia.com/sites/defaul
 # Retrieved on 2026-12-04, in a third try for the missing documents
 Saye-2015-ImplicitQuadrature.pdf	https://math.lbl.gov/saye/96629.pdf
 Barill-2018-FastWindingNumbers.pdf	https://www.dgp.toronto.edu/projects/fast-winding-numbers/fast-winding-numbers-for-soups-and-clouds-siggraph-2018-barill-et-al.pdf
+# Added on 2026-12-10, named by the owner (docs/OPEN_QUESTIONS.md, D4)
+Sharp-2022-SpelunkingTheDeep.pdf	https://arxiv.org/pdf/2202.02444
+Mueller-2022-InstantNeuralGraphicsPrimitives.pdf	https://arxiv.org/pdf/2201.05989
+Huang-2024-2DGaussianSplatting.pdf	https://arxiv.org/pdf/2403.17888
+Fayolle-2025-PyFRep.pdf	https://arxiv.org/pdf/2504.14216
+Knoll-2009-ImplicitsIntervalAffineArithmetic.pdf	https://www.sci.utah.edu/~knolla/cgrtia.pdf
+Mark-1997-PostRendering3DWarping.pdf	http://web.archive.org/web/19970805030614id_/http://www.cs.unc.edu:80/~billmark/i3dwww/i3dpaper.pdf
+Kensler-2006-CSGSingleHitIntersections.pdf	http://xrt.wikidot.com/local--files/doc:csg/CSG.pdf

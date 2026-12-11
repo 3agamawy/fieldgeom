@@ -60,12 +60,15 @@ to show you that number, as agreed, before stage 2.**
 
 **2026-12-10: P6 has ended and is on GitHub** (`reports/P6.md`). Its items 2 and 3 are open
 (`OPEN_QUESTIONS.md`, A11). The viewer has switches that show and hide parts and faces. Next is your
-review of Phase 1 (GATE 1). **The same day you gave the engineering roadmap of 22 items**
-(`ROADMAP.md`; `DECISIONS.md`, U34 and U35), with the approaches it rules out (X1 to X8) and its
-references (`REFERENCES.md`). It is planned only: nothing of it is started, and the list is at the
-end of this file. **Your answers of that day:** items 1 to 7 run before GATE 1 (U36), the licence
-is set aside (U37), and the nine cited sources are to be read (`OPEN_QUESTIONS.md`, D4). Still open
-with you: the two items that go against the brief (C8).
+review of Phase 1 (GATE 1). **The same day you added 22 steps to the plan** (`ROADMAP.md`;
+`DECISIONS.md`, U34 and U35), with the approaches that are ruled out (X1 to X8) and the sources they
+draw on (`REFERENCES.md`). None of the 22 is started. **Your answers of that day:** steps #1 to #7
+run before GATE 1 (U36), the licence is set aside (U37), and the nine sources you named are to be
+read (`OPEN_QUESTIONS.md`, D4): seven are read, and two could not be fetched by a program
+(`refs/MISSING.md`). **And your word that the roadmap is the project's one plan, not a part beside
+it** (U38): the 22 steps now stand in the phase lists below, each in its place, and `ROADMAP.md`
+holds every phase and step, the brief's and the added ones. Nothing that was in the plan before is
+dropped. Still open with you: the two points that go against the brief (C8).
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
@@ -223,75 +226,71 @@ None of these blocks P1 or P2.
   - [~] Memory for large parts (item 3): buffers grow where they are, and building takes half the GPU
     memory it took. Open: building the bricks a part of space at a time, with finer cells
   - [ ] Your answers to the questions at the top of `reports/P6.md`
-- [ ] Items 1 to 7 of the engineering roadmap, before the gate by your word of 2026-12-10 (U36).
-  They are listed at the end of this file
-- [ ] GATE 1. Stop for your review of Phase 1
+- Steps #1 to #7, added by you on 2026-12-10. They run before the gate by your word of the same day
+  (U36). None is started. Each has its pass marks confirmed with you first (`ROADMAP.md`; what each
+  needs from you: `OPEN_QUESTIONS.md`, B17)
+  - [ ] #1. Face ID and tool-role provenance record. A spec of its own for you to approve first
+  - [ ] #2. Local-frame float32 precision guard, with the test at +2,000 mm
+  - [ ] #3. Directed rounding behind a trait (`IntervalMath`), and Linux CI
+  - [ ] #4. Seam-free canonical primitives
+  - [ ] #5. `.shape.json` frozen as a versioned wire format
+  - [ ] #6. Field certification kept apart from process data and motion
+  - [!] #7. Onboarding: an example with Python, a script that fetches the public test files, and a
+    licence. The licence is set aside by you (U37), the rest does not wait for it
+- [ ] GATE 1. Stop for your review of Phase 1. It comes after P6 and after #1 to #7
 
-## Phase 2: cuts (only after you approve Phase 1)
+## Phase 1.5: live surface, inspection, DFM (after GATE 1, before Phase 2)
+
+Added by you on 2026-12-10. None is started.
+
+- [ ] #8. Live surface without a mesh: Plan A against Plan B. Open with you: on which GPU, and the
+  pass mark (B17)
+- [ ] #9. Scan read-outs by status, and scan coverage per face
+- [ ] #10. Curvature on the winning leaf, and crease checks by Face ID
+- [ ] #11. Relations between bodies, and DFM queries
+- [ ] #12. Sharp edges in export meshes from Face IDs
+
+## Phase 2: cuts, and CAM for the shop floor (only after you approve Phase 1)
+
+C1 to C4 and Gate G1 are the brief's steps. #13 to #17 were added by you on 2026-12-10 and stand
+where they are needed. The order is confirmed with you when the phase starts.
 
 - [ ] C1. Cusp test and sweep tests (`specs/C1.md`). Criteria confirmed with you first
 - [ ] C2. Guaranteed culling for sweeps, 500,000-move workload
 - [ ] C3. Cut playback, 3-axis and 3+2. **Reminder for you before it starts:** what the toolpath
   format keeps (`OPEN_QUESTIONS.md`, B10)
+- [ ] #13. Calibrated tool twin with two envelopes. Needs two files of yours (B17)
+- [ ] #14. G-code certifier before cycle start
 - [ ] C4. Simple toolpath generators
-- [ ] Gate G1. Thesis check
+- [ ] #15. Cutter offsets by support functions
+- [ ] #16. Integrals with bounds
+- [!] #17. Tools that do not spin, and force per flute. Its second half goes against the brief (C8)
+- [ ] Gate G1. Thesis check. The brief places it after C4. Whether it runs there or at the end of
+  the phase is open with you (B17)
 
 ## Phase 3: deeper engine
 
+M4 to M7 are the brief's steps, in the brief's order. #18 to #20 were added by you on 2026-12-10.
+
 - [ ] M4. Continuous 5-axis swept volumes
+- [ ] #18. Interval gradients
+- [ ] #19. Exact distance through Boolean cuts. Partly there for designs (`reports/DESIGNS.md`)
 - [ ] M5. Curve tracing and 3D constant engagement
 - [ ] M6. Accessibility and sequencing
 - [ ] M7. CAD modeling layer
+- [ ] #20. Python authoring layer
 
 ## Phase 4: the product
 
 Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3. **Reminder for you
 when Q3 is planned:** driving our own controllers and 3D printers without G-code
-(`OPEN_QUESTIONS.md`, C6).
+(`OPEN_QUESTIONS.md`, C6). #21 and #22 were added by you on 2026-12-10.
 
-## Engineering roadmap of 2026-12-10 (`ROADMAP.md`)
-
-Planned only. None of the 22 items is started, and each has its pass marks confirmed with you first.
-What already exists for each item, with its measured numbers, is in `ROADMAP.md`. Open with you:
-the two items that go against the brief (`OPEN_QUESTIONS.md`, C8), and what single items need from
-you (B17). Decided on 2026-12-10: items 1 to 7 run before GATE 1 (`DECISIONS.md`, U36), and the
-licence is set aside (U37).
-
-Phase 1, foundations and contracts:
-
-- [ ] 1. Face ID and tool-role provenance record. A spec of its own for you to approve first
-- [ ] 2. Local-frame float32 precision guard, with the test at +2,000 mm
-- [ ] 3. Directed rounding behind a trait (`IntervalMath`), and Linux CI
-- [ ] 4. Seam-free canonical primitives
-- [ ] 5. `.shape.json` frozen as a versioned wire format
-- [ ] 6. Field certification kept apart from process data and motion
-- [!] 7. Onboarding: an example with Python, a script that fetches the public test files, and a
-  licence. The licence is set aside by you (U37), the rest does not wait for it
-
-Phase 1.5, between GATE 1 and Phase 2:
-
-- [ ] 8. Live surface without a mesh: Plan A against Plan B
-- [ ] 9. Scan read-outs by status, and scan coverage per face
-- [ ] 10. Curvature on the winning leaf, and crease checks by Face ID
-- [ ] 11. Relations between bodies, and DFM queries
-- [ ] 12. Sharp edges in export meshes from Face IDs
-
-Phase 2, with C1 to C4:
-
-- [ ] 13. Calibrated tool twin with two envelopes. Needs two files of yours (B17)
-- [ ] 14. G-code certifier before cycle start
-- [ ] 15. Cutter offsets by support functions
-- [ ] 16. Integrals with bounds
-- [!] 17. Tools that do not spin, and force per flute. Its second half goes against the brief (C8)
-
-Phase 3, before M5 and M7:
-
-- [ ] 18. Interval gradients
-- [ ] 19. Exact distance through Boolean cuts. Partly there for designs (`reports/DESIGNS.md`)
-- [ ] 20. Python authoring layer
-
-Phase 4, with Q1 to Q5:
-
-- [ ] 21. Derivatives by parameter, and boundary integrals
-- [!] 22. Meshes with a certified tolerance, and selective STEP export. The export goes against the
+- [ ] Q1. CAD application
+- [ ] Q2. CAM application
+- [ ] Q3. Post-processors and G-code output
+- [ ] Q4. Drawings and 2D import
+- [ ] Q5. Inspection (CMM)
+- [ ] #21. Derivatives by parameter, and boundary integrals
+- [!] #22. Meshes with a certified tolerance, and selective STEP export. The export goes against the
   brief (C8)

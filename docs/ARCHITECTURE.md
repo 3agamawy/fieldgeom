@@ -13,11 +13,12 @@ Where a statement below comes from a paper, the paper is named and its entry is 
 on until the tests named next to it pass. No performance or accuracy number in this document has
 been measured by us. Figures quoted from a paper or a price list name their source.
 
-Plan items are named as in the brief: P1 to P6 (Phase 1), C1 to C4 and gate G1 (Phase 2), M4 to M7
-(Phase 3), Q1 to Q5 (Phase 4). The 22 items of the engineering roadmap of 2026-12-10 are named by
-number, #1 to #22, as in [ROADMAP.md](ROADMAP.md). They are planned, not built. Where a section
-below is touched by one, a short paragraph marked "Planned" says so, and section 17 lists what the
-roadmap rules out.
+The steps of the plan are named as in [ROADMAP.md](ROADMAP.md), which holds them all in one
+sequence. The brief's steps are P1 to P6 (Phase 1), C1 to C4 and gate G1 (Phase 2), M4 to M7
+(Phase 3) and Q1 to Q5 (Phase 4). The 22 steps that the user added on 2026-12-10 are named by
+number, #1 to #22. They are planned, not built. Where a section below is touched by one, a short
+paragraph marked "Planned" says so, and section 17 lists the approaches that were ruled out with
+them.
 
 ## 1. The design in one page
 
@@ -1056,7 +1057,7 @@ into faces, by name only. What state a feature is in is worked out in a module o
 named face. Not built: recognising features in an import, datums taken from faces, names for the
 pieces of a face that is cut in two, and the tree of features in the view page.
 
-**Planned (roadmap #1, not built).** One provenance record of fixed size,
+**Planned (step #1, not built).** One provenance record of fixed size,
 `(surface_role, op_id, parent_a, parent_b)`, aligned to 16 bytes, is to replace the flat face and
 instance integers in the answers of the processor and the GPU, in the brick caches and in the
 payloads of the service. Roles are reserved now for original CAD faces, swept cuts, blends and the
@@ -1443,7 +1444,7 @@ The browser draws. It does not compute geometry.
 - **Error-bound heat map and deviation map.** The same samples, coloured by `error_bound`, or by
   the deviation of an uploaded STL from the STEP-derived field.
 
-**Planned (roadmap #8, #9 and #12, not built).** The orbit view is to work without a display mesh.
+**Planned (steps #8, #9 and #12, not built).** The orbit view is to work without a display mesh.
 Two plans are measured against each other: direct evaluation of the field for each view (Plan A),
 and a cache of surface witnesses in object space that the page turns and cuts by itself, with the
 service refilling only the boxes an edit changed (Plan B). The rule at the top of this section
@@ -1660,7 +1661,7 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 
 ## 17. Findings and deliberate non-goals (2026-12-10)
 
-Given by the user with the engineering roadmap ([ROADMAP.md](ROADMAP.md);
+Given by the user with the 22 steps added to the plan on 2026-12-10 ([ROADMAP.md](ROADMAP.md);
 [DECISIONS.md](DECISIONS.md), U34). They are written down so that later work does not bring back a
 known way to fail. The full reasons are in [DECISIONS.md](DECISIONS.md), rows X1 to X8. As
 everywhere in this document, no figure here was measured by us: each is arithmetic or an estimate,
@@ -1674,13 +1675,13 @@ and says which.
    second, by arithmetic (8 to 12 bytes for each of 2,073,600 pixels, 60 times a second). A warped
    image also has nothing to show where a surface comes into view, and stretches there, which is
    worst on the rim of a bore. Surface witnesses in object space (Plan B) and direct evaluation of
-   the field (Plan A) keep outlines sharp. Roadmap #8 measures the two against each other.
+   the field (Plan A) keep outlines sharp. Step #8 measures the two against each other.
 2. **Tools (section 8): a fluted 3D tool model is never subtracted from the stock of a spinning
    tool (X2).** A spinning tool removes its solid of revolution, which is why section 8 takes a
    tool as a revolved profile. A vendor's fluted model would leave helical ridges that no cut
    leaves, and would spend the GPU on faces that never cut. The planned tool twin spins the
    vendor's model into envelopes in `(r, z)`, one for what cuts and one for what does not, and
-   joins them with a presetter's measurement (roadmap #13). The raw 3D solid is kept only for
+   joins them with a presetter's measurement (step #13). The raw 3D solid is kept only for
    tools that do not spin (#17).
 3. **Rays (sections 6.3 and 10): a step is safe only by a bound over the whole step (X3).** Where
    a field underestimates the distance, marching slows down and cannot overshoot. Where its rate
@@ -1693,7 +1694,7 @@ and says which.
 
 | # | Not done | Done in its place |
 |---|---|---|
-| X4 | Hessians carried through the whole tree on the GPU | curvature in closed form on the winning analytic leaf, a jet only at a hit point, creases where the `PatchId` changes (roadmap #10) |
+| X4 | Hessians carried through the whole tree on the GPU | curvature in closed form on the winning analytic leaf, a jet only at a hit point, creases where the `PatchId` changes (step #10) |
 | X5 | third derivatives of the field in space | the change of `PatchId` already says exactly where a feature ends |
 | X6 | counting holes by integrating Gaussian curvature over smooth faces | topology read from the faces, edges and corners of the model, as the checks at import already do, and interval gradients for proofs (#18) |
 | X7 | integrals over voxels with a smoothed step | an octree pruned by intervals with the divergence theorem (#16), and integrals over `f = 0` for sensitivities (#21) |

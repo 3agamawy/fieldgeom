@@ -20,11 +20,14 @@ are in `docs/TASKS.md`.
 - Out of scope until their phase: cutting, toolpaths and machining simulation (Phase 2), everything
   in Phase 4. Not planned at all: STEP export, B-rep modeling operations, a B-rep kernel, force and
   wear physics, error compensation, controller firmware.
-- The engineering roadmap of 22 items that the user gave on 2026-12-10 is in `docs/ROADMAP.md`
-  (`docs/DECISIONS.md`, U34). It is planned only: no item starts without its pass criteria confirmed.
-  Its item 22 (STEP export) and the second half of item 17 (cutting force) go against the "not
-  planned at all" line above. Build nothing of them until the user confirms in so many words
-  (`docs/OPEN_QUESTIONS.md`, C8). What it rules out is in `docs/DECISIONS.md`, X1 to X8.
+- The plan in full, every phase and step in one sequence, is in `docs/ROADMAP.md`: the brief's
+  steps (P, C, M, Q and the gates) and the 22 steps the user added on 2026-12-10, #1 to #22
+  (`docs/DECISIONS.md`, U34). The added steps are part of the one plan, never a track beside it:
+  an addition goes into the list, table or section that already exists, at its place (U38). They
+  are planned only: no step starts without its pass criteria confirmed. Step #22 (STEP export) and
+  the second half of step #17 (cutting force) go against the "not planned at all" line above.
+  Build nothing of them until the user confirms in so many words (`docs/OPEN_QUESTIONS.md`, C8).
+  The approaches ruled out with them are in `docs/DECISIONS.md`, X1 to X8.
 
 ## Decisions already made (brief section 2)
 
@@ -83,8 +86,8 @@ are in `docs/TASKS.md`.
   the user's approval is taken to cover is in `docs/DECISIONS.md` (U15).
 - After that approval, P1 to P6 run in order without waiting between items. Stop only when a pass
   criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6). By the user's
-  word of 2026-12-10, items 1 to 7 of `docs/ROADMAP.md` also run before GATE 1 (`docs/DECISIONS.md`,
-  U36), each with its pass criteria confirmed first.
+  word of 2026-12-10, steps #1 to #7 of the plan (`docs/ROADMAP.md`) also run before GATE 1
+  (`docs/DECISIONS.md`, U36), each with its pass criteria confirmed first.
 - Each stop ends with a summary of at most 15 lines: what exists, what the reading changed, and the
   questions.
 

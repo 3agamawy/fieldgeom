@@ -5,12 +5,13 @@ the brief says it is updated after Phase 3. Its purpose today is narrower: to li
 to 3 must leave in place so that nothing has to be rebuilt later. Everything here is an interface
 or a data-model sketch. No effort or date in it is an estimate I can stand behind yet.
 
-**2026-12-10.** This page breaks down Phase 4 only. The engineering roadmap of 22 items that you
-gave on that day runs through all four phases and is in [ROADMAP.md](ROADMAP.md). It is planned
-only. Three of its items meet this page: item 9 (scan read-outs by status, and coverage per face)
-with Q5.3, item 21 (derivatives by parameter, and boundary integrals) with Q5 and Q2, and item 22
-(meshes with a certified tolerance, and selective STEP export) with Q1 and Q4. Item 22 goes against
-one line of section 2 below, and that is asked back as question C8 in `docs/OPEN_QUESTIONS.md`.
+**2026-12-10.** This page breaks down Phase 4 only. The whole plan, every phase and step in one
+sequence, is in [ROADMAP.md](ROADMAP.md). On that day you added 22 steps to it, #1 to #22. Two of
+them stand in Phase 4 and are in section 2 below: #21 (derivatives by parameter, and boundary
+integrals) and #22 (meshes with a certified tolerance, and selective STEP export). A step of
+Phase 1.5 meets this page as well: #9 (scan read-outs by status, and coverage per face) prepares
+Q5.3. Step #22 goes against one line of section 2 below, and that is asked back as question C8 in
+`docs/OPEN_QUESTIONS.md`.
 
 **Sign convention: NEGATIVE inside (union = min). Units: millimetres.**
 
@@ -31,8 +32,9 @@ These are the properties of the engine that the product is built on. Each is in
 
 ## 2. Proposed breakdown of Phase 4
 
-The brief names five items. Each is split into steps that can be reviewed separately. "Needs" lists
-what must already exist.
+The brief names five items, Q1 to Q5, and you added two steps on 2026-12-10, #21 and #22. Each of
+the five is split into steps that can be reviewed separately. "Needs" lists what must already
+exist.
 
 ### Q1. CAD application
 
@@ -48,8 +50,8 @@ Two consequences of decisions already made, stated here so they are not a surpri
 
 - **A design made in Q1 cannot be exported as STEP.** The brief rules out STEP export and a B-rep
   kernel. It can be exported as a mesh, as drawings and as toolpaths. Customers who must hand an
-  editable model to someone else would need this revisited. **2026-12-10:** item 22 of
-  [ROADMAP.md](ROADMAP.md) asks for exactly that revisit, as a selective export of the faces that
+  editable model to someone else would need this revisited. **2026-12-10:** step #22 of the plan
+  ([ROADMAP.md](ROADMAP.md)) asks for exactly that revisit, as a selective export of the faces that
   have an exact analytic form. Until you confirm it (`docs/OPEN_QUESTIONS.md`, C8), this line and
   brief section 6 stand, and nothing of an export is built.
 - **Local edits of imported geometry are not available** (move this face, delete this fillet).
@@ -93,12 +95,20 @@ Two consequences of decisions already made, stated here so they are not a surpri
 | Q5.3 Deviation reports | measured points against the design, grouped by face, with the engine's bound stated next to each figure | the certified distance tier. P4 already shows a deviation map |
 | Q5.4 Output for measuring machines | probe programs in the format your machines read | **Information from you**: which machines and software |
 
+### #21 and #22, the two steps added on 2026-12-10
+
+| Step | Delivers | Needs |
+|---|---|---|
+| #21 Derivatives by parameter, and boundary integrals | a model fitted to a cloud of scan points for Q5.3: the real diameter of a machined hole, a tool-wear offset, the tilt of an axis. Sensitivities for optimising mass, wall thickness and toolpaths in Q2 | named parameters (P2). The certified distance tier |
+| #22 Meshes with a certified tolerance, and selective STEP export | 3MF and STL meshes with a bound on their distance from the field, grouped by face, for Q1 and Q4. STEP export of the faces that have an exact analytic form, only if you confirm it (`docs/OPEN_QUESTIONS.md`, C8) | exporter plugins. M5 curve tracing for the loops of the faces |
+
 ### Order
 
 Q2 and Q3 rest on Phase 2 and on M4 to M6. Q1 rests on M7. Q4 rests on M5 and M7. Q5 rests on
 queries that exist from Phase 1 on. The brief's numbering is one possible order. A machining-first
-order (Q2, Q3, Q5, then Q1, Q4) would reach "G-code for our own controllers" sooner. This is yours
-to choose when the roadmap is updated after Phase 3.
+order (Q2, Q3, Q5, then Q1, Q4) would reach "G-code for our own controllers" sooner. #21 goes with
+Q5 and Q2, and #22 with Q1 and Q4. This is yours to choose when this page is updated after
+Phase 3.
 
 ## 3. Hooks: what each earlier item must leave in place
 
@@ -162,8 +172,8 @@ what lets a toolpath, a dimension or an inspection item say "my input changed" a
 - Which constraint solver the sketcher uses, written by us or licensed.
 - The order of Q1 to Q5.
 - Whether the lack of STEP export is acceptable for the CAD application. Since 2026-12-10 this is
-  question C8 in `docs/OPEN_QUESTIONS.md`: item 22 of [ROADMAP.md](ROADMAP.md) proposes a selective
-  export.
+  question C8 in `docs/OPEN_QUESTIONS.md`: step #22 of the plan ([ROADMAP.md](ROADMAP.md)) proposes
+  a selective export.
 - The Mazak control's options, and the program formats of our own controllers and of the measuring
   machines.
 - Multi-user editing. The command log makes it possible. Nothing else is designed for it.

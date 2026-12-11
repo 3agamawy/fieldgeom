@@ -1,8 +1,8 @@
 # References: prior art, what fieldgeom takes from it, and where it differs
 
-Added on 2026-12-10 with the [engineering roadmap](ROADMAP.md). For each source this page says
-what fieldgeom adopts, whether that is in use today or planned, and where fieldgeom goes another
-way. Item numbers such as #8 are those of the roadmap.
+For each source this page says what fieldgeom adopts, whether that is in use today or planned, and
+where fieldgeom goes another way. Step names such as P3 and #8 are those of the
+[roadmap](ROADMAP.md).
 
 Three pages hold the references, each with its own job:
 
@@ -14,18 +14,19 @@ Three pages hold the references, each with its own job:
 
 Nothing here is copied from a source. The notes are in our own words.
 
-**Read by us?** "Reading list" means the document is in the reading list, with notes. "Not read"
-means it is cited from its title, its record at the publisher or on arXiv, and the owner's notes of
-2026-12-10, and has not been obtained or read here yet. What is planned from such a source is a plan, not a finding.
+**Read by us?** "Reading list" means the document is in the reading list, with notes that say how
+far it was read. "Not read" means it could not be fetched yet: it is cited from its title, its
+record at the publisher and what other papers say of it. What is planned from such a source is a
+plan, not a finding.
 
 ## 1. Interval and affine evaluation of implicit surfaces, and proofs about topology
 
 | Source | Adopted | Where fieldgeom differs | Read by us? |
 |---|---|---|---|
 | Snyder, J. M. (1992). [Interval Analysis for Computer Graphics](https://microsoft.com/en-us/research/wp-content/uploads/2017/01/snyder0_siggraph92.pdf). ACM SIGGRAPH Computer Graphics 26(2), 121-130 | **In use:** range functions as the one interface for bounds, and branch and bound as the template for certified queries ([ARCHITECTURE.md](ARCHITECTURE.md), sections 6.2, 6.3 and 15). **Planned, #18:** isolating roots with intervals, and the test that `0` is not in `grad f([X])`, to prove a surface free of pinches | Ranges are taken per whole leaf (a primitive or an imported solid), and a second range from the rate of change is intersected with them | Reading list, re-read |
-| Duff, T. (1992). [Interval Arithmetic and Recursive Subdivision for Implicit Functions and Constructive Solid Geometry](https://doi.org/10.1145/142920.134027). ACM SIGGRAPH Computer Graphics 26(2), 131-138 | Named in the roadmap as the founding account of subdividing CSG with intervals and of pruning space by them. Culling by ranges is **in use** (sections 6.3 and 7.2). Its method was taken from Snyder 1992 and Keeter 2020, not from this paper | Culling here is value-preserving: something is dropped only when a range proves it cannot win ([DECISIONS.md](DECISIONS.md), N7) | Not read |
-| Knoll, A., Hijazi, Y., Kensler, A., Schott, M., Hansen, C., Hagen, H. (2009). [Fast Ray Tracing of Arbitrary Implicit Surfaces with Interval and Affine Arithmetic](https://doi.org/10.1111/j.1467-8659.2008.01189.x). Computer Graphics Forum 28(1), 26-40 | **Planned, #8 (Plan A):** reduced affine arithmetic along a ray segment, to keep intervals from blowing up where a variable occurs many times, on blends and patches of higher order | Not decided before the shootout of #8 | Not read |
-| Sharp, N., Jacobson, A. (2022). [Spelunking the Deep: Guaranteed Queries on General Neural Implicit Surfaces via Range Analysis](https://arxiv.org/abs/2202.02444). ACM Transactions on Graphics 41(4) | **Planned:** how to propagate tight ranges through a general graph of operations | No neural weights ([DECISIONS.md](DECISIONS.md), X8). The leaves are exact CAD primitives and faces, and the bounds are certified for measuring | Not read |
+| Duff, T. (1992). [Interval Arithmetic and Recursive Subdivision for Implicit Functions and Constructive Solid Geometry](https://doi.org/10.1145/142920.134027). ACM SIGGRAPH Computer Graphics 26(2), 131-138 | Named by the owner as the founding account of subdividing CSG with intervals and of pruning space by them. Culling by ranges is **in use** (sections 6.3 and 7.2). Its method was taken from Snyder 1992 and Keeter 2020, not from this paper | Culling here is value-preserving: something is dropped only when a range proves it cannot win ([DECISIONS.md](DECISIONS.md), N7) | Not read: it could not be fetched yet ([refs/MISSING.md](refs/MISSING.md)) |
+| Knoll, A., Hijazi, Y., Kensler, A., Schott, M., Hansen, C., Hagen, H. (2009). [Fast Ray Tracing of Arbitrary Implicit Surfaces with Interval and Affine Arithmetic](https://doi.org/10.1111/j.1467-8659.2008.01189.x). Computer Graphics Forum 28(1), 26-40 | **Planned, #8 (Plan A):** reduced affine arithmetic along a ray segment, three numbers a value, to keep ranges from blowing up where a variable occurs many times, on blends and patches of higher order | The paper leaves outward rounding out on purpose, so its ranges hold in exact arithmetic only. Here they count as bounds only with the directed rounding of #3. Its hit is a short piece of the ray that cannot exclude zero, not a proven surface, so such a hit is not shown as certified. Square roots in affine form were not reliable in float32 on its GPU, and our distance kernels are full of them. Whether it pays is settled by the shootout of #8 | Reading list, skimmed |
+| Sharp, N., Jacobson, A. (2022). [Spelunking the Deep: Guaranteed Queries on General Neural Implicit Surfaces via Range Analysis](https://arxiv.org/abs/2202.02444). ACM Transactions on Graphics 41(4), Article 107 | **Planned:** its volume and inertia from cells proven inside, with the unknown cells bounding the error, as the precedent for #16. Affine forms where a coordinate occurs many times (#8). Its answer over a box (inside, outside, unknown) is the scheme **in use** here from Snyder 1992, and it is independent support for [DECISIONS.md](DECISIONS.md), X3: a step along a ray only when a range over the whole step excludes zero | No neural weights (X8). The leaves are exact CAD primitives and faces, on which plain intervals are tight. Its guarantee is of another kind: an answer is right for some surface within a small distance of the true one, and floating-point rounding is not treated. Here an answer is a distance with an error bound and a status | Reading list, skimmed |
 | Pei (2026). [Witnessed Boolean Contracts](https://arxiv.org/abs/2610.39650). Preprint | **In use:** the idea of a certificate per query that may answer "unknown" (section 6.2) | The witness check here is our own derivation for any tree of `min` and `max` with exact leaves. The preprint proves hard union only | Reading list |
 
 ## 2. Implicit compilers, pruning of tapes over space, and tracing a surface directly
@@ -35,27 +36,28 @@ means it is cited from its title, its record at the publisher or on arXiv, and t
 | Keeter, M. J. (2020). [Massively Parallel Rendering of Complex Closed-Form Implicit Surfaces](https://www.mattkeeter.com/research/mpr/keeter_mpr20.pdf). ACM Transactions on Graphics 39(4). With the open-source projects [libfive](https://libfive.com), [MPR](https://github.com/mkeeter/mpr) and [Fidget](https://github.com/mkeeter/fidget) | **In use:** the rule for pruning by intervals, a simpler program for each region, and a wide, shallow hierarchy on the GPU (section 15). **Planned, #8:** the same pruning over the tiles of a screen | An instruction of our tape is a whole primitive or a whole imported solid, not one arithmetic operation, so identity and nearest points stay attached (N2). Added on top: STEP read directly, a face on every answer, and a status that tells an exact distance from a lower bound | The paper: reading list. The source of libfive and Fidget: not reviewed ([OPEN_QUESTIONS.md](OPEN_QUESTIONS.md), D3) |
 | Hart, J. C. (1996). [Sphere Tracing: A Geometric Method for the Antialiased Ray Tracing of Implicit Surfaces](https://graphics.stanford.edu/courses/cs348b-20-spring-content/uploads/hart.pdf). The Visual Computer 12(10), 527-545 | **In use:** the classical rules for when a field bounds the distance, in the table of distance classes (section 15). **Planned, #8:** the radius of a pixel's cone along the ray, `r(t) = t * tan(theta_pixel)`, to smooth the rim of a hole seen at a grazing angle | A step is safe only by a bound that holds over the whole step, never by the gradient at one point ([DECISIONS.md](DECISIONS.md), X3). Today's ray steps by what the field certifies as free | Reading list, skimmed |
 
-## 3. Ray spans through CSG, in one dimension and in closed form
+## 3. Rays through CSG in closed form: spans and single hits
 
 | Source | Adopted | Where fieldgeom differs | Read by us? |
 |---|---|---|---|
-| Roth, S. D. (1982). [Ray Casting for Modeling Solids](https://doi.org/10.1016/0146-664X%2882%2990169-1). Computer Graphics and Image Processing 18(2), 109-144 | **Planned, #8 (Plan A):** the exact set algebra of spans `[t_enter, t_exit]` along a ray, for planes and quadrics, with no marching | Spans would carry the face and the status of every hit. Faces that have no closed form go through interval evaluation | Not read |
-| [BRL-CAD](https://github.com/BRL-CAD/brlcad), and Kensler, A. (2006). Ray Tracing CSG Objects Using Single Hit Intersections. Short paper | **Planned, #8:** the precedent for intersecting rays with Booleans of mechanical solids analytically | As for Roth | Not read. The paper is no longer online at its first address. [A later account of it](http://xrt.wikidot.com/doc:csg) notes corrections to its tables |
+| Roth, S. D. (1982). [Ray Casting for Modeling Solids](https://doi.org/10.1016/0146-664X%2882%2990169-1). Computer Graphics and Image Processing 18(2), 109-144 | **Planned, #8 (Plan A), as one of two ways to combine leaves along a ray:** the exact set algebra of spans `[t_enter, t_exit]`, for planes and quadrics, with no marching | Spans would carry the face and the status of every hit. Faces that have no closed form go through interval evaluation. What is known of the paper here is second-hand, from Kensler 2006 | Not read: it could not be fetched yet ([refs/MISSING.md](refs/MISSING.md)) |
+| Kensler, A. (2006). [Ray Tracing CSG Objects Using Single Hit Intersections](http://xrt.wikidot.com/local--files/doc:csg/CSG.pdf). A note of three pages, dated 10 April 2006 | **Planned, #8 (Plan A), as the other way:** each solid is asked only for its nearest hit beyond a given distance, each hit is classed as entering, leaving or missing, and a table per Boolean says what to do next. Nothing is stored or sorted along the ray, which suits a GPU thread | It is the alternative to ray spans, not a form of them. Its condition is closed solids that do not pass through themselves, which the 10 coil springs of the P6 census do not meet. It treats two operands, and our `min` and `max` take many. Its printed tables hold errors, by [a later account](http://xrt.wikidot.com/doc:csg), so they would be derived again and tested against the field | Reading list, read |
+| [BRL-CAD](https://github.com/BRL-CAD/brlcad) | **Planned, #8:** the precedent for intersecting rays with Booleans of mechanical solids analytically | As for Roth | Not reviewed, not run |
 
 ## 4. Occupancy structures on the GPU, and oriented surface primitives
 
 | Source | Adopted | Where fieldgeom differs | Read by us? |
 |---|---|---|---|
-| Müller, T., Evans, A., Schied, C., Keller, A. (2022). [Instant Neural Graphics Primitives with a Multiresolution Hash Encoding](https://arxiv.org/abs/2201.05989). ACM Transactions on Graphics 41(4) | **Planned, #8:** compact occupancy masks of one bit at several scales, to skip empty space and to update only the boxes an edit changed | No hash-grid network and no density fog (X8). Occupancy is derived from certified ranges of the field | Not read |
-| Huang, B., Yu, Z., Chen, A., Geiger, A., Gao, S. (2024). [2D Gaussian Splatting for Geometrically Accurate Radiance Fields](https://arxiv.org/abs/2403.17888). ACM SIGGRAPH 2024 Conference Papers | **Planned, #8 (Plan B):** oriented discs in the tangent plane, met by a ray in closed form, as the model for surface witnesses that stay correct in perspective | A witness is computed from the exact field, with its error bound and its `Face ID`. Nothing is trained from photographs | Not read |
-| Mark, W. R., McMillan, L., Bishop, G. (1997). [Post-Rendering 3D Warping](https://doi.org/10.1145/253284.253292). Proceedings of the 1997 Symposium on Interactive 3D Graphics, 7-16 | **Not adopted.** It is the baseline that was ruled out: warping rendered depth images to new views ([DECISIONS.md](DECISIONS.md), X1) | Where a surface comes into view that no rendered image holds, a warped image has nothing to show. On the rim of a bore that stretches the picture. Witnesses in object space (Plan B) and direct evaluation (Plan A) do not have that gap | Not read |
+| Müller, T., Evans, A., Schied, C., Keller, A. (2022). [Instant Neural Graphics Primitives with a Multiresolution Hash Encoding](https://arxiv.org/abs/2201.05989). ACM Transactions on Graphics 41(4), Article 102 | **Planned, #8:** compact occupancy masks of one bit a cell at several scales, to skip empty space | No hash-grid network and no density fog (X8). The paper's bits are estimates from random samples. Here a bit is cleared only when a certified range proves the cell empty. Refilling only the boxes that an edit changed is not in the paper: it is the plan's own design | Reading list, skimmed |
+| Huang, B., Yu, Z., Chen, A., Geiger, A., Gao, S. (2024). [2D Gaussian Splatting for Geometrically Accurate Radiance Fields](https://arxiv.org/abs/2403.17888). ACM SIGGRAPH 2024 Conference Papers | **Planned, #8 (Plan B):** oriented discs in the tangent plane, met by a ray in closed form, as the model for surface witnesses that stay correct in perspective | A witness is computed from the exact field, with its error bound and its `Face ID`. It is opaque and lies where the field says. Nothing is trained from photographs. The paper keeps a disc seen edge-on alive with a blur on the screen. Here an outline comes from asking the field again | Reading list, skimmed |
+| Mark, W. R., McMillan, L., Bishop, G. (1997). [Post-Rendering 3D Warping](https://doi.org/10.1145/253284.253292). Proceedings of the 1997 Symposium on Interactive 3D Graphics, 7-16 | **Not adopted.** It is the baseline that was ruled out: warping rendered depth images to new views ([DECISIONS.md](DECISIONS.md), X1) | Where a surface comes into view that no rendered image holds, a warped image has nothing to show. The paper names the artefact itself, "rubber sheets" from the edge of a near object to the background, gives remedies and calls its result an approximation. Its guarantee covers one convex occluder. Witnesses in object space (Plan B) and direct evaluation (Plan A) do not have that gap | Reading list, skimmed |
 
 ## 5. Geometry as code, relations between bodies, and differentiable function representation
 
 | Source | Adopted | Where fieldgeom differs | Read by us? |
 |---|---|---|---|
 | Courter, B. ([blakecourter.com](https://www.blakecourter.com/)): [Geometry as Code](https://www.blakecourter.com/2026/02/07/geometry-as-code.html) (2026), [Agentic Engineering](https://www.blakecourter.com/2025/01/20/agentic-engineering.html) (2025), [Differentiable Engineering](https://www.blakecourter.com/2024/04/12/differential-engineering.html) (2024), [LOOP and VEER: the Dawn of Surface Field Modelers](https://www.blakecourter.com/2026/03/03/loop-veer.html) (2026), and unit gradient fields (UGFs). [Gradient Control Laboratories](https://www.gradientcontrol.com/) and [omega-core](https://github.com/Gradient-Control-Laboratories/omega-core) | **Planned:** primitives in a canonical form without seams (#4). Authoring in Python over a clean intermediate format (#5, #20). Fields that relate several bodies: clearance, wall thickness, what a process can reach (#11). Process data kept apart from geometry (#6). Hooks that a machine can verify, for CAD driven by agents | fieldgeom starts from STEP: every answer keeps the face and the assembly occurrence it came from, and says whether it is a certified distance or a lower bound. Its target is measuring and the safety of CNC programs. See the note under this table for what was and was not checked | Pages read on 2026-12-10, see the note. Nothing was run |
-| Fayolle, P.-A., Maltsev, E. A. (2025). [PyFRep: Shape Modeling with Differentiable Function Representation](https://arxiv.org/abs/2504.14216). arXiv preprint 2504.14216 | **Planned, #21:** derivatives in space, `grad_x f`, kept apart from sensitivities to the parameters of a shape, `df / dtheta`, so that fitting parameters stays well posed on shapes with sharp creases | The derivatives would come with bounds, and the fitted part keeps its faces | Not read |
+| Fayolle, P.-A., Maltsev, E. A. (2025). [PyFRep: Shape Modeling with Differentiable Function Representation](https://arxiv.org/abs/2504.14216). arXiv preprint 2504.14216 | **Planned, #21:** derivatives in space, `grad_x f`, kept apart from sensitivities to the parameters of a shape, `df / dtheta`, so that fitting parameters stays well posed on shapes with sharp creases | The derivatives would come with bounds, and the fitted part keeps its faces. The paper uses POSITIVE inside, the opposite of ours. Its fit minimises the raw value of the field. Here the residual would be the certified distance with its status. It differentiates through the whole tree, which X4 rules out for the GPU kernels | Reading list, read |
 
 **What was checked on 2026-12-10, from public pages only.** The four posts exist under the titles
 given. The third is listed as "Differentiable Engineering" in GCL's news, and its address reads
@@ -103,6 +105,7 @@ asks for before any claim of a differentiator is still owed for libfive and nTop
 - pruning an expression over a spatial hierarchy by interval results: Keeter 2020;
 - sphere tracing with Lipschitz bounds: Hart 1996;
 - the algebra of ray spans through CSG: Roth 1982 and BRL-CAD;
+- CSG along a ray from nearest hits alone: Kensler 2006;
 - a certificate per query that may say "unknown": Pei 2026;
 - the sign from the nearest face, edge or vertex: Bærentzen and Aanæs 2005;
 - dual contouring: Ju and others 2002;
@@ -122,11 +125,17 @@ asks for before any claim of a differentiator is still owed for libfive and nTop
 
 How far each of these is new against libfive and nTop in detail has not been reviewed (D3).
 
-## Citations corrected against the roadmap as first given
+## Citations corrected
+
+Against the citations as the owner first gave them on 2026-12-10:
 
 - Mark, McMillan and Bishop 1997: the paper at the symposium is titled "Post-Rendering 3D Warping".
   "Post-Rendering 3D Image Warping" is the title of Mark's dissertation of 1999.
-- Kensler 2006: no report series or number could be confirmed for it. It is cited here as a short
-  paper.
+- Kensler 2006: the note carries no report series and no number. It was named as a precedent for
+  ray spans. Read, it is the alternative to them (section 3).
+- Müller and others 2022: the occupancy grids are in the paper. Updating only the boxes that an
+  edit changed is not (section 4).
+- Duff 1992: the publisher's record gives the title without its first "and". Which form the paper
+  prints was not checked, because the paper could not be fetched.
 - The count of public files: 1,588 is the set of step 2. The comparison with Open CASCADE ran on
   1,490 of them, the 745 before and after pairs of the BenchCAD edit set, at 26,956,671 points.
