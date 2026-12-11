@@ -19,7 +19,7 @@ tags:
 > `start_viewer.bat`, and drop a STEP file on the page that opens.
 >
 
-Open in VS Code: [README.md:652](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:652)
+Open in VS Code: [README.md:525](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:525)
 <!-- context:end -->
 
 ## Connections

@@ -17,6 +17,7 @@ File [docs/interactives/README.md](vscode://file/C:/Users/3agamawy/fieldgeom/doc
 
 Recent commits:
 
+- 2026-12-11 · `02f3c4630` · README: drop the step 1, step 2 and web viewer sections
 - 2026-12-06 · `c23ddbba7` · docs: interactives for step 2, the test results and the witness check
 - 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
 
@@ -55,7 +56,7 @@ bound-only region of page 14 has the same count as the engine on that slice (1,0
 points).
 
 The pages are served as a website from the `docs/` folder of the `main` branch (GitHub Pages),
-which is why `docs/.nojekyll` exists. The pictures in `img/` are what the top-level README shows.
+which is why `docs/.nojekyll` exists. Seven of the pictures in `img/` are shown in the top-level README.
 They were taken from these pages in a headless browser at their default settings.
 <!-- context:end -->
 

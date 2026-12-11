@@ -14,12 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › The web viewer
-> To start it, build the engine and the page as [[RUNBOOK|`docs/RUNBOOK.md`]] says, then
-> double-click `start_viewer.bat`.
+> [!quote] [[README|README.md]] › fieldgeom › Why fields, and why on the GPU › 7. Why fields through the whole stack
+> Today a design is translated at every stage: tessellated for display, exported as a mesh to CAM,
+> exported again for inspection. Each copy adds error and loses the identity of the faces. With a
+> field, every stage asks the same function, so there is one copy of the geometry and nothing to
+> translate. That is why fieldgeom uses fields from design to inspection. The values shown are
+> typical examples, not measurements.
 >
 
-Open in VS Code: [README.md:397](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:397)
+Open in VS Code: [README.md:270](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:270)
 <!-- context:end -->
 
 ## Connections

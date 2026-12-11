@@ -16,8 +16,6 @@ tags:
 Picture [docs/interactives/img/face-set.png](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/img/face-set.png)
 
 ![[face-set.png]]
-
-Shown in: [[README|README.md]]
 <!-- context:end -->
 
 ## Connections

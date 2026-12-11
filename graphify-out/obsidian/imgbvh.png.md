@@ -16,8 +16,6 @@ tags:
 Picture [docs/interactives/img/bvh.png](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/img/bvh.png)
 
 ![[bvh.png]]
-
-Shown in: [[README|README.md]]
 <!-- context:end -->
 
 ## Connections

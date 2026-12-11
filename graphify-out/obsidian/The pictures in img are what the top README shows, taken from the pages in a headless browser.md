@@ -15,7 +15,7 @@ tags:
 
 > [!quote] [[interactivesREADME|docs/interactives/README.md]] › Interactive explainers
 > The pages are served as a website from the `docs/` folder of the `main` branch (GitHub Pages),
-> which is why `docs/.nojekyll` exists. The pictures in `img/` are what the top-level README shows.
+> which is why `docs/.nojekyll` exists. Seven of the pictures in `img/` are shown in the top-level README.
 > They were taken from these pages in a headless browser at their default settings.
 
 Open in VS Code: [docs/interactives/README.md:34](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/README.md:34)
