@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { unpack } from '../src/data.ts';
-import { bound, faceLines, hue, mm, niceStep, plane, point, readPoint, seamLine, tree } from '../src/look.ts';
+import { bound, faceLines, hidden, hue, isOff, mm, niceStep, partlyOff, plane, point, readPoint, seamLine, switchGroup, switchMember, tree } from '../src/look.ts';
+import type { Off } from '../src/look.ts';
 
 test('a pack comes apart as apps/service/pack.h puts it together', () => {
   let header = JSON.stringify({
@@ -105,4 +106,42 @@ test('a picked face says its numbers as the file gives them', () => {
   assert.equal(sphere[0], 'Sphere, radius 12.5 mm, diameter 25 mm, centre 1,  2,  3');
   const spline = faceLines({ ...base, edges: [], neighbours: [], placed: true, surface: { kind: 'b_spline', degrees: [3, 2], counts: [8, 6], rational: true } });
   assert.deepEqual(spline, ['B-spline surface, degrees 3 and 2, 8 by 6 control points, with weights', "Moved from the part's own frame to the model's"]);
+});
+
+test('parts and faces go off and on', () => {
+  const none: Off = new Set();
+  const faces = [0, 1, 2];
+  let off = switchMember(none, '3', faces, 1, false);
+  assert.deepEqual([isOff(off, '3', 0), isOff(off, '3', 1), isOff(off, '3')], [false, true, false]);
+  assert.ok(partlyOff(off, '3') && !partlyOff(off, '31'));
+  // The last face that goes off takes the part with it.
+  off = switchMember(switchMember(off, '3', faces, 0, false), '3', faces, 2, false);
+  assert.deepEqual([...off], ['3']);
+  assert.ok(!partlyOff(off, '3') && isOff(off, '3', 2));
+  // A face of a part that is off goes on alone.
+  off = switchMember(off, '3', faces, 2, true);
+  assert.deepEqual([...off].sort(), ['3/0', '3/1']);
+  // The part goes on with all of its faces, and off whatever its faces were. Others stay.
+  off = switchGroup(new Set([...off, '31', '4/0']), '3', true);
+  assert.deepEqual([...off].sort(), ['31', '4/0']);
+  assert.deepEqual([...switchGroup(new Set(['3/0']), '3', false)], ['3']);
+});
+
+test('what is off is found among the faces of the picture', () => {
+  const matrix = [0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1];
+  const places = [{ part: 0, path: 'top / a', matrix }, { part: 0, path: 'top / b', matrix }, { part: 1, path: 'top / c', matrix }];
+  const patches = [null, { part_index: 0, path: 'top/a', face: 0 }, { part_index: 0, path: 'top/a', face: 1 },
+    { part_index: 0, path: 'top/b', face: 0 }, { part_index: 1, path: 'elsewhere', face: 0 }];
+  let h = hidden(new Set(['0']), patches, places);
+  assert.deepEqual([[...h.faces], [...h.places]], [[1, 2], [1, 2]]);  // one place of a part, not the other
+  h = hidden(new Set(['1/0']), patches, places);
+  assert.deepEqual([[...h.faces], [...h.places]], [[3], []]);
+  h = hidden(new Set(['2']), patches, places);
+  assert.deepEqual([...h.faces], [4]);  // a part in one place only
+  // An edge goes with its place, or with the last of its faces.
+  h = hidden(new Set(['0/1', '1']), patches, places);
+  assert.deepEqual([h.edge(0, [0, 1]), h.edge(0, [1]), h.edge(0, []), h.edge(1, [0, 1])], [false, true, false, true]);
+  // The shapes of a design.
+  const shapes = [null, { path: '', node: 5 }, { path: '', node: 5 }, { path: '', node: 6 }];
+  assert.deepEqual([...hidden(new Set(['n5/2', 'n6']), shapes, []).faces], [2, 3]);
 });

@@ -40,6 +40,9 @@ th, td { text-align: left; vertical-align: top; padding: 2px 8px 2px 0; }
 th { color: var(--dim); font-weight: 500; white-space: nowrap; } td.long { overflow-wrap: anywhere; }
 ul { list-style: none; margin: 0; padding-left: 14px; } #tree > ul { padding-left: 0; }
 summary { cursor: pointer; }
+button.tick { width: 15px; height: 15px; padding: 0; margin-right: 6px; border-radius: 3px; font-size: 11px; line-height: 12px;
+              text-align: center; vertical-align: -1px; }
+button.tick[aria-checked=true], button.tick[aria-checked=mixed] { background: #23466b; border-color: var(--accent); }
 .issue { padding: 4px 0; border-bottom: 1px solid var(--line); }
 .print { margin-bottom: 6px; } .code { user-select: all; overflow-wrap: anywhere; }
 pre { margin: 4px 0; padding: 8px; max-height: 260px; overflow: auto; background: var(--bg); border: 1px solid var(--line);

@@ -3,8 +3,8 @@ import { useState } from 'react';
 import type { ReactNode } from 'react';
 
 import type { Fingerprint, Issue, Patch, View } from './data.ts';
-import { mm, seamLine, tree } from './look.ts';
-import type { Branch } from './look.ts';
+import { isOff, mm, partlyOff, seamLine, switchGroup, switchMember, tree } from './look.ts';
+import type { Branch, Off } from './look.ts';
 
 const plural = (n: number, one: string, many = one + 's') => `${n} ${n === 1 ? one : many}`;
 
@@ -88,39 +88,64 @@ export function Report({ view }: { view: View }) {
   );
 }
 
+// Shows or hides a part or a face in the picture.
+type Shown = boolean | 'mixed';
+function Tick({ shown, what, name, turn }: { shown: Shown; what: 'place' | 'face' | 'branch'; name: string; turn: () => void }) {
+  return <button className="tick" role="checkbox" aria-checked={shown} aria-label={`Show ${name}`} title={shown === true ? 'Hide' : 'Show'} data-what={what}
+    onClick={(e) => { e.preventDefault(); turn(); }}>{shown === 'mixed' ? '–' : shown ? '✓' : ''}</button>;
+}
+const shownOf = (off: Off, group: string): Shown => (isOff(off, group) ? false : partlyOff(off, group) ? 'mixed' : true);
+interface Switches { off: Off; setOff: (off: Off) => void }
+
+// The places of a branch and of the branches under it.
+const placesOf = (b: Branch): string[] => [...b.places.map((p) => `${p.instance}`), ...b.branches.flatMap(placesOf)];
+function BranchTick({ branch, off, setOff }: { branch: Branch } & Switches) {
+  const groups = placesOf(branch);
+  const each = groups.map((g) => shownOf(off, g));
+  const shown = each.every((s) => s === true) ? true : each.every((s) => s === false) ? false : 'mixed';
+  return <Tick shown={shown} what="branch" name={branch.name} turn={() => setOff(groups.reduce((o, g) => switchGroup(o, g, shown !== true), off))} />;
+}
+
 type Choice = { part?: number; face?: number; instance?: number; patch?: number; node?: number };
 
 // The faces of a part, or of one place of it.
-function Faces({ view, part, instance, chosen, choose }: { view: View; part: number; instance?: number; chosen: Choice; choose: (c: Choice) => void }) {
+function Faces({ view, part, instance, chosen, choose, off, setOff }: { view: View; part: number; instance: number; chosen: Choice; choose: (c: Choice) => void } & Switches) {
   const [most, setMost] = useState(200);
   const faces = view.outline.parts[part]!.faces;
   return <ul>
     {faces.slice(0, most).map(([id, kind], face) => (
-      <li key={face}><button className={chosen.part === part && chosen.face === face && (chosen.instance === undefined || chosen.instance === instance) ? 'row on' : 'row'}
+      <li key={face}><Tick shown={!isOff(off, `${instance}`, face)} what="face" name={`face #${id}`}
+        turn={() => setOff(switchMember(off, `${instance}`, faces.map((_, i) => i), face, isOff(off, `${instance}`, face)))} /><button className={chosen.part === part && chosen.face === face && (chosen.instance === undefined || chosen.instance === instance) ? 'row on' : 'row'}
         onClick={() => choose({ part, face, instance })}>#{id} <span className="dim">{kind}</span></button></li>
     ))}
     {faces.length > most && <li><button className="link" onClick={() => setMost(most + 1000)}>{faces.length - most} more faces</button></li>}
   </ul>;
 }
 
-function Places({ branch, ...rest }: { branch: Branch; view: View; chosen: Choice; choose: (c: Choice) => void }) {
-  const { view, chosen, choose } = rest;
+function Places({ branch, ...rest }: { branch: Branch; view: View; chosen: Choice; choose: (c: Choice) => void } & Switches) {
+  const { view, chosen, choose, off, setOff } = rest;
   const [most, setMost] = useState(200);
   return <ul>
-    {branch.branches.map((b, i) => <li key={'b' + i}><Fold title={b.name || '(no name)'} open={branch.branches.length < 6}>{() => <Places branch={b} {...rest} />}</Fold></li>)}
+    {branch.branches.map((b, i) => <li key={'b' + i}><Fold title={<><BranchTick branch={b} off={off} setOff={setOff} />{b.name || '(no name)'}</>} open={branch.branches.length < 6}>{() => <Places branch={b} {...rest} />}</Fold></li>)}
     {branch.places.slice(0, most).map(({ instance, name }) => {
       const part = view.outline.instances[instance]!.part;
       const on = chosen.instance === instance && chosen.face === undefined;
+      const shown = shownOf(off, `${instance}`);
       return <li key={instance}><Fold className={on ? 'on' : ''} title={<>
+        <Tick shown={shown} what="place" name={name || 'part'} turn={() => setOff(switchGroup(off, `${instance}`, shown !== true))} />
         <button className="row" onClick={(e) => { e.preventDefault(); choose({ part, instance }); }}>{name || view.outline.parts[part]!.name || 'part'}</button>
-        <span className="dim"> {plural(view.outline.parts[part]!.faces.length, 'face')}</span></>}>
+        <span className="dim"> {plural(view.outline.parts[part]!.faces.length, 'face')}</span>
+        {view.outline.instances.length > 1 && <> <button className="link" title="Hide all other parts" onClick={(e) => {
+          e.preventDefault();
+          setOff(new Set(view.outline.instances.map((_, i) => `${i}`).filter((g) => g !== `${instance}`)));
+        }}>only</button></>}</>}>
         {() => <Faces part={part} instance={instance} {...rest} />}</Fold></li>;
     })}
     {branch.places.length > most && <li><button className="link" onClick={() => setMost(most + 1000)}>{branch.places.length - most} more</button></li>}
   </ul>;
 }
 
-export function Tree({ view, patches, chosen, choose }: { view: View; patches: (Patch | null)[]; chosen: Choice; choose: (c: Choice) => void }) {
+export function Tree({ view, patches, chosen, choose, off, setOff }: { view: View; patches: (Patch | null)[]; chosen: Choice; choose: (c: Choice) => void } & Switches) {
   const [root] = useState(() => tree(view.outline.instances));
   if (view.field.design) {
     // A design has no file to name its faces: its nodes do, once the solid is drawn.
@@ -133,12 +158,14 @@ export function Tree({ view, patches, chosen, choose }: { view: View; patches: (
     });
     return <section id="tree"><h2>Shapes and faces</h2>
       {nodes.size === 0 && <p className="dim">Listed once the solid is drawn.</p>}
-      <ul>{[...nodes].sort((a, b) => a[1].name.localeCompare(b[1].name, undefined, { numeric: true })).map(([node, n]) => <li key={node}><Fold title={<button className={chosen.node === node ? 'row on' : 'row'} onClick={(e) => { e.preventDefault(); choose({ node }); }}>{n.name}</button>}>
-        {() => <ul>{n.faces.map(([i, p]) => <li key={i}><button className={chosen.patch === i ? 'row on' : 'row'} onClick={() => choose({ patch: i })}>{p.side} <span className="dim">{p.path}</span></button></li>)}</ul>}
+      <ul>{[...nodes].sort((a, b) => a[1].name.localeCompare(b[1].name, undefined, { numeric: true })).map(([node, n]) => <li key={node}><Fold title={<><Tick shown={shownOf(off, `n${node}`)} what="place" name={n.name}
+        turn={() => setOff(switchGroup(off, `n${node}`, shownOf(off, `n${node}`) !== true))} /><button className={chosen.node === node ? 'row on' : 'row'} onClick={(e) => { e.preventDefault(); choose({ node }); }}>{n.name}</button></>}>
+        {() => <ul>{n.faces.map(([i, p]) => <li key={i}><Tick shown={!isOff(off, `n${node}`, i)} what="face" name={`${n.name} ${p.side ?? ''}`}
+          turn={() => setOff(switchMember(off, `n${node}`, n.faces.map(([k]) => k), i, isOff(off, `n${node}`, i)))} /><button className={chosen.patch === i ? 'row on' : 'row'} onClick={() => choose({ patch: i })}>{p.side} <span className="dim">{p.path}</span></button></li>)}</ul>}
       </Fold></li>)}</ul></section>;
   }
   return <section id="tree"><h2>Parts and faces</h2>
-    <Places branch={root} view={view} chosen={chosen} choose={choose} />
+    <Places branch={root} view={view} chosen={chosen} choose={choose} off={off} setOff={setOff} />
     {!view.outline.instances_complete && <p className="bad">The assembly places more parts than are listed.</p>}
   </section>;
 }
