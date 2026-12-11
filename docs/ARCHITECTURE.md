@@ -582,6 +582,9 @@ gets an entry in the instance table (section 9).
   places are listed in the P6 report, as the brief decides.
 - Every occurrence is also a node of its own, so the viewer can evaluate, mesh and show one part
   without its neighbours.
+- At a point the reference asks the part whose box is nearest, and then only those whose box is not
+  certainly farther than what it found (since P6, `src/eval/reference.cpp`, decision G56). No bit of
+  an answer changes by it: `EvalOptions::every_solid` asks them all, for the test.
 
 As built in step 2 (`api::Scene`, `include/fieldgeom/api/scene.h`): an import becomes one field.
 Each solid is one `FaceSet` node, stored once. A part is the union of its solids, a component is
