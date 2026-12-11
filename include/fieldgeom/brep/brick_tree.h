@@ -1016,9 +1016,10 @@ template <class Exec>
 void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
                 const PartsT<double>& exact, const Patches& patches, bool freeform,
                 Level<Exec>& root, Tree<Exec>& tree) {
-  // How much may be in hand at once: candidate faces, and candidates of every other kind.
-  constexpr std::uint64_t kFaces = 1U << 20;
-  constexpr std::uint64_t kOthers = 1U << 24;
+  // How much may be in hand at once: candidate faces, and candidates of every other kind. The
+  // bits do not depend on it.
+  constexpr std::uint64_t kFaces = Exec::kFaces;
+  constexpr std::uint64_t kOthers = 16 * kFaces;
   Level<Exec> other(run);
   Level<Exec>* from = &root;
   Level<Exec>* next = &other;

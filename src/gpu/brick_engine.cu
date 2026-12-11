@@ -2,12 +2,15 @@
 //
 // The bricks on the graphics card: building them and asking them. Everything that decides an
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
+#include <cuda.h>
 #include <cuda_runtime.h>
 
 #include <algorithm>
 #include <chrono>
 #include <map>
 #include <string>
+#include <type_traits>
+#include <utility>
 #include <vector>
 
 #include "fieldgeom/brep/brick_score.h"
@@ -52,45 +55,133 @@ void follow(std::size_t& portion, double seconds) {
   }
 }
 
+// The driver's calls that put memory behind addresses set aside beforehand, so that a piece of
+// memory can grow where it is. They are looked up, not linked: the program must also start where
+// there is no driver. `step`: pieces are multiples of it. 0: this GPU cannot do it.
+struct Driver {
+  decltype(&cuMemAddressReserve) reserve = nullptr;
+  decltype(&cuMemAddressFree) unreserve = nullptr;
+  decltype(&cuMemCreate) create = nullptr;
+  decltype(&cuMemRelease) release = nullptr;
+  decltype(&cuMemMap) map = nullptr;
+  decltype(&cuMemUnmap) unmap = nullptr;
+  decltype(&cuMemSetAccess) access = nullptr;
+  CUmemAllocationProp kind{};
+  std::size_t step = 0;
+  std::size_t total = 0;  // the GPU's memory
+
+  static Driver of_this_gpu() {
+    Driver d;
+    decltype(&cuDeviceGet) get_device = nullptr;
+    decltype(&cuDeviceGetAttribute) attribute = nullptr;
+    decltype(&cuMemGetAllocationGranularity) granularity = nullptr;
+    const auto find = [](const char* name, auto& call) {
+      void* p = nullptr;
+      if (cudaGetDriverEntryPoint(name, &p, cudaEnableDefault) != cudaSuccess || p == nullptr) {
+        return false;
+      }
+      call = reinterpret_cast<std::remove_reference_t<decltype(call)>>(p);
+      return true;
+    };
+    int number = 0;
+    CUdevice device = 0;
+    int can = 0;
+    std::size_t step = 0;
+    std::size_t free = 0;
+    d.kind.type = CU_MEM_ALLOCATION_TYPE_PINNED;
+    d.kind.location.type = CU_MEM_LOCATION_TYPE_DEVICE;
+    if (find("cuDeviceGet", get_device) && find("cuDeviceGetAttribute", attribute) &&
+        find("cuMemGetAllocationGranularity", granularity) &&
+        find("cuMemAddressReserve", d.reserve) && find("cuMemAddressFree", d.unreserve) &&
+        find("cuMemCreate", d.create) && find("cuMemRelease", d.release) &&
+        find("cuMemMap", d.map) && find("cuMemUnmap", d.unmap) &&
+        find("cuMemSetAccess", d.access) && cudaGetDevice(&number) == cudaSuccess &&
+        get_device(&device, number) == CUDA_SUCCESS &&
+        attribute(&can, CU_DEVICE_ATTRIBUTE_VIRTUAL_MEMORY_MANAGEMENT_SUPPORTED, device) ==
+            CUDA_SUCCESS &&
+        can != 0 && cudaMemGetInfo(&free, &d.total) == cudaSuccess) {
+      d.kind.location.id = number;
+      if (granularity(&step, &d.kind, CU_MEM_ALLOC_GRANULARITY_MINIMUM) == CUDA_SUCCESS) {
+        d.step = step;
+      }
+    }
+    return d;
+  }
+};
+
 // Runs the steps of brick_tree.h on the graphics card. Remembers the first thing that failed, and
 // does nothing after it.
 class OnCard {
+  // Memory that grows where it is: addresses for all the GPU has, with memory behind the first
+  // `bytes` of them.
+  struct Range {
+    CUdeviceptr at = 0;  // 0: none
+    std::size_t bytes = 0;
+    std::size_t addresses = 0;
+    std::vector<std::pair<CUmemGenericAllocationHandle, std::size_t>> pieces;
+  };
+
  public:
+  // At once (brick_tree.h): a quarter of what the processor takes. The lists in hand were most of
+  // the memory that building took, and fewer of them cost it little time.
+  static constexpr std::uint64_t kFaces = 1U << 18;
   template <class T>
   class Array {
    public:
     explicit Array(OnCard& run) : run_(&run) {}
     Array(const Array&) = delete;
     Array& operator=(const Array&) = delete;
-    ~Array() { run_->give_back(data_, room_ * sizeof(T)); }
+    ~Array() { drop(); }
     T* data() { return data_; }
     const T* data() const { return data_; }
     std::size_t room() const { return room_; }
     T* resize(std::size_t n) {
       if (n > room_) {
-        run_->give_back(data_, room_ * sizeof(T));
-        data_ = nullptr;
-        room_ = 0;
+        drop();
         take(n, n);
       }
       return data_;
     }
-    // Keeps what is there. The old and the new are held at once while it is copied, so it grows
-    // by an eighth more than it needs, not by half again (plans/P6.md, item 3).
+    // Keeps what is there. A large one grows where it is: to copy it would hold the old and the
+    // new at once, and that was most of what building a large part took (plans/P6.md, item 3).
     T* grow(std::size_t n) {
-      if (n > room_) {
-        T* old = data_;
-        const std::size_t had = room_;
-        take(had == 0 ? n : std::max(n, had + had / 8), n);
-        if (old != nullptr && run_->ok()) {
-          run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
-        }
-        run_->give_back(old, had * sizeof(T));
+      if (n <= room_ || !run_->ok()) {
+        return data_;
       }
+      if (range_.at != 0) {
+        stretch(n);
+        return data_;
+      }
+      T* old = data_;
+      const std::size_t had = room_;
+      if (n * sizeof(T) >= kLarge && run_->open(range_)) {
+        data_ = reinterpret_cast<T*>(range_.at);
+        stretch(n);
+      } else {
+        take(had == 0 ? n : std::max(n, had + had / 2), n);
+      }
+      if (old != nullptr && run_->ok()) {
+        run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
+      }
+      run_->give_back(old, had * sizeof(T));
       return data_;
     }
 
    private:
+    static constexpr std::size_t kLarge = std::size_t{16} << 20;
+    void drop() {
+      if (range_.at != 0) {
+        run_->close(range_);
+      } else {
+        run_->give_back(data_, room_ * sizeof(T));
+      }
+      data_ = nullptr;
+      room_ = 0;
+    }
+    void stretch(std::size_t n) {
+      run_->stretch(range_, n * sizeof(T));
+      room_ = range_.bytes / sizeof(T);
+    }
     void take(std::size_t want, std::size_t need) {
       std::size_t bytes = want * sizeof(T);
       data_ = static_cast<T*>(run_->take(bytes, need * sizeof(T)));
@@ -99,6 +190,7 @@ class OnCard {
     OnCard* run_;
     T* data_ = nullptr;
     std::size_t room_ = 0;
+    Range range_;
   };
 
   OnCard() = default;
@@ -207,6 +299,55 @@ class OnCard {
     kept_.clear();
   }
 
+  // Sets addresses aside. False: this GPU cannot do it.
+  bool open(Range& r) {
+    if (!asked_) {
+      driver_ = Driver::of_this_gpu();
+      asked_ = true;
+    }
+    if (driver_.step == 0) {
+      return false;
+    }
+    r.addresses = driver_.total / driver_.step * driver_.step;
+    if (driver_.reserve(&r.at, r.addresses, 0, 0, 0) != CUDA_SUCCESS) {
+      r.at = 0;
+      return false;
+    }
+    return true;
+  }
+  // Puts memory behind them, for `need` bytes: an eighth more than there was when there is room
+  // for it, else just enough.
+  void stretch(Range& r, std::size_t need) {
+    if (!ok()) {
+      return;
+    }
+    const auto more = [&](std::size_t bytes) {
+      return (bytes - r.bytes + driver_.step - 1) / driver_.step * driver_.step;
+    };
+    const std::size_t least = more(need);
+    if (add(r, std::max(least, more(r.bytes + r.bytes / 8)))) {
+      return;
+    }
+    empty();
+    if (least > room()) {
+      fail(kUsedUp);
+    } else if (!add(r, least)) {
+      check(cudaErrorMemoryAllocation);
+    }
+  }
+  void close(Range& r) {
+    cudaDeviceSynchronize();  // nothing may still be reading it
+    CUdeviceptr at = r.at;
+    for (const auto& [handle, bytes] : r.pieces) {
+      driver_.unmap(at, bytes);
+      driver_.release(handle);
+      at += bytes;
+    }
+    driver_.unreserve(r.at, r.addresses);
+    live_ -= r.bytes;
+    r = {};
+  }
+
   // What may be taken in all, what is taken now, and what is left of the limit.
   void limit(std::size_t bytes) { limit_ = bytes; }
   std::size_t limit() const { return limit_; }
@@ -216,6 +357,34 @@ class OnCard {
   static constexpr const char* kUsedUp = "the bytes allowed on the graphics card are used up";
 
  private:
+  // One more piece of memory behind the addresses. False: there is no room for it.
+  bool add(Range& r, std::size_t bytes) {
+    if (bytes > room() || bytes > r.addresses - r.bytes) {
+      return false;
+    }
+    CUmemGenericAllocationHandle handle = 0;
+    if (driver_.create(&handle, bytes, &driver_.kind, 0) != CUDA_SUCCESS) {
+      return false;
+    }
+    const CUdeviceptr at = r.at + r.bytes;
+    if (driver_.map(at, bytes, 0, handle, 0) != CUDA_SUCCESS) {
+      driver_.release(handle);
+      return false;
+    }
+    CUmemAccessDesc access{};
+    access.location = driver_.kind.location;
+    access.flags = CU_MEM_ACCESS_FLAGS_PROT_READWRITE;
+    if (driver_.access(at, bytes, &access, 1) != CUDA_SUCCESS) {
+      driver_.unmap(at, bytes);
+      driver_.release(handle);
+      return false;
+    }
+    r.pieces.emplace_back(handle, bytes);
+    r.bytes += bytes;
+    live_ += bytes;
+    return true;
+  }
+
   static constexpr std::size_t kKept = std::size_t{1} << 28;
   static std::size_t rounded(std::size_t bytes) {
     if (bytes > kKept) {
@@ -228,6 +397,8 @@ class OnCard {
     return n;
   }
   std::multimap<std::size_t, void*> kept_;
+  Driver driver_;
+  bool asked_ = false;  // what the driver can do
   std::string why_;
   std::size_t limit_ = kNoLimit;
   std::size_t live_ = 0;

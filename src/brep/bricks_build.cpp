@@ -635,6 +635,7 @@ class Filler {
 // Runs the steps of brick_tree.h on the processor's threads.
 class OnThreads {
  public:
+  static constexpr std::uint64_t kFaces = 1U << 20;  // at once (brick_tree.h)
   template <class T>
   class Array {
    public:

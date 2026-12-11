@@ -321,6 +321,38 @@ TEST(Bricks, TheGraphicsCardBuildsTheSameBricks) {
             << " cells of " << std::size(kModels) << " parts\n";
 }
 
+// Building takes little more of the GPU's memory than the bricks do in the end: they grow where
+// they are, never the old beside the new (plans/P6.md, item 3).
+TEST(Bricks, BuildingOnTheGpuTakesLittleMoreThanTheBricks) {
+  const auto coarse = bricks_of("bracket.stp");
+  ASSERT_NE(coarse, nullptr);
+  fg::brep::BrickOptions fine;
+  fine.worth = 4e-10;  // far more bricks than the part needs
+  const auto tables = brick_tables(*coarse->set, fine);
+  std::string why;
+  double seconds = 0.0;
+  const auto free = fg::gpu::BrickEngine::build(*tables, seconds, why);
+  if (fg::gpu::devices() == 0) {
+    GTEST_SKIP() << "no GPU: " << why;
+  }
+  ASSERT_NE(free, nullptr) << why;
+  const std::size_t kept = free->bytes() >> 20;
+  ASSERT_GT(kept, 150U) << "too small to tell";
+  const std::size_t limit = 400;
+  const auto tight = fg::gpu::BrickEngine::build(*tables, seconds, why, 0, limit << 20);
+  ASSERT_NE(tight, nullptr) << why << ": " << kept << " MB of bricks in " << limit;
+  Bricks one;
+  Bricks two;
+  ASSERT_TRUE(free->copy(one, why)) << why;
+  ASSERT_TRUE(tight->copy(two, why)) << why;
+  EXPECT_TRUE(one.grid == two.grid && one.nodes == two.nodes);
+  EXPECT_EQ(one.cells.size(), two.cells.size());
+  ASSERT_EQ(one.words.size(), two.words.size());
+  EXPECT_EQ(std::memcmp(one.words.data(), two.words.data(), 4 * one.words.size()), 0);
+  std::cout << "[ measured ] " << kept << " MB of bricks were built in " << limit
+            << " MB of the GPU\n";
+}
+
 // The bricks of the test parts stay the same bits when the way they are built changes (plans/P6.md,
 // item 3): their digests are kept in tests/data/bricks/digests.txt. FG_UPDATE_BRICKS=1 writes
 // them anew; the diff must then be read and explained.
