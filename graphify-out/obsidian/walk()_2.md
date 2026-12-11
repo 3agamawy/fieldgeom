@@ -35,9 +35,9 @@ def walk(doc, make, join):
 
 ## Connections
 - [[The same pieces and the same cuts as in the design's formula.]] - `rationale_for` [EXTRACTED]
-- [[build()_2]] - `contains` [EXTRACTED]
+- [[build()_4]] - `contains` [EXTRACTED]
 - [[prep()]] - `calls` [EXTRACTED]
 - [[race.py]] - `contains` [EXTRACTED]
-- [[run()_8]] - `calls` [EXTRACTED]
+- [[run()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

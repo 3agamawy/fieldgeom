@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 84"
+community: "Community 5"
 location: "L237"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_5
 ---
 
 # Repository layout
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › Trying it
+> [!quote] [[README|README.md]] › fieldgeom › Trying it › A shape file, and Python
 > The web viewer: build its page as [[RUNBOOK|`docs/RUNBOOK.md`]] says, double-click
 > `start_viewer.bat`, and drop a STEP file on the page that opens.
 >
 
-Open in VS Code: [README.md:569](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:569)
+Open in VS Code: [README.md:652](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:652)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [README.md:569](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[specsP1]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_84
+#graphify/concept #graphify/EXTRACTED #community/Community_5

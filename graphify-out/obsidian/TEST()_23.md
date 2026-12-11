@@ -1,12 +1,12 @@
 ---
-source_file: "tests/service_test.cpp"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 326"
-location: "L627"
+community: "Community 279"
+location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_326
+  - community/Community_279
 ---
 
 # TEST()
@@ -14,31 +14,46 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:627](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:627)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:425](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:425)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ServiceTest.AProbeGivesTheEnginesOwnNumbersBitForBit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:152): Mark 43.
-- [`ServiceTest.AClickFindsTheFaceAndRespectsTheCut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:190)
-- [`ServiceTest.ACutAndTheSolidComeAsPacks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:229)
-- [`ServiceTest.TheMapFindsAStepOfATenthOfAMillimetre`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:291): Mark 47.
-- [`ServiceTest.WhatWasNotReadIsSaid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:315): Mark 48: what the reader did not convert is in what the page is given, with the reason.
-- [`ServiceTest.EverySolidIsSearchedForASurfaceThroughItself`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:356)
-- [`ServiceFreeformCheckTest.OnlyFreeformSolidsAreSearchedWhenSoConfigured`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:361)
-- [`ServiceTest.APickedFaceGivesTheNumbersOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:370): plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its edge, its faces and its gap, loosest first. The numbers of a picked face are the generator's (tools/gen_step_fixtures.py), at full precision (plans/VIEWER_FIXES.md, item 10).
-- [`ServiceTest.TheLoosestSeamsAreListed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:457)
-- [`ServiceTest.AClosedModelLeavesNothingBehind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:487): Mark 45.
-- [`ServiceCardTest.OpenFilesShareTheMemoryAndTheStateSaysHowMuch`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:533): The open files share the memory for bricks, the state says how much, and closing a file gives its memory back (plans/P6.md, item 1).
-- [`ServiceTest.OnlyItsOwnPageMayAsk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:569): Mark 46.
-- [`ServiceTest.WithoutAnAddressOnlyThisComputerIsServed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:610): Item 11 of docs/plans/VIEWER_FIXES.md. Without --listen: this computer only, as before (mark 46). 127.0.0.2 stands for an address on the network: Windows answers on all of 127.x.x.x.
-- [`ServiceListen.AnAddressToListenOnIsServedWithTheKeyOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:627): With --listen: that address, with the key, from a page of that address; nothing else.
-- [`ServiceListen.EveryAddressAtOnceIsNotTaken`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:673): Every address at once would answer on every network, and no Host could be checked.
+- [`SeamFree.APrimitiveAnswersTheSameWhereverItIsPut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:425): Mark 75, the reference. 200 motions for each primitive: 100 that put it elsewhere, and 100 that turn it onto itself.
+- [`SeamFree.TheGpuAnswersTheSameWhereverAPrimitiveIsPut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:473): Mark 75, the GPU: each primitive put elsewhere twice and turned onto itself twice, against the reference of the primitive at home.
+- [`SeamFree.OneDescriptionForOnePointSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:539): Mark 76. One set of points has one code and one equation, however its shapes are written and wherever it is put.
+- [`SeamFree.ADesignAnswersTheSameHoweverItsShapesAreWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:587): Marks 75 and 76 together: the three ways of writing the design give the answers of the first at the same points, on the processor and on the GPU.
+- [`SeamFree.WhereAFileWritesItsSeamsDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:660): Mark 77. A solid from a file, with every seam elsewhere and in another frame: the same code, and the same answers at the same points of the solid. The equation of a solid from a file lists the file's own edges, seam edges among them. So it is the same text when the solid is only moved, and it follows the file where a seam is written: that is counted, and it is no fault.
+- [`SeamFree.TwoFilesForOneSolidGiveTheSameAnswers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:712): Mark 77, two files for one solid: with a seam edge and without one.
 <!-- context:end -->
 
 ## Connections
-- [[AnAddressToListenOnIsServedWithTheKeyOnly]] - `references` [EXTRACTED]
-- [[EveryAddressAtOnceIsNotTaken]] - `references` [EXTRACTED]
-- [[ServiceListen]] - `references` [EXTRACTED]
-- [[service_test.cpp]] - `contains` [EXTRACTED]
+- [[ADesignAnswersTheSameHoweverItsShapesAreWritten]] - `references` [EXTRACTED]
+- [[APrimitiveAnswersTheSameWhereverItIsPut]] - `references` [EXTRACTED]
+- [[OneDescriptionForOnePointSet]] - `references` [EXTRACTED]
+- [[SeamFree]] - `references` [EXTRACTED]
+- [[TheGpuAnswersTheSameWhereverAPrimitiveIsPut]] - `references` [EXTRACTED]
+- [[TwoFilesForOneSolidGiveTheSameAnswers]] - `references` [EXTRACTED]
+- [[WhereAFileWritesItsSeamsDoesNotMatter]] - `references` [EXTRACTED]
+- [[any_place()_3]] - `calls` [EXTRACTED]
+- [[built()]] - `calls` [EXTRACTED]
+- [[compare()_1]] - `calls` [EXTRACTED]
+- [[design()_1]] - `calls` [EXTRACTED]
+- [[expect_none()]] - `calls` [EXTRACTED]
+- [[fingerprint()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[in_box()_1]] - `calls` [EXTRACTED]
+- [[in_frame()]] - `calls` [INFERRED]
+- [[leaf()]] - `calls` [EXTRACTED]
+- [[loaded()_2]] - `calls` [EXTRACTED]
+- [[model_of()_1]] - `calls` [EXTRACTED]
+- [[onto_itself()]] - `calls` [EXTRACTED]
+- [[placed()_2]] - `calls` [EXTRACTED]
+- [[points_at()]] - `calls` [EXTRACTED]
+- [[primitives()]] - `calls` [EXTRACTED]
+- [[same_face()]] - `calls` [EXTRACTED]
+- [[same_face_or_as_near()]] - `calls` [EXTRACTED]
+- [[seam_free_test.cpp]] - `contains` [EXTRACTED]
+- [[seams_elsewhere()]] - `calls` [EXTRACTED]
+- [[to_world()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_326
+#graphify/code #graphify/EXTRACTED #community/Community_279

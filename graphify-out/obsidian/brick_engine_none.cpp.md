@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine_none.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp) · 31 lines
+File [src/gpu/brick_engine_none.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp) · 42 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
@@ -31,10 +32,11 @@ Opening comment:
 // Built in place of brick_engine.cu when there is no CUDA toolkit.
 ```
 
-> [!abstract]- Full source (31 lines)
+> [!abstract]- Full source (42 lines)
 > ```cpp
 > // Built in place of brick_engine.cu when there is no CUDA toolkit.
 > #include "fieldgeom/gpu/brick_engine.h"
+> #include "fieldgeom/gpu/interval_probe.h"
 >
 > namespace fg::gpu {
 >
@@ -62,6 +64,16 @@ Opening comment:
 > bool short_of_memory(const std::string&) { return false; }
 > void* pinned(std::size_t) { return nullptr; }
 > void unpin(void*) {}
+> bool interval_probe(IntervalOp, std::span<const Bounds<float>>, std::span<const Bounds<float>>,
+>                     std::span<Bounds<float>>, std::string& why, int) {
+>   why = "built without the CUDA toolkit";
+>   return false;
+> }
+> bool interval_probe(IntervalOp, std::span<const Bounds<double>>, std::span<const Bounds<double>>,
+>                     std::span<Bounds<double>>, std::string& why, int) {
+>   why = "built without the CUDA toolkit";
+>   return false;
+> }
 >
 > }  // namespace fg::gpu
 > ```
@@ -75,6 +87,8 @@ Opening comment:
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[devices()]] - `contains` [EXTRACTED]
 - [[free_memory()]] - `contains` [EXTRACTED]
+- [[interval_probe()_1]] - `contains` [EXTRACTED]
+- [[interval_probe.h]] - `imports` [EXTRACTED]
 - [[pinned()]] - `contains` [EXTRACTED]
 - [[short_of_memory()]] - `contains` [EXTRACTED]
 - [[unpin()]] - `contains` [EXTRACTED]

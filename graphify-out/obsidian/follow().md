@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 65"
-location: "L50"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:50)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:51)
 
 ```text
 // Windows stops a card that is busy for two seconds. How long a freeform face takes cannot be told
@@ -34,6 +34,6 @@ void follow(std::size_t& portion, double seconds) {
 - [[dot-operator=()_5]] - `calls` [EXTRACTED]
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_65

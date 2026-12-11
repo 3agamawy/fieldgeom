@@ -25,5 +25,6 @@ in [[service.h]] · [apps/service/service.h:49](vscode://file/C:/Users/3agamawy/
 
 ## Connections
 - [[Config]] - `defines` [EXTRACTED]
+- [[probe()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

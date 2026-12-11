@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 95"
+community: "Community 210"
 location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_210
 ---
 
 # nearest()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:415](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:415)
+[bench/freeform_trial.cpp:415](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:415)
 
 ```cpp
 // The processor's answer: the nearest of the faces, the one with the nearest box first.
@@ -55,8 +55,9 @@ Foot nearest(const std::vector<const PatchFace*>& faces, const fg::trial::Query&
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Query]] - `references` [EXTRACTED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[measure()_1]] - `calls` [EXTRACTED]
+- [[freeform_trial.cpp_1]] - `contains` [EXTRACTED]
+- [[measure()]] - `calls` [EXTRACTED]
 - [[nearest()_2]] - `calls` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_210

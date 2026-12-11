@@ -31,9 +31,9 @@ std::string points_text(const std::vector<Vec3>& points) {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[mm()_1]] - `calls` [EXTRACTED]
+- [[mm()]] - `calls` [EXTRACTED]
 - [[spline_numbers()]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 - [[vector_61]] - `references` [EXTRACTED]
 

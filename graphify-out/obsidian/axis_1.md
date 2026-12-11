@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula_edges.h"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 159"
-location: "L25"
+community: "Community 144"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_144
 ---
 
 # axis
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:25)
+in [[view.h]] · [apps/fg/view.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:42)
 
 ```cpp
-  float axis[3];  // the direction of a line, the axis of a circle
+  char axis = 'x';                    // the model axis the plane is at right angles to
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge]] - `defines` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_144

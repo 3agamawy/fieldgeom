@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 142"
+community: "Community 125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_125
 ---
 
 # uint64_t
@@ -17,8 +17,16 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[CardBudget]] - `references` [EXTRACTED]
-- [[DesignBricks]] - `references` [EXTRACTED]
-- [[FormulaCard]] - `references` [EXTRACTED]
+- [[XCoEdge]] - `references` [EXTRACTED]
+- [[XDiag]] - `references` [EXTRACTED]
+- [[XEdge]] - `references` [EXTRACTED]
+- [[XFace]] - `references` [EXTRACTED]
+- [[XFile]] - `references` [EXTRACTED]
+- [[XGeo]] - `references` [EXTRACTED]
+- [[XLoop]] - `references` [EXTRACTED]
+- [[XShell]] - `references` [EXTRACTED]
+- [[XSolid]] - `references` [EXTRACTED]
+- [[XVertex]] - `references` [EXTRACTED]
+- [[by_entity()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_125

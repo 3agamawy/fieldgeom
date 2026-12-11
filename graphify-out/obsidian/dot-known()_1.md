@@ -2,7 +2,7 @@
 source_file: "src/graph/shape.cpp"
 type: "code"
 community: "Community 18"
-location: "L238"
+location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:238](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:238)
+in [[shape.cpp]] · [src/graph/shape.cpp:267](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:267)
 
 ```cpp
   // Refuses every member whose name is not in `names`.
@@ -44,7 +44,7 @@ in [[shape.cpp]] · [src/graph/shape.cpp:238](vscode://file/C:/Users/3agamawy/fi
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[initializer_list]] - `references` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

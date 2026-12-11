@@ -28,9 +28,9 @@ Where its members come from:
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_6]] - code - include/fieldgeom/feature/check.h
-- [[string_6]] - code
+- [[string_7]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_8]] - code
+- [[vector_7]] - code
 - [[what]] - code - include/fieldgeom/feature/check.h
 - [[where]] - code - include/fieldgeom/feature/check.h
 

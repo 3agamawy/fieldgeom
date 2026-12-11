@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 299"
-location: "L411"
+community: "Community 323"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_323
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:411](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:411)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:144)
 
 ```cpp
-  int side = 0;
+  u32 split, words, count, side;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_3]] - `defines` [EXTRACTED]
+- [[Fate]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_323

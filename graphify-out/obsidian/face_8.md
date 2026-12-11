@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 187"
-location: "L147"
+community: "Community 175"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_175
 ---
 
 # face
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:147)
+in [[brep_support.h]] · [tests/brep_support.h:304](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:304)
 
 ```cpp
-  std::uint32_t part = 0;   // index into ImportResult::parts
-  std::uint32_t solid = 0;  // index into the part's Model::solids
-  std::uint32_t face = 0;   // index into the part's Model::faces
+  Vec3 normal;         // of the surface there
+  std::uint32_t face;  // index into Model::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[FacePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_175

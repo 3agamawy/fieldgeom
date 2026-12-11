@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/fingerprint.h"
 type: "code"
-community: "Community 185"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_344
 ---
 
 # brep/fingerprint.h
@@ -82,8 +82,7 @@ Opening comment:
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[string_view_38]] - `imports` [EXTRACTED]
-- [[view.cpp]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[string_view_40]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_344

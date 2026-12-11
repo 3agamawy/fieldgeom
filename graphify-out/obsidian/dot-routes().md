@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L716"
+location: "L718"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::routes` · in [[service.cpp]] · [apps/service/service.cpp:716](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:716)
+`fg::service::Service::Impl::routes` · in [[service.cpp]] · [apps/service/service.cpp:718](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:718)
 
 ```cpp
   // ------------------------------------------------------------------ the table of requests
@@ -97,7 +97,7 @@ tags:
 - [[dot-close()_2]] - `calls` [EXTRACTED]
 - [[dot-deviation()]] - `calls` [EXTRACTED]
 - [[dot-drop()_2]] - `calls` [EXTRACTED]
-- [[dot-face()_5]] - `calls` [EXTRACTED]
+- [[dot-face()_6]] - `calls` [EXTRACTED]
 - [[dot-find()_8]] - `calls` [EXTRACTED]
 - [[dot-guard()]] - `calls` [EXTRACTED]
 - [[dot-patches()_2]] - `calls` [EXTRACTED]

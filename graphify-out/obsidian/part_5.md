@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 125"
-location: "L92"
+community: "Community 135"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_135
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:92)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:55)
 
 ```cpp
-  const char* part;
+  std::int32_t part = -1;  // index into ImportResult::parts. -1: it has no solid of its own
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XOcc]] - `defines` [EXTRACTED]
+- [[Component]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_135

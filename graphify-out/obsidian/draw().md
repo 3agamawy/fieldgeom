@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L173"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:173](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:173)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:175](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:175)
 
 ```text
   const draw = async () => {

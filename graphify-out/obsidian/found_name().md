@@ -34,7 +34,7 @@ std::string_view found_name(Found f) {
 <!-- context:end -->
 
 ## Connections
-- [[Found_5]] - `references` [EXTRACTED]
+- [[Found_6]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[string_view_29]] - `references` [EXTRACTED]
 

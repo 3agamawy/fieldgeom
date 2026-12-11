@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader.cpp"
+source_file: "tools/check_shape_schema.py"
 type: "code"
-community: "Community 239"
-location: "L600"
+community: "Community 109"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_109
 ---
 
 # read()
@@ -14,32 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:600](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:600)
+in [[check_shape_schema.py]] · [tools/check_shape_schema.py:162](vscode://file/C:/Users/3agamawy/fieldgeom/tools/check_shape_schema.py:162)
 
-```cpp
-io::ImportResult read(std::string_view bytes, std::string_view name, JobContext& job) {
-  io::ImportResult out;
-  out.file.name = std::string(io::base_name(name));
-  out.file.format = "STEP";
-  out.file.bytes = bytes.size();
-  const ExchangeFile file = parse_exchange_file(bytes, out.diagnostics, job);
-  if (file.cancelled) {
-    out.cancelled = true;
-    return out;
-  }
-  Reader reader(file, out, job);
-  reader.run();
-  return out;
-}
+```python
+def read(path):
+    with open(path, "r", encoding="utf-8", newline="") as f:
+        return f.read()
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-import()_3]] - `calls` [EXTRACTED]
-- [[ImportResult]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[parse_exchange_file()]] - `calls` [INFERRED]
-- [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[check_shape_schema.py]] - `contains` [EXTRACTED]
+- [[main()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_109

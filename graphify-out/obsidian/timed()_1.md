@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 287"
+community: "Community 92"
 location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_287
+  - community/Community_92
 ---
 
 # timed()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:376](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:376)
+[bench/freeform_trial.cpp:376](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:376)
 
 ```cpp
 template <class Work>
@@ -38,8 +38,9 @@ double timed(std::size_t n, const Work& work) {
 
 ## Connections
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[measure()_1]] - `calls` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
-- [[size_t_37]] - `references` [EXTRACTED]
+- [[freeform_trial.cpp_1]] - `contains` [EXTRACTED]
+- [[measure()]] - `calls` [EXTRACTED]
+- [[run()_8]] - `calls` [EXTRACTED]
+- [[size_t_58]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_287
+#graphify/code #graphify/EXTRACTED #community/Community_92

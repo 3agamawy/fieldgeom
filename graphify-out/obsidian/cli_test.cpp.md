@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 940 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 950 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `712331290` · fg view test: the processor line now says why the card was not used
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-07 · `0663b9c53` · fg view: the fingerprint of every solid, with its equation
 - 2026-12-07 · `8a876e348` · fg fingerprint
 - 2026-12-06 · `abbea34a8` · fg view: where only the side of a sample is known, the slice shows the side
-- 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
-- and 9 earlier
+- and 10 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (940 lines)
+> [!abstract]- Full source (950 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -202,6 +202,8 @@ Opening comment:
 >   EXPECT_NE(r.out.find("part         \"box\""), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find("ADVANCED_FACE"), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find("plane"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("face id      01"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("(imported_face)"), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find("closest      (0, 10, 5)"), std::string::npos) << r.out;
 >   EXPECT_EQ(r.out.find("occurrence"), std::string::npos) << "the box is placed by nothing";
 >
@@ -249,6 +251,14 @@ Opening comment:
 >   ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded);
 >   const fg::eval::Sample s = fg::query::probe(*load->scene()->program, {40.0, 25.0, 23.0});
 >   EXPECT_NEAR(s.value, 3.0, 1e-9);
+>   // And so is the provenance record of the face (step #1): a face of the file, in one occurrence.
+>   EXPECT_EQ(s.patch.role(), fg::SurfaceRole::ImportedFace);
+>   EXPECT_NE(s.patch.parent_b(), 0U) << "the pin is placed";
+>   EXPECT_NE(r.out.find("\"provenance\": {\"id\": \"" + fg::to_text(s.patch) +
+>                        "\", \"role\": \"imported_face\", \"op_id\": " +
+>                        std::to_string(s.patch.op_id()) + ","),
+>             std::string::npos)
+>       << r.out;
 >   EXPECT_NE(r.out.find("\"value\": " + json_number(s.value) + ","), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find("\"error_bound\": " + json_number(s.error_bound) + ","), std::string::npos)
 >       << r.out;
@@ -982,7 +992,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_4]] - `imports` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
@@ -994,7 +1004,7 @@ Opening comment:
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[data()_1]] - `contains` [EXTRACTED]
+- [[data()_2]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
@@ -1010,15 +1020,15 @@ Opening comment:
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()_3]] - `contains` [EXTRACTED]
+- [[read_file()_2]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_6]] - `contains` [EXTRACTED]
+- [[run()_5]] - `contains` [EXTRACTED]
 - [[shape()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[without_a_box()]] - `contains` [EXTRACTED]
 

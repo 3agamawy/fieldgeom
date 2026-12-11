@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 100"
+community: "Community 3"
 location: "L104"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_3
 ---
 
 # Client bindings (Python fieldgeom, P2): nanobind wrappers over the facade
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|---|
 > | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
 
-Open in VS Code: [docs/ARCHITECTURE.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:108)
+Open in VS Code: [docs/ARCHITECTURE.md:110](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:110)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:108](vscode://file/C:/Users/3agamawy/fiel
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_100
+#graphify/concept #graphify/EXTRACTED #community/Community_3

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 224"
+community: "Community 131"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_131
 ---
 
 # Builder
@@ -91,9 +91,9 @@ struct Builder {
 - [[dot-build()_3]] - `method` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[pieces_3]] - `defines` [EXTRACTED]
-- [[size_t_27]] - `references` [EXTRACTED]
-- [[solids_7]] - `defines` [EXTRACTED]
+- [[pieces_1]] - `defines` [EXTRACTED]
+- [[size_t_10]] - `references` [EXTRACTED]
+- [[solids_3]] - `defines` [EXTRACTED]
 - [[too_many]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_131

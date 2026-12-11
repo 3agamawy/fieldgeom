@@ -76,12 +76,13 @@ tags:
 >   and the comparison was not repeated: "bit for bit" is only partly checked for item 1.
 > - Item 5 made the bound local on purpose (decision G50): the identity now holds each face's gap,
 >
-> *… 51 more lines in the source.*
+> *… 78 more lines in the source.*
 
 Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:1)
 <!-- context:end -->
 
 ## Connections
+- [[After the eleven the sizes of a design under a click (2026-12-11)]] - `contains` [EXTRACTED]
 - [[Item 9 why points go to the processor]] - `contains` [EXTRACTED]
 - [[The table after each item]] - `contains` [EXTRACTED]
 - [[Where a drawing's time goes (item 8)]] - `contains` [EXTRACTED]

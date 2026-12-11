@@ -2,10 +2,10 @@
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
 community: "Community 118"
-location: "L27"
+location: "L28"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_118
 ---
 
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:27)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:28)
 
 ```cpp
 constexpr const char* to_string(Status s) {
@@ -32,8 +32,15 @@ constexpr const char* to_string(Status s) {
 <!-- context:end -->
 
 ## Connections
+- [[Graphvalidate()]] - `calls` [INFERRED]
 - [[Status_1]] - `references` [EXTRACTED]
-- [[TEST()_35]] - `calls` [INFERRED]
+- [[TEST()_41]] - `calls` [INFERRED]
+- [[compare()_2]] - `calls` [INFERRED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
+- [[main()_3]] - `calls` [INFERRED]
+- [[probe()_1]] - `calls` [INFERRED]
+- [[surface_text()]] - `calls` [INFERRED]
+- [[view_json()]] - `calls` [INFERRED]
+- [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/INFERRED #community/Community_118

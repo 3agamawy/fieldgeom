@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/look.ts"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 107"
-location: "L64"
+community: "Community 23"
+location: "L847"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_23
 ---
 
 # point()
@@ -14,20 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:64](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:64)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:847](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:847)
 
-```text
-export const point = (p: Vec, digits = 6) => p.map((x) => mm(Math.abs(x) < 5e-13 ? 0 : x, digits)).join(',  ');
+```python
+        def point(a, side=side):
+            c, sn = math.cos(2 * PI * a), math.sin(2 * PI * a)
+            return (side * math.sqrt(big * big - small * small * c * c), small * c, small * sn)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Readout()]] - `calls` [EXTRACTED]
-- [[Workspace()]] - `calls` [EXTRACTED]
-- [[faceLines()]] - `calls` [EXTRACTED]
-- [[look.test.ts]] - `imports` [EXTRACTED]
-- [[look.ts]] - `contains` [EXTRACTED]
-- [[mm()]] - `calls` [EXTRACTED]
-- [[workspace.tsx]] - `imports` [EXTRACTED]
+- [[cross_hole_solid()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_23

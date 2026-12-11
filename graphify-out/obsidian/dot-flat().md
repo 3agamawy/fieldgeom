@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L312"
+location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::flat` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:312](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:312)
+`fg::brep::PatchExport::flat` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:309](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:309)
 
 ```cpp
   double flat(double x, int k) const {

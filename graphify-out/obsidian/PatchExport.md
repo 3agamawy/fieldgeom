@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L32"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:32)
+`fg::brep::PatchExport` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:33)
 
 ```cpp
 // Friend of PatchFace.
@@ -98,7 +98,7 @@ class PatchExport {
       out_.rest.clear();
       boxes_.clear();
 ```
-*… 321 more lines: [src/brep/patch_pieces.cpp:31-431](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:31)*
+*… 321 more lines: [src/brep/patch_pieces.cpp:32-432](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:32)*
 <!-- context:end -->
 
 ## Connections
@@ -107,18 +107,18 @@ class PatchExport {
 - [[dot-around()_2]] - `method` [EXTRACTED]
 - [[dot-cut()_1]] - `method` [EXTRACTED]
 - [[dot-derived()]] - `method` [EXTRACTED]
-- [[dot-down()]] - `method` [EXTRACTED]
+- [[dot-down()_1]] - `method` [EXTRACTED]
 - [[dot-find_poles()]] - `method` [EXTRACTED]
 - [[dot-fit()_1]] - `method` [EXTRACTED]
 - [[dot-flat()]] - `method` [EXTRACTED]
 - [[dot-grow()_4]] - `method` [EXTRACTED]
-- [[dot-product()_2]] - `method` [EXTRACTED]
+- [[dot-product()_3]] - `method` [EXTRACTED]
 - [[dot-raise()]] - `method` [EXTRACTED]
 - [[dot-run()_12]] - `method` [EXTRACTED]
 - [[dot-spread()_2]] - `method` [EXTRACTED]
 - [[dot-trim()]] - `method` [EXTRACTED]
 - [[dot-uneven_at()]] - `method` [EXTRACTED]
-- [[dot-up()]] - `method` [EXTRACTED]
+- [[dot-up()_1]] - `method` [EXTRACTED]
 - [[dot-values()]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Cubic_1]] - `contains` [EXTRACTED]
@@ -158,13 +158,13 @@ class PatchExport {
 - [[raise_v_]] - `defines` [EXTRACTED]
 - [[root_]] - `defines` [EXTRACTED]
 - [[sense__1]] - `defines` [EXTRACTED]
-- [[size__3]] - `defines` [EXTRACTED]
+- [[size__2]] - `defines` [EXTRACTED]
 - [[size_of_face_]] - `defines` [EXTRACTED]
-- [[size_t_34]] - `references` [EXTRACTED]
+- [[size_t_32]] - `references` [EXTRACTED]
 - [[solid_]] - `defines` [EXTRACTED]
 - [[steepest_]] - `defines` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[uint32_t_50]] - `references` [EXTRACTED]
 - [[uneven_]] - `defines` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

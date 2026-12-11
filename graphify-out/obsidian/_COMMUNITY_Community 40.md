@@ -23,7 +23,7 @@ Where its members come from:
 - [[DatumId]] - code - include/fieldgeom/graph/feature.h
 - [[Features]] - code - include/fieldgeom/graph/feature.h
 - [[Featuresfind_datum()]] - code - src/graph/feature.cpp
-- [[Found_2]] - code - include/fieldgeom/graph/feature.h
+- [[Found_3]] - code - include/fieldgeom/graph/feature.h
 - [[Missing_3]] - code - include/fieldgeom/graph/feature.h
 - [[NotFound]] - code - include/fieldgeom/graph/feature.h
 - [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
@@ -34,17 +34,17 @@ Where its members come from:
 - [[datums]] - code - include/fieldgeom/graph/feature.h
 - [[faces_14]] - code - include/fieldgeom/graph/feature.h
 - [[how]] - code - include/fieldgeom/graph/feature.h
-- [[id_18]] - code - include/fieldgeom/graph/feature.h
-- [[kind_26]] - code - include/fieldgeom/graph/feature.h
+- [[id_17]] - code - include/fieldgeom/graph/feature.h
+- [[kind_29]] - code - include/fieldgeom/graph/feature.h
 - [[list_3]] - code - include/fieldgeom/graph/feature.h
 - [[missing_4]] - code - include/fieldgeom/graph/feature.h
-- [[name_34]] - code - include/fieldgeom/graph/feature.h
+- [[name_37]] - code - include/fieldgeom/graph/feature.h
 - [[next_datum]] - code - include/fieldgeom/graph/feature.h
 - [[next_feature]] - code - include/fieldgeom/graph/feature.h
 - [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_33]] - code
+- [[uint64_t_37]] - code
 - [[v_12]] - code - include/fieldgeom/graph/feature.h
-- [[vector_88]] - code
+- [[vector_93]] - code
 - [[waiting_3]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -60,7 +60,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 344]]
 - 3 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 13]]

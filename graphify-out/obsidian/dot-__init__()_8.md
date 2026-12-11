@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
 community: "Community 32"
-location: "L207"
+location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:207](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:207)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:246](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:246)
 
 ```python
     def __init__(self, handle, motions: Motions):
@@ -33,6 +33,8 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:207](vscode://file/C:/Users/
             _lib.fg_result_read(
                 handle, floats.ctypes.data, counts.ctypes.data, self.node.ctypes.data
             )
+            self.patch = np.zeros((versions, runs), dtype=np.uint64)
+            _lib.fg_result_patches(handle, self.patch.ctypes.data)
             self.clearance, self.bound, self.at_least = (floats[..., k] for k in range(3))
             self.way_out = floats[..., 3:]
             pose, self.ball, self.what, self.face, self.cuts, self.unsure = (

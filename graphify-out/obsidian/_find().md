@@ -33,7 +33,7 @@ def _find() -> c.CDLL:
         ("fg_scene_free", None, (p,)),
         ("fg_scene_about", i, (p, p, p, i)),
         ("fg_changed", p, (p, s, p, p, i)),
-        ("fg_distances", i, (p, p, p, u64, d, p, p, p, p, i)),
+        ("fg_distances", i, (p, p, p, u64, d, p, p, p, p, p, i)),
         ("fg_tool", i, (p, p, i, p)),
         ("fg_motions", p, (p, u32, p, p, u32, u32, p, i)),
         ("fg_motions_free", None, (p,)),
@@ -41,6 +41,7 @@ def _find() -> c.CDLL:
         ("fg_result_free", None, (p,)),
         ("fg_result_about", None, (p, p, p, p, i)),
         ("fg_result_read", None, (p, p, p, p)),
+        ("fg_result_patches", None, (p, p)),
         ("fg_result_problem", None, (p, u32, p, i)),
     ):
         getattr(lib, function).restype = result

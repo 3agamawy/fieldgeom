@@ -42,6 +42,7 @@ tags:
 > item 8. On the 11 trial families (`docs/specs/FREEFORM_GPU.md`, result of 2026-12-09) the largest
 > reasons are "a box is near" and, on the twisted drill, "a trim cannot be told"; marks F1 to F5 and
 > F7 pass there, F6 was not measured.
+>
 
 Open in VS Code: [docs/reports/VIEWER_FIXES.md:85](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:85)
 <!-- context:end -->

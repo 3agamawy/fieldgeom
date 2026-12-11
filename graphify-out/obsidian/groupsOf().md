@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 107"
-location: "L187"
+community: "Community 4"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # groupsOf()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:187](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:187)
+in [[look.ts]] · [apps/web/src/look.ts:208](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:208)
 
 ```text
 // The group a face of a result belongs to. More than one when places cannot be told apart.
@@ -42,4 +42,4 @@ export function groupsOf(instances: Instance[]): (p: Patch) => string[] {
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 140 lines
+File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 153 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-05 · `f6b0b014f` · compile: the graph becomes leaves and a tape
 
@@ -32,7 +33,7 @@ Opening comment:
 // immutable: an edit of the graph compiles a new one.
 ```
 
-> [!abstract]- Full source (140 lines)
+> [!abstract]- Full source (153 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -51,6 +52,7 @@ Opening comment:
 > #include "fieldgeom/core/distance_class.h"
 > #include "fieldgeom/core/interval.h"
 > #include "fieldgeom/core/ivec.h"
+> #include "fieldgeom/core/patch_id.h"
 > #include "fieldgeom/core/vec.h"
 > #include "fieldgeom/graph/graph.h"
 > #include "fieldgeom/prim/primitive.h"
@@ -109,6 +111,18 @@ Opening comment:
 > inline FaceFrom named(const Leaf& leaf, std::uint32_t face) {
 >   if (leaf.from != nullptr && face < leaf.from->size()) return (*leaf.from)[face];
 >   return {leaf.source, face, leaf.instance};
+> }
+> // The record that a result carries for face number `face` of the leaf (fieldgeom/core/patch_id.h).
+> // THE one place where a record is formed. A face of an imported solid is an ImportedFace. A face
+> // of a shape designed here is a PrimitiveFace, also where the design was worked out into a solid
+> // first (`from`). compile() has refused whatever does not fit the record, so nothing is cut off
+> // here. A leaf that names no face (far from every face of an imported solid) gives kNoFace.
+> inline PatchId patch_of(const Leaf& leaf, std::uint32_t face) {
+>   const bool designed =
+>       leaf.kind != LeafKind::FaceSet || (leaf.from != nullptr && face < leaf.from->size());
+>   const FaceFrom from = named(leaf, face);
+>   return PatchId(designed ? SurfaceRole::PrimitiveFace : SurfaceRole::ImportedFace, from.source.v,
+>                  from.face >= PatchId::kNoFace ? PatchId::kNoFace : from.face, from.instance);
 > }
 >
 > // Operands a and b are the positions of earlier instructions, except for Leaf, where a is the
@@ -191,7 +205,7 @@ Opening comment:
 - [[Op_1]] - `contains` [EXTRACTED]
 - [[Placement]] - `contains` [EXTRACTED]
 - [[Program]] - `contains` [EXTRACTED]
-- [[Resources_1]] - `contains` [EXTRACTED]
+- [[Resources]] - `contains` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[compileformula.h]] - `imports` [EXTRACTED]
@@ -205,23 +219,29 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
+- [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
+- [[field_apart_test.cpp]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[named()]] - `contains` [EXTRACTED]
+- [[patch_id.h]] - `imports` [EXTRACTED]
+- [[patch_id_test.cpp]] - `imports` [EXTRACTED]
+- [[patch_of()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

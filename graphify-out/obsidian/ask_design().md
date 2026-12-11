@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L456"
+location: "L457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:456](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:456)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:457](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:457)
 
 ```text
 template <prim::formula::Look kLook>
@@ -31,7 +31,7 @@ __global__ __launch_bounds__(256, 2) void ask_design(const Formula* designs, uns
 <!-- context:end -->
 
 ## Connections
-- [[Answer_8]] - `references` [EXTRACTED]
+- [[Answer_9]] - `references` [EXTRACTED]
 - [[Formula_14]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 

@@ -20,7 +20,7 @@ tags:
   void take(const void* who, std::uint64_t bytes);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:513](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:513):
+Defined at [src/api/gpu_evaluator.cpp:511](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:511):
 
 ```cpp
 void CardBudget::take(const void* who, std::uint64_t bytes) {
@@ -34,6 +34,6 @@ void CardBudget::take(const void* who, std::uint64_t bytes) {
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[CardBudget]] - `method` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L491"
+location: "L492"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:491](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:491)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:492](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:492)
 
 ```text
 // Numbers in the order of the floats.
@@ -28,7 +28,7 @@ __host__ __device__ inline unsigned ordered(float x) {
 ## Connections
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[key()]] - `calls` [EXTRACTED]
+- [[key()_1]] - `calls` [EXTRACTED]
 - [[post()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

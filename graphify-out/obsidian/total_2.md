@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 336"
-location: "L25"
+community: "Community 50"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/Community_50
 ---
 
 # total
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:25)
+in [[report.h]] · [include/fieldgeom/io/report.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:32)
 
 ```cpp
-  double kernel = 0.0;  // seconds on the card
-  double total = 0.0;   // seconds with both transfers
+  // Every part wherever the assembly places it, in the frame of the roots. Its two counts take
+  // every solid once, however often it is placed.
+  brep::Extent total;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickTimes]] - `defines` [EXTRACTED]
+- [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/Community_50

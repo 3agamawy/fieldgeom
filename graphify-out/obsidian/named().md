@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 99"
-location: "L73"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:73)
+in [[program.h]] · [include/fieldgeom/compile/program.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:74)
 
 ```cpp
 // What face number `face` of the leaf is called in a result.
@@ -28,7 +28,8 @@ inline FaceFrom named(const Leaf& leaf, std::uint32_t face) {
 ## Connections
 - [[FaceFrom]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
+- [[patch_of()]] - `calls` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_85]] - `references` [EXTRACTED]
+- [[uint32_t_89]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

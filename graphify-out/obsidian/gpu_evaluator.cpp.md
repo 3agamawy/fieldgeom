@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 207"
+community: "Community 184"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_184
 ---
 
 # gpu_evaluator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 609 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 607 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
-- 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
-- and 1 earlier
+- and 2 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (609 lines)
+> [!abstract]- Full source (607 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -365,13 +365,11 @@ Opening comment:
 >     return impl_->alone->gaps_near(to_local(impl_->alone_at, points[i]), upper);
 >   };
 >   const auto take = [&](std::size_t i, const brep::brick::Answer& a) {
->     const compile::FaceFrom face =
->         compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
 >     eval::Sample& s = out[i];
 >     s.value = a.value;
 >     s.error_bound = static_cast<double>(a.bound) + gaps(i, a);
 >     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
->     s.patch = {face.source.v, face.face, face.instance};
+>     s.patch = compile::patch_of(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
 >     s.status = eval::Status::Certified;
 >   };
 >   std::vector<std::size_t> left;
@@ -667,7 +665,7 @@ Opening comment:
 - [[dot-take()_1]] - `contains` [EXTRACTED]
 - [[dot-use()]] - `contains` [EXTRACTED]
 - [[CardBudgetCardBudget()]] - `contains` [EXTRACTED]
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[Clock]] - `contains` [EXTRACTED]
 - [[DesignBricks~DesignBricks()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
@@ -692,7 +690,7 @@ Opening comment:
 - [[table_bytes()]] - `contains` [EXTRACTED]
 - [[unistd]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_184

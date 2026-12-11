@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L544"
+location: "L545"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:544](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:544)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:545](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:545)
 
 ```text
 template <Field kField, bool kAgain, bool kPatches>
@@ -50,12 +50,12 @@ __global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void sc
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_15]] - `calls` [INFERRED]
+- [[dot-add()_16]] - `calls` [INFERRED]
 - [[Again]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
 - [[Looks]] - `references` [EXTRACTED]
-- [[Poses_2]] - `references` [EXTRACTED]
+- [[Poses_5]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]

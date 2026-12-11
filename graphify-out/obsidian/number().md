@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "tools/check_shape_schema.py"
 type: "code"
-community: "Community 117"
-location: "L19"
+community: "Community 109"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_109
 ---
 
 # number()
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:19)
+in [[check_shape_schema.py]] · [tools/check_shape_schema.py:36](vscode://file/C:/Users/3agamawy/fieldgeom/tools/check_shape_schema.py:36)
 
-```cpp
-std::string number(double v) {
-  char buf[32];
-  const auto r = std::to_chars(buf, buf + sizeof buf, v);
-  return std::string(buf, r.ptr);
-}
+```python
+    def number(text_of):
+        value = float(text_of)
+        if not math.isfinite(value):
+            raise NotJson(text_of + " is outside what a float64 holds")
+        return value
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[NotJson]] - `calls` [EXTRACTED]
+- [[strict_json()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_109

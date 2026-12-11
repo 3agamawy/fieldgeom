@@ -31,6 +31,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:350](vscode://file/C:/Users/3agam
 - [[Maker]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[make_formula()]] - `calls` [EXTRACTED]
-- [[string_68]] - `references` [EXTRACTED]
+- [[string_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

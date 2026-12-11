@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L97"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:97)
+`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:98)
 
 ```cpp
 class FaceSet {
@@ -114,10 +114,10 @@ class FaceSet {
 - [[check()_1]] - `references` [INFERRED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `references` [INFERRED]
-- [[measure()_1]] - `references` [INFERRED]
+- [[measure()]] - `references` [INFERRED]
 - [[passes()]] - `references` [INFERRED]
 - [[points_around()]] - `references` [INFERRED]
-- [[run()_4]] - `references` [INFERRED]
+- [[run()_8]] - `references` [INFERRED]
 - [[unique_ptr_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

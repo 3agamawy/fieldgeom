@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/FREEFORM_GPU.md"
 type: "document"
-community: "Community 84"
+community: "Community 359"
 location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_359
 ---
 
 # Result, 2026-12-09 (viewer fixes, item 9)
@@ -63,4 +63,4 @@ Open in VS Code: [docs/specs/FREEFORM_GPU.md:112](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[The search in the engine]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_359

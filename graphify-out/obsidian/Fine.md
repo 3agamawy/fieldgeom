@@ -36,7 +36,7 @@ struct Fine {
 - [[face_at]] - `defines` [EXTRACTED]
 - [[mid]] - `defines` [EXTRACTED]
 - [[names]] - `defines` [EXTRACTED]
-- [[parts_3]] - `defines` [EXTRACTED]
+- [[parts_1]] - `defines` [EXTRACTED]
 - [[uint32_t_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_182

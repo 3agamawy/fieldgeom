@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 299"
+community: "Community 92"
 location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_92
 ---
 
 # Foot
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:408)
+[bench/freeform_trial.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:408)
 
 ```cpp
 struct Foot {
@@ -27,9 +27,10 @@ struct Foot {
 
 ## Connections
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[hi_16]] - `defines` [EXTRACTED]
-- [[lo_17]] - `defines` [EXTRACTED]
+- [[freeform_trial.cpp_1]] - `contains` [EXTRACTED]
+- [[hi_24]] - `defines` [EXTRACTED]
+- [[lo_25]] - `defines` [EXTRACTED]
 - [[nearest()_2]] - `references` [EXTRACTED]
-- [[side_16]] - `defines` [EXTRACTED]
+- [[side_19]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_92

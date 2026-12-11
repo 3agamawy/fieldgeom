@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
-> ```
-> distance(p, F) = the smaller of
->     |p - q|  for each foot point q of S that lies inside F          (interior term)
->     distance from p to each boundary edge of F                      (boundary term)
-> ```
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
+> As built in part 2d: a face is no longer bound-only because of a B-spline, hyperbola or parabola
+> edge. What remains is an edge whose curve is refused: a B-spline curve above degree 16, with a
+> weight that is not positive, with knots that decrease, or without its data. The diagnostic names
+> the reason ("an edge of it ..."). A refused curve whose numbers are sound is boxed by its control
+> points and its face is bound-only. One whose numbers are not sound has no box: on a sphere or a
+> torus the surface bounds the face, on a plane, cylinder or cone the face counts as unbounded and
+> the whole solid has no answer (`DECISIONS.md`, E7).
 
-Open in VS Code: [docs/ARCHITECTURE.md:295](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:295)
+Open in VS Code: [docs/ARCHITECTURE.md:536](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:536)
 <!-- context:end -->
 
 ## Connections

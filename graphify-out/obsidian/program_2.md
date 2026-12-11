@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 142"
-location: "L141"
+community: "Community 139"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_139
 ---
 
 # program
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:141)
+in [[table.h]] · [include/fieldgeom/boundary/table.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:26)
 
 ```cpp
-    std::shared_ptr<const compile::Program> program;
+  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Held]] - `defines` [EXTRACTED]
+- [[Table]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_139

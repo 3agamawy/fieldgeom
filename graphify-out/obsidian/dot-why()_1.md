@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 65"
-location: "L239"
+location: "L240"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::why` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:239](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:239)
+`fg::gpu::OnCard::why` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:240](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:240)
 
 ```text
   const std::string& why() const { return why_; }
@@ -30,6 +30,6 @@ tags:
 - [[dot-swap()_1]] - `calls` [INFERRED]
 - [[dot-why()]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[string_102]] - `references` [EXTRACTED]
+- [[string_106]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_65

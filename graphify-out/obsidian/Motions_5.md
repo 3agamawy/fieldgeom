@@ -1,12 +1,11 @@
 ---
-source_file: "python/native.cpp"
+source_file: ""
 type: "code"
-community: "Community 85"
-location: "L33"
+community: "Community 97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_97
 ---
 
 # Motions
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:33)
-
-```cpp
-using Motions = std::shared_ptr<const api::Motions>;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[native.cpp]] - `contains` [EXTRACTED]
+- [[add_motion()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_97

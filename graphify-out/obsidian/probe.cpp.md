@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 348 lines
+File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 354 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
@@ -28,7 +29,7 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `bd4f6bebe` · fg probe: the signed distance to a model at a point, or at a file of points
 
-> [!abstract]- Full source (348 lines)
+> [!abstract]- Full source (354 lines)
 > ```cpp
 > #include "probe.h"
 >
@@ -143,11 +144,11 @@ Recent commits:
 > Named name(const api::Scene& scene, const eval::Sample& s) {
 >   Named out;
 >   out.owner =
->       graph::owner_of(scene.features, scene.graph, {graph::NodeId{s.patch.node}, s.patch.face});
+>       graph::owner_of(scene.features, scene.graph, {graph::NodeId{s.patch.node()}, s.patch.face()});
 >   out.feature = scene.features.find(out.owner.feature);
 >   out.info = api::describe(scene, s.patch);
 >   if (!out.info.known) {
->     out.node = scene.graph.find(graph::NodeId{s.patch.node});
+>     out.node = scene.graph.find(graph::NodeId{s.patch.node()});
 >     return out;
 >   }
 >   out.part = &scene.import.parts[out.info.part];
@@ -169,6 +170,10 @@ Recent commits:
 >   out += "  error bound  " + text_of(s.error_bound) + " mm\n";
 >   out += std::string("  status       ") + eval::to_string(s.status) + "\n";
 >   out += "  gradient     " + text_of(s.gradient) + "\n";
+>   if (!s.patch.none()) {
+>     const char* role = role_name(s.patch.role());
+>     out += "  face id      " + to_text(s.patch) + " (" + (role != nullptr ? role : "?") + ")\n";
+>   }
 >   if (n.part != nullptr) {
 >     out += "  part         \"" + n.part->name + "\"";
 >     if (n.part->model.solids.size() > 1) out += ", solid " + std::to_string(n.info.solid + 1);
@@ -185,7 +190,7 @@ Recent commits:
 >     out += "  node         #" + std::to_string(n.node->id.v) + " " +
 >            std::string(graph::kind_name(n.node->kind));
 >     if (!n.node->name.empty()) out += " \"" + n.node->name + "\"";
->     out += ", face " + std::to_string(s.patch.face) + "\n";
+>     out += ", face " + std::to_string(s.patch.face()) + "\n";
 >   }
 >   if (n.feature != nullptr) {
 >     out += "  feature      #" + std::to_string(n.feature->id.v) +
@@ -217,6 +222,8 @@ Recent commits:
 >   w.key("side").text(side_of(s));
 >   w.key("gradient");
 >   vector(w, s.gradient);
+>   w.key("provenance");
+>   api::patch_json(s.patch, w);
 >   if (n.part != nullptr) {
 >     w.key("part").text(n.part->name);
 >     w.key("part_index").count(n.info.part);
@@ -237,7 +244,7 @@ Recent commits:
 >     w.key("id").count(n.node->id.v);
 >     w.key("kind").text(graph::kind_name(n.node->kind));
 >     w.key("name").text(n.node->name);
->     w.key("face").count(s.patch.face);
+>     w.key("face").count(s.patch.face());
 >     w.end_object();
 >   }
 >   if (n.feature != nullptr) {
@@ -382,7 +389,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Model_20]] - `imports` [EXTRACTED]
+- [[Model_29]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
@@ -393,8 +400,8 @@ Recent commits:
 - [[fstream]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[name()]] - `contains` [EXTRACTED]
-- [[number()_2]] - `contains` [EXTRACTED]
-- [[optional_2]] - `imports` [EXTRACTED]
+- [[number()_3]] - `contains` [EXTRACTED]
+- [[optional_4]] - `imports` [EXTRACTED]
 - [[probe()_1]] - `contains` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
@@ -402,9 +409,9 @@ Recent commits:
 - [[sample_json()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[side_of()]] - `contains` [EXTRACTED]
-- [[string_view_38]] - `imports` [EXTRACTED]
+- [[string_view_40]] - `imports` [EXTRACTED]
 - [[text_of()_1]] - `contains` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[vector()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]
 

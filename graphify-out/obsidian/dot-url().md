@@ -21,7 +21,7 @@ tags:
   std::string url() const;         // for the browser, with the key
 ```
 
-Defined at [apps/service/service.cpp:834](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:834):
+Defined at [apps/service/service.cpp:836](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:836):
 
 ```cpp
 std::string Service::url() const {
@@ -35,6 +35,6 @@ std::string Service::url() const {
 - [[dot-banner()]] - `calls` [EXTRACTED]
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

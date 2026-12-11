@@ -83,9 +83,7 @@ Opening comment:
 - [[Fingerprint_1]] - `contains` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
-- [[graphfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_344

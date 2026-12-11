@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 200"
+community: "Community 246"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_246
 ---
 
 # .eval()
@@ -55,13 +55,11 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
     return impl_->alone->gaps_near(to_local(impl_->alone_at, points[i]), upper);
   };
   const auto take = [&](std::size_t i, const brep::brick::Answer& a) {
-    const compile::FaceFrom face =
-        compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
     eval::Sample& s = out[i];
     s.value = a.value;
     s.error_bound = static_cast<double>(a.bound) + gaps(i, a);
     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
-    s.patch = {face.source.v, face.face, face.instance};
+    s.patch = compile::patch_of(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
     s.status = eval::Status::Certified;
   };
   std::vector<std::size_t> left;
@@ -110,10 +108,11 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Sample_15]] - `references` [EXTRACTED]
+- [[Sample_20]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[count_left()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_10]] - `references` [EXTRACTED]
+- [[span_18]] - `references` [EXTRACTED]
+- [[to_local_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_246

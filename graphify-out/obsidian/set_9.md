@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 80"
+source_file: "include/fieldgeom/brep/bricks.h"
+type: "code"
+community: "Community 44"
+location: "L56"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_44
 ---
 
 # set
@@ -13,19 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::set` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:56)
+
+```cpp
+  brick::View shape{};  // all but the four arrays
+  double slack = 0.0;   // the part of every bound that comes from the gaps of the file
+  std::shared_ptr<const FaceSet> set;
+```
 <!-- context:end -->
 
 ## Connections
-- [[boundary_test.cpp]] - `imports` [EXTRACTED]
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[face.cpp]] - `imports` [EXTRACTED]
-- [[face_work.cpp]] - `imports` [EXTRACTED]
-- [[feature.cpp]] - `imports` [EXTRACTED]
-- [[featurecheck.cpp]] - `imports` [EXTRACTED]
-- [[feature_test.cpp]] - `imports` [EXTRACTED]
-- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_44

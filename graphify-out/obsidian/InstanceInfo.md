@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 90"
-location: "L91"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::InstanceInfo` · in [[program.h]] · [include/fieldgeom/compile/program.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:91)
+`fg::compile::InstanceInfo` · in [[program.h]] · [include/fieldgeom/compile/program.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:104)
 
 ```cpp
 // One placement of a sub-shape: the Transform and Scale nodes above it, outermost first. Leaves
@@ -29,8 +29,8 @@ struct InstanceInfo {
 ## Connections
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[path_9]] - `defines` [EXTRACTED]
+- [[path_11]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[vector_120]] - `references` [EXTRACTED]
+- [[vector_124]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_90

@@ -30,10 +30,9 @@ FG_HD void merge(Score& a, const Score& b) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-score()_1]] - `calls` [INFERRED]
 - [[FG_HD_1]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
-- [[TEST()_29]] - `calls` [INFERRED]
+- [[TEST()_34]] - `calls` [INFERRED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[nearer()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]

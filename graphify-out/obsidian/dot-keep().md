@@ -25,6 +25,6 @@ tags:
 
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[compare()_2]] - `calls` [INFERRED]
+- [[compare()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 125"
+community: "Community 197"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_197
 ---
 
 # XFile
@@ -40,13 +40,13 @@ struct XFile {
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
 - [[expected_files()]] - `references` [EXTRACTED]
-- [[group_3]] - `defines` [EXTRACTED]
+- [[group_4]] - `defines` [EXTRACTED]
 - [[instances]] - `defines` [EXTRACTED]
-- [[name_7]] - `defines` [EXTRACTED]
-- [[occurrences]] - `defines` [EXTRACTED]
-- [[parts_1]] - `defines` [EXTRACTED]
+- [[name_18]] - `defines` [EXTRACTED]
+- [[occurrences_1]] - `defines` [EXTRACTED]
+- [[parts_2]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_197

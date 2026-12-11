@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
+community: "Community 23"
 location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_23
 ---
 
 # check_solid()
@@ -81,20 +81,20 @@ def check_solid(s, genus):
 
 ## Connections
 - [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - `rationale_for` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
-- [[cross()_5]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
+- [[cross()_3]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
 - [[shell_stats()]] - `calls` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
-- [[unit()_7]] - `calls` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_23

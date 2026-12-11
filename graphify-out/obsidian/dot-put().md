@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "tests/surface_golden_test.cpp"
 type: "code"
-community: "Community 25"
-location: "L394"
+community: "Community 196"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_196
 ---
 
 # .put()
@@ -14,22 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:394](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:394)
+in [[surface_golden_test.cpp]] · [tests/surface_golden_test.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/tests/surface_golden_test.cpp:23)
 
 ```cpp
-  void put(const f::Step& s, const Shape& shape = {}, std::uint32_t from = 0) {
-    out_.steps.push_back(s);
-    out_.shapes.push_back(shape);
-    out_.from.push_back(from);
+  template <typename T>
+  void put(const T& v) {
+    std::uint8_t bytes[sizeof(T)];
+    std::memcpy(bytes, &v, sizeof(T));
+    sha_.update(bytes);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_9]] - `calls` [EXTRACTED]
-- [[dot-join()_1]] - `calls` [EXTRACTED]
-- [[dot-leaf()_2]] - `calls` [EXTRACTED]
-- [[Maker]] - `method` [EXTRACTED]
-- [[Step]] - `references` [EXTRACTED]
+- [[dot-put()]] - `calls` [EXTRACTED]
+- [[Hasher]] - `method` [EXTRACTED]
+- [[Sha256]] - `references` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_196

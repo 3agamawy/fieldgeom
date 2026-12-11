@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 73"
+community: "Community 2"
 location: "L751"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_2
 ---
 
 # Spatial cache (section 7): the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU
@@ -14,47 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
-> ```cpp
-> namespace fg::eval {
->
-> enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
->
-> struct PatchId { std::uint64_t node; std::uint32_t face; std::uint32_t instance; };
->
-> struct Sample {
->   double value;         // field value in mm, negative inside
->   double error_bound;   // >= 0, mm; meaning depends on status, below
->   Vec3 gradient;        // gradient of the winning leaf, in world axes
->   PatchId patch;        // the winning leaf and which of its faces
->   Status status;
-> };
->
-> struct Range { double lo, hi; };    // guaranteed: lo <= f(x) <= hi for every x in the box
->
-> enum class Certify : std::uint8_t { None, Witness, Exact };
-> struct EvalOptions {
->   bool gradient = true;
->   Certify certify = Certify::Witness;
->   double exact_tolerance_mm = 0.0;      // for Certify::Exact
->   std::uint32_t exact_budget = 0;       // maximum branch-and-bound steps for Certify::Exact
->   double within_mm = 0.0;               // above 0: a certified value may be off by this, on top of the
->                                         // file's gaps, and a GPU may answer. 0: the reference, bit for bit
-> };
->
-> class Evaluator {
->  public:
->   virtual void eval(std::span<const Vec3> points, const EvalOptions&,
->                     std::span<Sample> out) const = 0;
->   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
->   virtual std::size_t batch() const;    // how many points to ask for at once
->   virtual ~Evaluator() = default;
-> };
->
-> }  // namespace fg::eval
-> ```
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 5. From graph to program
+> - A parameter edit recompiles. Comparing leaves by `source` id between the old and new program
+>   gives the changed leaves, and the union of their old and new bounds is the region the cache must
+>   rebuild.
 
-Open in VS Code: [docs/ARCHITECTURE.md:752](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:752)
+Open in VS Code: [docs/ARCHITECTURE.md:751](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:751)
 <!-- context:end -->
 
 ## Connections
@@ -70,4 +35,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:752](vscode://file/C:/Users/3agamawy/fiel
 - [[Subdivision a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_73
+#graphify/concept #graphify/EXTRACTED #community/Community_2

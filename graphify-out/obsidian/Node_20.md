@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 35"
+community: "Community 324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_324
 ---
 
 # Node
@@ -17,14 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-input()]] - `references` [EXTRACTED]
-- [[dot-rule()]] - `references` [EXTRACTED]
-- [[Graphactive_inputs()]] - `references` [EXTRACTED]
-- [[Graphfind()]] - `references` [EXTRACTED]
-- [[Graphrestore()]] - `references` [EXTRACTED]
-- [[Graphwith_node()]] - `references` [EXTRACTED]
-- [[check_node()]] - `references` [EXTRACTED]
-- [[describe()_3]] - `references` [EXTRACTED]
-- [[error()]] - `references` [EXTRACTED]
+- [[side_name()]] - `references` [EXTRACTED]
+- [[sizes_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_324

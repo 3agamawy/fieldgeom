@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L122"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:122)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:123)
 
 ```cpp
 // Looks at one face and brings `best` down to its distance, if that is smaller. A surface that is
@@ -53,6 +53,7 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 <!-- context:end -->
 
 ## Connections
+- [[dot-in_trim()]] - `calls` [INFERRED]
 - [[dot-surface()_5]] - `calls` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
@@ -64,6 +65,6 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 - [[foot_6]] - `calls` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[try_edges()]] - `calls` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

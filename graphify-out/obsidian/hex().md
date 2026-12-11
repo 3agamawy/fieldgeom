@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 107"
+community: "Community 4"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # hex()
@@ -24,4 +24,4 @@ const hex = (s: string): Rgb => [0, 2, 4].map((i) => parseInt(s.slice(i, i + 2),
 ## Connections
 - [[look.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

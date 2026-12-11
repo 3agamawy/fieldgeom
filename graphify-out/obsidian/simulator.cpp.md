@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 309"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_309
 ---
 
 # simulator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/simulator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp) · 437 lines
+File [src/api/simulator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp) · 435 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (437 lines)
+> [!abstract]- Full source (435 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "simulator.h"
@@ -362,18 +363,16 @@ Opening comment:
 >       s.at_least -= static_cast<float>(slack);
 >       if (s.pose == brick::kNoPose) continue;
 >       s.pose %= static_cast<std::uint32_t>(motions.poses.size());
->       compile::FaceFrom face;
 >       if (s.solid < all.size()) {
 >         const Stands& hit = all[s.solid];
 >         m.what = hit.what;
 >         s.bound += static_cast<float>(slack);
->         face = compile::named(hit.program->leaves[hit.leaf], s.face);
+>         m.patch = compile::patch_of(hit.program->leaves[hit.leaf], s.face);
 >       } else {
 >         const Version& v = made[good[g]];
 >         const compile::Formula::From from = v.formula.source(s.face / 32, s.face % 32);
->         face = compile::named(v.program->leaves[from.leaf], from.face);
+>         m.patch = compile::patch_of(v.program->leaves[from.leaf], from.face);
 >       }
->       m.patch = {face.source.v, face.face, face.instance};
 >     }
 >   }
 >   return true;
@@ -474,7 +473,8 @@ Opening comment:
 - [[dot-prepare()]] - `contains` [EXTRACTED]
 - [[dot-run()_1]] - `contains` [EXTRACTED]
 - [[dot-simulate()_1]] - `contains` [EXTRACTED]
-- [[Clock_8]] - `contains` [EXTRACTED]
+- [[Clock_4]] - `contains` [EXTRACTED]
+- [[Formula_2]] - `imports` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[Version_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -483,14 +483,13 @@ Opening comment:
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compileformula.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fill()]] - `contains` [EXTRACTED]
-- [[frame_of()]] - `contains` [EXTRACTED]
+- [[frame_of()_2]] - `contains` [EXTRACTED]
 - [[make_version()]] - `contains` [EXTRACTED]
-- [[simulator.h_1]] - `imports` [EXTRACTED]
-- [[since()_4]] - `contains` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[simulator.h]] - `imports` [EXTRACTED]
+- [[since()_5]] - `contains` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_309

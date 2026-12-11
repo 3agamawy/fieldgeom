@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [python/native.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp) · 284 lines
+File [python/native.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp) · 292 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 
 Opening comment:
@@ -30,7 +31,7 @@ Opening comment:
 // fails returns null or a negative number and writes why into `why`.
 ```
 
-> [!abstract]- Full source (284 lines)
+> [!abstract]- Full source (292 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -112,7 +113,7 @@ Opening comment:
 > }  // namespace
 >
 > // Changes with every change of these functions.
-> FG_OUT int fg_abi() { return 1; }
+> FG_OUT int fg_abi() { return 2; }
 >
 > FG_OUT void* fg_engine(unsigned threads, int gpu, char* why, int room) {
 >   return guarded<void*>({why, room}, nullptr, [&]() -> void* {
@@ -185,9 +186,10 @@ Opening comment:
 >
 > // Distances, with a stated error for each. `within`: how far off they may be, so that the GPU can
 > // answer. 0: the reference does. state: 1 exact within the error, 0 only a bound.
+> // `patch`: null, or room for the provenance record of every point (fieldgeom/core/patch_id.h).
 > FG_OUT int fg_distances(void* engine, void* scene, const double* points, std::uint64_t count,
->                         double within, double* value, double* error, std::uint8_t* state, char* why,
->                         int room) {
+>                         double within, double* value, double* error, std::uint8_t* state,
+>                         std::uint64_t* patch, char* why, int room) {
 >   const Text said{why, room};
 >   return guarded<int>(said, -1, [&] {
 >     std::vector<fg::Vec3> at(static_cast<std::size_t>(count));
@@ -204,6 +206,7 @@ Opening comment:
 >       value[i] = s.value;
 >       error[i] = s.error_bound;
 >       state[i] = s.status == fg::eval::Status::Certified ? 1 : 0;
+>       if (patch != nullptr) patch[i] = s.patch.bits;
 >     }
 >     return 0;
 >   });
@@ -306,10 +309,16 @@ Opening comment:
 >   for (const api::MotionScore& m : static_cast<api::SimulationResult*>(result)->scores) {
 >     const brick::Score& s = m.score;
 >     for (const float v : {s.clearance, s.bound, s.at_least, s.gx, s.gy, s.gz}) *floats++ = v;
->     for (const std::uint32_t v : {s.pose, s.ball, m.what, m.patch.face, s.gouging, s.unsure}) {
+>     for (const std::uint32_t v : {s.pose, s.ball, m.what, m.patch.face(), s.gouging, s.unsure}) {
 >       *counts++ = v;
 >     }
->     *nodes++ = m.patch.node;
+>     *nodes++ = m.patch.node();
+>   }
+> }
+> // The provenance record of the nearest face, for each score.
+> FG_OUT void fg_result_patches(void* result, std::uint64_t* patches) {
+>   for (const api::MotionScore& m : static_cast<api::SimulationResult*>(result)->scores) {
+>     *patches++ = m.patch.bits;
 >   }
 > }
 > FG_OUT void fg_result_problem(void* result, std::uint32_t version, char* text, int room) {
@@ -321,8 +330,8 @@ Opening comment:
 
 ## Connections
 - [[Memory_5]] - `imports` [EXTRACTED]
-- [[Motions_5]] - `contains` [EXTRACTED]
-- [[Scene_25]] - `contains` [EXTRACTED]
+- [[Motions_4]] - `contains` [EXTRACTED]
+- [[Scene_27]] - `contains` [EXTRACTED]
 - [[Text]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -341,6 +350,7 @@ Opening comment:
 - [[fg_motions_free()]] - `contains` [EXTRACTED]
 - [[fg_result_about()]] - `contains` [EXTRACTED]
 - [[fg_result_free()]] - `contains` [EXTRACTED]
+- [[fg_result_patches()]] - `contains` [EXTRACTED]
 - [[fg_result_problem()]] - `contains` [EXTRACTED]
 - [[fg_result_read()]] - `contains` [EXTRACTED]
 - [[fg_scene_about()]] - `contains` [EXTRACTED]
@@ -351,9 +361,9 @@ Opening comment:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[lines()]] - `contains` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[string_view_38]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[string_view_40]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

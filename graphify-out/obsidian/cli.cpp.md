@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 80"
+community: "Community 184"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_184
 ---
 
 # cli.cpp
@@ -426,15 +426,15 @@ Recent commits:
 - [[html_text()]] - `contains` [EXTRACTED]
 - [[index_page()]] - `contains` [EXTRACTED]
 - [[inspect()]] - `contains` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
-- [[set_9]] - `imports` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
+- [[set_10]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[version.h]] - `imports` [EXTRACTED]
 - [[view()]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_184

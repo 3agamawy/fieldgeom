@@ -22,6 +22,6 @@ in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:92](vscode://file/C:/Us
 <!-- context:end -->
 
 ## Connections
-- [[Tally_1]] - `defines` [EXTRACTED]
+- [[Tally_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

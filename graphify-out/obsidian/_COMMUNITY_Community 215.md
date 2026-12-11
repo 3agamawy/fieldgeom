@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 11
 ---
 
 # Community 215
 
-**Members:** 20 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
 - [[dot-name()_1]] - code - include/fieldgeom/io/source.h
 - [[dot-name()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-ok()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-operator=()_6]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
 - [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_4]] - code - include/fieldgeom/io/source.h
-- [[FileSource]] - code - include/fieldgeom/io/source.h
 - [[FileSourceread_at()]] - code - src/io/source.cpp
 - [[MemorySource]] - code - include/fieldgeom/io/source.h
 - [[MemorySourceread_at()]] - code - src/io/source.cpp
 - [[bytes__2]] - code - include/fieldgeom/io/source.h
-- [[file_]] - code - include/fieldgeom/io/source.h
 - [[size_t_25]] - code
 - [[span_15]] - code
-- [[string_52]] - code
-- [[uint64_t_19]] - code
-- [[uint64_t_20]] - code
+- [[string_51]] - code
+- [[uint64_t_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,14 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 2 edges to [[_COMMUNITY_Community 184]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 377]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[FileSource]] - degree 13, connects to 3 communities
-- [[MemorySource]] - degree 9, connects to 3 communities
-- [[FileSourceread_at()]] - degree 5, connects to 1 community
+- [[MemorySource]] - degree 9, connects to 4 communities
+- [[FileSourceread_at()]] - degree 5, connects to 2 communities
 - [[MemorySourceread_at()]] - degree 5, connects to 1 community
-- [[uint64_t_20]] - degree 3, connects to 1 community
+- [[string_51]] - degree 4, connects to 1 community
+- [[uint64_t_22]] - degree 3, connects to 1 community

@@ -16,12 +16,17 @@ tags:
 
 **Why:** The engine never blocks its caller, and a cancelled job publishes nothing
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
->
-> Anything that can take longer than a frame runs as a job: importing a file, building a cache,
-> extracting a mesh, a large batch of probes.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 9. Identity and provenance
+> - A stable name for a face **across re-imports**. When a customer edits the part in their CAD
+>   system and exports again, entity ids change. Matching old faces to new ones needs the names some
+>   systems write into the file, or the geometric signature. The table holds both. The matching
+>   itself is not planned before P6 shows what your files contain.
+> - A name for each separate region when one face is cut into several pieces by other features. That
+>   is the persistent-naming problem of history-based CAD (Farjana and Han 2018, still not
+>   retrieved). It is derived data and is left to M7. The core does not need to change for it,
+>   because the pieces are always subsets of one `(node, face, instance)`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1199](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1199)
+Open in VS Code: [docs/ARCHITECTURE.md:1052](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1052)
 
 Groups it belongs to:
 

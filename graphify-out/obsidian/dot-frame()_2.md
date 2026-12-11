@@ -30,7 +30,7 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1384](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-model()_1]] - `calls` [EXTRACTED]
+- [[dot-model()_2]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Frustum]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

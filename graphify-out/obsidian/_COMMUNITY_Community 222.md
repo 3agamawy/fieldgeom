@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 11
 ---
 
 # Community 222
 
-**Members:** 16 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,17 +19,12 @@ Where its members come from:
 - [[Compile]] - code
 - [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
 - [[LeavesUnderTheSameTransformsShareAnInstance]] - code
-- [[Op_4]] - code
 - [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
 - [[RefusesAFrameThatIsNotRigid]] - code
 - [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
 - [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_16]] - code - tests/compile_test.cpp
+- [[TEST()_17]] - code - tests/compile_test.cpp
 - [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
-- [[codes()_1]] - code - tests/compile_test.cpp
-- [[ops()]] - code - tests/compile_test.cpp
-- [[string_55]] - code
-- [[vector_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,14 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 178]]
 - 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 297]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[TEST()_16]] - degree 19, connects to 6 communities
-- [[codes()_1]] - degree 5, connects to 2 communities
-- [[ops()]] - degree 5, connects to 2 communities
+- [[TEST()_17]] - degree 19, connects to 5 communities

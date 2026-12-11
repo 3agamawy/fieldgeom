@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 224"
-location: "L281"
+community: "Community 131"
+location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_131
 ---
 
 # most()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:281](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:281)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:305](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:305)
 
 ```cpp
 // The largest of them. `exact`: the distance to the corner where more than one is above 0.
@@ -34,7 +34,7 @@ std::string most(const std::vector<std::string>& of, bool exact) {
 ## Connections
 - [[dot-leaf()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[vector_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_131

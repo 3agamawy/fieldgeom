@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 186"
-location: "L222"
+community: "Community 213"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/Community_213
 ---
 
 # .frame()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:222](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:222)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:232](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:232)
 
 ```cpp
   Frame3 frame(Vec3 origin, Vec3 z, Vec3 x) {
@@ -34,4 +34,4 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:222](vscode://file
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[make_frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/Community_213

@@ -40,17 +40,17 @@ class Geo:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_11]] - `method` [EXTRACTED]
+- [[dot-__init__()_3]] - `method` [EXTRACTED]
 - [[dot-circle()_1]] - `calls` [EXTRACTED]
-- [[dot-cone()]] - `calls` [EXTRACTED]
+- [[dot-cone()_1]] - `calls` [EXTRACTED]
 - [[dot-cyl()]] - `calls` [EXTRACTED]
 - [[dot-ellipse()]] - `calls` [EXTRACTED]
 - [[dot-hyperbola()]] - `calls` [EXTRACTED]
 - [[dot-line()_2]] - `calls` [EXTRACTED]
 - [[dot-parabola()]] - `calls` [EXTRACTED]
-- [[dot-plane()]] - `calls` [EXTRACTED]
-- [[dot-sphere()]] - `calls` [EXTRACTED]
-- [[dot-torus()]] - `calls` [EXTRACTED]
+- [[dot-plane()_1]] - `calls` [EXTRACTED]
+- [[dot-sphere()_1]] - `calls` [EXTRACTED]
+- [[dot-torus()_1]] - `calls` [EXTRACTED]
 - [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - `rationale_for` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

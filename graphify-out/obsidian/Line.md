@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 213"
-location: "L176"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:176)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:186](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:186)
 
 ```cpp
 // One line of an equation, read from left to right. After the first thing that does not fit
@@ -115,6 +115,6 @@ class Line {
 - [[read_spline()]] - `references` [EXTRACTED]
 - [[read_swept()]] - `references` [EXTRACTED]
 - [[s_]] - `defines` [EXTRACTED]
-- [[string_view_16]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_213

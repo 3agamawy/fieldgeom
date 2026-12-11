@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "rationale"
-community: "Community 33"
+community: "Community 9"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_9
 ---
 
 # Hooks: what each earlier item must leave in place so that Phase 4 is cheap
@@ -45,4 +45,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:113](vscode://file/C:/Users/3agamawy/f
 - [[Hook P6 the census of real files and the data to match faces between two exports]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L539"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:539](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:539)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:536](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:536)
 
 ```cpp
   std::uint32_t root_;

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 81"
+community: "Community 23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_23
 ---
 
 # math
@@ -17,6 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[_number()]] - `calls` [EXTRACTED]
+- [[_plain()]] - `calls` [EXTRACTED]
+- [[check_shape_schema.py]] - `imports` [EXTRACTED]
 - [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
@@ -27,7 +30,8 @@ tags:
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `imports` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
+- [[shapes.py]] - `imports` [EXTRACTED]
 - [[sphere_bands_solid()]] - `calls` [EXTRACTED]
 - [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
@@ -37,4 +41,4 @@ tags:
 - [[write_assembly()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_81
+#graphify/concept #graphify/EXTRACTED #community/Community_23

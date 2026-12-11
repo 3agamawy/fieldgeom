@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L277"
+location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::find_poles` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:277](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:277)
+`fg::brep::PatchExport::find_poles` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:274](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:274)
 
 ```cpp
   // Where a side of the surface runs together in one point, as at the poles of a sphere.
@@ -47,7 +47,7 @@ tags:
 
 ## Connections
 - [[dot-run()_12]] - `calls` [EXTRACTED]
-- [[Leaf_13]] - `references` [EXTRACTED]
+- [[Leaf_14]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

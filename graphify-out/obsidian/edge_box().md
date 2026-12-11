@@ -71,10 +71,11 @@ bool edge_box(const Model& m, const Edge& e, const PieceCurve* pieces, Box3& out
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Edge_6]] - `references` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_9]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[hull()]] - `calls` [INFERRED]
 - [[inside_its_points()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

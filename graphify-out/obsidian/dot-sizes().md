@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L277"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:277](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:277)
+in [[compile.cpp]] · [src/compile/compile.cpp:280](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:280)
 
 ```cpp
   // Reads a primitive's numbers and turns them into the kernel's: radii and half sizes.
@@ -67,10 +67,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:277](vscode://file/C:/Users/3agam
 - [[dot-error()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_18]] - `references` [EXTRACTED]
-- [[Params_3]] - `references` [EXTRACTED]
-- [[describe()_2]] - `calls` [EXTRACTED]
-- [[number()_6]] - `calls` [EXTRACTED]
+- [[Node_17]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[describe()_1]] - `calls` [EXTRACTED]
+- [[number()_7]] - `calls` [EXTRACTED]
 - [[sizes_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

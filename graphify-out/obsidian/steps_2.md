@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: ".github/workflows/linux.yml"
 type: "code"
-community: "Community 25"
-location: "L30"
+community: "Community 189"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_189
 ---
 
 # steps
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:30)
+in [[linux.yml]] · [.github/workflows/linux.yml:21](vscode://file/C:/Users/3agamawy/fieldgeom/.github/workflows/linux.yml:21)
 
-```cpp
-  std::vector<prim::formula::Step> steps;
+```yaml
+    steps:
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[build-and-test]] - `contains` [EXTRACTED]
+- [[name_17]] - `contains` [EXTRACTED]
+- [[run_1]] - `contains` [EXTRACTED]
+- [[uses_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_189

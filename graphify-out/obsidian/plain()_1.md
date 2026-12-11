@@ -31,7 +31,7 @@ std::string plain(const std::vector<double>& list) {
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[spline_numbers()]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 - [[vector_61]] - `references` [EXTRACTED]
 

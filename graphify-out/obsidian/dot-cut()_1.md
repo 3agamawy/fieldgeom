@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L318"
+location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::cut` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:318](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:318)
+`fg::brep::PatchExport::cut` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:315)
 
 ```cpp
   // A part of a leaf: one piece, or its two halves.
@@ -98,7 +98,7 @@ tags:
     if (!(error <= kStill)) {
       out_.rest.push_back(box);
 ```
-*… 38 more lines: [src/brep/patch_pieces.cpp:317-434](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:317)*
+*… 38 more lines: [src/brep/patch_pieces.cpp:314-431](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:314)*
 <!-- context:end -->
 
 ## Connections
@@ -107,15 +107,15 @@ tags:
 - [[dot-derived()]] - `calls` [EXTRACTED]
 - [[dot-fit()_1]] - `calls` [EXTRACTED]
 - [[dot-flat()]] - `calls` [EXTRACTED]
-- [[dot-product()_2]] - `calls` [EXTRACTED]
+- [[dot-product()_3]] - `calls` [EXTRACTED]
 - [[dot-run()_12]] - `calls` [EXTRACTED]
 - [[dot-spread()_2]] - `calls` [EXTRACTED]
 - [[dot-uneven_at()]] - `calls` [EXTRACTED]
-- [[dot-up()]] - `calls` [EXTRACTED]
+- [[dot-up()_1]] - `calls` [EXTRACTED]
 - [[Control]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[Stretch2]] - `references` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
 community: "Community 32"
-location: "L72"
+location: "L110"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:72](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:72)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:110](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:110)
 
 ```python
     """The engine says why it cannot do something."""

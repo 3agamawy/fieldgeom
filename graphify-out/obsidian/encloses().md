@@ -26,9 +26,9 @@ bool encloses(const Interval& r, const Exact& v) {
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `references` [EXTRACTED]
+- [[Exact_1]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_30]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

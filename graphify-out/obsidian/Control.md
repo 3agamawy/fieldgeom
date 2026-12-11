@@ -50,7 +50,7 @@ struct Control {
 - [[low_point()]] - `references` [EXTRACTED]
 - [[minus()]] - `references` [EXTRACTED]
 - [[mix()]] - `references` [EXTRACTED]
-- [[moved()]] - `references` [EXTRACTED]
+- [[moved()_1]] - `references` [EXTRACTED]
 - [[one_low_point()]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[place()]] - `references` [EXTRACTED]
@@ -61,6 +61,6 @@ struct Control {
 - [[weighted()]] - `references` [EXTRACTED]
 - [[x_2]] - `defines` [EXTRACTED]
 - [[y_2]] - `defines` [EXTRACTED]
-- [[z_3]] - `defines` [EXTRACTED]
+- [[z_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

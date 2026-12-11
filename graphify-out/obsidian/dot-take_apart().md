@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # .take_apart()
@@ -95,10 +95,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:178](vscode://file/C:/Users/3agamawy
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[dot-side()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Leaf_18]] - `references` [EXTRACTED]
+- [[Leaf_7]] - `references` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[grown()_3]] - `calls` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
-- [[unit()_6]] - `calls` [INFERRED]
+- [[unit()_7]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

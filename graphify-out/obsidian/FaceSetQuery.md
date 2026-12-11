@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L77"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSetQuery` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:77)
+`fg::brep::FaceSetQuery` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:78)
 
 ```cpp
 struct FaceSetQuery {

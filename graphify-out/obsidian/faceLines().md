@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 107"
+community: "Community 4"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # faceLines()
@@ -21,6 +21,7 @@ in [[look.ts]] · [apps/web/src/look.ts:77](vscode://file/C:/Users/3agamawy/fiel
 // surface, its edges and its neighbours. Read only: nothing here names a chamfer or a round.
 export function faceLines(f: FaceNumbers): string[] {
   const s = f.surface;
+  if (!s) return [];
   const len = (v: number | undefined) => mm(v) + ' mm';
   const axis = s.axis ? `Axis through ${point(s.axis.point)} along ${point(s.axis.direction)}` : '';
   const out: string[] = [];
@@ -55,14 +56,20 @@ export function faceLines(f: FaceNumbers): string[] {
     default:
       out.push(`A ${s.kind} surface`);
   }
-  if (f.edges.length) {
+  if (f.edges?.length) {
     out.push('Edges: ' + f.edges.map((e) => {
-      const size = e.radius !== undefined ? ` radius ${len(e.radius)} (${len(e.length)} long)`
+      // On a design the diameter stands beside the radius: a design states its sizes as diameters.
+      const size = e.radius !== undefined ? ` radius ${len(e.radius)}${f.shape ? `, diameter ${len(e.diameter)}` : ''} (${len(e.length)} long)`
         : e.length === undefined ? '' : e.measured_within !== undefined ? ` about ${len(e.length)} long` : ` ${len(e.length)} long`;
-      return `${e.kind} #${e.id}${size}`;
+      // An edge of a file has its number there. An edge of a design has none.
+      return `${e.kind}${e.id ? ` #${e.id}` : ''}${size}`;
     }).join(', '));
   }
-  if (f.neighbours.length) out.push('Next to faces ' + f.neighbours.map((n) => `#${n.id} (${n.surface})`).join(', '));
+  if (f.neighbours?.length) {
+    out.push((f.shape ? 'Next to ' : 'Next to faces ') + f.neighbours.map((n) => n.id !== undefined
+      ? `#${n.id} (${n.surface})`
+      : `the ${n.side || n.surface} face of ${n.name || `${n.kind} ${n.node}`}`).join(', '));
+  }
   if (f.placed) out.push("Moved from the part's own frame to the model's");
   return out;
 }
@@ -70,12 +77,12 @@ export function faceLines(f: FaceNumbers): string[] {
 <!-- context:end -->
 
 ## Connections
-- [[Readout()]] - `calls` [EXTRACTED]
+- [[Readout()_1]] - `calls` [EXTRACTED]
 - [[len()]] - `contains` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
-- [[mm()]] - `calls` [EXTRACTED]
-- [[point()]] - `calls` [EXTRACTED]
+- [[mm()_1]] - `calls` [EXTRACTED]
+- [[point()_2]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

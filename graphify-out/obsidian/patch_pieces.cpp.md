@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/patch_pieces.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp) · 556 lines
+File [src/brep/patch_pieces.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp) · 553 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 
 Opening comment:
@@ -43,7 +44,7 @@ Opening comment:
 // falls with the square of its size. The last part is bounded for each point (patch_foot).
 ```
 
-> [!abstract]- Full source (556 lines)
+> [!abstract]- Full source (553 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -71,6 +72,7 @@ Opening comment:
 > #include <numeric>
 > #include <span>
 >
+> #include "fieldgeom/core/interval_math.h"
 > #include "patch_math.h"
 >
 > namespace fg::brep {
@@ -198,12 +200,8 @@ Opening comment:
 >   static constexpr std::size_t kFewest = 1024;  // pieces that any face may have
 >   static constexpr double kUneven = 0.15;       // cut until the second derivatives change by less
 >
->   static float down(double x) {
->     return std::nextafter(static_cast<float>(x), -std::numeric_limits<float>::infinity());
->   }
->   static float up(double x) {
->     return std::nextafter(static_cast<float>(x), std::numeric_limits<float>::infinity());
->   }
+>   static float down(double x) { return IntervalMath<float>::down(static_cast<float>(x)); }
+>   static float up(double x) { return IntervalMath<float>::up(static_cast<float>(x)); }
 >   static void values(int n, double t, double* to) {
 >     const patch::Basis b(n, t);
 >     std::copy(b.b[0], b.b[0] + n + 1, to);
@@ -609,10 +607,11 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cut_into_pieces()]] - `contains` [EXTRACTED]
+- [[interval_math.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[patch_pieces.h]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

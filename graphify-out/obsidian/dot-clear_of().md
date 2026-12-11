@@ -39,11 +39,11 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:212](vscode://file/C:
 
 ## Connections
 - [[dot-clear_around()]] - `calls` [EXTRACTED]
-- [[dot-point()_1]] - `calls` [EXTRACTED]
+- [[dot-point()]] - `calls` [EXTRACTED]
 - [[dot-run()_7]] - `calls` [EXTRACTED]
 - [[Active]] - `references` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

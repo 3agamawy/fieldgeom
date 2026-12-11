@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 245"
+community: "Community 345"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_345
 ---
 
 # SideNode
@@ -29,13 +29,13 @@ struct SideNode {
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
 - [[View_2]] - `references` [EXTRACTED]
-- [[band_3]] - `defines` [EXTRACTED]
-- [[child_4]] - `defines` [EXTRACTED]
-- [[count_8]] - `defines` [EXTRACTED]
-- [[first_7]] - `defines` [EXTRACTED]
+- [[band_4]] - `defines` [EXTRACTED]
+- [[child_6]] - `defines` [EXTRACTED]
+- [[count_13]] - `defines` [EXTRACTED]
+- [[first_10]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[hi_8]] - `defines` [EXTRACTED]
-- [[lo_8]] - `defines` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
+- [[hi_21]] - `defines` [EXTRACTED]
+- [[lo_22]] - `defines` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_345

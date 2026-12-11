@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
 community: "Community 51"
-location: "L29"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::Interval::entire` · in [[interval.h]] · [include/fieldgeom/core/interval.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:29)
+`fg::Interval::entire` · in [[interval.h]] · [include/fieldgeom/core/interval.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:31)
 
 ```cpp
   static constexpr Interval entire() {
@@ -30,7 +30,6 @@ tags:
 - [[field_range()]] - `calls` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 - [[leaf_range()]] - `calls` [EXTRACTED]
-- [[operator-()_1]] - `calls` [EXTRACTED]
-- [[run()_7]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

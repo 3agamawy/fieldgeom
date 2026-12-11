@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "tests/field_apart_test.cpp"
 type: "code"
-community: "Community 225"
-location: "L36"
+community: "Community 105"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_105
 ---
 
 # ScenePtr
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:36)
+in [[field_apart_test.cpp]] · [tests/field_apart_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/field_apart_test.cpp:42)
 
 ```cpp
 using ScenePtr = std::shared_ptr<const fg::api::Scene>;
@@ -22,7 +22,7 @@ using ScenePtr = std::shared_ptr<const fg::api::Scene>;
 <!-- context:end -->
 
 ## Connections
-- [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[scene_of()]] - `references` [EXTRACTED]
+- [[field_apart_test.cpp]] - `contains` [EXTRACTED]
+- [[loaded()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_105

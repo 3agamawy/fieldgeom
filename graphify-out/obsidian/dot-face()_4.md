@@ -48,10 +48,10 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:49](vscode://file/C:/Use
 
 ## Connections
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
-- [[dot-put()_2]] - `calls` [EXTRACTED]
+- [[dot-put()_3]] - `calls` [EXTRACTED]
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Face_26]] - `references` [EXTRACTED]
+- [[Face_30]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Numbers_3]] - `references` [EXTRACTED]
 

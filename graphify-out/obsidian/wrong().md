@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L171"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:171](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:171)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:173](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:173)
 
 ```text
   const wrong = (e: unknown) => fail((e as Error).message);

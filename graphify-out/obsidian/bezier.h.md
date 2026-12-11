@@ -166,6 +166,6 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

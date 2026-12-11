@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 119"
-location: "L66"
+community: "Community 221"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_221
 ---
 
 # EvalOptions
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::EvalOptions` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:66)
+`fg::eval::EvalOptions` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:64)
 
 ```cpp
 struct EvalOptions {
@@ -53,7 +53,7 @@ struct EvalOptions {
 - [[exact_tolerance_mm]] - `defines` [EXTRACTED]
 - [[gradient_1]] - `defines` [EXTRACTED]
 - [[probe()]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 - [[within_mm]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_221

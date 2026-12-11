@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[src/api/simulator.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:39)
+in [[simulator.h]] · [src/api/simulator.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:39)
 
 ```cpp
     std::shared_ptr<const compile::Program> program;

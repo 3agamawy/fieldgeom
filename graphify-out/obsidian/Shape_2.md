@@ -22,7 +22,7 @@ enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, T
 <!-- context:end -->
 
 ## Connections
-- [[Box_7]] - `case_of` [EXTRACTED]
+- [[Box_6]] - `case_of` [EXTRACTED]
 - [[Capsule_1]] - `case_of` [EXTRACTED]
 - [[Cone_1]] - `case_of` [EXTRACTED]
 - [[Cylinder_1]] - `case_of` [EXTRACTED]

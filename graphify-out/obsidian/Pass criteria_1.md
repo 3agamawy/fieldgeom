@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 84"
+community: "Community 229"
 location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_229
 ---
 
 # Pass criteria
@@ -42,4 +42,4 @@ Open in VS Code: [docs/reports/P2.md:136](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_229

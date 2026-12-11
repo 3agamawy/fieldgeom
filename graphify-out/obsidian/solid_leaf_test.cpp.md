@@ -18,6 +18,7 @@ File [tests/solid_leaf_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `54f041186` · eval: a witness completes a value only on a known side
 - 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
@@ -215,8 +216,8 @@ Opening comment:
 >           got.field == want.value && got.distance == want.value &&
 >           got.sample.status == Status::Certified && got.sample.value == want.value.mid() &&
 >           got.sample.error_bound == want.value.rad() && got.sample.gradient == want.gradient &&
->           got.sample.patch.node == leaf.v && got.sample.patch.face == want.face &&
->           got.sample.patch.instance == 0U && got.has_closest;
+>           got.sample.patch.node() == leaf.v && got.sample.patch.face() == want.face &&
+>           got.sample.patch.instance() == 0U && got.has_closest;
 >       if (!same && ++failures <= 5) {
 >         ADD_FAILURE() << file << ": the program and the face set differ at (" << p.x << ", " << p.y
 >                       << ", " << p.z << ")";
@@ -266,7 +267,7 @@ Opening comment:
 >                           << ")";
 >           }
 >         };
->         if (d.sample.patch.node != pair.leaf.v || d.sample.patch.instance == 0U) {
+>         if (d.sample.patch.node() != pair.leaf.v || d.sample.patch.instance() == 0U) {
 >           fail("the patch does not name the solid and its placement");
 >         }
 >         if (!d.has_closest) {
@@ -382,10 +383,10 @@ Opening comment:
 >   EXPECT_EQ(second.sample.status, Status::Certified);
 >   EXPECT_NEAR(first.sample.value, 1.5, 1e-9);
 >   EXPECT_NEAR(second.sample.value, 1.5, 1e-9);
->   EXPECT_EQ(first.sample.patch.face, second.sample.patch.face);
->   EXPECT_NE(first.sample.patch.instance, second.sample.patch.instance);
->   EXPECT_EQ(c.program->instances[first.sample.patch.instance].path, std::vector<NodeId>{a});
->   EXPECT_EQ(c.program->instances[second.sample.patch.instance].path, std::vector<NodeId>{b});
+>   EXPECT_EQ(first.sample.patch.face(), second.sample.patch.face());
+>   EXPECT_NE(first.sample.patch.instance(), second.sample.patch.instance());
+>   EXPECT_EQ(c.program->instances[first.sample.patch.instance()].path, std::vector<NodeId>{a});
+>   EXPECT_EQ(c.program->instances[second.sample.patch.instance()].path, std::vector<NodeId>{b});
 > }
 >
 > // ------------------------------------------------------------------- what is refused
@@ -559,14 +560,14 @@ Opening comment:
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_2]] - `contains` [EXTRACTED]
-- [[TEST()_27]] - `contains` [EXTRACTED]
-- [[Tally_1]] - `contains` [EXTRACTED]
+- [[TEST()_32]] - `contains` [EXTRACTED]
+- [[Tally_2]] - `contains` [EXTRACTED]
 - [[Wrap]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[both()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()_1]] - `contains` [EXTRACTED]
+- [[compare()_2]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -575,10 +576,10 @@ Opening comment:
 - [[load()_2]] - `contains` [EXTRACTED]
 - [[only()]] - `contains` [EXTRACTED]
 - [[place()_2]] - `contains` [EXTRACTED]
-- [[placed()_2]] - `contains` [EXTRACTED]
+- [[placed()_3]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

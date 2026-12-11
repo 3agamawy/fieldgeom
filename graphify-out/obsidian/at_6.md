@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 153"
-location: "L82"
+community: "Community 144"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_144
 ---
 
 # at
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:82)
+in [[view.h]] · [apps/fg/view.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:43)
 
 ```cpp
-  Vec3 at;      // the nearest place found. It is inside the face when `hi` is finite
+  char axis = 'x';                    // the model axis the plane is at right angles to
+  double at = 0.0;                    // where it cuts that axis, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFoot]] - `defines` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_144

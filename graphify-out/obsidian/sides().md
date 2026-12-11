@@ -31,6 +31,6 @@ std::pair<DistanceKind, DistanceKind> sides(const Graph& g, NodeId id) {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[pair_2]] - `references` [EXTRACTED]
+- [[pair_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_146

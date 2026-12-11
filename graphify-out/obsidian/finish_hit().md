@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L155"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:155)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:156)
 
 ```cpp
 // Collects the edges of a face that are within reach of the final `best`, says whether the

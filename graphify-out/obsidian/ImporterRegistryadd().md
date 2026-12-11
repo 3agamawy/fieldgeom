@@ -28,6 +28,6 @@ void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
 - [[Importer]] - `references` [EXTRACTED]
 - [[ImporterRegistry]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_17]] - `references` [EXTRACTED]
+- [[unique_ptr_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

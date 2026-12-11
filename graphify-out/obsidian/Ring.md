@@ -73,14 +73,14 @@ struct Ring {
 
 ## Connections
 - [[dot-Ring()]] - `method` [EXTRACTED]
-- [[Curve_9]] - `references` [EXTRACTED]
+- [[Curve_7]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curve_4]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[string_4]] - `references` [EXTRACTED]
 - [[text_2]] - `defines` [EXTRACTED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
+- [[uint64_t_2]] - `references` [EXTRACTED]
 - [[vertex_1]] - `defines` [EXTRACTED]
-- [[was]] - `defines` [EXTRACTED]
+- [[was_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

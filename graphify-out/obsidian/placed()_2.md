@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L144"
+community: "Community 293"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_293
 ---
 
 # placed()
@@ -14,19 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:144](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:144)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:90)
 
 ```cpp
-Vec3 placed(const Frame3& f, double scale, Vec3 q) {
-  return scale * (f.origin + q.x * f.x + q.y * f.y + q.z * f.z);
+NodeId placed(Graph& g, NodeId n, const Frame3& f) {
+  return g.add(Kind::Transform, {n},
+               {f.origin.x, f.origin.y, f.origin.z, f.x.x, f.x.y, f.x.z, f.y.x, f.y.y, f.y.z, f.z.x,
+                f.z.y, f.z.z});
 }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[TEST()_27]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[design()_1]] - `calls` [EXTRACTED]
+- [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_293

@@ -17,11 +17,11 @@ tags:
 **Why:** Smaller and faster to compile than pybind11, and it exchanges arrays without copies
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | T5 | **Benchmarks: in-house harness, JSON output** | The brief requires accuracy to be reported with speed and comparisons at equal accuracy. A result record therefore needs error and bound fields, and memory, which general harnesses do not carry | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:61](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:61)
+Open in VS Code: [docs/DECISIONS.md:71](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:71)
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 142"
-location: "L138"
+community: "Community 139"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_139
 ---
 
 # why
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:138)
+in [[table.h]] · [include/fieldgeom/boundary/table.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:29)
 
 ```cpp
-    std::string why;
+  std::shared_ptr<const brep::Model> model;         // its faces, edges and corners
+  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
+  std::string why;                                  // why there is no table
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kept_1]] - `defines` [EXTRACTED]
+- [[Table]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_139

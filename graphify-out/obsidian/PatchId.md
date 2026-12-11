@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
 community: "Community 57"
-location: "L41"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,46 +14,103 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::PatchId` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:41)
+`fg::PatchId` · in [[patch_id.h]] · [include/fieldgeom/core/patch_id.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/patch_id.h:81)
 
 ```cpp
-// Which surface a result belongs to: the node that owns it, the node's own face number, and the
-// placement (an index into Program::instances).
 struct PatchId {
-  std::uint64_t node = 0;
-  std::uint32_t face = 0;
-  std::uint32_t instance = 0;
+  static constexpr int kRoleBits = 8;
+  static constexpr int kOpBits = 20;
+  static constexpr int kParentBits = 18;
+  static constexpr std::uint64_t kMaxOp = (std::uint64_t{1} << kOpBits) - 1;          // 1,048,575
+  static constexpr std::uint64_t kMaxParent = (std::uint64_t{1} << kParentBits) - 1;  // 262,143
+  // parent_a of a face of today when the answer names no face. So face numbers end at 262,142.
+  static constexpr std::uint32_t kNoFace = static_cast<std::uint32_t>(kMaxParent);
+
+  std::uint64_t bits = 0;
+
+  constexpr PatchId() = default;
+  // The numbers must be within the limits: see fits(). What is above them is cut off here, so
+  // whoever forms a record checks first (compile::patch_of does, through the compiler's own check).
+  constexpr PatchId(SurfaceRole role, std::uint64_t op_id, std::uint64_t parent_a,
+                    std::uint64_t parent_b)
+      : bits((static_cast<std::uint64_t>(role) << (kOpBits + 2 * kParentBits)) |
+             ((op_id & kMaxOp) << (2 * kParentBits)) | ((parent_a & kMaxParent) << kParentBits) |
+             (parent_b & kMaxParent)) {}
+  static constexpr PatchId from_bits(std::uint64_t bits) {
+    PatchId p;
+    p.bits = bits;
+    return p;
+  }
+  static constexpr bool fits(std::uint64_t op_id, std::uint64_t parent_a, std::uint64_t parent_b) {
+    return op_id <= kMaxOp && parent_a <= kMaxParent && parent_b <= kMaxParent;
+  }
+
+  constexpr SurfaceRole role() const {
+    return static_cast<SurfaceRole>(bits >> (kOpBits + 2 * kParentBits));
+  }
+  constexpr std::uint64_t op_id() const { return (bits >> (2 * kParentBits)) & kMaxOp; }
+  constexpr std::uint32_t parent_a() const {
+    return static_cast<std::uint32_t>((bits >> kParentBits) & kMaxParent);
+  }
+  constexpr std::uint32_t parent_b() const { return static_cast<std::uint32_t>(bits & kMaxParent); }
+
+  // What the three numbers are for a face of today (ImportedFace, PrimitiveFace).
+  constexpr std::uint64_t node() const { return op_id(); }
+  constexpr std::uint32_t face() const { return parent_a(); }
+  constexpr std::uint32_t instance() const { return parent_b(); }
+
+  constexpr bool none() const { return bits == 0; }
   friend constexpr bool operator==(const PatchId&, const PatchId&) = default;
+  friend constexpr auto operator<=>(const PatchId&, const PatchId&) = default;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[1. Face ID and tool-role provenance record]] - `references` [INFERRED]
+- [[dot-PatchId()]] - `method` [EXTRACTED]
+- [[dot-face()_5]] - `method` [EXTRACTED]
+- [[dot-fits()]] - `method` [EXTRACTED]
+- [[dot-from_bits()]] - `method` [EXTRACTED]
+- [[dot-instance()]] - `method` [EXTRACTED]
 - [[dot-key()_2]] - `references` [EXTRACTED]
 - [[dot-list()_3]] - `references` [EXTRACTED]
-- [[All steps in order]] - `references` [INFERRED]
-- [[Closest]] - `references` [EXTRACTED]
+- [[dot-node()_1]] - `method` [EXTRACTED]
+- [[dot-none()]] - `method` [EXTRACTED]
+- [[dot-op_id()]] - `method` [EXTRACTED]
+- [[dot-parent_a()]] - `method` [EXTRACTED]
+- [[dot-parent_b()]] - `method` [EXTRACTED]
+- [[dot-role()_1]] - `method` [EXTRACTED]
 - [[Crossing_1]] - `references` [EXTRACTED]
-- [[MotionScore]] - `references` [EXTRACTED]
-- [[P2. B-rep to field, with slices (build step 2)]] - `references` [INFERRED]
 - [[PatchTable]] - `references` [EXTRACTED]
 - [[PatchTableindex()]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
 - [[Sheet]] - `references` [EXTRACTED]
-- [[Surface_2]] - `references` [EXTRACTED]
+- [[TEST()_18]] - `references` [EXTRACTED]
 - [[Watch]] - `references` [EXTRACTED]
-- [[describe()_1]] - `references` [EXTRACTED]
-- [[evaluator.h]] - `contains` [EXTRACTED]
-- [[face_30]] - `defines` [EXTRACTED]
+- [[bits]] - `defines` [EXTRACTED]
+- [[describe()_3]] - `references` [EXTRACTED]
+- [[design_face_json()]] - `references` [EXTRACTED]
 - [[face_json()]] - `references` [EXTRACTED]
-- [[instance_3]] - `defines` [EXTRACTED]
-- [[key()_1]] - `references` [EXTRACTED]
-- [[node_22]] - `defines` [EXTRACTED]
+- [[feature_json()]] - `references` [EXTRACTED]
+- [[kMaxOp]] - `defines` [EXTRACTED]
+- [[kMaxParent]] - `defines` [EXTRACTED]
+- [[kNoFace]] - `defines` [EXTRACTED]
+- [[kOpBits]] - `defines` [EXTRACTED]
+- [[kParentBits]] - `defines` [EXTRACTED]
+- [[kRoleBits]] - `defines` [EXTRACTED]
+- [[key()]] - `references` [EXTRACTED]
+- [[patch_from_json()]] - `references` [EXTRACTED]
+- [[patch_from_text()]] - `references` [EXTRACTED]
+- [[patch_id.h]] - `contains` [EXTRACTED]
 - [[patch_json()]] - `references` [EXTRACTED]
+- [[patch_json()_1]] - `references` [EXTRACTED]
+- [[patch_of()]] - `references` [EXTRACTED]
 - [[put()_2]] - `references` [EXTRACTED]
+- [[put_face()]] - `references` [EXTRACTED]
+- [[same_face()]] - `references` [EXTRACTED]
 - [[to_model()]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
-- [[uint64_t_41]] - `references` [EXTRACTED]
+- [[to_text()_1]] - `references` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[uint64_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

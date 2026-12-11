@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L487"
+location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::trim` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:487](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:487)
+`fg::brep::PatchExport::trim` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:484)
 
 ```cpp
   // The boundary, with its sides in the order in which the nodes list them.
@@ -56,10 +56,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-down()]] - `calls` [EXTRACTED]
+- [[dot-down()_1]] - `calls` [EXTRACTED]
 - [[dot-flat()]] - `calls` [EXTRACTED]
 - [[dot-run()_12]] - `calls` [EXTRACTED]
-- [[dot-up()]] - `calls` [EXTRACTED]
+- [[dot-up()_1]] - `calls` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -28,6 +28,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:149](vscode://file/C:/Users/3agam
 - [[dot-find_one()]] - `calls` [EXTRACTED]
 - [[dot-same_turn()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_15]] - `references` [EXTRACTED]
+- [[Shape_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

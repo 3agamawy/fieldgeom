@@ -1,12 +1,12 @@
 ---
 source_file: "tools/fetch_refs.py"
 type: "code"
-community: "Community 64"
+community: "Community 32"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_32
 ---
 
 # read_manifest()
@@ -31,6 +31,6 @@ def read_manifest() -> list[tuple[str, str]]:
 
 ## Connections
 - [[fetch_refs.py]] - `contains` [EXTRACTED]
-- [[main()_11]] - `calls` [EXTRACTED]
+- [[main()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_32

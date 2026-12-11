@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 90"
-location: "L393"
+community: "Community 313"
+location: "L392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_313
 ---
 
 # make_reference_evaluator()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:393](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:393)
+in [[reference.cpp]] · [src/eval/reference.cpp:392](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:392)
 
 ```cpp
 std::unique_ptr<Evaluator> make_reference_evaluator(std::shared_ptr<const Program> program,
@@ -28,7 +28,7 @@ std::unique_ptr<Evaluator> make_reference_evaluator(std::shared_ptr<const Progra
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_35]] - `references` [EXTRACTED]
-- [[unique_ptr_15]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[unique_ptr_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_313

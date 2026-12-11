@@ -30,9 +30,9 @@ tags:
 
 ## Connections
 - [[PatchFace]] - `contains` [EXTRACTED]
-- [[a_3]] - `defines` [EXTRACTED]
+- [[a_2]] - `defines` [EXTRACTED]
 - [[after]] - `defines` [EXTRACTED]
-- [[b_3]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
 - [[band_1]] - `defines` [EXTRACTED]
 - [[before]] - `defines` [EXTRACTED]
 - [[uint32_t_31]] - `references` [EXTRACTED]

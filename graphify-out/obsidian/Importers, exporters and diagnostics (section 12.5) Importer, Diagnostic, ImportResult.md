@@ -24,7 +24,7 @@ tags:
 >   phase.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1312](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1312)
+Open in VS Code: [docs/ARCHITECTURE.md:1335](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1335)
 
 Groups it belongs to:
 

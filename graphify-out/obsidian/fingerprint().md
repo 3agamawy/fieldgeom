@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 154"
-location: "L390"
+community: "Community 131"
+location: "L428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_131
 ---
 
 # fingerprint()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:390](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:390)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:428](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:428)
 
 ```cpp
 Fingerprint fingerprint(const Graph& graph, NodeId root) {
@@ -70,14 +70,15 @@ Fingerprint fingerprint(const Graph& graph, NodeId root) {
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [INFERRED]
 - [[collect()_1]] - `calls` [EXTRACTED]
 - [[fingerprint_code()]] - `calls` [INFERRED]
 - [[frame_of()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[inside()_1]] - `calls` [EXTRACTED]
+- [[inside()_3]] - `calls` [EXTRACTED]
 - [[mixed()]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
 - [[place_text()]] - `calls` [EXTRACTED]
 - [[set_origin()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_131

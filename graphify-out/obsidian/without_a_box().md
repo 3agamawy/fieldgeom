@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "Community 234"
-location: "L683"
+location: "L693"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:683](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:683)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:693](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:693)
 
 ```cpp
 // cylinder_swept.stp with its surface of revolution turned into a kind that is not read, so that
@@ -34,9 +34,9 @@ std::string without_a_box(const fs::path& dir) {
 ## Connections
 - [[TEST()_7]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[data()_1]] - `calls` [EXTRACTED]
-- [[path_6]] - `references` [EXTRACTED]
-- [[read_file()_3]] - `calls` [EXTRACTED]
-- [[string_61]] - `references` [EXTRACTED]
+- [[data()_2]] - `calls` [EXTRACTED]
+- [[path_5]] - `references` [EXTRACTED]
+- [[read_file()_2]] - `calls` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

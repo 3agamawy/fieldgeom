@@ -17,10 +17,10 @@ Where its members come from:
 - [[Trace]] - code - src/compile/formula_edges.cpp
 - [[dr]] - code - src/compile/formula_edges.cpp
 - [[dz]] - code - src/compile/formula_edges.cpp
-- [[r]] - code - src/compile/formula_edges.cpp
-- [[radius_3]] - code - src/compile/formula_edges.cpp
+- [[r_1]] - code - src/compile/formula_edges.cpp
+- [[radius_4]] - code - src/compile/formula_edges.cpp
 - [[round_2]] - code - src/compile/formula_edges.cpp
-- [[z_12]] - code - src/compile/formula_edges.cpp
+- [[z_10]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 
 ## Top bridge nodes
-- [[Trace]] - degree 9, connects to 1 community
+- [[Trace]] - degree 9, connects to 2 communities

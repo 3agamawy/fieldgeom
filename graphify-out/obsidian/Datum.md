@@ -37,10 +37,10 @@ struct Datum {
 - [[Scalar]] - `references` [EXTRACTED]
 - [[args_2]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[id_18]] - `defines` [EXTRACTED]
-- [[kind_26]] - `defines` [EXTRACTED]
-- [[name_34]] - `defines` [EXTRACTED]
-- [[string_93]] - `references` [EXTRACTED]
-- [[vector_88]] - `references` [EXTRACTED]
+- [[id_17]] - `defines` [EXTRACTED]
+- [[kind_29]] - `defines` [EXTRACTED]
+- [[name_37]] - `defines` [EXTRACTED]
+- [[string_95]] - `references` [EXTRACTED]
+- [[vector_93]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

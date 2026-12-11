@@ -17,8 +17,11 @@ tags:
 > [!quote] [[ROADMAP|docs/ROADMAP.md]]
 > **Roadmap: every phase and step of the plan**
 >
-> **Status on 2026-12-10.** Phase 1 is built up to P6. Next come the open points of P6, then steps #1
-> to #7 with the first part of #20, then the owner's review of Phase 1 (Gate 1). Nothing of Phases 1.5 to 4 is started.
+> **Status on 2026-12-10.** Phase 1 is built: P1 to P6, steps #1 to #7 and the first part of #20
+> ([[reportsSTEPS_1_TO_7|reports/STEPS_1_TO_7.md]]). It waits for the owner's review (Gate 1).
+> Open in Phase 1: two items of P6 (A11) and the first run of the Linux build (#3). Nothing of Phases 1.5 to 4 is started.
+> On 2026-12-11 the owner added five steps to Phase 1.5: #23 and #24 (U47), and #25, #26 and #27
+> (U49). All five are planned.
 >
 > This page is the one plan of the project, in the order it is built. It holds two kinds of steps,
 > and they are steps of the same plan:
@@ -27,7 +30,8 @@ tags:
 >   to M7 (Phase 3), Q1 to Q5 (Phase 4), and the gates;
 > - the 22 steps that the owner added on 2026-12-10, numbered #1 to #22 as the owner gave them
 >   ([[docsDECISIONS|DECISIONS.md]], U34 and U38). Each stands in the phase it belongs to. Phase 1.5
->   came with them.
+>   came with them. On 2026-12-11 the owner added five more to Phase 1.5: #23 and #24 (U47), and
+>   #25, #26 and #27 (U49).
 >
 > Everything the plan held before 2026-12-10 still holds, done or not yet done. The additions take
 > nothing away. Where they go beyond the brief is listed
@@ -68,22 +72,18 @@ tags:
 > | P5 | Freeform faces, on the processor and on the GPU | done, 2026-12-08 and 2026-12-09 |
 > | P4 | The web viewer | built, marks measured on 2026-12-10. The owner's own check is to come |
 > | P6 | Hardening on real files | run on 2026-12-09 and 2026-12-10. Two of seven items are open |
-> | #1 | Face ID and tool-role provenance record | planned, next. Built today: `PatchId` (node, face, instance) on every answer |
-> | #2 | Local-frame float32 precision guard | planned. Built today: bricks in the frame of their own cell, with an error bound per cell |
-> | #3 | Directed rounding behind a trait, and Linux CI | planned. Built today: outward rounding by `nextafter` on the processor |
-> | #4 | Seam-free canonical primitives | planned. Built today: fingerprints that ignore seams, position and orientation |
-> | #5 | `.shape.json` frozen as a wire format | planned. Built today: the shape file, version 1, deterministic |
-> | #20, first part | Shapes written in Python, saved as `.shape.json` | planned. Built today: Python loads parts and runs simulations |
-> | #6 | Field certification apart from process data and motion | planned. Built today: the layering of the modules, checked in the build |
+> | #1 | Face ID and tool-role provenance record | done, 2026-12-10: one record of 64 bits on every answer, marks 60 to 65 pass. The owner kept the 64 bits for now (U46) |
+> | #2 | Local-frame float32 precision guard | done, 2026-12-10: checked 2,000 mm from the origin, 0 of 46,000 points outside the bound. The engine needed no change |
+> | #3 | Directed rounding behind a trait, and Linux CI | built, 2026-12-10: marks 70 to 73 pass on the processor and on the GPU. The Linux build is written and has not run |
 >
-> *… 761 more lines in the source.*
+> *… 1014 more lines in the source.*
 
 Open in VS Code: [docs/ROADMAP.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:1)
 <!-- context:end -->
 
 ## Connections
 - [[All steps in order]] - `contains` [EXTRACTED]
-- [[Phase 1.5 live surface without a mesh, inspection and DFM]] - `contains` [EXTRACTED]
+- [[Phase 1.5 three surface paths side by side, inspection and DFM]] - `contains` [EXTRACTED]
 - [[Phase 1 STEP in, distance-field engine, see it]] - `contains` [EXTRACTED]
 - [[Phase 2 cuts, and CAM for the shop floor]] - `contains` [EXTRACTED]
 - [[Phase 3 deeper engine]] - `contains` [EXTRACTED]

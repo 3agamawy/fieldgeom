@@ -24,11 +24,11 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:291](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cone()]] - `calls` [EXTRACTED]
+- [[dot-cone()_1]] - `calls` [EXTRACTED]
 - [[dot-cyl()]] - `calls` [EXTRACTED]
-- [[dot-plane()]] - `calls` [EXTRACTED]
-- [[dot-sphere()]] - `calls` [EXTRACTED]
-- [[dot-torus()]] - `calls` [EXTRACTED]
+- [[dot-plane()_1]] - `calls` [EXTRACTED]
+- [[dot-sphere()_1]] - `calls` [EXTRACTED]
+- [[dot-torus()_1]] - `calls` [EXTRACTED]
 - [[Solid_3]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

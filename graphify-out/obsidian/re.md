@@ -17,8 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[check_shape_schema.py]] - `imports` [EXTRACTED]
 - [[cmd_check()]] - `calls` [EXTRACTED]
 - [[express_attrs.py]] - `imports` [EXTRACTED]
+- [[faults()]] - `calls` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]
+- [[test_readme.py]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_109

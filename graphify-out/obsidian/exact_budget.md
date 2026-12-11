@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 119"
-location: "L70"
+community: "Community 221"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_221
 ---
 
 # exact_budget
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:70)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:68)
 
 ```cpp
   std::uint32_t exact_budget = 0;
@@ -24,4 +24,4 @@ in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:70](vscode://file/C:/U
 ## Connections
 - [[EvalOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_221

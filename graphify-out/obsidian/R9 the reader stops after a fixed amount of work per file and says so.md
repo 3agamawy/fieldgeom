@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 84"
+community: "Community 380"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_84
+  - community/Community_380
 ---
 
 # R9: the reader stops after a fixed amount of work per file and says so
@@ -17,11 +17,11 @@ tags:
 **Why:** A small hostile file can otherwise ask for unbounded work
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | R8 | **`fg view` writes one page that holds its data as JSON in inert script blocks, with every "<" escaped, and builds all text with `textContent`** | A name inside an uploaded file must not be able to run as script in the page. Tested with a hostile name | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:154](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:154)
+Open in VS Code: [docs/DECISIONS.md:164](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:164)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:154](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_84
+#graphify/rationale #graphify/INFERRED #community/Community_380

@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 38"
-location: "L77"
+location: "L78"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:77)
+in [[service_test.cpp]] · [tests/service_test.cpp:78](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:78)
 
 ```cpp
   void SetUp() override {

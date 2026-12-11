@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L532"
+location: "L529"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:532](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:532)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:529](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:529)
 
 ```cpp
   std::vector<double> errors_;        // and how far they may be off

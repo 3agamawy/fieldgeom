@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 355"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/Community_36
 ---
 
 # CMakeLists.txt
@@ -144,4 +144,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_355
+#graphify/document #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "python/fieldgeom/shapes.py"
 type: "code"
-community: "Community 23"
-location: "L326"
+community: "Community 47"
+location: "L158"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_23
+  - graphify/EXTRACTED
+  - community/Community_47
 ---
 
 # .cone()
@@ -14,21 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:326](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:326)
+in [[shapes.py]] · [python/fieldgeom/shapes.py:158](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/shapes.py:158)
 
 ```python
-    def cone(self, o, axis, ref, r, a):
-        return self._s(Geo('cone', o, axis, ref, (r, a)))
+    def cone(self, low_diameter, high_diameter, height, name="") -> Shape:
+        """Diameters at the z- end and at the z+ end. 0 gives a tip."""
+        return self.node("cone", (), (low_diameter, high_diameter, height), name)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-_s()]] - `calls` [EXTRACTED]
-- [[Geo]] - `calls` [EXTRACTED]
-- [[Solid_3]] - `method` [EXTRACTED]
-- [[cone_apex_solid()]] - `calls` [INFERRED]
-- [[cone_bare_apex_solid()]] - `calls` [INFERRED]
-- [[cut_cone_solid()]] - `calls` [INFERRED]
-- [[frustum_solid()]] - `calls` [INFERRED]
+- [[dot-node()_2]] - `calls` [EXTRACTED]
+- [[Design_2]] - `method` [EXTRACTED]
+- [[Diameters at the z- end and at the z+ end. 0 gives a tip.]] - `rationale_for` [EXTRACTED]
+- [[Shape_4]] - `references` [EXTRACTED]
+- [[build()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_47

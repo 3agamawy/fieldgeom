@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 2"
+community: "Community 168"
 location: "L1319"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_168
 ---
 
 # Product readiness (section 14): how each part of the Phase 4 product fits the core without redesign
@@ -14,32 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
-> ```cpp
-> class Importer {
->  public:
->   virtual ImporterInfo info() const = 0;                       // name, file extensions, version
->   virtual Probe probe(ByteSource&) const = 0;                  // cheap: is it mine, which schema, how big
->   virtual ImportResult import(ByteSource&, const ImportOptions&, JobContext&) const = 0;
->   virtual ~Importer() = default;
-> };
->
-> struct Diagnostic {
->   Severity severity;                 // info, warning, error
->   std::string code;                  // stable, e.g. "step.unsupported_surface"
->   brep::SourceRef where;             // entity id and type in the file
->   std::string message;               // plain language
->   std::string effect;                // what it does to results, e.g. "face treated as bound-only"
-> };
->
-> struct ImportResult {
->   std::vector<brep::Model> parts;
->   AssemblyTree assembly;             // occurrences and transforms
->   Units units;                       // as found in the file, converted to mm
->   double stated_tolerance, measured_tolerance;
->   std::vector<Diagnostic> diagnostics;
->   EntityCensus census;               // how many of each entity type the file contains
-> };
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.4 Project model
+> ```
+> Project        id, name, schema version, units (mm), history
+>   Part         id, name, body (NodeId: the root of its field graph), import record, face table
+>   Assembly     id, name, occurrences: [ id, name, target (part or assembly), transform ]
+>   Resources    immutable blobs by content hash: imported B-rep data, the original file, profiles
+>   Graph        every field node and named parameter
+>   ---------------------------------------------------------------- Phase 2 and later
+>   Stock        id, base shape (NodeId), material name
+>   Setup        id, part or assembly, stock, work coordinate system (a frame), fixture (NodeId), machine
+>   Tool         id, cutting profile (Profile2D), holder profile, flutes, default feeds and speeds
+>   Operation    id, setup, tool, strategy and its parameters, target faces (sets of PatchId)
+>   Toolpath     id, operation, moves in the controller-neutral format, the revision it was made from
+>   Post         id, target controller, options
 > ```
 
 Open in VS Code: [docs/ARCHITECTURE.md:1319](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1319)
@@ -60,4 +48,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1319](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_168

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/FREEFORM_GPU.md"
 type: "document"
-community: "Community 84"
+community: "Community 359"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_359
 ---
 
 # FREEFORM_GPU.md
@@ -184,4 +184,4 @@ processor.
 - [[Freeform faces on the GPU]] - `contains` [EXTRACTED]
 - [[ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_359

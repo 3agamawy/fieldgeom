@@ -2,7 +2,7 @@
 source_file: "bench/freeform_trial.h"
 type: "code"
 community: "Community 245"
-location: "L51"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:51)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:39)
 
 ```cpp
-  float lo[2], hi[2];
+  float lo[2][3], hi[2][3];  // the boxes of its two children, relative to the centre of the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SideNode]] - `defines` [EXTRACTED]
+- [[Node_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

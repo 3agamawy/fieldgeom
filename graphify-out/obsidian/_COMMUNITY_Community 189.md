@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 189
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-operator+=()]] - code - include/fieldgeom/api/engine.h
-- [[GpuUseLeftByoperator+=()]] - code - src/api/engine.cpp
-- [[LeftBy]] - code - include/fieldgeom/api/engine.h
-- [[box_11]] - code - include/fieldgeom/api/engine.h
-- [[dark]] - code - include/fieldgeom/api/engine.h
-- [[each()]] - code - src/api/engine.cpp
-- [[exact_3]] - code - include/fieldgeom/api/engine.h
-- [[failed]] - code - include/fieldgeom/api/engine.h
-- [[no_list]] - code - include/fieldgeom/api/engine.h
-- [[nothing_1]] - code - include/fieldgeom/api/engine.h
-- [[outside]] - code - include/fieldgeom/api/engine.h
-- [[side_11]] - code - include/fieldgeom/api/engine.h
-- [[together]] - code - include/fieldgeom/api/engine.h
-- [[trim_1]] - code - include/fieldgeom/api/engine.h
-- [[unknown_3]] - code - include/fieldgeom/api/engine.h
-- [[wide_1]] - code - include/fieldgeom/api/engine.h
+- [[branches]] - code - .github/workflows/linux.yml
+- [[build-and-test]] - code - .github/workflows/linux.yml
+- [[cancel-in-progress]] - code - .github/workflows/linux.yml
+- [[concurrency]] - code - .github/workflows/linux.yml
+- [[contents]] - code - .github/workflows/linux.yml
+- [[group_3]] - code - .github/workflows/linux.yml
+- [[jobs]] - code - .github/workflows/linux.yml
+- [[linux.yml]] - code - .github/workflows/linux.yml
+- [[name_16]] - code - .github/workflows/linux.yml
+- [[name_17]] - code - .github/workflows/linux.yml
+- [[on]] - code - .github/workflows/linux.yml
+- [[permissions]] - code - .github/workflows/linux.yml
+- [[pull_request]] - code - .github/workflows/linux.yml
+- [[push]] - code - .github/workflows/linux.yml
+- [[run_1]] - code - .github/workflows/linux.yml
+- [[runs-on]] - code - .github/workflows/linux.yml
+- [[steps_2]] - code - .github/workflows/linux.yml
+- [[timeout-minutes]] - code - .github/workflows/linux.yml
+- [[uses_4]] - code - .github/workflows/linux.yml
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +40,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_189
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 241]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-
-## Top bridge nodes
-- [[LeftBy]] - degree 18, connects to 2 communities
-- [[GpuUseLeftByoperator+=()]] - degree 3, connects to 1 community
-- [[each()]] - degree 3, connects to 1 community

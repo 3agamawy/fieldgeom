@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L30"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:30)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:31)
 
 ```cpp
-  std::uint32_t faces = 0;       // faces of the solid
-  std::uint32_t exact = 0;       // evaluated
-  std::uint32_t freeform = 0;    // of those, the ones evaluated as patches (brep/patch.h)
+  std::uint32_t model_faces = 0;  // faces of the whole model: an answer's face number is below this
+  std::uint32_t exact = 0;        // evaluated
+  std::uint32_t freeform = 0;     // of those, the ones evaluated as patches (brep/patch.h)
 ```
 <!-- context:end -->
 

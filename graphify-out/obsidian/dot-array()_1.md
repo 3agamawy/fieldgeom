@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L54"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:54)
+in [[service_test.cpp]] · [tests/service_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:55)
 
 ```cpp
   template <typename T>
@@ -30,7 +30,7 @@ in [[service_test.cpp]] · [tests/service_test.cpp:54](vscode://file/C:/Users/3a
 
 ## Connections
 - [[Unpacked]] - `method` [EXTRACTED]
-- [[data_3]] - `calls` [EXTRACTED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[data_2]] - `calls` [EXTRACTED]
+- [[vector_96]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

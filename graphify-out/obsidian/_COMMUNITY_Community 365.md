@@ -29,7 +29,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 310]]
 - 1 edge to [[_COMMUNITY_Community 276]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 
 ## Top bridge nodes
 - [[BuildInfo]] - degree 6, connects to 3 communities

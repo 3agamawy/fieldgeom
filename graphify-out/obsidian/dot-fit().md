@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::fit` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:147](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:147)
+`fg::brep::PatchExport::fit` · [bench/freeform_trial.cpp:147](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:147)
 
 ```cpp
   // The polynomial through 16 places of a leaf's stretch, and how far it is off at 81 others.

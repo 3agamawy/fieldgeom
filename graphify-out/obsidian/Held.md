@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
+community: "Community 169"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_169
 ---
 
 # Held
@@ -30,10 +30,10 @@ tags:
 - [[GpuKeeper]] - `defines` [EXTRACTED]
 - [[Kept_1]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[array_9]] - `references` [EXTRACTED]
-- [[bricks_2]] - `defines` [EXTRACTED]
+- [[array_4]] - `references` [EXTRACTED]
+- [[bricks_3]] - `defines` [EXTRACTED]
 - [[kept_5]] - `defines` [EXTRACTED]
-- [[program_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
+- [[program_3]] - `defines` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_169

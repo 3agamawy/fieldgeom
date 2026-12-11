@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 248"
-location: "L105"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:105](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:105)
+in [[data.ts]] · [apps/web/src/data.ts:113](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:113)
 
 ```text
 // ---------------------------------------------------------------------------- binary results

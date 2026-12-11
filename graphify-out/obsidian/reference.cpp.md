@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp) · 398 lines
+File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp) · 397 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `a56fe08aa` · Assemblies: a solid that is certainly farther is not asked
 - 2026-12-09 · `9c95cc1c6` · Share the processor's points over its threads a few at a time
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
@@ -47,7 +48,7 @@ Opening comment:
 // (docs/ARCHITECTURE.md, section 6.2) can then supply the missing side.
 ```
 
-> [!abstract]- Full source (398 lines)
+> [!abstract]- Full source (397 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -370,8 +371,7 @@ Opening comment:
 >   if (options.gradient) {
 >     s.gradient = root.flipped ? -win.gradient : win.gradient;
 >   }
->   const compile::FaceFrom face = compile::named(program.leaves[root.winner], win.face);
->   s.patch = {face.source.v, face.face, face.instance};
+>   s.patch = compile::patch_of(program.leaves[root.winner], win.face);
 >   return out;
 > }
 >
@@ -471,9 +471,9 @@ Opening comment:
 - [[neg_of()]] - `contains` [EXTRACTED]
 - [[offset_of()]] - `contains` [EXTRACTED]
 - [[only_unions()]] - `contains` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[run()_6]] - `contains` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 - [[witness()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

@@ -22,6 +22,6 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:67](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Tally]] - `defines` [EXTRACTED]
+- [[Tally_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

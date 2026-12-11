@@ -48,6 +48,6 @@ tags:
 - [[Response]] - `references` [EXTRACTED]
 - [[cookie()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[same()_1]] - `calls` [EXTRACTED]
+- [[same()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_305

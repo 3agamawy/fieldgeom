@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 214"
-location: "L65"
+community: "Community 219"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_219
 ---
 
 # off
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:65)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:95)
 
 ```cpp
-  float at[3];            // the origin of the shape, from the design's centre
-  float off;              // its value is off by at most off * (|q| + size)
+  // Proven: every point of the part has a point of the segment or arc within this distance, and
+  // the other way round. Infinite when nothing is proven.
+  double off = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_219

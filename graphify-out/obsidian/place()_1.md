@@ -26,8 +26,8 @@ std::string place(Vec3 p) { return "(" + mm(p.x) + ", " + mm(p.y) + ", " + mm(p.
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[equation_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[mm()_1]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[mm()]] - `calls` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 - [[swept_text()]] - `calls` [EXTRACTED]
 

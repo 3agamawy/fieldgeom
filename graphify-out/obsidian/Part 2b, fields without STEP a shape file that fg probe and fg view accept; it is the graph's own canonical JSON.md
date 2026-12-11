@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 3"
+community: "Community 237"
 location: "L185"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_237
 ---
 
 # Part 2b, fields without STEP: a shape file that fg probe and fg view accept; it is the graph's own canonical JSON
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P2.md:185](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
 - [[Shape]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_237

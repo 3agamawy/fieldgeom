@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 161 lines
+File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 165 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `563f9c527` · graph: the field graph with distance classes and validation
@@ -56,7 +57,7 @@ Opening comment:
 // Profile2D, Revolve and Sweep are reserved and not accepted yet.
 ```
 
-> [!abstract]- Full source (161 lines)
+> [!abstract]- Full source (165 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -208,6 +209,10 @@ Opening comment:
 >   // Everything wrong with the graph under `root`. Empty when it can be compiled. Sizes of
 >   // primitives and imported data are checked later, by compile, which knows them.
 >   std::vector<Diagnostic> validate(NodeId root) const;
+>   // What is wrong with each node taken by itself, also one that no shape uses: its kind, how many
+>   // inputs and numbers it has, and the numbers. Empty when nothing is. The reader of a shape file
+>   // asks this, so that a file is never half understood.
+>   std::vector<Diagnostic> check_nodes() const;
 >
 >   friend bool operator==(const Graph&, const Graph&) = default;
 >
@@ -223,7 +228,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Graph]] - `contains` [EXTRACTED]
 - [[Kind_4]] - `contains` [EXTRACTED]
 - [[Node]] - `contains` [EXTRACTED]
@@ -236,21 +241,26 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[distance_class.h]] - `imports` [EXTRACTED]
+- [[face.cpp]] - `imports` [EXTRACTED]
+- [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
+- [[field_apart_test.cpp]] - `imports` [EXTRACTED]
 - [[graph.cpp]] - `imports` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[graph_test.cpp]] - `imports` [EXTRACTED]
 - [[initializer_list_3]] - `imports` [EXTRACTED]
+- [[patch_id_test.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
+- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[string_view_38]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[string_view_40]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_344

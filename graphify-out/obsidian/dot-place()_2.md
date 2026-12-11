@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::place` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:56)
+`fg::brep::PatchExport::place` · [bench/freeform_trial.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:56)
 
 ```cpp
   // A place of a face, and the surface's normal there.
@@ -40,7 +40,7 @@ tags:
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_5]] - `calls` [INFERRED]
 - [[point_at()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_329

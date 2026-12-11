@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L574"
+location: "L575"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:574](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:574)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:575](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:575)
 
 ```text
 template <prim::formula::Look kLook>
@@ -39,12 +39,12 @@ __global__ __launch_bounds__(128, 4) void look_at_designs(Solids solids, const B
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_15]] - `calls` [INFERRED]
+- [[dot-add()_16]] - `calls` [INFERRED]
 - [[Again]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
 - [[Looks]] - `references` [EXTRACTED]
-- [[Poses_2]] - `references` [EXTRACTED]
+- [[Poses_5]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/stl.cpp"
 type: "code"
-community: "Community 104"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_225
 ---
 
 # stl.cpp
@@ -186,14 +186,14 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Corners_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[finite()]] - `contains` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[read_binary()]] - `contains` [EXTRACTED]
 - [[read_stl()]] - `contains` [EXTRACTED]
 - [[read_text()]] - `contains` [EXTRACTED]
@@ -202,4 +202,4 @@ Recent commits:
 - [[triangle()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_225

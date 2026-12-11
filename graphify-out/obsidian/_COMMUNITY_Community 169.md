@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 21
 ---
 
 # Community 169
 
-**Members:** 16 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
-- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error_2]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info]] - code - include/fieldgeom/core/diagnostic.h
-- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
-- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
-- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
-- [[size_t_15]] - code
+- [[dot-DesignBricks()]] - code - src/api/gpu_evaluator.h
+- [[dot-operator=()_1]] - code - src/api/gpu_evaluator.h
+- [[DesignBricks]] - code - src/api/gpu_evaluator.h
+- [[Held]] - code - src/api/gpu_evaluator.h
+- [[Kept_1]] - code - src/api/gpu_evaluator.h
+- [[Scene_10]] - code
+- [[array_4]] - code
+- [[bricks_3]] - code - src/api/gpu_evaluator.h
+- [[budget__3]] - code - src/api/gpu_evaluator.h
+- [[evaluator_1]] - code - src/api/gpu_evaluator.h
+- [[kept_5]] - code - src/api/gpu_evaluator.h
+- [[mutex__4]] - code - src/api/gpu_evaluator.h
+- [[program_3]] - code - src/api/gpu_evaluator.h
+- [[scene__1]] - code - src/api/gpu_evaluator.h
+- [[shared_ptr_11]] - code
 - [[string_33]] - code
-- [[string_view_10]] - code
-- [[to_string()_1]] - code - src/core/diagnostic.cpp
-- [[uint32_t_24]] - code
-- [[uint64_t_12]] - code
+- [[threads__1]] - code - src/api/gpu_evaluator.h
+- [[tried]] - code - src/api/gpu_evaluator.h
+- [[tried_]] - code - src/api/gpu_evaluator.h
+- [[why_2]] - code - src/api/gpu_evaluator.h
+- [[why_]] - code - src/api/gpu_evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,16 +44,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 239]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 9 edges to [[_COMMUNITY_Community 142]]
+- 3 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[diagnostic.cpp]] - degree 9, connects to 4 communities
-- [[Severity]] - degree 10, connects to 3 communities
-- [[Diagnosticsadd()]] - degree 9, connects to 2 communities
-- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
-- [[Diagnosticscount()]] - degree 4, connects to 1 community
+- [[DesignBricks]] - degree 22, connects to 5 communities
+- [[Held]] - degree 9, connects to 2 communities
+- [[Kept_1]] - degree 8, connects to 2 communities
+- [[shared_ptr_11]] - degree 6, connects to 1 community
+- [[dot-DesignBricks()]] - degree 4, connects to 1 community

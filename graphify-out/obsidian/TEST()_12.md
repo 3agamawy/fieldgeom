@@ -42,9 +42,9 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[import_step()]] - `calls` [INFERRED]
 - [[in_box()]] - `calls` [EXTRACTED]
 - [[in_disc()]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
+- [[same()_1]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[touching()]] - `calls` [EXTRACTED]
-- [[turn()_1]] - `calls` [EXTRACTED]
+- [[turn()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

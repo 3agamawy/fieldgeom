@@ -33,7 +33,7 @@ struct KindInfo {
 - [[info()]] - `references` [EXTRACTED]
 - [[max_inputs]] - `defines` [EXTRACTED]
 - [[min_inputs]] - `defines` [EXTRACTED]
-- [[name_33]] - `defines` [EXTRACTED]
+- [[name_34]] - `defines` [EXTRACTED]
 - [[string_view_27]] - `references` [EXTRACTED]
 - [[supported]] - `defines` [EXTRACTED]
 

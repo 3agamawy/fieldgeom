@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L136"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:136)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:146)
 
 ```cpp
 std::string surface_text(const Model& m, const Face& f) {
@@ -58,19 +58,19 @@ std::string surface_text(const Model& m, const Face& f) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_14]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Face_16]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[equation_text()]] - `calls` [EXTRACTED]
 - [[fine()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[is_freeform()]] - `calls` [INFERRED]
-- [[mm()_1]] - `calls` [EXTRACTED]
+- [[mm()]] - `calls` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
 - [[plain()_1]] - `calls` [EXTRACTED]
 - [[points_text()]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
 - [[swept_text()]] - `calls` [EXTRACTED]
-- [[to_string()_5]] - `calls` [INFERRED]
+- [[to_string()]] - `calls` [INFERRED]
 - [[way()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

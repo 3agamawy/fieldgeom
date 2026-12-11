@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 234"
+community: "Community 230"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_230
 ---
 
 # shape()
@@ -25,7 +25,8 @@ std::string shape(const std::string& name) {
 
 ## Connections
 - [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [INFERRED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_61]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_230

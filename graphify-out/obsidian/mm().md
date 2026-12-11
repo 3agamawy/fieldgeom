@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/look.ts"
+source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 107"
-location: "L49"
+community: "Community 243"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_243
 ---
 
 # mm()
@@ -14,28 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:49](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:49)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:62)
 
-```text
-// A length in mm: places as they come, at most `digits` behind the point, tiny ones as a power.
-export function mm(v: number | null | undefined, digits = 6): string {
-  if (v === null || v === undefined || !Number.isFinite(v)) return 'none';
-  if (v !== 0 && Math.abs(v) < 0.5 * 10 ** -digits) return v.toExponential(1);
-  return String(Number(v.toFixed(digits)));
-}
+```cpp
+std::string mm(double v) { return number(v, 1e6); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Readout()]] - `calls` [EXTRACTED]
-- [[Report()]] - `calls` [EXTRACTED]
-- [[Workspace()]] - `calls` [EXTRACTED]
-- [[faceLines()]] - `calls` [EXTRACTED]
-- [[len()]] - `calls` [EXTRACTED]
-- [[look.test.ts]] - `imports` [EXTRACTED]
-- [[look.ts]] - `contains` [EXTRACTED]
-- [[panels.tsx]] - `imports` [EXTRACTED]
-- [[point()]] - `calls` [EXTRACTED]
-- [[workspace.tsx]] - `imports` [EXTRACTED]
+- [[dot-number()_2]] - `calls` [EXTRACTED]
+- [[edge_text()]] - `calls` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
+- [[points_text()]] - `calls` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
+- [[surface_text()]] - `calls` [EXTRACTED]
+- [[swept_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_243

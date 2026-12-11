@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/shape.cpp"
+source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 18"
-location: "L601"
+community: "Community 276"
+location: "L192"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_18
+  - graphify/EXTRACTED
+  - community/Community_276
 ---
 
 # to_json()
@@ -14,106 +14,105 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:601](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:601)
+in [[harness.cpp]] · [bench/harness.cpp:192](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:192)
 
 ```cpp
-std::string to_json(const Shape& shape) {
-  const Graph& g = shape.graph;
-  JsonWriter j;
-  j.begin_object();
-  j.key("fieldgeom_shape").count(kShapeVersion);
-  j.key("units").text("mm");
-  j.key("root").count(shape.root.v);
-  const Features& fs = shape.features;
-  const std::uint64_t node_after = g.nodes().empty() ? 1 : g.nodes().back().id.v + 1;
-  const std::uint64_t param_after = g.params().empty() ? 1 : g.params().back().id.v + 1;
-  const std::uint64_t feature_after = fs.list.empty() ? 1 : fs.list.back().id.v + 1;
-  const std::uint64_t datum_after = fs.datums.empty() ? 1 : fs.datums.back().id.v + 1;
-  const bool records_ahead = fs.next_feature != feature_after || fs.next_datum != datum_after;
-  if (g.next_node_id() != node_after || g.next_param_id() != param_after || records_ahead) {
-    j.key("next_ids").begin_array(true);
-    j.count(g.next_node_id()).count(g.next_param_id());
-    if (records_ahead) {
-      j.count(fs.next_feature).count(fs.next_datum);
+std::string to_json(const BuildInfo& build, const Options& options,
+                    const std::vector<Result>& results, std::uint64_t peak_memory_bytes,
+                    std::int64_t unix_time) {
+  std::string out;
+  out += "{\n  ";
+  append_key(out, "schema_version");
+  out += "1,\n  ";
+
+  append_key(out, "build");
+  out += "{";
+  append_key(out, "library_version");
+  append_string(out, build.library_version);
+  out += ", ";
+  append_key(out, "compiler");
+  append_string(out, build.compiler);
+  out += ", ";
+  append_key(out, "build_type");
+  append_string(out, build.build_type);
+  out += ", ";
+  append_key(out, "commit");
+  append_string(out, options.commit);
+  out += "},\n  ";
+
+  append_key(out, "run");
+  out += "{";
+  append_key(out, "unix_time");
+  out += std::to_string(unix_time);
+  out += ", ";
+  append_key(out, "repetitions");
+  out += std::to_string(options.repetitions);
+  out += ", ";
+  append_key(out, "filter");
+  append_string(out, options.filter);
+  out += ", ";
+  append_key(out, "peak_memory_bytes");
+  out += std::to_string(peak_memory_bytes);
+  out += "},\n  ";
+
+  append_key(out, "results");
+  out += "[";
+  for (std::size_t i = 0; i < results.size(); ++i) {
+    const Result& result = results[i];
+    out += (i == 0) ? "\n    {" : ",\n    {";
+    append_key(out, "name");
+    append_string(out, result.name);
+    out += ", ";
+    append_key(out, "repetitions");
+    out += std::to_string(result.repetitions);
+    out += ", ";
+    append_key(out, "seconds_min");
+    append_number(out, result.seconds_min);
+    out += ", ";
+    append_key(out, "seconds_median");
+    append_number(out, result.seconds_median);
+    out += ", ";
+    append_key(out, "accuracy");
+    if (result.accuracy) {
+      out += "{";
+      append_key(out, "error_mm");
+      append_number(out, result.accuracy->error_mm);
+      out += ", ";
+      append_key(out, "bound_mm");
+      append_number(out, result.accuracy->bound_mm);
+      out += "}";
+    } else {
+      out += "null";
     }
-    j.end_array();
-  }
-  const auto scalars = [&](const std::vector<Scalar>& list) {
-    j.begin_array();
-    for (const Scalar& s : list) {
-      if (const double* number = std::get_if<double>(&s)) {
-        j.exact(*number);
-      } else {
-        j.begin_object();
-        j.key("param").count(std::get<ParamId>(s).v);
-        j.end_object();
-      }
-    }
-    j.end_array();
-  };
-  j.key("params").begin_array();
-  for (const Param& p : g.params()) {
-    j.begin_object(true);
-    j.key("id").count(p.id.v);
-    j.key("name").text(p.name);
-    j.key("value").exact(p.value);
-    j.end_object();
-  }
-  j.end_array();
-  j.key("nodes").begin_array();
-  for (const Node& n : g.nodes()) {
-    j.begin_object(true);
-    j.key("id").count(n.id.v);
-    j.key("kind").text(kind_name(n.kind));
-    if (!n.name.empty()) {
-      j.key("name").text(n.name);
-    }
-    if (!n.inputs.empty()) {
-      j.key("inputs").begin_array();
-      for (const NodeId input : n.inputs) {
-        j.count(input.v);
-      }
-      j.end_array();
-    }
-    if (!n.args.empty()) {
-      j.key("args");
-      scalars(n.args);
-    }
-    if (!n.resources.empty()) {
-      j.key("resources").begin_array();
-      for (const ResourceId& r : n.resources) {
-        j.text(hex_of(r));
-      }
-      j.end_array();
-    }
-    if (n.suppressed) {
-      j.key("suppressed").flag(true);
-    }
-    j.end_object();
-  }
-  j.end_array();
-  if (!fs.datums.empty()) {
-    j.key("datums").begin_array();
-    for (const Datum& d : fs.datums) {
-      j.begin_object(true);
-      j.key("id").count(d.id.v);
+    out += ", ";
+    append_key(out, "no_accuracy_reason");
+    append_string(out, result.no_accuracy_reason);
+    out += ", ";
+    append_key(out, "metrics");
+    out += "[";
+    for (std::size_t j = 0; j < result.metrics.size(); ++j) {
+      const Metric& metric = result.metrics[j];
+      out += (j == 0) ? "{" : ", {";
+      append_key(out, "name");
+      append_string(out, metric.name);
+      out += ", ";
+      append_key(out, "value");
 ```
-*… 76 more lines: [src/graph/shape.cpp:601-756](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:601)*
+*… 11 more lines: [bench/harness.cpp:192-282](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:192)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-next_node_id()]] - `calls` [INFERRED]
-- [[dot-next_param_id()]] - `calls` [INFERRED]
-- [[dot-nodes()]] - `calls` [INFERRED]
-- [[dot-params()]] - `calls` [INFERRED]
-- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - `rationale_for` [INFERRED]
-- [[JsonWriter]] - `references` [INFERRED]
-- [[Shape_12]] - `references` [EXTRACTED]
-- [[datum_name()]] - `calls` [INFERRED]
-- [[hex_of()]] - `calls` [EXTRACTED]
-- [[kind_name()]] - `calls` [INFERRED]
-- [[relation_name()]] - `calls` [INFERRED]
-- [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
+- [[BuildInfo]] - `references` [EXTRACTED]
+- [[Options]] - `references` [EXTRACTED]
+- [[Result_4]] - `references` [EXTRACTED]
+- [[append_key()]] - `calls` [EXTRACTED]
+- [[append_number()]] - `calls` [EXTRACTED]
+- [[append_string()_1]] - `calls` [EXTRACTED]
+- [[harness.cpp]] - `contains` [EXTRACTED]
+- [[int64_t_5]] - `references` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[vector_72]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_276

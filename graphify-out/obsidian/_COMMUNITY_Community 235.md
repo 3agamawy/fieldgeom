@@ -30,9 +30,9 @@ Where its members come from:
 - [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[trim_nodes]] - code - include/fieldgeom/brep/brick_tree.h
 - [[trim_sides]] - code - include/fieldgeom/brep/brick_tree.h
-- [[uses_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[uses_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vector_58]] - code
+- [[vector_59]] - code
 - [[view_12]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
@@ -44,14 +44,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 106]]
 - 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 106]]
 - 2 edges to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 260]]
 - 1 edge to [[_COMMUNITY_Community 269]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 65]]
 - 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[Tables]] - degree 29, connects to 6 communities
+- [[Tables]] - degree 29, connects to 7 communities
 - [[fine_of()]] - degree 7, connects to 5 communities

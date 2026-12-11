@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "tests/interval_math_test.cpp"
 type: "code"
-community: "Community 37"
-location: "L60"
+community: "Community 95"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_95
 ---
 
 # Exact
@@ -14,27 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:60)
+in [[interval_math_test.cpp]] · [tests/interval_math_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:44)
 
 ```cpp
-// The exact value is `rounded + err`, where only the sign of `err` is needed and its size is at
-// most half a unit in the last place of `rounded`.
+// The exact result of one operation on two numbers, as the two floats next to it: the largest one
+// that is not above it, and the smallest one that is not below it. `known`: false where the exact
+// result cannot be told this way (an overflow, or a remainder too small to be a float).
+template <class R>
 struct Exact {
-  double rounded;
-  int err_sign;
+  R down = 0;
+  R up = 0;
+  bool known = false;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[19. Exact Euclidean distance through Boolean cuts, by intersection-curve witnesses]] - `references` [INFERRED]
-- [[encloses()]] - `references` [EXTRACTED]
-- [[err_sign]] - `defines` [EXTRACTED]
-- [[exact_product()]] - `references` [EXTRACTED]
-- [[exact_quotient()]] - `references` [EXTRACTED]
-- [[exact_sqrt()]] - `references` [EXTRACTED]
-- [[exact_sum()_1]] - `references` [EXTRACTED]
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[rounded_1]] - `defines` [EXTRACTED]
+- [[around()_1]] - `references` [EXTRACTED]
+- [[down]] - `defines` [EXTRACTED]
+- [[exact()]] - `references` [EXTRACTED]
+- [[exact_high()]] - `references` [EXTRACTED]
+- [[exact_low()]] - `references` [EXTRACTED]
+- [[interval_math_test.cpp]] - `contains` [EXTRACTED]
+- [[known_5]] - `defines` [EXTRACTED]
+- [[up_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_95

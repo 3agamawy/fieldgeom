@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 67"
+community: "Community 175"
 location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_175
 ---
 
 # nearest_face()
@@ -49,9 +49,9 @@ inline NearestFace nearest_face(const FaceCloud& cloud, Vec3 p) {
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[NearestFace]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [INFERRED]
+- [[TEST()_28]] - `calls` [INFERRED]
 - [[TEST()_11]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_175

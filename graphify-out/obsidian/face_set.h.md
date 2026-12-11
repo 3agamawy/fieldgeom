@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 225"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_185
 ---
 
 # face_set.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 160 lines
+File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 161 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `22baa4db7` · face set: search every solid for a surface through itself, the old way kept
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
@@ -40,7 +41,7 @@ Opening comment:
 // A FaceSet never changes after it is built, and any number of threads may query it at once.
 ```
 
-> [!abstract]- Full source (160 lines)
+> [!abstract]- Full source (161 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -69,12 +70,13 @@ Opening comment:
 > namespace fg::brep {
 >
 > struct FaceSetInfo {
->   std::uint32_t faces = 0;       // faces of the solid
->   std::uint32_t exact = 0;       // evaluated
->   std::uint32_t freeform = 0;    // of those, the ones evaluated as patches (brep/patch.h)
->   std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
->   std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
->   bool closed = false;           // every shell is closed, so inside and outside exist
+>   std::uint32_t faces = 0;        // faces of the solid
+>   std::uint32_t model_faces = 0;  // faces of the whole model: an answer's face number is below this
+>   std::uint32_t exact = 0;        // evaluated
+>   std::uint32_t freeform = 0;     // of those, the ones evaluated as patches (brep/patch.h)
+>   std::uint32_t bound_only = 0;   // not evaluated: only a box that contains the face is known
+>   std::uint32_t unbounded = 0;    // not even a box. Then no query of this solid has an answer
+>   bool closed = false;            // every shell is closed, so inside and outside exist
 >   // The surface was found to pass through itself, as that of a coil spring whose turns overlap. The
 >   // solid is then read as one body: inside is where the surface goes around a point at least once.
 >   bool crossing = false;
@@ -213,7 +215,7 @@ Opening comment:
 - [[FaceSetQuery]] - `contains` [EXTRACTED]
 - [[FaceSetSample]] - `contains` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
-- [[Model_20]] - `imports` [EXTRACTED]
+- [[Model_29]] - `imports` [EXTRACTED]
 - [[OverlapCheck]] - `contains` [EXTRACTED]
 - [[SignBy]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
@@ -232,6 +234,7 @@ Opening comment:
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
+- [[freeform_trial.cpp_1]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
@@ -240,6 +243,7 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[reference.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shell_test.cpp]] - `imports` [EXTRACTED]
@@ -248,6 +252,6 @@ Opening comment:
 - [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_185

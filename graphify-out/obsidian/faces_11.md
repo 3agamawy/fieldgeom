@@ -17,7 +17,7 @@ tags:
 in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:28)
 
 ```cpp
-  std::uint32_t faces = 0;       // faces of the solid
+  std::uint32_t faces = 0;        // faces of the solid
 ```
 <!-- context:end -->
 

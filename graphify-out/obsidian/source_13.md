@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 99"
-location: "L66"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:66)
+in [[program.h]] · [include/fieldgeom/compile/program.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:67)
 
 ```cpp
   prim::Params params{};       // primitives: the sizes, in the leaf's own frame

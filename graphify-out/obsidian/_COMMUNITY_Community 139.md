@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # Community 139
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval_1]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_4]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[build()]] - code - tests/eval_test.cpp
-- [[g_1]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_8]] - code - tests/eval_test.cpp
-- [[shared_ptr_4]] - code
+- [[AChangedSizeGivesTheSameTableAsStartingOver]] - code
+- [[ADesignGivesTheDistancesOfItsStepVersion]] - code
+- [[ADesignWithoutATableSaysWhy]] - code
+- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - code
+- [[APocketDrawnInPiecesBecomesOneShape]] - code
+- [[ATableOfARandomDesignIsRight]] - code
+- [[Boundary_1]] - code
+- [[EdgesWithoutAClosedFormAreFitted]] - code
+- [[EveryDesignAgreesWithItsFormula]] - code
+- [[FaceSet_4]] - code
+- [[ManyDesignsAreScoredByTheirFormulas]] - code
+- [[Model_6]] - code
+- [[TEST()_5]] - code - tests/boundary_test.cpp
+- [[Table]] - code - include/fieldgeom/boundary/table.h
+- [[agrees_with_its_formula()]] - code - tests/boundary_test.cpp
+- [[model_7]] - code - include/fieldgeom/boundary/table.h
+- [[points_around()]] - code - tests/boundary_test.cpp
+- [[program_2]] - code - include/fieldgeom/boundary/table.h
+- [[seconds]] - code - include/fieldgeom/boundary/table.h
+- [[shared_ptr_5]] - code
+- [[solid_4]] - code - include/fieldgeom/boundary/table.h
+- [[string_19]] - code
+- [[vector_19]] - code
+- [[why_1]] - code - include/fieldgeom/boundary/table.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +47,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 178]]
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 195]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 297]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 332]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 219]]
 
 ## Top bridge nodes
-- [[TEST()_4]] - degree 20, connects to 5 communities
-- [[build()]] - degree 7, connects to 3 communities
-- [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()_1]] - degree 3, connects to 1 community
+- [[TEST()_5]] - degree 18, connects to 6 communities
+- [[Table]] - degree 18, connects to 5 communities
+- [[agrees_with_its_formula()]] - degree 9, connects to 5 communities
+- [[points_around()]] - degree 7, connects to 3 communities
+- [[vector_19]] - degree 2, connects to 1 community

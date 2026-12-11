@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 213"
-location: "L192"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:192](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:192)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:202](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:202)
 
 ```cpp
   double number(std::string_view name) {
@@ -33,8 +33,8 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:192](vscode://file
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[Line]] - `method` [EXTRACTED]
 - [[fine()]] - `calls` [EXTRACTED]
-- [[mm()_1]] - `calls` [EXTRACTED]
+- [[mm()]] - `calls` [EXTRACTED]
 - [[plain()_1]] - `calls` [EXTRACTED]
-- [[string_view_16]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_213

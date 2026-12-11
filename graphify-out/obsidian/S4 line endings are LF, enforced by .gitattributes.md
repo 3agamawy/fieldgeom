@@ -15,11 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | S3 | **The graph is an immutable value. An edit returns a new version** | No hidden state, safe to share across threads, old versions stay valid for diff and undo | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:102](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:102)
+Open in VS Code: [docs/DECISIONS.md:112](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:112)
 <!-- context:end -->
 
 ## Connections

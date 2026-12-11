@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 21"
-location: "L79"
+community: "Community 259"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_259
 ---
 
 # kind
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:79)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:96)
 
 ```cpp
-  SurfaceKind kind = SurfaceKind::Unsupported;
+  R off;  // a link: how far its edge may be off
+  R err;  // what the arithmetic may add to a distance
+  std::uint32_t kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[CurveT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_259

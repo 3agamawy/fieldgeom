@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 107"
-location: "L133"
+community: "Community 4"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # plane()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:133](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:133)
+in [[look.ts]] · [apps/web/src/look.ts:154](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:154)
 
 ```text
 // The planes a cut along an axis uses: its own x and y are the two axes that follow.
@@ -41,7 +41,7 @@ export function plane(axis: number, at: number, box: [Vec, Vec], points: number)
 - [[Workspace()]] - `calls` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
+- [[unit()_6]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

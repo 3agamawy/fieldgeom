@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 199"
+community: "Community 23"
 location: "L735"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_23
 ---
 
 # overlapping_boxes_solid()
@@ -37,9 +37,9 @@ def overlapping_boxes_solid(name, lo, hi, by):
 
 ## Connections
 - [[A box and a copy of it moved by `by`, in one shell. The shell is closed and…]] - `rationale_for` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_23

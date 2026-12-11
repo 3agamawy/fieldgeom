@@ -106,7 +106,7 @@ class PatchFace {
 - [[dot-PatchRay()]] - `references` [EXTRACTED]
 - [[dot-PatchSolver()]] - `references` [EXTRACTED]
 - [[dot-PatchTracer()]] - `references` [EXTRACTED]
-- [[dot-add()_12]] - `references` [EXTRACTED]
+- [[dot-add()_13]] - `references` [EXTRACTED]
 - [[dot-box()_4]] - `method` [EXTRACTED]
 - [[dot-boxes()]] - `method` [EXTRACTED]
 - [[dot-build()_1]] - `method` [EXTRACTED]
@@ -165,7 +165,7 @@ class PatchFace {
 - [[face_normal()]] - `references` [INFERRED]
 - [[follow_ray()]] - `references` [INFERRED]
 - [[hit_face()]] - `references` [INFERRED]
-- [[measure()_1]] - `references` [EXTRACTED]
+- [[measure()]] - `references` [EXTRACTED]
 - [[nearest()_2]] - `references` [EXTRACTED]
 - [[nodes_]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
@@ -176,7 +176,7 @@ class PatchFace {
 - [[side_order_]] - `defines` [EXTRACTED]
 - [[sides_]] - `defines` [EXTRACTED]
 - [[uint32_t_31]] - `references` [EXTRACTED]
-- [[uint8_t_9]] - `references` [EXTRACTED]
-- [[vector_101]] - `references` [EXTRACTED]
+- [[uint8_t_12]] - `references` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

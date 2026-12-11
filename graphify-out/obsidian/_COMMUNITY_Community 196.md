@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 17
 ---
 
 # Community 196
 
-**Members:** 22 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
 - [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
+- [[dot-hex()]] - code - tests/surface_golden_test.cpp
+- [[dot-put()]] - code - tests/surface_golden_test.cpp
 - [[dot-update()]] - code - include/fieldgeom/core/sha256.h
-- [[Digest]] - code - include/fieldgeom/core/sha256.h
+- [[Hasher]] - code - tests/surface_golden_test.cpp
 - [[Sha256]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256block()]] - code - src/core/sha256.cpp
-- [[Sha256finish()]] - code - src/core/sha256.cpp
-- [[Sha256update()]] - code - src/core/sha256.cpp
 - [[array_5]] - code
 - [[buffer_]] - code - include/fieldgeom/core/sha256.h
 - [[bytes__1]] - code - include/fieldgeom/core/sha256.h
 - [[filled_]] - code - include/fieldgeom/core/sha256.h
-- [[sha256()]] - code - src/core/sha256.cpp
+- [[sha_]] - code - tests/surface_golden_test.cpp
 - [[size_t_20]] - code
-- [[span_9]] - code
 - [[state_]] - code - include/fieldgeom/core/sha256.h
-- [[string_48]] - code
-- [[to_hex()]] - code - src/core/sha256.cpp
+- [[string_46]] - code
 - [[uint32_t_33]] - code
-- [[uint64_t_17]] - code
-- [[uint8_t_3]] - code
-- [[uint8_t_4]] - code
+- [[uint64_t_20]] - code
+- [[uint8_t_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,17 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 264]]
+- 5 edges to [[_COMMUNITY_Community 312]]
+- 3 edges to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 378]]
 
 ## Top bridge nodes
-- [[Sha256]] - degree 22, connects to 5 communities
-- [[Digest]] - degree 6, connects to 3 communities
-- [[to_hex()]] - degree 5, connects to 3 communities
-- [[Sha256update()]] - degree 5, connects to 1 community
-- [[sha256()]] - degree 5, connects to 1 community
+- [[Sha256]] - degree 25, connects to 6 communities
+- [[Hasher]] - degree 6, connects to 2 communities
+- [[dot-put()]] - degree 5, connects to 1 community
+- [[string_46]] - degree 2, connects to 1 community

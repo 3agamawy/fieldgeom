@@ -1209,7 +1209,7 @@ Opening comment:
 - [[grow()_1]] - `contains` [EXTRACTED]
 - [[half_of()]] - `contains` [EXTRACTED]
 - [[lay_out()]] - `contains` [EXTRACTED]
-- [[low()_1]] - `contains` [EXTRACTED]
+- [[low()]] - `contains` [EXTRACTED]
 - [[owners()]] - `contains` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[scan()]] - `contains` [EXTRACTED]
@@ -1217,6 +1217,6 @@ Opening comment:
 - [[simulator.cpp]] - `imports` [EXTRACTED]
 - [[u32]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

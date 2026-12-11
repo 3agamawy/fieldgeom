@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
 community: "Community 32"
-location: "L106"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:106](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:106)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:144](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:144)
 
 ```python
     def changed(self, **sizes) -> "Scene":
@@ -31,6 +31,7 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:106](vscode://file/C:/Users/
 <!-- context:end -->
 
 ## Connections
+- [[26. Warm re-evaluation in place when a parameter changes]] - `references` [INFERRED]
 - [[Scene_2]] - `method` [EXTRACTED]
 - [[The same design with other sizes.]] - `rationale_for` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]

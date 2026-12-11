@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 16"
+community: "Community 168"
 location: "L165"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_168
 ---
 
 # P2 criteria 20 and 21: determinism, and a clean build on both compilers
@@ -29,4 +29,4 @@ Open in VS Code: [docs/specs/P2.md:165](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_168

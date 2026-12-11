@@ -43,6 +43,6 @@ bool sound(const std::vector<double>& knots, std::size_t count, int degree) {
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
 - [[size_t_17]] - `references` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

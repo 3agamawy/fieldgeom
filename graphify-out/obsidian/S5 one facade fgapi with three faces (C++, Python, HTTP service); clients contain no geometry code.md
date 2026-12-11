@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | Component | Licence | Planned for | Reaches customers |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
-> | pytest | MIT | Python tests, P2 | No |
+> | S4 | **Line endings are LF in the repository, enforced by `.gitattributes`** | Byte-identical files across machines, which deterministic serialization will rely on | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:84](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:84)
+Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:113)
 <!-- context:end -->
 
 ## Connections

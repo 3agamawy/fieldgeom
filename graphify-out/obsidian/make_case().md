@@ -53,6 +53,6 @@ std::unique_ptr<Case> make_case(const std::string& file, bool rewrite) {
 - [[import_step()]] - `calls` [INFERRED]
 - [[string_86]] - `references` [EXTRACTED]
 - [[twin_of()]] - `calls` [INFERRED]
-- [[unique_ptr_11]] - `references` [EXTRACTED]
+- [[unique_ptr_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

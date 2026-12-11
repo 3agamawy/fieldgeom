@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L447"
+location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::grow` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:447](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:447)
+`fg::brep::PatchExport::grow` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:444](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:444)
 
 ```cpp
   // The tree over some of the pieces. Every stretch of at most `part` pieces that is not inside
@@ -62,13 +62,13 @@ tags:
 
 ## Connections
 - [[dot-around()_2]] - `calls` [EXTRACTED]
-- [[dot-down()]] - `calls` [EXTRACTED]
+- [[dot-down()_1]] - `calls` [EXTRACTED]
 - [[dot-grow()_4]] - `calls` [EXTRACTED]
 - [[dot-run()_12]] - `calls` [EXTRACTED]
-- [[dot-up()]] - `calls` [EXTRACTED]
+- [[dot-up()_1]] - `calls` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
-- [[size_t_34]] - `references` [EXTRACTED]
-- [[span_20]] - `references` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[size_t_32]] - `references` [EXTRACTED]
+- [[span_19]] - `references` [EXTRACTED]
+- [[uint32_t_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

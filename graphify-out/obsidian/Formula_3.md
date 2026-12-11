@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 195"
+community: "Community 149"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_149
 ---
 
 # Formula
@@ -13,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:64)
+
+```cpp
+  Formula,  // the formula alone
+```
 <!-- context:end -->
 
 ## Connections
-- [[Quick]] - `references` [EXTRACTED]
+- [[Way]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_149

@@ -20,7 +20,7 @@ tags:
 > its smallest useful form, so that the command-line tool and the tests are already clients of it,
 > and grows as each phase needs.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1151](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1151)
+Open in VS Code: [docs/ARCHITECTURE.md:1174](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1174)
 <!-- context:end -->
 
 ## Connections

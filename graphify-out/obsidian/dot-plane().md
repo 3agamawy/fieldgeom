@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "python/fieldgeom/shapes.py"
 type: "code"
-community: "Community 23"
-location: "L320"
+community: "Community 47"
+location: "L140"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_23
+  - graphify/EXTRACTED
+  - community/Community_47
 ---
 
 # .plane()
@@ -14,30 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:320](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:320)
+in [[shapes.py]] · [python/fieldgeom/shapes.py:140](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/shapes.py:140)
 
 ```python
-    def plane(self, o, n, ref):
-        return self._s(Geo('plane', o, n, ref))
+    def plane(self, nx, ny, nz, offset, name="") -> Shape:
+        """The half space of the points p with dot(normal, p) <= offset."""
+        return self.node("plane", (), (nx, ny, nz, offset), name)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-_s()]] - `calls` [EXTRACTED]
-- [[Geo]] - `calls` [EXTRACTED]
-- [[Solid_3]] - `method` [EXTRACTED]
-- [[box_solid()]] - `calls` [INFERRED]
-- [[bracket_solid()]] - `calls` [INFERRED]
-- [[cone_apex_solid()]] - `calls` [INFERRED]
-- [[cone_bare_apex_solid()]] - `calls` [INFERRED]
-- [[cross_hole_solid()]] - `calls` [INFERRED]
-- [[cut_cone_solid()]] - `calls` [INFERRED]
-- [[cut_cylinder_solid()]] - `calls` [INFERRED]
-- [[cylinder_solid()]] - `calls` [INFERRED]
-- [[frustum_solid()]] - `calls` [INFERRED]
-- [[rounded_cylinder_solid()]] - `calls` [INFERRED]
-- [[sphere_cap_solid()]] - `calls` [INFERRED]
-- [[torus_piece_solid()]] - `calls` [INFERRED]
-- [[wedge_solid()]] - `calls` [INFERRED]
+- [[dot-node()_2]] - `calls` [EXTRACTED]
+- [[Design_2]] - `method` [EXTRACTED]
+- [[Shape_4]] - `references` [EXTRACTED]
+- [[The half space of the points p with dot(normal, p) = offset.]] - `rationale_for` [EXTRACTED]
+- [[build()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_47

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 336
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BrickTimes]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[kernel_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[total_2]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[LeafSample]] - code - include/fieldgeom/compile/program.h
+- [[closest_2]] - code - include/fieldgeom/compile/program.h
+- [[face_25]] - code - include/fieldgeom/compile/program.h
+- [[gradient_3]] - code - include/fieldgeom/compile/program.h
+- [[has_closest_1]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok_2]] - code - include/fieldgeom/compile/program.h
+- [[upper_ok_2]] - code - include/fieldgeom/compile/program.h
+- [[value_10]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[BrickTimes]] - degree 4, connects to 2 communities
+- [[LeafSample]] - degree 14, connects to 6 communities

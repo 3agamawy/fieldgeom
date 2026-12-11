@@ -18,6 +18,7 @@ File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_te
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `f310b7de0` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
-- 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
-- and 8 earlier
+- and 9 earlier
 
 Opening comment:
 
@@ -363,10 +363,10 @@ Opening comment:
 >   // The block is 40 x 30 x 12 about the origin, and the hole is 10 across, along z.
 >   const fg::eval::Sample beside = fg::query::probe(*scene->program, {25.0, 0.0, 0.0});
 >   EXPECT_EQ(beside.value, 5.0);
->   EXPECT_EQ(beside.patch.node, 1U) << "the block";
+>   EXPECT_EQ(beside.patch.node(), 1U) << "the block";
 >   const fg::eval::Sample in_hole = fg::query::probe(*scene->program, {0.0, 0.0, 0.0});
 >   EXPECT_EQ(in_hole.value, 5.0);
->   EXPECT_EQ(in_hole.patch.node, 2U) << "the drill";
+>   EXPECT_EQ(in_hole.patch.node(), 2U) << "the drill";
 >   const fg::eval::Sample in_metal = fg::query::probe(*scene->program, {15.0, 0.0, 0.0});
 >   EXPECT_EQ(in_metal.value, -5.0);
 >
@@ -892,7 +892,7 @@ Opening comment:
 >       good +=
 >           b.status == fg::eval::Status::Certified && off <= 1e-3 && b.error_bound <= 1.1e-3 ? 1 : 0;
 >       // The face is named by the piece of the design that makes it.
->       const fg::graph::Node* const node = scene->graph.find({b.patch.node});
+>       const fg::graph::Node* const node = scene->graph.find({b.patch.node()});
 >       unnamed += node == nullptr || node->kind > fg::graph::Kind::Torus ? 1 : 0;
 >     }
 >     EXPECT_EQ(wrong, 0U);
@@ -1192,18 +1192,18 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
-- [[TEST()_32]] - `contains` [EXTRACTED]
+- [[TEST()_37]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[data()_2]] - `contains` [EXTRACTED]
+- [[data()_3]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
@@ -1220,10 +1220,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

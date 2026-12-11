@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 1,167 lines
+File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 1,259 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `bf23d964c` · GPU: building the bricks takes half the memory it took
 - 2026-12-10 · `83dcecce9` · bricks: solids without freeform faces do not pay for them on the GPU
 - 2026-12-09 · `03d2f4833` · bricks: buffers grow by an eighth more than they need, and the bits of the test parts are kept
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
-- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
-- and 3 earlier
+- and 4 earlier
 
 Opening comment:
 
@@ -39,7 +39,7 @@ Opening comment:
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
 ```
 
-> [!abstract]- Full source (1,167 lines)
+> [!abstract]- Full source (1,259 lines)
 > ```text
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -59,6 +59,7 @@ Opening comment:
 > #include "fieldgeom/brep/brick_score.h"
 > #include "fieldgeom/brep/brick_tree.h"
 > #include "fieldgeom/gpu/brick_engine.h"
+> #include "fieldgeom/gpu/interval_probe.h"
 >
 > namespace fg::gpu {
 >
@@ -1157,6 +1158,97 @@ Opening comment:
 >   return why == OnCard::kUsedUp || why == cudaGetErrorString(cudaErrorMemoryAllocation);
 > }
 >
+> // fieldgeom/gpu/interval_probe.h: the one place that rounds outward, run on the device.
+> template <class R>
+> __global__ void interval_ops(std::uint32_t op, const Bounds<R>* a, const Bounds<R>* b,
+>                              Bounds<R>* out, unsigned n) {
+>   const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+>   if (i >= n) {
+>     return;
+>   }
+>   using M = IntervalMath<R>;
+>   switch (op) {
+>     case 0:
+>       out[i] = M::add(a[i], b[i]);
+>       break;
+>     case 1:
+>       out[i] = M::sub(a[i], b[i]);
+>       break;
+>     case 2:
+>       out[i] = M::mul(a[i], b[i]);
+>       break;
+>     case 3:
+>       out[i] = M::div(a[i], b[i]);
+>       break;
+>     default:
+>       out[i] = M::sqrt(a[i]);
+>       break;
+>   }
+> }
+>
+> template <class R>
+> static bool probe(IntervalOp op, std::span<const Bounds<R>> a, std::span<const Bounds<R>> b,
+>                   std::span<Bounds<R>> out, std::string& why, int device) {
+>   if (!card_there(device, why)) {
+>     return false;
+>   }
+>   if (a.size() != b.size() || a.size() != out.size()) {
+>     why = "the three lists are not of one length";
+>     return false;
+>   }
+>   if (a.empty()) {
+>     return true;
+>   }
+>   const std::size_t bytes = a.size() * sizeof(Bounds<R>);
+>   void* on_card[3] = {nullptr, nullptr, nullptr};
+>   cudaError_t e = cudaSetDevice(device);
+>   for (void*& p : on_card) {
+>     if (e == cudaSuccess) {
+>       e = cudaMalloc(&p, bytes);
+>     }
+>   }
+>   if (e == cudaSuccess) {
+>     e = cudaMemcpy(on_card[0], a.data(), bytes, cudaMemcpyHostToDevice);
+>   }
+>   if (e == cudaSuccess) {
+>     e = cudaMemcpy(on_card[1], b.data(), bytes, cudaMemcpyHostToDevice);
+>   }
+>   if (e == cudaSuccess) {
+>     const unsigned n = static_cast<unsigned>(a.size());
+>     interval_ops<R><<<(n + 255U) / 256U, 256>>>(
+>         static_cast<std::uint32_t>(op), static_cast<const Bounds<R>*>(on_card[0]),
+>         static_cast<const Bounds<R>*>(on_card[1]), static_cast<Bounds<R>*>(on_card[2]), n);
+>     e = cudaGetLastError();
+>   }
+>   if (e == cudaSuccess) {
+>     e = cudaDeviceSynchronize();
+>   }
+>   if (e == cudaSuccess) {
+>     e = cudaMemcpy(out.data(), on_card[2], bytes, cudaMemcpyDeviceToHost);
+>   }
+>   for (void* p : on_card) {
+>     if (p != nullptr) {
+>       cudaFree(p);
+>     }
+>   }
+>   if (e != cudaSuccess) {
+>     why = cudaGetErrorString(e);
+>     return false;
+>   }
+>   return true;
+> }
+>
+> bool interval_probe(IntervalOp op, std::span<const Bounds<float>> a,
+>                     std::span<const Bounds<float>> b, std::span<Bounds<float>> out,
+>                     std::string& why, int device) {
+>   return probe<float>(op, a, b, out, why, device);
+> }
+> bool interval_probe(IntervalOp op, std::span<const Bounds<double>> a,
+>                     std::span<const Bounds<double>> b, std::span<Bounds<double>> out,
+>                     std::string& why, int device) {
+>   return probe<double>(op, a, b, out, why, device);
+> }
+>
 > std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks& bricks, std::string& why,
 >                                                  int device, std::size_t limit) {
 >   if (!card_there(device, why)) {
@@ -1218,7 +1310,7 @@ Opening comment:
 - [[BrickEnginecreate()]] - `contains` [EXTRACTED]
 - [[BrickEngineempty()]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()]] - `contains` [EXTRACTED]
-- [[Clock_11]] - `contains` [EXTRACTED]
+- [[Clock_5]] - `contains` [EXTRACTED]
 - [[Driver]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[Field_1]] - `contains` [EXTRACTED]
@@ -1240,24 +1332,28 @@ Opening comment:
 - [[devices()_1]] - `contains` [EXTRACTED]
 - [[follow()]] - `contains` [EXTRACTED]
 - [[free_memory()_1]] - `contains` [EXTRACTED]
+- [[interval_ops()]] - `contains` [EXTRACTED]
+- [[interval_probe()]] - `contains` [EXTRACTED]
+- [[interval_probe.h]] - `imports` [EXTRACTED]
 - [[keep_nearest()]] - `contains` [EXTRACTED]
-- [[key()]] - `contains` [EXTRACTED]
+- [[key()_1]] - `contains` [EXTRACTED]
 - [[look_at_designs()]] - `contains` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[map_designs()]] - `contains` [EXTRACTED]
 - [[only()_1]] - `contains` [EXTRACTED]
 - [[ordered()]] - `contains` [EXTRACTED]
 - [[pinned()_1]] - `contains` [EXTRACTED]
 - [[post()_2]] - `contains` [EXTRACTED]
+- [[probe()_2]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[short_of_memory()_1]] - `contains` [EXTRACTED]
-- [[since()_5]] - `contains` [EXTRACTED]
+- [[since()_6]] - `contains` [EXTRACTED]
 - [[step()_1]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 - [[type_traits]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
 - [[unpin()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

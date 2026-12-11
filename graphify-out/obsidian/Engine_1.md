@@ -103,12 +103,16 @@ class Engine {
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `implements` [EXTRACTED]
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `references` [INFERRED]
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [INFERRED]
+- [[compare()_3]] - `references` [INFERRED]
 - [[config_]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[evaluate_slices()]] - `references` [INFERRED]
 - [[keeper_]] - `defines` [EXTRACTED]
 - [[load_model()]] - `references` [INFERRED]
-- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[loaded()_3]] - `references` [INFERRED]
+- [[loaded()]] - `references` [INFERRED]
+- [[loaded()_2]] - `references` [INFERRED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
 - [[simulator_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_212

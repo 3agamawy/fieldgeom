@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L285"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:285)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:295](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:295)
 
 ```cpp
 // A circle, an ellipse, a hyperbola or a parabola. The x of a circle comes only when `circle_x`.
@@ -40,7 +40,7 @@ void read_conic(Line& line, Curve& c, bool circle_x) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_15]] - `references` [EXTRACTED]
+- [[Curve_12]] - `references` [EXTRACTED]
 - [[Line]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]

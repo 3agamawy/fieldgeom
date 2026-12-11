@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L257"
+location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:257](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:257)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:267](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:267)
 
 ```cpp
 // The parameters `t` come only with an edge.
@@ -48,10 +48,10 @@ void read_spline(Line& line, Model& m, Curve& c, Edge* e) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_15]] - `references` [EXTRACTED]
-- [[Edge_11]] - `references` [EXTRACTED]
+- [[Curve_12]] - `references` [EXTRACTED]
+- [[Edge_13]] - `references` [EXTRACTED]
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[knots_ok()]] - `calls` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]

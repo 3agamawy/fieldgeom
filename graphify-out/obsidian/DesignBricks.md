@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
+community: "Community 169"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_169
 ---
 
 # DesignBricks
@@ -56,17 +56,17 @@ class DesignBricks {
 - [[FormulaEvaluator]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[Held]] - `references` [EXTRACTED]
-- [[Scene_5]] - `references` [EXTRACTED]
-- [[budget_]] - `defines` [EXTRACTED]
+- [[Scene_10]] - `references` [EXTRACTED]
+- [[budget__3]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[mutex_2]] - `references` [EXTRACTED]
-- [[mutex__2]] - `defines` [EXTRACTED]
-- [[scene_]] - `defines` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
-- [[threads_]] - `defines` [EXTRACTED]
+- [[mutex__4]] - `defines` [EXTRACTED]
+- [[scene__1]] - `defines` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
+- [[threads__1]] - `defines` [EXTRACTED]
 - [[tried_]] - `defines` [EXTRACTED]
-- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
 - [[why_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_169

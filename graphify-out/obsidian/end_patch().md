@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 199"
+community: "Community 23"
 location: "L1644"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_199
+  - community/Community_23
 ---
 
 # end_patch()
@@ -28,4 +28,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1644](vscode://file/C
 ## Connections
 - [[write_parts()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_199
+#graphify/code #graphify/INFERRED #community/Community_23

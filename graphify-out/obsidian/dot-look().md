@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1418"
+community: "Community 306"
+location: "L1419"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_306
 ---
 
 # .look()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1418](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1418)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1419](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1419)
 
 ```cpp
   // The first places lie on the freeform faces, spread evenly over their leaves. The next ones are
@@ -71,6 +71,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1418](vscode://file/C:
 - [[dot-walk()]] - `calls` [EXTRACTED]
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
+- [[size_t_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_306

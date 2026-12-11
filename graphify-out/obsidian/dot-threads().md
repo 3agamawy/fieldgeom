@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 217"
-location: "L68"
+community: "Community 183"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_183
 ---
 
 # .threads()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignFaces::threads` · in [[scene.h]] · [include/fieldgeom/api/scene.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:68)
+`fg::api::DesignFaces::threads` · in [[scene.h]] · [include/fieldgeom/api/scene.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:75)
 
 ```cpp
   bool asked() const;  // somebody needed them
@@ -26,4 +26,4 @@ tags:
 - [[DesignFaces]] - `method` [EXTRACTED]
 - [[changed()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_183

@@ -20,12 +20,12 @@ Where its members come from:
 - [[c0]] - code - src/boundary/table.cpp
 - [[c1]] - code - src/boundary/table.cpp
 - [[carrier_3]] - code - src/boundary/table.cpp
-- [[curve_12]] - code - src/boundary/table.cpp
+- [[curve_9]] - code - src/boundary/table.cpp
 - [[forward_1]] - code - src/boundary/table.cpp
-- [[out_4]] - code - src/boundary/table.cpp
+- [[out_5]] - code - src/boundary/table.cpp
 - [[probe_2]] - code - src/boundary/table.cpp
-- [[t0_4]] - code - src/boundary/table.cpp
-- [[t1_4]] - code - src/boundary/table.cpp
+- [[t0_2]] - code - src/boundary/table.cpp
+- [[t1_2]] - code - src/boundary/table.cpp
 - [[use_1]] - code - src/boundary/table.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -37,8 +37,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 
 ## Top bridge nodes
 - [[Use]] - degree 9, connects to 3 communities

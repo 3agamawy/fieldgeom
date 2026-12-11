@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
 community: "Community 32"
-location: "L79"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:79](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:79)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:117](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:117)
 
 ```python
 def _doubles(values, *shape) -> np.ndarray:

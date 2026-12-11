@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 27"
-location: "L80"
+community: "Community 300"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_300
 ---
 
 # path
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:80)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:91)
 
 ```cpp
-  Interval scale{1.0};  // the product of the Scale factors above
-  std::vector<NodeId> path;
+  const char* path;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Context_1]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_300

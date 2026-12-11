@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L435"
+location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::on_crossing_surface` · in [[face_set.cpp]] · [src/brep/face_set.cpp:435](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:435)
+`fg::brep::FaceSet::on_crossing_surface` · in [[face_set.cpp]] · [src/brep/face_set.cpp:436](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:436)
 
 ```cpp
 // On a surface that passes through itself: is this piece of it the boundary of the solid, or does

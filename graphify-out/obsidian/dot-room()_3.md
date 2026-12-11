@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 89"
-location: "L137"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::room` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:137)
+`fg::gpu::OnCard::Array::room` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:138)
 
 ```text
     std::size_t room() const { return room_; }
@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

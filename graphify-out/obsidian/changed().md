@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 217"
+community: "Community 183"
 location: "L256"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_217
+  - community/Community_183
 ---
 
 # changed()
@@ -70,18 +70,19 @@ std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize
 <!-- context:end -->
 
 ## Connections
+- [[26. Warm re-evaluation in place when a parameter changes]] - `references` [INFERRED]
 - [[dot-items()]] - `calls` [INFERRED]
 - [[dot-memory()_1]] - `calls` [INFERRED]
 - [[dot-params()]] - `calls` [INFERRED]
 - [[dot-threads()]] - `calls` [INFERRED]
 - [[Diagnostics]] - `references` [INFERRED]
 - [[NewSize]] - `references` [EXTRACTED]
-- [[Scene_16]] - `references` [EXTRACTED]
+- [[Scene_26]] - `references` [EXTRACTED]
 - [[TEST()_11]] - `calls` [INFERRED]
 - [[make_version()]] - `calls` [INFERRED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[shared_ptr_14]] - `references` [EXTRACTED]
+- [[span_7]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_217
+#graphify/code #graphify/INFERRED #community/Community_183

@@ -31,7 +31,7 @@ bool make_edges(const Program& program, Formula& formula) {
 
 ## Connections
 - [[dot-Finder()]] - `calls` [EXTRACTED]
-- [[Formula_16]] - `references` [EXTRACTED]
+- [[Formula_17]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[formula_edges.cpp]] - `contains` [EXTRACTED]
 

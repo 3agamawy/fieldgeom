@@ -520,7 +520,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_1]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
 - [[CAP]] - `imports` [EXTRACTED]
 - [[Camera]] - `contains` [EXTRACTED]
 - [[Chosen_1]] - `contains` [EXTRACTED]
@@ -536,7 +536,7 @@ Opening comment:
 - [[OUTSIDE_1]] - `imports` [EXTRACTED]
 - [[OutlinePart]] - `imports` [EXTRACTED]
 - [[PICKED]] - `imports` [EXTRACTED]
-- [[PLAIN_1]] - `imports` [EXTRACTED]
+- [[PLAIN_3]] - `imports` [EXTRACTED]
 - [[RIGHT]] - `imports` [EXTRACTED]
 - [[Rgb]] - `imports` [EXTRACTED]
 - [[STATUS_10]] - `imports` [EXTRACTED]

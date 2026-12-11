@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 168"
+community: "Community 9"
 location: "L669"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_9
 ---
 
 # What each status promises: certified, bound-only, unknown
@@ -14,25 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf
-> **4.11 What the tests must show before any of this is relied on**
->
-> Details and pass criteria are in `docs/specs/P2.md`. In outline:
->
-> - Hand-written STEP files of a box, a cylinder, a sphere, a torus and a bracket are also built as
->   Boolean expressions of primitives. The **sign** of the face-set leaf must equal the sign of the
->   expression at every test point outside the error band. This reference is fully independent of
->   the B-rep code.
-> - The **distance** must agree with the primitive's closed form where one exists, and elsewhere must
->   never exceed a brute-force upper bound from dense samples of the faces, and must be within the
->   sampling step of it.
-> - The **in-trim test** is compared with the slow winding-number method on random surface points.
-> - The **face identity** of each result must be the face that the brute-force search finds nearest.
-> - The **tolerance term** is tested by perturbing edge curves of a file by a known amount.
-> - Results **with the face hierarchy and without it** must be identical.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
+> - Otherwise the magnitude returned is the smaller of `u` and `l`, which is still a lower bound on
+>   the true distance. The sign cannot be certified, so the status is `unknown` and the error bound
+>   is infinite.
 
-Open in VS Code: [docs/ARCHITECTURE.md:669](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:669)
+Open in VS Code: [docs/ARCHITECTURE.md:516](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:516)
 
 Groups it belongs to:
 
@@ -44,4 +31,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `references` [EXTRACTED]
 - [[Pei 2026 Witnessed Boolean Contracts (preprint)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_168
+#graphify/concept #graphify/EXTRACTED #community/Community_9

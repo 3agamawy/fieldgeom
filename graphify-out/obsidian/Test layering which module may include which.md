@@ -14,12 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:46-65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:46)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:46-70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:46)
 
 ```cmake
   feature_test.cpp
   fingerprint_test.cpp
   mesh_test.cpp
+  patch_id_test.cpp
+  far_from_origin_test.cpp
+  interval_math_test.cpp
+  seam_free_test.cpp
+  shape_v1_test.cpp
+  field_apart_test.cpp
+  surface_golden_test.cpp
   oracle_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
@@ -35,8 +42,6 @@ target_compile_definitions(
 fg_set_compiler_flags(fg_tests)
 if(TARGET fg_bench_harness)
   target_sources(fg_tests PRIVATE bench_harness_test.cpp)
-  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
-endif()
 ```
 
 Groups it belongs to:

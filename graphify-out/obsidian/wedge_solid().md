@@ -49,7 +49,7 @@ def wedge_solid(name):
 - [[dot-cyl()]] - `calls` [INFERRED]
 - [[dot-e()]] - `calls` [INFERRED]
 - [[dot-f()]] - `calls` [INFERRED]
-- [[dot-plane()]] - `calls` [INFERRED]
+- [[dot-plane()_1]] - `calls` [INFERRED]
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
 - [[Solid_3]] - `calls` [EXTRACTED]

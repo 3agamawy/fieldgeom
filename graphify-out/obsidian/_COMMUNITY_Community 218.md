@@ -21,11 +21,11 @@ Where its members come from:
 - [[expect_2]] - code - include/fieldgeom/feature/check.h
 - [[name_21]] - code - include/fieldgeom/feature/check.h
 - [[resolved_1]] - code - include/fieldgeom/feature/check.h
-- [[samples]] - code - include/fieldgeom/feature/check.h
+- [[samples_1]] - code - include/fieldgeom/feature/check.h
 - [[sectors]] - code - include/fieldgeom/feature/check.h
 - [[sectors_shown]] - code - include/fieldgeom/feature/check.h
 - [[shown_1]] - code - include/fieldgeom/feature/check.h
-- [[unknown_4]] - code - include/fieldgeom/feature/check.h
+- [[unknown_3]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
 

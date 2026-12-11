@@ -18,7 +18,7 @@ tags:
 
 ## Connections
 - [[Motion]] - `references` [EXTRACTED]
-- [[Tally_2]] - `references` [EXTRACTED]
+- [[Tally_3]] - `references` [EXTRACTED]
 - [[motion_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

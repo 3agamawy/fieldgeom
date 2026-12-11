@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 14
 ---
 
 # Community 287
 
-**Members:** 5 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Settings_1]] - code - bench/freeform_trial.cpp
-- [[check_2]] - code - bench/freeform_trial.cpp
-- [[points_12]] - code - bench/freeform_trial.cpp
-- [[size_t_37]] - code
-- [[timed()_1]] - code - bench/freeform_trial.cpp
+- [[Part_12]] - code
+- [[XV3]] - code - tests/reader_test.cpp
+- [[by_entity()]] - code - tests/reader_test.cpp
+- [[expect_geometry()]] - code - tests/reader_test.cpp
+- [[expect_part()]] - code - tests/reader_test.cpp
+- [[expect_vec()]] - code - tests/reader_test.cpp
+- [[is_zero()]] - code - tests/reader_test.cpp
+- [[map_9]] - code
+- [[scale_of()]] - code - tests/reader_test.cpp
+- [[uint32_t_58]] - code
+- [[within_ulp()]] - code - tests/reader_test.cpp
+- [[x_13]] - code - tests/reader_test.cpp
+- [[y_10]] - code - tests/reader_test.cpp
+- [[z_12]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +37,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 210]]
+- 8 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 197]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 300]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 351]]
+- 1 edge to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[Settings_1]] - degree 6, connects to 3 communities
-- [[timed()_1]] - degree 4, connects to 3 communities
-- [[size_t_37]] - degree 3, connects to 1 community
+- [[expect_part()]] - degree 10, connects to 5 communities
+- [[XV3]] - degree 10, connects to 4 communities
+- [[expect_geometry()]] - degree 9, connects to 4 communities
+- [[expect_vec()]] - degree 8, connects to 3 communities
+- [[by_entity()]] - degree 7, connects to 3 communities

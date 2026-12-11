@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 312
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Freeform faces (item 3, P5)]] - document - docs/reports/FREEFORM.md
-- [[Later the same day]] - document - docs/reports/FREEFORM.md
-- [[Speed]] - document - docs/reports/FREEFORM.md
-- [[Springs that run through themselves]] - document - docs/reports/FREEFORM.md
-- [[The checks]] - document - docs/reports/FREEFORM.md
-- [[The three marks]] - document - docs/reports/FREEFORM.md
-- [[The top of a dome]] - document - docs/reports/FREEFORM.md
-- [[What is refused, with a reason]] - document - docs/reports/FREEFORM.md
+- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
+- [[Digest]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256block()]] - code - src/core/sha256.cpp
+- [[Sha256finish()]] - code - src/core/sha256.cpp
+- [[Sha256update()]] - code - src/core/sha256.cpp
+- [[sha256()]] - code - src/core/sha256.cpp
+- [[span_25]] - code
+- [[string_83]] - code
+- [[to_hex()]] - code - src/core/sha256.cpp
+- [[uint8_t_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 196]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[Freeform faces (item 3, P5)]] - degree 8, connects to 1 community
+- [[Digest]] - degree 6, connects to 3 communities
+- [[to_hex()]] - degree 5, connects to 3 communities
+- [[Sha256update()]] - degree 5, connects to 2 communities
+- [[sha256()]] - degree 5, connects to 2 communities
+- [[Sha256finish()]] - degree 4, connects to 2 communities

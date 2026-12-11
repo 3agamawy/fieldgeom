@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 28"
-location: "L192"
+community: "Community 178"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_178
 ---
 
 # nearest()
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:192](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:192)
+in [[scene_support.h]] · [tests/scene_support.h:197](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:197)
 
 ```cpp
-inline double nearest(const Cloud& cloud, Vec3 p) {
+inline double nearest(const SurfaceCloud& cloud, Vec3 p) {
   double best = std::numeric_limits<double>::infinity();
   for (const Vec3& q : cloud.points) {
-    best = std::min(best, fg::dot(p - q, p - q));
+    best = std::min(best, dot(p - q, p - q));
   }
   return std::sqrt(best);
 }
@@ -28,8 +28,8 @@ inline double nearest(const Cloud& cloud, Vec3 p) {
 <!-- context:end -->
 
 ## Connections
-- [[Cloud]] - `references` [EXTRACTED]
+- [[SurfaceCloud]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[prim_support.h]] - `contains` [EXTRACTED]
+- [[scene_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_178

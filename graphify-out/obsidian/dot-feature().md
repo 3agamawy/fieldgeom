@@ -2,7 +2,7 @@
 source_file: "src/graph/shape.cpp"
 type: "code"
 community: "Community 18"
-location: "L463"
+location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:463](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:463)
+in [[shape.cpp]] · [src/graph/shape.cpp:497](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:497)
 
 ```cpp
   void feature(const JsonValue& item, std::vector<Feature>& features) {
@@ -98,7 +98,7 @@ in [[shape.cpp]] · [src/graph/shape.cpp:463](vscode://file/C:/Users/3agamawy/fi
           good = false;
           continue;
 ```
-*… 50 more lines: [src/graph/shape.cpp:463-592](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:463)*
+*… 50 more lines: [src/graph/shape.cpp:497-626](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:497)*
 <!-- context:end -->
 
 ## Connections
@@ -111,6 +111,6 @@ in [[shape.cpp]] · [src/graph/shape.cpp:463](vscode://file/C:/Users/3agamawy/fi
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[relation_name()]] - `calls` [INFERRED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

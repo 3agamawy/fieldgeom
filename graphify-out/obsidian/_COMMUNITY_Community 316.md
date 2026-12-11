@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Cell_1]] - code - src/mesh/surface.cpp
-- [[child_6]] - code - src/mesh/surface.cpp
+- [[child_5]] - code - src/mesh/surface.cpp
 - [[live]] - code - src/mesh/surface.cpp
-- [[near_7]] - code - src/mesh/surface.cpp
+- [[near_6]] - code - src/mesh/surface.cpp
 - [[near_count]] - code - src/mesh/surface.cpp
 - [[x_17]] - code - src/mesh/surface.cpp
 - [[y_14]] - code - src/mesh/surface.cpp
@@ -32,7 +32,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[Cell_1]] - degree 11, connects to 2 communities

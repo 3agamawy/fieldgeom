@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.7 Ranges, the face hierarchy and per-cell face lists
-> - **Point query.** The hierarchy is searched nearest-first. A branch is skipped when the distance
->   from `p` to its bounding box is larger than the best distance found so far. A skipped branch
->   cannot contain a closer point, so the result is the exact minimum over all faces.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
+> As built with the freeform faces (item 3, 2026-12-08): faces on B-spline surfaces and on surfaces of
+> revolution and of linear extrusion are evaluated (section 4.10). What stays bound-only is a face
+> whose surface is refused there, and a face whose loops do not close. Offset surfaces and the other
+> kinds in `SurfaceKind::Unsupported` still have no box.
 
 Open in VS Code: [docs/ARCHITECTURE.md:541](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:541)
 <!-- context:end -->

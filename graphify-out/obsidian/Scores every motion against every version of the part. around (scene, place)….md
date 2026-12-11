@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
 community: "Community 32"
-location: "L309"
+location: "L355"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:309](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:309)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:355](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:355)
 
 ```python
         """Scores every motion against every version of the part.

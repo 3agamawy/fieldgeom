@@ -30,8 +30,8 @@ bool is_closed(const BSplineCurve& c) noexcept {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[high()_1]] - `calls` [EXTRACTED]
-- [[low()_2]] - `calls` [EXTRACTED]
+- [[high()]] - `calls` [EXTRACTED]
+- [[low()_1]] - `calls` [EXTRACTED]
 - [[point_at()_3]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]

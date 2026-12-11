@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ROADMAP.md"
 type: "document"
-community: "Community 313"
-location: "L706"
+community: "Community 292"
+location: "L957"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_313
+  - community/Community_292
 ---
 
 # #20, the rest. Composable Python layer: geometry as code
@@ -29,10 +29,10 @@ tags:
 >   platform.
 >
 
-Open in VS Code: [docs/ROADMAP.md:706](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:706)
+Open in VS Code: [docs/ROADMAP.md:957](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:957)
 <!-- context:end -->
 
 ## Connections
 - [[Phase 3 deeper engine]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_313
+#graphify/document #graphify/EXTRACTED #community/Community_292

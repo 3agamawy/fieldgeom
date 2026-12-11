@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L199"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::spread` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:199](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:199)
+`fg::brep::PatchExport::spread` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:196](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:196)
 
 ```cpp
   // How far a place is from the one in the middle at most.

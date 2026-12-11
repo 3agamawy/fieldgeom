@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L436"
+location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::around` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:436](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:436)
+`fg::brep::PatchExport::around` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:433](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:433)
 
 ```cpp
   Box3 around(std::span<const std::uint32_t> some) const {
@@ -33,7 +33,7 @@ tags:
 - [[dot-grow()_4]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
-- [[span_20]] - `references` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[span_19]] - `references` [EXTRACTED]
+- [[uint32_t_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

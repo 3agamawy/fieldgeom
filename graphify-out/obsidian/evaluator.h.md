@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/eval/evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h) · 110 lines
+File [include/fieldgeom/eval/evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h) · 108 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `a56fe08aa` · Assemblies: a solid that is certainly farther is not asked
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
@@ -40,7 +41,7 @@ Opening comment:
 // when value > error_bound.
 ```
 
-> [!abstract]- Full source (110 lines)
+> [!abstract]- Full source (108 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -63,6 +64,7 @@ Opening comment:
 > #include "fieldgeom/compile/program.h"
 > #include "fieldgeom/core/interval.h"
 > #include "fieldgeom/core/ivec.h"
+> #include "fieldgeom/core/patch_id.h"
 > #include "fieldgeom/core/vec.h"
 >
 > namespace fg::eval {
@@ -80,14 +82,11 @@ Opening comment:
 >   return "?";
 > }
 >
-> // Which surface a result belongs to: the node that owns it, the node's own face number, and the
-> // placement (an index into Program::instances).
-> struct PatchId {
->   std::uint64_t node = 0;
->   std::uint32_t face = 0;
->   std::uint32_t instance = 0;
->   friend constexpr bool operator==(const PatchId&, const PatchId&) = default;
-> };
+> // Which surface a result belongs to: the provenance record of fieldgeom/core/patch_id.h, 64 bits.
+> // For a face of today it holds the node that owns the surface, the node's own face number, and the
+> // placement (an index into Program::instances). compile::patch_of forms it, and nothing in the
+> // evaluator reads it back: no value, bound or status depends on a record.
+> using PatchId = fg::PatchId;
 >
 > struct Sample {
 >   double value = 0.0;        // field value in mm, negative inside
@@ -161,7 +160,6 @@ Opening comment:
 - [[EvalOptions]] - `contains` [EXTRACTED]
 - [[Evaluator]] - `contains` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
-- [[PatchId]] - `contains` [EXTRACTED]
 - [[Range]] - `contains` [EXTRACTED]
 - [[Sample_1]] - `contains` [EXTRACTED]
 - [[Status_1]] - `contains` [EXTRACTED]
@@ -175,21 +173,26 @@ Opening comment:
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[faces.h]] - `imports` [EXTRACTED]
+- [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
+- [[field_apart_test.cpp]] - `imports` [EXTRACTED]
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
+- [[patch_id.h]] - `imports` [EXTRACTED]
+- [[patch_id_test.cpp]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[reference.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[to_string()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]

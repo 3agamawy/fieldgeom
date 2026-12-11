@@ -33,13 +33,12 @@ struct Closest {
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `references` [EXTRACTED]
 - [[Status_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_point()]] - `references` [EXTRACTED]
 - [[distance]] - `defines` [EXTRACTED]
 - [[error_bound_1]] - `defines` [EXTRACTED]
-- [[found_3]] - `defines` [EXTRACTED]
+- [[found_4]] - `defines` [EXTRACTED]
 - [[patch_4]] - `defines` [EXTRACTED]
 - [[point_2]] - `defines` [EXTRACTED]
 - [[point_error]] - `defines` [EXTRACTED]

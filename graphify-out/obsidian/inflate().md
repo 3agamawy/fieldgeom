@@ -31,7 +31,7 @@ inline IVec3 inflate(const IVec3& a, double r) {
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PatchFacenormal_near()]] - `calls` [INFERRED]
-- [[TEST()_15]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[grown()]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]

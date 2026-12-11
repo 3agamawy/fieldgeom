@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 277"
-location: "L24"
+community: "Community 343"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_343
 ---
 
 # nodes
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:24](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:24)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:60)
 
-```text
-  const Node* nodes;
+```cpp
+  std::vector<Node> nodes;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_2]] - `defines` [EXTRACTED]
+- [[Part_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_343

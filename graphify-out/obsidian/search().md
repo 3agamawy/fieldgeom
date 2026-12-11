@@ -67,12 +67,12 @@ bool search(const Part& part, const std::vector<Query>& points, std::vector<Answ
 
 ## Connections
 - [[dot-copy()_1]] - `calls` [EXTRACTED]
-- [[Part_14]] - `references` [EXTRACTED]
+- [[Part_11]] - `references` [EXTRACTED]
 - [[Query]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[since()_3]] - `calls` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[since()_4]] - `calls` [EXTRACTED]
+- [[string_75]] - `references` [EXTRACTED]
 - [[vector_75]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_286

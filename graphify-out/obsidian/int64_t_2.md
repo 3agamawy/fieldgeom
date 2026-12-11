@@ -18,7 +18,5 @@ tags:
 
 ## Connections
 - [[dot-locate()_1]] - `references` [EXTRACTED]
-- [[dot-put()_2]] - `references` [EXTRACTED]
-- [[part_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_179

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L1137"
+location: "L1138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1137](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1137)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1138](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1138)
 
 ```cpp
 // The bytes the content id is the hash of: every number and flag an answer depends on, in the
@@ -98,7 +98,7 @@ class Dump {
   bool known(bool there) {
     flag(there);
 ```
-*… 114 more lines: [src/brep/face_set_build.cpp:1132-1325](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1132)*
+*… 114 more lines: [src/brep/face_set_build.cpp:1133-1326](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1133)*
 <!-- context:end -->
 
 ## Connections
@@ -118,7 +118,7 @@ class Dump {
 - [[dot-u8()]] - `method` [EXTRACTED]
 - [[dot-vec()]] - `method` [EXTRACTED]
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_9]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
 - [[bytes_]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
@@ -126,9 +126,9 @@ class Dump {
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint8_t_4]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

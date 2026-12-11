@@ -20,11 +20,11 @@ in [[probe.cpp]] · [apps/fg/probe.cpp:111](vscode://file/C:/Users/3agamawy/fiel
 Named name(const api::Scene& scene, const eval::Sample& s) {
   Named out;
   out.owner =
-      graph::owner_of(scene.features, scene.graph, {graph::NodeId{s.patch.node}, s.patch.face});
+      graph::owner_of(scene.features, scene.graph, {graph::NodeId{s.patch.node()}, s.patch.face()});
   out.feature = scene.features.find(out.owner.feature);
   out.info = api::describe(scene, s.patch);
   if (!out.info.known) {
-    out.node = scene.graph.find(graph::NodeId{s.patch.node});
+    out.node = scene.graph.find(graph::NodeId{s.patch.node()});
     return out;
   }
   out.part = &scene.import.parts[out.info.part];
@@ -41,6 +41,8 @@ Named name(const api::Scene& scene, const eval::Sample& s) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-face()_5]] - `calls` [INFERRED]
+- [[dot-node()_1]] - `calls` [INFERRED]
 - [[Features]] - `references` [INFERRED]
 - [[Graph]] - `references` [INFERRED]
 - [[Named]] - `references` [EXTRACTED]

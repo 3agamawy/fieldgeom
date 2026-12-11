@@ -82,9 +82,9 @@ in [[formula.cpp]] · [src/compile/formula.cpp:441](vscode://file/C:/Users/3agam
 - [[dot-Plates()]] - `calls` [EXTRACTED]
 - [[dot-add()_9]] - `calls` [EXTRACTED]
 - [[dot-leaf()_2]] - `calls` [EXTRACTED]
-- [[dot-put()]] - `calls` [EXTRACTED]
+- [[dot-put()_1]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
 - [[shape_of()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

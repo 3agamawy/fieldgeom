@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[src/api/simulator.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:33)
+in [[simulator.h]] · [src/api/simulator.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:33)
 
 ```cpp
     std::shared_ptr<const brep::Bricks> bricks;            // on the processor,

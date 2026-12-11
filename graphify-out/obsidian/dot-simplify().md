@@ -55,7 +55,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `calls` [EXTRACTED]
+- [[dot-add()_15]] - `calls` [EXTRACTED]
 - [[dot-scaled()]] - `calls` [EXTRACTED]
 - [[dot-simplify()]] - `calls` [EXTRACTED]
 - [[dot-straight()]] - `calls` [EXTRACTED]
@@ -63,6 +63,6 @@ tags:
 - [[PatchTracer]] - `method` [EXTRACTED]
 - [[Sample_2]] - `references` [EXTRACTED]
 - [[size_t_50]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

@@ -29,7 +29,7 @@ double ring(const Vec3& l) { return std::sqrt(l.x * l.x + l.y * l.y); }
 - [[outline()_1]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
-- [[same()_2]] - `calls` [EXTRACTED]
+- [[same()_3]] - `calls` [EXTRACTED]
 - [[value()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

@@ -15,11 +15,9 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 3. Field graph › 3.2 Distance classes
-> - **An offset of a field that is only a lower bound on the relevant side produces the wrong
->   shape**, not just wrong distances. `validate` rejects it and names the fix (a `Redistance` node,
->   or restructuring). The same rule covers shells and offset-based fillets in M7. `validate` also
->   rejects a node with `complete` = false as the input of any operation that needs a true shape,
->   and names the faces responsible.
+> | Node | Outside | Inside | Why |
+> |---|---|---|---|
+> | R-function Boolean (M7) | U | U | `lipschitz` = (2 + sqrt 2) x the larger child value (my derivation, to be tested) |
 
 Open in VS Code: [docs/ARCHITECTURE.md:226](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:226)
 <!-- context:end -->

@@ -40,11 +40,11 @@ Where its members come from:
 - [[overlap_check_1]] - code - apps/service/service.h
 - [[port_1]] - code - apps/service/service.h
 - [[size_t_43]] - code
-- [[string_89]] - code
-- [[thread_3]] - code - apps/service/service.cpp
+- [[string_92]] - code
+- [[thread_2]] - code - apps/service/service.cpp
 - [[threads_4]] - code - apps/service/service.h
-- [[uint64_t_32]] - code
-- [[unique_ptr_12]] - code
+- [[uint64_t_36]] - code
+- [[unique_ptr_13]] - code
 - [[web_1]] - code - apps/service/service.h
 
 ## Live Query (requires Dataview plugin)
@@ -56,9 +56,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_Community 122]]
-- 11 edges to [[_COMMUNITY_Community 294]]
+- 9 edges to [[_COMMUNITY_Community 294]]
 - 5 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
 - [[Config]] - degree 19, connects to 4 communities

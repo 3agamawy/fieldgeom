@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 723 lines
+File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 724 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `ded31d54b` · face set: clang-format two statements
 - 2026-12-09 · `e3426a784` · face set: ask every face and edge within the gaps for the side
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `f36c6c372` · brep: a ray is given up beside a face's edge as well as on it
-- 2026-12-05 · `50a34c568` · compile: an imported solid is a leaf of a program
-- and 1 earlier
+- and 2 earlier
 
 Opening comment:
 
@@ -45,7 +45,7 @@ Opening comment:
 // from the feature the nearest point lies on.
 ```
 
-> [!abstract]- Full source (723 lines)
+> [!abstract]- Full source (724 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -64,6 +64,7 @@ Opening comment:
 > #include <vector>
 >
 > #include "face_set_data.h"
+> #include "fieldgeom/core/interval_math.h"
 >
 > namespace fg::brep {
 >
@@ -620,15 +621,15 @@ Opening comment:
 >   // The band the unsigned distance lies in, widened by what the file's gaps and the rounding of
 >   // its frames can hide.
 >   const double widen = d.slack + 64.0 * 2.3e-16 * norm(p);
->   const double a = std::nextafter(lo - widen, -kInf);
->   double b = std::nextafter(best + widen, kInf);
+>   const double a = IntervalMath<double>::sub_down(lo, widen);
+>   double b = IntervalMath<double>::add_up(best, widen);
 >   // What is stated adds only the gaps that can matter here (docs/specs/P2.md, section 14). So does
 >   // the one decision that rests on it, whether the band holds the surface. Every other decision
 >   // keeps the gaps of the whole solid.
 >   out.gaps = query.gaps_here ? gaps_near(p, best) : d.slack;
 >   const double here = out.gaps + 64.0 * 2.3e-16 * norm(p);
->   const double a_here = std::nextafter(lo - here, -kInf);
->   double b_here = std::nextafter(best + here, kInf);
+>   const double a_here = IntervalMath<double>::sub_down(lo, here);
+>   double b_here = IntervalMath<double>::add_up(best, here);
 >   const double dark = unevaluated(p);
 >   out.clear = std::max(0.0, std::min(a, dark));
 >
@@ -797,11 +798,12 @@ Opening comment:
 - [[finish_hit()]] - `contains` [EXTRACTED]
 - [[follow_ray()]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `contains` [EXTRACTED]
+- [[interval_math.h]] - `imports` [EXTRACTED]
 - [[near_of()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
 - [[sign_of()_1]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

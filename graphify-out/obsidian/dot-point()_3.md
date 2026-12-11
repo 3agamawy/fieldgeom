@@ -24,7 +24,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1024](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_19]] - `calls` [EXTRACTED]
+- [[dot-add()_20]] - `calls` [EXTRACTED]
 - [[dot-placement()]] - `calls` [EXTRACTED]
 - [[Writer_1]] - `method` [EXTRACTED]
 - [[cross_hole_solid()]] - `indirect_call` [INFERRED]

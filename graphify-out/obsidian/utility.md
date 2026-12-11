@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 225"
+community: "Community 294"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_294
 ---
 
 # utility
@@ -24,8 +24,10 @@ tags:
 - [[diagnostic.cpp]] - `imports` [EXTRACTED]
 - [[elements.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
+- [[face.cpp]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[faces.cpp]] - `imports` [EXTRACTED]
+- [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[feature.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
@@ -44,6 +46,7 @@ tags:
 - [[reader.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
+- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shell_test.cpp]] - `imports` [EXTRACTED]
@@ -54,4 +57,4 @@ tags:
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_225
+#graphify/concept #graphify/EXTRACTED #community/Community_294

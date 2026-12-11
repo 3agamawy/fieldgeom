@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 138
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,7 +29,6 @@ Where its members come from:
 - [[ByteSource]] - code - include/fieldgeom/io/source.h
 - [[Engineimport()]] - code - src/api/engine.cpp
 - [[Engineload()]] - code - src/api/engine.cpp
-- [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
 - [[ImportOptions]] - code - include/fieldgeom/io/importer.h
 - [[Importer]] - code - include/fieldgeom/io/importer.h
 - [[ImporterRegistryfind()]] - code - src/api/engine.cpp
@@ -50,28 +49,28 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_Community 212]]
 - 8 edges to [[_COMMUNITY_Community 88]]
 - 6 edges to [[_COMMUNITY_Community 309]]
-- 4 edges to [[_COMMUNITY_Community 239]]
-- 3 edges to [[_COMMUNITY_Community 215]]
+- 4 edges to [[_COMMUNITY_Community 64]]
 - 3 edges to [[_COMMUNITY_Community 344]]
-- 2 edges to [[_COMMUNITY_Community 128]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 215]]
 - 2 edges to [[_COMMUNITY_Community 135]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 377]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 380]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 167]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 262]]
-- 1 edge to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[ByteSource]] - degree 20, connects to 6 communities
-- [[Engineload()]] - degree 12, connects to 5 communities
+- [[ByteSource]] - degree 20, connects to 7 communities
+- [[Engineload()]] - degree 12, connects to 6 communities
 - [[ImportOptions]] - degree 11, connects to 5 communities
-- [[dot-read()_3]] - degree 10, connects to 5 communities
 - [[Importer]] - degree 11, connects to 4 communities
+- [[dot-read()_3]] - degree 10, connects to 4 communities

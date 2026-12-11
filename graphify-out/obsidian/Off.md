@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 107"
-location: "L171"
+community: "Community 4"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # Off
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:171](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:171)
+in [[look.ts]] · [apps/web/src/look.ts:192](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:192)
 
 ```text
 // ------------------------------------------------------------------------- what is switched off
@@ -33,4 +33,4 @@ export type Off = ReadonlySet<string>;
 - [[panels.tsx]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

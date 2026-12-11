@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "python/test_shapes.py"
 type: "code"
-community: "Community 69"
-location: "L379"
+community: "Community 32"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_32
 ---
 
 # whole()
@@ -14,43 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:379](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:379)
+in [[test_shapes.py]] · [python/test_shapes.py:52](vscode://file/C:/Users/3agamawy/fieldgeom/python/test_shapes.py:52)
 
-```cpp
-// Simulations a second when every toolpath is looked over, copied, and settled in full.
-double whole(fg::gpu::BrickEngine& engine, const Case& c, bool table,
-             std::span<const brick::Ball> body, std::vector<brick::Score>& scores, unsigned threads,
-             std::string& why) {
-  const fg::brep::Stand stand{c.table.solid.get(), {}};
-  fg::gpu::BrickEngine* const engines[] = {&engine};
-  // Another span than the one that is on the GPU.
-  const std::vector<brick::Pose> poses = c.poses;
-  std::vector<double> took;
-  for (int round = 0; round < 6; ++round) {
-    fg::gpu::ScoreReport report;
-    if (!fg::gpu::score(engines, std::span(&stand, table ? 1 : 0), body, poses, kTolerance, scores,
-                        threads, report, why)) {
-      return 0.0;
-    }
-    if (round != 0) {
-      took.push_back(report.seconds);
-    }
-  }
-  std::sort(took.begin(), took.end());
-  return static_cast<double>(scores.size()) / took[2];
-}
+```python
+def whole(text):
+    """A whole number of the file. "-0" keeps its sign, as the engine keeps it."""
+    return -0.0 if text.startswith("-") and text.strip("-0") == "" else int(text)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ball]] - `references` [EXTRACTED]
-- [[BrickEngine]] - `references` [EXTRACTED]
-- [[Case_2]] - `references` [EXTRACTED]
-- [[Score]] - `references` [EXTRACTED]
-- [[compare()_2]] - `calls` [EXTRACTED]
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
-- [[span_30]] - `references` [EXTRACTED]
-- [[string_103]] - `references` [EXTRACTED]
-- [[vector_112]] - `references` [EXTRACTED]
+- [[A whole number of the file. -0 keeps its sign, as the engine keeps it.]] - `rationale_for` [EXTRACTED]
+- [[rebuilt()]] - `indirect_call` [INFERRED]
+- [[test_shapes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_32

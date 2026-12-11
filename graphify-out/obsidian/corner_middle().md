@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 153"
-location: "L1329"
+community: "Community 151"
+location: "L1330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_151
 ---
 
 # corner_middle()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1329](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1329)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1330](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1330)
 
 ```cpp
 // The middle of the corners of a face, or false when it has none. Near the face, and on it when
@@ -52,9 +52,9 @@ bool corner_middle(const Model& m, std::uint32_t face, Vec3& out) {
 
 ## Connections
 - [[dot-found()]] - `calls` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_151

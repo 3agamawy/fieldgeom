@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L234"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::fit` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:234](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:234)
+`fg::brep::PatchExport::fit` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:231)
 
 ```cpp
   // The polynomial through 16 places, about `centre`, and how far from the patch it can be.
@@ -68,6 +68,6 @@ tags:
 - [[Cubic_1]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/panels.tsx"
 type: "code"
-community: "Community 107"
+community: "Community 4"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # Switches
@@ -25,4 +25,4 @@ interface Switches { off: Off; setOff: (off: Off) => void }
 - [[Off]] - `references` [EXTRACTED]
 - [[panels.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -48,13 +48,13 @@ struct Level {
 
 ## Connections
 - [[dot-Level()]] - `method` [EXTRACTED]
-- [[Array_11]] - `references` [EXTRACTED]
+- [[Array_13]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
 - [[block_2]] - `defines` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_tree()]] - `references` [EXTRACTED]
 - [[cells_3]] - `defines` [EXTRACTED]
-- [[face_31]] - `defines` [EXTRACTED]
+- [[face_33]] - `defines` [EXTRACTED]
 - [[face0_1]] - `defines` [EXTRACTED]
 - [[grow()_1]] - `references` [EXTRACTED]
 - [[place_10]] - `defines` [EXTRACTED]

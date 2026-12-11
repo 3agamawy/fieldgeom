@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU › The same test on an RTX 5070
+> [!quote] [[FORMULA_15|docs/reports/FORMULA.md]] › The formula of a design on the GPU › The same test on an RTX 5070
 > **Both methods, 2026-12-08**
 >
 > You ran the test again on that computer on 2026-12-08, now with both methods: "old" is bricks, "new"

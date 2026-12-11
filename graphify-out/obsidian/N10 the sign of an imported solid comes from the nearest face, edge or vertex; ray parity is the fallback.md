@@ -17,11 +17,11 @@ tags:
 **Why:** Local, exact for a valid shell, and uses the topology STEP states; winding numbers are global, approximate and slow
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | N9 | **An imported solid is one leaf whose value is the exact distance to its trimmed faces. It is not tessellated and not converted to a Boolean expression** | It is EXACT on both sides, where a Boolean expression is only a bound away from the surface, and every value keeps its face | Expensive after P2 |
 
-Open in VS Code: [docs/DECISIONS.md:122](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:122)
+Open in VS Code: [docs/DECISIONS.md:132](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:132)
 <!-- context:end -->
 
 ## Connections

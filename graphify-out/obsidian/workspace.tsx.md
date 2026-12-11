@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 505 lines
+File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 509 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
@@ -33,7 +34,7 @@ Opening comment:
 // One model on the screen: the picture, its controls, and what the engine says about a spot.
 ```
 
-> [!abstract]- Full source (505 lines)
+> [!abstract]- Full source (509 lines)
 > ```text
 > // One model on the screen: the picture, its controls, and what the engine says about a spot.
 > import { useEffect, useMemo, useRef, useState } from 'react';
@@ -41,7 +42,7 @@ Opening comment:
 >
 > import { CLOSED, api, finished } from './data.ts';
 > import type { FaceNumbers, JobStatus, Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
-> import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, faceLines, groupsOf, hidden, mm, niceStep, plane, point, readPoint, switchGroup, switchMember } from './look.ts';
+> import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, faceLines, groupsOf, hidden, mm, niceStep, plane, point, readPoint, sizeLines, switchGroup, switchMember } from './look.ts';
 > import type { Off } from './look.ts';
 > import { gpuLine } from './gpu.ts';
 > import type { GpuUse } from './gpu.ts';
@@ -152,7 +153,9 @@ Opening comment:
 >       {s.part && <tr><th>Part</th><td>{s.part}{s.occurrence && <span className="dim"> at {s.occurrence}</span>}</td></tr>}
 >       {s.node && <tr><th>Made by</th><td>{s.node.name || s.node.kind} <span className="dim">({s.node.kind}, node {s.node.id})</span></td></tr>}
 >       {s.feature && <tr><th>Feature</th><td>{s.feature.name || s.feature.kind} {s.feature.role}</td></tr>}
->       {spot.numbers && <tr><th>The face</th>
+>       {spot.numbers && sizeLines(spot.numbers).length > 0 && <tr><th>Sizes</th>
+>         <td id="shape-sizes">{sizeLines(spot.numbers).map((line, i) => <div key={i}>{line}</div>)}</td></tr>}
+>       {spot.numbers && faceLines(spot.numbers).length > 0 && <tr><th>{spot.numbers.shape ? 'The face, on the part' : 'The face'}</th>
 >         <td id="face-numbers">{faceLines(spot.numbers).map((line, i) => <div key={i}>{line}</div>)}</td></tr>}
 >       {s.closest && <tr><th>Nearest surface point</th><td className="mono">{point(s.closest)}</td></tr>}
 >       {step && <tr><th>From the spot before</th>
@@ -406,9 +409,11 @@ Opening comment:
 >         const p = patches[seen.patch];
 >         setChosen({ part: p?.part_index, face: p?.face, patch: seen.patch });
 >         say({ sample: s, what: 'On the surface', certain: true, within: s.value !== null && s.error_bound !== null ? Math.abs(s.value) + s.error_bound : undefined });
->         if (p?.part_index !== undefined) {
->           const numbers = await api.face(model, seen.patch);
->           setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+>         // The numbers of the face, of a file or of a shape of a design. A face that has none
+>         // (of a shape that is not a basic one) leaves the panel as it is.
+>         if (p?.part_index !== undefined || p?.node !== undefined) {
+>           const numbers = await api.face(model, seen.patch).catch(() => undefined);
+>           if (numbers) setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
 >         }
 >         return;
 >       }
@@ -424,10 +429,10 @@ Opening comment:
 >       const s = p.sample!;
 >       setChosen({ part: s.part_index, face: s.face?.index, patch: p.patch });
 >       say({ sample: s, what: p.cut ? 'On the cut, inside the material' : 'On the surface', certain: p.certain, within: p.within });
->       // The numbers of a face of the file, when they come, while this spot is still shown.
->       if (!p.cut && s.face && p.patch) {
->         const numbers = await api.face(model, p.patch);
->         setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+>       // The numbers of the face, when they come, while this spot is still shown.
+>       if (!p.cut && (s.face || s.node) && p.patch) {
+>         const numbers = await api.face(model, p.patch).catch(() => undefined);
+>         if (numbers) setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
 >       }
 >     } catch (e) {
 >       wrong(e);
@@ -545,7 +550,7 @@ Opening comment:
 
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
-- [[BOUND_1]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
 - [[CLOSED_2]] - `imports` [EXTRACTED]
 - [[Camera]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
@@ -566,7 +571,7 @@ Opening comment:
 - [[Pick]] - `imports` [EXTRACTED]
 - [[Progress]] - `imports` [EXTRACTED]
 - [[RIGHT]] - `imports` [EXTRACTED]
-- [[Readout()]] - `contains` [EXTRACTED]
+- [[Readout()_1]] - `contains` [EXTRACTED]
 - [[Report()]] - `imports` [EXTRACTED]
 - [[STATUS_10]] - `imports` [EXTRACTED]
 - [[Sample_3]] - `imports` [EXTRACTED]
@@ -598,15 +603,16 @@ Opening comment:
 - [[hidden()]] - `imports` [EXTRACTED]
 - [[kept_6]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
-- [[mm()]] - `imports` [EXTRACTED]
+- [[mm()_1]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `imports` [EXTRACTED]
 - [[opened()]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports_from` [EXTRACTED]
 - [[plane()]] - `imports` [EXTRACTED]
-- [[point()]] - `imports` [EXTRACTED]
+- [[point()_2]] - `imports` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
 - [[readPoint()]] - `imports` [EXTRACTED]
 - [[reason()]] - `contains` [EXTRACTED]
+- [[sizeLines()]] - `imports` [EXTRACTED]
 - [[switchGroup()]] - `imports` [EXTRACTED]
 - [[switchMember()]] - `imports` [EXTRACTED]
 - [[timing.ts]] - `imports_from` [EXTRACTED]

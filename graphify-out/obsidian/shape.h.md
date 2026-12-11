@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/graph/shape.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h) · 77 lines
+File [include/fieldgeom/graph/shape.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h) · 82 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
 
@@ -31,7 +32,7 @@ Opening comment:
 // graph's own format (docs/ARCHITECTURE.md, "Serialization"): there is no second one.
 //
 //   {
-//     "fieldgeom_shape": 1,                  the version of this layout
+//     "schema_version": 1,                   the version of this layout
 //     "units": "mm",
 //     "root": 4,                             the id of the node that is the shape
 //     "params": [
@@ -56,7 +57,7 @@ Opening comment:
 //       {"id": 1, "kind": "axis", "name": "hole axis", "args": [20, 15, 0, 0, 0, 1]}
 ```
 
-> [!abstract]- Full source (77 lines)
+> [!abstract]- Full source (82 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -65,7 +66,7 @@ Opening comment:
 > // graph's own format (docs/ARCHITECTURE.md, "Serialization"): there is no second one.
 > //
 > //   {
-> //     "fieldgeom_shape": 1,                  the version of this layout
+> //     "schema_version": 1,                   the version of this layout
 > //     "units": "mm",
 > //     "root": 4,                             the id of the node that is the shape
 > //     "params": [
@@ -102,6 +103,11 @@ Opening comment:
 > //
 > // Writing leaves out what is empty. Reading accepts the members of an object in any order, and
 > // refuses everything it does not know: a file is never half understood.
+> //
+> // Version 1 is frozen (docs/specs/SHAPE_FORMAT.md, docs/specs/shape_v1.schema.json). The first
+> // member was called "fieldgeom_shape" before the freeze: that spelling is still read, and never
+> // written. "profiles" and "revolves", and the kinds profile2d, revolve and sweep, are names that
+> // version 1 holds back: a file that uses one is refused.
 > #pragma once
 >
 > #include <cstdint>
@@ -145,20 +151,25 @@ Opening comment:
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
+- [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[fgmodel.cpp]] - `imports` [EXTRACTED]
+- [[field_apart_test.cpp]] - `imports` [EXTRACTED]
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 - [[oracle_test.cpp]] - `imports` [EXTRACTED]
+- [[patch_id_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
+- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[string_view_38]] - `imports` [EXTRACTED]
+- [[shape_v1_test.cpp]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[string_view_40]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_344

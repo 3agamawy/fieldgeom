@@ -18,7 +18,7 @@ tags:
 
 ```cpp
 std::uint32_t PatchTable::index(const eval::PatchId& p) {
-  const auto [it, fresh] = index_.try_emplace({p.node, p.face, p.instance}, 0U);
+  const auto [it, fresh] = index_.try_emplace({p.node(), p.face(), p.instance()}, 0U);
   if (fresh) {
     list_.push_back(p);
     it->second = static_cast<std::uint32_t>(list_.size());
@@ -29,9 +29,12 @@ std::uint32_t PatchTable::index(const eval::PatchId& p) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-face()_5]] - `calls` [INFERRED]
+- [[dot-instance()]] - `calls` [INFERRED]
+- [[dot-node()_1]] - `calls` [INFERRED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchTable]] - `method` [EXTRACTED]
-- [[uint32_t_68]] - `references` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

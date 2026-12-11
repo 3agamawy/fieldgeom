@@ -43,6 +43,6 @@ struct DistanceClass {
 - [[inside_3]] - `defines` [EXTRACTED]
 - [[lipschitz]] - `defines` [EXTRACTED]
 - [[no_promise()]] - `references` [EXTRACTED]
-- [[outside_2]] - `defines` [EXTRACTED]
+- [[outside_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

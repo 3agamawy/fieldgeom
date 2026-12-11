@@ -24,7 +24,7 @@ tags:
 > - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
 >   from the store, and a large output can be fetched in pieces.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1225](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1225)
+Open in VS Code: [docs/ARCHITECTURE.md:1248](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1248)
 <!-- context:end -->
 
 ## Connections

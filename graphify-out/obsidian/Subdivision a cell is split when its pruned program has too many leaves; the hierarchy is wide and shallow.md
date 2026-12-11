@@ -22,7 +22,7 @@ tags:
 > 8 x 8 x 8) because that is what maps to a GPU (Keeter 2020, Barbier 2025). Cells that are certainly
 > inside or certainly outside keep only their range.
 
-Open in VS Code: [docs/ARCHITECTURE.md:929](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:929)
+Open in VS Code: [docs/ARCHITECTURE.md:939](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:939)
 <!-- context:end -->
 
 ## Connections

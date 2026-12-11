@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L47"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::SignBy` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:47)
+`fg::brep::SignBy` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:48)
 
 ```cpp
 // How the sign of a result was found.
@@ -30,8 +30,8 @@ enum class SignBy : std::uint8_t {
 
 ## Connections
 - [[FaceSetSample]] - `references` [EXTRACTED]
-- [[Features_6]] - `case_of` [EXTRACTED]
-- [[None_2]] - `case_of` [EXTRACTED]
+- [[Features_4]] - `case_of` [EXTRACTED]
+- [[None_3]] - `case_of` [EXTRACTED]
 - [[Rays]] - `case_of` [EXTRACTED]
 - [[Surface_16]] - `case_of` [EXTRACTED]
 - [[Walk_2]] - `case_of` [EXTRACTED]

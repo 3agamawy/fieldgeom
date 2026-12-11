@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L138"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::Stretch2` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:138)
+`fg::brep::PatchExport::Stretch2` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:139](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:139)
 
 ```cpp
   struct Stretch2 {
@@ -28,7 +28,7 @@ tags:
 - [[PatchExport]] - `contains` [EXTRACTED]
 - [[u0_3]] - `defines` [EXTRACTED]
 - [[u1_2]] - `defines` [EXTRACTED]
-- [[v0_6]] - `defines` [EXTRACTED]
-- [[v1_6]] - `defines` [EXTRACTED]
+- [[v0_5]] - `defines` [EXTRACTED]
+- [[v1_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

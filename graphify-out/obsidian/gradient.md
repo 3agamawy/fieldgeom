@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
 community: "Community 118"
-location: "L51"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:51)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:49)
 
 ```cpp
   double value = 0.0;        // field value in mm, negative inside

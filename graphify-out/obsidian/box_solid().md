@@ -63,7 +63,7 @@ def box_solid(name, lo, hi):
 - [[dot-e()]] - `calls` [INFERRED]
 - [[dot-f()]] - `calls` [INFERRED]
 - [[dot-line()_2]] - `calls` [INFERRED]
-- [[dot-plane()]] - `calls` [INFERRED]
+- [[dot-plane()_1]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
 - [[Solid_3]] - `calls` [EXTRACTED]
 - [[box_void_solid()]] - `calls` [EXTRACTED]

@@ -25,10 +25,10 @@ Where its members come from:
 - [[bound_mm]] - code - bench/harness.h
 - [[error_mm]] - code - bench/harness.h
 - [[metrics]] - code - bench/harness.h
+- [[name_28]] - code - bench/harness.h
 - [[name_29]] - code - bench/harness.h
-- [[name_30]] - code - bench/harness.h
 - [[no_accuracy_reason]] - code - bench/harness.h
-- [[optional_1]] - code
+- [[optional_3]] - code
 - [[repetitions_1]] - code - bench/harness.h
 - [[seconds_median]] - code - bench/harness.h
 - [[seconds_min]] - code - bench/harness.h
@@ -45,12 +45,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 256]]
-- 4 edges to [[_COMMUNITY_Community 294]]
+- 5 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 304]]
 - 1 edge to [[_COMMUNITY_Community 355]]
 - 1 edge to [[_COMMUNITY_Community 365]]
 - 1 edge to [[_COMMUNITY_Community 266]]
-- 1 edge to [[_COMMUNITY_Community 184]]
 
 ## Top bridge nodes
 - [[Context]] - degree 12, connects to 3 communities

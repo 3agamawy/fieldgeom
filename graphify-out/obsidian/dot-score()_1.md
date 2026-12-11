@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 65"
-location: "L871"
+location: "L872"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:871](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:871)
+`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:872](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:872)
 
 ```text
   bool score(std::span<const Ball> body, const Poses& poses, float tolerance,
@@ -98,7 +98,7 @@ tags:
         run_.check(cudaGetLastError());
         run_.check(cudaDeviceSynchronize());
 ```
-*… 23 more lines: [src/gpu/brick_engine.cu:871-973](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:871)*
+*… 23 more lines: [src/gpu/brick_engine.cu:872-974](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:872)*
 <!-- context:end -->
 
 ## Connections
@@ -108,7 +108,7 @@ tags:
 - [[dot-in_pieces()]] - `calls` [EXTRACTED]
 - [[dot-none_again()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
-- [[dot-put()_4]] - `calls` [INFERRED]
+- [[dot-put()_5]] - `calls` [INFERRED]
 - [[dot-score_of()]] - `calls` [EXTRACTED]
 - [[dot-solids()_1]] - `calls` [EXTRACTED]
 - [[dot-use()_6]] - `calls` [EXTRACTED]
@@ -116,18 +116,17 @@ tags:
 - [[Ball]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Poses_2]] - `references` [EXTRACTED]
+- [[Poses_5]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
-- [[TEST()_29]] - `calls` [INFERRED]
+- [[TEST()_34]] - `calls` [INFERRED]
 - [[TakePoses]] - `references` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
-- [[merge()]] - `calls` [INFERRED]
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
-- [[since()_5]] - `calls` [EXTRACTED]
-- [[span_29]] - `references` [EXTRACTED]
-- [[string_102]] - `references` [EXTRACTED]
+- [[since()_6]] - `calls` [EXTRACTED]
+- [[span_34]] - `references` [EXTRACTED]
+- [[string_106]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
-- [[vector_110]] - `references` [EXTRACTED]
+- [[vector_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_65

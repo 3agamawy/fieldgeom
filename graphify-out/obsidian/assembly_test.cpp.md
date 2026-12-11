@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/assembly_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp) · 516 lines
+File [tests/assembly_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp) · 519 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `a56fe08aa` · Assemblies: a solid that is certainly farther is not asked
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
@@ -35,7 +36,7 @@ Opening comment:
 // true distance to the assembly.
 ```
 
-> [!abstract]- Full source (516 lines)
+> [!abstract]- Full source (519 lines)
 > ```cpp
 > // Tests for an import as one field (docs/specs/P2.md, section 2.2 step 9, criteria 12 and 18): a
 > // part that is used many times is stored once, every placement is right, a result names its
@@ -213,8 +214,7 @@ Opening comment:
 >     }
 >     std::vector<std::string> got;
 >     for (const fg::compile::Leaf& leaf : scene->program->leaves) {
->       const PatchInfo info =
->           fg::api::describe(*scene, fg::eval::PatchId{leaf.source.v, 0, leaf.instance});
+>       const PatchInfo info = fg::api::describe(*scene, fg::compile::patch_of(leaf, 0));
 >       ASSERT_TRUE(info.known);
 >       EXPECT_EQ(info.root, scene->import.assembly.roots.at(0));
 >       got.push_back(scene->import.parts[info.part].name + " at " +
@@ -341,8 +341,12 @@ Opening comment:
 >   }
 >   EXPECT_GT(faces, 400);
 >   // A patch of another scene is not known here.
->   EXPECT_FALSE(fg::api::describe(*scene, fg::eval::PatchId{987654, 0, 0}).known);
->   EXPECT_FALSE(fg::api::describe(*scene, fg::eval::PatchId{scene->root.v, 0, 77}).known);
+>   EXPECT_FALSE(
+>       fg::api::describe(*scene, fg::eval::PatchId{fg::SurfaceRole::ImportedFace, 987654, 0, 0})
+>           .known);
+>   EXPECT_FALSE(fg::api::describe(
+>                    *scene, fg::eval::PatchId{fg::SurfaceRole::ImportedFace, scene->root.v, 0, 77})
+>                    .known);
 > }
 >
 > // ----------------------------------------------------------------- what cannot be answered
@@ -559,8 +563,8 @@ Opening comment:
 ## Connections
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[RefPart]] - `contains` [EXTRACTED]
-- [[ScenePtr]] - `contains` [EXTRACTED]
-- [[TEST()_35]] - `contains` [EXTRACTED]
+- [[ScenePtr_3]] - `contains` [EXTRACTED]
+- [[TEST()_41]] - `contains` [EXTRACTED]
 - [[Truth]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_points()]] - `contains` [EXTRACTED]
@@ -578,9 +582,9 @@ Opening comment:
 - [[reference()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[scene_of()]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 - [[tower()]] - `contains` [EXTRACTED]
 - [[truth()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

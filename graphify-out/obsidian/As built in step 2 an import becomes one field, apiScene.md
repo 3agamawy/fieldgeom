@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 172"
+community: "Community 183"
 location: "L568"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_172
+  - community/Community_183
 ---
 
 # As built in step 2: an import becomes one field, api::Scene
@@ -32,11 +32,11 @@ tags:
 > node, and the root is the union of the root components. `describe(scene, patch)` turns a `PatchId`
 > back into part, solid, face and the path of occurrences. Nothing is dropped in silence:
 
-Open in VS Code: [docs/ARCHITECTURE.md:592](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:592)
+Open in VS Code: [docs/ARCHITECTURE.md:602](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:602)
 <!-- context:end -->
 
 ## Connections
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - `references` [INFERRED]
 - [[Scene]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_172
+#graphify/concept #graphify/INFERRED #community/Community_183

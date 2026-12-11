@@ -24,7 +24,7 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1382](vscode://file/C:/User
 ## Connections
 - [[dot-box()_2]] - `calls` [EXTRACTED]
 - [[dot-distance()_1]] - `calls` [EXTRACTED]
-- [[dot-model()_1]] - `calls` [EXTRACTED]
+- [[dot-model()_2]] - `calls` [EXTRACTED]
 - [[Frustum]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_242

@@ -22,6 +22,6 @@ in [[interval_test.cpp]] · [tests/interval_test.cpp:61](vscode://file/C:/Users/
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `defines` [EXTRACTED]
+- [[Exact_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

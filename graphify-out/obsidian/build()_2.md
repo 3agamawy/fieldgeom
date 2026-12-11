@@ -1,12 +1,12 @@
 ---
-source_file: "tools/race.py"
+source_file: "python/examples/block_with_hole.py"
 type: "code"
-community: "Community 68"
-location: "L68"
+community: "Community 47"
+location: "L13"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_68
+  - graphify/INFERRED
+  - community/Community_47
 ---
 
 # build()
@@ -14,21 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[race.py]] · [tools/race.py:68](vscode://file/C:/Users/3agamawy/fieldgeom/tools/race.py:68)
+in [[block_with_hole.py]] · [python/examples/block_with_hole.py:13](vscode://file/C:/Users/3agamawy/fieldgeom/python/examples/block_with_hole.py:13)
 
 ```python
-    def build(i):
-        n = nodes[i]
-        a = [params[x["param"]] if isinstance(x, dict) else x for x in n.get("args", [])]
-        shapes = [build(j) for j in n.get("inputs", [])]
-        if n["kind"] in ("union", "difference", "intersection"):
-            return join(n["kind"], shapes)
-        return make(n["kind"], a, shapes)
+def build():
+    d = shapes.Design()
+    hole = d.param("hole_diameter", 10)
+    block = d.box(40, 30, 12, name="block")
+    drill = d.cylinder(hole, 20, name="drill")
+    return d, d.difference(block, drill, name="block with hole")
 ```
 <!-- context:end -->
 
 ## Connections
-- [[build()_2]] - `calls` [EXTRACTED]
-- [[walk()_2]] - `contains` [EXTRACTED]
+- [[dot-box()_5]] - `calls` [INFERRED]
+- [[dot-cylinder()]] - `calls` [INFERRED]
+- [[dot-difference()]] - `calls` [INFERRED]
+- [[dot-param()_1]] - `calls` [INFERRED]
+- [[Design_2]] - `calls` [EXTRACTED]
+- [[block_with_hole.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/INFERRED #community/Community_47

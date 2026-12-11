@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 106"
+community: "Community 259"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_259
 ---
 
 # CurveT
@@ -44,23 +44,23 @@ struct CurveT {
 - [[PartsT]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[err]] - `defines` [EXTRACTED]
+- [[err_2]] - `defines` [EXTRACTED]
 - [[fat]] - `defines` [EXTRACTED]
 - [[flags]] - `defines` [EXTRACTED]
-- [[hi]] - `defines` [EXTRACTED]
-- [[kind_8]] - `defines` [EXTRACTED]
+- [[hi_12]] - `defines` [EXTRACTED]
+- [[kind_16]] - `defines` [EXTRACTED]
 - [[len]] - `defines` [EXTRACTED]
-- [[lo]] - `defines` [EXTRACTED]
+- [[lo_13]] - `defines` [EXTRACTED]
 - [[n0]] - `defines` [EXTRACTED]
 - [[n1]] - `defines` [EXTRACTED]
 - [[near_to()]] - `references` [EXTRACTED]
-- [[o]] - `defines` [EXTRACTED]
-- [[off_1]] - `defines` [EXTRACTED]
-- [[radius]] - `defines` [EXTRACTED]
+- [[o_2]] - `defines` [EXTRACTED]
+- [[off_5]] - `defines` [EXTRACTED]
+- [[radius_3]] - `defines` [EXTRACTED]
 - [[span()]] - `references` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
-- [[v0]] - `defines` [EXTRACTED]
-- [[v1]] - `defines` [EXTRACTED]
-- [[z]] - `defines` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[v0_4]] - `defines` [EXTRACTED]
+- [[v1_4]] - `defines` [EXTRACTED]
+- [[z_9]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_259

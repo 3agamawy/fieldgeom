@@ -18,8 +18,8 @@ Where its members come from:
 - [[Impl_2]] - code
 - [[Memory]] - code - include/fieldgeom/boundary/table.h
 - [[Memory_6]] - code
-- [[build()_1]] - code - src/boundary/table.cpp
-- [[unique_ptr_10]] - code
+- [[build()]] - code - src/boundary/table.cpp
+- [[unique_ptr_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +30,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 139]]
 - 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[build()_1]] - degree 6, connects to 4 communities
+- [[build()]] - degree 6, connects to 4 communities
 - [[Memory]] - degree 4, connects to 1 community

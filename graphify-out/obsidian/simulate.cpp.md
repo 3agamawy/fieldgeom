@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/simulate.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/simulate.cpp) · 357 lines
+File [apps/fg/simulate.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/simulate.cpp) · 359 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 
-> [!abstract]- Full source (357 lines)
+> [!abstract]- Full source (359 lines)
 > ```cpp
 > #include "simulate.h"
 >
@@ -320,8 +321,10 @@ Recent commits:
 >           const brick::Pose& p = motions->poses[s.pose];
 >           w.key("near").text(names[m.what]);
 >           w.key("with").text(s.ball >= body.holder ? "holder" : "tool");
->           w.key("node").count(m.patch.node);
->           w.key("face").count(m.patch.face);
+>           w.key("node").count(m.patch.node());
+>           w.key("face").count(m.patch.face());
+>           w.key("provenance");
+>           api::patch_json(m.patch, w);
 >           w.key("tip").begin_array(true).number(p.x).number(p.y).number(p.z).end_array();
 >         }
 >         w.key("cuts_in").count(s.gouging);
@@ -398,15 +401,15 @@ Recent commits:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[list()]] - `contains` [EXTRACTED]
-- [[number()_8]] - `contains` [EXTRACTED]
+- [[number()_9]] - `contains` [EXTRACTED]
 - [[number_or()]] - `contains` [EXTRACTED]
 - [[numbers()]] - `contains` [EXTRACTED]
 - [[place_of()]] - `contains` [EXTRACTED]
 - [[pose_of()]] - `contains` [EXTRACTED]
 - [[simulate()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[text_of()_4]] - `contains` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[text_of()_5]] - `contains` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

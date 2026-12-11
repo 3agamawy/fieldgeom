@@ -22,10 +22,10 @@ Where its members come from:
 - [[max_cells]] - code - include/fieldgeom/mesh/surface.h
 - [[on_round]] - code - include/fieldgeom/mesh/surface.h
 - [[picture_every]] - code - include/fieldgeom/mesh/surface.h
-- [[since()_2]] - code - src/mesh/surface.cpp
-- [[time_point_2]] - code
+- [[since()_3]] - code - src/mesh/surface.cpp
+- [[time_point_3]] - code
 - [[tolerance_3]] - code - include/fieldgeom/mesh/surface.h
-- [[uint32_t_45]] - code
+- [[uint32_t_49]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,8 +39,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 211]]
 - 2 edges to [[_COMMUNITY_Community 90]]
 - 2 edges to [[_COMMUNITY_Community 309]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 121]]
@@ -51,5 +51,5 @@ SORT file.name ASC
 - [[extract()]] - degree 10, connects to 6 communities
 - [[SurfaceOptions]] - degree 13, connects to 4 communities
 - [[dot-Builder()_2]] - degree 7, connects to 4 communities
-- [[since()_2]] - degree 5, connects to 3 communities
-- [[uint32_t_45]] - degree 2, connects to 1 community
+- [[since()_3]] - degree 5, connects to 3 communities
+- [[uint32_t_49]] - degree 2, connects to 1 community

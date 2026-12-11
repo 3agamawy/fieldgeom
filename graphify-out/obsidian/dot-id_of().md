@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L110"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:110)
+in [[service_test.cpp]] · [tests/service_test.cpp:111](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:111)
 
 ```cpp
   static std::string id_of(const std::string& answer) {
@@ -31,6 +31,6 @@ in [[service_test.cpp]] · [tests/service_test.cpp:110](vscode://file/C:/Users/3
 - [[TEST()_11]] - `calls` [INFERRED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
 - [[parse()]] - `calls` [EXTRACTED]
-- [[string_92]] - `references` [EXTRACTED]
+- [[string_94]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

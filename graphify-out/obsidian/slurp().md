@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L34"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:34)
+in [[service_test.cpp]] · [tests/service_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:35)
 
 ```cpp
 std::string slurp(const std::string& path) {
@@ -25,8 +25,9 @@ std::string slurp(const std::string& path) {
 <!-- context:end -->
 
 ## Connections
+- [[TEST_F()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 - [[step()]] - `calls` [EXTRACTED]
-- [[string_92]] - `references` [EXTRACTED]
+- [[string_94]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

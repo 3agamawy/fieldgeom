@@ -126,6 +126,6 @@ class Parser {
 - [[size_t_4]] - `references` [EXTRACTED]
 - [[string_view_7]] - `references` [EXTRACTED]
 - [[text_]] - `defines` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

@@ -22,7 +22,7 @@ Where its members come from:
 - [[dot-grow()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-ok()]] - code - src/brep/bricks_build.cpp
 - [[dot-operator=()]] - code - src/brep/bricks_build.cpp
-- [[dot-put()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-put()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-read()_1]] - code - src/brep/bricks_build.cpp
 - [[dot-resize()]] - code - src/brep/bricks_build.cpp
 - [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
@@ -40,9 +40,9 @@ Where its members come from:
 - [[round__1]] - code - src/brep/bricks_build.cpp
 - [[start_]] - code - src/brep/bricks_build.cpp
 - [[stop_]] - code - src/brep/bricks_build.cpp
-- [[string_64]] - code
-- [[thread_1]] - code
-- [[uint64_t_22]] - code
+- [[string_61]] - code
+- [[thread]] - code
+- [[uint64_t_24]] - code
 - [[v_]] - code - src/brep/bricks_build.cpp
 - [[vector_60]] - code
 - [[why__2]] - code - src/brep/bricks_build.cpp
@@ -58,9 +58,10 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_Community 44]]
 - 6 edges to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
 - [[OnThreads]] - degree 30, connects to 3 communities

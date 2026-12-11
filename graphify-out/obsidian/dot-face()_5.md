@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
-community: "Community 122"
-location: "L527"
+community: "Community 57"
+location: "L120"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_122
+  - graphify/INFERRED
+  - community/Community_57
 ---
 
 # .face()
@@ -14,39 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::face` · in [[service.cpp]] · [apps/service/service.cpp:527](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:527)
+`fg::PatchId::face` · in [[patch_id.h]] · [include/fieldgeom/core/patch_id.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/patch_id.h:120)
 
 ```cpp
-  // The numbers of a face that results name, by its number there (plans/VIEWER_FIXES.md, item 10).
-  static std::string face(Model& m, const Request& q) {
-    const std::shared_ptr<const api::Scene> scene = m.solid();
-    std::size_t number = 0;
-    const std::string text = q.get_param_value("patch");
-    const auto [end, error] = std::from_chars(text.data(), text.data() + text.size(), number);
-    if (error != std::errc{} || end != text.data() + text.size() || number == 0) {
-      throw Refused(400, "patch is not the number of a face");
-    }
-    eval::PatchId patch;
-    {
-      const std::lock_guard<std::mutex> lock(m.mutex);
-      if (number > m.table.list().size()) throw Refused(404, "no result has named that face yet");
-      patch = m.table.list()[number - 1];
-    }
-    JsonWriter w;
-    if (!face_json(*scene, patch, w)) throw Refused(404, "that face is not a face of the file");
-    return w.take();
-  }
+  constexpr std::uint32_t face() const { return parent_a(); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-routes()]] - `calls` [EXTRACTED]
-- [[JsonWriter]] - `references` [INFERRED]
-- [[Model_2]] - `references` [EXTRACTED]
-- [[Request]] - `references` [EXTRACTED]
-- [[face_json()]] - `calls` [INFERRED]
-- [[impl_]] - `method` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[dot-key()_2]] - `calls` [INFERRED]
+- [[dot-parent_a()]] - `calls` [EXTRACTED]
+- [[dot-write()_2]] - `calls` [INFERRED]
+- [[PatchId]] - `method` [EXTRACTED]
+- [[PatchTableindex()]] - `calls` [INFERRED]
+- [[compare()_3]] - `calls` [INFERRED]
+- [[describe()_3]] - `calls` [INFERRED]
+- [[design_face_json()]] - `calls` [INFERRED]
+- [[feature_json()]] - `calls` [INFERRED]
+- [[key()]] - `calls` [INFERRED]
+- [[name()]] - `calls` [INFERRED]
+- [[patch_json()]] - `calls` [INFERRED]
+- [[put_face()]] - `calls` [INFERRED]
+- [[same_face()]] - `calls` [INFERRED]
+- [[sample_json()]] - `calls` [INFERRED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[write_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/INFERRED #community/Community_57

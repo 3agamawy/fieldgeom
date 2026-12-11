@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/features.cpp"
+source_file: "python/test_shapes.py"
 type: "code"
-community: "Community 53"
-location: "L22"
+community: "Community 32"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_32
 ---
 
 # text_of()
@@ -14,20 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:22)
+in [[test_shapes.py]] · [python/test_shapes.py:37](vscode://file/C:/Users/3agamawy/fieldgeom/python/test_shapes.py:37)
 
-```cpp
-std::string text_of(double v) {
-  char buffer[40];
-  const auto end = std::to_chars(buffer, buffer + sizeof buffer, v).ptr;
-  return std::string(buffer, end);
-}
+```python
+def text_of(design, root):
+    text = design.to_json(root)
+    written.append(text)
+    return text
 ```
 <!-- context:end -->
 
 ## Connections
-- [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_97]] - `references` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[rebuilt()]] - `calls` [EXTRACTED]
+- [[test_shapes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_32

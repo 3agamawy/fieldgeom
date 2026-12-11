@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 84"
+community: "Community 280"
 location: "L88"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_280
 ---
 
 # Step 1 done: fg inspect, fg view and the engine API
@@ -21,9 +21,11 @@ tags:
 >   ([[reportsSTEP4|step 4]]). A bound becomes a certified distance only through a witness
 >   check ([[docsARCHITECTURE|architecture]], section 6.2). For parts designed here the distance
 >   is exact at all 6,000 test points of four designs, where the plain formula was exact at 4,412 to
->   5,938 ([[DESIGNS|designs]]).
-> - *Planned / Roadmap (Modelled, not yet measured):* rounding with a chosen direction on the GPU
->   itself (#3), interval gradients (#18), the exact distance through every Boolean cut, offsets
+>   5,938 ([[DESIGNS|designs]]). Rounding with a chosen direction is behind one
+>   header for the processor and the GPU: of 1,000,000 seeded ranges per operation and number type,
+>   none fails to hold the exact result on either (#3, [[reportsSTEPS_1_TO_7|report]]).
+> - *Planned / Roadmap (Modelled, not yet measured):* the engine's GPU kernels using that header,
+>   with interval gradients (#18) and the exact distance through every Boolean cut, offsets
 >   included (#19), and scan read-outs split by status (#9).
 
 Open in VS Code: [README.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:88)
@@ -36,4 +38,4 @@ Open in VS Code: [README.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/README
 - [[reportsP1]] - `references` [EXTRACTED]
 - [[view()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_84
+#graphify/concept #graphify/EXTRACTED #community/Community_280

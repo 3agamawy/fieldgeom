@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "tools/check_shape_schema.py"
 type: "code"
-community: "Community 177"
-location: "L450"
+community: "Community 109"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_109
 ---
 
 # same()
@@ -14,29 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:450)
+in [[check_shape_schema.py]] · [tools/check_shape_schema.py:77](vscode://file/C:/Users/3agamawy/fieldgeom/tools/check_shape_schema.py:77)
 
-```cpp
-bool same(const Model& a, const Model& b) {
-  for (std::size_t f = 0; f < a.faces.size(); ++f) {
-    for (std::size_t l = 0; l < a.faces[f].loops.size(); ++l) {
-      const std::vector<CoEdge>& x = a.faces[f].loops[l].coedges;
-      const std::vector<CoEdge>& y = b.faces[f].loops[l].coedges;
-      for (std::size_t i = 0; i < x.size(); ++i) {
-        if (x[i].edge != y[i].edge || x[i].reversed != y[i].reversed) {
-          return false;
-        }
-      }
-    }
-  }
-  return true;
-}
+```python
+def same(a, b):
+    """Equal as JSON: true is not 1."""
+    if isinstance(a, bool) or isinstance(b, bool):
+        return isinstance(a, bool) and isinstance(b, bool) and a == b
+    return a == b
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model_13]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
-- [[shell_test.cpp]] - `contains` [EXTRACTED]
+- [[Equal as JSON true is not 1.]] - `rationale_for` [EXTRACTED]
+- [[check_shape_schema.py]] - `contains` [EXTRACTED]
+- [[faults()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_109

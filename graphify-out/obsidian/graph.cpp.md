@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp) · 439 lines
+File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp) · 449 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `563f9c527` · graph: the field graph with distance classes and validation
@@ -28,7 +29,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (439 lines)
+> [!abstract]- Full source (449 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/graph/graph.h"
@@ -368,6 +369,16 @@ Opening comment:
 >
 > DistanceClass Graph::classify(NodeId id) const { return Classifier(*this).of(id); }
 >
+> std::vector<Diagnostic> Graph::check_nodes() const {
+>   std::vector<Diagnostic> out;
+>   for (const Node& n : nodes_) {
+>     for (Diagnostic& d : check_node(*this, n)) {
+>       out.push_back(std::move(d));
+>     }
+>   }
+>   return out;
+> }
+>
 > std::vector<Diagnostic> Graph::validate(NodeId root) const {
 >   std::vector<Diagnostic> out;
 >   const Node* top = find(root);
@@ -478,6 +489,7 @@ Opening comment:
 - [[Graphadd()]] - `contains` [EXTRACTED]
 - [[Graphadd_face_set()]] - `contains` [EXTRACTED]
 - [[Graphadd_param()]] - `contains` [EXTRACTED]
+- [[Graphcheck_nodes()]] - `contains` [EXTRACTED]
 - [[Graphclassify()]] - `contains` [EXTRACTED]
 - [[Graphfind()]] - `contains` [EXTRACTED]
 - [[Graphfind_param()]] - `contains` [EXTRACTED]
@@ -491,14 +503,14 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[check_node()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[describe()_3]] - `contains` [EXTRACTED]
+- [[describe()_2]] - `contains` [EXTRACTED]
 - [[error()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[info()]] - `contains` [EXTRACTED]
 - [[is_boolean()]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[no_promise()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

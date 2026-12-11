@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 184"
+community: "Community 280"
 location: "L224"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_184
+  - community/Community_280
 ---
 
 # Trying it: fg inspect and fg view on a generated test model; exit codes 0, 2 and 1
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|
 > | **P0** | **Foundation.** Repository, build, test runner, benchmark harness | done |
 
-Open in VS Code: [README.md:427](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:427)
+Open in VS Code: [README.md:440](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:440)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [README.md:427](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[gen_step_fixtures.py]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_184
+#graphify/concept #graphify/INFERRED #community/Community_280

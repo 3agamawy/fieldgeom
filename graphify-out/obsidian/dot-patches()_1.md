@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 65"
-location: "L1012"
+location: "L1013"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::patches` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1012](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1012)
+`fg::gpu::Engine::patches` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1013](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1013)
 
 ```text
   brep::brick::Patches patches(const brep::brick::Tables& t) {
@@ -32,7 +32,7 @@ tags:
 ## Connections
 - [[dot-load()_3]] - `calls` [EXTRACTED]
 - [[dot-make()_1]] - `calls` [EXTRACTED]
-- [[dot-put()_4]] - `calls` [INFERRED]
+- [[dot-put()_5]] - `calls` [INFERRED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
 - [[Tables_5]] - `references` [EXTRACTED]

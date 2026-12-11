@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 125"
+community: "Community 372"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_372
 ---
 
 # XDiag
@@ -28,12 +28,12 @@ struct XDiag {
 
 ## Connections
 - [[XFile]] - `references` [EXTRACTED]
-- [[code_1]] - `defines` [EXTRACTED]
-- [[id_3]] - `defines` [EXTRACTED]
-- [[line_1]] - `defines` [EXTRACTED]
-- [[n_1]] - `defines` [EXTRACTED]
+- [[code_5]] - `defines` [EXTRACTED]
+- [[id_16]] - `defines` [EXTRACTED]
+- [[line_5]] - `defines` [EXTRACTED]
+- [[n_6]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[uint32_t_58]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_372

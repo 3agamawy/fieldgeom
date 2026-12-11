@@ -17,7 +17,7 @@ Where its members come from:
 - [[AnAddressToListenOnIsServedWithTheKeyOnly]] - code
 - [[EveryAddressAtOnceIsNotTaken]] - code
 - [[ServiceListen]] - code
-- [[TEST()_23]] - code - tests/service_test.cpp
+- [[TEST()_27]] - code - tests/service_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[TEST()_23]] - degree 4, connects to 1 community
+- [[TEST()_27]] - degree 4, connects to 1 community

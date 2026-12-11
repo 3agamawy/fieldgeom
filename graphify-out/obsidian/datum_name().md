@@ -38,7 +38,7 @@ std::string_view datum_name(DatumKind k) {
 - [[DatumKind]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[string_view_29]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [INFERRED]
+- [[to_json()_1]] - `calls` [INFERRED]
 - [[validate()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

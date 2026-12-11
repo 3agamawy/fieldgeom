@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 221"
-location: "L125"
+community: "Community 306"
+location: "L1534"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_306
 ---
 
 # faces_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:125](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:125)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1534](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1534)
 
 ```cpp
-  mutable std::shared_ptr<eval::Evaluator> faces_;
+  std::vector<const PatchFace*> faces_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DesignEvaluator]] - `defines` [EXTRACTED]
+- [[CrossingSearch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_306

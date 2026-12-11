@@ -98,7 +98,7 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
     if (std::isfinite(lo) && std::isfinite(hi)) {
       s.status = Status::Certified;
 ```
-*… 14 more lines: [src/eval/reference.cpp:232-325](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:232)*
+*… 13 more lines: [src/eval/reference.cpp:232-324](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:232)*
 <!-- context:end -->
 
 ## Connections
@@ -116,7 +116,7 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 - [[farther()]] - `calls` [EXTRACTED]
 - [[only_unions()]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_7]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

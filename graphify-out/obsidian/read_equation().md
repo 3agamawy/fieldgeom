@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L488"
+location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:488](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:488)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:498](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:498)
 
 ```cpp
 bool read_equation(std::string_view text, Model& out, std::string& why) {
@@ -73,12 +73,12 @@ bool read_equation(std::string_view text, Model& out, std::string& why) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[TEST()_9]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]
 - [[read_face()]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
-- [[string_view_16]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

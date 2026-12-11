@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 65"
-location: "L781"
+location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::swap` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:781](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:781)
+`fg::gpu::Engine::swap` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:782](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:782)
 
 ```text
   bool swap(const brep::Bricks& part, std::string& why) override {
@@ -40,11 +40,11 @@ tags:
 ## Connections
 - [[dot-empty()_1]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
-- [[dot-put()_4]] - `calls` [INFERRED]
+- [[dot-put()_5]] - `calls` [INFERRED]
 - [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[string_102]] - `references` [EXTRACTED]
+- [[string_106]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_65

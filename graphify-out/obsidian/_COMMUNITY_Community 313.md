@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 313
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[18. Interval-valued gradients for topological certification]] - document - docs/ROADMAP.md
-- [[19. Exact Euclidean distance through Boolean cuts, by intersection-curve witnesses]] - document - docs/ROADMAP.md
-- [[20, the rest. Composable Python layer geometry as code]] - document - docs/ROADMAP.md
-- [[M4. Continuous 5-axis swept volumes]] - document - docs/ROADMAP.md
-- [[M5. Curve tracing and 3D constant engagement]] - document - docs/ROADMAP.md
-- [[M6. Accessibility and sequencing]] - document - docs/ROADMAP.md
-- [[M7. CAD modelling layer]] - document - docs/ROADMAP.md
-- [[Phase 3 deeper engine]] - document - docs/ROADMAP.md
+- [[dot-Reference()]] - code - src/eval/reference.cpp
+- [[dot-eval()_5]] - code - src/eval/reference.cpp
+- [[Reference]] - code - src/eval/reference.cpp
+- [[Sample_22]] - code
+- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
+- [[program_]] - code - src/eval/reference.cpp
+- [[shared_ptr_24]] - code
+- [[span_26]] - code
+- [[threads__4]] - code - src/eval/reference.cpp
+- [[unique_ptr_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 292]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 
 ## Top bridge nodes
-- [[Phase 3 deeper engine]] - degree 8, connects to 1 community
-- [[19. Exact Euclidean distance through Boolean cuts, by intersection-curve witnesses]] - degree 2, connects to 1 community
+- [[Reference]] - degree 9, connects to 4 communities
+- [[dot-eval()_5]] - degree 6, connects to 3 communities
+- [[make_reference_evaluator()]] - degree 5, connects to 3 communities
+- [[dot-Reference()]] - degree 3, connects to 1 community
+- [[span_26]] - degree 2, connects to 1 community

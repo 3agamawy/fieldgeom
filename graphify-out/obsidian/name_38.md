@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/package.json"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 93"
-location: "L2"
+community: "Community 45"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_45
 ---
 
 # name
@@ -14,21 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[package.json]] · [apps/web/package.json:2](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/package.json:2)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:73)
 
-```json
-  "name": "fieldgeom-viewer",
-  "private": true,
-  "version": "0.1.0",
-  "type": "module",
-  "scripts": {
-    "build": "tsc --noEmit && node build.mjs",
-    "test": "node --test test/*.test.ts"
-  },
+```cpp
+  std::string name;             // for people: "H1"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[package.json]] - `contains` [EXTRACTED]
+- [[Feature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_45

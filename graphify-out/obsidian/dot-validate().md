@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 178"
+community: "Community 35"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_35
 ---
 
 # .validate()
@@ -24,6 +24,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-read()_2]] - `calls` [INFERRED]
 - [[Graph]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_35

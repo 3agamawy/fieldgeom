@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 294"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_294
 ---
 
 # faces.cpp
@@ -18,6 +18,7 @@ File [src/mesh/faces.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/fac
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
 
 Opening comment:
@@ -142,7 +143,7 @@ Opening comment:
 >
 >  private:
 >   using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
->   static Key key(const eval::PatchId& p) { return {p.node, p.face, p.instance}; }
+>   static Key key(const eval::PatchId& p) { return {p.node(), p.face(), p.instance()}; }
 >
 >   Triangle corners(std::uint32_t t) const {
 >     return {place_of_[s_.triangles[3 * t]], place_of_[s_.triangles[3 * t + 1]],
@@ -276,7 +277,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Cutter]] - `contains` [EXTRACTED]
 - [[Side_7]] - `contains` [EXTRACTED]
 - [[Triangle_2]] - `contains` [EXTRACTED]
@@ -284,8 +285,8 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cut_at_faces()]] - `contains` [EXTRACTED]
 - [[faces.h]] - `imports` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[tuple_2]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_294

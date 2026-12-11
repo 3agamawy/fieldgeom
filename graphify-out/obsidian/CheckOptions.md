@@ -36,7 +36,7 @@ struct CheckOptions {
 - [[samples_4]] - `defines` [EXTRACTED]
 - [[sectors_1]] - `defines` [EXTRACTED]
 - [[seed]] - `defines` [EXTRACTED]
-- [[uint32_t_57]] - `references` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
+- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:88)
+[bench/freeform_trial.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:88)
 
 ```cpp
   static constexpr std::size_t kMost = 400000;  // pieces: beyond that they are not cut any more

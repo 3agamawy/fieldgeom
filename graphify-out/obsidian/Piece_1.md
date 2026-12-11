@@ -36,15 +36,15 @@ struct Piece {
 
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
-- [[c_4]] - `defines` [EXTRACTED]
-- [[centre_1]] - `defines` [EXTRACTED]
+- [[c_2]] - `defines` [EXTRACTED]
+- [[centre_2]] - `defines` [EXTRACTED]
 - [[ends_4]] - `defines` [EXTRACTED]
-- [[err_2]] - `defines` [EXTRACTED]
+- [[err_1]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[loss]] - `defines` [EXTRACTED]
 - [[root_4]] - `defines` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
-- [[uv_1]] - `defines` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[uv_2]] - `defines` [EXTRACTED]
 - [[vary]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_238

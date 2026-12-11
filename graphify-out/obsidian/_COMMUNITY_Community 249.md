@@ -19,7 +19,7 @@ Where its members come from:
 - [[Null]] - code - include/fieldgeom/core/json_value.h
 - [[Number]] - code - include/fieldgeom/core/json_value.h
 - [[Object]] - code - include/fieldgeom/core/json_value.h
-- [[String_113]] - code - include/fieldgeom/core/json_value.h
+- [[String_121]] - code - include/fieldgeom/core/json_value.h
 - [[Type]] - code - include/fieldgeom/core/json_value.h
 
 ## Live Query (requires Dataview plugin)

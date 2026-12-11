@@ -30,17 +30,17 @@ struct Part {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[Units]] - `references` [EXTRACTED]
-- [[check_1]] - `defines` [EXTRACTED]
+- [[check_2]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[model_10]] - `defines` [EXTRACTED]
-- [[name_19]] - `defines` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
+- [[model_13]] - `defines` [EXTRACTED]
+- [[name_13]] - `defines` [EXTRACTED]
+- [[source_3]] - `defines` [EXTRACTED]
 - [[stated_tolerance]] - `defines` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 - [[units_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_170

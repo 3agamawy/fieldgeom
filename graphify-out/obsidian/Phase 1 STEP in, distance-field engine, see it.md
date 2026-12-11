@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 165"
-location: "L100"
+location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -76,15 +76,15 @@ tags:
 > **P3. GPU evaluation (build steps 4 and 5)**
 >
 >
-> *… 231 more lines in the source.*
+> *… 278 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:100](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:100)
+Open in VS Code: [docs/ROADMAP.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:109)
 <!-- context:end -->
 
 ## Connections
 - [[1. Face ID and tool-role provenance record]] - `contains` [EXTRACTED]
 - [[2. Local-frame float32 precision guard]] - `contains` [EXTRACTED]
-- [[20, first part. Shapes written in Python]] - `contains` [EXTRACTED]
+- [[20, first part. Shapes written in Python_1]] - `contains` [EXTRACTED]
 - [[3. Directed rounding behind a trait, and Linux CI]] - `contains` [EXTRACTED]
 - [[4. Seam-free, coordinate-invariant canonical primitives]] - `contains` [EXTRACTED]
 - [[5. `.shape.json` frozen as a flat, versioned wire format]] - `contains` [EXTRACTED]

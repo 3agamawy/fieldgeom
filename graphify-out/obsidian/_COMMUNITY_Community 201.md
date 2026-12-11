@@ -18,16 +18,16 @@ Where its members come from:
 - [[RoleRule]] - code - include/fieldgeom/graph/feature.h
 - [[catalogue()]] - code - src/graph/feature.cpp
 - [[expect_1]] - code - include/fieldgeom/graph/feature.h
-- [[kind_14]] - code - include/fieldgeom/graph/feature.h
+- [[kind_9]] - code - include/fieldgeom/graph/feature.h
 - [[meaning]] - code - include/fieldgeom/graph/feature.h
 - [[meaning_1]] - code - include/fieldgeom/graph/feature.h
 - [[needs_source]] - code - include/fieldgeom/graph/feature.h
 - [[required]] - code - include/fieldgeom/graph/feature.h
-- [[role_4]] - code - include/fieldgeom/graph/feature.h
+- [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[roles]] - code - include/fieldgeom/graph/feature.h
-- [[span_11]] - code
-- [[span_12]] - code
-- [[string_view_14]] - code
+- [[span_9]] - code
+- [[span_10]] - code
+- [[string_view_11]] - code
 
 ## Live Query (requires Dataview plugin)
 

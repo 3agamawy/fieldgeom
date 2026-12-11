@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Community 143"
+community: "Community 150"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_150
 ---
 
 # overlap_check()
@@ -33,8 +33,7 @@ bool overlap_check(const std::string& text, brep::OverlapCheck& out) {
 ## Connections
 - [[OverlapCheck]] - `references` [EXTRACTED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
-- [[probe()_1]] - `calls` [INFERRED]
 - [[string_25]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_150

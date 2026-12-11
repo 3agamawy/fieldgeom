@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
 community: "Community 32"
-location: "L107"
+location: "L145"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:107-115](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:107)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:145-153](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:145)
 
 ```python
         """The same design with other sizes."""

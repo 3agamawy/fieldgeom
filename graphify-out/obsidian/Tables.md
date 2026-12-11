@@ -66,9 +66,9 @@ struct Tables {
 - [[trim_nodes]] - `defines` [EXTRACTED]
 - [[trim_sides]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[uses_4]] - `defines` [EXTRACTED]
+- [[uses_5]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 - [[view_12]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_235

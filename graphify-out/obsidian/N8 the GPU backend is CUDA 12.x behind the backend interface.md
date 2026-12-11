@@ -16,12 +16,12 @@ tags:
 
 **Why:** The only GPU is a GTX 1080; CUDA offers directed rounding; CUDA 13 dropped this card
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
-> | # | Decision | Why | Cost to change |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
-> | S2 | **Modules and dependency order as in `ARCHITECTURE.md` section 2** | Keeps the model (graph) free of evaluation code and keeps the cache, sweep method and backend replaceable, as the brief requires | Expensive once M2 exists |
+> | N7 | **Culling is value-preserving: a primitive is dropped only when ranges prove it cannot win** | Makes "identical with and without culling" true by construction | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:101)
+Open in VS Code: [docs/DECISIONS.md:130](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:130)
 <!-- context:end -->
 
 ## Connections

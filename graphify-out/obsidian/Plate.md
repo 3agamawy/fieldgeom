@@ -33,9 +33,9 @@ in [[formula.cpp]] · [src/compile/formula.cpp:87](vscode://file/C:/Users/3agama
 - [[dot-use()_4]] - `references` [EXTRACTED]
 - [[From]] - `references` [EXTRACTED]
 - [[Plates]] - `contains` [EXTRACTED]
-- [[Shape_15]] - `references` [EXTRACTED]
+- [[Shape_16]] - `references` [EXTRACTED]
 - [[faces_10]] - `defines` [EXTRACTED]
-- [[shape_17]] - `defines` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[shape_18]] - `defines` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

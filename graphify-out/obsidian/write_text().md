@@ -25,6 +25,10 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
   out += "  error bound  " + text_of(s.error_bound) + " mm\n";
   out += std::string("  status       ") + eval::to_string(s.status) + "\n";
   out += "  gradient     " + text_of(s.gradient) + "\n";
+  if (!s.patch.none()) {
+    const char* role = role_name(s.patch.role());
+    out += "  face id      " + to_text(s.patch) + " (" + (role != nullptr ? role : "?") + ")\n";
+  }
   if (n.part != nullptr) {
     out += "  part         \"" + n.part->name + "\"";
     if (n.part->model.solids.size() > 1) out += ", solid " + std::to_string(n.info.solid + 1);
@@ -41,7 +45,7 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     out += "  node         #" + std::to_string(n.node->id.v) + " " +
            std::string(graph::kind_name(n.node->kind));
     if (!n.node->name.empty()) out += " \"" + n.node->name + "\"";
-    out += ", face " + std::to_string(s.patch.face) + "\n";
+    out += ", face " + std::to_string(s.patch.face()) + "\n";
   }
   if (n.feature != nullptr) {
     out += "  feature      #" + std::to_string(n.feature->id.v) +
@@ -58,16 +62,21 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 <!-- context:end -->
 
 ## Connections
+- [[dot-face()_5]] - `calls` [INFERRED]
+- [[dot-none()]] - `calls` [INFERRED]
+- [[dot-role()_1]] - `calls` [INFERRED]
 - [[Closest]] - `references` [EXTRACTED]
 - [[Sample_7]] - `references` [EXTRACTED]
 - [[Scene_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[name()]] - `calls` [EXTRACTED]
-- [[optional]] - `references` [EXTRACTED]
+- [[optional_2]] - `references` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
+- [[role_name()]] - `calls` [INFERRED]
 - [[side_of()]] - `calls` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
 - [[text_of()_1]] - `calls` [EXTRACTED]
+- [[to_text()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

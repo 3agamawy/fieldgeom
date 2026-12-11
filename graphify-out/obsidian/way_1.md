@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 136"
-location: "L63"
+community: "Community 347"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_347
 ---
 
 # way
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:63)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:70)
 
 ```cpp
-  double fat = 0.0;  // the piece and what stands in for it are within this of the segment
-  Vec3 middle;       // a point of the arc, and the way the edge runs there
-  Vec3 way;
+  IVec3 way;  // the way the curve runs at the nearest point. Not a unit vector
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Link]] - `defines` [EXTRACTED]
+- [[PieceTangent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_347

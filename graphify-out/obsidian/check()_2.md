@@ -67,10 +67,10 @@ std::string check(Shape s, const Params& k) {
 <!-- context:end -->
 
 ## Connections
-- [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_14]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_15]] - `references` [EXTRACTED]
 - [[first_error()]] - `calls` [EXTRACTED]
-- [[number()_3]] - `calls` [EXTRACTED]
+- [[number()_5]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[size_error()]] - `calls` [EXTRACTED]
 - [[string_54]] - `references` [EXTRACTED]

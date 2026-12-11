@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 152"
-location: "L448"
+community: "Community 22"
+location: "L501"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_22
 ---
 
 # leaf_eval()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:448](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:448)
+in [[compile.cpp]] · [src/compile/compile.cpp:501](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:501)
 
 ```cpp
 LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p) {
@@ -70,18 +70,18 @@ LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p)
 <!-- context:end -->
 
 ## Connections
-- [[dot-direction()]] - `calls` [INFERRED]
 - [[dot-entire()]] - `calls` [EXTRACTED]
 - [[dot-mid()]] - `calls` [INFERRED]
+- [[dot-rad()]] - `calls` [INFERRED]
 - [[dot-transposed()]] - `calls` [INFERRED]
 - [[LeafSample]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[is_primitive()]] - `calls` [EXTRACTED]
+- [[is_primitive()_2]] - `calls` [EXTRACTED]
 - [[shape_of()]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
 - [[to_world()]] - `calls` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_22

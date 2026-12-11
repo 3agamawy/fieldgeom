@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:36)
+`fg::brep::PatchExport` · [bench/freeform_trial.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:36)
 
 ```cpp
 // Cuts the freeform faces of a solid into the pieces of the trial.
@@ -103,26 +103,27 @@ class PatchExport {
 
 ## Connections
 - [[dot-across()_1]] - `method` [EXTRACTED]
-- [[dot-add()_12]] - `method` [EXTRACTED]
+- [[dot-add()_13]] - `method` [EXTRACTED]
 - [[dot-around()_1]] - `method` [EXTRACTED]
 - [[dot-cut()]] - `method` [EXTRACTED]
 - [[dot-derived()_1]] - `method` [EXTRACTED]
-- [[dot-down()_1]] - `method` [EXTRACTED]
+- [[dot-down()_2]] - `method` [EXTRACTED]
 - [[dot-fit()]] - `method` [EXTRACTED]
 - [[dot-grow()_3]] - `method` [EXTRACTED]
 - [[dot-part()]] - `method` [EXTRACTED]
 - [[dot-place()_2]] - `method` [EXTRACTED]
-- [[dot-product()_1]] - `method` [EXTRACTED]
+- [[dot-product()_2]] - `method` [EXTRACTED]
 - [[dot-spread()_1]] - `method` [EXTRACTED]
-- [[dot-up()_1]] - `method` [EXTRACTED]
+- [[dot-up()_2]] - `method` [EXTRACTED]
 - [[Box_2]] - `contains` [EXTRACTED]
 - [[Cubic]] - `contains` [EXTRACTED]
 - [[Range_3]] - `contains` [EXTRACTED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
+- [[freeform_trial.cpp_1]] - `contains` [EXTRACTED]
 - [[kDeepest_2]] - `defines` [EXTRACTED]
 - [[kFit]] - `defines` [EXTRACTED]
 - [[kMost_2]] - `defines` [EXTRACTED]
 - [[kUneven]] - `defines` [EXTRACTED]
-- [[size_t_37]] - `references` [EXTRACTED]
+- [[size_t_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 92"
-location: "L28"
+community: "Community 344"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_344
 ---
 
 # Key
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:28)
+in [[own_frame.cpp]] · [src/core/own_frame.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/own_frame.cpp:16)
 
 ```cpp
-using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
+using Key = std::array<std::int64_t, 3>;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[face_work.cpp]] - `contains` [EXTRACTED]
-- [[key()_1]] - `references` [EXTRACTED]
+- [[own_frame.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_344

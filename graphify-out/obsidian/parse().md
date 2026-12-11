@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L42"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:42)
+in [[service_test.cpp]] · [tests/service_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:43)
 
 ```cpp
 JsonValue parse(const std::string& text) {
@@ -32,7 +32,7 @@ JsonValue parse(const std::string& text) {
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[string_92]] - `references` [EXTRACTED]
+- [[string_94]] - `references` [EXTRACTED]
 - [[unpack()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

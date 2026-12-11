@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 183"
-location: "L56"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignFaces` · in [[scene.h]] · [include/fieldgeom/api/scene.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:56)
+`fg::api::DesignFaces` · in [[scene.h]] · [include/fieldgeom/api/scene.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:59)
 
 ```cpp
 // The faces of a design, worked out the first time somebody needs them
@@ -26,6 +26,10 @@ class DesignFaces {
   explicit DesignFaces(std::shared_ptr<const compile::Program> design, unsigned threads = 1,
                        std::shared_ptr<boundary::Memory> memory = nullptr);
   const std::shared_ptr<const compile::Program>& get() const;
+  // The same faces with their edges and corners, for whoever describes one of them. Face number f
+  // of it is face number f of the solid in get(), which says where each came from (Leaf::from).
+  // Null: there are none.
+  std::shared_ptr<const brep::Model> model() const;
   // False: there are none, or one of them cannot be evaluated. Near that one nothing is certain.
   bool whole() const;
   // Not empty: they were needed, and could not be worked out.
@@ -41,6 +45,7 @@ class DesignFaces {
   mutable std::mutex mutex_;
   mutable bool tried_ = false;
   mutable std::shared_ptr<const compile::Program> made_;
+  mutable std::shared_ptr<const brep::Model> model_;
   mutable std::string why_;
 };
 ```
@@ -51,26 +56,29 @@ class DesignFaces {
 - [[dot-failed()]] - `method` [EXTRACTED]
 - [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-memory()_1]] - `method` [EXTRACTED]
-- [[dot-place()]] - `references` [INFERRED]
+- [[dot-model()]] - `method` [EXTRACTED]
 - [[dot-threads()]] - `method` [EXTRACTED]
 - [[dot-whole()]] - `method` [EXTRACTED]
 - [[DesignEvaluator]] - `references` [EXTRACTED]
 - [[DesignFacesasked()]] - `method` [EXTRACTED]
 - [[DesignFacesfailed()]] - `method` [EXTRACTED]
 - [[DesignFacesget()]] - `method` [EXTRACTED]
+- [[DesignFacesmodel()]] - `method` [EXTRACTED]
 - [[DesignFaceswhole()]] - `method` [EXTRACTED]
 - [[Memory_1]] - `references` [EXTRACTED]
+- [[Model_29]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[Sceneno_faces()]] - `references` [INFERRED]
 - [[design_]] - `defines` [EXTRACTED]
+- [[design_face_json()]] - `references` [INFERRED]
 - [[made_]] - `defines` [EXTRACTED]
-- [[main()_8]] - `references` [INFERRED]
+- [[main()_5]] - `references` [INFERRED]
 - [[mutex_4]] - `references` [EXTRACTED]
 - [[mutex__5]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[shared_ptr_13]] - `references` [EXTRACTED]
-- [[string_79]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
 - [[tried__1]] - `defines` [EXTRACTED]
 - [[why__1]] - `defines` [EXTRACTED]
 

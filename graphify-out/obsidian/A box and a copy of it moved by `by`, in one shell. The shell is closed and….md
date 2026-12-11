@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 199"
+community: "Community 23"
 location: "L736"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_23
 ---
 
 # A box and a copy of it moved by `by`, in one shell. The shell is closed and…
@@ -37,4 +37,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[overlapping_boxes_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_199
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

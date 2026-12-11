@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> **Fallback and independent check.** Counting boundary crossings along straight rays from `p`. The
-> kernel already has what it needs for that (ray against plane, cylinder, cone, sphere and torus,
-> followed by the in-trim test). It is used in three places: at the marked features, as a
-> second opinion in the tests, and in the P6 report on real files. If real files show gaps that ray
-> counting cannot tolerate, the generalized winding number is the replacement (Jacobson 2013;
-> Spainhour and Weiss 2025 for curved faces). It is not the primary method because it is global,
-> approximate and slow: one accelerated example in Spainhour 2026 takes about two seconds for 125,000
-> points on 14 CPU threads.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.3 Is a surface point inside the face?
+> - **Sphere and torus: the known places** come from the boundary point nearest to a probe. The
+>   probe is on the left or the right of the edge there, and that says inside or outside. On a torus
+>   this is used only closer to the boundary than 0.9 of the smaller of the tube's radius and the
+>   hole's, where a ball touches the torus in one place only. (My own argument.) The probes on a
+>   torus are twelve fixed places and a short step to either side of the middle of every edge, so
+>   that a small patch is found wherever it lies.
+> - **Torus: any boundary.** When the face is no rectangle in the two angles, three rings are used:
+>   circles round the axis at three fixed tube angles. A point is carried along its tube circle to a
+>   ring and along the ring to a known place, and its side changes with every crossing on the way.
 
-Open in VS Code: [docs/ARCHITECTURE.md:444](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:444)
+Open in VS Code: [docs/ARCHITECTURE.md:415](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:415)
 <!-- context:end -->
 
 ## Connections

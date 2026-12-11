@@ -2,7 +2,7 @@
 source_file: "apps/service/face.cpp"
 type: "code"
 community: "Community 290"
-location: "L101"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:101)
+in [[face.cpp]] · [apps/service/face.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:109)
 
 ```cpp
 void edge_json(const brep::Model& m, const brep::Edge& e, const ToModel& to, JsonWriter& w) {
@@ -51,11 +51,12 @@ void edge_json(const brep::Model& m, const brep::Edge& e, const ToModel& to, Jso
 <!-- context:end -->
 
 ## Connections
-- [[Edge_14]] - `references` [EXTRACTED]
+- [[Edge_16]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Model_19]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
 - [[curve_of()]] - `calls` [EXTRACTED]
+- [[design_face_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[face_json()]] - `calls` [EXTRACTED]
 - [[sweep()]] - `calls` [EXTRACTED]

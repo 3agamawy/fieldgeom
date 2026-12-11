@@ -2,7 +2,7 @@
 source_file: "src/graph/shape.cpp"
 type: "code"
 community: "Community 18"
-location: "L311"
+location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:311](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:311)
+in [[shape.cpp]] · [src/graph/shape.cpp:340](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:340)
 
 ```cpp
   void node(const JsonValue& item, std::vector<Node>& nodes) {
@@ -48,6 +48,11 @@ in [[shape.cpp]] · [src/graph/shape.cpp:311](vscode://file/C:/Users/3agamawy/fi
         fail("shape.kind", kind->line,
              who + " is of kind \"" + kind->text +
                  "\", which is no kind of node (the kinds: " + known_kinds() + ")");
+        good = false;
+      } else if (n.kind == Kind::Profile2D || n.kind == Kind::Revolve || n.kind == Kind::Sweep) {
+        fail("shape.reserved", kind->line,
+             who + " is of kind \"" + kind->text +
+                 "\", which is reserved: it is a name of version 1 that no file may use yet");
         good = false;
       }
     } else {
@@ -100,11 +105,11 @@ in [[shape.cpp]] · [src/graph/shape.cpp:311](vscode://file/C:/Users/3agamawy/fi
 - [[dot-read()_2]] - `calls` [EXTRACTED]
 - [[dot-scalars()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[hex_to()]] - `calls` [EXTRACTED]
 - [[kind_name()]] - `calls` [INFERRED]
 - [[known_kinds()]] - `calls` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

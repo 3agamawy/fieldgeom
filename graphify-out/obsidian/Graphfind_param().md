@@ -27,7 +27,7 @@ const Param* Graph::find_param(ParamId id) const {
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[Param]] - `references` [EXTRACTED]
+- [[Param_3]] - `references` [EXTRACTED]
 - [[ParamId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 

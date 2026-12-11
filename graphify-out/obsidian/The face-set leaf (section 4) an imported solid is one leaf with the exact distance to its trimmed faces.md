@@ -17,11 +17,11 @@ tags:
 **Why:** An imported solid is EXACT on both sides, unlike a Boolean expression of primitives
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 3. Field graph › 3.2 Distance classes
-> The table is covered by the P2 property tests: declared-EXACT sides are compared with brute-force
-> distances, declared-LOWER-BOUND sides are attacked with counterexample searches, and a known crease
-> case checks that the classifier does not claim EXACT where it is not. Hart 1996 and Barbier 2025,
-> read in the second pass, agree with the rules for union, intersection, complement and difference.
-> The per-side tracking is my own derivation.
+> - **An offset of a field that is only a lower bound on the relevant side produces the wrong
+>   shape**, not just wrong distances. `validate` rejects it and names the fix (a `Redistance` node,
+>   or restructuring). The same rule covers shells and offset-based fillets in M7. `validate` also
+>   rejects a node with `complete` = false as the input of any operation that needs a true shape,
+>   and names the faces responsible.
 
 Open in VS Code: [docs/ARCHITECTURE.md:236](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:236)
 

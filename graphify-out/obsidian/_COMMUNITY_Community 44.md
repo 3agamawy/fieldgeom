@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 29
 ---
 
 # Community 44
 
-**Members:** 27 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,7 +19,7 @@ Where its members come from:
 - [[Bricks]] - code - include/fieldgeom/brep/bricks.h
 - [[Bricksbytes()]] - code - src/brep/bricks_build.cpp
 - [[Cell_5]] - code
-- [[FaceSet_18]] - code
+- [[FaceSet_21]] - code
 - [[Fine_7]] - code
 - [[Tables_1]] - code - include/fieldgeom/brep/bricks.h
 - [[View_15]] - code
@@ -28,17 +28,19 @@ Where its members come from:
 - [[entry_of()]] - code - src/brep/bricks_build.cpp
 - [[fine_6]] - code - include/fieldgeom/brep/bricks.h
 - [[grid_1]] - code - include/fieldgeom/brep/bricks.h
+- [[int64_t_6]] - code
 - [[nodes_5]] - code - include/fieldgeom/brep/bricks.h
 - [[part_bricks()]] - code - src/brep/bricks_build.cpp
 - [[part_bytes()]] - code - src/brep/bricks_build.cpp
-- [[set_8]] - code - include/fieldgeom/brep/bricks.h
-- [[shape_22]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_27]] - code
+- [[part_of()_1]] - code - src/brep/bricks_build.cpp
+- [[set_9]] - code - include/fieldgeom/brep/bricks.h
+- [[shape_23]] - code - include/fieldgeom/brep/bricks.h
+- [[shared_ptr_31]] - code
 - [[size_t_45]] - code
 - [[slack_4]] - code - include/fieldgeom/brep/bricks.h
 - [[split_bricks()]] - code - src/brep/bricks_build.cpp
 - [[tables_4]] - code - include/fieldgeom/brep/bricks.h
-- [[vector_92]] - code
+- [[vector_97]] - code
 - [[word_ends()]] - code - src/brep/bricks_build.cpp
 - [[words_2]] - code - include/fieldgeom/brep/bricks.h
 
@@ -50,7 +52,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 225]]
+- 10 edges to [[_COMMUNITY_Community 185]]
 - 7 edges to [[_COMMUNITY_Community 24]]
 - 5 edges to [[_COMMUNITY_Community 48]]
 - 4 edges to [[_COMMUNITY_Community 162]]
@@ -62,12 +64,13 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 342]]
-- 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 202]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[Bricks]] - degree 51, connects to 13 communities
+- [[Bricks]] - degree 51, connects to 12 communities
 - [[word_ends()]] - degree 7, connects to 3 communities
 - [[size_t_45]] - degree 9, connects to 2 communities
 - [[part_bytes()]] - degree 7, connects to 2 communities

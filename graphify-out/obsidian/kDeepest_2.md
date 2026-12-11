@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:86)
+[bench/freeform_trial.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:86)
 
 ```cpp
   static constexpr int kDeepest = 14;

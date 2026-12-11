@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 21
 ---
 
 # Community 195
 
-**Members:** 34 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,35 +17,22 @@ Where its members come from:
 - [[dot-Quick()]] - code - tests/boundary_test.cpp
 - [[dot-ask()_1]] - code - tests/boundary_test.cpp
 - [[dot-view()_1]] - code - include/fieldgeom/compile/formula.h
-- [[AChangedSizeGivesTheSameTableAsStartingOver]] - code
-- [[ADesignGivesTheDistancesOfItsStepVersion]] - code
-- [[ADesignWithoutATableSaysWhy]] - code
-- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - code
-- [[APocketDrawnInPiecesBecomesOneShape]] - code
-- [[ATableOfARandomDesignIsRight]] - code
-- [[Boundary_1]] - code
-- [[EdgesWithoutAClosedFormAreFitted]] - code
-- [[EveryDesignAgreesWithItsFormula]] - code
-- [[Formula_3]] - code
-- [[ManyDesignsAreScoredByTheirFormulas]] - code
+- [[Formula_4]] - code
 - [[Quick]] - code - tests/boundary_test.cpp
-- [[Sample_13]] - code
-- [[TEST()_14]] - code - tests/boundary_test.cpp
-- [[View_9]] - code
+- [[Sample_14]] - code
+- [[View_8]] - code
 - [[asked]] - code - tests/boundary_test.cpp
 - [[design()]] - code - tests/boundary_test.cpp
 - [[exact_4]] - code - tests/boundary_test.cpp
 - [[exact_by_edges]] - code - tests/boundary_test.cpp
-- [[formula_4]] - code - tests/boundary_test.cpp
-- [[map_11]] - code - tests/boundary_test.cpp
+- [[formula_5]] - code - tests/boundary_test.cpp
+- [[map_12]] - code - tests/boundary_test.cpp
 - [[most]] - code - tests/boundary_test.cpp
 - [[other_bits]] - code - tests/boundary_test.cpp
-- [[points_around()]] - code - tests/boundary_test.cpp
-- [[shared_ptr_15]] - code
-- [[side_12]] - code - tests/boundary_test.cpp
+- [[shared_ptr_16]] - code
+- [[side_11]] - code - tests/boundary_test.cpp
 - [[size_t_19]] - code
-- [[string_47]] - code
-- [[vector_50]] - code
+- [[string_45]] - code
 - [[with_edges]] - code - tests/boundary_test.cpp
 - [[wrong_2]] - code - tests/boundary_test.cpp
 
@@ -57,21 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 139]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 288]]
-- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 288]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[TEST()_14]] - degree 18, connects to 6 communities
-- [[points_around()]] - degree 7, connects to 5 communities
+- [[Quick]] - degree 17, connects to 3 communities
 - [[dot-view()_1]] - degree 6, connects to 3 communities
-- [[Quick]] - degree 17, connects to 2 communities
-- [[design()]] - degree 5, connects to 2 communities
+- [[design()]] - degree 5, connects to 3 communities
+- [[dot-Quick()]] - degree 4, connects to 2 communities
+- [[dot-ask()_1]] - degree 5, connects to 1 community

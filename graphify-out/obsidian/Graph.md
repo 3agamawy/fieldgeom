@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 178"
+community: "Community 35"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_35
 ---
 
 # Graph
@@ -61,6 +61,10 @@ class Graph {
   // Everything wrong with the graph under `root`. Empty when it can be compiled. Sizes of
   // primitives and imported data are checked later, by compile, which knows them.
   std::vector<Diagnostic> validate(NodeId root) const;
+  // What is wrong with each node taken by itself, also one that no shape uses: its kind, how many
+  // inputs and numbers it has, and the numbers. Empty when nothing is. The reader of a shape file
+  // asks this, so that a file is never half understood.
+  std::vector<Diagnostic> check_nodes() const;
 
   friend bool operator==(const Graph&, const Graph&) = default;
 
@@ -80,6 +84,7 @@ class Graph {
 - [[dot-add()_3]] - `method` [EXTRACTED]
 - [[dot-add_face_set()]] - `method` [EXTRACTED]
 - [[dot-add_param()]] - `method` [EXTRACTED]
+- [[dot-check_nodes()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
 - [[dot-find()_2]] - `method` [EXTRACTED]
 - [[dot-find_param()]] - `method` [EXTRACTED]
@@ -97,10 +102,13 @@ class Graph {
 - [[Block]] - `references` [EXTRACTED]
 - [[Builder_3]] - `references` [EXTRACTED]
 - [[Classifier]] - `references` [EXTRACTED]
+- [[Design]] - `references` [EXTRACTED]
+- [[Design_1]] - `references` [EXTRACTED]
 - [[Graphactive_inputs()]] - `method` [EXTRACTED]
 - [[Graphadd()]] - `method` [EXTRACTED]
 - [[Graphadd_face_set()]] - `method` [EXTRACTED]
 - [[Graphadd_param()]] - `method` [EXTRACTED]
+- [[Graphcheck_nodes()]] - `method` [EXTRACTED]
 - [[Graphclassify()]] - `method` [EXTRACTED]
 - [[Graphfind()]] - `method` [EXTRACTED]
 - [[Graphfind_param()]] - `method` [EXTRACTED]
@@ -118,15 +126,17 @@ class Graph {
 - [[Scene_1]] - `references` [EXTRACTED]
 - [[Shape]] - `references` [EXTRACTED]
 - [[TEST()_6]] - `references` [EXTRACTED]
+- [[TEST()_18]] - `references` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [INFERRED]
 - [[block_with_hole()]] - `references` [INFERRED]
 - [[block_with_hole()_2]] - `references` [INFERRED]
 - [[box()]] - `references` [EXTRACTED]
-- [[box()_1]] - `references` [EXTRACTED]
+- [[box()_2]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
-- [[build()]] - `references` [EXTRACTED]
+- [[build()_1]] - `references` [EXTRACTED]
 - [[changes_sign_near()]] - `references` [EXTRACTED]
+- [[check_identity()]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
 - [[codes()]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
@@ -136,14 +146,17 @@ class Graph {
 - [[count_references()]] - `references` [EXTRACTED]
 - [[cylinder()]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
+- [[design_face_json()]] - `references` [INFERRED]
 - [[face_text()_1]] - `references` [EXTRACTED]
 - [[fingerprint()]] - `references` [EXTRACTED]
 - [[frame_of()_1]] - `references` [EXTRACTED]
-- [[frame_of()_2]] - `references` [EXTRACTED]
+- [[frame_of()]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[has_kind()]] - `references` [EXTRACTED]
 - [[kernel_sizes()]] - `references` [EXTRACTED]
+- [[leaf()]] - `references` [EXTRACTED]
+- [[loaded()_2]] - `references` [EXTRACTED]
 - [[moved()_2]] - `references` [EXTRACTED]
 - [[name()]] - `references` [INFERRED]
 - [[next_node_]] - `defines` [EXTRACTED]
@@ -156,8 +169,10 @@ class Graph {
 - [[part_twin()]] - `references` [EXTRACTED]
 - [[patch_json()]] - `references` [INFERRED]
 - [[place()_2]] - `references` [EXTRACTED]
+- [[placed()_2]] - `references` [EXTRACTED]
 - [[placed()_1]] - `references` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
+- [[placed_shape()]] - `references` [INFERRED]
 - [[plain_field()]] - `references` [EXTRACTED]
 - [[random_design()]] - `references` [EXTRACTED]
 - [[random_part()]] - `references` [EXTRACTED]
@@ -166,12 +181,13 @@ class Graph {
 - [[resolve()]] - `references` [EXTRACTED]
 - [[shape()]] - `references` [INFERRED]
 - [[sides()]] - `references` [EXTRACTED]
+- [[sizes_json()]] - `references` [INFERRED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_15]] - `references` [EXTRACTED]
+- [[uint64_t_34]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[vector_89]] - `references` [EXTRACTED]
 - [[write_json()]] - `references` [INFERRED]
 - [[write_text()_1]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_35

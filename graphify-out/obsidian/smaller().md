@@ -22,7 +22,7 @@ FG_HD float smaller(float a, float b) { return a < b ? a : b; }
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_11]] - `calls` [INFERRED]
+- [[dot-add()_12]] - `calls` [INFERRED]
 - [[FG_HD_2]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
 - [[ask()]] - `calls` [INFERRED]

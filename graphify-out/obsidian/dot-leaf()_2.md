@@ -31,11 +31,11 @@ in [[formula.cpp]] · [src/compile/formula.cpp:399](vscode://file/C:/Users/3agam
 - [[dot-add()_9]] - `calls` [EXTRACTED]
 - [[dot-join()_1]] - `calls` [EXTRACTED]
 - [[dot-open_faces()]] - `calls` [EXTRACTED]
-- [[dot-put()]] - `calls` [EXTRACTED]
+- [[dot-put()_1]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
-- [[Op_7]] - `references` [EXTRACTED]
-- [[Shape_15]] - `references` [EXTRACTED]
+- [[Op_6]] - `references` [EXTRACTED]
+- [[Shape_16]] - `references` [EXTRACTED]
 - [[step_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

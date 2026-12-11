@@ -2,7 +2,7 @@
 source_file: "apps/service/face.cpp"
 type: "code"
 community: "Community 290"
-location: "L36"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:36)
+in [[face.cpp]] · [apps/service/face.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:44)
 
 ```cpp
   Vec3 way(const Vec3& v) const {  // a direction, of length 1

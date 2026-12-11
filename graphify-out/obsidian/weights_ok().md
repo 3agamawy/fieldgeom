@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L251"
+location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:251](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:251)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:261](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:261)
 
 ```cpp
 bool weights_ok(const std::vector<double>& w, std::size_t n) {
@@ -28,7 +28,7 @@ bool weights_ok(const std::vector<double>& w, std::size_t n) {
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_bspline()]] - `calls` [EXTRACTED]
 - [[read_spline()]] - `calls` [EXTRACTED]
-- [[size_t_30]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
 - [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

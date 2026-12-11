@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 90"
-location: "L430"
+community: "Community 35"
+location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_35
 ---
 
 # compile()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:430](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:430)
+in [[compile.cpp]] · [src/compile/compile.cpp:479](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:479)
 
 ```cpp
 Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
@@ -26,6 +26,10 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
   auto program = std::make_shared<Program>();
   Lowering lowering(graph, resources, *program, result.diagnostics);
   const Slot top = lowering.lower(root, Context{});
+  if (!result.diagnostics.empty()) {
+    return result;
+  }
+  check_identity(graph, *program, result.diagnostics);
   if (!result.diagnostics.empty()) {
     return result;
   }
@@ -41,9 +45,10 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
 - [[Compiled]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Resources_1]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
-- [[build()]] - `calls` [INFERRED]
+- [[Resources]] - `references` [EXTRACTED]
+- [[TEST()_17]] - `calls` [INFERRED]
+- [[build()_1]] - `calls` [INFERRED]
+- [[check_identity()]] - `calls` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_35

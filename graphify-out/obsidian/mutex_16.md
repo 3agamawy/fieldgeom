@@ -25,7 +25,6 @@ tags:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[simulator.h_1]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_294

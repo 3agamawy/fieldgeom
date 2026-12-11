@@ -55,12 +55,12 @@ struct GpuKeeper {
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[Held]] - `defines` [EXTRACTED]
 - [[Kept_1]] - `contains` [EXTRACTED]
-- [[budget__1]] - `defines` [EXTRACTED]
+- [[budget_]] - `defines` [EXTRACTED]
 - [[card_]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[mutex_2]] - `references` [EXTRACTED]
-- [[mutex__3]] - `defines` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[mutex__2]] - `defines` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 859 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 861 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
@@ -27,9 +28,9 @@ Recent commits:
 - 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
-- 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
+- and 1 earlier
 
-> [!abstract]- Full source (859 lines)
+> [!abstract]- Full source (861 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -572,7 +573,9 @@ Recent commits:
 >       patch = m.table.list()[number - 1];
 >     }
 >     JsonWriter w;
->     if (!face_json(*scene, patch, w)) throw Refused(404, "that face is not a face of the file");
+>     if (!face_json(*scene, patch, w) && !design_face_json(*scene, patch, w)) {
+>       throw Refused(404, "that face is not a face of the file or of a shape of the design");
+>     }
 >     return w.take();
 >   }
 >
@@ -901,7 +904,7 @@ Recent commits:
 - [[dot-stop()]] - `contains` [EXTRACTED]
 - [[dot-url()]] - `contains` [EXTRACTED]
 - [[dot-wait()_1]] - `contains` [EXTRACTED]
-- [[Fingerprint_4]] - `imports` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Model_2]] - `contains` [EXTRACTED]
 - [[Refused_2]] - `contains` [EXTRACTED]
 - [[ServiceService()]] - `contains` [EXTRACTED]
@@ -922,30 +925,30 @@ Recent commits:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[listen_problem()]] - `contains` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[map_pack()]] - `contains` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[new_key()]] - `contains` [EXTRACTED]
-- [[number()_1]] - `contains` [EXTRACTED]
-- [[optional_2]] - `imports` [EXTRACTED]
+- [[number()_2]] - `contains` [EXTRACTED]
+- [[optional_4]] - `imports` [EXTRACTED]
 - [[pack.h]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[put()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[same()_1]] - `contains` [EXTRACTED]
+- [[same()_2]] - `contains` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
 - [[singles()]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
 - [[surface_pack()]] - `contains` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vec()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_json()]] - `contains` [EXTRACTED]
 

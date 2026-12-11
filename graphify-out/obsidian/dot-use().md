@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 314"
+community: "Community 142"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Community_142
 ---
 
 # .use()
@@ -20,7 +20,7 @@ tags:
   MemoryUse use() const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:497](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:497):
+Defined at [src/api/gpu_evaluator.cpp:495](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:495):
 
 ```cpp
 MemoryUse CardBudget::use() const {
@@ -37,7 +37,7 @@ MemoryUse CardBudget::use() const {
 ## Connections
 - [[dot-memory()_2]] - `calls` [EXTRACTED]
 - [[CardBudget]] - `method` [EXTRACTED]
-- [[MemoryUse_3]] - `references` [EXTRACTED]
+- [[MemoryUse_2]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_314
+#graphify/code #graphify/EXTRACTED #community/Community_142

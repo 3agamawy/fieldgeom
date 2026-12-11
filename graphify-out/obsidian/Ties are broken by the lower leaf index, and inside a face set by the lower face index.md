@@ -17,14 +17,11 @@ tags:
 **Why:** Makes the winner, the patch id and the gradient deterministic
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.10 Freeform faces (P5)
-> - The control points give a box and a plane that bound the distance to a piece from below. A place
->   found on the surface by a few Newton steps bounds it from above.
-> - Around its nearest place the squared distance minus a constant is itself a polynomial. When the
->   second differences of its control values prove it convex, the piece has one low point. If that
->   point lies in the face, the piece is done. If it lies outside, the piece's nearest place is on the
->   face's boundary, which the edges answer.
-> - Where neither holds, cutting goes on until the two bounds are within 5e-5 mm. The search stops
->   after 4,000 cuts and then says how far it got: the answer's error bound is what is left.
+> **One kind of surface.** Every freeform surface is turned into a grid of Bezier patches, with
+> weights where it has them. A B-spline surface is cut at its knots. A surface of linear extrusion is
+> its profile times a line. A surface of revolution is four quarter arcs times its profile. All three
+> are the same surface as the file's, up to rounding. An endless surface is cut at the box of the
+> face's boundary. A profile that meets its axis is cut there.
 
 Open in VS Code: [docs/ARCHITECTURE.md:623](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:623)
 <!-- context:end -->

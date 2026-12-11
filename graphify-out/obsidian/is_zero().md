@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 126"
+community: "Community 287"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_287
 ---
 
 # is_zero()
@@ -26,4 +26,4 @@ bool is_zero(const XV3& v) { return v.x == 0.0 && v.y == 0.0 && v.z == 0.0; }
 - [[expect_geometry()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_287

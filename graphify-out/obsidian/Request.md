@@ -18,7 +18,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[dot-deviation()]] - `references` [EXTRACTED]
-- [[dot-face()_5]] - `references` [EXTRACTED]
+- [[dot-face()_6]] - `references` [EXTRACTED]
 - [[dot-find()_8]] - `references` [EXTRACTED]
 - [[dot-guard()]] - `references` [EXTRACTED]
 - [[dot-open()_1]] - `references` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L303"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::uneven_at` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:303)
+`fg::brep::PatchExport::uneven_at` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:300](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:300)
 
 ```cpp
   // Near a pole the second derivatives change a lot over any piece, however small. Few points have

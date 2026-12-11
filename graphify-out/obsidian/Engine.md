@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L603"
+location: "L604"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:603](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:603)
+`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:604](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:604)
 
 ```text
 class Engine final : public BrickEngine {
@@ -98,7 +98,7 @@ class Engine final : public BrickEngine {
       all.push_back(brep::brick::placed(from->view_, p.at, p.box));
     }
 ```
-*… 320 more lines: [src/gpu/brick_engine.cu:603-1002](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:603)*
+*… 320 more lines: [src/gpu/brick_engine.cu:604-1003](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:604)*
 <!-- context:end -->
 
 ## Connections
@@ -127,12 +127,12 @@ class Engine final : public BrickEngine {
 - [[dot-why()]] - `method` [EXTRACTED]
 - [[dot-~Engine()]] - `method` [EXTRACTED]
 - [[Active]] - `references` [EXTRACTED]
-- [[Answer_8]] - `references` [EXTRACTED]
+- [[Answer_9]] - `references` [EXTRACTED]
 - [[Array]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[BrickEngine]] - `inherits` [EXTRACTED]
 - [[CurveT]] - `references` [EXTRACTED]
-- [[Edge_6]] - `references` [EXTRACTED]
+- [[Edge_5]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[Fine_2]] - `references` [EXTRACTED]
 - [[Formula_14]] - `references` [EXTRACTED]
@@ -140,7 +140,7 @@ class Engine final : public BrickEngine {
 - [[Open]] - `references` [EXTRACTED]
 - [[Piece_5]] - `references` [EXTRACTED]
 - [[PieceNode]] - `references` [EXTRACTED]
-- [[Placed_10]] - `references` [EXTRACTED]
+- [[Placed_9]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[Saved]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
@@ -187,17 +187,17 @@ class Engine final : public BrickEngine {
 - [[said_]] - `defines` [EXTRACTED]
 - [[said_design_]] - `defines` [EXTRACTED]
 - [[saved_]] - `defines` [EXTRACTED]
-- [[shared_ptr_30]] - `references` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
-- [[span_29]] - `references` [EXTRACTED]
+- [[shared_ptr_34]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
+- [[span_34]] - `references` [EXTRACTED]
 - [[step()_1]] - `references` [EXTRACTED]
 - [[steps_]] - `defines` [EXTRACTED]
-- [[string_102]] - `references` [EXTRACTED]
+- [[string_106]] - `references` [EXTRACTED]
 - [[tree_]] - `defines` [EXTRACTED]
 - [[trim_nodes_]] - `defines` [EXTRACTED]
 - [[trim_sides_]] - `defines` [EXTRACTED]
 - [[uses_]] - `defines` [EXTRACTED]
-- [[vector_110]] - `references` [EXTRACTED]
+- [[vector_113]] - `references` [EXTRACTED]
 - [[view_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

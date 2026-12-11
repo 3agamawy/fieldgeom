@@ -60,10 +60,10 @@ in [[formula.cpp]] · [src/compile/formula.cpp:359](vscode://file/C:/Users/3agam
 - [[dot-join()_1]] - `calls` [EXTRACTED]
 - [[dot-leaf()_2]] - `calls` [EXTRACTED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[dot-put()]] - `calls` [EXTRACTED]
+- [[dot-put()_1]] - `calls` [EXTRACTED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[Maker]] - `method` [EXTRACTED]
 - [[shape_of()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

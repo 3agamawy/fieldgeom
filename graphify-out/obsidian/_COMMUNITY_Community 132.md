@@ -19,7 +19,7 @@ Where its members come from:
 - [[dot-device()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-score_of()]] - code - src/gpu/brick_engine.cu
 - [[dot-~Engine()]] - code - src/gpu/brick_engine.cu
-- [[Edge_6]] - code
+- [[Edge_5]] - code
 - [[Engine]] - code - src/gpu/brick_engine.cu
 - [[Fine_2]] - code
 - [[Piece_5]] - code
@@ -75,23 +75,23 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 25 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 82]]
+- 7 edges to [[_COMMUNITY_Community 82]]
 - 5 edges to [[_COMMUNITY_Community 89]]
 - 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 260]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 269]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 97, connects to 12 communities
-- [[Edge_6]] - degree 3, connects to 2 communities
+- [[Engine]] - degree 97, connects to 14 communities
 - [[dot-ask_of()]] - degree 2, connects to 1 community
 - [[dot-device()_1]] - degree 2, connects to 1 community
 - [[dot-score_of()]] - degree 2, connects to 1 community
+- [[dot-~Engine()]] - degree 2, connects to 1 community

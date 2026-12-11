@@ -2,7 +2,7 @@
 source_file: "src/graph/shape.cpp"
 type: "code"
 community: "Community 18"
-location: "L758"
+location: "L792"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:758](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:758)
+in [[shape.cpp]] · [src/graph/shape.cpp:792](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:792)
 
 ```cpp
 bool from_json(std::string_view text, Shape& out, Diagnostics& found) {
@@ -39,6 +39,6 @@ bool from_json(std::string_view text, Shape& out, Diagnostics& found) {
 - [[Shape_12]] - `references` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

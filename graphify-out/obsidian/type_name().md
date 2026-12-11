@@ -2,7 +2,7 @@
 source_file: "src/graph/shape.cpp"
 type: "code"
 community: "Community 18"
-location: "L47"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:47)
+in [[shape.cpp]] · [src/graph/shape.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:48)
 
 ```cpp
 const char* type_name(Type t) {

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1537"
+community: "Community 306"
+location: "L1538"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_306
 ---
 
 # on_exact_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1537](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1537)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1538](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1538)
 
 ```cpp
   std::vector<Vec3> exact_;  // the middles of the corners of the other faces
@@ -25,4 +25,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1537](vscode://file/C:
 ## Connections
 - [[CrossingSearch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_306

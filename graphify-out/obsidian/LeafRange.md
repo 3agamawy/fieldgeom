@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 152"
-location: "L121"
+community: "Community 322"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_322
 ---
 
 # LeafRange
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::LeafRange` · in [[program.h]] · [include/fieldgeom/compile/program.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:121)
+`fg::compile::LeafRange` · in [[program.h]] · [include/fieldgeom/compile/program.h:134](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:134)
 
 ```cpp
 // The same promises for every point of a box.
@@ -29,9 +29,9 @@ struct LeafRange {
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
-- [[lower_ok]] - `defines` [EXTRACTED]
+- [[lower_ok_1]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[upper_ok]] - `defines` [EXTRACTED]
-- [[value_2]] - `defines` [EXTRACTED]
+- [[upper_ok_1]] - `defines` [EXTRACTED]
+- [[value_9]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_322

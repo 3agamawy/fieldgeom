@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
 community: "Community 32"
-location: "L132"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:132](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:132)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:170](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:170)
 
 ```python
 def ball_nose(radius, length, holder_radius=0.0, holder_length=0.0, miss=0.1, holder_miss=1.0):

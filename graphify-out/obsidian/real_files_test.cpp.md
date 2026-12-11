@@ -1,12 +1,12 @@
 ---
 source_file: "tests/real_files_test.cpp"
 type: "code"
-community: "Community 80"
+community: "Community 327"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_327
 ---
 
 # real_files_test.cpp
@@ -689,7 +689,7 @@ Opening comment:
 - [[E15 the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words]] - `rationale_for` [INFERRED]
 - [[F15 the test on real files prints one line per folder under samples, never a line per file]] - `rationale_for` [INFERRED]
 - [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - `rationale_for` [INFERRED]
-- [[Fingerprint_4]] - `imports` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[P1 criterion 12 every real file under samples loads]] - `implements` [INFERRED]
 - [[P1.12 real files (37 public files and two of the user's)]] - `implements` [INFERRED]
@@ -714,20 +714,20 @@ Opening comment:
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[sample_files()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[set_9]] - `imports` [EXTRACTED]
+- [[set_10]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[top_folder()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_327

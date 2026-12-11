@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 168"
+community: "Community 9"
 location: "L102"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_9
 ---
 
 # Hook P2: every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph
@@ -29,4 +29,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:102](vscode://file/C:/Users/3agamawy/f
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 - [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_168
+#graphify/concept #graphify/EXTRACTED #community/Community_9

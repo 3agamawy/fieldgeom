@@ -17,11 +17,11 @@ tags:
 **Why:** No inverse operations to write; the history is also a script and a recovery journal
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | S5 | **The engine and the applications are separate. One facade (`fg::api`) has three faces: C++, Python and an HTTP service. Clients contain no geometry code** | Required by the brief. It keeps the Phase 1 viewer and the Phase 4 applications replaceable front ends of one engine | Expensive once clients exist |
 
-Open in VS Code: [docs/DECISIONS.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:104)
+Open in VS Code: [docs/DECISIONS.md:114](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:114)
 <!-- context:end -->
 
 ## Connections

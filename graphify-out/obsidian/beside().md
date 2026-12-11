@@ -61,7 +61,7 @@ FG_HOT float beside(const Step& l, V q, std::uint32_t face) {
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[outline()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[read()_2]] - `calls` [EXTRACTED]
+- [[uint32_t_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

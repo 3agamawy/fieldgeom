@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 279"
+community: "Community 149"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_149
 ---
 
 # .get()
@@ -22,7 +22,7 @@ tags:
                                      unsigned threads, GpuUse& use);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:565](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:565):
+Defined at [src/api/gpu_evaluator.cpp:563](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:563):
 
 ```cpp
 std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
@@ -62,9 +62,9 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
 - [[GpuUse_5]] - `references` [EXTRACTED]
-- [[Scene_19]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_18]] - `references` [EXTRACTED]
+- [[shared_ptr_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_149

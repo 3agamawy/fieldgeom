@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 210"
-location: "L91"
+community: "Community 26"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/Community_26
 ---
 
 # .down()
@@ -14,18 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::down` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:91)
+`fg::brep::PatchExport::down` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:155)
 
 ```cpp
-  static float down(double x) {
-    return std::nextafter(static_cast<float>(x), -std::numeric_limits<float>::infinity());
-  }
+  static float down(double x) { return IntervalMath<float>::down(static_cast<float>(x)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_12]] - `calls` [EXTRACTED]
-- [[dot-cut()]] - `calls` [EXTRACTED]
-- [[PatchExport_1]] - `method` [EXTRACTED]
+- [[dot-grow()_4]] - `calls` [EXTRACTED]
+- [[dot-trim()]] - `calls` [EXTRACTED]
+- [[PatchExport]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_210
+#graphify/code #graphify/EXTRACTED #community/Community_26

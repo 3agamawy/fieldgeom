@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/viewport.ts"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 98"
-location: "L112"
+community: "Community 199"
+location: "L995"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_199
 ---
 
 # .add()
@@ -14,22 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:112](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:112)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:995](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:995)
 
-```text
-  private add<T extends THREE.Object3D>(x: T): T {
-    x.frustumCulled = false;
-    this.scene.add(x);
-    return x;
-  }
+```python
+    def add(self, text):
+        self.items.append([self.next, text])
+        self.next += 1
+        return self.next - 1
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-setMap()]] - `calls` [EXTRACTED]
-- [[dot-setOutline()]] - `calls` [EXTRACTED]
-- [[dot-setSlice()]] - `calls` [EXTRACTED]
-- [[dot-setSolid()]] - `calls` [EXTRACTED]
-- [[Viewport]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `calls` [EXTRACTED]
+- [[dot-context()]] - `calls` [EXTRACTED]
+- [[dot-direction()_1]] - `calls` [EXTRACTED]
+- [[dot-placement()]] - `calls` [EXTRACTED]
+- [[dot-point()_3]] - `calls` [EXTRACTED]
+- [[dot-product()_4]] - `calls` [EXTRACTED]
+- [[dot-reserve()]] - `calls` [EXTRACTED]
+- [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_199

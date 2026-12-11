@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
 community: "Community 32"
-location: "L258"
+location: "L299"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:258](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:258)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:299](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:299)
 
 ```python
     """Stays loaded, with what it has prepared, for as long as it is kept."""

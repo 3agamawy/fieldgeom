@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 151"
-location: "L139"
+community: "Community 17"
+location: "L140"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_151
+  - graphify/INFERRED
+  - community/Community_17
 ---
 
 # .in_trim()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::in_trim` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:139)
+`fg::brep::FaceSet::in_trim` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:140)
 
 ```cpp
   // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
@@ -26,5 +26,7 @@ tags:
 ## Connections
 - [[dot-run()_4]] - `calls` [INFERRED]
 - [[FaceSet_1]] - `method` [EXTRACTED]
+- [[follow_ray()]] - `calls` [INFERRED]
+- [[hit_face()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/INFERRED #community/Community_17

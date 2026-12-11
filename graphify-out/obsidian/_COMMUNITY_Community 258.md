@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally]] - code - src/feature/check.cpp
+- [[Tally_1]] - code - src/feature/check.cpp
 - [[bound_only_1]] - code - src/feature/check.cpp
 - [[covered_1]] - code - src/feature/check.cpp
 - [[has_1]] - code - src/feature/check.cpp
 - [[samples_2]] - code - src/feature/check.cpp
 - [[shown_2]] - code - src/feature/check.cpp
 - [[shows_1]] - code - src/feature/check.cpp
-- [[uint8_t_5]] - code
+- [[uint8_t_6]] - code
 - [[unknown_5]] - code - src/feature/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -32,8 +32,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 334]]
+- 2 edges to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 172]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Tally]] - degree 12, connects to 2 communities
+- [[Tally_1]] - degree 12, connects to 3 communities

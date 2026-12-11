@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 37"
-location: "L181"
+community: "Community 322"
+location: "L166"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_37
+  - community/Community_322
 ---
 
 # certainly_less()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval.h]] · [include/fieldgeom/core/interval.h:181](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:181)
+in [[interval.h]] · [include/fieldgeom/core/interval.h:166](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:166)
 
 ```cpp
 // True when every point of a is less than every point of b.
@@ -26,7 +26,7 @@ constexpr bool certainly_less(const Interval& a, const Interval& b) { return a.h
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [INFERRED]
+- [[TEST()_30]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_37
+#graphify/code #graphify/INFERRED #community/Community_322

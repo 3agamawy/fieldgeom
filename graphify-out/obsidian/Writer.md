@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 224"
-location: "L292"
+community: "Community 131"
+location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_131
 ---
 
 # Writer
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:292](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:292)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:316](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:316)
 
 ```cpp
 struct Writer {
@@ -41,8 +41,19 @@ struct Writer {
         return "sqrt(" + squared(along({1, 0, 0}, f.origin, true)) + " + " +
                squared(along({0, 1, 0}, f.origin, true)) + " + " +
                squared(along({0, 0, 1}, f.origin, true)) + ")" + plus(-s[0]);
-      case Kind::Box:
-        return most({beyond(f.x, s[0]), beyond(f.y, s[1]), beyond(f.z, s[2])}, exact);
+      case Kind::Box: {
+        // The sides in an order of their own: a box turned a quarter, with two of its sizes
+        // changed over, is the same box and gets the same text (step #4).
+        std::array<std::pair<Vec3, double>, 3> sides{std::pair{f.x, s[0]}, std::pair{f.y, s[1]},
+                                                     std::pair{f.z, s[2]}};
+        std::stable_sort(sides.begin(), sides.end(), [](const auto& a, const auto& b) {
+          return comes_before(a.first, b.first);
+        });
+        return most(
+            {beyond(sides[0].first, sides[0].second), beyond(sides[1].first, sides[1].second),
+             beyond(sides[2].first, sides[2].second)},
+            exact);
+      }
       case Kind::Cylinder:
         return most({from_axis(f) + plus(-s[0]), beyond(f.z, s[1])}, exact);
       case Kind::Capsule:
@@ -50,12 +61,15 @@ struct Writer {
                plus(-s[0]);
       case Kind::Cone: {
         no_cone = no_cone || exact;
-        const double k = 0.5 * (s[1] - s[0]) / s[2];
+        // A cone can be written from either end. The text counts along one direction of the
+        // axis, whichever end the leaf starts from (step #4).
+        const bool round = turned_round(f.z);
+        const double k = (round ? -0.5 : 0.5) * (s[1] - s[0]) / s[2];
         const std::string slope = number(std::fabs(k), 1e12);
-        const std::string side = "(" + from_axis(f) + (k > 0.0 ? " - " : " + ") +
-                                 (slope == "1" ? "(" : slope + "*(") + along(f.z, f.origin, false) +
-                                 ")" + plus(-0.5 * (s[0] + s[1])) + ")/" +
-                                 number(std::sqrt(1.0 + k * k), 1e12);
+        const std::string side =
+            "(" + from_axis(f) + (k > 0.0 ? " - " : " + ") + (slope == "1" ? "(" : slope + "*(") +
+            along(round ? -f.z : f.z, f.origin, false) + ")" + plus(-0.5 * (s[0] + s[1])) + ")/" +
+            number(std::sqrt(1.0 + k * k), 1e12);
         return most({side, beyond(f.z, s[2])}, false);
       }
       case Kind::Torus:
@@ -83,22 +97,8 @@ struct Writer {
       return write(*in, before + "(", ")" + after, indent, name, exact);
     }
     if (t.op == Op::Negate) {
-      if (in->op == Op::Negate) return write(in->in[0], before, after, indent, name, exact);
-      const bool sum = is_sum(*in, exact);
-      return write(*in, before + (sum ? "-(" : "-"), (sum ? ")" : "") + after, indent, name, exact);
-    }
-    if (t.op == Op::Grow) return write(*in, before, plus(-t.by) + after, indent, name, true);
-    if (t.op == Op::Leaf) {
-      out += std::string(indent, ' ') + before + leaf(t, exact) + after + comment(name);
-      return;
-    }
-    out += std::string(indent, ' ') + before + (t.op == Op::Min ? "min(" : "max(") + comment(name);
-    for (std::size_t i = 0; i < t.in.size(); ++i) {
-      write(t.in[i], "", i + 1 < t.in.size() ? "," : "", indent + 2, "", exact);
-    }
-    out += std::string(indent, ' ') + ")" + after + "\n";
 ```
-*… 2 more lines: [src/graph/fingerprint.cpp:292-373](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:292)*
+*… 16 more lines: [src/graph/fingerprint.cpp:316-411](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:316)*
 <!-- context:end -->
 
 ## Connections
@@ -108,7 +108,7 @@ struct Writer {
 - [[dot-write()_1]] - `method` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[no_cone]] - `defines` [EXTRACTED]
-- [[out_5]] - `defines` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[out_3]] - `defines` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_131

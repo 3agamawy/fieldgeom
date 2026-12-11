@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 154"
+community: "Community 371"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_371
 ---
 
 # Place
@@ -30,10 +30,10 @@ struct Place {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[at_7]] - `defines` [EXTRACTED]
-- [[box_6]] - `defines` [EXTRACTED]
+- [[at_27]] - `defines` [EXTRACTED]
+- [[box_19]] - `defines` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
-- [[solid_5]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[solid_9]] - `defines` [EXTRACTED]
+- [[uint32_t_68]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_371

@@ -110,6 +110,6 @@ void write_json(const Report& r, std::string& out) {
 - [[features()]] - `calls` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[joined()]] - `calls` [EXTRACTED]
-- [[string_97]] - `references` [EXTRACTED]
+- [[string_99]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

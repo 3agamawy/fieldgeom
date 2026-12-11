@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L1056"
+location: "L1057"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1056](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1056)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1057](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1057)
 
 ```text
   OnCard::Array<brep::brick::PieceNode> piece_tree_;

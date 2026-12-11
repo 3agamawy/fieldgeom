@@ -21,7 +21,7 @@ tags:
 > certifies it (`found`), because the search behind the rest is not built yet. `fg probe` and the
 > slices of `fg view` are clients of these, and a slice sample is bit for bit the probe at its point.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1075](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1075)
+Open in VS Code: [docs/ARCHITECTURE.md:1098](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1098)
 <!-- context:end -->
 
 ## Connections

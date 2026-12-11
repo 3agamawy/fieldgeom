@@ -23,7 +23,7 @@ __device__ float dot(float3 a, float3 b) { return a.x * b.x + a.y * b.y + a.z * 
 
 ## Connections
 - [[dot-across()_1]] - `calls` [INFERRED]
-- [[dot-product()_1]] - `calls` [INFERRED]
+- [[dot-product()_2]] - `calls` [INFERRED]
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[look()_1]] - `calls` [EXTRACTED]

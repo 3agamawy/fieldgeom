@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L135"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::face_gaps` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:135)
+`fg::brep::FaceSet::face_gaps` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:136)
 
 ```cpp
   // The faces with a gap, as (Model::faces index, gap in mm), largest first.

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "tests/patch_id_test.cpp"
 type: "code"
-community: "Community 201"
-location: "L123"
+community: "Community 100"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_100
 ---
 
 # role
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:123)
+in [[patch_id_test.cpp]] · [tests/patch_id_test.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:28)
 
 ```cpp
-  std::string_view role;
+  SurfaceRole role;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoleRule]] - `defines` [EXTRACTED]
+- [[Pinned]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_100

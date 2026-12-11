@@ -2,7 +2,7 @@
 source_file: "src/graph/shape.cpp"
 type: "code"
 community: "Community 18"
-location: "L27"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:27)
+in [[shape.cpp]] · [src/graph/shape.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:28)
 
 ```cpp
 bool hex_to(std::string_view text, ResourceId& id) {
@@ -43,6 +43,6 @@ bool hex_to(std::string_view text, ResourceId& id) {
 - [[dot-node()]] - `calls` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

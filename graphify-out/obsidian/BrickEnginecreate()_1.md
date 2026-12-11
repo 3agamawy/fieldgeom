@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine_none.cpp"
 type: "code"
 community: "Community 202"
-location: "L6"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::create` · in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:6](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:6)
+`fg::gpu::BrickEngine::create` · in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:7](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:7)
 
 ```cpp
 std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks&, std::string& why, int,
@@ -30,7 +30,7 @@ std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks&, std::strin
 - [[Bricks]] - `references` [EXTRACTED]
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
 - [[size_t_21]] - `references` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

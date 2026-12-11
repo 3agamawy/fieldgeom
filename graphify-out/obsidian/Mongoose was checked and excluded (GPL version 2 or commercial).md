@@ -15,12 +15,10 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | Component | Version | Licence | Used by | Shipped with the library |
-> |---|---|---|---|---|
-> | GoogleTest | 1.18.0 (release archive, SHA-256 `6e3191c1...37d8b5`, full value in `tests/CMakeLists.txt`) | BSD-3-Clause | tests only | No |
-> | pypdf | 7.2.0, in the local `.venv` | BSD-3-Clause | reading the reference PDFs | No |
+> Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
+> commercial licence.
 
-Open in VS Code: [docs/DECISIONS.md:73](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:73)
+Open in VS Code: [docs/DECISIONS.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:103)
 <!-- context:end -->
 
 ## Connections

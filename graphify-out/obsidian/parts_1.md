@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 125"
-location: "L106"
+community: "Community 182"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_182
 ---
 
 # parts
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:106)
+in [[brick_fine.h]] · [include/fieldgeom/brep/brick_fine.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h:23)
 
 ```cpp
-  std::uint64_t instances;  // 0: the text itself is damaged, so the count is not fixed
-  std::vector<XPart> parts;
+  PartsT<double> parts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[Fine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_182

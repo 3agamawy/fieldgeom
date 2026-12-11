@@ -86,6 +86,6 @@ bool Reader::swept(Inst s, std::string_view face_text, brep::Surface& out) {
 - [[Surface_25]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_view_35]] - `references` [EXTRACTED]
+- [[string_view_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

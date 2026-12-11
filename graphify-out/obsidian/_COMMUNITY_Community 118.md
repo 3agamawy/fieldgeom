@@ -24,7 +24,7 @@ Where its members come from:
 - [[patch_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[status_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[to_string()]] - code - include/fieldgeom/eval/evaluator.h
-- [[value_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[value_2]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +35,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
+- [[to_string()]] - degree 10, connects to 9 communities
 - [[Sample_1]] - degree 10, connects to 4 communities
-- [[to_string()]] - degree 3, connects to 2 communities
 - [[Status_1]] - degree 6, connects to 1 community

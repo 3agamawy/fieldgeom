@@ -17,7 +17,7 @@ tags:
 **Why:** Already installed; presets make each compiler build one command
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | T1 | **CMake 3.24 or later, Ninja, CMake presets** | Already installed with the compiler. Presets make the MSVC and clang-cl builds one command each. 3.24 is the first version that lets a dependency be taken from the system or downloaded with one declaration | Cheap |
 > | T2 | **MSVC is the primary compiler, clang-cl the second** | Both are installed. Two front ends catch non-portable code and differing warnings early. No GCC is installed (see `ENVIRONMENT.md`) | Cheap |
@@ -32,7 +32,7 @@ tags:
 > | T11 | **Web stack, in use since P4 (2026-12-08): a C++ service with cpp-httplib, and a browser UI in TypeScript with React and three.js, bundled by esbuild** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout (64 npm packages, all MIT or Apache-2.0). Changed from the plan: esbuild instead of Vite and Vitest, because Vite 8 brings lightningcs …
 > | T12 | **Before any npm package is adopted, a licence report of its whole dependency tree is produced. A copyleft or unidentified licence stops the adoption until you decide** | The product ships, and npm packages bring dependencies of their own | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:56](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:56)
+Open in VS Code: [docs/DECISIONS.md:66](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:66)
 <!-- context:end -->
 
 ## Connections

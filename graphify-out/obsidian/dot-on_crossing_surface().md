@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L155"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::on_crossing_surface` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:155](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:155)
+`fg::brep::FaceSet::on_crossing_surface` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:156)
 
 ```cpp
   void on_crossing_surface(const Vec3& p, double off, const FaceSetQuery& query,

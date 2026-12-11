@@ -18,6 +18,7 @@ File [tests/eval_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `2a1153101` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
@@ -167,8 +168,8 @@ Opening comment:
 >             << where << ": the closest point is not on the surface. p = (" << p.x << ", " << p.y
 >             << ", " << p.z << "), value " << s.value << ", q = (" << q.x << ", " << q.y << ", "
 >             << q.z << "), leaf of "
->             << fg::graph::kind_name(scene.graph.find(NodeId{s.patch.node})->kind) << " face "
->             << s.patch.face;
+>             << fg::graph::kind_name(scene.graph.find(NodeId{s.patch.node()})->kind) << " face "
+>             << s.patch.face();
 >         ASSERT_EQ(s.status, Status::Certified) << where;
 >         ASSERT_NEAR(fg::norm(p - q), std::fabs(s.value), 1e-9) << where;
 >       }
@@ -263,15 +264,15 @@ Opening comment:
 >   EXPECT_EQ(axis.status, Status::Certified);
 >   EXPECT_NEAR(axis.value, 5.0, 1e-14);
 >   EXPECT_LE(axis.error_bound, 1e-14);
->   EXPECT_EQ(axis.patch.node, b.hole.v);
->   EXPECT_EQ(axis.patch.face, 0U);  // the side of the cylinder: the wall of the hole
+>   EXPECT_EQ(axis.patch.node(), b.hole.v);
+>   EXPECT_EQ(axis.patch.face(), 0U);  // the side of the cylinder: the wall of the hole
 >
 >   // On the wall.
 >   const Sample wall = evaluate(*program, {0, 5, 2}).sample;
 >   EXPECT_EQ(wall.status, Status::Certified);
 >   EXPECT_NEAR(wall.value, 0.0, 1e-14);
 >   EXPECT_LE(wall.error_bound, 1e-14);
->   EXPECT_EQ(wall.patch.node, b.hole.v);
+>   EXPECT_EQ(wall.patch.node(), b.hole.v);
 >   // The field of the part grows towards the axis there: out of the material.
 >   EXPECT_NEAR(fg::norm(wall.gradient - Vec3{0, -1, 0}), 0.0, 1e-12);
 >
@@ -279,20 +280,20 @@ Opening comment:
 >   const Sample in = evaluate(*program, {10, 0, 0}).sample;
 >   EXPECT_EQ(in.status, Status::Certified);
 >   EXPECT_NEAR(in.value, -5.0, 1e-14);
->   EXPECT_EQ(in.patch.node, b.hole.v);
+>   EXPECT_EQ(in.patch.node(), b.hole.v);
 >   // In the material near the top.
 >   const Sample top = evaluate(*program, {15, 0, 5}).sample;
 >   EXPECT_EQ(top.status, Status::Certified);
 >   EXPECT_NEAR(top.value, -1.0, 1e-14);
->   EXPECT_EQ(top.patch.node, b.block.v);
->   EXPECT_EQ(top.patch.face, 5U);  // z+
+>   EXPECT_EQ(top.patch.node(), b.block.v);
+>   EXPECT_EQ(top.patch.face(), 5U);  // z+
 >
 >   // Outside, beside the block.
 >   const Sample out = evaluate(*program, {30, 0, 0}).sample;
 >   EXPECT_EQ(out.status, Status::Certified);
 >   EXPECT_NEAR(out.value, 10.0, 1e-14);
->   EXPECT_EQ(out.patch.node, b.block.v);
->   EXPECT_EQ(out.patch.face, 1U);  // x+
+>   EXPECT_EQ(out.patch.node(), b.block.v);
+>   EXPECT_EQ(out.patch.face(), 1U);  // x+
 >
 >   // Above the mouth of the hole: the top face is 4 below, but it has a hole in it there. The
 >   // nearest material is the rim, sqrt(4^2 + 4^2) away. Only the bound is reported.
@@ -317,7 +318,7 @@ Opening comment:
 >   const Sample out = evaluate(*program, {3, 0, 0}, plain_rules).sample;
 >   EXPECT_EQ(out.status, Status::Certified);
 >   EXPECT_NEAR(out.value, 1.5, 1e-14);
->   EXPECT_EQ(out.patch.instance, 2U) << "the second placement of the same sphere";
+>   EXPECT_EQ(out.patch.instance(), 2U) << "the second placement of the same sphere";
 >
 >   // In the middle of the overlap, min gives 0.5, the depth inside either ball. The real surface
 >   // of the union is the circle where the balls cross, sqrt(0.75) away. The nearest point of ball
@@ -408,7 +409,7 @@ Opening comment:
 >   EXPECT_EQ(away.sample.status, Status::Certified);
 >   EXPECT_NEAR(away.sample.value, -0.3, 1e-14);
 >   // Which part wins a tie is fixed: the lower leaf.
->   EXPECT_EQ(on.sample.patch.instance, 1U);
+>   EXPECT_EQ(on.sample.patch.instance(), 1U);
 > }
 >
 > TEST(Eval, ABatchEqualsOnePointAtATimeForAnyNumberOfThreads) {
@@ -479,10 +480,10 @@ Opening comment:
 
 ## Connections
 - [[Block]] - `contains` [EXTRACTED]
-- [[TEST()_4]] - `contains` [EXTRACTED]
+- [[TEST()_13]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[block_with_hole()_1]] - `contains` [EXTRACTED]
-- [[build()]] - `contains` [EXTRACTED]
+- [[build()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
@@ -490,7 +491,7 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

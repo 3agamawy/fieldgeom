@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 290"
-location: "L45"
+community: "Community 57"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_57
 ---
 
 # to_model()
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:45)
+in [[face.cpp]] · [apps/service/face.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:53)
 
 ```cpp
 ToModel to_model(const api::Scene& scene, const eval::PatchId& p) {
   ToModel out;
   if (scene.program == nullptr) return out;
   for (const compile::Leaf& leaf : scene.program->leaves) {
-    if (leaf.kind != compile::LeafKind::FaceSet || leaf.source.v != p.node ||
-        leaf.instance != p.instance) {
+    if (leaf.kind != compile::LeafKind::FaceSet || leaf.source.v != p.node() ||
+        leaf.instance != p.instance()) {
       continue;
     }
     if (leaf.place.identity) return out;
@@ -55,10 +55,12 @@ ToModel to_model(const api::Scene& scene, const eval::PatchId& p) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-instance()]] - `calls` [INFERRED]
+- [[dot-node()_1]] - `calls` [INFERRED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_20]] - `references` [EXTRACTED]
+- [[Scene_23]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[face_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_57

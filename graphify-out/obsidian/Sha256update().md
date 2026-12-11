@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/sha256.cpp"
 type: "code"
-community: "Community 196"
+community: "Community 312"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Community_312
 ---
 
 # Sha256::update()
@@ -44,7 +44,7 @@ void Sha256::update(std::span<const std::uint8_t> bytes) {
 - [[dot-block()]] - `calls` [EXTRACTED]
 - [[Sha256]] - `method` [EXTRACTED]
 - [[sha256.cpp]] - `contains` [EXTRACTED]
-- [[span_9]] - `references` [EXTRACTED]
-- [[uint8_t_4]] - `references` [EXTRACTED]
+- [[span_25]] - `references` [EXTRACTED]
+- [[uint8_t_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_196
+#graphify/code #graphify/EXTRACTED #community/Community_312

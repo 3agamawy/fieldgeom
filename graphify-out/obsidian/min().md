@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 37"
-location: "L169"
+community: "Community 322"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_322
 ---
 
 # min()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval.h]] · [include/fieldgeom/core/interval.h:169](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:169)
+in [[interval.h]] · [include/fieldgeom/core/interval.h:154](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:154)
 
 ```cpp
 constexpr Interval min(const Interval& a, const Interval& b) {
@@ -27,4 +27,4 @@ constexpr Interval min(const Interval& a, const Interval& b) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_322

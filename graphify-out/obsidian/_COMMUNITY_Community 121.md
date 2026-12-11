@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 28
 ---
 
 # Community 121
 
-**Members:** 19 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,13 @@ Where its members come from:
 
 ## Members
 - [[Surface_2]] - code - include/fieldgeom/mesh/surface.h
+- [[SurfaceTimes]] - code - include/fieldgeom/mesh/surface.h
+- [[check]] - code - include/fieldgeom/mesh/surface.h
+- [[corners_2]] - code - include/fieldgeom/mesh/surface.h
+- [[crossings]] - code - include/fieldgeom/mesh/surface.h
 - [[farthest]] - code - include/fieldgeom/mesh/surface.h
+- [[field_2]] - code - include/fieldgeom/mesh/surface.h
+- [[grow]] - code - include/fieldgeom/mesh/surface.h
 - [[limited]] - code - include/fieldgeom/mesh/surface.h
 - [[no_bound]] - code - include/fieldgeom/mesh/surface.h
 - [[normals]] - code - include/fieldgeom/mesh/surface.h
@@ -25,14 +31,17 @@ Where its members come from:
 - [[patches_1]] - code - include/fieldgeom/mesh/surface.h
 - [[points_2]] - code - include/fieldgeom/mesh/surface.h
 - [[probed]] - code - include/fieldgeom/mesh/surface.h
+- [[rounds]] - code - include/fieldgeom/mesh/surface.h
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
-- [[string_8]] - code
+- [[string_9]] - code
 - [[suspect]] - code - include/fieldgeom/mesh/surface.h
 - [[times_1]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_1]] - code - include/fieldgeom/mesh/surface.h
+- [[triangles_2]] - code - include/fieldgeom/mesh/surface.h
 - [[uint64_t_5]] - code
-- [[vector_12]] - code
+- [[vector_11]] - code
+- [[write]] - code - include/fieldgeom/mesh/surface.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,11 +51,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 250]]
 
 ## Top bridge nodes
-- [[Surface_2]] - degree 23, connects to 5 communities
+- [[Surface_2]] - degree 22, connects to 3 communities
+- [[SurfaceTimes]] - degree 10, connects to 1 community

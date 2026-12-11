@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 78"
+community: "Community 280"
 location: "L134"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_78
+  - community/Community_280
 ---
 
 # R8: fg view holds its data as JSON in inert script blocks and builds all text with textContent
@@ -17,11 +17,11 @@ tags:
 **Why:** A name inside an uploaded file must not be able to run as script
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | R7 | **An import job runs on its own thread, polls for cancel, and publishes its result only if it succeeds** | `ARCHITECTURE.md` section 12. A thread pool can replace the threads behind the same interface | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:153](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:153)
+Open in VS Code: [docs/DECISIONS.md:163](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:163)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:153](vscode://file/C:/Users/3agamawy/fieldge
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [INFERRED]
 - [[view_page()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_78
+#graphify/rationale #graphify/INFERRED #community/Community_280

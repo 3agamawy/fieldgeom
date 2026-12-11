@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 217"
+community: "Community 183"
 location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_183
 ---
 
 # DesignFaces::get()
@@ -22,6 +22,7 @@ const std::shared_ptr<const compile::Program>& DesignFaces::get() const {
   if (!tried_) {
     boundary::Table table = boundary::build(*design_, threads_, memory_.get());
     made_ = std::move(table.program);
+    model_ = made_ != nullptr ? std::move(table.model) : nullptr;
     why_ = made_ != nullptr ? "" : std::move(table.why);
     tried_ = true;
   }
@@ -34,6 +35,6 @@ const std::shared_ptr<const compile::Program>& DesignFaces::get() const {
 - [[DesignFaces]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
+- [[shared_ptr_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_183

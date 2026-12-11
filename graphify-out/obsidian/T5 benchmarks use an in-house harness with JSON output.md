@@ -17,11 +17,11 @@ tags:
 **Why:** A result record needs error, bound and memory fields that general harnesses do not carry
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | T4 | **Property tests: a small in-house seeded generator, no property-testing library** | The properties need domain-specific generators (random field graphs) and domain-specific failure output (the scene). A library would add a dependency for little | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:60](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:60)
+Open in VS Code: [docs/DECISIONS.md:70](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:70)
 <!-- context:end -->
 
 ## Connections

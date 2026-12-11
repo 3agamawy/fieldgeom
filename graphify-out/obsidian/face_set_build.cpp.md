@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 151"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_151
 ---
 
 # face_set_build.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,659 lines
+File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,660 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `22baa4db7` · face set: search every solid for a surface through itself, the old way kept
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
-- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- and 4 earlier
+- and 5 earlier
 
 Opening comment:
 
@@ -38,7 +38,7 @@ Opening comment:
 // Preparing a solid: everything a query needs that does not depend on the query point.
 ```
 
-> [!abstract]- Full source (1,659 lines)
+> [!abstract]- Full source (1,660 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -1025,6 +1025,7 @@ Opening comment:
 >       e.seam = e.uses == 2 && e.face[0] == e.face[1];
 >     }
 >     d.info.faces = static_cast<std::uint32_t>(d.faces.size());
+>     d.info.model_faces = static_cast<std::uint32_t>(m.faces.size());
 >
 >     // What is exact, and a box for every face.
 >     const double pad0 = d.info.tolerance;
@@ -1731,7 +1732,7 @@ Opening comment:
 - [[grown()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[make_stretch()]] - `contains` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
@@ -1739,10 +1740,10 @@ Opening comment:
 - [[ref()_1]] - `contains` [EXTRACTED]
 - [[round_edges()]] - `contains` [EXTRACTED]
 - [[side_by_nearest()]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[string_view_38]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[string_view_40]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_151

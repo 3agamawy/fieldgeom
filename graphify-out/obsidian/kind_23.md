@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 30"
-location: "L80"
+community: "Community 314"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_314
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:80)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:110)
 
 ```cpp
-  SurfaceKind kind = SurfaceKind::Plane;
+  Kind kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceGeom]] - `defines` [EXTRACTED]
+- [[Primitive]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_314

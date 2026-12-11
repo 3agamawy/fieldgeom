@@ -32,10 +32,10 @@ struct Jet {
 - [[low_point()]] - `references` [EXTRACTED]
 - [[one_low_point()]] - `references` [EXTRACTED]
 - [[patch_math.h]] - `contains` [EXTRACTED]
-- [[u]] - `defines` [EXTRACTED]
-- [[uu]] - `defines` [EXTRACTED]
-- [[uv]] - `defines` [EXTRACTED]
-- [[v_2]] - `defines` [EXTRACTED]
-- [[vv]] - `defines` [EXTRACTED]
+- [[u_1]] - `defines` [EXTRACTED]
+- [[uu_1]] - `defines` [EXTRACTED]
+- [[uv_1]] - `defines` [EXTRACTED]
+- [[v_3]] - `defines` [EXTRACTED]
+- [[vv_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

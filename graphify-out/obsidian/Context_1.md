@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L76"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:76)
+in [[compile.cpp]] · [src/compile/compile.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:77)
 
 ```cpp
 // What is known on the way down to a leaf: the map from world coordinates to the coordinates the
@@ -37,9 +37,9 @@ struct Context {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[identity_1]] - `defines` [EXTRACTED]
-- [[path_7]] - `defines` [EXTRACTED]
+- [[path_6]] - `defines` [EXTRACTED]
 - [[scale_3]] - `defines` [EXTRACTED]
 - [[to_local_1]] - `defines` [EXTRACTED]
-- [[vector_72]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

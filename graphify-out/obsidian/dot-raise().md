@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L166"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::raise` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:166)
+`fg::brep::PatchExport::raise` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:163](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:163)
 
 ```cpp
   // Control point i of degree n and control point a of degree 3 count this much in control point

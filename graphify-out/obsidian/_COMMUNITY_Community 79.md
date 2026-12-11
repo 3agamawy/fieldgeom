@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 79
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Classifier()]] - code - src/graph/graph.cpp
 - [[dot-input()]] - code - src/graph/graph.cpp
 - [[dot-of()]] - code - src/graph/graph.cpp
 - [[dot-offset()_1]] - code - src/graph/graph.cpp
@@ -24,8 +23,7 @@ Where its members come from:
 - [[Classifier]] - code - src/graph/graph.cpp
 - [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
 - [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
-- [[Exact_8]] - code - include/fieldgeom/core/distance_class.h
-- [[Graphclassify()]] - code - src/graph/graph.cpp
+- [[Exact_9]] - code - include/fieldgeom/core/distance_class.h
 - [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
 - [[Unknown_7]] - code - include/fieldgeom/core/distance_class.h
 - [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
@@ -33,13 +31,12 @@ Where its members come from:
 - [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
 - [[inside_3]] - code - include/fieldgeom/core/distance_class.h
 - [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
-- [[map_10]] - code
+- [[map_11]] - code
 - [[memo_]] - code - src/graph/graph.cpp
 - [[no_promise()]] - code - src/graph/graph.cpp
-- [[outside_2]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_55]] - code
+- [[outside_3]] - code - include/fieldgeom/core/distance_class.h
+- [[size_t_56]] - code
 - [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_46]] - code
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
@@ -50,16 +47,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 178]]
+- 12 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[Classifier]] - degree 13, connects to 2 communities
+- [[DistanceClass]] - degree 16, connects to 2 communities
 - [[distance_class.h]] - degree 8, connects to 2 communities
-- [[dot-of()]] - degree 7, connects to 2 communities
-- [[Graphclassify()]] - degree 5, connects to 2 communities
-- [[DistanceClass]] - degree 16, connects to 1 community
+- [[Classifier]] - degree 13, connects to 1 community
+- [[DistanceKind]] - degree 10, connects to 1 community
+- [[dot-rule()]] - degree 10, connects to 1 community

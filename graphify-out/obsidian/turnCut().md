@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L277"
+location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:277](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:277)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:279](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:279)
 
 ```text
   const turnCut = (a: number | null) => {

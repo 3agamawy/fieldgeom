@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 9"
+community: "Community 168"
 location: "L527"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_168
 ---
 
 # Assemblies: a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only
@@ -15,13 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
-> As built in part 2d: a face is no longer bound-only because of a B-spline, hyperbola or parabola
-> edge. What remains is an edge whose curve is refused: a B-spline curve above degree 16, with a
-> weight that is not positive, with knots that decrease, or without its data. The diagnostic names
-> the reason ("an edge of it ..."). A refused curve whose numbers are sound is boxed by its control
-> points and its face is bound-only. One whose numbers are not sound has no box: on a sphere or a
-> torus the surface bounds the face, on a plane, cylinder or cone the face counts as unbounded and
-> the whole solid has no answer (`DECISIONS.md`, E7).
+> As built in step 2: the volume of a bound-only face is one box. For a B-spline surface it is the
+> box of its control points, whose numbers are not validated before P5. A face on a surface of
+> revolution or of linear extrusion gets no box yet. Such a face is counted as unbounded, the whole
+> solid then has no answer anywhere (status `unknown`), and the diagnostic `face_set.unbounded` says
+> so. The other diagnostics of this kind are `face_set.bound_only`, `face_set.open` (a shell that is
+> not closed: never certified) and `face_set.inside_out`.
 
 Open in VS Code: [docs/ARCHITECTURE.md:527](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:527)
 <!-- context:end -->
@@ -36,4 +35,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:527](vscode://file/C:/Users/3agamawy/fiel
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_9
+#graphify/concept #graphify/EXTRACTED #community/Community_168

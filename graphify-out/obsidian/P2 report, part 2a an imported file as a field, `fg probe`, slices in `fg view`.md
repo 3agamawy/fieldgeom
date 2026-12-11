@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 84"
+community: "Community 229"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_229
 ---
 
 # P2 report, part 2a: an imported file as a field, `fg probe`, slices in `fg view`
@@ -90,4 +90,4 @@ Open in VS Code: [docs/reports/P2.md:1](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Where the tests are weaker than the spec asked, and what is not built]] - `contains` [EXTRACTED]
 - [[reportsP2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_229

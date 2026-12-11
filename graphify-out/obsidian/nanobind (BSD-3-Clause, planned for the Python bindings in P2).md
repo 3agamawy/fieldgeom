@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | # | Decision | Why | Cost to change |
-> |---|---|---|---|
-> | T5 | **Benchmarks: in-house harness, JSON output** | The brief requires accuracy to be reported with speed and comparisons at equal accuracy. A result record therefore needs error and bound fields, and memory, which general harnesses do not carry | Cheap |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Decided by you
+> | # | Decision |
+> |---|---|
+> | U49 | **Three more steps are added to Phase 1.5, 2026-12-11: #25, #26 and #27.** Your instruction, after you asked which features of the engine the viewer does not reach. #25: the viewer and its service reach the controls the engine already has for one open model: named parameters and a change of one, the sizes behind a clicked face, declared features with state, reason and remedy, undo and redo …
 
-Open in VS Code: [docs/DECISIONS.md:61](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:61)
+Open in VS Code: [docs/DECISIONS.md:60](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:60)
 <!-- context:end -->
 
 ## Connections

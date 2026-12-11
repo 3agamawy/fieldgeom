@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 224"
+community: "Community 131"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_131
 ---
 
 # graph/fingerprint.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/graph/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp) · 438 lines
+File [src/graph/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp) · 476 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (438 lines)
+> [!abstract]- Full source (476 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/graph/fingerprint.h"
@@ -293,10 +294,34 @@ Opening comment:
 > }
 > std::string squared(const std::string& s) { return (s.size() == 1 ? s : "(" + s + ")") + "^2"; }
 >
-> // How far from the axis of a round leaf.
+> // One direction for d and for -d: the first coordinate that is not zero is positive.
+> bool turned_round(Vec3 d) {
+>   for (const double v : {d.x, d.y, d.z}) {
+>     if (std::fabs(v) <= 1e-12) continue;
+>     return v < 0.0;
+>   }
+>   return false;
+> }
+> Vec3 either_way(Vec3 d) { return turned_round(d) ? -d : d; }
+> // An order of directions that does not depend on which of them a leaf calls its x: by the x
+> // coordinate, then y, then z, the larger first. The three axes come out as x, y, z.
+> bool comes_before(Vec3 a, Vec3 b) {
+>   a = either_way(a);
+>   b = either_way(b);
+>   const std::array<double, 3> by{a.x - b.x, a.y - b.y, a.z - b.z};
+>   for (const double v : by) {
+>     if (std::fabs(v) > 1e-9) return v > 0.0;
+>   }
+>   return false;
+> }
+>
+> // How far from the axis of a round leaf. The two directions across the axis are taken from the
+> // axis alone, and are the same for an axis and for its opposite. Never the leaf's own x and y: a
+> // round leaf has no angle to count from, and its text must not hold one (step #4).
 > std::string from_axis(const Frame3& f) {
->   Vec3 a = f.x;
->   Vec3 b = f.y;
+>   const Vec3 z = either_way(f.z);
+>   Vec3 a = any_perpendicular(z);
+>   Vec3 b = cross(z, a);
 >   const std::array<Vec3, 3> axes{Vec3{1, 0, 0}, Vec3{0, 1, 0}, Vec3{0, 0, 1}};
 >   for (std::size_t i = 0; i < 3; ++i) {
 >     if (norm(cross(f.z, axes[i])) > 1e-12) continue;
@@ -343,8 +368,19 @@ Opening comment:
 >         return "sqrt(" + squared(along({1, 0, 0}, f.origin, true)) + " + " +
 >                squared(along({0, 1, 0}, f.origin, true)) + " + " +
 >                squared(along({0, 0, 1}, f.origin, true)) + ")" + plus(-s[0]);
->       case Kind::Box:
->         return most({beyond(f.x, s[0]), beyond(f.y, s[1]), beyond(f.z, s[2])}, exact);
+>       case Kind::Box: {
+>         // The sides in an order of their own: a box turned a quarter, with two of its sizes
+>         // changed over, is the same box and gets the same text (step #4).
+>         std::array<std::pair<Vec3, double>, 3> sides{std::pair{f.x, s[0]}, std::pair{f.y, s[1]},
+>                                                      std::pair{f.z, s[2]}};
+>         std::stable_sort(sides.begin(), sides.end(), [](const auto& a, const auto& b) {
+>           return comes_before(a.first, b.first);
+>         });
+>         return most(
+>             {beyond(sides[0].first, sides[0].second), beyond(sides[1].first, sides[1].second),
+>              beyond(sides[2].first, sides[2].second)},
+>             exact);
+>       }
 >       case Kind::Cylinder:
 >         return most({from_axis(f) + plus(-s[0]), beyond(f.z, s[1])}, exact);
 >       case Kind::Capsule:
@@ -352,12 +388,15 @@ Opening comment:
 >                plus(-s[0]);
 >       case Kind::Cone: {
 >         no_cone = no_cone || exact;
->         const double k = 0.5 * (s[1] - s[0]) / s[2];
+>         // A cone can be written from either end. The text counts along one direction of the
+>         // axis, whichever end the leaf starts from (step #4).
+>         const bool round = turned_round(f.z);
+>         const double k = (round ? -0.5 : 0.5) * (s[1] - s[0]) / s[2];
 >         const std::string slope = number(std::fabs(k), 1e12);
->         const std::string side = "(" + from_axis(f) + (k > 0.0 ? " - " : " + ") +
->                                  (slope == "1" ? "(" : slope + "*(") + along(f.z, f.origin, false) +
->                                  ")" + plus(-0.5 * (s[0] + s[1])) + ")/" +
->                                  number(std::sqrt(1.0 + k * k), 1e12);
+>         const std::string side =
+>             "(" + from_axis(f) + (k > 0.0 ? " - " : " + ") + (slope == "1" ? "(" : slope + "*(") +
+>             along(round ? -f.z : f.z, f.origin, false) + ")" + plus(-0.5 * (s[0] + s[1])) + ")/" +
+>             number(std::sqrt(1.0 + k * k), 1e12);
 >         return most({side, beyond(f.z, s[2])}, false);
 >       }
 >       case Kind::Torus:
@@ -470,23 +509,25 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Builder_3]] - `contains` [EXTRACTED]
 - [[Counter_1]] - `contains` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Numbers_1]] - `contains` [EXTRACTED]
 - [[Op]] - `contains` [EXTRACTED]
 - [[Term]] - `contains` [EXTRACTED]
 - [[Writer]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[along()_1]] - `contains` [EXTRACTED]
+- [[along()]] - `contains` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[collect()_1]] - `contains` [EXTRACTED]
+- [[comes_before()]] - `contains` [EXTRACTED]
+- [[either_way()]] - `contains` [EXTRACTED]
 - [[fingerprint()]] - `contains` [EXTRACTED]
 - [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[from_axis()]] - `contains` [EXTRACTED]
-- [[graphfingerprint.h]] - `imports` [EXTRACTED]
-- [[inside()_1]] - `contains` [EXTRACTED]
+- [[inside()_3]] - `contains` [EXTRACTED]
 - [[most()_1]] - `contains` [EXTRACTED]
 - [[number()_4]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
@@ -496,7 +537,8 @@ Opening comment:
 - [[squared()]] - `contains` [EXTRACTED]
 - [[steps()_1]] - `contains` [EXTRACTED]
 - [[turned()_1]] - `contains` [EXTRACTED]
+- [[turned_round()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_131

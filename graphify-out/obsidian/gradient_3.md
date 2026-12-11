@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 37"
-location: "L31"
+community: "Community 336"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_336
 ---
 
 # gradient
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:31)
+in [[program.h]] · [include/fieldgeom/compile/program.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:130)
 
 ```cpp
-  Interval value;          // contains the exact signed distance
-  IVec3 closest;           // contains a point that is exactly on the surface: a nearest one
-  Vec3 gradient;           // unit vector, the direction in which the distance grows fastest
+  Vec3 gradient;  // unit vector in world axes
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample]] - `defines` [EXTRACTED]
+- [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_336

@@ -32,17 +32,17 @@ struct Answer {
 <!-- context:end -->
 
 ## Connections
-- [[bound_2]] - `defines` [EXTRACTED]
+- [[bound_1]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[face_21]] - `defines` [EXTRACTED]
+- [[face_23]] - `defines` [EXTRACTED]
 - [[gx]] - `defines` [EXTRACTED]
 - [[gy]] - `defines` [EXTRACTED]
 - [[gz]] - `defines` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[solid_9]] - `defines` [EXTRACTED]
+- [[solid_8]] - `defines` [EXTRACTED]
 - [[state_7]] - `defines` [EXTRACTED]
-- [[uint32_t_80]] - `references` [EXTRACTED]
-- [[value_5]] - `defines` [EXTRACTED]
+- [[uint32_t_85]] - `references` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_296

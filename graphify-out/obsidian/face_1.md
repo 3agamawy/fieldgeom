@@ -32,10 +32,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:623](vscode://file/C:/Users/3agamawy
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[carrier_1]] - `defines` [EXTRACTED]
-- [[loops_2]] - `defines` [EXTRACTED]
-- [[out_3]] - `defines` [EXTRACTED]
+- [[loops_1]] - `defines` [EXTRACTED]
+- [[out_4]] - `defines` [EXTRACTED]
 - [[probe_1]] - `defines` [EXTRACTED]
 - [[uint32_t_34]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

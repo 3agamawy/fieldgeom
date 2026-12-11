@@ -51,11 +51,11 @@ void add_motion(const JsonValue& motion, const std::string& what, double step, d
 
 ## Connections
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[Motions_6]] - `references` [EXTRACTED]
+- [[Motions_5]] - `references` [EXTRACTED]
 - [[place_of()]] - `calls` [EXTRACTED]
 - [[pose_of()]] - `calls` [EXTRACTED]
 - [[simulate()_1]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]
-- [[string_111]] - `references` [EXTRACTED]
+- [[string_119]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

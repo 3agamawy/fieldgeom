@@ -27,6 +27,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[fg_motions_free()]] - `references` [EXTRACTED]
 - [[fg_result_about()]] - `references` [EXTRACTED]
 - [[fg_result_free()]] - `references` [EXTRACTED]
+- [[fg_result_patches()]] - `references` [EXTRACTED]
 - [[fg_result_problem()]] - `references` [EXTRACTED]
 - [[fg_result_read()]] - `references` [EXTRACTED]
 - [[fg_scene_about()]] - `references` [EXTRACTED]

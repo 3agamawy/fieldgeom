@@ -60,10 +60,10 @@ bool read_points(const std::string& path, std::vector<Vec3>& out, std::string& w
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()_3]] - `calls` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

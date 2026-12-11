@@ -2,7 +2,7 @@
 source_file: "src/graph/shape.cpp"
 type: "code"
 community: "Community 18"
-location: "L231"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:231)
+in [[shape.cpp]] · [src/graph/shape.cpp:260](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:260)
 
 ```cpp
   void fail(std::string_view code, std::uint32_t line, std::string message) {
@@ -37,8 +37,8 @@ in [[shape.cpp]] · [src/graph/shape.cpp:231](vscode://file/C:/Users/3agamawy/fi
 - [[dot-scalars()]] - `calls` [EXTRACTED]
 - [[dot-small()]] - `calls` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 - [[uint32_t_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

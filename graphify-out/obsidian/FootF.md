@@ -32,9 +32,9 @@ struct FootF {
 ## Connections
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[n_4]] - `defines` [EXTRACTED]
-- [[off_6]] - `defines` [EXTRACTED]
-- [[s_2]] - `defines` [EXTRACTED]
+- [[n_3]] - `defines` [EXTRACTED]
+- [[off_7]] - `defines` [EXTRACTED]
+- [[s_1]] - `defines` [EXTRACTED]
 - [[sense_2]] - `defines` [EXTRACTED]
 - [[stretch_3]] - `defines` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]

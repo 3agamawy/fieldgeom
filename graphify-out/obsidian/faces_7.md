@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 172"
-location: "L94"
+community: "Community 183"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_183
 ---
 
 # faces
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:94)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:102)
 
 ```cpp
   // A shape file only. Null for an import.
@@ -25,4 +25,4 @@ in [[scene.h]] · [include/fieldgeom/api/scene.h:94](vscode://file/C:/Users/3aga
 ## Connections
 - [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_183

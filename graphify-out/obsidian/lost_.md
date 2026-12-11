@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[src/api/simulator.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:60)
+in [[simulator.h]] · [src/api/simulator.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:60)
 
 ```cpp
   bool lost_ = false;  // a card failed

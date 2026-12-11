@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/face_work.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp) · 138 lines
+File [bench/face_work.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp) · 141 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `7d8a50b7c` · bench: fg_face_work counts the work of a drawing by kind of face; open question A11
 
 Opening comment:
@@ -32,7 +33,7 @@ Opening comment:
 //   fg_face_work [--threads n] <file> ...
 ```
 
-> [!abstract]- Full source (138 lines)
+> [!abstract]- Full source (141 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -66,7 +67,7 @@ Opening comment:
 > double since(Clock::time_point from) {
 >   return std::chrono::duration<double>(Clock::now() - from).count();
 > }
-> Key key(const fg::eval::PatchId& p) { return {p.node, p.face, p.instance}; }
+> Key key(const fg::eval::PatchId& p) { return {p.node(), p.face(), p.instance()}; }
 >
 > struct Watch final : fg::eval::Evaluator {
 >   const fg::eval::Evaluator& within;
@@ -135,8 +136,11 @@ Opening comment:
 >       if (!i.known || !i.has_face) return "no face named";
 >       const auto& model = scene->import.parts[i.part].model;
 >       const std::string kind = to_string(model.surfaces[model.faces[i.face].surface].kind);
->       const bool round = kind == "cylinder" || kind == "cone" || kind == "sphere" || kind == "torus";
->       return std::string(kind == "plane" ? "flat" : round ? "round" : "freeform") +
+>       const bool round =
+>           kind == "cylinder" || kind == "cone" || kind == "sphere" || kind == "torus";
+>       return std::string(kind == "plane" ? "flat"
+>                          : round         ? "round"
+>                                          : "freeform") +
 >              (triangles.contains(key(p)) ? ", shown" : ", NOT shown");
 >     };
 >     std::map<Key, std::string> names;
@@ -150,9 +154,9 @@ Opening comment:
 >     for (const auto& [k, n] : triangles) {
 >       if (names.contains(k)) classes[names[k]].triangles += n;
 >     }
->     std::printf("file %zu: drawing %.2f s on %u threads, %zu points asked in %.2f s, %zu triangles\n",
->                 f + 1, drawing, threads, watch.points.size(), watch.seconds,
->                 surface.triangles.size() / 3);
+>     std::printf(
+>         "file %zu: drawing %.2f s on %u threads, %zu points asked in %.2f s, %zu triangles\n",
+>         f + 1, drawing, threads, watch.points.size(), watch.seconds, surface.triangles.size() / 3);
 >     std::mt19937_64 rng(7);
 >     for (auto& [n, c] : classes) {
 >       std::shuffle(c.points.begin(), c.points.end(), rng);
@@ -161,12 +165,12 @@ Opening comment:
 >       const Clock::time_point at = Clock::now();
 >       reference->eval(std::span(c.points).first(some), watch.last, out);
 >       const double each = since(at) / static_cast<double>(some);
->       std::printf("  %-22s %5zu faces  %9zu points (%5.1f%%)  about %7.2f s  %8llu triangles\n",
->                   n.c_str(), c.faces.size(), c.points.size(),
->                   100.0 * static_cast<double>(c.points.size()) /
->                       static_cast<double>(watch.points.size()),
->                   each * static_cast<double>(c.points.size()),
->                   static_cast<unsigned long long>(c.triangles));
+>       std::printf(
+>           "  %-22s %5zu faces  %9zu points (%5.1f%%)  about %7.2f s  %8llu triangles\n", n.c_str(),
+>           c.faces.size(), c.points.size(),
+>           100.0 * static_cast<double>(c.points.size()) / static_cast<double>(watch.points.size()),
+>           each * static_cast<double>(c.points.size()),
+>           static_cast<unsigned long long>(c.triangles));
 >     }
 >     std::fflush(stdout);
 >   }
@@ -176,8 +180,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_13]] - `contains` [EXTRACTED]
-- [[Key_2]] - `contains` [EXTRACTED]
+- [[Clock_9]] - `contains` [EXTRACTED]
+- [[Key_3]] - `contains` [EXTRACTED]
 - [[Watch]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
@@ -185,17 +189,17 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[key()_1]] - `contains` [EXTRACTED]
-- [[main()_15]] - `contains` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[key()]] - `contains` [EXTRACTED]
+- [[main()_3]] - `contains` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[set_9]] - `imports` [EXTRACTED]
-- [[since()_8]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[set_10]] - `imports` [EXTRACTED]
+- [[since()_2]] - `contains` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tuple_2]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

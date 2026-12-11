@@ -2,7 +2,7 @@
 source_file: "apps/service/face.cpp"
 type: "code"
 community: "Community 290"
-location: "L89"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:89)
+in [[face.cpp]] · [apps/service/face.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:97)
 
 ```cpp
 // The angle an edge on a circle sweeps, radians.
@@ -33,9 +33,9 @@ double sweep(const brep::Model& m, const brep::Edge& e, const brep::Curve& c) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_16]] - `references` [EXTRACTED]
-- [[Edge_14]] - `references` [EXTRACTED]
-- [[Model_19]] - `references` [EXTRACTED]
+- [[Curve_15]] - `references` [EXTRACTED]
+- [[Edge_16]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[edge_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L154"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:154](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:154)
+in [[native.cpp]] · [python/native.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:155)
 
 ```cpp
 // Distances, with a stated error for each. `within`: how far off they may be, so that the GPU can
 // answer. 0: the reference does. state: 1 exact within the error, 0 only a bound.
+// `patch`: null, or room for the provenance record of every point (fieldgeom/core/patch_id.h).
 FG_OUT int fg_distances(void* engine, void* scene, const double* points, std::uint64_t count,
-                        double within, double* value, double* error, std::uint8_t* state, char* why,
-                        int room) {
+                        double within, double* value, double* error, std::uint8_t* state,
+                        std::uint64_t* patch, char* why, int room) {
   const Text said{why, room};
   return guarded<int>(said, -1, [&] {
     std::vector<fg::Vec3> at(static_cast<std::size_t>(count));
@@ -38,6 +39,7 @@ FG_OUT int fg_distances(void* engine, void* scene, const double* points, std::ui
       value[i] = s.value;
       error[i] = s.error_bound;
       state[i] = s.status == fg::eval::Status::Certified ? 1 : 0;
+      if (patch != nullptr) patch[i] = s.patch.bits;
     }
     return 0;
   });
@@ -50,7 +52,7 @@ FG_OUT int fg_distances(void* engine, void* scene, const double* points, std::ui
 - [[ended_well()]] - `calls` [EXTRACTED]
 - [[guarded()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_49]] - `references` [EXTRACTED]
-- [[uint8_t_11]] - `references` [EXTRACTED]
+- [[uint64_t_51]] - `references` [EXTRACTED]
+- [[uint8_t_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

@@ -1,0 +1,35 @@
+---
+type: community
+members: 6
+---
+
+# Community 353
+
+**Members:** 6 nodes
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+Where its members come from:
+<!-- context:end -->
+
+## Members
+- [[Review of all three stages]] - document - docs/reports/STEP5.md
+- [[Stage 1 preparing a part]] - document - docs/reports/STEP5.md
+- [[Stage 2 simulations on the GPU]] - document - docs/reports/STEP5.md
+- [[Stage 3 the commands, and every solid of a file]] - document - docs/reports/STEP5.md
+- [[Step 5 the engine on the GPU]] - document - docs/reports/STEP5.md
+- [[Where the time goes]] - document - docs/reports/STEP5.md
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_353
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 84]]
+
+## Top bridge nodes
+- [[Step 5 the engine on the GPU]] - degree 5, connects to 1 community

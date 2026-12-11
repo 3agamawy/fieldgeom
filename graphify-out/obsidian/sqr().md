@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
 community: "Community 322"
-location: "L138"
+location: "L127"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval.h]] · [include/fieldgeom/core/interval.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:138)
+in [[interval.h]] · [include/fieldgeom/core/interval.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:127)
 
 ```cpp
 // The square. Unlike a * a it knows both factors are the same number, so it is never negative.
@@ -37,7 +37,7 @@ inline Interval sqr(const Interval& a) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [INFERRED]
+- [[TEST()_30]] - `calls` [INFERRED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[add_hyperbola()]] - `calls` [INFERRED]
 - [[add_parabola()]] - `calls` [INFERRED]

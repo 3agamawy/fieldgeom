@@ -22,9 +22,9 @@ std::string wrap(std::string_view data) { return std::string(kHead) + std::strin
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_31]] - `calls` [EXTRACTED]
+- [[TEST()_36]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_100]] - `references` [EXTRACTED]
+- [[string_103]] - `references` [EXTRACTED]
 - [[string_view_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_59

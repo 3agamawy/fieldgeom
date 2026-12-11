@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1494"
+community: "Community 306"
+location: "L1495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_306
 ---
 
 # .walk()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1494](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1494)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1495](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1495)
 
 ```cpp
   bool walk(Vec3 p, Vec3& where) const {
@@ -62,4 +62,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1494](vscode://file/C:
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_306

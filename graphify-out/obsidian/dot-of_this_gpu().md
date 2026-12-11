@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 89"
-location: "L73"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Driver::of_this_gpu` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:73](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:73)
+`fg::gpu::Driver::of_this_gpu` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:74)
 
 ```text
   static Driver of_this_gpu() {

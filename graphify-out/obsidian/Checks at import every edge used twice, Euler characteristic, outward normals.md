@@ -15,11 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> | The closest point is | Normal used |
-> |---|---|
-> | inside a face | the face's outward normal at `q` |
+> **Checks at import.** A shell is accepted as closed and oriented when every edge is used exactly
+> twice, once in each direction. The Euler characteristic is computed and reported. Whether the
+> normals point outward is checked by evaluating the sign at a point outside the bounding box. An
+> outer shell that turns out to be inside out is reported and read as the bounded solid. Void shells
+> of a solid with cavities are expected to face the other way.
 
-Open in VS Code: [docs/ARCHITECTURE.md:424](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:424)
+Open in VS Code: [docs/ARCHITECTURE.md:474](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:474)
 <!-- context:end -->
 
 ## Connections

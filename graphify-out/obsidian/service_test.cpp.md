@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 294"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_225
 ---
 
 # service_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 685 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 767 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `bc8ab78ba` · service test: keep the answer a pointer points into
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
@@ -34,7 +35,7 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (685 lines)
+> [!abstract]- Full source (767 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
@@ -52,6 +53,7 @@ Opening comment:
 > #include <map>
 > #include <memory>
 > #include <random>
+> #include <set>
 > #include <sstream>
 > #include <string>
 > #include <thread>
@@ -430,6 +432,12 @@ Opening comment:
 >   EXPECT_TRUE(same(vec_of(s->get("axis")->get("point")), {5.0, -3.0, 2.0}));
 >   EXPECT_TRUE(same(vec_of(s->get("axis")->get("direction")), {0.0, 0.0, 1.0}));
 >   EXPECT_FALSE(f.get("placed")->flag);
+>   // The face carries its provenance record (step #1): a face of the file, placed by nothing.
+>   const auto record = fg::api::patch_from_json(*f.get("provenance"));
+>   ASSERT_TRUE(record.has_value());
+>   EXPECT_EQ(record->role(), fg::SurfaceRole::ImportedFace);
+>   EXPECT_EQ(record->parent_b(), 0U);
+>   EXPECT_EQ(f.get("provenance")->get("id")->text, fg::to_text(*record));
 >   int circles = 0;
 >   int lines = 0;
 >   for (const JsonValue& e : f.get("edges")->items) {
@@ -490,6 +498,81 @@ Opening comment:
 >   get("/models/" + box + "/face?patch=0", 400);
 >   get("/models/" + box + "/face?patch=x", 400);
 >   get("/models/" + box + "/face?patch=999", 404);
+> }
+>
+> // A picked face of a design gives the sizes of the shape behind it as the design states them,
+> // each with its parameter, the feature that names the face, and the face as it is on the part.
+> TEST_F(ServiceTest, APickedFaceOfADesignGivesItsSizes) {
+>   // A 40 x 30 x 12 block minus a hole of 10, the parameter "hole_diameter", declared as "H1".
+>   const std::string name = "block_with_hole_feature.shape.json";
+>   const std::string id =
+>       id_of(post("/models?name=" + name, slurp(std::string(FG_TEST_DATA_DIR) + "/shape/" + name)));
+>   ASSERT_EQ(ended("models", id), "succeeded");
+>   const auto face_hit = [&](const char* ray) {
+>     const JsonValue hit = parse(post("/models/" + id + "/pick", ray));
+>     EXPECT_TRUE(hit.get("hit")->flag) << ray;
+>     return parse(get("/models/" + id + "/face?patch=" + std::to_string(hit.get("patch")->count)));
+>   };
+>
+>   // From the middle of the hole to its wall.
+>   const JsonValue wall = face_hit(R"({"origin":[0,0,0],"direction":[1,0,0]})");
+>   EXPECT_EQ(wall.get("kind")->text, "cylinder");
+>   EXPECT_EQ(wall.get("name")->text, "drill");
+>   EXPECT_EQ(wall.get("side")->text, "side");
+>   const auto record = fg::api::patch_from_json(*wall.get("provenance"));
+>   ASSERT_TRUE(record.has_value());
+>   EXPECT_EQ(record->role(), fg::SurfaceRole::PrimitiveFace);
+>   const JsonValue* sizes = wall.get("shape")->get("sizes");
+>   ASSERT_EQ(sizes->items.size(), 2U);
+>   EXPECT_EQ(sizes->items[0].get("what")->text, "diameter");
+>   EXPECT_EQ(sizes->items[0].get("value")->number, 10.0);
+>   EXPECT_EQ(sizes->items[0].get("param")->text, "hole_diameter");
+>   EXPECT_EQ(sizes->items[1].get("what")->text, "height");
+>   EXPECT_EQ(sizes->items[1].get("value")->number, 20.0);
+>   EXPECT_EQ(sizes->items[1].get("param"), nullptr);
+>   const JsonValue* feature = wall.get("feature");
+>   ASSERT_NE(feature, nullptr);
+>   EXPECT_EQ(feature->get("name")->text, "H1");
+>   EXPECT_EQ(feature->get("kind")->text, "hole");
+>   EXPECT_EQ(feature->get("role")->text, "wall");
+>   EXPECT_EQ(feature->get("note")->text, "clearance hole for a pin");
+>   // On the part the wall is a cylinder of radius 5 that ends in two circles, on the block's top
+>   // and bottom. The block is 12 high, so each circle is 10 pi long.
+>   const JsonValue* s = wall.get("surface");
+>   ASSERT_NE(s, nullptr);
+>   EXPECT_EQ(s->get("kind")->text, "cylinder");
+>   EXPECT_DOUBLE_EQ(s->get("radius")->number, 5.0);
+>   EXPECT_DOUBLE_EQ(s->get("diameter")->number, 10.0);
+>   int circles = 0;
+>   for (const JsonValue& e : wall.get("edges")->items) {
+>     if (e.get("kind")->text != "circle") continue;
+>     ++circles;
+>     EXPECT_DOUBLE_EQ(e.get("radius")->number, 5.0);
+>     EXPECT_DOUBLE_EQ(e.get("diameter")->number, 10.0);
+>   }
+>   EXPECT_EQ(circles, 2);
+>   std::set<std::string> beside;
+>   for (const JsonValue& n : wall.get("neighbours")->items) {
+>     EXPECT_EQ(n.get("name")->text, "block");
+>     EXPECT_EQ(n.get("kind")->text, "box");
+>     EXPECT_EQ(n.get("surface")->text, "plane");
+>     beside.insert(n.get("side")->text);
+>   }
+>   EXPECT_EQ(beside, (std::set<std::string>{"z-", "z+"}));
+>
+>   // The top of the block: a face of the base, a plane at z = 6 that faces up.
+>   const JsonValue top = face_hit(R"({"origin":[15,10,30],"direction":[0,0,-1]})");
+>   EXPECT_EQ(top.get("kind")->text, "box");
+>   EXPECT_EQ(top.get("side")->text, "z+");
+>   ASSERT_EQ(top.get("shape")->get("sizes")->items.size(), 3U);
+>   EXPECT_EQ(top.get("shape")->get("sizes")->items[0].get("value")->number, 40.0);
+>   EXPECT_EQ(top.get("shape")->get("sizes")->items[1].get("value")->number, 30.0);
+>   EXPECT_EQ(top.get("shape")->get("sizes")->items[2].get("value")->number, 12.0);
+>   EXPECT_EQ(top.get("feature")->get("role")->text, "top");
+>   ASSERT_NE(top.get("surface"), nullptr);
+>   EXPECT_EQ(top.get("surface")->get("kind")->text, "plane");
+>   EXPECT_DOUBLE_EQ(top.get("surface")->get("point")->items[2].number, 6.0);
+>   EXPECT_DOUBLE_EQ(top.get("surface")->get("normal")->items[2].number, 1.0);
 > }
 >
 > TEST_F(ServiceTest, TheLoosestSeamsAreListed) {
@@ -729,7 +812,7 @@ Opening comment:
 - [[ServiceCardTest]] - `contains` [EXTRACTED]
 - [[ServiceFreeformCheckTest]] - `contains` [EXTRACTED]
 - [[ServiceTest]] - `contains` [EXTRACTED]
-- [[TEST()_23]] - `contains` [EXTRACTED]
+- [[TEST()_27]] - `contains` [EXTRACTED]
 - [[TEST_F()]] - `contains` [EXTRACTED]
 - [[Unpacked]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
@@ -750,18 +833,19 @@ Opening comment:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
-- [[number()_7]] - `contains` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
+- [[number()_8]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
+- [[set_10]] - `imports` [EXTRACTED]
 - [[slurp()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[step()]] - `contains` [EXTRACTED]
 - [[stl()]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[unpack()_1]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_225

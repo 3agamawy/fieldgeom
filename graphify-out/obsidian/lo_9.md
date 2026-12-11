@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 253"
-location: "L500"
+community: "Community 246"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Community_246
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:500](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:500)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:19)
 
 ```cpp
-  float lo;
+  Vec3 lo{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hint]] - `defines` [EXTRACTED]
+- [[Box3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_253
+#graphify/code #graphify/EXTRACTED #community/Community_246

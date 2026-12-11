@@ -1,11 +1,11 @@
 ---
 type: community
-members: 61
+members: 51
 ---
 
 # Community 74
 
-**Members:** 61 nodes
+**Members:** 51 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-along()]] - code - src/boundary/curves.h
 - [[dot-at()]] - code - src/boundary/curves.h
-- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-radius()]] - code - src/boundary/curves.h
 - [[dot-speed()]] - code - src/boundary/curves.h
 - [[dot-stretch()]] - code - src/boundary/table.cpp
-- [[dot-stretches()]] - code - src/boundary/table.cpp
-- [[dot-take_apart()]] - code - src/boundary/table.cpp
-- [[Box3]] - code - include/fieldgeom/core/ivec.h
 - [[Carrier]] - code - src/boundary/curves.h
 - [[Curve_19]] - code
 - [[Flat]] - code - src/boundary/curves.cpp
-- [[Leaf_18]] - code
 - [[Walk]] - code - src/boundary/curves.cpp
 - [[add_line()]] - code - src/boundary/curves.cpp
 - [[add_round()]] - code - src/boundary/curves.cpp
@@ -41,13 +35,10 @@ Where its members come from:
 - [[follow()_1]] - code - src/boundary/curves.cpp
 - [[followed()]] - code - src/boundary/curves.cpp
 - [[frame_about()]] - code - src/boundary/curves.cpp
-- [[grown()_2]] - code - src/boundary/curves.cpp
-- [[grown()_3]] - code - src/boundary/table.cpp
-- [[hi_22]] - code - include/fieldgeom/core/ivec.h
+- [[grown()_3]] - code - src/boundary/curves.cpp
 - [[holds()_1]] - code - src/boundary/curves.cpp
 - [[k_6]] - code - src/boundary/curves.h
-- [[kind_30]] - code - src/boundary/curves.h
-- [[lo_23]] - code - include/fieldgeom/core/ivec.h
+- [[kind_33]] - code - src/boundary/curves.h
 - [[meet()_1]] - code - src/boundary/curves.cpp
 - [[meet_flat()]] - code - src/boundary/curves.cpp
 - [[normal()]] - code - src/boundary/curves.cpp
@@ -57,22 +48,21 @@ Where its members come from:
 - [[pipe_and_bend()]] - code - src/boundary/curves.cpp
 - [[place()_3]] - code - src/boundary/curves.cpp
 - [[plane_cylinder()]] - code - src/boundary/curves.cpp
-- [[points_19]] - code - src/boundary/curves.cpp
+- [[points_20]] - code - src/boundary/curves.cpp
 - [[r_6]] - code - src/boundary/curves.h
-- [[ray_may_meet()]] - code - src/brep/kernel.cpp
 - [[ring()]] - code - src/boundary/curves.cpp
 - [[roundness()]] - code - src/boundary/curves.cpp
-- [[same()_2]] - code - src/boundary/curves.cpp
+- [[same()_3]] - code - src/boundary/curves.cpp
 - [[settle()_2]] - code - src/boundary/curves.cpp
 - [[size_of()]] - code - src/boundary/curves.cpp
 - [[solve()]] - code - src/boundary/curves.cpp
-- [[string_108]] - code
+- [[string_110]] - code
 - [[to_chord()]] - code - src/boundary/curves.cpp
 - [[to_local_1]] - code - src/compile/compile.cpp
 - [[touching_point()]] - code - src/boundary/curves.cpp
-- [[unit()_6]] - code - src/boundary/curves.cpp
+- [[unit()_7]] - code - src/boundary/curves.cpp
 - [[value()_1]] - code - src/boundary/curves.cpp
-- [[vector_114]] - code
+- [[vector_116]] - code
 - [[ways_1]] - code - src/boundary/curves.cpp
 - [[z_21]] - code - src/boundary/curves.cpp
 
@@ -84,60 +74,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_Community 20]]
-- 26 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 154]]
-- 6 edges to [[_COMMUNITY_Community 151]]
-- 5 edges to [[_COMMUNITY_Community 278]]
+- 32 edges to [[_COMMUNITY_Community 20]]
+- 31 edges to [[_COMMUNITY_Community 246]]
 - 4 edges to [[_COMMUNITY_Community 261]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 185]]
-- 3 edges to [[_COMMUNITY_Community 322]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 278]]
 - 3 edges to [[_COMMUNITY_Community 328]]
-- 2 edges to [[_COMMUNITY_Community 260]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 188]]
-- 2 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 211]]
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 335]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 283]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 242]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Box3]] - degree 85, connects to 40 communities
+- [[curves.cpp]] - degree 40, connects to 5 communities
 - [[Carrier]] - degree 27, connects to 5 communities
-- [[curves.cpp]] - degree 40, connects to 4 communities
-- [[dot-IVec3()]] - degree 5, connects to 4 communities
-- [[ray_may_meet()]] - degree 5, connects to 4 communities
+- [[to_local_1]] - degree 12, connects to 5 communities
+- [[add_round()]] - degree 12, connects to 3 communities
+- [[frame_about()]] - degree 11, connects to 3 communities

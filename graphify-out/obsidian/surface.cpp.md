@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_92
 ---
 
 # surface.cpp
@@ -18,6 +18,7 @@ File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/s
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `7377b1b0a` · drawing: no piece of a question is full of the points that take long
 - 2026-12-09 · `2d14c9c46` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
@@ -936,7 +937,7 @@ Opening comment:
 >     for (const Triangle& t : triangles) {
 >       const eval::PatchId& id = crossings_[t.crossing].patch;
 >       const auto [patch, fresh] = patches.try_emplace(
->           Key{id.node, id.face, id.instance}, static_cast<std::uint32_t>(out.patches.size()));
+>           Key{id.node(), id.face(), id.instance()}, static_cast<std::uint32_t>(out.patches.size()));
 >       if (fresh) out.patches.push_back(id);
 >       for (const std::uint32_t c : t.c) {
 >         const auto [at, added] =
@@ -1009,10 +1010,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Builder]] - `contains` [EXTRACTED]
 - [[Cell_1]] - `contains` [EXTRACTED]
-- [[Clock_9]] - `contains` [EXTRACTED]
+- [[Clock_14]] - `contains` [EXTRACTED]
 - [[Crossing_1]] - `contains` [EXTRACTED]
 - [[Field]] - `contains` [EXTRACTED]
 - [[Sheet]] - `contains` [EXTRACTED]
@@ -1025,17 +1026,17 @@ Opening comment:
 - [[faces.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[meet()]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
-- [[since()_2]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[since()_3]] - `contains` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tuple_2]] - `imports` [EXTRACTED]
-- [[unit()_2]] - `contains` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
 - [[unordered_map_5]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_92

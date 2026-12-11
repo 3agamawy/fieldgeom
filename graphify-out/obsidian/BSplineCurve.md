@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 237"
+community: "Community 70"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Community_70
 ---
 
 # BSplineCurve
@@ -36,32 +36,32 @@ struct BSplineCurve {
 - [[add_spline()]] - `references` [EXTRACTED]
 - [[append()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[by_definition()]] - `references` [EXTRACTED]
+- [[by_definition()_1]] - `references` [EXTRACTED]
 - [[circle()]] - `references` [EXTRACTED]
 - [[circle_spline()]] - `references` [EXTRACTED]
 - [[cubic()]] - `references` [EXTRACTED]
-- [[degree_2]] - `defines` [EXTRACTED]
-- [[high()_1]] - `references` [EXTRACTED]
+- [[degree_3]] - `defines` [EXTRACTED]
 - [[high()]] - `references` [EXTRACTED]
+- [[high()_1]] - `references` [EXTRACTED]
 - [[inside_its_points()]] - `references` [EXTRACTED]
 - [[is_closed()]] - `references` [EXTRACTED]
 - [[knots_1]] - `defines` [EXTRACTED]
+- [[low()_1]] - `references` [EXTRACTED]
 - [[low()_2]] - `references` [EXTRACTED]
-- [[low()]] - `references` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
 - [[point_at()_3]] - `references` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
+- [[points_19]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[random_spline()]] - `references` [EXTRACTED]
 - [[refuse()]] - `references` [EXTRACTED]
 - [[spline_at()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
-- [[weights_1]] - `defines` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
+- [[weights_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_237
+#graphify/code #graphify/EXTRACTED #community/Community_70

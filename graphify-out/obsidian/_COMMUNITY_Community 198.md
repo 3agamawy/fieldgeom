@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[NearT]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dist_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[on]] - code - include/fieldgeom/brep/brick_parts.h
+- [[on_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[w_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[x_13]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x_10]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

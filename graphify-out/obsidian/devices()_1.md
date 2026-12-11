@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
-location: "L1090"
+community: "Community 65"
+location: "L1091"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_65
 ---
 
 # devices()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1090](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1090)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1091](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1091)
 
 ```text
 int devices() {
@@ -28,4 +28,4 @@ int devices() {
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_65

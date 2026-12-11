@@ -25,8 +25,8 @@ Exact exact_quotient(double x, double y) {
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[Exact_1]] - `references` [EXTRACTED]
+- [[TEST()_30]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 - [[sign()]] - `calls` [EXTRACTED]
 

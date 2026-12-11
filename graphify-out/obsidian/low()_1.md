@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 39"
-location: "L62"
+community: "Community 55"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_55
 ---
 
 # low()
@@ -14,19 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:62)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:20)
 
 ```cpp
-FG_HD P<float> low(const P<double>& v) {
-  return {static_cast<float>(v.x), static_cast<float>(v.y), static_cast<float>(v.z)};
-}
+double low(const BSplineCurve& c) { return c.knots[c.degree]; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-centre()_1]] - `calls` [EXTRACTED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
-- [[P]] - `references` [EXTRACTED]
-- [[brick_tree.h]] - `contains` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[is_closed()]] - `calls` [EXTRACTED]
+- [[parameter_of()_1]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
+- [[point_on()]] - `calls` [EXTRACTED]
+- [[spline_polyline()]] - `calls` [EXTRACTED]
+- [[stretch()]] - `calls` [EXTRACTED]
+- [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_55

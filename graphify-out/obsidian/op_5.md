@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 224"
-location: "L22"
+community: "Community 247"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_247
 ---
 
 # op
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:22)
+in [[program.h]] · [include/fieldgeom/compile/program.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:96)
 
 ```cpp
   Op op = Op::Leaf;
@@ -22,6 +22,6 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:22](vscode://file/C:/U
 <!-- context:end -->
 
 ## Connections
-- [[Term]] - `defines` [EXTRACTED]
+- [[Instr]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_247

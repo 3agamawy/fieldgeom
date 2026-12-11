@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 210"
-location: "L130"
+community: "Community 78"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/Community_78
 ---
 
 # .product()
@@ -14,32 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::product` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:130)
+`fg::IntervalMath::product` · in [[interval_math.h]] · [include/fieldgeom/core/interval_math.h:178](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval_math.h:178)
 
 ```cpp
-  static Range product(const Cubic& f, const Cubic& g) {
-    double sum[7][7] = {};
-    for (int k = 0; k < 256; ++k) {
-      sum[k / 64 + k / 4 % 4][k / 16 % 4 + k % 4] +=
-          dot(f.c[k / 64][k / 16 % 4], g.c[k / 4 % 4][k % 4]);
-    }
-    Range out{sum[0][0], 0.0, {}};
-    for (int k = 1; k < 49; ++k) {
-      const double one = std::ldexp(std::fabs(sum[k / 7][k % 7]), -(k / 7) - k % 7);
-      out.off += one;
-      out.with[0] += k / 7 > 0 ? one : 0.0;
-      out.with[1] += k % 7 > 0 ? one : 0.0;
-    }
-    return out;
-  }
+  static FG_IM R product(R x, R y) { return (x == R(0) || y == R(0)) ? R(0) : x * y; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-cut()]] - `calls` [EXTRACTED]
-- [[Cubic]] - `references` [EXTRACTED]
-- [[PatchExport_1]] - `method` [EXTRACTED]
-- [[Range_3]] - `references` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
+- [[FG_IM]] - `references` [EXTRACTED]
+- [[IntervalMath]] - `method` [EXTRACTED]
+- [[mul_down()]] - `calls` [EXTRACTED]
+- [[mul_up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_210
+#graphify/code #graphify/EXTRACTED #community/Community_78

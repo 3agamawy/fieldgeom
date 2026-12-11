@@ -55,7 +55,7 @@ void plane_cylinder(const Carrier& p, const Carrier& c, const Box3& where,
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[meet()_1]] - `calls` [EXTRACTED]
 - [[place()_3]] - `calls` [EXTRACTED]
-- [[unit()_6]] - `calls` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[unit()_7]] - `calls` [EXTRACTED]
+- [[vector_116]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

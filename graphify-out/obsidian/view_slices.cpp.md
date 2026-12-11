@@ -18,6 +18,7 @@ File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
@@ -183,7 +184,7 @@ Opening comment:
 > }
 >
 > std::uint32_t PatchTable::index(const eval::PatchId& p) {
->   const auto [it, fresh] = index_.try_emplace({p.node, p.face, p.instance}, 0U);
+>   const auto [it, fresh] = index_.try_emplace({p.node(), p.face(), p.instance()}, 0U);
 >   if (fresh) {
 >     list_.push_back(p);
 >     it->second = static_cast<std::uint32_t>(list_.size());
@@ -195,7 +196,7 @@ Opening comment:
 >   const api::PatchInfo info = api::describe(scene, p);
 >   if (!info.known) {
 >     // Not an imported solid: a primitive of the graph, named by its node.
->     const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
+>     const graph::Node* node = scene.graph.find(graph::NodeId{p.node()});
 >     if (node == nullptr) {
 >       j.null();
 >       return;
@@ -204,15 +205,15 @@ Opening comment:
 >     j.key("node").count(node->id.v);
 >     j.key("kind").text(graph::kind_name(node->kind));
 >     j.key("name").text(node->name);
->     j.key("face").count(p.face);
+>     j.key("face").count(p.face());
 >     // The side as a person calls it, and the node that puts it there.
 >     const bool primitive = static_cast<int>(node->kind) < prim::kShapeCount;
 >     j.key("side").text(
->         primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face))
->                   : "face " + std::to_string(p.face));
+>         primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face()))
+>                   : "face " + std::to_string(p.face()));
 >     std::string path;
->     if (p.instance < scene.program->instances.size()) {
->       for (const graph::NodeId id : scene.program->instances[p.instance].path) {
+>     if (p.instance() < scene.program->instances.size()) {
+>       for (const graph::NodeId id : scene.program->instances[p.instance()].path) {
 >         const graph::Node* placing = scene.graph.find(id);
 >         if (placing == nullptr) continue;
 >         path += (path.empty() ? "" : " / ") +
@@ -355,15 +356,15 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
+- [[Model_29]] - `imports` [EXTRACTED]
 - [[PatchTableindex()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[base64()]] - `contains` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluate_slices()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
-- [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[patch_json()]] - `contains` [EXTRACTED]

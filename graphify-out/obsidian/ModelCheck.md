@@ -49,8 +49,8 @@ struct ModelCheck {
 - [[face_gap()]] - `references` [EXTRACTED]
 - [[has_extent]] - `defines` [EXTRACTED]
 - [[measured_tolerance_1]] - `defines` [EXTRACTED]
-- [[solids_3]] - `defines` [EXTRACTED]
-- [[vector_108]] - `references` [EXTRACTED]
+- [[solids_4]] - `defines` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
 - [[vertex_gap]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

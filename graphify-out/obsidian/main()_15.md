@@ -1,8 +1,8 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "bench/draw_check.cpp"
 type: "code"
 community: "Community 92"
-location: "L59"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,96 +14,95 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:59)
+in [[draw_check.cpp]] · [bench/draw_check.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp:32)
 
 ```cpp
 int main(int argc, char** argv) {
-  unsigned threads = 4;
+  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
+  fg::api::EngineConfig config;
+  config.threads = std::min(8U, all > 4 ? all - 4 : 1U);
+  config.gpu = true;
   std::vector<std::string> files;
   for (int i = 1; i < argc; ++i) {
     const std::string arg = argv[i];
     if (arg == "--threads" && i + 1 < argc) {
-      threads = static_cast<unsigned>(std::max(1, std::atoi(argv[++i])));
+      config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[++i])));
+    } else if (arg == "--no-gpu") {
+      config.gpu = false;
+    } else if (arg == "--gpu-memory" && i + 1 < argc) {
+      config.gpu_memory = static_cast<std::uint64_t>(std::max(1, std::atoi(argv[++i]))) << 20;
+    } else if (!arg.empty() && arg[0] == '-') {
+      std::fputs("fg_draw_check [--threads n] [--no-gpu] [--gpu-memory MB] <file> ...\n", stderr);
+      return 1;
     } else {
       files.push_back(arg);
     }
   }
-  fg::api::EngineConfig config;
-  config.threads = threads;
+  int code = 0;
   const auto engine = fg::api::Engine::create(config);
-  for (std::size_t f = 0; f < files.size(); ++f) {
-    const auto load = engine->load_file(files[f]);
+  for (std::size_t k = 0; k < files.size(); ++k) {
+    const Clock::time_point start = Clock::now();
+    const auto load = engine->load_file(files[k]);
     if (load->wait() != fg::api::JobState::Succeeded || load->scene()->program == nullptr) {
-      std::printf("file %zu: not loaded\n", f + 1);
+      std::printf("file %zu: not loaded\n", k + 1);
+      code = 1;
       continue;
     }
-    const auto scene = load->scene();
-    const auto reference = fg::eval::make_reference_evaluator(scene->program, threads);
-    const Watch watch(*reference);
-    const Clock::time_point start = Clock::now();
-    const fg::mesh::Surface surface =
-        fg::mesh::extract(*scene->program, watch, {}, fg::null_job_context());
-    const double drawing = since(start);
-
-    std::map<Key, std::uint64_t> triangles;
-    for (std::size_t t = 0; t < surface.triangles.size(); t += 3) {
-      ++triangles[key(surface.patches[surface.patch[surface.triangles[t]]])];
+    const double loaded = since(start);
+    const auto drawing = engine->surface(load->scene());
+    // How long the bar stood still at most while the solid was drawn: its number (the share done)
+    // and its text (the stage), seen every 20 ms as the page would see them.
+    double still_number = 0.0;
+    double still_text = 0.0;
+    double number = -1.0;
+    std::string text;
+    Clock::time_point number_since = Clock::now();
+    Clock::time_point text_since = number_since;
+    // Where it is, every ten seconds: the stage and the share done, nothing about the part.
+    for (Clock::time_point said = Clock::now();;) {
+      const fg::api::JobProgress p = drawing->progress();
+      if (p.state != fg::api::JobState::Queued && p.state != fg::api::JobState::Running) break;
+      if (p.fraction != number) {
+        number = p.fraction;
+        number_since = Clock::now();
+      }
+      if (p.stage != text) {
+        text = p.stage;
+        text_since = Clock::now();
+      }
+      still_number = std::max(still_number, since(number_since));
+      still_text = std::max(still_text, since(text_since));
+      if (since(said) >= 10.0) {
+        std::printf("file %zu: at %.0f s: %s, %.3f; the bar stood still at most %.2f s\n", k + 1,
+                    since(start), p.stage.c_str(), p.fraction, still_number);
+        std::fflush(stdout);
+        said = Clock::now();
+      }
+      std::this_thread::sleep_for(std::chrono::milliseconds(20));
     }
-    struct Class {
-      std::set<Key> faces;
-      std::uint64_t triangles = 0;
-      std::vector<fg::Vec3> points;
-    };
-    std::map<std::string, Class> classes;
-    const auto name = [&](const fg::eval::PatchId& p) -> std::string {
-      const fg::api::PatchInfo i = fg::api::describe(*scene, p);
-      if (!i.known || !i.has_face) return "no face named";
-      const auto& model = scene->import.parts[i.part].model;
-      const std::string kind = to_string(model.surfaces[model.faces[i.face].surface].kind);
-      const bool round = kind == "cylinder" || kind == "cone" || kind == "sphere" || kind == "torus";
-      return std::string(kind == "plane" ? "flat" : round ? "round" : "freeform") +
-             (triangles.contains(key(p)) ? ", shown" : ", NOT shown");
-    };
-    std::map<Key, std::string> names;
-    for (std::size_t i = 0; i < watch.points.size(); ++i) {
-      const auto [at, fresh] = names.try_emplace(key(watch.patches[i]));
-      if (fresh) at->second = name(watch.patches[i]);
-      Class& c = classes[at->second];
-      c.points.push_back(watch.points[i]);
-      c.faces.insert(at->first);
+    if (drawing->wait() != fg::api::JobState::Succeeded) {
+      std::printf("file %zu: not drawn: %s\n", k + 1, drawing->failure().c_str());
+      code = 1;
+      continue;
     }
-    for (const auto& [k, n] : triangles) {
-      if (names.contains(k)) classes[names[k]].triangles += n;
-    }
-    std::printf("file %zu: drawing %.2f s on %u threads, %zu points asked in %.2f s, %zu triangles\n",
-                f + 1, drawing, threads, watch.points.size(), watch.seconds,
-                surface.triangles.size() / 3);
-    std::mt19937_64 rng(7);
-    for (auto& [n, c] : classes) {
-      std::shuffle(c.points.begin(), c.points.end(), rng);
-      const std::size_t some = std::min<std::size_t>(c.points.size(), 4000);
-      std::vector<fg::eval::Sample> out(some);
-      const Clock::time_point at = Clock::now();
-      reference->eval(std::span(c.points).first(some), watch.last, out);
-      const double each = since(at) / static_cast<double>(some);
-      std::printf("  %-22s %5zu faces  %9zu points (%5.1f%%)  about %7.2f s  %8llu triangles\n",
-                  n.c_str(), c.faces.size(), c.points.size(),
-                  100.0 * static_cast<double>(c.points.size()) /
-                      static_cast<double>(watch.points.size()),
-                  each * static_cast<double>(c.points.size()),
-                  static_cast<unsigned long long>(c.triangles));
-    }
-    std::fflush(stdout);
-  }
-  return 0;
-}
+    const double solid = since(start);
+    const fg::api::GpuUse& u = drawing->gpu();
+    const fg::api::GpuUse::LeftBy& b = u.left_by;
+    std::printf(
+        "file %zu: load %.3f s, solid %.3f s, triangles %zu, gpu %s, points %llu, left %llu "
+        "(%.4f%%), processor %.3f s, preparing %.3f s, groups %u, bricks %llu bytes, needed %llu, "
+        "by exact %llu failed %llu outside %llu no_list %llu nothing %llu dark %llu unknown %llu "
+        "box %llu trim %llu side %llu together %llu wide %llu%s%s\n",
+        k + 1, loaded, solid, drawing->surface().triangles.size(), u.used ? "yes" : "no",
+        static_cast<unsigned long long>(u.points), static_cast<unsigned long long>(u.left),
+        u.points != 0 ? 100.0 * static_cast<double>(u.left) / static_cast<double>(u.points) : 0.0,
+        u.asking, u.preparing, u.groups, static_cast<unsigned long long>(u.memory),
 ```
+*… 14 more lines: [bench/draw_check.cpp:32-125](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp:32)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()_7]] - `calls` [EXTRACTED]
-- [[face_work.cpp]] - `contains` [EXTRACTED]
-- [[key()_1]] - `calls` [EXTRACTED]
-- [[since()_8]] - `calls` [EXTRACTED]
+- [[draw_check.cpp]] - `contains` [EXTRACTED]
+- [[since()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

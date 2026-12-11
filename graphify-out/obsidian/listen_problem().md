@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 38"
-location: "L847"
+location: "L849"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:847](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:847)
+in [[service.cpp]] · [apps/service/service.cpp:849](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:849)
 
 ```cpp
 std::string listen_problem(const std::string& address) {
@@ -34,6 +34,6 @@ std::string listen_problem(const std::string& address) {
 ## Connections
 - [[dot-start()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

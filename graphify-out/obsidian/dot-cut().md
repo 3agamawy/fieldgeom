@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::cut` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:236](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:236)
+`fg::brep::PatchExport::cut` · [bench/freeform_trial.cpp:236](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:236)
 
 ```cpp
   // The stretch `r` of a leaf: one piece, or its two halves.
@@ -103,21 +103,21 @@ tags:
 
 ## Connections
 - [[dot-across()_1]] - `calls` [EXTRACTED]
-- [[dot-add()_12]] - `calls` [EXTRACTED]
+- [[dot-add()_13]] - `calls` [EXTRACTED]
 - [[dot-cut()]] - `calls` [EXTRACTED]
 - [[dot-derived()_1]] - `calls` [EXTRACTED]
-- [[dot-down()_1]] - `calls` [EXTRACTED]
+- [[dot-down()_2]] - `calls` [EXTRACTED]
 - [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-product()_1]] - `calls` [EXTRACTED]
+- [[dot-product()_2]] - `calls` [EXTRACTED]
 - [[dot-spread()_1]] - `calls` [EXTRACTED]
-- [[dot-up()_1]] - `calls` [EXTRACTED]
+- [[dot-up()_2]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
-- [[Leaf_6]] - `references` [EXTRACTED]
-- [[Part_19]] - `references` [EXTRACTED]
+- [[Leaf_8]] - `references` [EXTRACTED]
+- [[Part_9]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

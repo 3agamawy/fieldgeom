@@ -16,12 +16,13 @@ tags:
 
 **Why:** No hidden state, safe across threads, old versions stay valid for diff and undo
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
-> | # | Decision | Why | Cost to change |
-> |---|---|---|---|
-> | S2 | **Modules and dependency order as in `ARCHITECTURE.md` section 2** | Keeps the model (graph) free of evaluation code and keeps the cache, sweep method and backend replaceable, as the brief requires | Expensive once M2 exists |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
+> | Component | Version | Licence | Used by | Shipped with the library |
+> |---|---|---|---|---|
+> | GoogleTest | 1.18.0 (release archive, SHA-256 `6e3191c1...37d8b5`, full value in `tests/CMakeLists.txt`) | BSD-3-Clause | tests only | No |
+> | pypdf | 7.2.0, in the local `.venv` | BSD-3-Clause | reading the reference PDFs | No |
 
-Open in VS Code: [docs/DECISIONS.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:101)
+Open in VS Code: [docs/DECISIONS.md:82](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:82)
 <!-- context:end -->
 
 ## Connections

@@ -18,6 +18,7 @@ File [src/feature/check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/featu
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 
 Opening comment:
@@ -161,7 +162,7 @@ Opening comment:
 >       continue;
 >     }
 >     t.bound_only += at.sample.status == eval::Status::BoundOnly ? 1 : 0;
->     if (at.sample.patch == eval::PatchId{leaf.source.v, on_leaf.face, leaf.instance}) {
+>     if (at.sample.patch == compile::patch_of(leaf, on_leaf.face)) {
 >       ++t.shown;
 >       t.shows[sector] = 1;
 >     } else {
@@ -522,21 +523,21 @@ Opening comment:
 - [[LeafTally]] - `contains` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
-- [[Tally]] - `contains` [EXTRACTED]
+- [[Tally_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[check_4]] - `imports` [EXTRACTED]
 - [[check()_3]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[coverage()]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
-- [[face_count()_1]] - `contains` [EXTRACTED]
+- [[face_count()]] - `contains` [EXTRACTED]
 - [[face_exists()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_text()]] - `contains` [EXTRACTED]
-- [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[finite()_1]] - `contains` [EXTRACTED]
 - [[has_axis()]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `contains` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[is_primitive()]] - `contains` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[node_text()]] - `contains` [EXTRACTED]
 - [[nodes_under()]] - `contains` [EXTRACTED]
 - [[note()]] - `contains` [EXTRACTED]
@@ -544,7 +545,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[rank()]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `contains` [EXTRACTED]
-- [[set_9]] - `imports` [EXTRACTED]
+- [[set_10]] - `imports` [EXTRACTED]
 - [[shape_of()_2]] - `contains` [EXTRACTED]
 - [[state_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L360"
+location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:360](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:360)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:370](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:370)
 
 ```cpp
 void read_edge(Line& line, Model& m) {
@@ -55,7 +55,7 @@ void read_edge(Line& line, Model& m) {
 
 ## Connections
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_conic()]] - `calls` [EXTRACTED]

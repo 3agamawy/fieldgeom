@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 292"
-location: "L38"
+location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -31,21 +31,26 @@ tags:
 > | P5 | Freeform faces, on the processor and on the GPU | done, 2026-12-08 and 2026-12-09 |
 > | P4 | The web viewer | built, marks measured on 2026-12-10. The owner's own check is to come |
 > | P6 | Hardening on real files | run on 2026-12-09 and 2026-12-10. Two of seven items are open |
-> | #1 | Face ID and tool-role provenance record | planned, next. Built today: `PatchId` (node, face, instance) on every answer |
-> | #2 | Local-frame float32 precision guard | planned. Built today: bricks in the frame of their own cell, with an error bound per cell |
-> | #3 | Directed rounding behind a trait, and Linux CI | planned. Built today: outward rounding by `nextafter` on the processor |
-> | #4 | Seam-free canonical primitives | planned. Built today: fingerprints that ignore seams, position and orientation |
-> | #5 | `.shape.json` frozen as a wire format | planned. Built today: the shape file, version 1, deterministic |
-> | #20, first part | Shapes written in Python, saved as `.shape.json` | planned. Built today: Python loads parts and runs simulations |
-> | #6 | Field certification apart from process data and motion | planned. Built today: the layering of the modules, checked in the build |
-> | #7 | Onboarding and reproducibility | planned. Built today: build scripts, generated test models, example shape files |
-> | Gate 1 | The owner's review of Phase 1 | after #7 |
-> | **Phase 1.5** | **Live surface without a mesh, inspection and DFM** | **planned** |
-> | #8 | Live surface without a mesh: Plan A against Plan B | planned. Built today: a mesh drawn by the engine, clicks cast through the field |
+> | #1 | Face ID and tool-role provenance record | done, 2026-12-10: one record of 64 bits on every answer, marks 60 to 65 pass. The owner kept the 64 bits for now (U46) |
+> | #2 | Local-frame float32 precision guard | done, 2026-12-10: checked 2,000 mm from the origin, 0 of 46,000 points outside the bound. The engine needed no change |
+> | #3 | Directed rounding behind a trait, and Linux CI | built, 2026-12-10: marks 70 to 73 pass on the processor and on the GPU. The Linux build is written and has not run |
+> | #4 | Seam-free canonical primitives | done, 2026-12-10: marks 75 to 77 pass. The answers had no seam. The equation text of a design had one, and it is fixed |
+> | #5 | `.shape.json` frozen as a wire format | done, 2026-12-10: `schema_version` 1, a published schema, marks 78 to 82 pass. What the format promises waits for the owner at Gate 1 (U44) |
+> | #20, first part | Shapes written in Python, saved as `.shape.json` | done, 2026-12-10: `python/fieldgeom/shapes.py`, marks 83 to 87 pass. The rest of #20 stays in Phase 3 |
+> | #6 | Field certification apart from process data and motion | done, 2026-12-10: marks 88 to 90 pass. The build check holds the names `process` and `motion`, and no engine code had to change |
+> | #7 | Onboarding and reproducibility | done, 2026-12-10, without a licence, which the owner dropped (U45): marks 91 to 93 pass |
+> | Gate 1 | The owner's review of Phase 1 | **reached on 2026-12-10: waiting for the owner** |
+> | **Phase 1.5** | **Three surface paths side by side, inspection and DFM** | **planned** |
+> | #8 | Three surface paths side by side: today's checked triangles, Plan A and Plan B | planned. Built today: a triangle surface drawn from the field and checked against it, clicks cast through the field |
 > | #9 | Scan read-outs by status, coverage per face | planned. Built today: the map from an STL scan to the part |
 > | #10 | Curvature on the winning leaf, crease checks by Face ID | planned. Built today: gradient and face on every answer |
 > | #11 | Relations between bodies, DFM queries | planned. Built today: least clearance of a tool against part and fixture |
 > | #12 | Dual contouring with sharp edges from Face IDs | planned. Built today: dual contouring, checked against the field |
+> | #23 | Round features recognised on an imported part: holes, bores and cones | planned, added on 2026-12-11. Built today: every face of an imported part with its surface, edges and neighbours, and feature states for designs |
+> | #24 | Edits of a recognised feature as field operations, with undo: resize, move, remove | planned, added on 2026-12-11. Built today: named sizes and edit commands with undo, for designs only |
+> | #25 | Viewer and service surface for the engine controls that exist: sizes, features with their state, undo and redo, the provenance record, the fingerprint check, datums and notes | planned, added on 2026-12-11. Built today: each of these in the engine, and in the viewer the sizes of the shape behind a clicked face |
+> | #26 | Warm re-evaluation in place when a parameter changes | planned, added on 2026-12-11. Built today: the same design with other sizes, from Python and C++, with only the changed faces worked out again |
+> | #27 | A "dirty, re-check needed" mark on earlier results after an edit | planned, added on 2026-12-11. Built today: feature states are worked out anew after every edit. Nothing marks an earlier result as stale |
 > | **Phase 2** | **Cuts, and CAM for the shop floor** | **planned** |
 > | C1 | Cusp test and the tool-sweep tests | planned. The spec is written |
 > | C2 | Guaranteed interval culling for tool sweeps, 500,000 cutter locations | planned |
@@ -70,19 +75,13 @@ tags:
 > | Q2 | CAM application | planned |
 > | Q3 | Post-processors and G-code output | planned |
 > | Q4 | Drawings and 2D import | planned |
-> | Q5 | Inspection (CMM) | planned. Built today: a scan compared with the part, in the viewer |
-> | #21 | Derivatives by parameter, boundary integrals | planned. Built today: named parameters, many versions in one call |
-> | #22 | Meshes with a certified tolerance, selective STEP export | planned. Built today: display meshes checked against the field |
 >
-> **The order.** In Phase 1 it is the order that was built. In the later phases it follows what each
->
-> *… 2 more lines in the source.*
+> *… 7 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:38](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:38)
+Open in VS Code: [docs/ROADMAP.md:42](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:42)
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `references` [INFERRED]
 - [[Roadmap every phase and step of the plan]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_292

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 354"
-location: "L104"
+community: "Community 301"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_301
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:104)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:163](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:163)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::size_t points = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BSplineSurface]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_301

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 143"
-location: "L88"
+community: "Community 150"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_150
 ---
 
 # OverlapCheck
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::OverlapCheck` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:88)
+`fg::brep::OverlapCheck` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:89)
 
 ```cpp
 // Which solids are searched for a surface that passes through itself (face_set.crossing).
@@ -34,4 +34,4 @@ enum class OverlapCheck : std::uint8_t {
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[overlap_check()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_150

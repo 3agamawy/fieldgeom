@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint_text.cpp"
+source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 243"
-location: "L62"
+community: "Community 4"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_4
 ---
 
 # mm()
@@ -14,21 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:62)
+in [[look.ts]] · [apps/web/src/look.ts:49](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:49)
 
-```cpp
-std::string mm(double v) { return number(v, 1e6); }
+```text
+// A length in mm: places as they come, at most `digits` behind the point, tiny ones as a power.
+export function mm(v: number | null | undefined, digits = 6): string {
+  if (v === null || v === undefined || !Number.isFinite(v)) return 'none';
+  if (v !== 0 && Math.abs(v) < 0.5 * 10 ** -digits) return v.toExponential(1);
+  return String(Number(v.toFixed(digits)));
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-number()_2]] - `calls` [EXTRACTED]
-- [[edge_text()]] - `calls` [EXTRACTED]
-- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
-- [[points_text()]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
-- [[surface_text()]] - `calls` [EXTRACTED]
-- [[swept_text()]] - `calls` [EXTRACTED]
+- [[Readout()_1]] - `calls` [EXTRACTED]
+- [[Report()]] - `calls` [EXTRACTED]
+- [[Workspace()]] - `calls` [EXTRACTED]
+- [[faceLines()]] - `calls` [EXTRACTED]
+- [[len()]] - `calls` [EXTRACTED]
+- [[look.test.ts]] - `imports` [EXTRACTED]
+- [[look.ts]] - `contains` [EXTRACTED]
+- [[panels.tsx]] - `imports` [EXTRACTED]
+- [[point()_2]] - `calls` [EXTRACTED]
+- [[sizeLines()]] - `calls` [EXTRACTED]
+- [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/Community_4

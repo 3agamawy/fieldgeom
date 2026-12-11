@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 89"
-location: "L352"
+location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::limit` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:352](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:352)
+`fg::gpu::OnCard::limit` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:353)
 
 ```text
   // What may be taken in all, what is taken now, and what is left of the limit.
@@ -26,6 +26,6 @@ tags:
 - [[dot-Engine()]] - `calls` [INFERRED]
 - [[dot-evaluate()_2]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

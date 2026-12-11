@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 28"
-location: "L27"
+community: "Community 23"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_23
 ---
 
 # norm()
@@ -14,16 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:27)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:54](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:54)
 
-```cpp
-inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
+```python
+def norm(a):
+    return math.sqrt(dot(a, a))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vec3]] - `references` [EXTRACTED]
+- [[check_solid()]] - `calls` [EXTRACTED]
 - [[dot()_4]] - `calls` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[math]] - `calls` [EXTRACTED]
+- [[point_line_distance()]] - `calls` [EXTRACTED]
+- [[surf_project()]] - `calls` [EXTRACTED]
+- [[tw()]] - `calls` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_23

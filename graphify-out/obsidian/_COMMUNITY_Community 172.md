@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 20
 ---
 
 # Community 172
 
-**Members:** 14 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
-- [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
-- [[Features_3]] - code
-- [[Scene]] - code - include/fieldgeom/api/scene.h
-- [[Sceneno_faces()]] - code - src/api/scene.cpp
-- [[components_1]] - code - include/fieldgeom/api/scene.h
-- [[diagnostics_2]] - code - include/fieldgeom/api/scene.h
-- [[faces_7]] - code - include/fieldgeom/api/scene.h
-- [[graph_1]] - code - include/fieldgeom/api/scene.h
-- [[import]] - code - include/fieldgeom/api/scene.h
-- [[occurrences_1]] - code - include/fieldgeom/api/scene.h
-- [[program_3]] - code - include/fieldgeom/api/scene.h
-- [[root_1]] - code - include/fieldgeom/api/scene.h
-- [[solids_4]] - code - include/fieldgeom/api/scene.h
+- [[Box_7]] - code - include/fieldgeom/compile/program.h
+- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
+- [[Cone_2]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_7]] - code - include/fieldgeom/compile/program.h
+- [[Leaf_6]] - code
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
+- [[Plane_3]] - code - include/fieldgeom/compile/program.h
+- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
+- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
+- [[Torus_2]] - code - include/fieldgeom/compile/program.h
+- [[coverage()]] - code - src/feature/check.cpp
+- [[face_count()]] - code - src/feature/check.cpp
+- [[face_exists()]] - code - src/feature/check.cpp
+- [[finite()_1]] - code - src/feature/check.cpp
+- [[has_axis()]] - code - src/feature/check.cpp
+- [[is_primitive()]] - code - src/feature/check.cpp
+- [[sample_leaf()]] - code - src/feature/check.cpp
+- [[uint32_t_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,21 +43,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 183]]
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 2 edges to [[_COMMUNITY_Community 178]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 11 edges to [[_COMMUNITY_Community 334]]
+- 7 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 258]]
 - 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[Scene]] - degree 30, connects to 13 communities
-- [[Sceneno_faces()]] - degree 4, connects to 3 communities
+- [[sample_leaf()]] - degree 14, connects to 5 communities
+- [[LeafKind]] - degree 17, connects to 4 communities
+- [[face_count()]] - degree 11, connects to 3 communities
+- [[coverage()]] - degree 6, connects to 3 communities
+- [[face_exists()]] - degree 5, connects to 2 communities

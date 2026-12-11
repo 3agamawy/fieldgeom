@@ -21,12 +21,15 @@ tags:
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
+- [[featurecheck.cpp]] - `imports` [EXTRACTED]
+- [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[reader.cpp]] - `imports` [EXTRACTED]
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[tessellate.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_225

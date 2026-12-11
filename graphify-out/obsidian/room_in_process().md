@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 207"
-location: "L444"
+location: "L442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:444](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:444)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:442](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:442)
 
 ```cpp
 // What this process may still take: under the limit of the job object it runs in (tools/gentle.ps1
@@ -58,7 +58,7 @@ std::uint64_t room_in_process(std::string& from) {
 ## Connections
 - [[CardBudgetCardBudget()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

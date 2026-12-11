@@ -17,11 +17,11 @@ tags:
 **Why:** Two front ends catch non-portable code early
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | T1 | **CMake 3.24 or later, Ninja, CMake presets** | Already installed with the compiler. Presets make the MSVC and clang-cl builds one command each. 3.24 is the first version that lets a dependency be taken from the system or downloaded with one declaration | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:57](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:57)
+Open in VS Code: [docs/DECISIONS.md:67](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:67)
 <!-- context:end -->
 
 ## Connections

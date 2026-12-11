@@ -30,7 +30,7 @@ Where its members come from:
 - [[picture()]] - code - apps/web/test/browser.mjs
 - [[press()]] - code - apps/web/test/browser.mjs
 - [[profile_2]] - code - apps/web/test/browser.mjs
-- [[readout()_1]] - code - apps/web/test/browser.mjs
+- [[readout()]] - code - apps/web/test/browser.mjs
 - [[ref_node_child_process]] - concept
 - [[ref_node_path]] - concept
 - [[run()]] - code - apps/web/test/browser.mjs

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 290"
-location: "L254"
+community: "Community 57"
+location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_57
 ---
 
 # face_json()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:254](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:254)
+in [[face.cpp]] · [apps/service/face.cpp:441](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:441)
 
 ```cpp
 bool face_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& w) {
@@ -30,6 +30,8 @@ bool face_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& 
   w.key("part").text(part.name);
   w.key("path").text(api::path_text(scene, info));
   w.key("placed").flag(!to.identity);  // its numbers were moved from the part's own frame
+  w.key("provenance");
+  api::patch_json(patch, w);
   surface_json(m, face, to, w);
   std::set<std::uint32_t> mine;
   w.key("edges").begin_array();
@@ -65,13 +67,13 @@ bool face_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& 
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_5]] - `calls` [INFERRED]
+- [[dot-face()_6]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_20]] - `references` [EXTRACTED]
+- [[Scene_23]] - `references` [EXTRACTED]
 - [[edge_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[surface_json()]] - `calls` [EXTRACTED]
 - [[to_model()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_57

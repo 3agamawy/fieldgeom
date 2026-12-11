@@ -1,8 +1,8 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "bench/census.cpp"
 type: "code"
 community: "Community 92"
-location: "L30"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:30)
+in [[census.cpp]] · [bench/census.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:27)
 
 ```cpp
 double since(Clock::time_point from) {
@@ -24,9 +24,8 @@ double since(Clock::time_point from) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()_7]] - `calls` [EXTRACTED]
-- [[face_work.cpp]] - `contains` [EXTRACTED]
-- [[main()_15]] - `calls` [EXTRACTED]
-- [[time_point_7]] - `references` [EXTRACTED]
+- [[census.cpp]] - `contains` [EXTRACTED]
+- [[main()_14]] - `calls` [EXTRACTED]
+- [[time_point_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

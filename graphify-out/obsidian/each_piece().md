@@ -85,6 +85,6 @@ FG_HD bool each_piece(const Patches& all, std::uint32_t from, double x, double y
 - [[evaluate()_5]] - `calls` [INFERRED]
 - [[larger()]] - `calls` [INFERRED]
 - [[patch_foot()]] - `calls` [EXTRACTED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[uint32_t_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

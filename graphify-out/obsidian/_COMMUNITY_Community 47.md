@@ -1,11 +1,11 @@
 ---
 type: community
-members: 54
+members: 66
 ---
 
 # Community 47
 
-**Members:** 54 nodes
+**Members:** 66 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,60 +14,72 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
-- [[A4 what the user's approved covers]] - concept - docs/OPEN_QUESTIONS.md
-- [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - concept - docs/OPEN_QUESTIONS.md
-- [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - concept - README.md
-- [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
-- [[An independent check against Open CASCADE in tests only discussed and deferred]] - concept - docs/COST_PLAN.md
-- [[Ask the user for three real files prismatic, with fillets and chamfers, with freeform surfaces]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
-- [[CLAUDE]] - document - CLAUDE.md
-- [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - concept - docs/PROJECT_BRIEF.md
-- [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
-- [[First deliverable upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it]] - concept - docs/PROJECT_BRIEF.md
-- [[GATE 0 stop after the section 9 documents; ARCHITECTURE is not approved until the user says so]] - concept - docs/PROJECT_BRIEF.md
-- [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
-- [[Kill criterion after M3 stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
-- [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
-- [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
-- [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - rationale - docs/PROJECT_BRIEF.md
-- [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - concept - docs/PROJECT_BRIEF.md
-- [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
-- [[P0 repo, build, test runner, benchmark harness (was M0)]] - concept - docs/PROJECT_BRIEF.md
-- [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
-- [[Phase 1 STEP in, SDF engine, see it]] - concept - docs/PROJECT_BRIEF.md
-- [[Phase 2 cuts (only after Phase 1 is approved)]] - concept - docs/PROJECT_BRIEF.md
-- [[Phase 3 deeper engine_1]] - concept - docs/PROJECT_BRIEF.md
-- [[Phase 4 the CADCAM product, built last_1]] - concept - docs/PROJECT_BRIEF.md
-- [[Plan first; ask about forks that are expensive to undo]] - rationale - docs/PROJECT_BRIEF.md
-- [[Plan Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5)]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Q1.1 Feature tree]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1.4 Assemblies parts placed by transforms, then by mates]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1.5 Imported parts as a base feature]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1 CAD application]] - concept - docs/PROJECT_BRIEF.md
-- [[Reading list in priority A (read fully) and B (skim)]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
-- [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Stopped after part 2d step 3 needs the user's go, and before it the answer on Open CASCADE in tests (A5) with the BenchCAD score]] - concept - docs/TASKS.md
-- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
-- [[The user's wish of 2026-12-06 for A5 once B-splines are read, install CadQuery and score the engine on the BenchCAD edit set (overlap measure of the 748 beforeafter pairs against the recorded_84f50f1a]] - concept - docs/OPEN_QUESTIONS.md
-- [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - rationale - docs/DECISIONS.md
-- [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
-- [[archivePROJECT_BRIEF_v1]] - document - docs/archive/PROJECT_BRIEF_v1.md
-- [[archivePROJECT_BRIEF_v2_step_first_draft]] - document - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
-- [[docsPROJECT_BRIEF]] - document - docs/PROJECT_BRIEF.md
-- [[docsTASKS]] - document - docs/TASKS.md
-- [[specsM0]] - document - docs/specs/M0.md
+- [[dot-__and__()]] - code - python/fieldgeom/shapes.py
+- [[dot-__init__()_11]] - code - python/fieldgeom/shapes.py
+- [[dot-__init__()_12]] - code - python/fieldgeom/shapes.py
+- [[dot-__init__()_13]] - code - python/fieldgeom/shapes.py
+- [[dot-__invert__()]] - code - python/fieldgeom/shapes.py
+- [[dot-__or__()]] - code - python/fieldgeom/shapes.py
+- [[dot-__repr__()]] - code - python/fieldgeom/shapes.py
+- [[dot-__repr__()_1]] - code - python/fieldgeom/shapes.py
+- [[dot-__sub__()]] - code - python/fieldgeom/shapes.py
+- [[dot-_no_formula()]] - code - python/fieldgeom/shapes.py
+- [[dot-box()_5]] - code - python/fieldgeom/shapes.py
+- [[dot-capsule()]] - code - python/fieldgeom/shapes.py
+- [[dot-complement()]] - code - python/fieldgeom/shapes.py
+- [[dot-cone()]] - code - python/fieldgeom/shapes.py
+- [[dot-cylinder()]] - code - python/fieldgeom/shapes.py
+- [[dot-difference()]] - code - python/fieldgeom/shapes.py
+- [[dot-intersection()]] - code - python/fieldgeom/shapes.py
+- [[dot-move()]] - code - python/fieldgeom/shapes.py
+- [[dot-move()_1]] - code - python/fieldgeom/shapes.py
+- [[dot-node()_2]] - code - python/fieldgeom/shapes.py
+- [[dot-offset()_2]] - code - python/fieldgeom/shapes.py
+- [[dot-offset()_3]] - code - python/fieldgeom/shapes.py
+- [[dot-param()_1]] - code - python/fieldgeom/shapes.py
+- [[dot-place()_3]] - code - python/fieldgeom/shapes.py
+- [[dot-place()_4]] - code - python/fieldgeom/shapes.py
+- [[dot-plane()]] - code - python/fieldgeom/shapes.py
+- [[dot-save()]] - code - python/fieldgeom/shapes.py
+- [[dot-scale()]] - code - python/fieldgeom/shapes.py
+- [[dot-scale()_1]] - code - python/fieldgeom/shapes.py
+- [[dot-sphere()]] - code - python/fieldgeom/shapes.py
+- [[dot-to_json()]] - code - python/fieldgeom/shapes.py
+- [[dot-torus()]] - code - python/fieldgeom/shapes.py
+- [[dot-turn()]] - code - python/fieldgeom/shapes.py
+- [[dot-turn()_1]] - code - python/fieldgeom/shapes.py
+- [[dot-union()]] - code - python/fieldgeom/shapes.py
+- [[A float64 as the engine writes it the fewest digits that read back as the same…]] - rationale - python/fieldgeom/shapes.py
+- [[A named number of a design. Pass it wherever a size is wanted.]] - rationale - python/fieldgeom/shapes.py
+- [[About the origin. The factor is above 0.]] - rationale - python/fieldgeom/shapes.py
+- [[Above 0 grows the shape, below 0 shrinks it.]] - rationale - python/fieldgeom/shapes.py
+- [[Design_2]] - code - python/fieldgeom/shapes.py
+- [[Diameters at the z- end and at the z+ end. 0 gives a tip.]] - rationale - python/fieldgeom/shapes.py
+- [[Full sizes along x, y and z.]] - rationale - python/fieldgeom/shapes.py
+- [[Inside and outside swapped.]] - rationale - python/fieldgeom/shapes.py
+- [[One node of a design. `a  b` joins, `a & b` keeps what both hold, `a - b` cuts…]] - rationale - python/fieldgeom/shapes.py
+- [[One node, checked against what its kind takes. The functions above all end here.]] - rationale - python/fieldgeom/shapes.py
+- [[Param_1]] - code - python/fieldgeom/shapes.py
+- [[Puts the shape in a frame its origin, then its x, y and z axes, each of unit…]] - rationale - python/fieldgeom/shapes.py
+- [[Shape_4]] - code - python/fieldgeom/shapes.py
+- [[ShapeError]] - code - python/fieldgeom/shapes.py
+- [[Shapes written in Python and saved as a shape file (`.shape.json`, version 1).…]] - rationale - python/fieldgeom/shapes.py
+- [[The first shape minus all the others.]] - rationale - python/fieldgeom/shapes.py
+- [[The half space of the points p with dot(normal, p) = offset.]] - rationale - python/fieldgeom/shapes.py
+- [[The nodes and parameters of one shape file. Ids are given out in the order of…]] - rationale - python/fieldgeom/shapes.py
+- [[The shape cannot be written as a version 1 file. Nothing was written.]] - rationale - python/fieldgeom/shapes.py
+- [[The shape file with `root` as the whole shape the same bytes on every run.]] - rationale - python/fieldgeom/shapes.py
+- [[Turns the shape about a line through `about` along x, y or z,…]] - rationale - python/fieldgeom/shapes.py
+- [[ValueError_1]] - code
+- [[_number()]] - code - python/fieldgeom/shapes.py
+- [[_plain()]] - code - python/fieldgeom/shapes.py
+- [[_rows()]] - code - python/fieldgeom/shapes.py
+- [[_text()]] - code - python/fieldgeom/shapes.py
+- [[`length` is between the centres of the two round ends.]] - rationale - python/fieldgeom/shapes.py
+- [[build()_2]] - code - python/examples/block_with_hole.py
+- [[build()_3]] - code - python/examples/one_of_everything.py
+- [[decimal]] - concept
+- [[shapes.py]] - code - python/fieldgeom/shapes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,26 +89,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 9]]
-- 16 edges to [[_COMMUNITY_Community 2]]
-- 13 edges to [[_COMMUNITY_Community 168]]
-- 11 edges to [[_COMMUNITY_Community 84]]
-- 8 edges to [[_COMMUNITY_Community 73]]
-- 7 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 173]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 307]]
-- 1 edge to [[_COMMUNITY_Community 355]]
+- 8 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[docsPROJECT_BRIEF]] - degree 19, connects to 6 communities
-- [[CLAUDE]] - degree 15, connects to 5 communities
-- [[Phase 1 STEP in, SDF engine, see it]] - degree 13, connects to 5 communities
-- [[docsPRODUCT_ROADMAP]] - degree 11, connects to 4 communities
-- [[Phase 2 cuts (only after Phase 1 is approved)]] - degree 10, connects to 4 communities
+- [[shapes.py]] - degree 14, connects to 2 communities
+- [[Design_2]] - degree 26, connects to 1 community
+- [[dot-node()_2]] - degree 22, connects to 1 community
+- [[build()_3]] - degree 16, connects to 1 community
+- [[dot-param()_1]] - degree 7, connects to 1 community

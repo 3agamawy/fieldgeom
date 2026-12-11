@@ -18,7 +18,5 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[dot-range()_6]] - `references` [EXTRACTED]
-- [[dot-range()_4]] - `references` [EXTRACTED]
-- [[dot-range()_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

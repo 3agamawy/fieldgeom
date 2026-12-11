@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 89"
-location: "L61"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Driver` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:61)
+`fg::gpu::Driver` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:62)
 
 ```text
 // The driver's calls that put memory behind addresses set aside beforehand, so that a piece of
@@ -74,7 +74,7 @@ struct Driver {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `references` [INFERRED]
+- [[dot-add()_17]] - `references` [INFERRED]
 - [[dot-close()_1]] - `references` [INFERRED]
 - [[dot-of_this_gpu()]] - `method` [EXTRACTED]
 - [[dot-open()]] - `references` [INFERRED]
@@ -83,11 +83,11 @@ struct Driver {
 - [[access]] - `defines` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[create]] - `defines` [EXTRACTED]
-- [[kind_31]] - `defines` [EXTRACTED]
-- [[map_14]] - `defines` [EXTRACTED]
+- [[kind_34]] - `defines` [EXTRACTED]
+- [[map_15]] - `defines` [EXTRACTED]
 - [[release]] - `defines` [EXTRACTED]
 - [[reserve]] - `defines` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
 - [[step_6]] - `defines` [EXTRACTED]
 - [[total_4]] - `defines` [EXTRACTED]
 - [[unmap]] - `defines` [EXTRACTED]

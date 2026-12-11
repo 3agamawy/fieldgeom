@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 152"
-location: "L424"
+community: "Community 22"
+location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_22
 ---
 
 # to_own()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:424](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:424)
+in [[compile.cpp]] · [src/compile/compile.cpp:473](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:473)
 
 ```cpp
 // The leaf's own-frame box that contains the image of a world box.
@@ -32,4 +32,4 @@ IVec3 to_own(const Placement& place, const IVec3& world) {
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 - [[leaf_range()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_22

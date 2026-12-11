@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Community 307
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in part 2d a face is bound-only for an edge only when its curve is refused; a refused curve without sound numbers leaves a plane, cylinder or cone face unbounded and its solid unanswered]] - concept - docs/ARCHITECTURE.md
-- [[Criterion 34 passes four spoiled files leave two faces bound-only with the reason named; on a flat face a curve without sound numbers leaves the whole solid unanswered]] - concept - docs/reports/P2.md
-- [[E11 the tolerance of a solid stays one number; one fitted edge that misses its surface by 0.05 mm widens the bound of the whole solid to about 0.1 mm; a tolerance for each edge is not built]] - rationale - docs/DECISIONS.md
-- [[E3 a B-spline curve is evaluated up to degree 16; above it, or with a weight that is not positive, a decreasing knot or missing data, the edge is refused with its own reason]] - rationale - docs/DECISIONS.md
-- [[E7 a refused curve with sound numbers is boxed by its control points and its faces answer bound-only; one without has no box, and on a plane, cylinder or cone the whole solid is left unanswered]] - rationale - docs/DECISIONS.md
-- [[P2 criterion 34, refusals a negative weight, decreasing knots, a degree above the limit or missing data leave the faces bound-only with the reason named]] - concept - docs/specs/P2.md
-- [[Part 2d, weaker than asked and not built a refused curve can cost the whole solid, one tolerance for a solid, the torus rule is my own argument, a near-degenerate hyperbola is refused, nothin_347e2eb4]] - concept - docs/reports/P2.md
-- [[The widest certified bound comes from the files' own gaps one NIST file's fitted edge misses its sphere by 0.0506 mm, and the whole solid then has a bound of 0.101 mm]] - concept - docs/reports/P2.md
+- [[Built]] - code - tests/seam_free_test.cpp
+- [[Edge_17]] - code
+- [[FaceSet_16]] - code
+- [[Model_26]] - code
+- [[built()]] - code - tests/seam_free_test.cpp
+- [[line_of()]] - code - tests/seam_free_test.cpp
+- [[model_25]] - code - tests/seam_free_test.cpp
+- [[refit()]] - code - tests/seam_free_test.cpp
+- [[set_6]] - code - tests/seam_free_test.cpp
+- [[uint32_t_60]] - code
+- [[uint64_t_30]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 356]]
+- 4 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 279]]
+- 2 edges to [[_COMMUNITY_Community 293]]
+- 1 edge to [[_COMMUNITY_Community 374]]
 
 ## Top bridge nodes
-- [[E7 a refused curve with sound numbers is boxed by its control points and its faces answer bound-only; one without has no box, and on a plane, cylinder or cone the whole solid is left unanswered]] - degree 5, connects to 1 community
-- [[P2 criterion 34, refusals a negative weight, decreasing knots, a degree above the limit or missing data leave the faces bound-only with the reason named]] - degree 4, connects to 1 community
-- [[Part 2d, weaker than asked and not built a refused curve can cost the whole solid, one tolerance for a solid, the torus rule is my own argument, a near-degenerate hyperbola is refused, nothin_347e2eb4]] - degree 3, connects to 1 community
-- [[As built in part 2d a face is bound-only for an edge only when its curve is refused; a refused curve without sound numbers leaves a plane, cylinder or cone face unbounded and its solid unanswered]] - degree 2, connects to 1 community
-- [[E3 a B-spline curve is evaluated up to degree 16; above it, or with a weight that is not positive, a decreasing knot or missing data, the edge is refused with its own reason]] - degree 2, connects to 1 community
+- [[Built]] - degree 8, connects to 3 communities
+- [[Model_26]] - degree 6, connects to 2 communities
+- [[line_of()]] - degree 5, connects to 2 communities
+- [[built()]] - degree 4, connects to 2 communities
+- [[refit()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 65"
-location: "L254"
+community: "Community 89"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_89
 ---
 
 # .take()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::take` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:254](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:254)
+`fg::gpu::OnCard::take` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:255](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:255)
 
 ```text
   // Taking memory from the card is slow, so small pieces are kept for the next one who asks.
@@ -61,6 +61,6 @@ tags:
 - [[dot-rounded()_1]] - `calls` [EXTRACTED]
 - [[dot-take()_4]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_89

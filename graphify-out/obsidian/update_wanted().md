@@ -1,12 +1,12 @@
 ---
-source_file: "tests/report_test.cpp"
+source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 124"
-location: "L48"
+community: "Community 246"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_246
 ---
 
 # update_wanted()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report_test.cpp]] · [tests/report_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:48)
+in [[determinism_test.cpp]] · [tests/determinism_test.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:66)
 
 ```cpp
 bool update_wanted() {
@@ -22,7 +22,7 @@ bool update_wanted() {
 #pragma warning(push)
 #pragma warning(disable : 4996)  // getenv: read before any thread exists
 #endif
-  const char* const value = std::getenv("FG_UPDATE_REPORTS");
+  const char* const value = std::getenv("FG_UPDATE_DIGESTS");
 #ifdef _MSC_VER
 #pragma warning(pop)
 #endif
@@ -32,7 +32,7 @@ bool update_wanted() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST_P()]] - `calls` [EXTRACTED]
-- [[report_test.cpp]] - `contains` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[determinism_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_246

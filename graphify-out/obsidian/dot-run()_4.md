@@ -58,6 +58,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:945](vscode://file/C:/
       e.seam = e.uses == 2 && e.face[0] == e.face[1];
     }
     d.info.faces = static_cast<std::uint32_t>(d.faces.size());
+    d.info.model_faces = static_cast<std::uint32_t>(m.faces.size());
 
     // What is exact, and a box for every face.
     const double pad0 = d.info.tolerance;
@@ -96,9 +97,8 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:945](vscode://file/C:/
         f.trim.clear();
         f.known.clear();
       }
-      // A freeform face has its box already. One that cannot be evaluated may have a smaller one.
 ```
-*… 105 more lines: [src/brep/face_set_build.cpp:945-1129](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:945)*
+*… 106 more lines: [src/brep/face_set_build.cpp:945-1130](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:945)*
 <!-- context:end -->
 
 ## Connections
@@ -115,11 +115,12 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:945](vscode://file/C:/
 - [[apex_side()]] - `calls` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
+- [[hull()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

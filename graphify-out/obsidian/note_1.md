@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 229"
+community: "Community 144"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/Community_144
 ---
 
 # note
@@ -24,4 +24,4 @@ in [[view.h]] · [apps/fg/view.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/a
 ## Connections
 - [[Slices]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_229
+#graphify/code #graphify/EXTRACTED #community/Community_144

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 80"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_225
 ---
 
 # feature_test.cpp
@@ -18,6 +18,7 @@ File [tests/feature_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fe
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 
 Opening comment:
@@ -402,9 +403,9 @@ Opening comment:
 >         EXPECT_LE(std::abs(at.value), at.error_bound + (exact ? 0.0 : 2e-15))
 >             << "radius " << radius << ", sample " << k << ", z " << z;
 >         largest = std::max(largest, std::abs(at.value));
->         EXPECT_EQ(at.patch.node, kDrill.v);
+>         EXPECT_EQ(at.patch.node(), kDrill.v);
 >         const fg::graph::Owner owner =
->             fg::graph::owner_of(s.features, s.graph, {NodeId{at.patch.node}, at.patch.face});
+>             fg::graph::owner_of(s.features, s.graph, {NodeId{at.patch.node()}, at.patch.face()});
 >         EXPECT_EQ(owner.feature, kHole);
 >         EXPECT_EQ(owner.role, "wall");
 >       }
@@ -468,7 +469,7 @@ Opening comment:
 >     const fg::eval::Sample a = fg::query::probe(*before, {x, y, z});
 >     const fg::eval::Sample b = fg::query::probe(*after, {x, y, z});
 >     ++far;
->     EXPECT_EQ(a.patch.node, kBlock.v) << x << " " << y << " " << z;
+>     EXPECT_EQ(a.patch.node(), kBlock.v) << x << " " << y << " " << z;
 >     if (!same_bits(a, b) && ++differ <= 3) {
 >       ADD_FAILURE() << "at " << x << " " << y << " " << z << ": " << a.value << " +- "
 >                     << a.error_bound << " (" << fg::eval::to_string(a.status) << ") became "
@@ -687,7 +688,7 @@ Opening comment:
 >   const auto owner_at = [&](const fg::Vec3& p) {
 >     const fg::eval::Sample at = fg::query::probe(*program, p);
 >     EXPECT_LE(std::abs(at.value), at.error_bound) << p.x << " " << p.y << " " << p.z;
->     return fg::graph::owner_of(now.features, now.graph, {NodeId{at.patch.node}, at.patch.face});
+>     return fg::graph::owner_of(now.features, now.graph, {NodeId{at.patch.node()}, at.patch.face()});
 >   };
 >   EXPECT_EQ(owner_at({5.0, 0.0, 0.0}).role, "wall");
 >   EXPECT_EQ(owner_at({5.0, 0.0, 0.0}).feature, kHole);
@@ -834,9 +835,10 @@ Opening comment:
 - [[Criterion 27 passes waiting, missing and not found as stated; wall still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess]] - `references` [INFERRED]
 - [[Criterion 28 passes on eight models every face is in a feature or unrecognised, none in both and none in neither]] - `references` [INFERRED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
-- [[TEST()_3]] - `contains` [EXTRACTED]
+- [[TEST()_4]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[block_with_hole()]] - `contains` [EXTRACTED]
+- [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compiled()]] - `contains` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -844,7 +846,6 @@ Opening comment:
 - [[data()]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
-- [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
@@ -856,14 +857,14 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[same_bits()]] - `contains` [EXTRACTED]
-- [[set_9]] - `imports` [EXTRACTED]
+- [[same_bits()_1]] - `contains` [EXTRACTED]
+- [[set_10]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[status_of()]] - `contains` [EXTRACTED]
 - [[stored()]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 - [[text_of()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_225

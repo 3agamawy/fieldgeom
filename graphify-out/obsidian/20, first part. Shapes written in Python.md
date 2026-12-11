@@ -1,12 +1,12 @@
 ---
-source_file: "docs/ROADMAP.md"
+source_file: "docs/specs/STEPS_1_TO_7.md"
 type: "document"
-community: "Community 165"
-location: "L337"
+community: "Community 143"
+location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_165
+  - community/Community_143
 ---
 
 # #20, first part. Shapes written in Python
@@ -14,31 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[ROADMAP|docs/ROADMAP.md]] › Roadmap: every phase and step of the plan › Phase 1: STEP in, distance-field engine, see it
+> [!quote] [[specsSTEPS_1_TO_7|docs/specs/STEPS_1_TO_7.md]] › Steps #1 to #7 and the first part of #20: pass marks
 > **#20, first part. Shapes written in Python**
 >
-> - **Goes with:** #5, and P2, parts 2b and 2c.
-> - **Moved here by the owner on 2026-12-10** ([[docsDECISIONS|DECISIONS.md]], U40). The step was
->   listed whole at the end of Phase 3. Its first part runs here, so that the format frozen in #5 is
->   tried by a real user while a change is still cheap. The rest stays in Phase 3.
-> - **Planned / Roadmap (Modelled, not yet measured):** a shape is written in Python as functions:
->   the basic shapes the format already accepts, joined, cut and moved, with named parameters. The
->   script saves a `.shape.json` that the engine reads like any other. Profiles and revolves follow
->   when #5 accepts them. Blends wait for M7.
-> - **Implemented & Measured:** the Python package loads parts, asks distances and runs simulations
->   ([[SIMULATE|reports/SIMULATE.md]]). It does not write shapes. A shape file is written
->   by hand or by a tool.
-> - **How it would be checked (proposal):** the same script gives the same bytes on every run. A
->   shape written in Python and the same shape written by hand give the same file and the same
->   fingerprint. A parameter changed in the script changes the shape as expected.
-> - **Open:** whether the Python layer writes the file itself or calls the engine to write it, which
->   decides where the format lives. Settled in the step's spec.
+> | # | Mark | Pass |
+> |---|---|---|
+> | 83 | The same file | Two example shapes written again as Python scripts (`python/examples`), and every other shape file of `tests/data` without feature records rebuilt node by node through the same functions, give the bytes of the files the engine writes for them. Feature records are not written from Python in this part |
+> | 84 | Repeatable | The same script gives the same bytes on every run |
+> | 85 | The engine reads it | A shape saved from Python loads in the engine, and its distances at seeded points are those of the hand-written file, bit for bit |
+> | 86 | Parameters | A named parameter changed in the script changes the shape as its meaning says, measured through the engine |
+> | 87 | Mistakes are said | A shape the format cannot hold (a wrong number of sizes, an input that is not a shape, a name used twice for a parameter) is refused in Python with a message, before a file is written |
 >
 
-Open in VS Code: [docs/ROADMAP.md:337](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:337)
+Open in VS Code: [docs/specs/STEPS_1_TO_7.md:119](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEPS_1_TO_7.md:119)
 <!-- context:end -->
 
 ## Connections
-- [[Phase 1 STEP in, distance-field engine, see it]] - `contains` [EXTRACTED]
+- [[Steps 1 to 7 and the first part of 20 pass marks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_165
+#graphify/document #graphify/EXTRACTED #community/Community_143

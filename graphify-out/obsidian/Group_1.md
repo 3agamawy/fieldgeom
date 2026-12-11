@@ -28,11 +28,11 @@ struct Group {  // shapes that are joined, or cut away, by one operation
 ## Connections
 - [[dot-Plates()]] - `references` [EXTRACTED]
 - [[Plates]] - `references` [EXTRACTED]
-- [[Shape_15]] - `references` [EXTRACTED]
+- [[Shape_16]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[leaf_12]] - `defines` [EXTRACTED]
-- [[shape_16]] - `defines` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[leaf_13]] - `defines` [EXTRACTED]
+- [[shape_17]] - `defines` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 - [[used_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

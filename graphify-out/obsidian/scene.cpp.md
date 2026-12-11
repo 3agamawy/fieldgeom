@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 404 lines
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 443 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
@@ -28,7 +29,7 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
 
-> [!abstract]- Full source (404 lines)
+> [!abstract]- Full source (443 lines)
 > ```cpp
 > #include "fieldgeom/api/scene.h"
 >
@@ -346,10 +347,16 @@ Recent commits:
 >   if (!tried_) {
 >     boundary::Table table = boundary::build(*design_, threads_, memory_.get());
 >     made_ = std::move(table.program);
+>     model_ = made_ != nullptr ? std::move(table.model) : nullptr;
 >     why_ = made_ != nullptr ? "" : std::move(table.why);
 >     tried_ = true;
 >   }
 >   return made_;
+> }
+> std::shared_ptr<const brep::Model> DesignFaces::model() const {
+>   get();
+>   const std::lock_guard<std::mutex> lock(mutex_);
+>   return model_;
 > }
 > bool DesignFaces::whole() const {
 >   const std::shared_ptr<const compile::Program>& made = get();
@@ -386,11 +393,11 @@ Recent commits:
 >   PatchInfo out;
 >   // Nodes are numbered in the order they were made, so both tables are sorted by node.
 >   const auto solid =
->       std::lower_bound(scene.solids.begin(), scene.solids.end(), patch.node,
+>       std::lower_bound(scene.solids.begin(), scene.solids.end(), patch.node(),
 >                        [](const SceneSolid& s, std::uint64_t node) { return s.node.v < node; });
->   if (solid == scene.solids.end() || solid->node.v != patch.node) return out;
->   if (scene.program == nullptr || patch.instance >= scene.program->instances.size()) return out;
->   for (const NodeId above : scene.program->instances[patch.instance].path) {
+>   if (solid == scene.solids.end() || solid->node.v != patch.node()) return out;
+>   if (scene.program == nullptr || patch.instance() >= scene.program->instances.size()) return out;
+>   for (const NodeId above : scene.program->instances[patch.instance()].path) {
 >     const auto o =
 >         std::lower_bound(scene.occurrences.begin(), scene.occurrences.end(), above,
 >                          [](const SceneOccurrence& a, NodeId node) { return a.node < node; });
@@ -400,8 +407,8 @@ Recent commits:
 >   out.known = true;
 >   out.part = solid->part;
 >   out.solid = solid->solid;
->   out.face = patch.face;
->   out.has_face = patch.face < scene.import.parts[out.part].model.faces.size();
+>   out.face = patch.face();
+>   out.has_face = patch.face() < scene.import.parts[out.part].model.faces.size();
 >   out.root = kNoComponent;
 >   if (!out.path.empty()) {
 >     out.root = scene.occurrences[out.path[0]].parent;
@@ -433,6 +440,39 @@ Recent commits:
 >   return out;
 > }
 >
+> void patch_json(const eval::PatchId& patch, JsonWriter& w) {
+>   const char* role = role_name(patch.role());
+>   w.begin_object(true);
+>   w.key("id").text(to_text(patch));
+>   w.key("role").text(role != nullptr ? role : "");
+>   w.key("op_id").count(patch.op_id());
+>   w.key("parent_a").count(patch.parent_a());
+>   w.key("parent_b").count(patch.parent_b());
+>   w.end_object();
+> }
+>
+> std::optional<eval::PatchId> patch_from_json(const JsonValue& value) {
+>   if (value.type != JsonValue::Type::Object) return std::nullopt;
+>   const JsonValue* id = value.get("id");
+>   if (id == nullptr || id->type != JsonValue::Type::String) return std::nullopt;
+>   const std::optional<eval::PatchId> patch = patch_from_text(id->text);
+>   if (!patch.has_value()) return std::nullopt;
+>   const auto agrees = [&](std::string_view name, std::uint64_t is) {
+>     const JsonValue* v = value.get(name);
+>     return v == nullptr || (v->type == JsonValue::Type::Number && v->is_count && v->count == is);
+>   };
+>   if (const JsonValue* role = value.get("role")) {
+>     if (role->type != JsonValue::Type::String || role->text != role_name(patch->role())) {
+>       return std::nullopt;
+>     }
+>   }
+>   if (!agrees("op_id", patch->op_id()) || !agrees("parent_a", patch->parent_a()) ||
+>       !agrees("parent_b", patch->parent_b())) {
+>     return std::nullopt;
+>   }
+>   return patch;
+> }
+>
 > }  // namespace fg::api
 > ```
 <!-- context:end -->
@@ -443,22 +483,25 @@ Recent commits:
 - [[DesignFacesasked()]] - `contains` [EXTRACTED]
 - [[DesignFacesfailed()]] - `contains` [EXTRACTED]
 - [[DesignFacesget()]] - `contains` [EXTRACTED]
+- [[DesignFacesmodel()]] - `contains` [EXTRACTED]
 - [[DesignFaceswhole()]] - `contains` [EXTRACTED]
 - [[Sceneno_faces()]] - `contains` [EXTRACTED]
 - [[add_capped()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[build_scene()]] - `contains` [EXTRACTED]
 - [[changed()]] - `contains` [EXTRACTED]
-- [[describe()_1]] - `contains` [EXTRACTED]
+- [[describe()_3]] - `contains` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
-- [[map_15]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
 - [[occurrence()]] - `contains` [EXTRACTED]
+- [[patch_from_json()]] - `contains` [EXTRACTED]
+- [[patch_json()_1]] - `contains` [EXTRACTED]
 - [[path_text()]] - `contains` [EXTRACTED]
 - [[resources()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[shape_scene()]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 

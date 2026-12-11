@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L127"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:127](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:127)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:129](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:129)
 
 ```text
 export function Workspace({ model, addMap, fail }: {
@@ -98,14 +98,14 @@ export function Workspace({ model, addMap, fail }: {
     } catch (e) {
       fail('This browser cannot draw in 3D (WebGL 2): ' + (e as Error).message);
 ```
-*… 299 more lines: [apps/web/src/workspace.tsx:127-505](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:127)*
+*… 301 more lines: [apps/web/src/workspace.tsx:129-509](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:129)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-setMap()]] - `calls` [EXTRACTED]
 - [[dot-setRange()]] - `calls` [EXTRACTED]
 - [[App()]] - `calls` [EXTRACTED]
-- [[Readout()]] - `calls` [EXTRACTED]
+- [[Readout()_1]] - `calls` [EXTRACTED]
 - [[Report()]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Swatch()]] - `calls` [EXTRACTED]
@@ -121,10 +121,10 @@ export function Workspace({ model, addMap, fail }: {
 - [[groupsOf()]] - `calls` [EXTRACTED]
 - [[hidden()]] - `calls` [EXTRACTED]
 - [[learn()]] - `contains` [EXTRACTED]
-- [[mm()]] - `calls` [EXTRACTED]
+- [[mm()_1]] - `calls` [EXTRACTED]
 - [[niceStep()]] - `calls` [EXTRACTED]
 - [[plane()]] - `calls` [EXTRACTED]
-- [[point()]] - `calls` [EXTRACTED]
+- [[point()_2]] - `calls` [EXTRACTED]
 - [[readPoint()]] - `calls` [EXTRACTED]
 - [[reason()]] - `calls` [EXTRACTED]
 - [[say()]] - `contains` [EXTRACTED]

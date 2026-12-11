@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 78"
+community: "Community 280"
 location: "L130"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_78
+  - community/Community_280
 ---
 
 # R4: B-spline curves of edges are read as data, for drawing and measuring only
@@ -15,11 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | R3 | **A saved view (draughting model) places nothing.** A mapped item in it shows a part and is not an assembly placement | Found on two public NIST files, which read with phantom components or false errors before | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:149](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:149)
+Open in VS Code: [docs/DECISIONS.md:159](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:159)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:149](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 - [[Two layers of edge pieces drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_78
+#graphify/rationale #graphify/INFERRED #community/Community_280

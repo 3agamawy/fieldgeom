@@ -98,7 +98,7 @@ int simulate(const std::vector<std::string>& args, std::string& out, std::string
     }
     const JsonValue* const t = setup.get("tool");
 ```
-*… 143 more lines: [apps/fg/simulate.cpp:133-355](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/simulate.cpp:133)*
+*… 145 more lines: [apps/fg/simulate.cpp:133-357](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/simulate.cpp:133)*
 <!-- context:end -->
 
 ## Connections
@@ -106,14 +106,14 @@ int simulate(const std::vector<std::string>& args, std::string& out, std::string
 - [[JsonWriter]] - `references` [INFERRED]
 - [[add_motion()]] - `calls` [EXTRACTED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[number()_8]] - `calls` [EXTRACTED]
+- [[number()_9]] - `calls` [EXTRACTED]
 - [[number_or()]] - `calls` [EXTRACTED]
 - [[numbers()]] - `calls` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
 - [[simulate()_1]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]
-- [[string_111]] - `references` [EXTRACTED]
-- [[text_of()_4]] - `calls` [EXTRACTED]
-- [[vector_122]] - `references` [EXTRACTED]
+- [[string_119]] - `references` [EXTRACTED]
+- [[text_of()_5]] - `calls` [EXTRACTED]
+- [[vector_127]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

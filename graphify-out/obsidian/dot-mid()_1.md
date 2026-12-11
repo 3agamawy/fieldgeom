@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
 community: "Community 22"
-location: "L44"
+location: "L46"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::Interval::mid` · in [[interval.h]] · [include/fieldgeom/core/interval.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:44)
+`fg::Interval::mid` · in [[interval.h]] · [include/fieldgeom/core/interval.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:46)
 
 ```cpp
   // A point of the interval near its middle. Finite for a bounded interval.
@@ -41,7 +41,7 @@ tags:
 - [[evaluate_with()]] - `calls` [INFERRED]
 - [[expect_bricks()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
-- [[frame_of()]] - `calls` [INFERRED]
+- [[frame_of()_2]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[roots()]] - `calls` [INFERRED]
 - [[shape_of()_1]] - `calls` [INFERRED]

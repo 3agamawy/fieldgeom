@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 159 lines
+File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 174 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
@@ -43,7 +44,7 @@ Opening comment:
 // in the field with the status its face set gives it, and the diagnostics say why.
 ```
 
-> [!abstract]- Full source (159 lines)
+> [!abstract]- Full source (174 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -63,6 +64,7 @@ Opening comment:
 > #include <limits>
 > #include <memory>
 > #include <mutex>
+> #include <optional>
 > #include <span>
 > #include <string>
 > #include <string_view>
@@ -72,6 +74,8 @@ Opening comment:
 > #include "fieldgeom/compile/program.h"
 > #include "fieldgeom/core/diagnostic.h"
 > #include "fieldgeom/core/job.h"
+> #include "fieldgeom/core/json.h"
+> #include "fieldgeom/core/json_value.h"
 > #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/graph/feature.h"
 > #include "fieldgeom/graph/graph.h"
@@ -107,6 +111,10 @@ Opening comment:
 >   explicit DesignFaces(std::shared_ptr<const compile::Program> design, unsigned threads = 1,
 >                        std::shared_ptr<boundary::Memory> memory = nullptr);
 >   const std::shared_ptr<const compile::Program>& get() const;
+>   // The same faces with their edges and corners, for whoever describes one of them. Face number f
+>   // of it is face number f of the solid in get(), which says where each came from (Leaf::from).
+>   // Null: there are none.
+>   std::shared_ptr<const brep::Model> model() const;
 >   // False: there are none, or one of them cannot be evaluated. Near that one nothing is certain.
 >   bool whole() const;
 >   // Not empty: they were needed, and could not be worked out.
@@ -122,6 +130,7 @@ Opening comment:
 >   mutable std::mutex mutex_;
 >   mutable bool tried_ = false;
 >   mutable std::shared_ptr<const compile::Program> made_;
+>   mutable std::shared_ptr<const brep::Model> model_;
 >   mutable std::string why_;
 > };
 >
@@ -197,6 +206,13 @@ Opening comment:
 >   std::vector<std::uint32_t> path;    // indices into Scene::occurrences, from the root down
 > };
 > PatchInfo describe(const Scene& scene, const eval::PatchId& patch);
+>
+> // The provenance record as JSON, the same from every client:
+> //   {"id": "0100007000140003", "role": "imported_face", "op_id": 7, "parent_a": 5, "parent_b": 3}
+> // "id" is the whole record (fg::to_text) and the only member that is read back. The others say the
+> // same in numbers, for people and scripts, and reading refuses a document in which they disagree.
+> void patch_json(const eval::PatchId& patch, JsonWriter& w);
+> std::optional<eval::PatchId> patch_from_json(const JsonValue& value);
 > // The occurrence a path entry stands for.
 > const io::Occurrence& occurrence(const Scene& scene, std::uint32_t index);
 > // The names along a path, root first, joined by '/': "pinset_1/pin_2". Empty for a part that is
@@ -229,27 +245,35 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
+- [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
+- [[field_apart_test.cpp]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
+- [[freeform_trial.cpp_1]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
+- [[json.h]] - `imports` [EXTRACTED]
+- [[json_value.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
+- [[optional_4]] - `imports` [EXTRACTED]
+- [[patch_id_test.cpp]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[string_view_38]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[string_view_40]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

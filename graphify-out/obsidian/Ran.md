@@ -27,10 +27,10 @@ struct Ran {
 
 ## Connections
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[code_5]] - `defines` [EXTRACTED]
+- [[code_3]] - `defines` [EXTRACTED]
 - [[err_4]] - `defines` [EXTRACTED]
 - [[out_7]] - `defines` [EXTRACTED]
-- [[run()_6]] - `references` [EXTRACTED]
-- [[string_61]] - `references` [EXTRACTED]
+- [[run()_5]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_295

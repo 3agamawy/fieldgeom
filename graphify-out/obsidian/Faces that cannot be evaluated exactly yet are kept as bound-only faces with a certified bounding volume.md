@@ -17,13 +17,14 @@ tags:
 **Why:** A model with a few unsupported faces loads and says unknown only near them
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> As built: six fixed directions are tried in turn, and a ray is given up when it touches a surface,
-> when the in-trim test cannot decide, or when it crosses a face's surface within `4 x tau` of that
-> face's edges (section 4.5), on the face or just beside it. In a file with gaps two faces may
-> disagree about where their common edge runs, so a ray that close to it may go through both or
-> through neither. When all six are given up there is no answer from rays. What is not covered: a
-> ray that runs almost along a face of a file with large gaps can cross the surface farther from the
-> edge than `4 x tau` and still pass through the gap (`OPEN_QUESTIONS.md`).
+> **Fallback and independent check.** Counting boundary crossings along straight rays from `p`. The
+> kernel already has what it needs for that (ray against plane, cylinder, cone, sphere and torus,
+> followed by the in-trim test). It is used in three places: at the marked features, as a
+> second opinion in the tests, and in the P6 report on real files. If real files show gaps that ray
+> counting cannot tolerate, the generalized winding number is the replacement (Jacobson 2013;
+> Spainhour and Weiss 2025 for curved faces). It is not the primary method because it is global,
+> approximate and slow: one accelerated example in Spainhour 2026 takes about two seconds for 125,000
+> points on 14 CPU threads.
 
 Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:453)
 <!-- context:end -->

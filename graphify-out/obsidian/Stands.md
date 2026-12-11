@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Simulator::Stands` · [src/api/simulator.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:38)
+`fg::api::Simulator::Stands` · in [[simulator.h]] · [src/api/simulator.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:38)
 
 ```cpp
   // One that stands somewhere.
@@ -39,8 +39,8 @@ tags:
 - [[leaf_3]] - `defines` [EXTRACTED]
 - [[program_1]] - `defines` [EXTRACTED]
 - [[set_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 - [[what_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

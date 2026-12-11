@@ -2,7 +2,7 @@
 source_file: "apps/service/face.cpp"
 type: "code"
 community: "Community 290"
-location: "L30"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:30)
+in [[face.cpp]] · [apps/service/face.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:38)
 
 ```cpp
   Vec3 linear(const Vec3& v) const {
@@ -26,7 +26,7 @@ in [[face.cpp]] · [apps/service/face.cpp:30](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[dot-point()]] - `calls` [EXTRACTED]
+- [[dot-point()_1]] - `calls` [EXTRACTED]
 - [[dot-way()]] - `calls` [EXTRACTED]
 - [[ToModel]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

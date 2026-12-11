@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L546"
+location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::probe` · in [[service.cpp]] · [apps/service/service.cpp:546](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:546)
+`fg::service::Service::Impl::probe` · in [[service.cpp]] · [apps/service/service.cpp:548](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:548)
 
 ```cpp
   std::string probe(Model& m, const Request& q) {
@@ -54,7 +54,7 @@ tags:
 - [[Request]] - `references` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

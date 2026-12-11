@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/fingerprint_text.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp) · 541 lines
+File [src/brep/fingerprint_text.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp) · 551 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `9511bdf3d` · The fingerprint covers freeform faces (viewer fixes, item 6)
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
@@ -29,7 +30,7 @@ Opening comment:
 // The equation of a part as text, and back.
 ```
 
-> [!abstract]- Full source (541 lines)
+> [!abstract]- Full source (551 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -152,8 +153,18 @@ Opening comment:
 >       return "line" + ends;
 >     case CurveKind::Circle:
 >       return "circle" + o + z + " r=" + mm(c.params[0]) + ends;
->     case CurveKind::Ellipse:
->       return "ellipse" + axes + " a=" + mm(c.params[0]) + " b=" + mm(c.params[1]) + ends;
+>     case CurveKind::Ellipse: {
+>       // An ellipse is the same with x and with -x. One of the two is written, whichever the file
+>       // chose: the one whose first coordinate that is not zero is positive (step #4).
+>       Vec3 x = c.frame.x;
+>       for (const double v : {x.x, x.y, x.z}) {
+>         if (std::fabs(v) <= 1e-9) continue;
+>         if (v < 0.0) x = -1.0 * x;
+>         break;
+>       }
+>       return "ellipse" + o + " x=" + way(x) + z + " a=" + mm(c.params[0]) +
+>              " b=" + mm(c.params[1]) + ends;
+>     }
 >     case CurveKind::Hyperbola:
 >       return "hyperbola" + axes + " a=" + mm(c.params[0]) + " b=" + mm(c.params[1]) + ends;
 >     case CurveKind::Parabola:
@@ -586,8 +597,8 @@ Opening comment:
 - [[fine()]] - `contains` [EXTRACTED]
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
 - [[knots_ok()]] - `contains` [EXTRACTED]
-- [[mm()_1]] - `contains` [EXTRACTED]
-- [[number()_5]] - `contains` [EXTRACTED]
+- [[mm()]] - `contains` [EXTRACTED]
+- [[number()_6]] - `contains` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
 - [[plain()_1]] - `contains` [EXTRACTED]
 - [[points_text()]] - `contains` [EXTRACTED]
@@ -603,7 +614,7 @@ Opening comment:
 - [[swept_text()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 - [[way()]] - `contains` [EXTRACTED]
 - [[weights_ok()]] - `contains` [EXTRACTED]
 

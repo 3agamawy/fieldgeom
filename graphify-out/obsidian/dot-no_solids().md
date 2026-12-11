@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 65"
-location: "L696"
+location: "L697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::no_solids` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:696](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:696)
+`fg::gpu::Engine::no_solids` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:697](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:697)
 
 ```text
   // For designs alone.

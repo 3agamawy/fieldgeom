@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 152"
-location: "L98"
+community: "Community 27"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_27
 ---
 
 # finish_placement()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:98)
+in [[compile.cpp]] · [src/compile/compile.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:99)
 
 ```cpp
 // Fills in how distances and points carry over. False when the map is too far from a rotation
@@ -57,6 +57,5 @@ bool finish_placement(Placement& place) {
 - [[Placement_2]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_27

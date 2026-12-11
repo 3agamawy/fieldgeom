@@ -29,9 +29,9 @@ struct Cell {
 
 ## Connections
 - [[Builder]] - `references` [EXTRACTED]
-- [[child_6]] - `defines` [EXTRACTED]
+- [[child_5]] - `defines` [EXTRACTED]
 - [[live]] - `defines` [EXTRACTED]
-- [[near_7]] - `defines` [EXTRACTED]
+- [[near_6]] - `defines` [EXTRACTED]
 - [[near_count]] - `defines` [EXTRACTED]
 - [[size_3]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]

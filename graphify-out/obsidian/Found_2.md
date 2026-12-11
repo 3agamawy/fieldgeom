@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "tests/far_from_origin_test.cpp"
 type: "code"
-community: "Community 40"
-location: "L159"
+community: "Community 67"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_67
 ---
 
 # Found
@@ -14,26 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Found` · in [[feature.h]] · [include/fieldgeom/graph/feature.h:159](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:159)
+in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:126)
 
 ```cpp
-// How a reference was resolved. There is no "nearest face" and no other guess: a name that is
-// not found is reported as not found.
-enum class Found : std::uint8_t {
-  ByName,    // the feature has the face, and its node is in the graph
-  Waiting,   // found, but the feature or the face's node is suppressed
-  Missing,   // the feature names the face, and its node was deleted
-  NotFound,  // no such feature, or it has no face of that role and number
+struct Found {
+  std::size_t points = 0;
+  std::size_t outside = 0;    // mark 66: the GPU's answer is not within its bound of the reference
+  std::size_t unlike = 0;     // mark 67: not the answer of the origin
+  std::size_t other = 0;      // another face is named, and is equally near
+  std::size_t not_there = 0;  // another face is named, and is not there
+  std::size_t mixed = 0;      // an occurrence that is not the same one throughout
+  std::size_t left[2] = {0, 0};     // points the GPU left to the processor, at the origin and far
+  double widest[4] = {0, 0, 0, 0};  // reference at the origin and far, GPU at the origin and far
+  bool gpu = false;
+  std::string why;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ByName]] - `case_of` [EXTRACTED]
-- [[Missing_3]] - `case_of` [EXTRACTED]
-- [[NotFound]] - `case_of` [EXTRACTED]
-- [[Resolved]] - `references` [EXTRACTED]
-- [[Waiting_2]] - `case_of` [EXTRACTED]
-- [[feature.h]] - `contains` [EXTRACTED]
+- [[compare()_3]] - `references` [EXTRACTED]
+- [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
+- [[gpu_2]] - `defines` [EXTRACTED]
+- [[left_5]] - `defines` [EXTRACTED]
+- [[mixed]] - `defines` [EXTRACTED]
+- [[not_there_1]] - `defines` [EXTRACTED]
+- [[other_4]] - `defines` [EXTRACTED]
+- [[outside_2]] - `defines` [EXTRACTED]
+- [[points_18]] - `defines` [EXTRACTED]
+- [[size_t_52]] - `references` [EXTRACTED]
+- [[string_107]] - `references` [EXTRACTED]
+- [[unlike_1]] - `defines` [EXTRACTED]
+- [[why_7]] - `defines` [EXTRACTED]
+- [[widest_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_67

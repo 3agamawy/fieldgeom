@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 65"
-location: "L980"
+location: "L981"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::none_again` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:980](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:980)
+`fg::gpu::Engine::none_again` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:981](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:981)
 
 ```text
   // An empty list with room for `most`.
@@ -28,10 +28,10 @@ tags:
 
 ## Connections
 - [[dot-evaluate()_2]] - `calls` [EXTRACTED]
-- [[dot-put()_4]] - `calls` [INFERRED]
+- [[dot-put()_5]] - `calls` [INFERRED]
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[Again]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_65

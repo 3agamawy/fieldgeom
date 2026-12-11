@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 130
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-none()]] - code - include/fieldgeom/core/patch_id.h
 - [[Closest]] - code - include/fieldgeom/query/query.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
 - [[Sample_7]] - code
 - [[Scene_4]] - code
 - [[Status_5]] - code
-- [[closest_point()]] - code - src/query/query.cpp
 - [[distance]] - code - include/fieldgeom/query/query.h
 - [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_3]] - code - include/fieldgeom/query/query.h
+- [[found_4]] - code - include/fieldgeom/query/query.h
 - [[name()]] - code - apps/fg/probe.cpp
-- [[number()_2]] - code - apps/fg/probe.cpp
-- [[optional]] - code
+- [[number()_3]] - code - apps/fg/probe.cpp
+- [[optional_2]] - code
 - [[patch_4]] - code - include/fieldgeom/query/query.h
 - [[point_2]] - code - include/fieldgeom/query/query.h
 - [[point_error]] - code - include/fieldgeom/query/query.h
@@ -34,10 +33,10 @@ Where its members come from:
 - [[sample_json()]] - code - apps/fg/probe.cpp
 - [[side_of()]] - code - apps/fg/probe.cpp
 - [[status_4]] - code - include/fieldgeom/query/query.h
-- [[string_15]] - code
+- [[string_16]] - code
 - [[string_view_6]] - code
 - [[text_of()_1]] - code - apps/fg/probe.cpp
-- [[vector_18]] - code
+- [[vector_16]] - code
 - [[vector()]] - code - apps/fg/probe.cpp
 - [[write_text()]] - code - apps/fg/probe.cpp
 
@@ -50,26 +49,24 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 294]]
-- 7 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 246]]
 - 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 183]]
 - 2 edges to [[_COMMUNITY_Community 206]]
-- 2 edges to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 172]]
+- 2 edges to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 280]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[probe()_1]] - degree 16, connects to 9 communities
-- [[name()]] - degree 8, connects to 4 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
-- [[Closest]] - degree 14, connects to 3 communities
-- [[sample_json()]] - degree 11, connects to 3 communities
+- [[probe()_1]] - degree 16, connects to 8 communities
+- [[name()]] - degree 10, connects to 5 communities
+- [[write_text()]] - degree 16, connects to 4 communities
+- [[sample_json()]] - degree 12, connects to 4 communities
+- [[Closest]] - degree 13, connects to 3 communities

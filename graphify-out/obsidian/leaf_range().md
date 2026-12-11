@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 152"
-location: "L498"
+community: "Community 22"
+location: "L551"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_22
 ---
 
 # leaf_range()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:498](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:498)
+in [[compile.cpp]] · [src/compile/compile.cpp:551](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:551)
 
 ```cpp
 LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& box) {
@@ -71,13 +71,14 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
+- [[dot-rad()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[LeafRange]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[is_primitive()]] - `calls` [EXTRACTED]
+- [[is_primitive()_2]] - `calls` [EXTRACTED]
 - [[shape_of()]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_22

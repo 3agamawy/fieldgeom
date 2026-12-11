@@ -107,6 +107,6 @@ FG_HD Answer lookup(const Placed* solids, std::uint32_t count, double px, double
 - [[side_of()_1]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

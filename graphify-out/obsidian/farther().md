@@ -32,7 +32,7 @@ Slot farther(std::uint32_t leaf, double away) {
 - [[Slot_2]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint32_t_70]] - `references` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

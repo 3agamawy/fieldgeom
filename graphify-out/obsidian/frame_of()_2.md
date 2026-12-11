@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 178"
-location: "L55"
+community: "Community 309"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_309
 ---
 
 # frame_of()
@@ -14,26 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:55)
+in [[simulator.cpp]] · [src/api/simulator.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:59)
 
 ```cpp
-// The frame a Transform node places its input in.
-inline Frame3 frame_of(const Graph& g, const Node& n) {
-  double v[12] = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1};
-  for (std::size_t i = 0; i < n.args.size(); ++i) {
-    v[i] = g.value(n.args[i]);
-  }
-  return {{v[0], v[1], v[2]}, {v[3], v[4], v[5]}, {v[6], v[7], v[8]}, {v[9], v[10], v[11]}};
+bool frame_of(const compile::Placement& place, Frame3& out) {
+  out = {};
+  if (place.identity) return true;
+  if (std::fabs(place.stretch.mid() - 1.0) > 1e-9) return false;
+  const IAffine& a = place.to_local;
+  const auto row = [&a](int i) { return Vec3{a.m[i][0].mid(), a.m[i][1].mid(), a.m[i][2].mid()}; };
+  out.x = row(0);
+  out.y = row(1);
+  out.z = row(2);
+  const Vec3 c{a.c.x.mid(), a.c.y.mid(), a.c.z.mid()};
+  out.origin = -(c.x * out.x + c.y * out.y + c.z * out.z);
+  return true;
 }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-make()]] - `calls` [INFERRED]
+- [[dot-mid()_1]] - `calls` [INFERRED]
+- [[dot-place()]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[Node_6]] - `references` [EXTRACTED]
-- [[collect()]] - `calls` [EXTRACTED]
-- [[plain_field()]] - `calls` [EXTRACTED]
-- [[scene_support.h]] - `contains` [EXTRACTED]
+- [[Placement_5]] - `references` [EXTRACTED]
+- [[simulator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_309

@@ -568,7 +568,7 @@ Opening comment:
 
 ## Connections
 - [[Ball]] - `contains` [EXTRACTED]
-- [[Formula_5]] - `imports` [EXTRACTED]
+- [[Formula_16]] - `imports` [EXTRACTED]
 - [[Go]] - `contains` [EXTRACTED]
 - [[Later]] - `contains` [EXTRACTED]
 - [[Open]] - `contains` [EXTRACTED]
@@ -604,9 +604,9 @@ Opening comment:
 - [[score_design()]] - `contains` [EXTRACTED]
 - [[score_pose()]] - `contains` [EXTRACTED]
 - [[score_solid()]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
 - [[turn_of()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

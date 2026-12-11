@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 157"
-location: "L65"
+community: "Community 179"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_179
 ---
 
 # unit()
@@ -14,27 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:65)
+in [[surface.cpp]] · [src/mesh/surface.cpp:223](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:223)
 
 ```cpp
-Vec3 unit(const Vec3& v) {
-  const double len = norm(v);
-  return len > 0.0 ? v / len : Vec3{};
+Vec3 unit(const Vec3& v, const Vec3& otherwise) {
+  const double l = norm(v);
+  return l > 0.0 && std::isfinite(l) ? v / l : otherwise;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_3]] - `calls` [EXTRACTED]
-- [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[dot-normal_of()]] - `calls` [EXTRACTED]
+- [[dot-find_crossings()]] - `calls` [EXTRACTED]
+- [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[chain_of()]] - `calls` [EXTRACTED]
-- [[corners_of()]] - `calls` [EXTRACTED]
-- [[grows_at()]] - `calls` [EXTRACTED]
-- [[left_of()]] - `calls` [EXTRACTED]
+- [[surface.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_179

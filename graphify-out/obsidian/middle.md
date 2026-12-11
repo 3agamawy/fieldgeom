@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 136"
-location: "L62"
+community: "Community 210"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_210
 ---
 
 # middle
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:62)
+[bench/freeform_trial.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:82)
 
 ```cpp
-  double fat = 0.0;  // the piece and what stands in for it are within this of the segment
-  Vec3 middle;       // a point of the arc, and the way the edge runs there
+    double middle = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Link]] - `defines` [EXTRACTED]
+- [[Range_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_210

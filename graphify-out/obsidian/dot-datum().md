@@ -2,7 +2,7 @@
 source_file: "src/graph/shape.cpp"
 type: "code"
 community: "Community 18"
-location: "L417"
+location: "L451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:417](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:417)
+in [[shape.cpp]] · [src/graph/shape.cpp:451](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:451)
 
 ```cpp
   void datum(const JsonValue& item, std::vector<Datum>& datums) {
@@ -75,6 +75,6 @@ in [[shape.cpp]] · [src/graph/shape.cpp:417](vscode://file/C:/Users/3agamawy/fi
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[datum_name()]] - `calls` [INFERRED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

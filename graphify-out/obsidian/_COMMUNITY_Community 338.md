@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 338
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-range_of()]] - code - tools/gen_step_fixtures.py
-- [[Where edge number ei runs on its curve.]] - rationale - tools/gen_step_fixtures.py
+- [[XEdge]] - code - tests/reader_test.cpp
+- [[curve_16]] - code - tests/reader_test.cpp
+- [[id_12]] - code - tests/reader_test.cpp
+- [[same_1]] - code - tests/reader_test.cpp
+- [[t0_6]] - code - tests/reader_test.cpp
+- [[t1_5]] - code - tests/reader_test.cpp
+- [[v0_6]] - code - tests/reader_test.cpp
+- [[v1_6]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,8 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[dot-range_of()]] - degree 3, connects to 2 communities
+- [[XEdge]] - degree 10, connects to 3 communities

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L346"
+location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:346)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:347)
 
 ```cpp
 // How far from a place of a surface that passes through itself its two sides are asked.

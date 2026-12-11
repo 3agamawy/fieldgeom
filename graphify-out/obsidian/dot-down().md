@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.cpp"
+source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 26"
-location: "L154"
+community: "Community 78"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_78
 ---
 
 # .down()
@@ -14,18 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::down` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:154](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:154)
+`fg::IntervalMath::down` · in [[interval_math.h]] · [include/fieldgeom/core/interval_math.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval_math.h:63)
 
 ```cpp
-  static float down(double x) {
-    return std::nextafter(static_cast<float>(x), -std::numeric_limits<float>::infinity());
-  }
+  // The next number toward minus infinity, and toward plus infinity.
+  // On the processor only: GPU code asks for the direction of each operation instead.
+  static inline R down(R x) { return std::nextafter(x, -kInfinity); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-grow()_4]] - `calls` [EXTRACTED]
-- [[dot-trim()]] - `calls` [EXTRACTED]
-- [[PatchExport]] - `method` [EXTRACTED]
+- [[IntervalMath]] - `method` [EXTRACTED]
+- [[add_down()]] - `calls` [EXTRACTED]
+- [[div_down()]] - `calls` [EXTRACTED]
+- [[mul_down()]] - `calls` [EXTRACTED]
+- [[sqrt_down()]] - `calls` [EXTRACTED]
+- [[sub_down()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_78

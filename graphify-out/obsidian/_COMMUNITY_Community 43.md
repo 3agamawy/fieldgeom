@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 50
 ---
 
 # Community 43
 
-**Members:** 49 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,6 +29,7 @@ Where its members come from:
 - [[AClosedModelLeavesNothingBehind]] - code
 - [[ACutAndTheSolidComeAsPacks]] - code
 - [[APickedFaceGivesTheNumbersOfTheFile]] - code
+- [[APickedFaceOfADesignGivesItsSizes]] - code
 - [[AProbeGivesTheEnginesOwnNumbersBitForBit]] - code
 - [[Client]] - code
 - [[EverySolidIsSearchedForASurfaceThroughItself]] - code
@@ -47,22 +48,22 @@ Where its members come from:
 - [[bits()]] - code - tests/service_test.cpp
 - [[bricks_of()]] - code - tests/service_test.cpp
 - [[crossings()]] - code - tests/service_test.cpp
-- [[data_3]] - code - tests/service_test.cpp
+- [[data_2]] - code - tests/service_test.cpp
 - [[header_3]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
-- [[number()_7]] - code - tests/service_test.cpp
+- [[number()_8]] - code - tests/service_test.cpp
 - [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
 - [[size_t_44]] - code
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_92]] - code
+- [[string_94]] - code
 - [[testingTest]] - code
-- [[uint64_t_35]] - code
-- [[unique_ptr_14]] - code
+- [[uint64_t_38]] - code
+- [[unique_ptr_15]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_91]] - code
+- [[vector_96]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,7 +73,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 294]]
+- 14 edges to [[_COMMUNITY_Community 225]]
 - 5 edges to [[_COMMUNITY_Community 97]]
 - 5 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 175]]
@@ -82,4 +83,4 @@ SORT file.name ASC
 - [[Unpacked]] - degree 9, connects to 2 communities
 - [[parse()]] - degree 7, connects to 2 communities
 - [[crossings()]] - degree 5, connects to 2 communities
-- [[number()_7]] - degree 3, connects to 2 communities
+- [[number()_8]] - degree 3, connects to 2 communities

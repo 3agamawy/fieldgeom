@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 37"
-location: "L99"
+community: "Community 315"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_315
 ---
 
 # TEST()
@@ -14,44 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
+in [[ray_test.cpp]] · [tests/ray_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FloatingPoint.RoundsToNearestWithoutContractionOrReassociation`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
-- [`Interval.PointOperationsEncloseTheExactResultWithinOneStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:116)
-- [`Interval.OperationsOnIntervalsEncloseEveryPointResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:137)
-- [`Interval.AWiderInputNeverGivesANarrowerResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:172)
-- [`Interval.MinMaxAbsNegationAndHullAreExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:190)
-- [`Interval.OperationsThatAreExactByNatureAddNoWidth`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:203)
-- [`Interval.ZeroAndInfinity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:222)
-- [`Interval.ComparisonsAreThreeValued`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:246)
+- [`Ray.AClickLandsOnTheSurfaceAndNeverGoesThroughAWall`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
+- [`Ray.StartsInsideAndInAHollow`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:136)
+- [`Ray.AlongAFaceAndNonsense`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:152)
 <!-- context:end -->
 
 ## Connections
-- [[AWiderInputNeverGivesANarrowerResult]] - `references` [EXTRACTED]
-- [[ComparisonsAreThreeValued]] - `references` [EXTRACTED]
-- [[FloatingPoint]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[MinMaxAbsNegationAndHullAreExact]] - `references` [EXTRACTED]
-- [[OperationsOnIntervalsEncloseEveryPointResult]] - `references` [EXTRACTED]
-- [[OperationsThatAreExactByNatureAddNoWidth]] - `references` [EXTRACTED]
-- [[PointOperationsEncloseTheExactResultWithinOneStep]] - `references` [EXTRACTED]
-- [[RoundsToNearestWithoutContractionOrReassociation]] - `references` [EXTRACTED]
-- [[ZeroAndInfinity]] - `references` [EXTRACTED]
-- [[certainly_less()]] - `calls` [INFERRED]
-- [[encloses()]] - `calls` [EXTRACTED]
-- [[exact_product()]] - `calls` [EXTRACTED]
-- [[exact_quotient()]] - `calls` [EXTRACTED]
-- [[exact_sqrt()]] - `calls` [EXTRACTED]
-- [[exact_sum()_1]] - `calls` [EXTRACTED]
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[one_step_wide()]] - `calls` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[possibly_less()]] - `calls` [INFERRED]
-- [[random_interval()]] - `calls` [EXTRACTED]
-- [[random_value()]] - `calls` [EXTRACTED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
+- [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - `references` [EXTRACTED]
+- [[AlongAFaceAndNonsense]] - `references` [EXTRACTED]
+- [[Ray_1]] - `references` [EXTRACTED]
+- [[StartsInsideAndInAHollow]] - `references` [EXTRACTED]
+- [[box()_1]] - `calls` [EXTRACTED]
+- [[formula_11]] - `calls` [EXTRACTED]
+- [[known()]] - `calls` [EXTRACTED]
+- [[load()_1]] - `calls` [EXTRACTED]
+- [[normal_4]] - `calls` [INFERRED]
+- [[ray_test.cpp]] - `contains` [EXTRACTED]
+- [[walk()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_315

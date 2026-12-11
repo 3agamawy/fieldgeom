@@ -108,11 +108,11 @@ class Maker {
 - [[dot-leaf()_2]] - `method` [EXTRACTED]
 - [[dot-open_cone()]] - `method` [EXTRACTED]
 - [[dot-open_faces()]] - `method` [EXTRACTED]
-- [[dot-put()]] - `method` [EXTRACTED]
+- [[dot-put()_1]] - `method` [EXTRACTED]
 - [[Formula_7]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[bounded_]] - `defines` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[string_68]] - `references` [EXTRACTED]
+- [[string_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

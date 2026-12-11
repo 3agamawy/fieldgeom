@@ -103,8 +103,8 @@ struct Job::Core : JobContext {
 - [[mutex_15]] - `defines` [EXTRACTED]
 - [[mutex_5]] - `references` [EXTRACTED]
 - [[progress_1]] - `defines` [EXTRACTED]
-- [[string_98]] - `references` [EXTRACTED]
-- [[thread_4]] - `defines` [EXTRACTED]
-- [[thread_2]] - `references` [EXTRACTED]
+- [[string_100]] - `references` [EXTRACTED]
+- [[thread_3]] - `defines` [EXTRACTED]
+- [[thread_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

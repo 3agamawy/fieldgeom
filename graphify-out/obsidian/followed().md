@@ -113,13 +113,13 @@ void followed(const Carrier& a, const Carrier& b, const Box3& box, std::vector<C
 - [[fit()]] - `calls` [EXTRACTED]
 - [[follow()_1]] - `calls` [EXTRACTED]
 - [[frame_about()]] - `calls` [EXTRACTED]
-- [[grown()_2]] - `calls` [EXTRACTED]
+- [[grown()_3]] - `calls` [EXTRACTED]
 - [[holds()_1]] - `calls` [EXTRACTED]
 - [[meet()_1]] - `calls` [EXTRACTED]
 - [[place()_3]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]
 - [[to_chord()]] - `calls` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[vector_116]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

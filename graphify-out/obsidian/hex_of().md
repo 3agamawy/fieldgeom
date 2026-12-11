@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 18"
-location: "L18"
+community: "Community 35"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_35
 ---
 
 # hex_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:18)
+in [[shape.cpp]] · [src/graph/shape.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:19)
 
 ```cpp
 std::string hex_of(const ResourceId& id) {
@@ -31,7 +31,7 @@ std::string hex_of(const ResourceId& id) {
 ## Connections
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_35

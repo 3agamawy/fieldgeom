@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 152"
-location: "L86"
+community: "Community 22"
+location: "L87"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_152
+  - graphify/INFERRED
+  - community/Community_22
 ---
 
 # to_world()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:86)
+in [[compile.cpp]] · [src/compile/compile.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:87)
 
 ```cpp
 // A point of a leaf's own frame, in world coordinates: the solution x of M x + c = q. With
@@ -37,9 +37,13 @@ IVec3 to_world(const Placement& place, const IVec3& q) {
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Placement_2]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[compare()_1]] - `calls` [INFERRED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
-- [[inside()_1]] - `calls` [INFERRED]
+- [[inside()_3]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
+- [[prepare_sphere()]] - `calls` [INFERRED]
+- [[prepare_torus_rings()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/INFERRED #community/Community_22

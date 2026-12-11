@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 230"
-location: "L51"
+community: "Community 27"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_27
 ---
 
 # back
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:51)
+in [[program.h]] · [include/fieldgeom/compile/program.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:52)
 
 ```cpp
   Interval stretch{1.0};  // a world distance is an own-frame distance times a factor in here
@@ -26,4 +26,4 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:51](vscode://file/C:/Us
 ## Connections
 - [[Placement]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 224"
-location: "L349"
+community: "Community 131"
+location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_131
 ---
 
 # .write()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:349)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:387](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:387)
 
 ```cpp
   // `exact`: an offset above needs the true distance, not only the side.
@@ -53,7 +53,7 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:349](vscode://file/C:/
 - [[Term]] - `references` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
-- [[size_t_27]] - `references` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[size_t_10]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_131

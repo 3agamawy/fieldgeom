@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 89"
-location: "L114"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:114](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:114)
+`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:115)
 
 ```text
 // Runs the steps of brick_tree.h on the graphics card. Remembers the first thing that failed, and
@@ -98,13 +98,13 @@ class OnCard {
     OnCard* run_;
     T* data_ = nullptr;
 ```
-*… 214 more lines: [src/gpu/brick_engine.cu:112-405](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:112)*
+*… 214 more lines: [src/gpu/brick_engine.cu:113-406](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:113)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Array()_3]] - `references` [EXTRACTED]
 - [[dot-OnCard()]] - `method` [EXTRACTED]
-- [[dot-add()_16]] - `method` [EXTRACTED]
+- [[dot-add()_17]] - `method` [EXTRACTED]
 - [[dot-check()]] - `method` [EXTRACTED]
 - [[dot-close()_1]] - `method` [EXTRACTED]
 - [[dot-copy()_4]] - `method` [EXTRACTED]
@@ -116,7 +116,7 @@ class OnCard {
 - [[dot-ok()_1]] - `method` [EXTRACTED]
 - [[dot-open()]] - `method` [EXTRACTED]
 - [[dot-operator=()_5]] - `method` [EXTRACTED]
-- [[dot-put()_4]] - `method` [EXTRACTED]
+- [[dot-put()_5]] - `method` [EXTRACTED]
 - [[dot-read()_4]] - `method` [EXTRACTED]
 - [[dot-room()_4]] - `method` [EXTRACTED]
 - [[dot-rounded()_1]] - `method` [EXTRACTED]
@@ -137,8 +137,8 @@ class OnCard {
 - [[kUsedUp]] - `defines` [EXTRACTED]
 - [[kept__1]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
-- [[string_102]] - `references` [EXTRACTED]
-- [[uint64_t_50]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
+- [[string_106]] - `references` [EXTRACTED]
+- [[uint64_t_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

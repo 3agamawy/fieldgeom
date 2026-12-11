@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 89"
-location: "L147"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::grow` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:147](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:147)
+`fg::gpu::OnCard::Array::grow` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:148](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:148)
 
 ```text
     // Keeps what is there. A large one grows where it is: to copy it would hold the old and the
@@ -52,6 +52,6 @@ tags:
 - [[dot-stretch()_1]] - `calls` [EXTRACTED]
 - [[dot-take()_4]] - `calls` [EXTRACTED]
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

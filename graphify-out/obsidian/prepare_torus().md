@@ -97,5 +97,6 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
 - [[arc_between()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L227"
+location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:227](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:227)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:228](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:228)
 
 ```cpp
 // Follows a ray from p and counts how often it passes through the surface. With `turns`, a passage
@@ -98,10 +98,11 @@ bool follow_ray(const FaceSet::Data& d, Scratch& s, const Vec3& p, bool turns, i
         const Foot here = foot(f.g, p);
         if (!(here.distance.lo() > 0.0) && in_trim(d, f, here.point) != Tri::No) {
 ```
-*… 28 more lines: [src/brep/face_set.cpp:222-329](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:222)*
+*… 28 more lines: [src/brep/face_set.cpp:223-330](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:223)*
 <!-- context:end -->
 
 ## Connections
+- [[dot-in_trim()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]

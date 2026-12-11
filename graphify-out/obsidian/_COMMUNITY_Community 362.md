@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 7
 ---
 
 # Community 362
 
-**Members:** 15 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,20 +15,12 @@ Where its members come from:
 
 ## Members
 - [[BallNoseTool]] - code - include/fieldgeom/api/simulate.h
-- [[ToolBalls]] - code - include/fieldgeom/api/simulate.h
-- [[balls]] - code - include/fieldgeom/api/simulate.h
-- [[balls()]] - code - src/api/simulator.cpp
-- [[fill()]] - code - src/api/simulator.cpp
-- [[holder]] - code - include/fieldgeom/api/simulate.h
 - [[holder_length]] - code - include/fieldgeom/api/simulate.h
 - [[holder_miss]] - code - include/fieldgeom/api/simulate.h
 - [[holder_radius]] - code - include/fieldgeom/api/simulate.h
-- [[larger]] - code - include/fieldgeom/api/simulate.h
 - [[length_1]] - code - include/fieldgeom/api/simulate.h
-- [[miss]] - code - include/fieldgeom/api/simulate.h
 - [[miss_1]] - code - include/fieldgeom/api/simulate.h
 - [[radius_6]] - code - include/fieldgeom/api/simulate.h
-- [[vector_87]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,16 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 194]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 309]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[ToolBalls]] - degree 9, connects to 3 communities
-- [[fill()]] - degree 4, connects to 2 communities
-- [[vector_87]] - degree 3, connects to 2 communities
-- [[BallNoseTool]] - degree 8, connects to 1 community
-- [[balls()]] - degree 4, connects to 1 community
+- [[BallNoseTool]] - degree 8, connects to 2 communities

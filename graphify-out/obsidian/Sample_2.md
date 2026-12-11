@@ -27,18 +27,18 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `references` [EXTRACTED]
+- [[dot-add()_15]] - `references` [EXTRACTED]
 - [[dot-settle()_2]] - `references` [EXTRACTED]
 - [[dot-simplify()]] - `references` [EXTRACTED]
 - [[dot-stray()]] - `references` [EXTRACTED]
 - [[dot-to_its_side()]] - `references` [EXTRACTED]
 - [[dot-walk()_2]] - `references` [EXTRACTED]
 - [[PatchTracer]] - `contains` [EXTRACTED]
-- [[at_9]] - `defines` [EXTRACTED]
+- [[at_10]] - `defines` [EXTRACTED]
 - [[e_1]] - `defines` [EXTRACTED]
 - [[f_1]] - `defines` [EXTRACTED]
 - [[g_2]] - `defines` [EXTRACTED]
-- [[off_2]] - `defines` [EXTRACTED]
+- [[off_1]] - `defines` [EXTRACTED]
 - [[t]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

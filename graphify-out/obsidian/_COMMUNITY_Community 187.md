@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 20
 ---
 
 # Community 187
 
-**Members:** 14 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[DesignFacesfailed()]] - code - src/api/scene.cpp
-- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
-- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
-- [[face_8]] - code - include/fieldgeom/api/scene.h
-- [[has_face]] - code - include/fieldgeom/api/scene.h
-- [[known_4]] - code - include/fieldgeom/api/scene.h
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[part_9]] - code - include/fieldgeom/api/scene.h
-- [[path_5]] - code - include/fieldgeom/api/scene.h
-- [[path_text()]] - code - src/api/scene.cpp
-- [[root_3]] - code - include/fieldgeom/api/scene.h
-- [[solid_6]] - code - include/fieldgeom/api/scene.h
-- [[string_43]] - code
-- [[vector_46]] - code
+- [[dot-at_end()]] - code - src/step/part21.cpp
+- [[dot-bump()]] - code - src/step/part21.cpp
+- [[dot-cur()]] - code - src/step/part21.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-fail_eof()]] - code - src/step/part21.cpp
+- [[dot-fail_expected()]] - code - src/step/part21.cpp
+- [[dot-parse_data_section()]] - code - src/step/part21.cpp
+- [[dot-parse_header()]] - code - src/step/part21.cpp
+- [[dot-parse_instance()]] - code - src/step/part21.cpp
+- [[dot-parse_list_body()]] - code - src/step/part21.cpp
+- [[dot-parse_record()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-report_failure()]] - code - src/step/part21.cpp
+- [[dot-resync()]] - code - src/step/part21.cpp
+- [[dot-run()]] - code - src/step/part21.cpp
+- [[dot-shown()]] - code - src/step/part21.cpp
+- [[dot-skip_comment()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
+- [[dot-skip_signature()]] - code - src/step/part21.cpp
+- [[dot-skip_space()]] - code - src/step/part21.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 217]]
-- 3 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 206]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 309]]
+- 62 edges to [[_COMMUNITY_Community 152]]
+- 32 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 349]]
+- 3 edges to [[_COMMUNITY_Community 239]]
+- 1 edge to [[_COMMUNITY_Community 380]]
 
 ## Top bridge nodes
-- [[PatchInfo]] - degree 14, connects to 4 communities
-- [[string_43]] - degree 5, connects to 3 communities
-- [[path_text()]] - degree 5, connects to 2 communities
-- [[DesignFacesfailed()]] - degree 3, connects to 2 communities
-- [[occurrence()]] - degree 2, connects to 1 community
+- [[dot-run()]] - degree 20, connects to 3 communities
+- [[dot-resync()]] - degree 14, connects to 3 communities
+- [[dot-read_word()]] - degree 12, connects to 3 communities
+- [[dot-skip_section()]] - degree 11, connects to 3 communities
+- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities

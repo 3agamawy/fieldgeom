@@ -15,11 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | T8 | **`tools/build.ps1` is the entry point on Windows** | The compiler, CMake and Ninja are installed but not on PATH. The script finds them and changes nothing on the machine | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:64](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:64)
+Open in VS Code: [docs/DECISIONS.md:74](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:74)
 <!-- context:end -->
 
 ## Connections

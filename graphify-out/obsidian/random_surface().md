@@ -41,7 +41,7 @@ Surface random_surface(std::mt19937_64& rng, SurfaceKind kind) {
 ## Connections
 - [[Surface_19]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[TEST()_25]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[mt19937_64_10]] - `references` [EXTRACTED]

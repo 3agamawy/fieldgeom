@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Simulator` · [src/api/simulator.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:22)
+`fg::api::Simulator` · in [[simulator.h]] · [src/api/simulator.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:22)
 
 ```cpp
 class Simulator {
@@ -74,23 +74,20 @@ class Simulator {
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[FaceSet_3]] - `references` [EXTRACTED]
 - [[Motions_2]] - `references` [EXTRACTED]
-- [[Motions_3]] - `references` [EXTRACTED]
 - [[Solid_1]] - `contains` [EXTRACTED]
 - [[Stands]] - `contains` [EXTRACTED]
 - [[cards_]] - `defines` [EXTRACTED]
 - [[gpu_]] - `defines` [EXTRACTED]
 - [[lost_]] - `defines` [EXTRACTED]
 - [[map_4]] - `references` [EXTRACTED]
-- [[map_5]] - `references` [EXTRACTED]
 - [[motions_]] - `defines` [EXTRACTED]
 - [[mutex_1]] - `references` [EXTRACTED]
 - [[mutex_]] - `defines` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
 - [[simulator.h]] - `contains` [EXTRACTED]
-- [[simulator.h_1]] - `contains` [EXTRACTED]
 - [[solids_]] - `defines` [EXTRACTED]
 - [[standing_]] - `defines` [EXTRACTED]
 - [[unique_ptr_1]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

@@ -18,7 +18,6 @@ tags:
 
 ## Connections
 - [[Crossing_1]] - `references` [EXTRACTED]
-- [[Held]] - `references` [EXTRACTED]
 - [[Triangle_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_298

@@ -33,8 +33,18 @@ std::string edge_text(const Model& m, const Edge& e) {
       return "line" + ends;
     case CurveKind::Circle:
       return "circle" + o + z + " r=" + mm(c.params[0]) + ends;
-    case CurveKind::Ellipse:
-      return "ellipse" + axes + " a=" + mm(c.params[0]) + " b=" + mm(c.params[1]) + ends;
+    case CurveKind::Ellipse: {
+      // An ellipse is the same with x and with -x. One of the two is written, whichever the file
+      // chose: the one whose first coordinate that is not zero is positive (step #4).
+      Vec3 x = c.frame.x;
+      for (const double v : {x.x, x.y, x.z}) {
+        if (std::fabs(v) <= 1e-9) continue;
+        if (v < 0.0) x = -1.0 * x;
+        break;
+      }
+      return "ellipse" + o + " x=" + way(x) + z + " a=" + mm(c.params[0]) +
+             " b=" + mm(c.params[1]) + ends;
+    }
     case CurveKind::Hyperbola:
       return "hyperbola" + axes + " a=" + mm(c.params[0]) + " b=" + mm(c.params[1]) + ends;
     case CurveKind::Parabola:
@@ -50,16 +60,16 @@ std::string edge_text(const Model& m, const Edge& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Edge_11]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Edge_13]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[equation_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[has_data()]] - `calls` [INFERRED]
-- [[mm()_1]] - `calls` [EXTRACTED]
+- [[mm()]] - `calls` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
 - [[plain()_1]] - `calls` [EXTRACTED]
 - [[spline_numbers()]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
 - [[way()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

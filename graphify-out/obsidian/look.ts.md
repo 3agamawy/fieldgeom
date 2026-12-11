@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 107"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # look.ts
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 221 lines
+File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 242 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
@@ -29,7 +30,7 @@ Opening comment:
 // Colours, numbers and the tree: everything that can be tested without a screen.
 ```
 
-> [!abstract]- Full source (221 lines)
+> [!abstract]- Full source (242 lines)
 > ```text
 > // Colours, numbers and the tree: everything that can be tested without a screen.
 > import type { FaceNumbers, Instance, Patch, Seam, Vec } from './data.ts';
@@ -109,6 +110,7 @@ Opening comment:
 > // surface, its edges and its neighbours. Read only: nothing here names a chamfer or a round.
 > export function faceLines(f: FaceNumbers): string[] {
 >   const s = f.surface;
+>   if (!s) return [];
 >   const len = (v: number | undefined) => mm(v) + ' mm';
 >   const axis = s.axis ? `Axis through ${point(s.axis.point)} along ${point(s.axis.direction)}` : '';
 >   const out: string[] = [];
@@ -143,15 +145,35 @@ Opening comment:
 >     default:
 >       out.push(`A ${s.kind} surface`);
 >   }
->   if (f.edges.length) {
+>   if (f.edges?.length) {
 >     out.push('Edges: ' + f.edges.map((e) => {
->       const size = e.radius !== undefined ? ` radius ${len(e.radius)} (${len(e.length)} long)`
+>       // On a design the diameter stands beside the radius: a design states its sizes as diameters.
+>       const size = e.radius !== undefined ? ` radius ${len(e.radius)}${f.shape ? `, diameter ${len(e.diameter)}` : ''} (${len(e.length)} long)`
 >         : e.length === undefined ? '' : e.measured_within !== undefined ? ` about ${len(e.length)} long` : ` ${len(e.length)} long`;
->       return `${e.kind} #${e.id}${size}`;
+>       // An edge of a file has its number there. An edge of a design has none.
+>       return `${e.kind}${e.id ? ` #${e.id}` : ''}${size}`;
 >     }).join(', '));
 >   }
->   if (f.neighbours.length) out.push('Next to faces ' + f.neighbours.map((n) => `#${n.id} (${n.surface})`).join(', '));
+>   if (f.neighbours?.length) {
+>     out.push((f.shape ? 'Next to ' : 'Next to faces ') + f.neighbours.map((n) => n.id !== undefined
+>       ? `#${n.id} (${n.surface})`
+>       : `the ${n.side || n.surface} face of ${n.name || `${n.kind} ${n.node}`}`).join(', '));
+>   }
 >   if (f.placed) out.push("Moved from the part's own frame to the model's");
+>   return out;
+> }
+>
+> // The sizes of the shape behind a picked face of a design, as lines for the panel: what the design
+> // states, each with the parameter that holds it, and the note of the feature that names the face.
+> export function sizeLines(f: FaceNumbers): string[] {
+>   if (!f.shape) return [];
+>   const out: string[] = [];
+>   const sizes = f.shape.sizes.filter((x) => x.value !== undefined)
+>     .map((x) => `${x.what} ${mm(x.value)} mm${x.param ? ` (${x.param})` : ''}`);
+>   const who = f.name || `${f.shape.kind} ${f.node}`;
+>   if (sizes.length) out.push(`${who}: ${sizes.join(', ')}`);
+>   if (f.shape.scale !== undefined) out.push(`Scaled by ${mm(f.shape.scale)} in the model`);
+>   if (f.feature?.note) out.push(`${f.feature.name || f.feature.kind}: ${f.feature.note}`);
 >   return out;
 > }
 >
@@ -256,7 +278,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_1]] - `contains` [EXTRACTED]
+- [[BOUND_2]] - `contains` [EXTRACTED]
 - [[Branch]] - `contains` [EXTRACTED]
 - [[CAP]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `imports` [EXTRACTED]
@@ -269,7 +291,7 @@ Opening comment:
 - [[OUTSIDE_1]] - `contains` [EXTRACTED]
 - [[Off]] - `contains` [EXTRACTED]
 - [[PICKED]] - `contains` [EXTRACTED]
-- [[PLAIN_1]] - `contains` [EXTRACTED]
+- [[PLAIN_3]] - `contains` [EXTRACTED]
 - [[Patch_1]] - `imports` [EXTRACTED]
 - [[RIGHT]] - `contains` [EXTRACTED]
 - [[Rgb]] - `contains` [EXTRACTED]
@@ -287,18 +309,19 @@ Opening comment:
 - [[hue()]] - `contains` [EXTRACTED]
 - [[isOff()]] - `contains` [EXTRACTED]
 - [[look.test.ts]] - `imports_from` [EXTRACTED]
-- [[mm()]] - `contains` [EXTRACTED]
+- [[mm()_1]] - `contains` [EXTRACTED]
 - [[niceStep()]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports_from` [EXTRACTED]
 - [[partlyOff()]] - `contains` [EXTRACTED]
 - [[plane()]] - `contains` [EXTRACTED]
-- [[point()]] - `contains` [EXTRACTED]
+- [[point()_2]] - `contains` [EXTRACTED]
 - [[readPoint()]] - `contains` [EXTRACTED]
 - [[seamLine()]] - `contains` [EXTRACTED]
+- [[sizeLines()]] - `contains` [EXTRACTED]
 - [[switchGroup()]] - `contains` [EXTRACTED]
 - [[switchMember()]] - `contains` [EXTRACTED]
 - [[tree()]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

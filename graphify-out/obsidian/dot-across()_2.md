@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L224"
+location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::across` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:224](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:224)
+`fg::brep::PatchExport::across` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:221](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:221)
 
 ```cpp
   // The most that a place of f, from the middle, times any of g can be.

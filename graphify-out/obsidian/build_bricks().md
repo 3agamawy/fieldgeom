@@ -49,7 +49,7 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
-- [[FaceSet_21]] - `references` [EXTRACTED]
+- [[FaceSet_22]] - `references` [EXTRACTED]
 - [[brick_tables()]] - `calls` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[bricks_of()_1]] - `calls` [INFERRED]
@@ -57,8 +57,8 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
 - [[expect_bricks()]] - `calls` [INFERRED]
 - [[fine_of()]] - `calls` [INFERRED]
 - [[patches_of()_1]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [INFERRED]
-- [[shared_ptr_36]] - `references` [EXTRACTED]
+- [[run()_1]] - `calls` [INFERRED]
+- [[shared_ptr_39]] - `references` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_96

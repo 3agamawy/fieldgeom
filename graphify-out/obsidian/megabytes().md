@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 207"
-location: "L437"
+location: "L435"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:437](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:437)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:435](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:435)
 
 ```cpp
 std::string megabytes(std::uint64_t bytes) {
@@ -26,7 +26,7 @@ std::string megabytes(std::uint64_t bytes) {
 ## Connections
 - [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

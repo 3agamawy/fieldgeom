@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: ".github/workflows/linux.yml"
 type: "code"
-community: "Community 28"
-location: "L83"
+community: "Community 189"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_189
 ---
 
 # run
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:83)
+in [[linux.yml]] · [.github/workflows/linux.yml:24](vscode://file/C:/Users/3agamawy/fieldgeom/.github/workflows/linux.yml:24)
 
-```cpp
-  std::uint64_t run;
+```yaml
+        run: |
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Active]] - `defines` [EXTRACTED]
+- [[steps_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_189

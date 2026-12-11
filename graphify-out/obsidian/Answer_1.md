@@ -30,16 +30,16 @@ struct Answer {
 
 ## Connections
 - [[close_look()]] - `references` [EXTRACTED]
-- [[face_22]] - `defines` [EXTRACTED]
+- [[face_24]] - `defines` [EXTRACTED]
 - [[gx_1]] - `defines` [EXTRACTED]
 - [[gy_1]] - `defines` [EXTRACTED]
 - [[gz_1]] - `defines` [EXTRACTED]
-- [[hi_17]] - `defines` [EXTRACTED]
-- [[lo_18]] - `defines` [EXTRACTED]
+- [[hi_19]] - `defines` [EXTRACTED]
+- [[lo_20]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `references` [EXTRACTED]
 - [[state_8]] - `defines` [EXTRACTED]
 - [[step_5]] - `defines` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[uint32_t_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_303

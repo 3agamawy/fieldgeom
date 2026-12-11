@@ -102,15 +102,15 @@ class Writer:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `method` [EXTRACTED]
-- [[dot-add()_19]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `method` [EXTRACTED]
+- [[dot-add()_20]] - `method` [EXTRACTED]
 - [[dot-context()]] - `method` [EXTRACTED]
 - [[dot-data_lines()]] - `method` [EXTRACTED]
 - [[dot-direction()_1]] - `method` [EXTRACTED]
 - [[dot-line_of()]] - `method` [EXTRACTED]
 - [[dot-placement()]] - `method` [EXTRACTED]
 - [[dot-point()_3]] - `method` [EXTRACTED]
-- [[dot-product()_3]] - `method` [EXTRACTED]
+- [[dot-product()_4]] - `method` [EXTRACTED]
 - [[dot-reserve()]] - `method` [EXTRACTED]
 - [[dot-set()_2]] - `method` [EXTRACTED]
 - [[dot-text()_2]] - `method` [EXTRACTED]

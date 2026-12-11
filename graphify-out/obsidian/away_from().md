@@ -49,7 +49,7 @@ double away_from(const Program& program, const compile::Leaf& leaf, const IVec3&
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Leaf_4]] - `references` [EXTRACTED]
+- [[Leaf_19]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]

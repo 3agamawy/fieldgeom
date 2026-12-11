@@ -17,9 +17,9 @@ Where its members come from:
 - [[dot-add()_4]] - code - bench/freeform_trial.cu
 - [[State]] - code - bench/freeform_trial.cu
 - [[best]] - code - bench/freeform_trial.cu
-- [[count_12]] - code - bench/freeform_trial.cu
-- [[hi_15]] - code - bench/freeform_trial.cu
-- [[lo_16]] - code - bench/freeform_trial.cu
+- [[count_11]] - code - bench/freeform_trial.cu
+- [[hi_16]] - code - bench/freeform_trial.cu
+- [[lo_17]] - code - bench/freeform_trial.cu
 - [[open_5]] - code - bench/freeform_trial.cu
 - [[side_15]] - code - bench/freeform_trial.cu
 
@@ -32,7 +32,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[State]] - degree 9, connects to 2 communities

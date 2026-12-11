@@ -18,13 +18,18 @@ tags:
 
 ## Connections
 - [[__init__.py]] - `imports` [EXTRACTED]
+- [[block_with_hole.py]] - `imports` [EXTRACTED]
+- [[check_shape_schema.py]] - `imports` [EXTRACTED]
 - [[express_attrs.py]] - `imports` [EXTRACTED]
 - [[extract_ref_text.py]] - `imports` [EXTRACTED]
 - [[fetch_refs.py]] - `imports` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `imports` [EXTRACTED]
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_8]] - `calls` [EXTRACTED]
+- [[one_of_everything.py]] - `imports` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]
 - [[test_fieldgeom.py]] - `imports` [EXTRACTED]
+- [[test_readme.py]] - `imports` [EXTRACTED]
+- [[test_shapes.py]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_32

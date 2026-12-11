@@ -18,7 +18,7 @@ in [[native.cpp]] · [python/native.cpp:81](vscode://file/C:/Users/3agamawy/fiel
 
 ```cpp
 // Changes with every change of these functions.
-FG_OUT int fg_abi() { return 1; }
+FG_OUT int fg_abi() { return 2; }
 ```
 <!-- context:end -->
 

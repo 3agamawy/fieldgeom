@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 38"
-location: "L798"
+location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::address` · in [[service.cpp]] · [apps/service/service.cpp:798](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:798)
+`fg::service::Service::Impl::address` · in [[service.cpp]] · [apps/service/service.cpp:800](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:800)
 
 ```cpp
   // Where it listens: 127.0.0.1, this computer only, unless it was given an address (--listen).
@@ -25,6 +25,6 @@ tags:
 ## Connections
 - [[dot-url()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

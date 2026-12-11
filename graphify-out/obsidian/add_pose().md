@@ -33,11 +33,11 @@ FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bo
 ## Connections
 - [[FG_HD_1]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
-- [[TEST()_29]] - `calls` [INFERRED]
+- [[TEST()_34]] - `calls` [INFERRED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[post()_2]] - `calls` [INFERRED]
 - [[score()]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

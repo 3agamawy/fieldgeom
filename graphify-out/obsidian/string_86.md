@@ -21,7 +21,7 @@ tags:
 - [[Refused_1]] - `references` [EXTRACTED]
 - [[ask_refused()]] - `references` [EXTRACTED]
 - [[at()_4]] - `references` [EXTRACTED]
-- [[has()_2]] - `references` [EXTRACTED]
+- [[has()_3]] - `references` [EXTRACTED]
 - [[make_case()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

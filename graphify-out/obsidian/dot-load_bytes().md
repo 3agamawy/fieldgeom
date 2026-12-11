@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
 community: "Community 32"
-location: "L274"
+location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:274](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:274)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:315](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:315)
 
 ```python
     def load_bytes(self, data: bytes, name: str = "part") -> Scene:

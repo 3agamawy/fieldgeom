@@ -641,7 +641,7 @@ Recent commits:
 - [[EvalJobImpl]] - `contains` [EXTRACTED]
 - [[EvalJobgpu()]] - `contains` [EXTRACTED]
 - [[EvalJobsamples()]] - `contains` [EXTRACTED]
-- [[Formula_5]] - `imports` [EXTRACTED]
+- [[Formula_16]] - `imports` [EXTRACTED]
 - [[GpuUseLeftByoperator+=()]] - `contains` [EXTRACTED]
 - [[ImportJobImpl]] - `contains` [EXTRACTED]
 - [[ImportJobImportJob()]] - `contains` [EXTRACTED]
@@ -679,8 +679,7 @@ Recent commits:
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[simulator.h]] - `imports` [EXTRACTED]
-- [[thread_5]] - `imports` [EXTRACTED]
+- [[thread_4]] - `imports` [EXTRACTED]
 - [[to_string()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 

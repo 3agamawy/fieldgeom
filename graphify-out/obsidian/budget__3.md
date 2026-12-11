@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_ray.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 158"
-location: "L273"
+community: "Community 169"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_169
 ---
 
 # budget_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_ray.cpp]] · [src/brep/patch_ray.cpp:273](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_ray.cpp:273)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:108)
 
 ```cpp
-  int budget_ = 4000;
+  std::shared_ptr<CardBudget> budget_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchRay]] - `defines` [EXTRACTED]
+- [[DesignBricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_169

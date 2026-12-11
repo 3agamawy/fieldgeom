@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
 community: "Community 32"
-location: "L192"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:192](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:192)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:230](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:230)
 
 ```python
 class Result:
@@ -26,6 +26,7 @@ class Result:
     step        at which step of the motion
     what        what is nearest there: 0 the part, 1 the first of `around`
     node, face  and which face of it
+    patch       the same as one provenance record of 64 bits, see face_id()
     cuts        steps at which the tool cuts in
     unsure      steps at which nobody can tell
     way_out     (versions, motions, 3): the direction away from what is nearest
@@ -48,6 +49,8 @@ class Result:
             _lib.fg_result_read(
                 handle, floats.ctypes.data, counts.ctypes.data, self.node.ctypes.data
             )
+            self.patch = np.zeros((versions, runs), dtype=np.uint64)
+            _lib.fg_result_patches(handle, self.patch.ctypes.data)
             self.clearance, self.bound, self.at_least = (floats[..., k] for k in range(3))
             self.way_out = floats[..., 3:]
             pose, self.ball, self.what, self.face, self.cuts, self.unsure = (

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 128"
+community: "Community 50"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_50
 ---
 
 # ImportResult
@@ -52,22 +52,22 @@ struct ImportResult {
 - [[all_diagnostics()]] - `references` [EXTRACTED]
 - [[assembly_1]] - `defines` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
-- [[cancelled]] - `defines` [EXTRACTED]
+- [[cancelled_2]] - `defines` [EXTRACTED]
 - [[census]] - `defines` [EXTRACTED]
 - [[count_at()]] - `references` [EXTRACTED]
-- [[diagnostics_1]] - `defines` [EXTRACTED]
+- [[diagnostics_5]] - `defines` [EXTRACTED]
 - [[expect_accounting()]] - `references` [EXTRACTED]
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
-- [[file]] - `defines` [EXTRACTED]
+- [[file_6]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
 - [[import()]] - `references` [EXTRACTED]
 - [[import_step()]] - `references` [EXTRACTED]
 - [[import_text()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[measure()]] - `references` [EXTRACTED]
-- [[parts_2]] - `defines` [EXTRACTED]
-- [[read()_1]] - `references` [EXTRACTED]
+- [[measure()_1]] - `references` [EXTRACTED]
+- [[parts_7]] - `defines` [EXTRACTED]
+- [[read()_4]] - `references` [EXTRACTED]
 - [[read_model()]] - `references` [EXTRACTED]
 - [[reference()]] - `references` [EXTRACTED]
 - [[report_json()]] - `references` [EXTRACTED]
@@ -76,12 +76,12 @@ struct ImportResult {
 - [[spline_surface()]] - `references` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
 - [[tower()]] - `references` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
-- [[walk()_1]] - `references` [EXTRACTED]
+- [[walk()]] - `references` [EXTRACTED]
 - [[write_census()]] - `references` [EXTRACTED]
 - [[write_parts()_1]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_50

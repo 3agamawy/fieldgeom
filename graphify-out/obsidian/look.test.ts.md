@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/look.test.ts"
 type: "code"
-community: "Community 107"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # look.test.ts
@@ -14,23 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/look.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/look.test.ts) · 147 lines
+File [apps/web/test/look.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/look.test.ts) · 176 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
-> [!abstract]- Full source (147 lines)
+> [!abstract]- Full source (176 lines)
 > ```text
 > import assert from 'node:assert/strict';
 > import { test } from 'node:test';
 >
 > import { unpack } from '../src/data.ts';
-> import { bound, faceLines, hidden, hue, isOff, mm, niceStep, partlyOff, plane, point, readPoint, seamLine, switchGroup, switchMember, tree } from '../src/look.ts';
+> import { bound, faceLines, hidden, hue, isOff, mm, niceStep, partlyOff, plane, point, readPoint, seamLine, sizeLines, switchGroup, switchMember, tree } from '../src/look.ts';
 > import type { Off } from '../src/look.ts';
+> import type { FaceNumbers } from '../src/data.ts';
 >
 > test('a pack comes apart as apps/service/pack.h puts it together', () => {
 >   let header = JSON.stringify({
@@ -133,6 +135,34 @@ Recent commits:
 >   assert.equal(sphere[0], 'Sphere, radius 12.5 mm, diameter 25 mm, centre 1,  2,  3');
 >   const spline = faceLines({ ...base, edges: [], neighbours: [], placed: true, surface: { kind: 'b_spline', degrees: [3, 2], counts: [8, 6], rational: true } });
 >   assert.deepEqual(spline, ['B-spline surface, degrees 3 and 2, 8 by 6 control points, with weights', "Moved from the part's own frame to the model's"]);
+>
+>   // A face of a basic shape of a design: the sizes the design states, each with its parameter, and
+>   // the face as it is on the part. Its edges have no number, and its neighbours are shapes.
+>   const sink: FaceNumbers = {
+>     name: 'countersink C', placed: false, node: 12, kind: 'cone', side: 'side',
+>     shape: { kind: 'cone', sizes: [
+>       { what: 'diameter at the bottom', value: 6, param: 'c_diameter' },
+>       { what: 'diameter at the top', value: 18 }, { what: 'height', value: 3.5 }] },
+>     feature: { name: 'C', kind: 'countersunk_hole', role: 'countersink', number: 1, note: '12 wide at the top' },
+>     surface: { kind: 'cone', axis: { point: [40, -25, 10], direction: [0, 0, 1] }, half_angle_degrees: 60, radii_at_ends: [3, 6] },
+>     edges: [{ id: 0, kind: 'circle', radius: 6, diameter: 12, length: 37.699112 }],
+>     neighbours: [{ node: 1, name: 'plate', kind: 'box', side: 'z+', surface: 'plane' }, { node: 10, name: '', kind: 'cylinder', side: 'side', surface: 'cylinder' }],
+>   };
+>   assert.deepEqual(sizeLines(sink), [
+>     'countersink C: diameter at the bottom 6 mm (c_diameter), diameter at the top 18 mm, height 3.5 mm',
+>     'C: 12 wide at the top',
+>   ]);
+>   assert.deepEqual(faceLines(sink), [
+>     'Cone, half angle 60°, radii 3 mm and 6 mm at its ends',
+>     'Axis through 40,  -25,  10 along 0,  0,  1',
+>     'Edges: circle radius 6 mm, diameter 12 mm (37.699112 mm long)',
+>     'Next to the z+ face of plate, the side face of cylinder 10',
+>   ]);
+>   // A face of a file has no sizes of a shape, and a design without worked-out faces has no face.
+>   assert.deepEqual(sizeLines({ ...base, surface: { kind: 'plane', point: [0, 0, 0], normal: [0, 0, 1] } }), []);
+>   assert.deepEqual(faceLines({ name: 'ball', placed: false, shape: { kind: 'sphere', sizes: [{ what: 'diameter', value: 8 }] } }), []);
+>   assert.deepEqual(sizeLines({ name: '', placed: false, node: 4, shape: { kind: 'sphere', scale: 2, sizes: [{ what: 'diameter', value: 8 }] } }),
+>     ['sphere 4: diameter 8 mm', 'Scaled by 2 in the model']);
 > });
 >
 > test('parts and faces go off and on', () => {
@@ -176,7 +206,8 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_1]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
+- [[FaceNumbers]] - `imports` [EXTRACTED]
 - [[Hidden]] - `imports` [EXTRACTED]
 - [[Off]] - `imports` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
@@ -186,18 +217,19 @@ Recent commits:
 - [[hue()]] - `imports` [EXTRACTED]
 - [[isOff()]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
-- [[mm()]] - `imports` [EXTRACTED]
+- [[mm()_1]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `indirect_call` [INFERRED]
 - [[partlyOff()]] - `imports` [EXTRACTED]
 - [[plane()]] - `imports` [EXTRACTED]
-- [[point()]] - `imports` [EXTRACTED]
+- [[point()_2]] - `imports` [EXTRACTED]
 - [[readPoint()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[seamLine()]] - `imports` [EXTRACTED]
+- [[sizeLines()]] - `imports` [EXTRACTED]
 - [[switchGroup()]] - `imports` [EXTRACTED]
 - [[switchMember()]] - `imports` [EXTRACTED]
 - [[tree()]] - `imports` [EXTRACTED]
 - [[unpack()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

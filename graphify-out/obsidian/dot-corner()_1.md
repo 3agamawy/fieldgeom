@@ -50,7 +50,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:480](vscode://file/C:
 - [[dot-circle()]] - `calls` [EXTRACTED]
 - [[dot-line()_1]] - `calls` [EXTRACTED]
 - [[dot-normal()]] - `calls` [EXTRACTED]
-- [[dot-point()_1]] - `calls` [EXTRACTED]
+- [[dot-point()]] - `calls` [EXTRACTED]
 - [[dot-run()_7]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_1]] - `references` [EXTRACTED]

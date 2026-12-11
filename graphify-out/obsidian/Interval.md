@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 37"
-location: "L21"
+community: "Community 322"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_322
 ---
 
 # Interval
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::Interval` · in [[interval.h]] · [include/fieldgeom/core/interval.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:21)
+`fg::Interval` · in [[interval.h]] · [include/fieldgeom/core/interval.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:23)
 
 ```cpp
 class Interval {
@@ -44,7 +44,7 @@ class Interval {
   // A radius r with [mid - r, mid + r] containing the interval.
   double rad() const {
     const double m = mid();
-    return std::nextafter(std::max(m - lo_, hi_ - m), std::numeric_limits<double>::infinity());
+    return IntervalMath<double>::up(std::max(m - lo_, hi_ - m));
   }
 
   friend constexpr bool operator==(const Interval&, const Interval&) = default;
@@ -88,7 +88,7 @@ class Interval {
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Slot_2]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `references` [EXTRACTED]
+- [[TEST()_30]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
 - [[add_conic()]] - `references` [EXTRACTED]
@@ -96,14 +96,16 @@ class Interval {
 - [[certainly_less()]] - `references` [EXTRACTED]
 - [[clamp()]] - `references` [EXTRACTED]
 - [[divide()]] - `references` [EXTRACTED]
-- [[dot()_5]] - `references` [EXTRACTED]
+- [[dot()_6]] - `references` [EXTRACTED]
 - [[encloses()]] - `references` [EXTRACTED]
+- [[ends()]] - `references` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
+- [[from()]] - `references` [EXTRACTED]
 - [[half_width()_1]] - `references` [EXTRACTED]
 - [[half_width()]] - `references` [EXTRACTED]
 - [[horner()]] - `references` [EXTRACTED]
 - [[horner_slope()]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[hull_of()]] - `references` [EXTRACTED]
 - [[intersect()]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
@@ -113,13 +115,13 @@ class Interval {
 - [[max()]] - `references` [EXTRACTED]
 - [[min()]] - `references` [EXTRACTED]
 - [[multiply()]] - `references` [EXTRACTED]
-- [[norm()_1]] - `references` [EXTRACTED]
+- [[norm()_2]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
 - [[on_stretch()]] - `references` [EXTRACTED]
 - [[one_step_wide()]] - `references` [EXTRACTED]
 - [[operator+()_3]] - `references` [EXTRACTED]
-- [[operator-()_1]] - `references` [EXTRACTED]
+- [[operator-()]] - `references` [EXTRACTED]
 - [[pick()]] - `references` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
 - [[point_at()_4]] - `references` [EXTRACTED]
@@ -142,4 +144,4 @@ class Interval {
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_322

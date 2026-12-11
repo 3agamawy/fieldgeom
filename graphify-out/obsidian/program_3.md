@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 172"
-location: "L92"
+community: "Community 169"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_169
 ---
 
 # program
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:92)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:141)
 
 ```cpp
-  // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
-  std::shared_ptr<const compile::Program> program;
+    std::shared_ptr<const compile::Program> program;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Held]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_169

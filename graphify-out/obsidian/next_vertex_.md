@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L1323"
+location: "L1324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1323](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1323)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1324](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1324)
 
 ```cpp
   std::uint32_t next_vertex_ = 0;

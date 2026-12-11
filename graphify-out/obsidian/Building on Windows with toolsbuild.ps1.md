@@ -19,7 +19,7 @@ tags:
 > Windows with Visual Studio Build Tools 2022 (MSVC, with CMake, Ninja and clang-cl). The script
 > loads the compiler environment itself:
 
-Open in VS Code: [README.md:522](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:522)
+Open in VS Code: [README.md:542](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:542)
 <!-- context:end -->
 
 ## Connections

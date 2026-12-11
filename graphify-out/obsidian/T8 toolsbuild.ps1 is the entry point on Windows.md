@@ -17,11 +17,11 @@ tags:
 **Why:** The compiler, CMake and Ninja are installed but not on PATH
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | T7 | **clang-format 16** with a committed `.clang-format` | Already installed. One style, no discussion | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:63](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:63)
+Open in VS Code: [docs/DECISIONS.md:73](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:73)
 <!-- context:end -->
 
 ## Connections

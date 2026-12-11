@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 294"
+type: "code"
+community: "Community 130"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_130
 ---
 
 # optional
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[harness.h]] - `imports` [EXTRACTED]
-- [[probe.cpp]] - `imports` [EXTRACTED]
-- [[probe.h]] - `imports` [EXTRACTED]
-- [[service.cpp]] - `imports` [EXTRACTED]
+- [[sample_json()]] - `references` [EXTRACTED]
+- [[write_text()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_130

@@ -50,6 +50,7 @@ class Job {
 - [[dot-state()]] - `references` [INFERRED]
 - [[dot-wait()]] - `method` [EXTRACTED]
 - [[Core]] - `references` [EXTRACTED]
+- [[Core_1]] - `references` [EXTRACTED]
 - [[EvalJob]] - `inherits` [EXTRACTED]
 - [[ImportJob]] - `inherits` [EXTRACTED]
 - [[Jobcancel()]] - `method` [EXTRACTED]

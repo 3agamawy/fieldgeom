@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # Community 197
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
-- [[FaceSet_8]] - code
-- [[FaceSet_9]] - code
-- [[FreeformTwin]] - code - tests/patch_test.cpp
-- [[GivesTheDistancesOfTheExactSolid]] - code
-- [[TEST_P()_2]] - code - tests/patch_test.cpp
-- [[TestWithParamconst char]] - code
-- [[expect_bricks()]] - code - tests/patch_test.cpp
-- [[expect_distance()]] - code - tests/shell_test.cpp
-- [[full_tier()]] - code - tests/brep_support.h
-- [[function_3]] - code
-- [[mt19937_64_4]] - code
-- [[shared_ptr_16]] - code
-- [[string_49]] - code
+- [[GeneratedFile]] - code - tests/reader_test.cpp
+- [[ReadsAsWritten]] - code
+- [[TEST_P()]] - code - tests/reader_test.cpp
+- [[XFile]] - code - tests/reader_test.cpp
+- [[add_file()]] - code - tests/reader_test.cpp
+- [[all_files()]] - code - tests/reader_test.cpp
+- [[diags]] - code - tests/reader_test.cpp
+- [[exact_codes]] - code - tests/reader_test.cpp
+- [[expect_accounting()]] - code - tests/reader_test.cpp
+- [[expect_assembly()]] - code - tests/reader_test.cpp
+- [[expect_diagnostics()]] - code - tests/reader_test.cpp
+- [[expected_files()]] - code - tests/reader_test.cpp
+- [[group_4]] - code - tests/reader_test.cpp
+- [[instances]] - code - tests/reader_test.cpp
+- [[name_18]] - code - tests/reader_test.cpp
+- [[occurrences_1]] - code - tests/reader_test.cpp
+- [[parts_2]] - code - tests/reader_test.cpp
+- [[testingTestWithParamstdsize_t]] - code
+- [[vector_47]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,26 +42,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 354]]
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 177]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 9 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 3 edges to [[_COMMUNITY_Community 287]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 351]]
+- 1 edge to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 300]]
 
 ## Top bridge nodes
-- [[full_tier()]] - degree 13, connects to 9 communities
-- [[expect_bricks()]] - degree 12, connects to 6 communities
-- [[TEST_P()_2]] - degree 9, connects to 4 communities
-- [[expect_distance()]] - degree 9, connects to 4 communities
-- [[FreeformTwin]] - degree 3, connects to 1 community
+- [[XFile]] - degree 18, connects to 5 communities
+- [[vector_47]] - degree 10, connects to 5 communities
+- [[TEST_P()]] - degree 9, connects to 3 communities
+- [[expect_diagnostics()]] - degree 6, connects to 3 communities
+- [[expect_accounting()]] - degree 4, connects to 3 communities

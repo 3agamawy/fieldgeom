@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 248"
-location: "L187"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:187](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:187)
+in [[data.ts]] · [apps/web/src/data.ts:195](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:195)
 
 ```text
 // The reason to stop a job whose model is being closed: the service forgets the job with the model,

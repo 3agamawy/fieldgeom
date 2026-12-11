@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::spread` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:112)
+`fg::brep::PatchExport::spread` · [bench/freeform_trial.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:112)
 
 ```cpp
   // How far a place is from the one in the middle at most.

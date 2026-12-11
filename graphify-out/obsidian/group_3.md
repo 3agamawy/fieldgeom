@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: ".github/workflows/linux.yml"
 type: "code"
-community: "Community 125"
-location: "L103"
+community: "Community 189"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_189
 ---
 
 # group
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:103)
+in [[linux.yml]] · [.github/workflows/linux.yml:14](vscode://file/C:/Users/3agamawy/fieldgeom/.github/workflows/linux.yml:14)
 
-```cpp
-  const char* group;
+```yaml
+  group: linux-${{ github.ref }}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[concurrency]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_189

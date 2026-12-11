@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L93"
+community: "Community 301"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_301
 ---
 
 # widest
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:93)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:170](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:170)
 
 ```cpp
+  std::size_t wide = 0;        // the GPU's bound is wider than was allowed
+  std::size_t left = 0;        // points the GPU left to the processor
   double widest = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_1]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_301

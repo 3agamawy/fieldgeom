@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "tests/field_apart_test.cpp"
 type: "code"
-community: "Community 214"
-location: "L469"
+community: "Community 105"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_105
 ---
 
 # read()
@@ -14,36 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:469](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:469)
+in [[field_apart_test.cpp]] · [tests/field_apart_test.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/tests/field_apart_test.cpp:50)
 
 ```cpp
-FG_HOT void read(Slot& out, const Step& l, std::uint32_t step, const Point& p) {
-  const V q = into(l, p);
-  const float d = l.flip != 0U ? -distance(l, q) : distance(l, q);
-  const float e = off_at(l, q);
-  out = {d - e, d + e, kLower | kUpper, step};
+Design read(const std::string& name) {
+  std::ifstream in(std::string(FG_TEST_DATA_DIR) + "/shape/" + name + ".shape.json",
+                   std::ios::binary);
+  const std::string text(std::istreambuf_iterator<char>(in), {});
+  fg::graph::Shape shape;
+  fg::Diagnostics found;
+  EXPECT_TRUE(fg::graph::from_json(text, shape, found)) << name;
+  Design d{shape.graph, shape.root, {}};
+  for (const Node& n : d.g.nodes()) d.was[n.id.v] = n.id.v;
+  return d;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
-- [[Hint]] - `references` [EXTRACTED]
-- [[Plain]] - `references` [EXTRACTED]
-- [[Point]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
-- [[Step]] - `references` [EXTRACTED]
-- [[active_in()]] - `calls` [EXTRACTED]
-- [[beside()]] - `calls` [EXTRACTED]
-- [[distance()]] - `calls` [EXTRACTED]
-- [[foot()_1]] - `calls` [EXTRACTED]
-- [[into()]] - `calls` [EXTRACTED]
-- [[longest()]] - `calls` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
-- [[off_at()]] - `calls` [EXTRACTED]
-- [[out_of()]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[Design]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[field_apart_test.cpp]] - `contains` [EXTRACTED]
+- [[string_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_105

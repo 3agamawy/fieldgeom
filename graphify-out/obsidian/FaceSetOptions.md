@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 217"
-location: "L93"
+community: "Community 77"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_77
 ---
 
 # FaceSetOptions
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSetOptions` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:93)
+`fg::brep::FaceSetOptions` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:94)
 
 ```cpp
 struct FaceSetOptions {
@@ -33,4 +33,4 @@ struct FaceSetOptions {
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[overlap]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_77

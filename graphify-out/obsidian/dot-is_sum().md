@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 224"
-location: "L297"
+community: "Community 131"
+location: "L321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_131
 ---
 
 # .is_sum()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:297)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:321](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:321)
 
 ```cpp
   // A leaf or an offset is a sum: it needs brackets behind a minus.
@@ -31,4 +31,4 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:297](vscode://file/C:/
 - [[Term]] - `references` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_131

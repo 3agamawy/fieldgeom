@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1535"
+community: "Community 306"
+location: "L1536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_306
 ---
 
 # on_faces_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1535](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1535)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1536](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1536)
 
 ```cpp
   std::size_t on_faces_ = 0;
@@ -24,4 +24,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1535](vscode://file/C:
 ## Connections
 - [[CrossingSearch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_306

@@ -27,16 +27,13 @@ struct Param {
 <!-- context:end -->
 
 ## Connections
-- [[dot-param()]] - `references` [EXTRACTED]
 - [[dot-params()]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
-- [[Graphfind_param()]] - `references` [EXTRACTED]
-- [[Graphrestore()]] - `references` [EXTRACTED]
 - [[ParamId]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
-- [[id_17]] - `defines` [EXTRACTED]
-- [[name_32]] - `defines` [EXTRACTED]
+- [[id_14]] - `defines` [EXTRACTED]
+- [[name_33]] - `defines` [EXTRACTED]
 - [[string_87]] - `references` [EXTRACTED]
-- [[value_9]] - `defines` [EXTRACTED]
+- [[value_11]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

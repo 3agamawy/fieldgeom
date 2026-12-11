@@ -23,8 +23,8 @@ prim::Shape shape_of(compile::LeafKind k) { return static_cast<prim::Shape>(k); 
 
 ## Connections
 - [[LeafKind]] - `references` [EXTRACTED]
-- [[Shape_21]] - `references` [EXTRACTED]
-- [[face_count()_1]] - `calls` [EXTRACTED]
+- [[Shape_22]] - `references` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

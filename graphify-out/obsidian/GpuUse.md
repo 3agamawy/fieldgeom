@@ -72,12 +72,12 @@ struct GpuUse {
 - [[left_by]] - `defines` [EXTRACTED]
 - [[memory_4]] - `defines` [EXTRACTED]
 - [[needed]] - `defines` [EXTRACTED]
-- [[points_10]] - `defines` [EXTRACTED]
+- [[points_12]] - `defines` [EXTRACTED]
 - [[preparing_1]] - `defines` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 - [[used_2]] - `defines` [EXTRACTED]
-- [[why_4]] - `defines` [EXTRACTED]
+- [[why_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_241

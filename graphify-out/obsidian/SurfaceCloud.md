@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 14"
+community: "Community 178"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_178
 ---
 
 # SurfaceCloud
@@ -32,12 +32,12 @@ struct SurfaceCloud {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cover]] - `defines` [EXTRACTED]
+- [[cover_2]] - `defines` [EXTRACTED]
 - [[grown]] - `defines` [EXTRACTED]
-- [[nearest()]] - `references` [EXTRACTED]
-- [[points_5]] - `defines` [EXTRACTED]
+- [[nearest()_1]] - `references` [EXTRACTED]
+- [[points_8]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_178

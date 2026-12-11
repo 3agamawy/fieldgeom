@@ -32,7 +32,6 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:86](vscode://file/C:/Use
 - [[Vec3]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
-- [[leaf_eval()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[radial()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]

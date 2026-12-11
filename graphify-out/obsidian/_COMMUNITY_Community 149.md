@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 8
 ---
 
 # Community 149
 
-**Members:** 19 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-cancelled()_5]] - code - src/api/engine.cpp
-- [[dot-draw()]] - code - src/api/engine.cpp
-- [[dot-end()]] - code - src/api/engine.cpp
-- [[dot-run()_11]] - code - src/api/engine.cpp
-- [[dot-simple()]] - code - src/api/engine.cpp
-- [[Exact_2]] - code - src/api/gpu_evaluator.h
+- [[dot-get()_3]] - code - src/api/gpu_evaluator.h
+- [[dot-use()_1]] - code - src/api/gpu_evaluator.h
+- [[CardEvaluator]] - code - src/api/gpu_evaluator.h
+- [[Exact_3]] - code - src/api/gpu_evaluator.h
 - [[Faces_6]] - code - src/api/gpu_evaluator.h
-- [[Formula_2]] - code - src/api/gpu_evaluator.h
-- [[SurfaceJobImpl]] - code - src/api/engine.cpp
+- [[Formula_3]] - code - src/api/gpu_evaluator.h
+- [[Scene_7]] - code
 - [[Way]] - code - src/api/gpu_evaluator.h
-- [[keeper]] - code - src/api/engine.cpp
-- [[options_1]] - code - src/api/engine.cpp
-- [[picture]] - code - src/api/engine.cpp
-- [[picture_mutex]] - code - src/api/engine.cpp
-- [[pictures]] - code - src/api/engine.cpp
-- [[scene_9]] - code - src/api/engine.cpp
-- [[surface_9]] - code - src/api/engine.cpp
-- [[threads]] - code - src/api/engine.cpp
-- [[uint64_t_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,19 +31,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 88]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 
 ## Top bridge nodes
-- [[SurfaceJobImpl]] - degree 23, connects to 3 communities
+- [[dot-get()_3]] - degree 9, connects to 6 communities
+- [[CardEvaluator]] - degree 8, connects to 6 communities
 - [[Way]] - degree 7, connects to 3 communities
-- [[dot-run()_11]] - degree 7, connects to 2 communities
-- [[dot-cancelled()_5]] - degree 6, connects to 2 communities
-- [[dot-draw()]] - degree 4, connects to 1 community

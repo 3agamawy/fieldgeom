@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 74"
+community: "Community 246"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_246
 ---
 
 # Box3
@@ -101,16 +101,17 @@ struct Box3 {
 - [[finite()_1]] - `references` [EXTRACTED]
 - [[follow()_1]] - `references` [EXTRACTED]
 - [[followed()]] - `references` [EXTRACTED]
-- [[grown()_2]] - `references` [EXTRACTED]
 - [[grown()_3]] - `references` [EXTRACTED]
+- [[grown()_1]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
-- [[hi_22]] - `defines` [EXTRACTED]
+- [[hi_9]] - `defines` [EXTRACTED]
 - [[holds()_1]] - `references` [EXTRACTED]
 - [[holds()]] - `references` [EXTRACTED]
-- [[hull()]] - `references` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
+- [[in_box()_1]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[lo_23]] - `defines` [EXTRACTED]
+- [[lo_9]] - `defines` [EXTRACTED]
 - [[make_points()_1]] - `references` [EXTRACTED]
 - [[make_points()]] - `references` [EXTRACTED]
 - [[meet()_1]] - `references` [EXTRACTED]
@@ -125,4 +126,4 @@ struct Box3 {
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_246

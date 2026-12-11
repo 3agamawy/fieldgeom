@@ -2,7 +2,7 @@
 source_file: "apps/service/face.cpp"
 type: "code"
 community: "Community 290"
-location: "L24"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:24)
+in [[face.cpp]] · [apps/service/face.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:32)
 
 ```cpp
 // From the part's own frame to the model's: the inverse of the map that places the solid. A part
@@ -45,10 +45,10 @@ struct ToModel {
 ## Connections
 - [[dot-length()]] - `method` [EXTRACTED]
 - [[dot-linear()]] - `method` [EXTRACTED]
-- [[dot-point()]] - `method` [EXTRACTED]
+- [[dot-point()_1]] - `method` [EXTRACTED]
 - [[dot-way()]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[a_7]] - `defines` [EXTRACTED]
+- [[a_6]] - `defines` [EXTRACTED]
 - [[axis_json()]] - `references` [EXTRACTED]
 - [[edge_json()]] - `references` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]

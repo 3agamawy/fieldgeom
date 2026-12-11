@@ -63,7 +63,7 @@ def cross_hole_solid(name, big, h, small, n=32):
 - [[dot-cyl()]] - `calls` [INFERRED]
 - [[dot-e()]] - `calls` [INFERRED]
 - [[dot-f()]] - `calls` [INFERRED]
-- [[dot-plane()]] - `calls` [INFERRED]
+- [[dot-plane()_1]] - `calls` [INFERRED]
 - [[dot-point()_3]] - `indirect_call` [INFERRED]
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-spline()_1]] - `calls` [INFERRED]
@@ -72,7 +72,7 @@ def cross_hole_solid(name, big, h, small, n=32):
 - [[Solid_3]] - `calls` [EXTRACTED]
 - [[fitted_closed_spline()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[point()_1]] - `contains` [EXTRACTED]
+- [[point()]] - `contains` [EXTRACTED]
 - [[slope()]] - `indirect_call` [INFERRED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 

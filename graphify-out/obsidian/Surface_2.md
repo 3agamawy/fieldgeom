@@ -22,7 +22,6 @@ struct Surface;
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `references` [EXTRACTED]
 - [[SurfaceTimes]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[farthest]] - `defines` [EXTRACTED]
@@ -36,14 +35,14 @@ struct Surface;
 - [[points_2]] - `defines` [EXTRACTED]
 - [[probed]] - `defines` [EXTRACTED]
 - [[smallest_cell]] - `defines` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]
 - [[suspect]] - `defines` [EXTRACTED]
 - [[times_1]] - `defines` [EXTRACTED]
 - [[tolerance]] - `defines` [EXTRACTED]
 - [[triangles_1]] - `defines` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 - [[uint64_t_5]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_121

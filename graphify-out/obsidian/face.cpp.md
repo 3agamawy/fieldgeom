@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_344
 ---
 
 # face.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/face.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp) · 299 lines
+File [apps/service/face.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp) · 488 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (299 lines)
+> [!abstract]- Full source (488 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "face.h"
@@ -34,13 +35,21 @@ Opening comment:
 > #include <algorithm>
 > #include <cmath>
 > #include <limits>
+> #include <map>
 > #include <numbers>
 > #include <set>
+> #include <span>
+> #include <string_view>
+> #include <utility>
+> #include <variant>
 > #include <vector>
 >
 > #include "fieldgeom/brep/model.h"
 > #include "fieldgeom/brep/tessellate.h"
 > #include "fieldgeom/compile/program.h"
+> #include "fieldgeom/graph/feature.h"
+> #include "fieldgeom/graph/graph.h"
+> #include "fieldgeom/prim/primitive.h"
 >
 > namespace fg::service {
 > namespace {
@@ -76,8 +85,8 @@ Opening comment:
 >   ToModel out;
 >   if (scene.program == nullptr) return out;
 >   for (const compile::Leaf& leaf : scene.program->leaves) {
->     if (leaf.kind != compile::LeafKind::FaceSet || leaf.source.v != p.node ||
->         leaf.instance != p.instance) {
+>     if (leaf.kind != compile::LeafKind::FaceSet || leaf.source.v != p.node() ||
+>         leaf.instance != p.instance()) {
 >       continue;
 >     }
 >     if (leaf.place.identity) return out;
@@ -279,7 +288,186 @@ Opening comment:
 >   w.end_object();
 > }
 >
+> // What each number of a basic shape is, in the order a shape file lists them. A plane has no
+> // sizes: its surface says all there is.
+> std::span<const std::string_view> size_names(graph::Kind kind) {
+>   static constexpr std::string_view kSphere[] = {"diameter"};
+>   static constexpr std::string_view kBox[] = {"length along x", "length along y", "length along z"};
+>   static constexpr std::string_view kCylinder[] = {"diameter", "height"};
+>   static constexpr std::string_view kCapsule[] = {"diameter", "length between its two centres"};
+>   static constexpr std::string_view kCone[] = {"diameter at the bottom", "diameter at the top",
+>                                                "height"};
+>   static constexpr std::string_view kTorus[] = {"ring diameter", "tube diameter"};
+>   switch (kind) {
+>     case graph::Kind::Sphere:
+>       return kSphere;
+>     case graph::Kind::Box:
+>       return kBox;
+>     case graph::Kind::Cylinder:
+>       return kCylinder;
+>     case graph::Kind::Capsule:
+>       return kCapsule;
+>     case graph::Kind::Cone:
+>       return kCone;
+>     case graph::Kind::Torus:
+>       return kTorus;
+>     default:
+>       return {};
+>   }
+> }
+>
+> bool basic(graph::Kind kind) {
+>   return static_cast<int>(kind) <= static_cast<int>(graph::Kind::Torus);
+> }
+>
+> std::string_view side_name(const graph::Node* node, std::uint32_t face) {
+>   if (node == nullptr || !basic(node->kind)) return "";
+>   return prim::face_name(static_cast<prim::Shape>(node->kind), face);
+> }
+>
+> // The sizes of the shape as the design states them, each with the parameter that holds it.
+> void sizes_json(const api::Scene& scene, const graph::Node& node, JsonWriter& w) {
+>   w.key("shape").begin_object();
+>   w.key("kind").text(graph::kind_name(node.kind));
+>   w.key("sizes").begin_array();
+>   const std::span<const std::string_view> names = size_names(node.kind);
+>   for (std::size_t i = 0; i < names.size() && i < node.args.size(); ++i) {
+>     w.begin_object(true);
+>     w.key("what").text(names[i]);
+>     if (const graph::ParamId* id = std::get_if<graph::ParamId>(&node.args[i])) {
+>       const graph::Param* p = scene.graph.find_param(*id);
+>       if (p != nullptr) {
+>         w.key("value").exact(p->value);
+>         w.key("param").text(p->name);
+>       }
+>     } else {
+>       w.key("value").exact(std::get<double>(node.args[i]));
+>     }
+>     w.end_object();
+>   }
+>   w.end_array();
+>   // A scale above the shape: a length of the model is a stated length times this.
+>   if (scene.program != nullptr) {
+>     for (const compile::Leaf& leaf : scene.program->leaves) {
+>       if (leaf.source.v != node.id.v) continue;
+>       const double scale = leaf.place.stretch.mid();
+>       if (scale != 1.0) w.key("scale").exact(scale);
+>       break;
+>     }
+>   }
+>   w.end_object();
+> }
+>
+> // The feature that names this face, when one does.
+> void feature_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& w) {
+>   for (const graph::Feature& f : scene.features.list) {
+>     for (const graph::FaceName& n : f.faces) {
+>       if (n.origin.node.v != patch.node() || n.origin.face != patch.face()) continue;
+>       w.key("feature").begin_object(true);
+>       w.key("name").text(f.name);
+>       w.key("kind").text(f.kind);
+>       w.key("role").text(n.role);
+>       w.key("number").count(n.number);
+>       w.key("note").text(f.note);
+>       w.end_object();
+>       return;
+>     }
+>   }
+> }
+>
 > }  // namespace
+>
+> bool design_face_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& w) {
+>   if (patch.role() != SurfaceRole::PrimitiveFace) return false;
+>   graph::NodeId id;
+>   id.v = static_cast<decltype(id.v)>(patch.node());
+>   const graph::Node* node = scene.graph.find(id);
+>   if (node == nullptr || !basic(node->kind)) return false;
+>   w.begin_object();
+>   w.key("node").count(node->id.v);
+>   w.key("kind").text(graph::kind_name(node->kind));
+>   w.key("name").text(node->name);
+>   w.key("face").count(patch.face());
+>   w.key("side").text(side_name(node, patch.face()));
+>   w.key("placed").flag(false);  // the numbers below are in the model's frame as they stand
+>   w.key("provenance");
+>   api::patch_json(patch, w);
+>   sizes_json(scene, *node, w);
+>   feature_json(scene, patch, w);
+>
+>   // The face as it is on the finished part, from the faces that were worked out for the design
+>   // (fieldgeom/boundary/table.h). A design that has none (one with an offset) gives its sizes only.
+>   const std::shared_ptr<const compile::Program> made =
+>       scene.faces != nullptr ? scene.faces->get() : nullptr;
+>   const std::shared_ptr<const brep::Model> model =
+>       scene.faces != nullptr ? scene.faces->model() : nullptr;
+>   const std::vector<compile::FaceFrom>* from = nullptr;
+>   if (made != nullptr && model != nullptr) {
+>     for (const compile::Leaf& leaf : made->leaves) {
+>       if (leaf.from != nullptr && leaf.from->size() == model->faces.size()) from = leaf.from.get();
+>     }
+>   }
+>   const auto is_mine = [&](const compile::FaceFrom& o) {
+>     return o.source.v == patch.node() && o.face == patch.face() && o.instance == patch.instance();
+>   };
+>   std::vector<std::uint32_t> mine;
+>   if (from != nullptr) {
+>     for (std::uint32_t f = 0; f < from->size(); ++f) {
+>       if (is_mine((*from)[f])) mine.push_back(f);
+>     }
+>   }
+>   if (mine.empty()) {
+>     w.end_object();
+>     return true;
+>   }
+>   const brep::Model& m = *model;
+>   const ToModel to;
+>   surface_json(m, m.faces[mine.front()], to, w);
+>   // An edge that two pieces of this face share lies inside the face: it is no edge of the part.
+>   std::map<std::uint32_t, int> uses;
+>   for (const std::uint32_t f : mine) {
+>     for (const brep::Loop& loop : m.faces[f].loops) {
+>       for (const brep::CoEdge& ce : loop.coedges) {
+>         if (ce.edge < m.edges.size()) ++uses[ce.edge];
+>       }
+>     }
+>   }
+>   const auto borders = [&](std::uint32_t edge) {
+>     const auto found = uses.find(edge);
+>     return found != uses.end() && found->second == 1;
+>   };
+>   w.key("edges").begin_array();
+>   for (const auto& [edge, count] : uses) {
+>     if (count == 1) edge_json(m, m.edges[edge], to, w);
+>   }
+>   w.end_array();
+>   // The faces of other shapes that share an edge with it, each once.
+>   std::set<std::pair<std::uint64_t, std::uint32_t>> seen;
+>   w.key("neighbours").begin_array();
+>   for (std::uint32_t f = 0; f < m.faces.size(); ++f) {
+>     const compile::FaceFrom& o = (*from)[f];
+>     if (is_mine(o)) continue;
+>     bool shares = false;
+>     for (const brep::Loop& loop : m.faces[f].loops) {
+>       for (const brep::CoEdge& ce : loop.coedges) shares = shares || borders(ce.edge);
+>     }
+>     if (!shares || !seen.insert({o.source.v, o.face}).second) continue;
+>     const graph::Node* other = scene.graph.find(o.source);
+>     const brep::Face& face = m.faces[f];
+>     w.begin_object(true);
+>     w.key("node").count(o.source.v);
+>     w.key("name").text(other != nullptr ? other->name : "");
+>     w.key("kind").text(other != nullptr ? graph::kind_name(other->kind) : "unknown");
+>     w.key("side").text(side_name(other, o.face));
+>     w.key("surface").text(face.surface < m.surfaces.size()
+>                               ? brep::to_string(m.surfaces[face.surface].kind)
+>                               : "unknown");
+>     w.end_object();
+>   }
+>   w.end_array();
+>   w.end_object();
+>   return true;
+> }
 >
 > bool face_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& w) {
 >   const api::PatchInfo info = api::describe(scene, patch);
@@ -294,6 +482,8 @@ Opening comment:
 >   w.key("part").text(part.name);
 >   w.key("path").text(api::path_text(scene, info));
 >   w.key("placed").flag(!to.identity);  // its numbers were moved from the part's own frame
+>   w.key("provenance");
+>   api::patch_json(patch, w);
 >   surface_json(m, face, to, w);
 >   std::set<std::uint32_t> mine;
 >   w.key("edges").begin_array();
@@ -336,20 +526,34 @@ Opening comment:
 - [[ToModel]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[axis_json()]] - `contains` [EXTRACTED]
+- [[basic()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cone_ends()]] - `contains` [EXTRACTED]
 - [[curve_of()]] - `contains` [EXTRACTED]
+- [[design_face_json()]] - `contains` [EXTRACTED]
 - [[edge_json()]] - `contains` [EXTRACTED]
 - [[face.h]] - `imports` [EXTRACTED]
 - [[face_json()]] - `contains` [EXTRACTED]
+- [[feature.h]] - `imports` [EXTRACTED]
+- [[feature_json()]] - `contains` [EXTRACTED]
+- [[graph.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
+- [[map_16]] - `imports` [EXTRACTED]
+- [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[put()_3]] - `contains` [EXTRACTED]
-- [[set_9]] - `imports` [EXTRACTED]
+- [[set_10]] - `imports` [EXTRACTED]
+- [[side_name()]] - `contains` [EXTRACTED]
+- [[size_names()]] - `contains` [EXTRACTED]
+- [[sizes_json()]] - `contains` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
+- [[string_view_40]] - `imports` [EXTRACTED]
 - [[surface_json()]] - `contains` [EXTRACTED]
 - [[sweep()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_model()]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[utility]] - `imports` [EXTRACTED]
+- [[variant]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_344

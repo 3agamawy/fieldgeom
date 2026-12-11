@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::derived` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:99)
+`fg::brep::PatchExport::derived` · [bench/freeform_trial.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:99)
 
 ```cpp
   // Derivative number a in s and b in t.

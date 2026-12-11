@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 116"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_185
 ---
 
 # patch_math.h
@@ -459,6 +459,7 @@ Opening comment:
 - [[divided()]] - `contains` [EXTRACTED]
 - [[evaluate()]] - `contains` [EXTRACTED]
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
+- [[freeform_trial.cpp_1]] - `imports` [EXTRACTED]
 - [[halve()]] - `contains` [EXTRACTED]
 - [[keep()]] - `contains` [EXTRACTED]
 - [[longer()]] - `contains` [EXTRACTED]
@@ -472,6 +473,6 @@ Opening comment:
 - [[patch_trim.cpp]] - `imports` [EXTRACTED]
 - [[place()]] - `contains` [EXTRACTED]
 - [[times()_2]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_185

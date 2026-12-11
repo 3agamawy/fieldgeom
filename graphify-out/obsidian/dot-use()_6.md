@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 65"
-location: "L997"
+location: "L998"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::use` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:997](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:997)
+`fg::gpu::Engine::use` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:998](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:998)
 
 ```text
   // The card of this engine, for the thread that asks.

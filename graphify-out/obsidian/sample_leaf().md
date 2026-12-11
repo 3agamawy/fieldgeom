@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 334"
+community: "Community 172"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_334
+  - community/Community_172
 ---
 
 # sample_leaf()
@@ -76,7 +76,7 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
       continue;
     }
     t.bound_only += at.sample.status == eval::Status::BoundOnly ? 1 : 0;
-    if (at.sample.patch == eval::PatchId{leaf.source.v, on_leaf.face, leaf.instance}) {
+    if (at.sample.patch == compile::patch_of(leaf, on_leaf.face)) {
       ++t.shown;
       t.shows[sector] = 1;
     } else {
@@ -98,11 +98,11 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[LeafTally]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[face_count()_1]] - `calls` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[finite()_1]] - `calls` [EXTRACTED]
 - [[has_axis()]] - `calls` [EXTRACTED]
-- [[is_primitive()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_58]] - `references` [EXTRACTED]
+- [[is_primitive()]] - `calls` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_334
+#graphify/code #graphify/EXTRACTED #community/Community_172

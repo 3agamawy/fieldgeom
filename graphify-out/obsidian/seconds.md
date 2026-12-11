@@ -1,12 +1,12 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 211"
-location: "L40"
+community: "Community 139"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_139
 ---
 
 # seconds
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:40)
+in [[table.h]] · [include/fieldgeom/boundary/table.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:30)
 
 ```cpp
-  mutable double seconds = 0.0;
+  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
+  std::string why;                                  // why there is no table
+  double seconds = 0.0;                             // what it took
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Watch]] - `defines` [EXTRACTED]
+- [[Table]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_139

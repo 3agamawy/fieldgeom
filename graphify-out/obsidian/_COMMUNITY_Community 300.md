@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 300
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Damage]] - code - tests/part21_test.cpp
-- [[code_6]] - code - tests/part21_test.cpp
-- [[data_2]] - code - tests/part21_test.cpp
-- [[id_15]] - code - tests/part21_test.cpp
-- [[line_6]] - code - tests/part21_test.cpp
-- [[name_27]] - code - tests/part21_test.cpp
-- [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_54]] - code
-- [[uint64_t_28]] - code
+- [[XGeo]] - code - tests/reader_test.cpp
+- [[XOcc]] - code - tests/reader_test.cpp
+- [[array_10]] - code
+- [[frame_6]] - code - tests/reader_test.cpp
+- [[id_11]] - code - tests/reader_test.cpp
+- [[kind_21]] - code - tests/reader_test.cpp
+- [[o_4]] - code - tests/reader_test.cpp
+- [[params_3]] - code - tests/reader_test.cpp
+- [[part_13]] - code - tests/reader_test.cpp
+- [[path_7]] - code - tests/reader_test.cpp
+- [[x_16]] - code - tests/reader_test.cpp
+- [[y_13]] - code - tests/reader_test.cpp
+- [[z_15]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 287]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 
 ## Top bridge nodes
-- [[Damage]] - degree 10, connects to 2 communities
+- [[XGeo]] - degree 13, connects to 4 communities
+- [[XOcc]] - degree 6, connects to 2 communities

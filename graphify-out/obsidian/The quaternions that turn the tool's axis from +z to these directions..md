@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
 community: "Community 32"
-location: "L151"
+location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:151-156](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:151)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:189-194](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:189)
 
 ```python
     """The quaternions that turn the tool's axis from +z to these directions."""

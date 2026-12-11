@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 37"
-location: "L160"
+community: "Community 322"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_322
 ---
 
 # abs()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval.h]] · [include/fieldgeom/core/interval.h:160](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:160)
+in [[interval.h]] · [include/fieldgeom/core/interval.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:145)
 
 ```cpp
 constexpr Interval abs(const Interval& a) {
@@ -33,4 +33,4 @@ constexpr Interval abs(const Interval& a) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_322

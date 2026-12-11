@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 152
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
-- [[Kind_10]] - code
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[Placement_2]] - code
-- [[Shape_9]] - code
-- [[Size]] - code - src/compile/compile.cpp
-- [[compile.cpp]] - code - src/compile/compile.cpp
-- [[finish_placement()]] - code - src/compile/compile.cpp
-- [[intersection()]] - code - src/compile/compile.cpp
-- [[is_primitive()]] - code - src/compile/compile.cpp
-- [[leaf_eval()]] - code - src/compile/compile.cpp
-- [[leaf_range()]] - code - src/compile/compile.cpp
-- [[lower_ok]] - code - include/fieldgeom/compile/program.h
-- [[name_17]] - code - src/compile/compile.cpp
-- [[shape_of()]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[span_5]] - code
-- [[string_view_9]] - code
-- [[to_own()]] - code - src/compile/compile.cpp
-- [[to_world()]] - code - src/compile/compile.cpp
-- [[uint32_t_19]] - code
-- [[upper_ok]] - code - include/fieldgeom/compile/program.h
-- [[value_2]] - code - include/fieldgeom/compile/program.h
-- [[zero_ok]] - code - src/compile/compile.cpp
+- [[dot-fail()]] - code - src/step/part21.cpp
+- [[dot-intern()]] - code - src/step/part21.cpp
+- [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-parse_binary()]] - code - src/step/part21.cpp
+- [[dot-parse_enum()]] - code - src/step/part21.cpp
+- [[dot-parse_number()]] - code - src/step/part21.cpp
+- [[dot-parse_param()]] - code - src/step/part21.cpp
+- [[dot-parse_string()]] - code - src/step/part21.cpp
+- [[dot-push()]] - code - src/step/part21.cpp
+- [[dot-read_keyword()]] - code - src/step/part21.cpp
+- [[dot-read_uint()]] - code - src/step/part21.cpp
+- [[ExchangeFilefind()]] - code - src/step/part21.cpp
+- [[append_utf8()]] - code - src/step/part21.cpp
+- [[hex_value()]] - code - src/step/part21.cpp
+- [[int64_t]] - code
+- [[is_digit()]] - code - src/step/part21.cpp
+- [[is_letter()]] - code - src/step/part21.cpp
+- [[is_lower()]] - code - src/step/part21.cpp
+- [[is_upper()]] - code - src/step/part21.cpp
+- [[part21.cpp]] - code - src/step/part21.cpp
+- [[to_upper()]] - code - src/step/part21.cpp
+- [[uint32_t_18]] - code
+- [[uint64_t_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,28 +46,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 294]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 230]]
-- 2 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 184]]
+- 62 edges to [[_COMMUNITY_Community 187]]
+- 25 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 239]]
+- 4 edges to [[_COMMUNITY_Community 349]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[leaf_eval()]] - degree 13, connects to 6 communities
-- [[compile.cpp]] - degree 24, connects to 5 communities
-- [[leaf_range()]] - degree 12, connects to 4 communities
-- [[to_world()]] - degree 8, connects to 4 communities
-- [[LeafRange]] - degree 6, connects to 2 communities
+- [[part21.cpp]] - degree 52, connects to 8 communities
+- [[dot-lenient()]] - degree 8, connects to 4 communities
+- [[dot-fail()]] - degree 12, connects to 3 communities
+- [[dot-parse_param()]] - degree 24, connects to 2 communities
+- [[dot-read_keyword()]] - degree 15, connects to 2 communities

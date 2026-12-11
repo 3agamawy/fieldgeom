@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
 community: "Community 118"
-location: "L48"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Sample` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:48)
+`fg::eval::Sample` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:46)
 
 ```cpp
 struct Sample {
@@ -38,6 +38,6 @@ struct Sample {
 - [[gradient]] - `defines` [EXTRACTED]
 - [[patch_2]] - `defines` [EXTRACTED]
 - [[status_2]] - `defines` [EXTRACTED]
-- [[value_1]] - `defines` [EXTRACTED]
+- [[value_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_118

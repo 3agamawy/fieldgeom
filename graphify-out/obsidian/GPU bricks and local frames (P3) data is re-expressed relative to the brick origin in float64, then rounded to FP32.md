@@ -23,7 +23,7 @@ tags:
 > form whose large constant part was cancelled in float64. Each brick carries an error budget,
 > computed in float64 when the brick is built, which the GPU adds to every `error_bound` it returns.
 
-Open in VS Code: [docs/ARCHITECTURE.md:950](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:950)
+Open in VS Code: [docs/ARCHITECTURE.md:960](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:960)
 <!-- context:end -->
 
 ## Connections

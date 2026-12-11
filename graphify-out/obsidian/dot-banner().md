@@ -22,7 +22,7 @@ tags:
   std::string banner() const;      // what to print at the start: the link, and who sees what
 ```
 
-Defined at [apps/service/service.cpp:837](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:837):
+Defined at [apps/service/service.cpp:839](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:839):
 
 ```cpp
 std::string Service::banner() const {
@@ -41,6 +41,6 @@ std::string Service::banner() const {
 - [[dot-url()]] - `calls` [EXTRACTED]
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

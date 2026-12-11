@@ -36,7 +36,7 @@ Where its members come from:
 - [[Point_1]] - code - src/brep/bricks_build.cpp
 - [[Points]] - code - src/brep/bricks_build.cpp
 - [[all_1]] - code - src/brep/bricks_build.cpp
-- [[at_10]] - code - src/brep/bricks_build.cpp
+- [[at_11]] - code - src/brep/bricks_build.cpp
 - [[by_1]] - code - src/brep/bricks_build.cpp
 - [[chains_]] - code - src/brep/bricks_build.cpp
 - [[corners_of()]] - code - src/brep/bricks_build.cpp
@@ -46,13 +46,13 @@ Where its members come from:
 - [[left]] - code - src/brep/bricks_build.cpp
 - [[left_of()]] - code - src/brep/bricks_build.cpp
 - [[mid_]] - code - src/brep/bricks_build.cpp
-- [[name_18]] - code - src/brep/bricks_build.cpp
+- [[name_12]] - code - src/brep/bricks_build.cpp
 - [[normal_2]] - code - src/brep/bricks_build.cpp
 - [[pieces__2]] - code - src/brep/bricks_build.cpp
 - [[plain()]] - code - src/brep/bricks_build.cpp
-- [[uint32_t_22]] - code
-- [[unit()_1]] - code - src/brep/bricks_build.cpp
-- [[x_11]] - code - src/brep/bricks_build.cpp
+- [[uint32_t_20]] - code
+- [[unit()]] - code - src/brep/bricks_build.cpp
+- [[x_8]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,27 +62,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 28]]
+- 13 edges to [[_COMMUNITY_Community 246]]
 - 8 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 225]]
-- 7 edges to [[_COMMUNITY_Community 136]]
+- 8 edges to [[_COMMUNITY_Community 185]]
 - 6 edges to [[_COMMUNITY_Community 24]]
 - 3 edges to [[_COMMUNITY_Community 322]]
+- 3 edges to [[_COMMUNITY_Community 136]]
 - 3 edges to [[_COMMUNITY_Community 44]]
 - 3 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 350]]
 - 2 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 260]]
 - 1 edge to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
 - [[Filler]] - degree 31, connects to 7 communities
 - [[left_of()]] - degree 8, connects to 5 communities
 - [[corners_of()]] - degree 12, connects to 4 communities
 - [[flat()]] - degree 10, connects to 4 communities
-- [[unit()_1]] - degree 11, connects to 3 communities
+- [[unit()]] - degree 11, connects to 3 communities

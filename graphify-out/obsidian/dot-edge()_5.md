@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 107"
-location: "L220"
+community: "Community 4"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_4
 ---
 
 # .edge()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:220](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:220)
+in [[look.ts]] · [apps/web/src/look.ts:241](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:241)
 
 ```text
   return { faces, places, edge: (instance, of) => off.has(`${instance}`) || (of.length > 0 && of.every((f) => isOff(off, `${instance}`, f))) };
@@ -25,4 +25,4 @@ in [[look.ts]] · [apps/web/src/look.ts:220](vscode://file/C:/Users/3agamawy/fie
 - [[hidden()]] - `method` [EXTRACTED]
 - [[isOff()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_4

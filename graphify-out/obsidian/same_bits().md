@@ -1,12 +1,12 @@
 ---
-source_file: "tests/feature_test.cpp"
+source_file: "tests/field_apart_test.cpp"
 type: "code"
-community: "Community 13"
-location: "L122"
+community: "Community 105"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_105
 ---
 
 # same_bits()
@@ -14,21 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature_test.cpp]] · [tests/feature_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:122)
+in [[field_apart_test.cpp]] · [tests/field_apart_test.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/tests/field_apart_test.cpp:96)
 
 ```cpp
-bool same_bits(const fg::eval::Sample& a, const fg::eval::Sample& b) {
-  return std::memcmp(&a.value, &b.value, sizeof a.value) == 0 &&
-         std::memcmp(&a.error_bound, &b.error_bound, sizeof a.error_bound) == 0 &&
-         std::memcmp(&a.gradient, &b.gradient, sizeof a.gradient) == 0 && a.patch == b.patch &&
-         a.status == b.status;
-}
+bool same_bits(double a, double b) { return std::memcmp(&a, &b, sizeof a) == 0; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_6]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
-- [[feature_test.cpp]] - `contains` [EXTRACTED]
+- [[field_apart_test.cpp]] - `contains` [EXTRACTED]
+- [[same_numbers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_105

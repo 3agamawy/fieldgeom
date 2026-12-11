@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L423"
+location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::face_gaps` · in [[face_set.cpp]] · [src/brep/face_set.cpp:423](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:423)
+`fg::brep::FaceSet::face_gaps` · in [[face_set.cpp]] · [src/brep/face_set.cpp:424](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:424)
 
 ```cpp
 std::vector<std::pair<std::uint32_t, double>> FaceSet::face_gaps() const {
@@ -30,8 +30,8 @@ std::vector<std::pair<std::uint32_t, double>> FaceSet::face_gaps() const {
 ## Connections
 - [[FaceSet_1]] - `method` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[pair_3]] - `references` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[pair_4]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

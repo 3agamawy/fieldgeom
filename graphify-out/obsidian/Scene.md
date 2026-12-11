@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 172"
-location: "L81"
+community: "Community 183"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_183
 ---
 
 # Scene
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Scene` · in [[scene.h]] · [include/fieldgeom/api/scene.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:81)
+`fg::api::Scene` · in [[scene.h]] · [include/fieldgeom/api/scene.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:89)
 
 ```cpp
 struct Scene {
@@ -60,7 +60,7 @@ struct Scene {
 - [[DesignFaces]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - `rationale_for` [INFERRED]
-- [[Features_3]] - `references` [EXTRACTED]
+- [[Features_2]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
@@ -71,17 +71,17 @@ struct Scene {
 - [[components_1]] - `defines` [EXTRACTED]
 - [[diagnostics_2]] - `defines` [EXTRACTED]
 - [[faces_7]] - `defines` [EXTRACTED]
-- [[features_2]] - `defines` [EXTRACTED]
-- [[graph_1]] - `defines` [EXTRACTED]
+- [[features_3]] - `defines` [EXTRACTED]
+- [[graph_2]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
-- [[occurrences_1]] - `defines` [EXTRACTED]
+- [[occurrences]] - `defines` [EXTRACTED]
 - [[probe()_1]] - `references` [INFERRED]
-- [[program_3]] - `defines` [EXTRACTED]
-- [[root_1]] - `defines` [EXTRACTED]
+- [[program_5]] - `defines` [EXTRACTED]
+- [[root_3]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[shared_ptr_13]] - `references` [EXTRACTED]
-- [[solids_4]] - `defines` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[solids_5]] - `defines` [EXTRACTED]
+- [[vector_118]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_183

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 152"
-location: "L128"
+community: "Community 27"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_27
 ---
 
 # intersection()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:128](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:128)
+in [[compile.cpp]] · [src/compile/compile.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:129)
 
 ```cpp
 Box3 intersection(const Box3& a, const Box3& b) {
@@ -29,4 +29,4 @@ Box3 intersection(const Box3& a, const Box3& b) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 0"
+community: "Community 349"
 location: "L1281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_349
 ---
 
 # parse_exchange_file()
@@ -34,7 +34,7 @@ ExchangeFile parse_exchange_file(std::string_view bytes, Diagnostics& diagnostic
 - [[JobContext]] - `references` [EXTRACTED]
 - [[ParseLimits]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[read()_1]] - `calls` [INFERRED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[read()_4]] - `calls` [INFERRED]
+- [[string_view_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_349

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/draw_check.cpp"
+source_file: "src/api/formula_evaluator.cpp"
 type: "code"
-community: "Community 184"
-location: "L26"
+community: "Community 200"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_200
 ---
 
 # since()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[draw_check.cpp]] · [bench/draw_check.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp:26)
+in [[formula_evaluator.cpp]] · [src/api/formula_evaluator.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:19)
 
 ```cpp
 double since(Clock::time_point from) {
@@ -24,8 +24,9 @@ double since(Clock::time_point from) {
 <!-- context:end -->
 
 ## Connections
-- [[draw_check.cpp]] - `contains` [EXTRACTED]
-- [[main()_5]] - `calls` [EXTRACTED]
+- [[dot-create()_1]] - `calls` [EXTRACTED]
+- [[dot-eval()]] - `calls` [EXTRACTED]
+- [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[time_point_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_200

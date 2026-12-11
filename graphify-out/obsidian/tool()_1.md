@@ -34,8 +34,8 @@ std::vector<brick::Ball> tool() {
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[check()_4]] - `calls` [EXTRACTED]
-- [[compare()_2]] - `calls` [EXTRACTED]
+- [[compare()_4]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
-- [[vector_112]] - `references` [EXTRACTED]
+- [[vector_114]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

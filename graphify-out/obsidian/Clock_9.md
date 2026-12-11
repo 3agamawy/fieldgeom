@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 225"
-location: "L29"
+community: "Community 92"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_92
 ---
 
 # Clock
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:29)
+in [[face_work.cpp]] · [bench/face_work.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:27)
 
 ```cpp
 using Clock = std::chrono::steady_clock;
@@ -22,6 +22,6 @@ using Clock = std::chrono::steady_clock;
 <!-- context:end -->
 
 ## Connections
-- [[surface.cpp]] - `contains` [EXTRACTED]
+- [[face_work.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_92

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 183"
-location: "L69"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignFaces::memory` · in [[scene.h]] · [include/fieldgeom/api/scene.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:69)
+`fg::api::DesignFaces::memory` · in [[scene.h]] · [include/fieldgeom/api/scene.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:76)
 
 ```cpp
   const std::shared_ptr<boundary::Memory>& memory() const { return memory_; }

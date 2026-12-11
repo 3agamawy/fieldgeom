@@ -113,10 +113,11 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::make(std::shared_ptr<const compile::
 - [[dot-in_parts()]] - `calls` [INFERRED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
+- [[frame_of()_2]] - `calls` [INFERRED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[room_on_card()]] - `calls` [EXTRACTED]
-- [[shared_ptr_18]] - `references` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

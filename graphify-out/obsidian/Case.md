@@ -26,8 +26,8 @@ struct Case {
 <!-- context:end -->
 
 ## Connections
-- [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_9]] - `references` [EXTRACTED]
 - [[at()]] - `references` [EXTRACTED]
 - [[cases()]] - `references` [EXTRACTED]
 - [[inside()]] - `references` [EXTRACTED]
@@ -37,7 +37,7 @@ struct Case {
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[query_points()]] - `references` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
-- [[shape_7]] - `defines` [EXTRACTED]
+- [[shape_8]] - `defines` [EXTRACTED]
 - [[size_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

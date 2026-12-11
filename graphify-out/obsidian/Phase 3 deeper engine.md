@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ROADMAP.md"
 type: "document"
-community: "Community 313"
-location: "L641"
+community: "Community 292"
+location: "L890"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_313
+  - community/Community_292
 ---
 
 # Phase 3: deeper engine
@@ -76,9 +76,9 @@ tags:
 > - **Planned / Roadmap (Modelled, not yet measured):** parametric editing, sketches, blends, shell,
 >   patterns, mass properties, meshing that keeps features, and the naming of faces that an edit
 >
-> *… 18 more lines in the source.*
+> *… 20 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:641](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:641)
+Open in VS Code: [docs/ROADMAP.md:890](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:890)
 <!-- context:end -->
 
 ## Connections
@@ -91,4 +91,4 @@ Open in VS Code: [docs/ROADMAP.md:641](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[M7. CAD modelling layer]] - `contains` [EXTRACTED]
 - [[Roadmap every phase and step of the plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_313
+#graphify/document #graphify/EXTRACTED #community/Community_292

@@ -21,7 +21,7 @@ tags:
   std::uint64_t needed() const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:560](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:560):
+Defined at [src/api/gpu_evaluator.cpp:558](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:558):
 
 ```cpp
 std::uint64_t DesignBricks::needed() const {
@@ -34,6 +34,6 @@ std::uint64_t DesignBricks::needed() const {
 ## Connections
 - [[DesignBricks]] - `method` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

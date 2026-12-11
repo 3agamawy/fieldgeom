@@ -38,7 +38,7 @@ FG_HOT Near near_of(const Step& l, const Point& p) {
 - [[off_at()]] - `calls` [EXTRACTED]
 - [[out_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
+- [[read()_2]] - `calls` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
 - [[times()_3]] - `calls` [EXTRACTED]
 

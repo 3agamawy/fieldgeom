@@ -14,7 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.1 The facade
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
+> **12. Engine API, jobs, commands and the project model**
+>
+> This section is what "product-ready from day one" means in code. It is introduced in P1 and P2 in
+> its smallest useful form, so that the command-line tool and the tests are already clients of it,
+> and grows as each phase needs.
+>
+> **12.1 The facade**
+>
 > ```cpp
 > namespace fg::api {
 >
@@ -45,8 +53,33 @@ tags:
 >
 > }  // namespace fg::api
 > ```
+>
+> - **No global state.** Two `Engine` objects in one process do not know about each other. The seed
+>   for anything random is in `EngineConfig`.
+> - **One facade, three faces.** The C++ API is this facade. The Python module wraps it. The service
+>   exposes it over HTTP. A feature that exists in one exists in all three, because there is one
+>   implementation.
+> - **Versioned.** The facade, the service protocol and the file format each carry a version number.
+>   A client states the version it was built for and is refused clearly when it is too old or too
+>   new.
+>
+> **12.2 Jobs**
+>
+> Anything that can take longer than a frame runs as a job: importing a file, building a cache,
+> extracting a mesh, a large batch of probes.
+>
+> ```cpp
+> enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
+>
+> struct JobProgress { JobState state; std::string stage; double fraction; };   // fraction < 0: unknown
+>
+> class Job {
+>  public:
+> ```
+>
+> *… 169 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:1172](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1172)
+Open in VS Code: [docs/ARCHITECTURE.md:1173](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1173)
 <!-- context:end -->
 
 ## Connections

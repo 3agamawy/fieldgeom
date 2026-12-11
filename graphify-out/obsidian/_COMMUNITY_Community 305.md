@@ -18,8 +18,8 @@ Where its members come from:
 - [[dot-refuse()]] - code - apps/service/service.cpp
 - [[Response]] - code
 - [[cookie()]] - code - apps/service/service.cpp
-- [[same()_1]] - code - apps/service/service.cpp
-- [[string_view_23]] - code
+- [[same()_2]] - code - apps/service/service.cpp
+- [[string_view_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,4 +36,4 @@ SORT file.name ASC
 - [[dot-guard()]] - degree 7, connects to 1 community
 - [[dot-refuse()]] - degree 3, connects to 1 community
 - [[cookie()]] - degree 3, connects to 1 community
-- [[same()_1]] - degree 3, connects to 1 community
+- [[same()_2]] - degree 3, connects to 1 community

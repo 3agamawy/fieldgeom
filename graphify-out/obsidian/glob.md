@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 68"
+community: "Community 109"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_109
 ---
 
 # glob
@@ -17,7 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[check_shape_schema.py]] - `imports` [EXTRACTED]
+- [[main()]] - `calls` [EXTRACTED]
 - [[prep()]] - `calls` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_68
+#graphify/concept #graphify/EXTRACTED #community/Community_109

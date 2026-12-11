@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 183"
-location: "L98"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Scene::exact` · in [[scene.h]] · [include/fieldgeom/api/scene.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:98)
+`fg::api::Scene::exact` · in [[scene.h]] · [include/fieldgeom/api/scene.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:106)
 
 ```cpp
   // The same part as one solid with exact distances, for a shape file. The first call works out its
@@ -30,7 +30,6 @@ tags:
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[dot-field()_1]] - `calls` [EXTRACTED]
 - [[dot-get()_2]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Scene]] - `method` [EXTRACTED]
 - [[shared_ptr_13]] - `references` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L350"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:350](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:350)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:352](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:352)
 
 ```text
   const click = async (ray: { origin: Vec; direction: Vec }, onMap: Vec | null, seen: Seen | null | undefined) => {
@@ -39,9 +39,11 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:350](vscode://file/C:/Users/
         const p = patches[seen.patch];
         setChosen({ part: p?.part_index, face: p?.face, patch: seen.patch });
         say({ sample: s, what: 'On the surface', certain: true, within: s.value !== null && s.error_bound !== null ? Math.abs(s.value) + s.error_bound : undefined });
-        if (p?.part_index !== undefined) {
-          const numbers = await api.face(model, seen.patch);
-          setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+        // The numbers of the face, of a file or of a shape of a design. A face that has none
+        // (of a shape that is not a basic one) leaves the panel as it is.
+        if (p?.part_index !== undefined || p?.node !== undefined) {
+          const numbers = await api.face(model, seen.patch).catch(() => undefined);
+          if (numbers) setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
         }
         return;
       }
@@ -57,10 +59,10 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:350](vscode://file/C:/Users/
       const s = p.sample!;
       setChosen({ part: s.part_index, face: s.face?.index, patch: p.patch });
       say({ sample: s, what: p.cut ? 'On the cut, inside the material' : 'On the surface', certain: p.certain, within: p.within });
-      // The numbers of a face of the file, when they come, while this spot is still shown.
-      if (!p.cut && s.face && p.patch) {
-        const numbers = await api.face(model, p.patch);
-        setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+      // The numbers of the face, when they come, while this spot is still shown.
+      if (!p.cut && (s.face || s.node) && p.patch) {
+        const numbers = await api.face(model, p.patch).catch(() => undefined);
+        if (numbers) setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
       }
     } catch (e) {
       wrong(e);

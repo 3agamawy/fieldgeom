@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 95"
+community: "Community 210"
 location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_210
 ---
 
 # .around()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::around` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:325)
+`fg::brep::PatchExport::around` · [bench/freeform_trial.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:325)
 
 ```cpp
   static Box around(const std::vector<Box>& boxes, std::span<const std::uint32_t> some) {
@@ -34,8 +34,8 @@ tags:
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
-- [[span_32]] - `references` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[span_12]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_210

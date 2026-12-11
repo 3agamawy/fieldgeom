@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L482"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:482](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:482)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:483](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:483)
 
 ```text
   unsigned* gouging;

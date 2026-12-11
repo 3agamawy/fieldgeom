@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 207"
-location: "L479"
+location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::CardBudget::CardBudget` · in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:479](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:479)
+`fg::api::CardBudget::CardBudget` · in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:477)
 
 ```cpp
 CardBudget::CardBudget(std::uint64_t given) {
@@ -41,6 +41,6 @@ CardBudget::CardBudget(std::uint64_t given) {
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[room_in_process()]] - `calls` [EXTRACTED]
 - [[room_on_card()]] - `calls` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

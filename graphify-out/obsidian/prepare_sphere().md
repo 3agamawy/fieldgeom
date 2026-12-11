@@ -49,5 +49,6 @@ bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[round_edges()]] - `calls` [EXTRACTED]
 - [[side_by_nearest()]] - `calls` [EXTRACTED]
+- [[to_world()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

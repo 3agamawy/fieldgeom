@@ -49,7 +49,7 @@ tags:
 > }  // namespace fg::brep
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:282](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:282)
+Open in VS Code: [docs/ARCHITECTURE.md:283](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:283)
 <!-- context:end -->
 
 ## Connections

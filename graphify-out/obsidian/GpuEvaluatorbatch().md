@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 207"
-location: "L428"
+location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuEvaluator::batch` · in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:428](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:428)
+`fg::api::GpuEvaluator::batch` · in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:426](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:426)
 
 ```cpp
 std::size_t GpuEvaluator::batch() const { return std::size_t{1} << 18; }

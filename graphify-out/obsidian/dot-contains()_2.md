@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 37"
-location: "L40"
+community: "Community 322"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_322
 ---
 
 # .contains()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::Interval::contains` · in [[interval.h]] · [include/fieldgeom/core/interval.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:40)
+`fg::Interval::contains` · in [[interval.h]] · [include/fieldgeom/core/interval.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:42)
 
 ```cpp
   constexpr bool contains(double x) const { return lo_ <= x && x <= hi_; }
@@ -25,4 +25,4 @@ tags:
 - [[dot-contains()_1]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_322

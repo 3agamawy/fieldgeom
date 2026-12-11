@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 294"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_225
 ---
 
 # shape_test.cpp
@@ -18,6 +18,7 @@ File [tests/shape_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shap
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
@@ -371,10 +372,10 @@ Opening comment:
 >       {"ISO-10303-21;\nHEADER;\n", "shape.syntax", "not a JSON value"},
 >       {edited("\"value\": 10", "\"value\": NaN"), "shape.syntax", "line 6"},
 >       {edited("\"id\": 2, \"kind\"", "\"id\": 2, \"id\": 2, \"kind\""), "shape.syntax", "twice"},
->       {"[1, 2, 3]", "shape.not_a_shape", "fieldgeom_shape"},
->       {"{\"nodes\": []}", "shape.not_a_shape", "fieldgeom_shape"},
->       {edited("\"fieldgeom_shape\": 1", "\"fieldgeom_shape\": 2"), "shape.version", "version 2"},
->       {edited("\"fieldgeom_shape\": 1", "\"fieldgeom_shape\": \"1\""), "shape.version", "whole"},
+>       {"[1, 2, 3]", "shape.not_a_shape", "schema_version"},
+>       {"{\"nodes\": []}", "shape.not_a_shape", "schema_version"},
+>       {edited("\"schema_version\": 1", "\"schema_version\": 2"), "shape.version", "version 2"},
+>       {edited("\"schema_version\": 1", "\"schema_version\": \"1\""), "shape.version", "whole"},
 >       {edited("\"units\": \"mm\"", "\"units\": \"inch\""), "shape.units", "millimetres"},
 >       {edited("\"root\": 3,", "\"root\": 3,\n  \"colour\": \"red\","), "shape.unknown_member",
 >        "colour"},
@@ -396,7 +397,7 @@ Opening comment:
 >       {edited("\"name\": \"drill\"", "\"name\": \"drill\", \"suppressed\": 1"), "shape.value",
 >        "true or false"},
 >       {edited("[40, 30, 12]", "[40, 30]"), "graph.args", "3"},
->       {edited("\"kind\": \"difference\"", "\"kind\": \"sweep\""), "graph.unsupported", "sweep"},
+>       {edited("\"kind\": \"difference\"", "\"kind\": \"sweep\""), "shape.reserved", "sweep"},
 >       {cycle, "graph.", ""},
 >   };
 >   int index = 0;
@@ -510,7 +511,7 @@ Opening comment:
 - [[Criterion 23 passes the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused]] - `references` [INFERRED]
 - [[Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one]] - `references` [INFERRED]
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [INFERRED]
-- [[TEST()_30]] - `contains` [EXTRACTED]
+- [[TEST()_35]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[bits()_1]] - `contains` [EXTRACTED]
 - [[block_with_hole()_2]] - `contains` [EXTRACTED]
@@ -528,11 +529,11 @@ Opening comment:
 - [[points()]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[same_bits()_1]] - `contains` [EXTRACTED]
+- [[same_bits()_2]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[stored()_1]] - `contains` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_225

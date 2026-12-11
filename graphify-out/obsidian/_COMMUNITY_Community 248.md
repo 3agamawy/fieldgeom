@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 39
 ---
 
 # Community 248
 
-**Members:** 36 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,20 +17,23 @@ Where its members come from:
 - [[App()]] - code - apps/web/src/app.tsx
 - [[CLOSED_2]] - code - apps/web/src/data.ts
 - [[Drawing]] - code - apps/web/src/workspace.tsx
+- [[Fingerprint_2]] - code - apps/web/src/data.ts
 - [[GpuUse_1]] - code - apps/web/src/gpu.ts
-- [[Instance_1]] - code - apps/web/src/data.ts
+- [[Issue]] - code - apps/web/src/data.ts
 - [[JobStatus]] - code - apps/web/src/data.ts
 - [[MemoryUse_1]] - code - apps/web/src/gpu.ts
 - [[ModelState]] - code - apps/web/src/data.ts
 - [[Numbers]] - code - apps/web/src/data.ts
 - [[OutlineEdge]] - code - apps/web/src/data.ts
 - [[OutlinePart]] - code - apps/web/src/data.ts
+- [[Patch_1]] - code - apps/web/src/data.ts
 - [[Pick]] - code - apps/web/src/data.ts
 - [[Progress]] - code - apps/web/src/data.ts
 - [[Seam_1]] - code - apps/web/src/data.ts
 - [[SliceRequest_1]] - code - apps/web/src/data.ts
 - [[State_5]] - code - apps/web/src/data.ts
 - [[TYPES_1]] - code - apps/web/src/data.ts
+- [[View_3]] - code - apps/web/src/data.ts
 - [[api]] - code - apps/web/src/data.ts
 - [[app.tsx]] - code - apps/web/src/app.tsx
 - [[ask()_1]] - code - apps/web/src/data.ts
@@ -59,9 +62,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 4]]
-- 10 edges to [[_COMMUNITY_Community 107]]
-- 6 edges to [[_COMMUNITY_Community 98]]
+- 27 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 107]]
+- 5 edges to [[_COMMUNITY_Community 98]]
 - 5 edges to [[_COMMUNITY_Community 252]]
 - 2 edges to [[_COMMUNITY_Community 93]]
 - 2 edges to [[_COMMUNITY_Community 240]]
@@ -69,6 +72,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[data.ts]] - degree 37, connects to 3 communities
 - [[app.tsx]] - degree 14, connects to 3 communities
-- [[Instance_1]] - degree 4, connects to 3 communities
 - [[finished()]] - degree 7, connects to 2 communities
 - [[gpuLine()]] - degree 5, connects to 2 communities
+- [[Patch_1]] - degree 4, connects to 2 communities

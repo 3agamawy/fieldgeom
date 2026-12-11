@@ -1,11 +1,11 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 47"
+community: "Community 73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_73
 ---
 
 # CLAUDE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 131 lines
+File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 132 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
 - 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-04 · `a3f262147` · docs: the user's first two STEP files read at GATE S1; they are private
 - 2026-12-03 · `1d5665071` · Update tasks, decisions and open questions for GATE 0
 - 2026-12-03 · `ce9bb12c7` · Adopt project brief v2 (STEP first) and archive the earlier versions
-- 2026-12-03 · `453721db7` · Record M0 outcome and update the task list
-- and 1 earlier
+- and 2 earlier
 
 ### Full text
 
@@ -58,7 +58,8 @@ are in `docs/TASKS.md`.
   the second half of step #17 (Phase 2).
 - The plan in full, every phase and step in one sequence, is in `docs/ROADMAP.md`: the brief's
   steps (P, C, M, Q and the gates) and the 22 steps the user added on 2026-12-10, #1 to #22
-  (`docs/DECISIONS.md`, U34). The added steps are part of the one plan, never a track beside it:
+  (`docs/DECISIONS.md`, U34), with #23 to #27 added to Phase 1.5 on 2026-12-11 (U47, U49). The added
+  steps are part of the one plan, never a track beside it:
   an addition goes into the list, table or section that already exists, at its place (U38). They
   are planned only: no step starts without its pass criteria confirmed. The approaches ruled out
   with them are in `docs/DECISIONS.md`, X1 to X8.
@@ -181,4 +182,4 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[docsTASKS]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_73

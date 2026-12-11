@@ -35,7 +35,7 @@ struct Side {
 - [[centre]] - `defines` [EXTRACTED]
 - [[from_1]] - `defines` [EXTRACTED]
 - [[left_1]] - `defines` [EXTRACTED]
-- [[radius_2]] - `defines` [EXTRACTED]
+- [[radius_1]] - `defines` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `references` [EXTRACTED]
 - [[to_1]] - `defines` [EXTRACTED]

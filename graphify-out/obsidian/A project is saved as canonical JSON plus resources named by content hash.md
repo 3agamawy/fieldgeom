@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 3"
+community: "Community 237"
 location: "L1130"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_237
 ---
 
 # A project is saved as canonical JSON plus resources named by content hash
@@ -19,11 +19,11 @@ tags:
 >   in a file named by its hash. The text file can be read, compared and versioned. The original CAD
 >   file is kept as a resource, so a part can be re-imported by a newer reader.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1305](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1305)
+Open in VS Code: [docs/ARCHITECTURE.md:1328](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1328)
 <!-- context:end -->
 
 ## Connections
 - [[Large imported data is named by content hash (ResourceId), not stored in the graph]] - `references` [INFERRED]
 - [[Project model (section 12.4) Project, Part, Assembly, Resources, Graph now; Stock, Setup, Tool, Operation, Toolpath, Post later]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_237

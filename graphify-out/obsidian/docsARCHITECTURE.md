@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 84"
+community: "Community 168"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_168
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,703 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,731 lines
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
 - 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
-- 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
-- and 14 earlier
+- and 15 earlier
 
 ### Full text
 
@@ -137,9 +137,11 @@ New in this version:
 | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
 | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |
 | product | project (new) | `fg::project` | project model, commands, revisions, stored resources | graph, brep, io |
+| product | process (planned, Phase 2; the name is held since step #6) | `fg::process` | what a machine is told about a cut: feeds, spindle speeds, materials, cutting force (step #17) | the kernel modules |
+| product | motion (planned, Phase 2; the name is held since step #6) | `fg::motion` | a toolpath in time: velocity, acceleration, jerk and the distance along the path | process, the kernel modules |
 | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
 | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
-| client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34) | api |
+| client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34). Since step #20, first part, also `fieldgeom.shapes`: plain Python that writes a design as a shape file, with no call into the engine (G64) | api |
 | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
 | client | web (new, P4) | `web/`, TypeScript | browser UI | the service protocol only |
 
@@ -151,6 +153,14 @@ Rules:
   B-rep data. A second CAD format later is a second importer, not a change to the kernel.
 - Clients contain no geometry code. Anything a client needs computed, it asks the engine for. That
   is what keeps every UI, including the Phase 1 viewer, replaceable.
+- The field is geometry alone (step #6). No kernel or import module includes `process` or
+  `motion`, and none holds one of their terms: a feed, a spindle speed, a velocity, an
+  acceleration, a jerk. The build check refuses both, and a test plants each fault and sees it
+  refused (`tools/check_layering.cmake`). The shape of a tool and the places it takes are geometry
+  and stay in the kernel (`sweep`, `brep/brick_score.h`). What the machine does in time is not.
+  An answer holds a distance, its bound, a direction, a status and a provenance record, and the
+  record is never read back by an evaluator: two designs that differ only in their ids give the
+  same numbers bit for bit (`tests/field_apart_test.cpp`).
 
 ##### 3. Field graph
 
@@ -1042,7 +1052,8 @@ puts its effort.
 
 ##### 9. Identity and provenance
 
-`PatchId` is `(node, face, instance)`:
+For a face of today a `PatchId` names `(node, face, instance)`, held in the 64-bit record that the
+end of this section describes:
 
 - `node` is the `NodeId` of the primitive, imported solid or sweep that owns the surface at that
   point.
@@ -1090,14 +1101,26 @@ into faces, by name only. What state a feature is in is worked out in a module o
 named face. Not built: recognising features in an import, datums taken from faces, names for the
 pieces of a face that is cut in two, and the tree of features in the view page.
 
-**Planned (step #1, not built).** One provenance record of fixed size,
-`(surface_role, op_id, parent_a, parent_b)`, aligned to 16 bytes, is to replace the flat face and
-instance integers in the answers of the processor and the GPU, in the brick caches and in the
-payloads of the service. Roles are reserved now for original CAD faces, swept cuts, blends and the
-zones of a tool assembly (`CUTTING_FLUTE`, `NON_CENTER_CORE`, `NECK_RELIEF`, `SHANK`,
-`HOLDER_TAPER`), so that Phase 2 and M7 do not change the binary interface. How today's
-`(node, face, instance)` maps into it, and the widths of its fields, are settled in the item's own
-spec: saved selections and the service protocol will hold whatever is chosen. The user calls the
+**The provenance record (step #1, built on 2026-12-10;** `specs/STEPS_1_TO_7.md`,
+`reports/STEPS_1_TO_7.md`**).** `PatchId` is one whole number of 64 bits, the tuple
+`(surface_role, op_id, parent_a, parent_b)`, defined once in `core/patch_id.h`:
+
+| Field | Bits | Largest value | For a face of today |
+|---|---|---|---|
+| `surface_role` | 8 | 255 | `ImportedFace` (1) or `PrimitiveFace` (2) |
+| `op_id` | 20 | 1,048,575 | `node` |
+| `parent_a` | 18 | 262,143 | `face` |
+| `parent_b` | 18 | 262,143 | `instance` |
+
+It replaced the three members of 16 bytes described at the top of this section, and the accessors
+`node()`, `face()` and `instance()` read the same three numbers. Roles are reserved for a named
+face of a feature (3), swept cuts (16), the zones of a tool assembly (17 to 21: `CuttingFlute`,
+`NonCenterCore`, `NeckRelief`, `Shank`, `HolderTaper`) and blends (32). None of the reserved roles
+appears in an answer yet. `compile::patch_of` is the one place where a record is formed. On the GPU
+the identity stays the compact pair `(solid, face)`, and the host turns it into the record. A shape
+whose surfaces cannot all be named within the limits is refused when it is compiled
+(`identity.limit`). In text and in JSON a record is 16 hexadecimal digits. The limits are the price
+of 64 bits, and they are the owner's to weigh at GATE 1 (`DECISIONS.md`, U43). The user calls the
 identity a `Face ID`. In the code and in this document it is the `PatchId`.
 
 ##### 10. Queries
@@ -1479,14 +1502,16 @@ The browser draws. It does not compute geometry.
 - **Error-bound heat map and deviation map.** The same samples, coloured by `error_bound`, or by
   the deviation of an uploaded STL from the STEP-derived field.
 
-**Planned (steps #8, #9 and #12, not built).** The orbit view is to work without a display mesh.
-Two plans are measured against each other: direct evaluation of the field for each view (Plan A),
-and a cache of surface witnesses in object space that the page turns and cuts by itself, with the
-service refilling only the boxes an edit changed (Plan B). The rule at the top of this section
+**Planned (steps #8, #9 and #12, not built).** Three ways to form the surface are measured side by
+side on identical parts, turns of the camera, edits and tolerances, and all three are kept for
+that (`DECISIONS.md`, U41): today's triangle surface, drawn from the field and checked against it
+(built and measured), direct evaluation of the field for each view (Plan A), and a cache of surface
+witnesses in object space that the page turns and cuts by itself, with the service refilling only
+where an edit or a newly exposed view changed something (Plan B). The rule at the top of this section
 stays: the engine evaluates the field, and the page does not become a second evaluator
 (`DECISIONS.md`, V1). Warping depth images in 2D is ruled out (section 17, X1). The deviation map
-is to keep certified values apart from lower bounds and to report scan coverage per face (#9). A
-mesh then remains for export only (#12).
+is to keep certified values apart from lower bounds and to report scan coverage per face (#9).
+Export meshes get sharp edges from `Face ID`s (#12).
 
 ###### 13.3 Large models
 
@@ -1561,7 +1586,9 @@ same bytes, so files can be compared as text and `diff` can report added, remove
 by id. Imported data is referenced by hash and stored beside it.
 
 *As built in step 2b* (`graph/shape.h`, `DECISIONS.md` H1 to H10): the document is the shape file,
-`"fieldgeom_shape": 1`, with the root node and the units beside the tables. `graph::to_json` writes
+`"schema_version": 1` since step #5 (the earlier spelling `"fieldgeom_shape"` is still read),
+with the root node and the units beside the tables. Version 1 is frozen: its schema is
+`specs/shape_v1.schema.json` and its promise is in `specs/SHAPE_FORMAT.md` (U44). `graph::to_json` writes
 it and `graph::from_json` reads it strictly. `Engine::load` accepts it beside STEP and tells it by
 its content, so `fg probe` and `fg view` take either. Not built yet: `diff`, and the store for
 imported data (a file that names an imported solid loads without a field and says so).
@@ -1710,7 +1737,8 @@ and says which.
    second, by arithmetic (8 to 12 bytes for each of 2,073,600 pixels, 60 times a second). A warped
    image also has nothing to show where a surface comes into view, and stretches there, which is
    worst on the rim of a bore. Surface witnesses in object space (Plan B) and direct evaluation of
-   the field (Plan A) keep outlines sharp. Step #8 measures the two against each other.
+   the field (Plan A) keep outlines sharp. Step #8 measures the two beside today's triangle
+   surface, which is kept (U41).
 2. **Tools (section 8): a fluted 3D tool model is never subtracted from the stock of a spinning
    tool (X2).** A spinning tool removes its solid of revolution, which is why section 8 takes a
    tool as a revolved profile. A vendor's fluted model would leave helical ridges that no cut
@@ -1761,4 +1789,4 @@ and says which.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_168

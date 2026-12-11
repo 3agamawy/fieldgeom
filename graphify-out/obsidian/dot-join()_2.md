@@ -81,6 +81,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:691](vscode://file/C:/Users/3agamawy
 - [[normal()]] - `calls` [INFERRED]
 - [[place()_3]] - `calls` [INFERRED]
 - [[uint32_t_34]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

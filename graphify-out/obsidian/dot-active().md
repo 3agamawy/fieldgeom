@@ -27,7 +27,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:233](vscode://file/C:
 
 ## Connections
 - [[dot-clear_around()]] - `calls` [EXTRACTED]
-- [[dot-point()_1]] - `calls` [EXTRACTED]
+- [[dot-point()]] - `calls` [EXTRACTED]
 - [[dot-walk()_1]] - `calls` [EXTRACTED]
 - [[Active]] - `references` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]

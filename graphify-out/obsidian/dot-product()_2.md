@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 26"
-location: "L208"
+community: "Community 210"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_210
 ---
 
 # .product()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::product` · in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:208](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:208)
+`fg::brep::PatchExport::product` · [bench/freeform_trial.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:130)
 
 ```cpp
   static Range product(const Cubic& f, const Cubic& g) {
@@ -36,9 +36,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cut()_1]] - `calls` [EXTRACTED]
-- [[Cubic_1]] - `references` [EXTRACTED]
-- [[PatchExport]] - `method` [EXTRACTED]
-- [[Range_4]] - `references` [EXTRACTED]
+- [[dot-cut()]] - `calls` [EXTRACTED]
+- [[Cubic]] - `references` [EXTRACTED]
+- [[PatchExport_1]] - `method` [EXTRACTED]
+- [[Range_3]] - `references` [EXTRACTED]
+- [[dot()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_210

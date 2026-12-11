@@ -15,10 +15,7 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
-> Both terms use points that are really on the face, so the result is never below the true distance.
-> The true closest point is always among the candidates, so it is never above it either, apart from
-> rounding and the two terms that sections 4.3 and 4.5 add to the error bound. This is my own
-> derivation. The tests in section 4.11 are what make it usable.
+> The boundary term needs the closest point on each edge curve:
 
 Open in VS Code: [docs/ARCHITECTURE.md:328](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:328)
 <!-- context:end -->

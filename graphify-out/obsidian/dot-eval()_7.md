@@ -1,12 +1,12 @@
 ---
 source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 211"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_211
 ---
 
 # .eval()
@@ -32,11 +32,11 @@ in [[face_work.cpp]] · [bench/face_work.cpp:42](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-eval()_3]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[Sample_4]] - `references` [EXTRACTED]
+- [[Sample_16]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[Watch]] - `method` [EXTRACTED]
-- [[main()_15]] - `calls` [EXTRACTED]
-- [[since()_8]] - `calls` [EXTRACTED]
-- [[span_25]] - `references` [EXTRACTED]
+- [[main()_3]] - `calls` [EXTRACTED]
+- [[since()_2]] - `calls` [EXTRACTED]
+- [[span_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_211

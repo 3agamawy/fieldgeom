@@ -20,7 +20,7 @@ tags:
 >   systems write into the file, or the geometric signature. The table holds both. The matching
 >   itself is not planned before P6 shows what your files contain.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1034](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1034)
+Open in VS Code: [docs/ARCHITECTURE.md:1045](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1045)
 <!-- context:end -->
 
 ## Connections

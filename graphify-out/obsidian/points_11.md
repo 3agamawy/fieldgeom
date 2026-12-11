@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 28"
-location: "L177"
+community: "Community 211"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_211
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:177](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:177)
+in [[face_work.cpp]] · [bench/face_work.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:37)
 
 ```cpp
-  std::vector<Vec3> points;
+  mutable std::vector<fg::Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cloud]] - `defines` [EXTRACTED]
+- [[Watch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_211

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 232"
-location: "L50"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:50)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:53)
 
 ```cpp
   std::uint32_t parent = 0;  // index into Assembly::components: the component that uses

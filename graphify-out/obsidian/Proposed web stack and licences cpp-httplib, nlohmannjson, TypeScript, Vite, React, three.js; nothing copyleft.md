@@ -14,25 +14,36 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.1 The facade
 > ```cpp
-> enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
+> namespace fg::api {
 >
-> struct JobProgress { JobState state; std::string stage; double fraction; };   // fraction < 0: unknown
+> struct ApiVersion { std::uint16_t major, minor, patch; };   // a major change may break clients
 >
-> class Job {
+> class Engine {                       // owns the backend, the job system and the plugin registry
 >  public:
->   JobId id() const;
->   JobProgress progress() const;      // cheap, callable at any time from any thread
->   void cancel();                     // cooperative
->   JobResult wait();                  // output handles, diagnostics, or the failure
+>   static std::unique_ptr<Engine> create(const EngineConfig&);   // threads, backend, memory limit, seed
+>   ApiVersion version() const;
+>   BackendInfo backend() const;
+>   std::unique_ptr<Project> new_project();
+>   std::unique_ptr<Project> open_project(ByteSource&);
+>   ImporterRegistry& importers();
+>   ExporterRegistry& exporters();
 > };
 >
-> class JobContext {                   // what the running code sees. It lives in core, so kernels and
->  public:                             // importers report progress without depending on the facade
->   void report(std::string_view stage, double fraction);
->   bool cancelled() const;            // checked between chunks of work
+> class Project {                      // one document: a history of immutable revisions
+>  public:
+>   RevisionId head() const;
+>   const project::State& state(RevisionId) const;     // a snapshot that never changes
+>   CommandResult apply(const Command&);                // the only way to change a project
+>   bool undo();
+>   bool redo();
+>   std::span<const HistoryEntry> history() const;
+>   std::unique_ptr<Job> start(const JobRequest&);      // import, build cache, slice, mesh, report ...
+>   void save(ByteSink&, RevisionId) const;             // deterministic bytes
 > };
+>
+> }  // namespace fg::api
 > ```
 
 Open in VS Code: [docs/ARCHITECTURE.md:1206](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1206)

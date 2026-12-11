@@ -53,12 +53,11 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
       continue;
     }
     const compile::Formula::From from = formula_.source(a.step, a.face);
-    const compile::FaceFrom face = compile::named(scene_->program->leaves[from.leaf], from.face);
     eval::Sample& s = out[i];
     s.value = exact ? 0.5 * (lo + hi) : (lo > 0.0 ? lo : hi);
     s.error_bound = exact ? 0.5 * (hi - lo) : 0.0;
     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
-    s.patch = {face.source.v, face.face, face.instance};
+    s.patch = compile::patch_of(scene_->program->leaves[from.leaf], from.face);
     s.status = exact ? eval::Status::Certified : eval::Status::BoundOnly;
   }
   use_.points += n;
@@ -104,6 +103,7 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
     exact_->eval(ask, options, said);
     for (std::size_t k = 0; k < open.size(); ++k) {
       if (said[k].status == eval::Status::Certified) out[open[k]] = said[k];
+    }
 ```
 <!-- context:end -->
 
@@ -118,10 +118,10 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [INFERRED]
-- [[Sample_14]] - `references` [EXTRACTED]
+- [[Sample_15]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[since()_9]] - `calls` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[since()_1]] - `calls` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_200

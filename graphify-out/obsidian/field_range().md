@@ -2,7 +2,7 @@
 source_file: "src/eval/reference.cpp"
 type: "code"
 community: "Community 51"
-location: "L380"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:380](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:380)
+in [[reference.cpp]] · [src/eval/reference.cpp:379](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:379)
 
 ```cpp
 Interval field_range(const Program& program, const IVec3& box) {
@@ -39,6 +39,6 @@ Interval field_range(const Program& program, const IVec3& box) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_7]] - `calls` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

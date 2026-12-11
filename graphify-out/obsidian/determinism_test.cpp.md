@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 294"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_225
 ---
 
 # determinism_test.cpp
@@ -18,6 +18,7 @@ File [tests/determinism_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/test
 
 Recent commits:
 
+- 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `1d9810745` · tests: the field is the same bits on every run, thread count and compiler
 
@@ -129,9 +130,9 @@ Opening comment:
 >   put(h, v.z);
 > }
 > void put(fg::Sha256& h, const fg::eval::PatchId& id) {
->   put(h, id.node);
->   put(h, std::uint64_t{id.face});
->   put(h, std::uint64_t{id.instance});
+>   put(h, id.node());
+>   put(h, std::uint64_t{id.face()});
+>   put(h, std::uint64_t{id.instance()});
 > }
 > void put(fg::Sha256& h, fg::eval::Status s) { put(h, static_cast<std::uint64_t>(s)); }
 >
@@ -262,7 +263,7 @@ Opening comment:
 - [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - `references` [INFERRED]
 - [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - `rationale_for` [INFERRED]
 - [[Memory_5]] - `imports` [EXTRACTED]
-- [[TEST()_17]] - `contains` [EXTRACTED]
+- [[TEST()_19]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -278,10 +279,10 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_37]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
-- [[update_wanted()_1]] - `contains` [EXTRACTED]
-- [[vector_124]] - `imports` [EXTRACTED]
+- [[string_122]] - `imports` [EXTRACTED]
+- [[update_wanted()]] - `contains` [EXTRACTED]
+- [[vector_129]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_225

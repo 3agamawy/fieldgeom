@@ -103,7 +103,7 @@ std::uint32_t turn_loops(Model& m, const Shell& shell, double area_noise, Scratc
 
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[Model_4]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[any_same_way()]] - `calls` [EXTRACTED]
@@ -111,7 +111,7 @@ std::uint32_t turn_loops(Model& m, const Shell& shell, double area_noise, Scratc
 - [[check()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 - [[ref()]] - `calls` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

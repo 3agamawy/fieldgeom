@@ -21,5 +21,7 @@ tags:
 - [[extract_ref_text.py]] - `imports` [EXTRACTED]
 - [[fetch_refs.py]] - `imports` [EXTRACTED]
 - [[test_fieldgeom.py]] - `imports_from` [EXTRACTED]
+- [[test_readme.py]] - `imports_from` [EXTRACTED]
+- [[test_shapes.py]] - `imports_from` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_32

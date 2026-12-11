@@ -26,7 +26,7 @@ tags:
 > contact. A deviation report is the certified distance from measured points to the design, grouped
 > by face through `PatchId`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1613](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1613)
+Open in VS Code: [docs/ARCHITECTURE.md:1640](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1640)
 <!-- context:end -->
 
 ## Connections

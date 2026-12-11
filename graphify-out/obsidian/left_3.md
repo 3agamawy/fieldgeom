@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 39"
-location: "L185"
+community: "Community 301"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_301
 ---
 
 # left
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:185](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:185)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:169)
 
 ```cpp
-  u32* left;
+  std::size_t not_there = 0;   // and it is not: no point around the nearest one has it
+  std::size_t wide = 0;        // the GPU's bound is wider than was allowed
+  std::size_t left = 0;        // points the GPU left to the processor
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_301

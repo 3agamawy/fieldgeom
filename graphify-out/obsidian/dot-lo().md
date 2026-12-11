@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
 community: "Community 12"
-location: "L37"
+location: "L39"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::Interval::lo` · in [[interval.h]] · [include/fieldgeom/core/interval.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:37)
+`fg::Interval::lo` · in [[interval.h]] · [include/fieldgeom/core/interval.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:39)
 
 ```cpp
   constexpr double lo() const { return lo_; }
@@ -34,6 +34,7 @@ tags:
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[FaceSeton_crossing_surface()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
+- [[TEST()_42]] - `calls` [INFERRED]
 - [[above()]] - `calls` [INFERRED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[arc_between()]] - `calls` [INFERRED]
@@ -42,13 +43,14 @@ tags:
 - [[cross_pieces()]] - `calls` [INFERRED]
 - [[crossings()_1]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
+- [[ends()]] - `calls` [INFERRED]
 - [[expect_bricks()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[foot()_3]] - `calls` [INFERRED]
-- [[hull()_1]] - `calls` [INFERRED]
+- [[hull()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]

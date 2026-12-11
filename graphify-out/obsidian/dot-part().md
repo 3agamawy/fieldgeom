@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 95"
+community: "Community 210"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_210
 ---
 
 # .part()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchExport::part` · in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:38)
+`fg::brep::PatchExport::part` · [bench/freeform_trial.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:38)
 
 ```cpp
   static trial::Part part(const std::vector<const PatchFace*>& faces, const Vec3& centre) {
@@ -37,12 +37,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_12]] - `calls` [EXTRACTED]
+- [[dot-add()_13]] - `calls` [EXTRACTED]
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
-- [[Part_19]] - `references` [EXTRACTED]
+- [[Part_9]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_210

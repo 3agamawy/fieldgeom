@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 100"
+community: "Community 3"
 location: "L89"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_3
 ---
 
 # Module prim (fg::prim): one kernel per primitive
@@ -33,9 +33,11 @@ tags:
 > | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
 > | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |
 > | product | project (new) | `fg::project` | project model, commands, revisions, stored resources | graph, brep, io |
+> | product | process (planned, Phase 2; the name is held since step #6) | `fg::process` | what a machine is told about a cut: feeds, spindle speeds, materials, cutting force (step #17) | the kernel modules |
+> | product | motion (planned, Phase 2; the name is held since step #6) | `fg::motion` | a toolpath in time: velocity, acceleration, jerk and the distance along the path | process, the kernel modules |
 > | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
 > | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
-> | client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34) | api |
+> | client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34). Since step #20, first part, also `fieldgeom.shapes`: plain Python that writes a design as a shape file, with no call into the engine (G64) | api |
 > | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
 > | client | web (new, P4) | `web/`, TypeScript | browser UI | the service protocol only |
 
@@ -49,4 +51,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:89](vscode://file/C:/Users/3agamawy/field
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - `references` [EXTRACTED]
 - [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_100
+#graphify/concept #graphify/EXTRACTED #community/Community_3

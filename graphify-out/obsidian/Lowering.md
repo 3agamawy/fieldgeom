@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L139"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:139](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:139)
+in [[compile.cpp]] · [src/compile/compile.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:140)
 
 ```cpp
 class Lowering {
@@ -22,6 +22,7 @@ class Lowering {
   Lowering(const Graph& g, const Resources& resources, Program& out, std::vector<Diagnostic>& d)
       : g_(g), resources_(resources), out_(out), diagnostics_(d) {
     out_.instances.push_back({});
+    instance_index_.emplace(std::vector<NodeId>{}, 0U);
   }
 
   Slot lower(NodeId id, const Context& ctx) {
@@ -96,9 +97,8 @@ class Lowering {
     return {};
   }
 
- private:
 ```
-*… 203 more lines: [src/compile/compile.cpp:139-421](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:139)*
+*… 206 more lines: [src/compile/compile.cpp:140-425](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:140)*
 <!-- context:end -->
 
 ## Connections
@@ -116,9 +116,13 @@ class Lowering {
 - [[dot-world_box()]] - `method` [EXTRACTED]
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Resources_1]] - `references` [EXTRACTED]
+- [[Resources]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[vector_72]] - `references` [EXTRACTED]
+- [[instance_index_]] - `defines` [EXTRACTED]
+- [[map_8]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

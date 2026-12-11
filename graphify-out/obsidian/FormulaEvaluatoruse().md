@@ -2,7 +2,7 @@
 source_file: "src/api/formula_evaluator.cpp"
 type: "code"
 community: "Community 148"
-location: "L154"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::FormulaEvaluator::use` · in [[formula_evaluator.cpp]] · [src/api/formula_evaluator.cpp:154](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:154)
+`fg::api::FormulaEvaluator::use` · in [[formula_evaluator.cpp]] · [src/api/formula_evaluator.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:153)
 
 ```cpp
 GpuUse FormulaEvaluator::use() const {

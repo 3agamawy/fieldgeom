@@ -14,13 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:67-70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:67)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:66-72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:66)
 
 ```cmake
-# Module layering: which module may include which (docs/ARCHITECTURE.md, section 2).
-add_test(NAME layering COMMAND ${CMAKE_COMMAND} -DFG_ROOT=${PROJECT_SOURCE_DIR} -P
-                               ${PROJECT_SOURCE_DIR}/tools/check_layering.cmake)
-set_tests_properties(layering PROPERTIES LABELS unit)
+          FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples"
+          FG_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
+fg_set_compiler_flags(fg_tests)
+if(TARGET fg_bench_harness)
+  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
+  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
+endif()
 ```
 <!-- context:end -->
 

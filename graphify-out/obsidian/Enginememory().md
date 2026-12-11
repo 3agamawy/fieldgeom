@@ -31,7 +31,7 @@ MemoryUse Engine::memory() const {
 ## Connections
 - [[dot-memory()_2]] - `calls` [INFERRED]
 - [[Engine_1]] - `method` [EXTRACTED]
-- [[MemoryUse_2]] - `references` [EXTRACTED]
+- [[MemoryUse_4]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_212

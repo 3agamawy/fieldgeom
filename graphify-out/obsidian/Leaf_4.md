@@ -18,6 +18,5 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[dot-leaf()_4]] - `references` [EXTRACTED]
-- [[away_from()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

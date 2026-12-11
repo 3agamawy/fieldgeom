@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 84"
+community: "Community 229"
 location: "L12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_229
 ---
 
 # What exists
@@ -36,4 +36,4 @@ Open in VS Code: [docs/reports/P2.md:13](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_229

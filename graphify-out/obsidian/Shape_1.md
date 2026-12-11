@@ -30,11 +30,11 @@ tags:
 
 ## Connections
 - [[Formula]] - `contains` [EXTRACTED]
-- [[at_19]] - `defines` [EXTRACTED]
+- [[at_20]] - `defines` [EXTRACTED]
 - [[k_3]] - `defines` [EXTRACTED]
-- [[kind_20]] - `defines` [EXTRACTED]
+- [[kind_15]] - `defines` [EXTRACTED]
 - [[round_1]] - `defines` [EXTRACTED]
-- [[turn_5]] - `defines` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[turn_6]] - `defines` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

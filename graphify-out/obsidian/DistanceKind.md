@@ -23,7 +23,7 @@ enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
 
 ## Connections
 - [[DistanceClass]] - `references` [EXTRACTED]
-- [[Exact_8]] - `case_of` [EXTRACTED]
+- [[Exact_9]] - `case_of` [EXTRACTED]
 - [[LowerBound]] - `case_of` [EXTRACTED]
 - [[Unknown_7]] - `case_of` [EXTRACTED]
 - [[bound_at_best()]] - `references` [EXTRACTED]

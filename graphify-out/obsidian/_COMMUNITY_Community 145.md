@@ -24,8 +24,8 @@ Where its members come from:
 - [[dot-run()_8]] - code - src/mesh/faces.cpp
 - [[dot-write()]] - code - src/mesh/faces.cpp
 - [[Cutter]] - code - src/mesh/faces.cpp
-- [[Key_1]] - code - src/core/own_frame.cpp
-- [[Sample_9]] - code
+- [[Key_1]] - code
+- [[Sample_10]] - code
 - [[Side_7]] - code - src/mesh/faces.cpp
 - [[Triangle_2]] - code - src/mesh/faces.cpp
 - [[index_]] - code - src/mesh/faces.cpp
@@ -35,8 +35,8 @@ Where its members come from:
 - [[place_of_]] - code - src/mesh/faces.cpp
 - [[places__2]] - code - src/mesh/faces.cpp
 - [[split_]] - code - src/mesh/faces.cpp
-- [[uint32_t_17]] - code
-- [[vector_26]] - code
+- [[uint32_t_16]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,15 +46,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 246]]
 - 3 edges to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 309]]
 
 ## Top bridge nodes
 - [[Cutter]] - degree 27, connects to 4 communities
-- [[dot-key()_2]] - degree 5, connects to 1 community
+- [[dot-key()_2]] - degree 8, connects to 1 community
 - [[dot-inwards()]] - degree 5, connects to 1 community
 - [[dot-eval()_4]] - degree 5, connects to 1 community
 - [[dot-along()_1]] - degree 4, connects to 1 community

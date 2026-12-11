@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 172"
-location: "L111"
+community: "Community 183"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_183
 ---
 
 # diagnostics
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:111)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:119)
 
 ```cpp
   // What building the field found, after the import's own diagnostics: face_set.* for what a
@@ -27,4 +27,4 @@ in [[scene.h]] · [include/fieldgeom/api/scene.h:111](vscode://file/C:/Users/3ag
 ## Connections
 - [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_183

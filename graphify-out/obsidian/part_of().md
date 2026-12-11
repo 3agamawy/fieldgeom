@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 179"
-location: "L878"
+community: "Community 254"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Community_254
 ---
 
 # part_of()
@@ -14,31 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:878](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:878)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:41)
 
 ```cpp
-std::int64_t part_of(const Bricks& whole, int level, const Vec3& p) {
-  const brick::View& v = whole.shape;
-  const double fx = (p.x - v.x) * v.scale;
-  const double fy = (p.y - v.y) * v.scale;
-  const double fz = (p.z - v.z) * v.scale;
-  const double top = static_cast<double>(1U << brick::kLevels);
-  if (!(fx >= 0.0 && fy >= 0.0 && fz >= 0.0 && fx < top && fy < top && fz < top)) {
-    return -1;
-  }
-  const int shift = brick::kLevels - level;
-  const auto x = static_cast<std::int64_t>(static_cast<std::uint32_t>(fx) >> shift);
-  const auto y = static_cast<std::int64_t>(static_cast<std::uint32_t>(fy) >> shift);
-  const auto z = static_cast<std::int64_t>(static_cast<std::uint32_t>(fz) >> shift);
-  return (((z << level) | y) << level) | x;
+Part part_of(const std::string& name) {
+  std::ifstream in(std::string(FG_TEST_DATA_DIR) + "/shape/" + name + ".shape.json",
+                   std::ios::binary);
+  std::ostringstream all;
+  all << in.rdbuf();
+  fg::graph::Shape shape;
+  fg::Diagnostics found;
+  EXPECT_TRUE(fg::graph::from_json(all.str(), shape, found)) << name;
+  return {shape.graph, shape.root};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[int64_t_2]] - `references` [EXTRACTED]
+- [[Part_4]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[parts()]] - `calls` [EXTRACTED]
+- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[string_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Community_254

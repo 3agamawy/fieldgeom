@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/cli.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 280"
-location: "L109"
+community: "Community 325"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_325
 ---
 
 # parts
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:109)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:62)
 
 ```cpp
-  std::string note;    // what was left out, or why it failed
-  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
+  std::size_t parts = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_280
+#graphify/code #graphify/EXTRACTED #community/Community_325

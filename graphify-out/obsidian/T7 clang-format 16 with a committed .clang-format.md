@@ -15,11 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | # | Decision | Why | Cost to change |
+> | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | T6 | **Python bindings: nanobind** | Smaller and faster-compiling than pybind11, with direct support for exchanging arrays without copies, including arrays on a GPU, which fits the batch API. BSD-3-Clause. Used from P2 | Moderate once bindings exist |
 
-Open in VS Code: [docs/DECISIONS.md:62](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:62)
+Open in VS Code: [docs/DECISIONS.md:72](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:72)
 <!-- context:end -->
 
 ## Connections

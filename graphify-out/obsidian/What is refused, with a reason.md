@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 312"
+community: "Community 84"
 location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_312
+  - community/Community_84
 ---
 
 # What is refused, with a reason
@@ -26,4 +26,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:114](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_312
+#graphify/document #graphify/EXTRACTED #community/Community_84

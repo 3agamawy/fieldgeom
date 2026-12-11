@@ -54,6 +54,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:916](vscode://file/C:/
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[grow()]] - `calls` [EXTRACTED]
+- [[hull()]] - `calls` [INFERRED]
 - [[stretch_box()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

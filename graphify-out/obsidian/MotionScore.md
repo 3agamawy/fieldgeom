@@ -29,7 +29,6 @@ struct MotionScore {
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[apisimulate.h]] - `contains` [EXTRACTED]

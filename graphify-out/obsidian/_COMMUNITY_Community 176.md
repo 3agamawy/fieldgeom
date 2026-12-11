@@ -19,9 +19,9 @@ Where its members come from:
 - [[files]] - code - bench/census.cpp
 - [[ignored_1]] - code - bench/census.cpp
 - [[reported]] - code - bench/census.cpp
-- [[string_37]] - code
+- [[string_36]] - code
 - [[treatment_1]] - code - bench/census.cpp
-- [[uint64_t_14]] - code
+- [[uint64_t_18]] - code
 - [[used_1]] - code - bench/census.cpp
 
 ## Live Query (requires Dataview plugin)

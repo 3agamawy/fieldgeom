@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L124"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::operator=` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:124)
+`fg::brep::FaceSet::operator=` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:125](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:125)
 
 ```cpp
   FaceSet& operator=(const FaceSet&) = delete;

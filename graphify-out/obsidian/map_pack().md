@@ -51,18 +51,18 @@ std::string map_pack(const Work& work, std::span<const eval::Sample> samples) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_17]] - `calls` [INFERRED]
+- [[dot-add()_18]] - `calls` [INFERRED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-take()_6]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Sample_10]] - `references` [EXTRACTED]
+- [[Sample_11]] - `references` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[add_samples()]] - `calls` [EXTRACTED]
 - [[gpu_json()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[singles()]] - `calls` [EXTRACTED]
-- [[span_8]] - `references` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

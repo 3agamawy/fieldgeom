@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 37"
-location: "L60"
+community: "Community 322"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_322
 ---
 
 # up()
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval.h]] · [include/fieldgeom/core/interval.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:60)
+in [[interval.h]] · [include/fieldgeom/core/interval.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:62)
 
 ```cpp
-inline double up(double x) { return std::nextafter(x, std::numeric_limits<double>::infinity()); }
+inline double up(double x) { return IntervalMath<double>::up(x); }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[interval.h]] - `contains` [EXTRACTED]
-- [[operator-()_1]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [EXTRACTED]
-- [[sqrt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_322

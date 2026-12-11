@@ -26,12 +26,12 @@ void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<bric
 <!-- context:end -->
 
 ## Connections
-- [[Answer_7]] - `references` [EXTRACTED]
+- [[Answer_8]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
-- [[Placed_6]] - `references` [EXTRACTED]
+- [[Placed_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[evaluate()_3]] - `calls` [EXTRACTED]
-- [[span_26]] - `references` [EXTRACTED]
+- [[span_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_342

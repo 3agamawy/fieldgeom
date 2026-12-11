@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 247"
-location: "L81"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::Op` · in [[program.h]] · [include/fieldgeom/compile/program.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:81)
+`fg::compile::Op` · in [[program.h]] · [include/fieldgeom/compile/program.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:94)
 
 ```cpp
 // Operands a and b are the positions of earlier instructions, except for Leaf, where a is the
@@ -26,7 +26,7 @@ enum class Op : std::uint8_t { Leaf, Min, Max, Neg, Offset, MinRange, MaxRange }
 
 ## Connections
 - [[Instr]] - `references` [EXTRACTED]
-- [[Leaf_9]] - `case_of` [EXTRACTED]
+- [[Leaf_10]] - `case_of` [EXTRACTED]
 - [[Max_1]] - `case_of` [EXTRACTED]
 - [[MaxRange]] - `case_of` [EXTRACTED]
 - [[Min_1]] - `case_of` [EXTRACTED]

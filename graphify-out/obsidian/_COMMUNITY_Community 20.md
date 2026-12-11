@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 61
 ---
 
 # Community 20
 
-**Members:** 62 nodes
+**Members:** 61 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -26,28 +26,28 @@ Where its members come from:
 - [[dot-keep()_1]] - code - src/boundary/table.cpp
 - [[dot-leaving()]] - code - src/boundary/table.cpp
 - [[dot-matters()]] - code - src/boundary/table.cpp
-- [[dot-meeting()]] - code - src/boundary/table.cpp
 - [[dot-merge()]] - code - src/boundary/table.cpp
 - [[dot-on_face()]] - code - src/boundary/table.cpp
 - [[dot-origin()]] - code - src/boundary/table.cpp
 - [[dot-run()_3]] - code - src/boundary/table.cpp
 - [[dot-side()]] - code - src/boundary/table.cpp
 - [[dot-split()_1]] - code - src/boundary/table.cpp
+- [[dot-stretches()]] - code - src/boundary/table.cpp
+- [[dot-take_apart()]] - code - src/boundary/table.cpp
 - [[dot-to()]] - code - src/boundary/table.cpp
 - [[dot-use_of()]] - code - src/boundary/table.cpp
 - [[dot-users()]] - code - src/boundary/table.cpp
 - [[Builder_1]] - code - src/boundary/table.cpp
-- [[Corner]] - code - src/boundary/table.cpp
-- [[Curve_11]] - code
 - [[Face_1]] - code - src/boundary/table.cpp
-- [[FaceSet_10]] - code
+- [[FaceSet_11]] - code
 - [[Half]] - code - src/boundary/table.cpp
 - [[Impl]] - code
+- [[Leaf_7]] - code
 - [[Loop_1]] - code - src/boundary/table.cpp
 - [[Piece_3]] - code - src/boundary/table.cpp
 - [[Side_2]] - code - src/boundary/table.cpp
 - [[any]] - code - src/boundary/table.cpp
-- [[box_12]] - code - src/boundary/table.cpp
+- [[box_11]] - code - src/boundary/table.cpp
 - [[carrier_1]] - code - src/boundary/table.cpp
 - [[carrier_2]] - code - src/boundary/table.cpp
 - [[carriers_]] - code - src/boundary/table.cpp
@@ -55,27 +55,26 @@ Where its members come from:
 - [[corners__1]] - code - src/boundary/table.cpp
 - [[edge_10]] - code - src/boundary/table.cpp
 - [[edges__1]] - code - src/boundary/table.cpp
-- [[face_10]] - code - src/boundary/table.cpp
+- [[face_12]] - code - src/boundary/table.cpp
+- [[grown()_1]] - code - src/boundary/table.cpp
 - [[halves]] - code - src/boundary/table.cpp
 - [[holds()]] - code - src/boundary/table.cpp
 - [[int64_t_3]] - code
-- [[loops_2]] - code - src/boundary/table.cpp
+- [[loops_1]] - code - src/boundary/table.cpp
 - [[map_7]] - code
 - [[memory_]] - code - src/boundary/table.cpp
-- [[out_3]] - code - src/boundary/table.cpp
+- [[out_4]] - code - src/boundary/table.cpp
 - [[overlap()]] - code - src/boundary/table.cpp
-- [[p_3]] - code - src/boundary/table.cpp
 - [[pieces__3]] - code - src/boundary/table.cpp
 - [[probe_1]] - code - src/boundary/table.cpp
 - [[shows]] - code - src/boundary/table.cpp
-- [[side_13]] - code - src/boundary/table.cpp
+- [[side_12]] - code - src/boundary/table.cpp
 - [[sign]] - code - src/boundary/table.cpp
-- [[slope]] - code - src/boundary/table.cpp
 - [[threads__2]] - code - src/boundary/table.cpp
 - [[truth_]] - code - src/boundary/table.cpp
-- [[tuple]] - code
+- [[tuple_1]] - code
 - [[uint32_t_34]] - code
-- [[vector_51]] - code
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,21 +84,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_Community 74]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 225]]
-- 6 edges to [[_COMMUNITY_Community 278]]
+- 32 edges to [[_COMMUNITY_Community 74]]
+- 12 edges to [[_COMMUNITY_Community 246]]
+- 11 edges to [[_COMMUNITY_Community 278]]
+- 7 edges to [[_COMMUNITY_Community 92]]
 - 4 edges to [[_COMMUNITY_Community 204]]
 - 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 139]]
 - 2 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 332]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 178]]
 
 ## Top bridge nodes
-- [[Builder_1]] - degree 49, connects to 5 communities
+- [[Builder_1]] - degree 49, connects to 6 communities
 - [[dot-hold_against_the_formula()]] - degree 15, connects to 3 communities
 - [[uint32_t_34]] - degree 15, connects to 3 communities
-- [[holds()]] - degree 5, connects to 3 communities
-- [[dot-run()_3]] - degree 9, connects to 2 communities
+- [[dot-take_apart()]] - degree 9, connects to 3 communities
+- [[dot-stretches()]] - degree 12, connects to 2 communities

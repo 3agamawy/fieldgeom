@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.4 Floating point
-> - **The reference backend evaluates point values as degenerate intervals.** The half-width of the
->   result is the rounding error, reported in `error_bound`. It costs a small constant factor, which
->   is acceptable for a reference whose job is to be right.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 5. From graph to program
+> - **Leaf-level instructions.** Keeter's tapes are made of arithmetic operations, which is right for
+>   arbitrary formulas. Ours are made of whole leaves, because the things the brief requires per
+>   result (identity, closest point, distance class, error bound) are properties of leaves.
 
-Open in VS Code: [docs/ARCHITECTURE.md:862](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:862)
+Open in VS Code: [docs/ARCHITECTURE.md:736](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:736)
 
 Groups it belongs to:
 

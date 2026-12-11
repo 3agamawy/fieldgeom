@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 230
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
-- [[dot-linear()_1]] - code - include/fieldgeom/core/ivec.h
-- [[IAffine]] - code - include/fieldgeom/core/ivec.h
-- [[Placement]] - code - include/fieldgeom/compile/program.h
-- [[back]] - code - include/fieldgeom/compile/program.h
-- [[c_3]] - code - include/fieldgeom/core/ivec.h
-- [[g_3]] - code - include/fieldgeom/compile/program.h
-- [[identity]] - code - include/fieldgeom/compile/program.h
-- [[m_2]] - code - include/fieldgeom/core/ivec.h
-- [[stretch_2]] - code - include/fieldgeom/compile/program.h
-- [[then()]] - code - include/fieldgeom/core/ivec.h
-- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
-- [[to_local]] - code - include/fieldgeom/compile/program.h
-- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
+- [[ANodeIdThatTheRecordCannotHoldIsRefused]] - code
+- [[AnAnswerNamesTheRoleOfItsLeaf]] - code
+- [[EveryRoleGoesThroughJsonAndComesBackWithTheSameBits]] - code
+- [[EveryRoleKeepsItsValueAndItsName]] - code
+- [[JsonWhoseNumbersDoNotAgreeWithItsIdIsRefused]] - code
+- [[MorePlacementsThanTheRecordCanHoldAreRefused]] - code
+- [[PackingAndUnpackingGiveTheTupleBack]] - code
+- [[RecordsSortByRoleThenOperationThenParents]] - code
+- [[TEST()_18]] - code - tests/patch_id_test.cpp
+- [[TheLayoutIsPinned]] - code
+- [[WhatDoesNotFitIsRefusedAndNeverCutShort]] - code
+- [[compile_text()]] - code - tests/patch_id_test.cpp
+- [[has()_2]] - code - tests/patch_id_test.cpp
+- [[shape()_1]] - code - tests/cli_test.cpp
+- [[string_57]] - code
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,20 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 185]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[IAffine]] - degree 14, connects to 5 communities
-- [[world_to_frame()]] - degree 6, connects to 4 communities
-- [[Placement]] - degree 9, connects to 3 communities
-- [[dot-apply()_1]] - degree 5, connects to 3 communities
-- [[then()]] - degree 4, connects to 2 communities
+- [[TEST()_18]] - degree 16, connects to 3 communities
+- [[shape()_1]] - degree 4, connects to 3 communities
+- [[compile_text()]] - degree 5, connects to 2 communities
+- [[has()_2]] - degree 5, connects to 2 communities

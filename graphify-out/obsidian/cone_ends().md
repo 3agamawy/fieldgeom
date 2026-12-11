@@ -2,7 +2,7 @@
 source_file: "apps/service/face.cpp"
 type: "code"
 community: "Community 290"
-location: "L134"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:134)
+in [[face.cpp]] · [apps/service/face.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:142)
 
 ```cpp
 // The radii of a cone face at its two ends: of its circles about the axis, or else where its
@@ -54,8 +54,8 @@ void cone_ends(const brep::Model& m, const brep::Face& face, const brep::Surface
 <!-- context:end -->
 
 ## Connections
-- [[Face_20]] - `references` [EXTRACTED]
-- [[Model_19]] - `references` [EXTRACTED]
+- [[Face_22]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[Surface_17]] - `references` [EXTRACTED]
 - [[curve_of()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]

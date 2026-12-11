@@ -2,7 +2,7 @@
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
 community: "Community 26"
-location: "L145"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:145](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:145)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:146)
 
 ```cpp
   static constexpr std::size_t kMostParts = 32;        // unless that makes more parts than this

@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L227"
+location: "L233"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:227](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:227)
+in [[probe.cpp]] · [apps/fg/probe.cpp:233](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:233)
 
 ```cpp
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -98,7 +98,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   const auto job = engine->evaluate(scene, points, options);
   const api::JobState evaluated = job->wait();
 ```
-*… 40 more lines: [apps/fg/probe.cpp:227-346](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:227)*
+*… 40 more lines: [apps/fg/probe.cpp:233-352](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:233)*
 <!-- context:end -->
 
 ## Connections
@@ -108,15 +108,15 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Scene]] - `references` [INFERRED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[number()_2]] - `calls` [EXTRACTED]
-- [[overlap_check()]] - `calls` [INFERRED]
+- [[number()_3]] - `calls` [EXTRACTED]
+- [[overlap_check_1]] - `calls` [INFERRED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [INFERRED]
+- [[run()_4]] - `calls` [INFERRED]
 - [[sample_json()]] - `calls` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
-- [[to_string()_3]] - `calls` [INFERRED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
+- [[to_string()]] - `calls` [INFERRED]
+- [[vector_16]] - `references` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_130

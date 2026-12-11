@@ -30,9 +30,9 @@ struct Foot {
 ## Connections
 - [[V]] - `references` [EXTRACTED]
 - [[at_23]] - `defines` [EXTRACTED]
-- [[face_18]] - `defines` [EXTRACTED]
+- [[face_20]] - `defines` [EXTRACTED]
 - [[out_6]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[uint32_t_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_288
