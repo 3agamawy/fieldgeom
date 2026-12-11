@@ -18,7 +18,7 @@ tags:
 > Planned, or in use where the table says so. Licences were read from each project's repository through the GitHub API
 > on 2026-12-03. Versions are pinned when each is adopted.
 
-Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:76)
+Open in VS Code: [docs/DECISIONS.md:77](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:77)
 <!-- context:end -->
 
 ## Connections

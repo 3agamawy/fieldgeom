@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 131"
-location: "L20"
+community: "Community 159"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_159
 ---
 
 # face
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:20)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:35)
 
 ```cpp
-    std::uint32_t face = 0;
+  std::uint32_t step;  // whose face is meant when the edge is nearest, and its number
+  std::uint32_t face;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[From]] - `defines` [EXTRACTED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_159

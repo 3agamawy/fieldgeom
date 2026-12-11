@@ -29,13 +29,13 @@ struct Cell {
 
 ## Connections
 - [[Builder]] - `references` [EXTRACTED]
-- [[child_5]] - `defines` [EXTRACTED]
+- [[child_6]] - `defines` [EXTRACTED]
 - [[live]] - `defines` [EXTRACTED]
 - [[near_7]] - `defines` [EXTRACTED]
 - [[near_count]] - `defines` [EXTRACTED]
-- [[size_4]] - `defines` [EXTRACTED]
+- [[size_3]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 - [[x_17]] - `defines` [EXTRACTED]
 - [[y_14]] - `defines` [EXTRACTED]
 - [[z_16]] - `defines` [EXTRACTED]

@@ -25,7 +25,7 @@ Where its members come from:
 - [[since()_2]] - code - src/mesh/surface.cpp
 - [[time_point_2]] - code
 - [[tolerance_3]] - code - include/fieldgeom/mesh/surface.h
-- [[uint32_t_46]] - code
+- [[uint32_t_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 179]]
+- 6 edges to [[_COMMUNITY_Community 179]]
 - 3 edges to [[_COMMUNITY_Community 211]]
 - 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 309]]
-- 2 edges to [[_COMMUNITY_Community 217]]
-- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 121]]
 - 1 edge to [[_COMMUNITY_Community 263]]
@@ -49,7 +49,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[extract()]] - degree 10, connects to 6 communities
+- [[SurfaceOptions]] - degree 13, connects to 4 communities
 - [[dot-Builder()_2]] - degree 7, connects to 4 communities
-- [[SurfaceOptions]] - degree 13, connects to 3 communities
 - [[since()_2]] - degree 5, connects to 3 communities
-- [[uint32_t_46]] - degree 2, connects to 1 community
+- [[uint32_t_45]] - degree 2, connects to 1 community

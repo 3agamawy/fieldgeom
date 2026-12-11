@@ -43,10 +43,10 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 37]]
 - 2 edges to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
 - [[IAffine]] - degree 14, connects to 5 communities

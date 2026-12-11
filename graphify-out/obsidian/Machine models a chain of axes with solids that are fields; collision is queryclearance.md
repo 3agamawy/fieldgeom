@@ -19,7 +19,7 @@ tags:
 > The solids are fields, so machine, fixture and holder collision is `query::clearance`, which needs
 > only outside lower bounds and is certified when it reports a positive clearance.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1601](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1601)
+Open in VS Code: [docs/ARCHITECTURE.md:1603](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1603)
 <!-- context:end -->
 
 ## Connections

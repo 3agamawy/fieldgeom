@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 21
 ---
 
 # Community 134
 
-**Members:** 14 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,19 +15,26 @@ Where its members come from:
 
 ## Members
 - [[XShell]] - code - tests/reader_test.cpp
+- [[XSolid]] - code - tests/reader_test.cpp
 - [[boundary]] - code - tests/reader_test.cpp
-- [[closed]] - code - tests/reader_test.cpp
+- [[box_max]] - code - tests/reader_test.cpp
+- [[box_min]] - code - tests/reader_test.cpp
+- [[closed_1]] - code - tests/reader_test.cpp
 - [[e]] - code - tests/reader_test.cpp
 - [[f]] - code - tests/reader_test.cpp
-- [[faces_4]] - code - tests/reader_test.cpp
+- [[faces_5]] - code - tests/reader_test.cpp
 - [[genus]] - code - tests/reader_test.cpp
-- [[id_5]] - code - tests/reader_test.cpp
-- [[is_void]] - code - tests/reader_test.cpp
+- [[has_box]] - code - tests/reader_test.cpp
+- [[id_8]] - code - tests/reader_test.cpp
+- [[id_9]] - code - tests/reader_test.cpp
+- [[is_void_1]] - code - tests/reader_test.cpp
 - [[l]] - code - tests/reader_test.cpp
 - [[misoriented]] - code - tests/reader_test.cpp
+- [[name_12]] - code - tests/reader_test.cpp
 - [[nonmanifold]] - code - tests/reader_test.cpp
 - [[open_loops]] - code - tests/reader_test.cpp
-- [[v_4]] - code - tests/reader_test.cpp
+- [[shells_2]] - code - tests/reader_test.cpp
+- [[v_3]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +44,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 204]]
+- 5 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[XShell]] - degree 18, connects to 5 communities
+- [[XSolid]] - degree 12, connects to 3 communities
+- [[XShell]] - degree 18, connects to 2 communities
 - [[f]] - degree 2, connects to 1 community

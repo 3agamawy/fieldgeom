@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 214"
-location: "L67"
+community: "Community 179"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_179
 ---
 
 # size
@@ -14,15 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:67)
+in [[surface.cpp]] · [src/mesh/surface.cpp:200](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:200)
 
 ```cpp
-  float rest[3];          // what float32 leaves of `at`
-  float size;             // about how large it is
+  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[dot-check_triangles()]] - `calls` [EXTRACTED]
+- [[dot-find_crossings()]] - `calls` [EXTRACTED]
+- [[dot-grow()_1]] - `calls` [EXTRACTED]
+- [[dot-make_triangles()]] - `calls` [EXTRACTED]
+- [[dot-place_corners()]] - `calls` [EXTRACTED]
+- [[dot-split()]] - `calls` [EXTRACTED]
+- [[Cell_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_179

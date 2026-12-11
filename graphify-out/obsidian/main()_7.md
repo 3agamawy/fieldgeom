@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 317"
-location: "L1865"
+community: "Community 225"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_225
 ---
 
 # main()
@@ -14,31 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1865](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1865)
+in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:122)
 
-```python
-def main(argv):
-    if len(argv) != 2:
-        sys.exit('usage: gen_step_fixtures.py <output directory>')
-    os.makedirs(argv[1], exist_ok=True)
-    out = Out(argv[1])
-    write_parts(out)
-    write_assembly(out, 'assembly_nauo.stp', 'nauo')
-    write_assembly(out, 'assembly_mapped.stp', 'mapped')
-    write_assembly(out, 'assembly_swapped.stp', 'nauo', swapped=True)
-    write_assembly(out, 'assembly_cycle.stp', 'nauo', cycle=True)
-    out.finish()
-    print('%d files written to %s' % (out.count, argv[1]))
+```cpp
+int main(int argc, char** argv) {
+  std::size_t count = 20000;
+  for (int i = 1; i < argc; ++i) {
+    if (std::strcmp(argv[i], "--points") == 0 && i + 1 < argc) {
+      count = static_cast<std::size_t>(std::atoll(argv[++i]));
+    } else {
+      look(argv[i], count);
+    }
+  }
+  return 0;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [INFERRED]
-- [[Out]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[os]] - `calls` [EXTRACTED]
-- [[sys]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_225

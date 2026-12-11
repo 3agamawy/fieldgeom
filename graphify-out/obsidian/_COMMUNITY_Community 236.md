@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[Engine_8]] - code
 - [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_16]] - code
+- [[Scene_17]] - code
 - [[engine_9]] - code - tests/cli_test.cpp
 - [[load()]] - code - tests/cli_test.cpp
 - [[load_path()]] - code - tests/cli_test.cpp
-- [[scene_17]] - code - tests/cli_test.cpp
-- [[shared_ptr_19]] - code
-- [[unique_ptr_9]] - code
+- [[scene_18]] - code - tests/cli_test.cpp
+- [[shared_ptr_21]] - code
+- [[unique_ptr_8]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 80]]
 - 3 edges to [[_COMMUNITY_Community 15]]
 - 3 edges to [[_COMMUNITY_Community 234]]
 
@@ -40,4 +40,4 @@ SORT file.name ASC
 - [[load()]] - degree 6, connects to 3 communities
 - [[load_path()]] - degree 6, connects to 3 communities
 - [[Loaded_1]] - degree 9, connects to 1 community
-- [[scene_17]] - degree 3, connects to 1 community
+- [[scene_18]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 2"
+community: "Community 73"
 location: "L1011"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_73
 ---
 
 # Barbier et al. 2025: Lipschitz Pruning of primitive-based SDFs
@@ -65,4 +65,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1012](vscode://file/C:/Users/3agamaw
 - [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_2
+#graphify/paper #graphify/EXTRACTED #community/Community_73

@@ -43,10 +43,10 @@ std::string swept_text(const Model& m, const Curve& c) {
 - [[Model_18]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[has_data()]] - `calls` [INFERRED]
-- [[mm()]] - `calls` [EXTRACTED]
+- [[mm()_1]] - `calls` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
 - [[spline_numbers()]] - `calls` [EXTRACTED]
-- [[string_62]] - `references` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 - [[way()]] - `calls` [EXTRACTED]
 

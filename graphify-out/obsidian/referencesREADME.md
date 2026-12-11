@@ -1,11 +1,11 @@
 ---
 source_file: "research/references/README.md"
 type: "document"
-community: "Community 84"
+community: "Community 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_2
 ---
 
 # references/README.md
@@ -132,4 +132,4 @@ it.
 - [[refsMISSING]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_2

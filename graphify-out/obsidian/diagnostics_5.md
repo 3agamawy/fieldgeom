@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 50"
-location: "L121"
+community: "Diagnostics Counts"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Diagnostics_Counts
 ---
 
 # diagnostics
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:121)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:44)
 
 ```cpp
-  Diagnostics diagnostics;
+  fg::Diagnostics diagnostics;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImportResult]] - `defines` [EXTRACTED]
+- [[Solid_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

@@ -55,8 +55,8 @@ void cone_ends(const brep::Model& m, const brep::Face& face, const brep::Surface
 
 ## Connections
 - [[Face_20]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
-- [[Surface_16]] - `references` [EXTRACTED]
+- [[Model_19]] - `references` [EXTRACTED]
+- [[Surface_17]] - `references` [EXTRACTED]
 - [[curve_of()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[surface_json()]] - `calls` [EXTRACTED]

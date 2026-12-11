@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Imported solids, scene, queries and slices, as built in step 2a
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | F8 | **What an assembly gets wrong is reported, not dropped in silence: a use that closes a cycle or names a missing component is left out, a part that nothing places is kept at the root, and more than 200,000 placed solids are refused** | A small hostile file can otherwise expand without end | Cheap |
+> | R7 | **An import job runs on its own thread, polls for cancel, and publishes its result only if it succeeds** | `ARCHITECTURE.md` section 12. A thread pool can replace the threads behind the same interface | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:166](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:166)
+Open in VS Code: [docs/DECISIONS.md:153](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:153)
 <!-- context:end -->
 
 ## Connections

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 173
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,6 +20,7 @@ Where its members come from:
 - [[Legal and licensing rules (brief section 7)]] - concept - docs/PROJECT_BRIEF.md
 - [[Legal and patent concerns do not steer design and stay out of the repo]] - rationale - docs/PROJECT_BRIEF.md
 - [[P1 criterion 12 every real file under samples loads]] - concept - docs/specs/P1.md
+- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
 - [[Process P2 the git author identity is set for this repository only]] - rationale - docs/DECISIONS.md
 - [[Process P3 legal and patent observations are reported in chat only]] - rationale - docs/DECISIONS.md
 - [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - rationale - docs/DECISIONS.md
@@ -44,20 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 311]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 2]]
 - 2 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 317]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - degree 8, connects to 3 communities

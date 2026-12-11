@@ -20,8 +20,8 @@ Where its members come from:
 - [[points_3]] - code - tests/bricks_test.cpp
 - [[redone]] - code - tests/bricks_test.cpp
 - [[report()_1]] - code - tests/bricks_test.cpp
-- [[string_9]] - code
-- [[unknown_3]] - code - tests/bricks_test.cpp
+- [[string_10]] - code
+- [[unknown_2]] - code - tests/bricks_test.cpp
 - [[used]] - code - tests/bricks_test.cpp
 - [[worst_bound]] - code - tests/bricks_test.cpp
 - [[worst_error]] - code - tests/bricks_test.cpp

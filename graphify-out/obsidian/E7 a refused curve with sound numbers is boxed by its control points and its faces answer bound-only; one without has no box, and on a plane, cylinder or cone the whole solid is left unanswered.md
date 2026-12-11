@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › The feature layer, as built in step 2c
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | L13 | **`fg features` lists features, states, datums, unrecognised surfaces and reference counts. `--set name=value` on `features` and `probe` changes a parameter by a command before the field is built, and never writes the file.** Exit code 2 when a feature is changed, broken or missing | The edit path can be tried by hand without a UI | Cheap |
+> | L11 | **Every face of the shape is either in a feature (named by it, or under one of its makers) or listed as unrecognised.** An import starts with every face unrecognised. Recognising features in an import is not built | P2 criterion 28: nothing is left unaccounted for, and nothing is claimed that was not declared | Cheap |
 
 Open in VS Code: [docs/DECISIONS.md:209](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:209)
 <!-- context:end -->

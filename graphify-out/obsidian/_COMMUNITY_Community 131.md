@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Community 131
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-source()]] - code - include/fieldgeom/compile/formula.h
-- [[Edge_5]] - code
-- [[Formula]] - code - include/fieldgeom/compile/formula.h
-- [[From]] - code - include/fieldgeom/compile/formula.h
-- [[Shape_1]] - code - include/fieldgeom/compile/formula.h
-- [[at_4]] - code - include/fieldgeom/compile/formula.h
-- [[cell_2]] - code - include/fieldgeom/compile/formula.h
-- [[centre]] - code - include/fieldgeom/compile/formula.h
-- [[edges_2]] - code - include/fieldgeom/compile/formula.h
-- [[face_6]] - code - include/fieldgeom/compile/formula.h
-- [[grown]] - code - include/fieldgeom/compile/formula.h
-- [[k]] - code - include/fieldgeom/compile/formula.h
-- [[kPlateFrom]] - code - include/fieldgeom/compile/formula.h
-- [[kind_8]] - code - include/fieldgeom/compile/formula.h
-- [[leaf_3]] - code - include/fieldgeom/compile/formula.h
-- [[plates_1]] - code - include/fieldgeom/compile/formula.h
-- [[round]] - code - include/fieldgeom/compile/formula.h
-- [[shapes]] - code - include/fieldgeom/compile/formula.h
-- [[spaces]] - code - include/fieldgeom/compile/formula.h
-- [[steps]] - code - include/fieldgeom/compile/formula.h
-- [[turn_3]] - code - include/fieldgeom/compile/formula.h
-- [[uint32_t_12]] - code
-- [[vector_18]] - code
-- [[with_edges]] - code - include/fieldgeom/compile/formula.h
+- [[CoEdge]] - code - include/fieldgeom/brep/model.h
+- [[Face]] - code - include/fieldgeom/brep/model.h
+- [[Loop]] - code - include/fieldgeom/brep/model.h
+- [[Shell]] - code - include/fieldgeom/brep/model.h
+- [[Solid]] - code - include/fieldgeom/brep/model.h
+- [[closed]] - code - include/fieldgeom/brep/model.h
+- [[coedges_1]] - code - include/fieldgeom/brep/model.h
+- [[complete]] - code - include/fieldgeom/brep/model.h
+- [[edge_5]] - code - include/fieldgeom/brep/model.h
+- [[faces_4]] - code - include/fieldgeom/brep/model.h
+- [[is_void]] - code - include/fieldgeom/brep/model.h
+- [[loops_1]] - code - include/fieldgeom/brep/model.h
+- [[name_10]] - code - include/fieldgeom/brep/model.h
+- [[name_11]] - code - include/fieldgeom/brep/model.h
+- [[reversed_1]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
+- [[shells_1]] - code - include/fieldgeom/brep/model.h
+- [[source]] - code - include/fieldgeom/brep/model.h
+- [[source_1]] - code - include/fieldgeom/brep/model.h
+- [[source_2]] - code - include/fieldgeom/brep/model.h
+- [[string_16]] - code
+- [[surface_7]] - code - include/fieldgeom/brep/model.h
+- [[uint32_t_13]] - code
+- [[vector_19]] - code
+- [[vertex_3]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,11 +48,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 214]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 195]]
+- 9 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 185]]
+- 4 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 237]]
+- 2 edges to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[Formula]] - degree 19, connects to 3 communities
-- [[From]] - degree 7, connects to 1 community
+- [[Shell]] - degree 16, connects to 7 communities
+- [[uint32_t_13]] - degree 9, connects to 3 communities
+- [[vector_19]] - degree 7, connects to 3 communities
+- [[Face]] - degree 13, connects to 2 communities
+- [[Solid]] - degree 9, connects to 2 communities

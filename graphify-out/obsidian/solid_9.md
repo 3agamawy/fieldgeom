@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/boundary/table.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 299"
-location: "L28"
+community: "Community 296"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_296
 ---
 
 # solid
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.h]] · [include/fieldgeom/boundary/table.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:28)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:110)
 
 ```cpp
-  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
-  std::shared_ptr<const brep::Model> model;         // its faces, edges and corners
-  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
+  std::uint32_t solid = 0;  // whose face it is, when there are several (brick_scene.h)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Table]] - `defines` [EXTRACTED]
+- [[Answer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_296

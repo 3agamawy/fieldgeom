@@ -30,10 +30,10 @@ enum class SignBy : std::uint8_t {
 
 ## Connections
 - [[FaceSetSample]] - `references` [EXTRACTED]
-- [[Features_5]] - `case_of` [EXTRACTED]
+- [[Features_6]] - `case_of` [EXTRACTED]
 - [[None_2]] - `case_of` [EXTRACTED]
 - [[Rays]] - `case_of` [EXTRACTED]
-- [[Surface_15]] - `case_of` [EXTRACTED]
+- [[Surface_16]] - `case_of` [EXTRACTED]
 - [[Walk_2]] - `case_of` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 

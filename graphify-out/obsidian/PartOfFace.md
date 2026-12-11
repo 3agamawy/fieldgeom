@@ -29,10 +29,10 @@ struct PartOfFace {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Pieces]] - `references` [EXTRACTED]
-- [[box_12]] - `defines` [EXTRACTED]
+- [[box_14]] - `defines` [EXTRACTED]
 - [[error_4]] - `defines` [EXTRACTED]
 - [[patch_pieces.h]] - `contains` [EXTRACTED]
 - [[tree_1]] - `defines` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_260

@@ -31,8 +31,8 @@ struct ImporterInfo {
 - [[ImporterRegistrylist()]] - `references` [EXTRACTED]
 - [[extensions]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[name_12]] - `defines` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[name_15]] - `defines` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[vector_20]] - `references` [EXTRACTED]
 - [[version_2]] - `defines` [EXTRACTED]
 

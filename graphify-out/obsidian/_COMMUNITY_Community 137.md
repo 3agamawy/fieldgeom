@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 30
 ---
 
 # Community 137
 
-**Members:** 35 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,38 +15,33 @@ Where its members come from:
 
 ## Members
 - [[dot-Simulator()]] - code - src/api/simulator.h
-- [[dot-place()]] - code - src/api/simulator.h
 - [[FaceSet_3]] - code
 - [[Motions_2]] - code
 - [[Motions_3]] - code
-- [[Placement_2]] - code
-- [[Scene_5]] - code
 - [[Simulator]] - code - src/api/simulator.h
 - [[Solid_1]] - code - src/api/simulator.h
 - [[Stands]] - code - src/api/simulator.h
-- [[at_5]] - code - src/api/simulator.h
+- [[at_4]] - code - src/api/simulator.h
 - [[bricks_1]] - code - src/api/simulator.h
 - [[cards]] - code - src/api/simulator.h
 - [[cards_]] - code - src/api/simulator.h
-- [[frame_of()]] - code - src/api/simulator.cpp
 - [[gpu_]] - code - src/api/simulator.h
-- [[leaf_4]] - code - src/api/simulator.h
+- [[leaf_3]] - code - src/api/simulator.h
 - [[lost_]] - code - src/api/simulator.h
-- [[map_3]] - code
 - [[map_4]] - code
+- [[map_5]] - code
 - [[motions_]] - code - src/api/simulator.h
 - [[mutex_1]] - code
 - [[mutex_]] - code - src/api/simulator.h
 - [[program_1]] - code - src/api/simulator.h
 - [[set_1]] - code - src/api/simulator.h
 - [[set_2]] - code - src/api/simulator.h
-- [[shared_ptr_4]] - code
+- [[shared_ptr_3]] - code
 - [[slack_1]] - code - src/api/simulator.h
 - [[solids_]] - code - src/api/simulator.h
 - [[standing_]] - code - src/api/simulator.h
 - [[uint32_t_15]] - code
-- [[uint32_t_16]] - code
-- [[unique_ptr_2]] - code
+- [[unique_ptr_1]] - code
 - [[vector_21]] - code
 - [[what_1]] - code - src/api/simulator.h
 
@@ -58,19 +53,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 309]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 320]]
+- 5 edges to [[_COMMUNITY_Community 309]]
+- 3 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 183]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 362]]
-- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[dot-place()]] - degree 13, connects to 5 communities
-- [[Simulator]] - degree 27, connects to 3 communities
+- [[Simulator]] - degree 27, connects to 4 communities
 - [[Stands]] - degree 13, connects to 3 communities
-- [[frame_of()]] - degree 5, connects to 3 communities
 - [[Solid_1]] - degree 10, connects to 2 communities

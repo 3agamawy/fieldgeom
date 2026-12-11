@@ -43,7 +43,7 @@ ReferenceCount count_references(const Features& features, const Graph& graph) {
 <!-- context:end -->
 
 ## Connections
-- [[Features_6]] - `references` [EXTRACTED]
+- [[Features_7]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[ReferenceCount]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]

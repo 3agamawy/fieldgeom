@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | R8 | **`fg view` writes one page that holds its data as JSON in inert script blocks, with every "<" escaped, and builds all text with `textContent`** | A name inside an uploaded file must not be able to run as script in the page. Tested with a hostile name | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:152](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:152)
+Open in VS Code: [docs/DECISIONS.md:154](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:154)
 <!-- context:end -->
 
 ## Connections

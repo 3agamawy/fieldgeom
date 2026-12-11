@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 271"
+community: "Community 288"
 location: "L482"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_288
 ---
 
 # hair
@@ -25,4 +25,4 @@ in [[primformula.h]] · [include/fieldgeom/prim/formula.h:482](vscode://file/C:/
 ## Connections
 - [[Near_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_288

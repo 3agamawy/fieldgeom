@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 36"
+community: "Community 73"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_73
 ---
 
 # T8: tools/build.ps1 is the entry point on Windows
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | T7 | **clang-format 16** with a committed `.clang-format` | Already installed. One style, no discussion | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:61](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:61)
+Open in VS Code: [docs/DECISIONS.md:63](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:63)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:61](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_36
+#graphify/rationale #graphify/EXTRACTED #community/Community_73

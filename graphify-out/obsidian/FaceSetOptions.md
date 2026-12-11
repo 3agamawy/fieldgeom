@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 309"
+community: "Community 217"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_217
 ---
 
 # FaceSetOptions
@@ -33,4 +33,4 @@ struct FaceSetOptions {
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[overlap]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_217

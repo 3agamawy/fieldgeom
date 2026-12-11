@@ -40,7 +40,7 @@ inline std::vector<Vec3> loop_points(const brep::Model& m, const brep::Loop& loo
 ## Connections
 - [[Loop_4]] - `references` [EXTRACTED]
 - [[Model_29]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]

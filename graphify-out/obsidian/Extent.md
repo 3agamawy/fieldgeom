@@ -43,7 +43,7 @@ struct Extent {
 - [[merge()_1]] - `references` [EXTRACTED]
 - [[min_3]] - `defines` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_80]] - `references` [EXTRACTED]
+- [[uint32_t_78]] - `references` [EXTRACTED]
 - [[valid_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

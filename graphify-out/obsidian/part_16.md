@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 39"
-location: "L184"
+community: "Community 52"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_52
 ---
 
 # part
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:184](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:184)
+in [[reader_impl.h]] · [src/step/reader_impl.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:91)
 
 ```cpp
-  VoteSum* part;
+    std::vector<std::uint32_t> reps;  // indices into reps_, in file order
+    std::vector<Inst> products;       // the product definitions whose shape this is
+    std::int32_t part = -1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Group]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_52

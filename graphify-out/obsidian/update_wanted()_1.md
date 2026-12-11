@@ -32,7 +32,7 @@ bool update_wanted() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

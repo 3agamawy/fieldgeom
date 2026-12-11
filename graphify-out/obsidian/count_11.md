@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 291"
-location: "L134"
+community: "Community 288"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/Community_288
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:134](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:134)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:90)
 
-```text
-  int count = 0;
+```cpp
+  std::uint32_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[State]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_291
+#graphify/code #graphify/EXTRACTED #community/Community_288

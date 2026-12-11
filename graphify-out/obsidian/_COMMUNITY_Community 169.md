@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 16
 ---
 
 # Community 169
 
-**Members:** 23 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-intern()]] - code - src/step/part21.cpp
-- [[dot-lenient()]] - code - src/step/part21.cpp
-- [[dot-link()]] - code - src/step/part21.cpp
-- [[dot-looking_at()]] - code - src/step/part21.cpp
-- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
-- [[dot-operator()()_4]] - code - src/step/part21.cpp
-- [[dot-parse_enum()]] - code - src/step/part21.cpp
-- [[dot-read_keyword()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-settle()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[NameEq]] - code - src/step/part21.cpp
-- [[is_digit()]] - code - src/step/part21.cpp
-- [[is_ignored()]] - code - src/step/part21.cpp
-- [[is_letter()]] - code - src/step/part21.cpp
-- [[is_lower()]] - code - src/step/part21.cpp
-- [[is_upper()]] - code - src/step/part21.cpp
-- [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[part21.cpp]] - code - src/step/part21.cpp
-- [[string_view_8]] - code
-- [[to_upper()]] - code - src/step/part21.cpp
+- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
+- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
+- [[Error_2]] - code - include/fieldgeom/core/diagnostic.h
+- [[Info]] - code - include/fieldgeom/core/diagnostic.h
+- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
+- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
+- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
+- [[size_t_15]] - code
+- [[string_33]] - code
+- [[string_view_10]] - code
+- [[to_string()_1]] - code - src/core/diagnostic.cpp
+- [[uint32_t_24]] - code
+- [[uint64_t_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,22 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 73 edges to [[_COMMUNITY_Community 73]]
-- 21 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 239]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 184]]
+- 8 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 370]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 239]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 9 communities
-- [[parse_exchange_file()]] - degree 8, connects to 4 communities
-- [[dot-read_word()]] - degree 12, connects to 3 communities
-- [[string_view_8]] - degree 10, connects to 3 communities
-- [[dot-lenient()]] - degree 8, connects to 3 communities
+- [[diagnostic.cpp]] - degree 9, connects to 4 communities
+- [[Severity]] - degree 10, connects to 3 communities
+- [[Diagnosticsadd()]] - degree 9, connects to 2 communities
+- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
+- [[Diagnosticscount()]] - degree 4, connects to 1 community

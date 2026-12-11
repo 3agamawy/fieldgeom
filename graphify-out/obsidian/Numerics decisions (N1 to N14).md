@@ -15,10 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
-> commercial licence.
+> | Component | Licence | Planned for | Reaches customers |
+> |---|---|---|---|
+> | Node.js 26.14.0 with npm | MIT. Two setup scripts of its ICU part mention the GPL, with an exception for such use | in use since P4: running the UI build tools and tests | No |
 
-Open in VS Code: [docs/DECISIONS.md:91](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:91)
+Open in VS Code: [docs/DECISIONS.md:90](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:90)
 <!-- context:end -->
 
 ## Connections

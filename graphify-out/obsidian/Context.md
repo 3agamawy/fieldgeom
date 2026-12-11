@@ -47,7 +47,7 @@ class Context {
 - [[Metric]] - `references` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[optional_1]] - `references` [EXTRACTED]
-- [[string_80]] - `references` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[string_82]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_310

@@ -43,7 +43,7 @@ Ref hyperbola_ref(std::mt19937_64& rng) {
 - [[between()]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[curve()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[random_frame()]] - `calls` [EXTRACTED]
 - [[sample()]] - `calls` [EXTRACTED]
 

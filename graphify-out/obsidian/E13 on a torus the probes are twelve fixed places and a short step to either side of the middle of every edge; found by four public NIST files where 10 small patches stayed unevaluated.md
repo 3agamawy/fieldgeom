@@ -14,7 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Edges on B-spline curves, hyperbolas and parabolas, as built in part 2d
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions
+> **Edges on B-spline curves, hyperbolas and parabolas, as built in part 2d**
+>
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
 > | E1 | **Such an edge is held as Bezier pieces whose control points are small boxes round the exact ones** (`brep/bezier.h`). Nothing is fitted and nothing is replaced by a polyline | The pieces say exactly what the file's numbers say, so the edge adds no error of its own. The nearest point and the crossings with a plane are roots of a polynomial, and those are enclosed with certainty | Medium |
@@ -32,6 +34,7 @@ tags:
 > | E13 | **On a torus the probes are twelve fixed places and, besides, a short step to either side of the middle of every edge of the face** | Found by four public NIST files: a small patch of a rounded edge lay where from every fixed place the nearest boundary point was a corner, which says nothing, and 10 such faces stayed unevaluated. Our own fixture `torus_piece.stp` holds the case | Cheap |
 > | E14 | **The table of what the test files must read as is one statement for each file** (`tests/data/step/expected_models.inc`, each entry the argument of a macro) | As one initializer it ran MSVC out of heap space (C1060) when the 51st file was added | Cheap |
 > | E15 | **The test on real files counts why every face is not evaluated, by preparing each solid once more with room for all the words.** A scene keeps the words of 50 faces a file | Criterion 33 asks that no face is left out only because of an edge of these kinds. With 6,372 reasons not kept that could not be said | Cheap |
+>
 
 Open in VS Code: [docs/DECISIONS.md:215](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:215)
 <!-- context:end -->

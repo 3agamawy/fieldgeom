@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 168"
+community: "Community 9"
 location: "L623"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_168
+  - community/Community_9
 ---
 
 # Ties are broken by the lower leaf index, and inside a face set by the lower face index
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:623](vscode://file/C:/Users/3agamawy/fiel
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_168
+#graphify/rationale #graphify/INFERRED #community/Community_9

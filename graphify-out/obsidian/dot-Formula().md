@@ -29,6 +29,6 @@ in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:108](vsco
 
 ## Connections
 - [[Formula_1]] - `method` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_254

@@ -78,6 +78,6 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
 - [[is_primitive()]] - `calls` [EXTRACTED]
 - [[shape_of()]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_152

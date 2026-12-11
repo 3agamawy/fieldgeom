@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 262"
-location: "L47"
+community: "Community 239"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_239
 ---
 
 # cancelled
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:47)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:101)
 
 ```cpp
-  std::atomic<bool> cancelled{false};
+  bool is_step = false;    // the file began with the format's opening marker
+  bool complete = false;   // the closing marker was reached
+  bool cancelled = false;  // the job was cancelled while reading
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen_1]] - `defines` [EXTRACTED]
+- [[ExchangeFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_239

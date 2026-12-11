@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 89
 ---
 
 # Community 225
 
-**Members:** 46 nodes
+**Members:** 89 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,52 +14,95 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A narrow break-out can be missed holes of 30.01 and 30.05 mm in the 30 mm block are called ok, 30.2 mm is reported as changed]] - concept - docs/reports/P2.md
+- [[Array_11]] - code
+- [[Clock_4]] - code - bench/design_speed.cpp
+- [[Clock_5]] - code - bench/formula_gaps.cpp
+- [[Clock_6]] - code - bench/speed_check.cpp
+- [[Clock_7]] - code - src/api/formula_evaluator.cpp
+- [[Clock_8]] - code - src/api/simulator.cpp
+- [[Clock_9]] - code - src/mesh/surface.cpp
+- [[E8 an edge keeps its own reason and its face says an edge of it ...; the test on real files adds up the faces not evaluated by reason]] - rationale - docs/DECISIONS.md
 - [[F3 a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on]] - rationale - docs/DECISIONS.md
-- [[L4 a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed]] - rationale - docs/DECISIONS.md
+- [[Formula_5]] - code
 - [[L5 not checked is a state of its own and is never reported as ok]] - rationale - docs/DECISIONS.md
+- [[MemoryMemory()]] - code - src/boundary/table.cpp
 - [[Numbers_2]] - code
 - [[ScenePtr]] - code - tests/assembly_test.cpp
 - [[algorithm]] - concept
+- [[api_test.cpp]] - code - tests/api_test.cpp
 - [[assembly_test.cpp]] - code - tests/assembly_test.cpp
+- [[atomic_2]] - concept
+- [[boundary_test.cpp]] - code - tests/boundary_test.cpp
 - [[brep_support.h]] - code - tests/brep_support.h
+- [[brick_engine.h]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[bricks.h]] - code - include/fieldgeom/brep/bricks.h
+- [[bricks_build.cpp]] - code - src/brep/bricks_build.cpp
 - [[bricks_test.cpp]] - code - tests/bricks_test.cpp
 - [[check_4]] - concept
+- [[chrono]] - concept
 - [[cmath]] - concept
+- [[compileformula.h]] - code - include/fieldgeom/compile/formula.h
 - [[compile_test.cpp]] - code - tests/compile_test.cpp
+- [[condition_variable_1]] - concept
+- [[cstring]] - concept
 - [[curve_edges_test.cpp]] - code - tests/curve_edges_test.cpp
+- [[design_speed.cpp]] - code - bench/design_speed.cpp
 - [[elements.cpp]] - code - src/mesh/elements.cpp
+- [[elements.h]] - code - src/mesh/elements.h
 - [[eval_test.cpp]] - code - tests/eval_test.cpp
 - [[face.cpp]] - code - apps/service/face.cpp
 - [[face_set.h]] - code - include/fieldgeom/brep/face_set.h
+- [[face_set_build.cpp]] - code - src/brep/face_set_build.cpp
 - [[face_set_test.cpp]] - code - tests/face_set_test.cpp
+- [[faces.cpp]] - code - src/mesh/faces.cpp
 - [[featurecheck.cpp]] - code - src/feature/check.cpp
-- [[feature_test.cpp]] - code - tests/feature_test.cpp
-- [[fgfingerprint.cpp]] - code - apps/fg/fingerprint.cpp
+- [[features.h]] - code - apps/fg/features.h
 - [[fingerprint_test.cpp]] - code - tests/fingerprint_test.cpp
 - [[formula.cpp]] - code - src/compile/formula.cpp
 - [[formula_edges.cpp]] - code - src/compile/formula_edges.cpp
+- [[formula_evaluator.cpp]] - code - src/api/formula_evaluator.cpp
+- [[formula_gaps.cpp]] - code - bench/formula_gaps.cpp
 - [[functional]] - concept
-- [[graphfingerprint.h]] - code - include/fieldgeom/graph/fingerprint.h
+- [[future]] - concept
 - [[graph_test.cpp]] - code - tests/graph_test.cpp
 - [[gtest]] - concept
 - [[iostream]] - concept
+- [[iterator]] - concept
 - [[kernel_test.cpp]] - code - tests/kernel_test.cpp
+- [[limits_1]] - concept
+- [[look()]] - code - bench/formula_gaps.cpp
+- [[main()_7]] - code - bench/formula_gaps.cpp
+- [[map_15]] - concept
+- [[mesh_test.cpp]] - code - tests/mesh_test.cpp
+- [[own_frame.cpp]] - code - src/core/own_frame.cpp
+- [[patch_ray.cpp]] - code - src/brep/patch_ray.cpp
 - [[patch_test.cpp]] - code - tests/patch_test.cpp
 - [[prim_support.h]] - code - tests/prim_support.h
 - [[prim_test.cpp]] - code - tests/prim_test.cpp
-- [[primitive.h]] - code - include/fieldgeom/prim/primitive.h
-- [[program.h]] - code - include/fieldgeom/compile/program.h
 - [[query.cpp]] - code - src/query/query.cpp
 - [[random]] - concept
 - [[ray_test.cpp]] - code - tests/ray_test.cpp
 - [[scene_of()]] - code - tests/assembly_test.cpp
 - [[scene_support.h]] - code - tests/scene_support.h
-- [[set_9]] - concept
-- [[shape_fingerprint_test.cpp]] - code - tests/shape_fingerprint_test.cpp
+- [[schema.h]] - code - src/step/schema.h
+- [[score.cpp]] - code - src/gpu/score.cpp
 - [[shell_test.cpp]] - code - tests/shell_test.cpp
+- [[simulate_1]] - concept
+- [[simulator.cpp]] - code - src/api/simulator.cpp
+- [[simulator.h]] - code - src/api/simulator.h
+- [[simulator.h_1]] - code - src/api/simulator.h
+- [[size_t_28]] - code
 - [[solid_leaf_test.cpp]] - code - tests/solid_leaf_test.cpp
+- [[speed_check.cpp]] - code - bench/speed_check.cpp
+- [[string_57]] - code
+- [[surface.cpp]] - code - src/mesh/surface.cpp
+- [[table.cpp]] - code - src/boundary/table.cpp
+- [[thread_5]] - concept
+- [[unordered_map_5]] - concept
+- [[unordered_set_1]] - concept
+- [[utility]] - concept
 - [[vec.cpp]] - code - src/core/vec.cpp
+- [[vector_124]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,114 +112,141 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 126 edges to [[_COMMUNITY_Community 294]]
-- 58 edges to [[_COMMUNITY_Community 92]]
-- 46 edges to [[_COMMUNITY_Community 80]]
-- 39 edges to [[_COMMUNITY_Community 344]]
-- 32 edges to [[_COMMUNITY_Community 185]]
-- 21 edges to [[_COMMUNITY_Community 178]]
-- 19 edges to [[_COMMUNITY_Community 334]]
-- 18 edges to [[_COMMUNITY_Community 354]]
-- 17 edges to [[_COMMUNITY_Community 67]]
-- 16 edges to [[_COMMUNITY_Community 30]]
+- 186 edges to [[_COMMUNITY_Community 294]]
+- 82 edges to [[_COMMUNITY_Community 80]]
+- 63 edges to [[_COMMUNITY_Community 185]]
+- 54 edges to [[_COMMUNITY_Community 344]]
+- 23 edges to [[_COMMUNITY_Community 184]]
+- 17 edges to [[_COMMUNITY_Community 178]]
+- 17 edges to [[_COMMUNITY_Community 30]]
+- 17 edges to [[_COMMUNITY_Community 334]]
+- 16 edges to [[_COMMUNITY_Community 67]]
+- 16 edges to [[_COMMUNITY_Community 46]]
 - 15 edges to [[_COMMUNITY_Community 14]]
+- 15 edges to [[_COMMUNITY_Community 69]]
+- 15 edges to [[_COMMUNITY_Community 354]]
+- 15 edges to [[_COMMUNITY_Community 177]]
+- 15 edges to [[_COMMUNITY_Community 92]]
+- 13 edges to [[_COMMUNITY_Community 151]]
+- 13 edges to [[_COMMUNITY_Community 12]]
+- 12 edges to [[_COMMUNITY_Community 219]]
 - 11 edges to [[_COMMUNITY_Community 48]]
 - 11 edges to [[_COMMUNITY_Community 34]]
-- 11 edges to [[_COMMUNITY_Community 31]]
-- 10 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 11 edges to [[_COMMUNITY_Community 162]]
+- 11 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 10 edges to [[_COMMUNITY_Community 290]]
 - 10 edges to [[_COMMUNITY_Community 75]]
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 8 edges to [[_COMMUNITY_Community 177]]
-- 8 edges to [[_COMMUNITY_Community 201]]
+- 9 edges to [[_COMMUNITY_Community 154]]
+- 9 edges to [[_COMMUNITY_Community 44]]
+- 9 edges to [[_COMMUNITY_Community 104]]
+- 9 edges to [[_COMMUNITY_Community 207]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 66]]
+- 8 edges to [[_COMMUNITY_Community 175]]
+- 8 edges to [[_COMMUNITY_Community 157]]
 - 8 edges to [[_COMMUNITY_Community 161]]
-- 8 edges to [[_COMMUNITY_Community 219]]
-- 8 edges to [[_COMMUNITY_Community 46]]
-- 8 edges to [[_COMMUNITY_Community 311]]
-- 7 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 37]]
+- 8 edges to [[_COMMUNITY_Community 31]]
+- 8 edges to [[_COMMUNITY_Community 111]]
+- 7 edges to [[_COMMUNITY_Community 29]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 20]]
 - 7 edges to [[_COMMUNITY_Community 315]]
-- 7 edges to [[_COMMUNITY_Community 254]]
 - 7 edges to [[_COMMUNITY_Community 146]]
-- 7 edges to [[_COMMUNITY_Community 320]]
-- 7 edges to [[_COMMUNITY_Community 184]]
-- 6 edges to [[_COMMUNITY_Community 175]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 90]]
-- 5 edges to [[_COMMUNITY_Community 297]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 152]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 186]]
-- 4 edges to [[_COMMUNITY_Community 243]]
-- 4 edges to [[_COMMUNITY_Community 104]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 96]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 297]]
+- 6 edges to [[_COMMUNITY_Community 309]]
+- 6 edges to [[_COMMUNITY_Community 243]]
+- 6 edges to [[_COMMUNITY_Community 88]]
+- 6 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 148]]
+- 5 edges to [[_COMMUNITY_Community 195]]
+- 5 edges to [[_COMMUNITY_Community 197]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 117]]
+- 5 edges to [[_COMMUNITY_Community 224]]
+- 5 edges to [[_COMMUNITY_Community 322]]
+- 5 edges to [[_COMMUNITY_Community 85]]
+- 5 edges to [[_COMMUNITY_Community 228]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 4 edges to [[_COMMUNITY_Community 139]]
+- 4 edges to [[_COMMUNITY_Community 145]]
+- 4 edges to [[_COMMUNITY_Community 223]]
+- 4 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 239]]
+- 4 edges to [[_COMMUNITY_Community 152]]
 - 4 edges to [[_COMMUNITY_Community 144]]
-- 4 edges to [[_COMMUNITY_Community 322]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 7]]
 - 3 edges to [[_COMMUNITY_Community 264]]
-- 3 edges to [[_COMMUNITY_Community 229]]
-- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 136]]
+- 3 edges to [[_COMMUNITY_Community 278]]
 - 3 edges to [[_COMMUNITY_Community 123]]
 - 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 186]]
 - 3 edges to [[_COMMUNITY_Community 222]]
-- 3 edges to [[_COMMUNITY_Community 117]]
+- 3 edges to [[_COMMUNITY_Community 53]]
 - 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 267]]
-- 3 edges to [[_COMMUNITY_Community 224]]
-- 3 edges to [[_COMMUNITY_Community 207]]
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 284]]
+- 3 edges to [[_COMMUNITY_Community 356]]
 - 3 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 3 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 247]]
-- 2 edges to [[_COMMUNITY_Community 238]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 190]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 158]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 103]]
 - 2 edges to [[_COMMUNITY_Community 204]]
-- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 262]]
+- 2 edges to [[_COMMUNITY_Community 250]]
+- 2 edges to [[_COMMUNITY_Community 362]]
 - 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 259]]
-- 2 edges to [[_COMMUNITY_Community 277]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 163]]
 - 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 255]]
-- 2 edges to [[_COMMUNITY_Community 228]]
-- 2 edges to [[_COMMUNITY_Community 190]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 347]]
-- 1 edge to [[_COMMUNITY_Community 233]]
-- 1 edge to [[_COMMUNITY_Community 309]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 217]]
 - 1 edge to [[_COMMUNITY_Community 242]]
-- 1 edge to [[_COMMUNITY_Community 352]]
+- 1 edge to [[_COMMUNITY_Community 258]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 263]]
+- 1 edge to [[_COMMUNITY_Community 316]]
+- 1 edge to [[_COMMUNITY_Community 369]]
 - 1 edge to [[_COMMUNITY_Community 321]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 332]]
+- 1 edge to [[_COMMUNITY_Community 342]]
 - 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 202]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 368]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 356]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 140]]
 
 ## Top bridge nodes
-- [[cmath]] - degree 100, connects to 45 communities
-- [[algorithm]] - degree 102, connects to 44 communities
-- [[program.h]] - degree 45, connects to 13 communities
+- [[algorithm]] - degree 102, connects to 42 communities
+- [[cmath]] - degree 100, connects to 41 communities
+- [[vector_124]] - degree 109, connects to 22 communities
+- [[utility]] - degree 36, connects to 19 communities
 - [[face_set.h]] - degree 43, connects to 13 communities
-- [[brep_support.h]] - degree 52, connects to 12 communities

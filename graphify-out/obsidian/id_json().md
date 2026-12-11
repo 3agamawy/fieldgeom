@@ -25,7 +25,7 @@ std::string id_json(std::uint64_t id) { return "{\"id\":" + std::to_string(id) +
 - [[dot-add()_18]] - `calls` [EXTRACTED]
 - [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[uint64_t_5]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[uint64_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

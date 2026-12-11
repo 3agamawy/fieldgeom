@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 238"
-location: "L51"
+community: "Community 128"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_128
 ---
 
 # file
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:51)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:116)
 
 ```cpp
-  std::string file;
+  FileInfo file;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_128

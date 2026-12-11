@@ -34,12 +34,12 @@ in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fie
 - [[PatchSolver]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_28]] - `defines` [EXTRACTED]
-- [[hi_1]] - `defines` [EXTRACTED]
-- [[lo_1]] - `defines` [EXTRACTED]
+- [[hi_2]] - `defines` [EXTRACTED]
+- [[lo_2]] - `defines` [EXTRACTED]
 - [[normal_1]] - `defines` [EXTRACTED]
 - [[side_9]] - `defines` [EXTRACTED]
-- [[u_4]] - `defines` [EXTRACTED]
-- [[v_6]] - `defines` [EXTRACTED]
+- [[u_3]] - `defines` [EXTRACTED]
+- [[v_5]] - `defines` [EXTRACTED]
 - [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

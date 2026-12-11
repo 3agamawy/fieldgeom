@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | L2 | **The kinds of feature are a fixed catalogue of 27**, and each says how its named faces must show on the finished part: somewhere, all the way round its axis, or nowhere (an opening). A kind that is not in the catalogue is refused. `base` and `other` are for what is no standard feature | A state can only be worked out against a stated rule. A new kind is one more line | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:198](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:198)
+Open in VS Code: [docs/DECISIONS.md:200](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:200)
 <!-- context:end -->
 
 ## Connections

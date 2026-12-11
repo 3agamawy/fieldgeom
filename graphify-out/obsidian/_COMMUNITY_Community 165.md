@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 17
 ---
 
 # Community 165
 
-**Members:** 8 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XEdge]] - code - tests/reader_test.cpp
-- [[curve_7]] - code - tests/reader_test.cpp
-- [[id_7]] - code - tests/reader_test.cpp
-- [[same_1]] - code - tests/reader_test.cpp
-- [[t0_2]] - code - tests/reader_test.cpp
-- [[t1_2]] - code - tests/reader_test.cpp
-- [[v0_1]] - code - tests/reader_test.cpp
-- [[v1_1]] - code - tests/reader_test.cpp
+- [[2. Local-frame float32 precision guard]] - document - docs/ROADMAP.md
+- [[20, first part. Shapes written in Python]] - document - docs/ROADMAP.md
+- [[3. Directed rounding behind a trait, and Linux CI]] - document - docs/ROADMAP.md
+- [[4. Seam-free, coordinate-invariant canonical primitives]] - document - docs/ROADMAP.md
+- [[5. `.shape.json` frozen as a flat, versioned wire format]] - document - docs/ROADMAP.md
+- [[6. Field certification apart from process data and trajectory kinematics]] - document - docs/ROADMAP.md
+- [[7. Repository onboarding and reproducibility]] - document - docs/ROADMAP.md
+- [[Gate 1]] - document - docs/ROADMAP.md
+- [[Gate S1]] - document - docs/ROADMAP.md
+- [[P0. Foundation]] - document - docs/ROADMAP.md
+- [[P1. STEP reader, with a first view (build step 1)]] - document - docs/ROADMAP.md
+- [[P3. GPU evaluation (build steps 4 and 5)]] - document - docs/ROADMAP.md
+- [[P4. The web viewer]] - document - docs/ROADMAP.md
+- [[P5. Freeform faces]] - document - docs/ROADMAP.md
+- [[P6. Hardening on real files]] - document - docs/ROADMAP.md
+- [[Phase 1 STEP in, distance-field engine, see it]] - document - docs/ROADMAP.md
+- [[View. The view, finished (build step 3)]] - document - docs/ROADMAP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +40,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 292]]
 
 ## Top bridge nodes
-- [[XEdge]] - degree 10, connects to 3 communities
+- [[Phase 1 STEP in, distance-field engine, see it]] - degree 19, connects to 2 communities

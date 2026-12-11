@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 309"
+community: "Community 217"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_217
 ---
 
 # overlap
@@ -24,4 +24,4 @@ in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:94](vscode://file/C:/Use
 ## Connections
 - [[FaceSetOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_217

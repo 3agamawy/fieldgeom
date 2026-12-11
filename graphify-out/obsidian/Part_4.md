@@ -28,10 +28,10 @@ struct Part {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[everything()]] - `references` [EXTRACTED]
-- [[graph_4]] - `defines` [EXTRACTED]
+- [[graph_3]] - `defines` [EXTRACTED]
 - [[part_of()_1]] - `references` [EXTRACTED]
 - [[parts()]] - `references` [EXTRACTED]
-- [[root_6]] - `defines` [EXTRACTED]
+- [[root_5]] - `defines` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_254

@@ -21,7 +21,7 @@ Where its members come from:
 - [[filter]] - code - bench/harness.h
 - [[help]] - code - bench/harness.cpp
 - [[list_2]] - code - bench/harness.h
-- [[options_1]] - code - bench/harness.cpp
+- [[options_2]] - code - bench/harness.cpp
 - [[out_path]] - code - bench/harness.h
 - [[parse_arguments()]] - code - bench/harness.cpp
 - [[repetitions]] - code - bench/harness.h

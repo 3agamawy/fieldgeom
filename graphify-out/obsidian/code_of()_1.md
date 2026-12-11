@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 259"
+community: "Community 41"
 location: "L367"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_41
 ---
 
 # code_of()
@@ -34,10 +34,10 @@ std::string code_of(const Model& m, Counter& counter, const Frame3& frame, bool 
 ## Connections
 - [[Counter]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_19]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[fingerprint_code()]] - `calls` [INFERRED]
-- [[string_68]] - `references` [EXTRACTED]
+- [[string_90]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Community_41

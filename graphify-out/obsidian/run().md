@@ -30,7 +30,7 @@ const run = async (code) => {
 - [[choose()]] - `calls` [EXTRACTED]
 - [[gpuShares()]] - `calls` [EXTRACTED]
 - [[press()]] - `calls` [EXTRACTED]
-- [[readout()]] - `calls` [EXTRACTED]
+- [[readout()_1]] - `calls` [EXTRACTED]
 - [[send()]] - `calls` [EXTRACTED]
 - [[spot()]] - `calls` [EXTRACTED]
 - [[times()_1]] - `calls` [EXTRACTED]

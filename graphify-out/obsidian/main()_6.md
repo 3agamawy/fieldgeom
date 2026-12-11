@@ -1,12 +1,12 @@
 ---
-source_file: "bench/main.cpp"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 304"
-location: "L77"
+community: "Community 199"
+location: "L1865"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/Community_199
 ---
 
 # main()
@@ -14,23 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[benchmain.cpp]] · [bench/main.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/main.cpp:77)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1865](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1865)
 
-```cpp
-int main(int argc, char** argv) {
-  fg::bench::Registry registry;
-  // Benchmarks are added here, one registry.add(...) call each.
-  registry.add("p2.probe.bracket", [](fg::bench::Context& c) { probe_model(c, "bracket.stp"); });
-  registry.add("p2.probe.assembly",
-               [](fg::bench::Context& c) { probe_model(c, "assembly_nauo.stp"); });
-  return fg::bench::run(registry, argc, argv);
-}
+```python
+def main(argv):
+    if len(argv) != 2:
+        sys.exit('usage: gen_step_fixtures.py <output directory>')
+    os.makedirs(argv[1], exist_ok=True)
+    out = Out(argv[1])
+    write_parts(out)
+    write_assembly(out, 'assembly_nauo.stp', 'nauo')
+    write_assembly(out, 'assembly_mapped.stp', 'mapped')
+    write_assembly(out, 'assembly_swapped.stp', 'nauo', swapped=True)
+    write_assembly(out, 'assembly_cycle.stp', 'nauo', cycle=True)
+    out.finish()
+    print('%d files written to %s' % (out.count, argv[1]))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_2]] - `calls` [INFERRED]
-- [[benchmain.cpp]] - `contains` [EXTRACTED]
-- [[probe_model()]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [INFERRED]
+- [[Out]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[os]] - `calls` [EXTRACTED]
+- [[sys]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_304
+#graphify/code #graphify/EXTRACTED #community/Community_199

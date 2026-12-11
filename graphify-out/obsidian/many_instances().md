@@ -30,7 +30,7 @@ std::string many_instances(int count) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_30]] - `calls` [EXTRACTED]
+- [[TEST()_31]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[string_100]] - `references` [EXTRACTED]
 

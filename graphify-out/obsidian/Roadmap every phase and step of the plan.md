@@ -18,7 +18,7 @@ tags:
 > **Roadmap: every phase and step of the plan**
 >
 > **Status on 2026-12-10.** Phase 1 is built up to P6. Next come the open points of P6, then steps #1
-> to #7, then the owner's review of Phase 1 (Gate 1). Nothing of Phases 1.5 to 4 is started.
+> to #7 with the first part of #20, then the owner's review of Phase 1 (Gate 1). Nothing of Phases 1.5 to 4 is started.
 >
 > This page is the one plan of the project, in the order it is built. It holds two kinds of steps,
 > and they are steps of the same plan:
@@ -73,10 +73,10 @@ tags:
 > | #3 | Directed rounding behind a trait, and Linux CI | planned. Built today: outward rounding by `nextafter` on the processor |
 > | #4 | Seam-free canonical primitives | planned. Built today: fingerprints that ignore seams, position and orientation |
 > | #5 | `.shape.json` frozen as a wire format | planned. Built today: the shape file, version 1, deterministic |
+> | #20, first part | Shapes written in Python, saved as `.shape.json` | planned. Built today: Python loads parts and runs simulations |
 > | #6 | Field certification apart from process data and motion | planned. Built today: the layering of the modules, checked in the build |
-> | #7 | Onboarding and reproducibility | planned. Built today: build scripts, generated test models, example shape files |
 >
-> *… 734 more lines in the source.*
+> *… 761 more lines in the source.*
 
 Open in VS Code: [docs/ROADMAP.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:1)
 <!-- context:end -->

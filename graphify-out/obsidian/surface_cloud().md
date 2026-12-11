@@ -69,7 +69,7 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[SurfaceCloud]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [INFERRED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[has_kind()]] - `calls` [EXTRACTED]
 - [[patches()]] - `calls` [INFERRED]
@@ -77,7 +77,7 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[plain_field()]] - `calls` [EXTRACTED]
 - [[plain_value()]] - `calls` [EXTRACTED]
 - [[rect()]] - `calls` [INFERRED]
-- [[rotate()_1]] - `calls` [INFERRED]
+- [[rotate()]] - `calls` [INFERRED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 183"
+community: "Community 187"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_183
+  - community/Community_187
 ---
 
 # F4: PatchId.face of an imported solid is the index of the face in the part's model
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | R4 | **B-spline curves of edges are read as data, for drawing and measuring only.** The edge stays "not exact yet" with a warning until P5 | The edge view and the bounding box need them now. Nothing in the field model depends on them yet | Cheap |
+> | R2 | **A part is one group of representations that describe the same shape.** Placements come from the relationship between two representations or from a mapped item, whichever the file uses | Both assembly mechanisms give the same tree. Tested on generated files of both kinds | Moderate |
 
 Open in VS Code: [docs/DECISIONS.md:148](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:148)
 <!-- context:end -->
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:148](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[PatchInfo]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_183
+#graphify/rationale #graphify/INFERRED #community/Community_187

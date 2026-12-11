@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/report.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 50"
-location: "L29"
+community: "Community 48"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_48
 ---
 
 # solids
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.h]] · [include/fieldgeom/io/report.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:29)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:450)
 
 ```cpp
-  std::vector<std::vector<brep::Extent>> solids;  // [part][solid], in the part's own frame
+  std::vector<One> solids;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `defines` [EXTRACTED]
+- [[Group_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_48

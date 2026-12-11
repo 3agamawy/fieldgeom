@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 317"
+community: "Community 81"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_81
 ---
 
 # gen_step_fixtures.py
@@ -1952,7 +1952,7 @@ converting that file to millimetres.
 - [[bracket_solid()]] - `contains` [EXTRACTED]
 - [[check_solid()]] - `contains` [EXTRACTED]
 - [[circle_as_spline()]] - `contains` [EXTRACTED]
-- [[compose()]] - `contains` [EXTRACTED]
+- [[compose()_1]] - `contains` [EXTRACTED]
 - [[cone_apex_solid()]] - `contains` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `contains` [EXTRACTED]
 - [[cross()_5]] - `contains` [EXTRACTED]
@@ -1976,7 +1976,7 @@ converting that file to millimetres.
 - [[frustum_solid()]] - `contains` [EXTRACTED]
 - [[hx()]] - `contains` [EXTRACTED]
 - [[inverse()_1]] - `contains` [EXTRACTED]
-- [[main()_7]] - `contains` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
 - [[make_frame()_1]] - `contains` [EXTRACTED]
 - [[math]] - `imports` [EXTRACTED]
 - [[mul()]] - `contains` [EXTRACTED]
@@ -1987,7 +1987,7 @@ converting that file to millimetres.
 - [[point_line_distance()]] - `contains` [EXTRACTED]
 - [[real()]] - `contains` [EXTRACTED]
 - [[reversed_loop()]] - `contains` [EXTRACTED]
-- [[rotate()]] - `contains` [EXTRACTED]
+- [[rotate()_1]] - `contains` [EXTRACTED]
 - [[rounded_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[scaled()]] - `contains` [EXTRACTED]
 - [[shell_stats()]] - `contains` [EXTRACTED]
@@ -2000,7 +2000,7 @@ converting that file to millimetres.
 - [[sub()]] - `contains` [EXTRACTED]
 - [[surf_project()]] - `contains` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
-- [[to_world()_1]] - `contains` [EXTRACTED]
+- [[to_world()_2]] - `contains` [EXTRACTED]
 - [[torus_piece_solid()]] - `contains` [EXTRACTED]
 - [[torus_solid()]] - `contains` [EXTRACTED]
 - [[tw()]] - `contains` [EXTRACTED]
@@ -2011,4 +2011,4 @@ converting that file to millimetres.
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_81

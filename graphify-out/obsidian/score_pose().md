@@ -69,7 +69,7 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
 - [[Later]] - `references` [EXTRACTED]
 - [[Placed_3]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
-- [[View_4]] - `references` [EXTRACTED]
+- [[View_5]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[from_box()]] - `calls` [INFERRED]
 - [[full_score()]] - `calls` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 28"
+community: "Community 288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_288
 ---
 
 # uint32_t
@@ -17,13 +17,20 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_10]] - `references` [EXTRACTED]
-- [[dot-both()]] - `references` [EXTRACTED]
-- [[dot-clear_around()]] - `references` [EXTRACTED]
-- [[dot-clear_of()]] - `references` [EXTRACTED]
-- [[dot-find_pairs()]] - `references` [EXTRACTED]
-- [[dot-plate()]] - `references` [EXTRACTED]
-- [[dot-point()_1]] - `references` [EXTRACTED]
-- [[Surface_1]] - `references` [EXTRACTED]
+- [[Answer_1]] - `references` [EXTRACTED]
+- [[Foot_1]] - `references` [EXTRACTED]
+- [[Near_1]] - `references` [EXTRACTED]
+- [[Plain]] - `references` [EXTRACTED]
+- [[Slot]] - `references` [EXTRACTED]
+- [[Step]] - `references` [EXTRACTED]
+- [[View_1]] - `references` [EXTRACTED]
+- [[beside()]] - `references` [EXTRACTED]
+- [[beyond()]] - `references` [EXTRACTED]
+- [[in_space()]] - `references` [EXTRACTED]
+- [[map_cell()]] - `references` [EXTRACTED]
+- [[map_end()]] - `references` [EXTRACTED]
+- [[read()]] - `references` [EXTRACTED]
+- [[step_at()]] - `references` [EXTRACTED]
+- [[within()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_288

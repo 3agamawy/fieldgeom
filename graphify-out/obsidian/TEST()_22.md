@@ -29,7 +29,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[Ray_1]] - `references` [EXTRACTED]
 - [[StartsInsideAndInAHollow]] - `references` [EXTRACTED]
 - [[box()_2]] - `calls` [EXTRACTED]
-- [[formula_10]] - `calls` [EXTRACTED]
+- [[formula_11]] - `calls` [EXTRACTED]
 - [[known()]] - `calls` [EXTRACTED]
 - [[load()_1]] - `calls` [EXTRACTED]
 - [[normal_6]] - `calls` [INFERRED]

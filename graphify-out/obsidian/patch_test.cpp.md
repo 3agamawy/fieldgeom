@@ -1320,7 +1320,7 @@ Opening comment:
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[brute()]] - `contains` [EXTRACTED]
-- [[by_definition()]] - `contains` [EXTRACTED]
+- [[by_definition()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]

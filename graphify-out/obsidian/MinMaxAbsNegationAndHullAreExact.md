@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 65"
+community: "Community 37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_37
 ---
 
 # MinMaxAbsNegationAndHullAreExact
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_32]] - `references` [EXTRACTED]
+- [[TEST()_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_37

@@ -93,7 +93,7 @@ Usage (from the repository root, with the project .venv):
 - [[A project-local .venv holding pypdf, ignored by git]] - `references` [INFERRED]
 - [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - `rationale_for` [EXTRACTED]
 - [[argparse]] - `imports` [EXTRACTED]
-- [[main()_9]] - `contains` [EXTRACTED]
+- [[main()_10]] - `contains` [EXTRACTED]
 - [[pathlib]] - `imports` [EXTRACTED]
 - [[pypdf]] - `imports_from` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]

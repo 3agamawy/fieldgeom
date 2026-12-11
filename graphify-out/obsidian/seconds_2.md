@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 299"
+community: "Community 69"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_69
 ---
 
 # seconds
@@ -26,4 +26,4 @@ in [[table.h]] · [include/fieldgeom/boundary/table.h:30](vscode://file/C:/Users
 ## Connections
 - [[Table]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_69

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 48"
-location: "L450"
+community: "Community 280"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_280
 ---
 
 # solids
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:450)
+in [[cli.cpp]] · [apps/fg/cli.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:109)
 
 ```cpp
-  std::vector<One> solids;
+  std::string note;    // what was left out, or why it failed
+  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group_2]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_280

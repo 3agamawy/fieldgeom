@@ -20,8 +20,8 @@ tags:
 > them stand in Phase 4 and are in section 2 below: #21 (derivatives by parameter, and boundary
 > integrals) and #22 (meshes with a certified tolerance, and selective STEP export). A step of
 > Phase 1.5 meets this page as well: #9 (scan read-outs by status, and coverage per face) prepares
-> Q5.3. Step #22 goes against one line of section 2 below, and that is asked back as question C8 in
-> `docs/OPEN_QUESTIONS.md`.
+> Q5.3. Step #22 went against one line of section 2 below and against brief section 6. You confirmed
+> it the same day (`docs/DECISIONS.md`, U39), and both are changed.
 
 Open in VS Code: [docs/PRODUCT_ROADMAP.md:10](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:10)
 <!-- context:end -->

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/feature_test.cpp"
+source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 13"
-location: "L130"
+community: "Community 139"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_139
 ---
 
 # TEST()
@@ -14,48 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature_test.cpp]] · [tests/feature_test.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130)
+in [[eval_test.cpp]] · [tests/eval_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Features.TheCatalogueHasEveryStandardKindOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130): ------------------------------------------------------------------------------ the catalogue
-- [`Features.SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:180): ---------------------------------------------------------------------------- the shape file
-- [`Features.RecordsThatAreNotInOrderAreRefusedWithTheirReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:222)
-- [`History.ARefusedCommandChangesNothingAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:260): ----------------------------------------------------------------------- commands and history
-- [`History.UndoAndRedoGiveEveryRevisionBackByteForByte`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:303)
-- [`FeatureLayer.TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:343): ------------------------------------------------------------------- criterion 25: the hole test
-- [`FeatureLayer.AHoleThatBreaksOutOfTheBlockIsNeverCalledOk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:468): --------------------------------------------------- criterion 26: the hole that is too wide
-- [`FeatureLayer.AReferenceIsFoundByItsNameOrReportedNeverGuessed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:552)
-- [`FeatureLayer.EverySurfaceIsInAFeatureOrListedAsUnrecognised`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:679)
-- [`FeatureLayer.AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:762): A feature declared by hand on faces of an imported solid: the names resolve, a flat face is looked at with the field, and what cannot be looked at is said, not passed.
+- [`Eval.TheTapeAgreesWithAPlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
+- [`Eval.WhatAResultPromisesHoldsOnRandomBooleanScenes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:85): P2 criterion 3. A result may be vague, but it may not be wrong: the surface is never nearer than a result says, a certified distance is the distance, and the sign is the sign.
+- [`Eval.DeclaredClassesAreTrue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:155): P2 criterion 4. A side that the graph declares exact is exact with no help from the witness check, and a side declared a lower bound is at least that.
+- [`Eval.ACreaseIsNotClaimedExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:195): The known case where min/max is not the distance: outside the corner of an intersection.
+- [`Eval.TheBlockWithAHole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:224): P2 criterion 5, by hand.
+- [`Eval.UnionOfTwoSpheres`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:273)
+- [`Eval.OffsetsScaleAndComplement`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:309)
+- [`Eval.TouchingPartsReportABoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:355): P2 criterion 6: parts that touch tie, and a tie is never certified.
+- [`Eval.ABatchEqualsOnePointAtATimeForAnyNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:382)
+- [`Eval.RangesContainTheFieldOverABox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:410)
 <!-- context:end -->
 
 ## Connections
-- [[AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows]] - `references` [EXTRACTED]
-- [[AHoleThatBreaksOutOfTheBlockIsNeverCalledOk]] - `references` [EXTRACTED]
-- [[AReferenceIsFoundByItsNameOrReportedNeverGuessed]] - `references` [EXTRACTED]
-- [[ARefusedCommandChangesNothingAndSaysWhy]] - `references` [EXTRACTED]
-- [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - `references` [EXTRACTED]
-- [[FeatureLayer]] - `references` [EXTRACTED]
-- [[Features_1]] - `references` [EXTRACTED]
-- [[History]] - `references` [EXTRACTED]
-- [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[TheCatalogueHasEveryStandardKindOnce]] - `references` [EXTRACTED]
-- [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - `references` [EXTRACTED]
-- [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - `references` [EXTRACTED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
-- [[compiled()]] - `calls` [EXTRACTED]
-- [[count()]] - `calls` [INFERRED]
-- [[data()]] - `calls` [EXTRACTED]
-- [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[how]] - `calls` [INFERRED]
-- [[must()]] - `calls` [EXTRACTED]
-- [[plate_with_two_holes()]] - `calls` [EXTRACTED]
-- [[same_bits()]] - `calls` [EXTRACTED]
-- [[status_of()]] - `calls` [EXTRACTED]
-- [[stored()]] - `calls` [EXTRACTED]
-- [[text_of()]] - `calls` [EXTRACTED]
+- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - `references` [EXTRACTED]
+- [[ACreaseIsNotClaimedExact]] - `references` [EXTRACTED]
+- [[DeclaredClassesAreTrue]] - `references` [EXTRACTED]
+- [[Eval_1]] - `references` [EXTRACTED]
+- [[OffsetsScaleAndComplement]] - `references` [EXTRACTED]
+- [[RangesContainTheFieldOverABox]] - `references` [EXTRACTED]
+- [[TheBlockWithAHole]] - `references` [EXTRACTED]
+- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
+- [[TouchingPartsReportABoundOnly]] - `references` [EXTRACTED]
+- [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
+- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
+- [[changes_sign_near()]] - `calls` [INFERRED]
+- [[eval_test.cpp]] - `contains` [EXTRACTED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_scene()]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_139

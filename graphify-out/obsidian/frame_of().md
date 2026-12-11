@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 154"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_154
 ---
 
 # frame_of()
@@ -37,7 +37,7 @@ bool frame_of(const compile::Placement& place, Frame3& out) {
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-place()]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Placement_2]] - `references` [EXTRACTED]
+- [[Placement_3]] - `references` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_154

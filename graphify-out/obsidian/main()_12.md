@@ -1,12 +1,12 @@
 ---
-source_file: "bench/census.cpp"
+source_file: "tools/samples_census.py"
 type: "code"
-community: "Community 92"
-location: "L38"
+community: "Community 68"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_68
 ---
 
 # main()
@@ -14,95 +14,70 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[census.cpp]] · [bench/census.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:38)
+in [[samples_census.py]] · [tools/samples_census.py:18](vscode://file/C:/Users/3agamawy/fieldgeom/tools/samples_census.py:18)
 
-```cpp
-int main(int argc, char** argv) {
-  fg::api::EngineConfig config;
-  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
-  config.threads = std::min(8U, all > 4 ? all - 4 : 1U);
-  std::vector<std::string> files;
-  for (int i = 1; i < argc; ++i) {
-    const std::string arg = argv[i];
-    if (arg == "--overlap-check" && i + 1 < argc) {
-      const std::string way = argv[++i];
-      if (way != "all" && way != "freeform") {
-        std::fputs("--overlap-check takes all or freeform\n", stderr);
-        return 1;
-      }
-      config.overlap_check =
-          way == "all" ? fg::brep::OverlapCheck::All : fg::brep::OverlapCheck::Freeform;
-    } else if (arg == "--threads" && i + 1 < argc) {
-      config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[++i])));
-    } else if (arg == "--list" && i + 1 < argc) {
-      std::ifstream in(argv[++i]);
-      for (std::string line; std::getline(in, line);) {
-        if (!line.empty() && line.back() == '\r') line.pop_back();
-        if (!line.empty()) files.push_back(line);
-      }
-    } else if (!arg.empty() && arg[0] == '-') {
-      std::fputs(
-          "fg_census [--overlap-check all|freeform] [--threads n] [--list file] <file> ...\n",
-          stderr);
-      return 1;
-    } else {
-      files.push_back(arg);
-    }
-  }
-  const auto engine = fg::api::Engine::create(config);
-  std::map<std::string, Kind> kinds;
-  std::map<std::string, std::uint64_t> codes;  // files with each diagnostic code
-  int failed = 0;
-  for (std::size_t k = 0; k < files.size(); ++k) {
-    const Clock::time_point start = Clock::now();
-    const auto load = engine->load_file(files[k]);
-    const fg::api::JobState state = load->wait();
-    const double seconds = since(start);
-    if (state != fg::api::JobState::Succeeded) {
-      std::printf("file %zu | %s | failed | %.3f s | %s\n", k + 1, files[k].c_str(), seconds,
-                  load->failure().c_str());
-      ++failed;
-      continue;
-    }
-    const auto scene = load->scene();
-    std::size_t faces = 0;
-    std::size_t crossing = 0;
-    std::size_t freeform = 0;
-    for (const fg::api::SceneSolid& s : scene->solids) {
-      faces += s.set->info().faces;
-      crossing += s.set->info().crossing ? 1 : 0;
-      freeform += s.set->info().freeform != 0 ? 1 : 0;
-    }
-    std::map<std::string, int> here;
-    for (const fg::Diagnostic& d : scene->diagnostics.items()) {
-      here[d.code] += 1;
-      // Where the surface was found to pass through itself, to be checked (plans/P6.md, item 4).
-      if (d.code == "face_set.crossing") {
-        std::printf("crossing | file %zu | %s\n", k + 1, d.message.c_str());
-      }
-    }
-    for (const fg::Diagnostic& d : scene->import.diagnostics.items()) here[d.code] += 1;
-    std::string list;
-    for (const auto& [code, n] : here) {
-      codes[code] += 1;
-      list += " " + code + "=" + std::to_string(n);
-    }
-    for (const fg::io::CensusEntry& e : scene->import.census) {
-      Kind& kind = kinds[e.type];
-      kind.treatment = fg::io::to_string(e.treatment);
-      kind.files += 1;
-      kind.count += e.count;
-      kind.used += e.used;
-      kind.ignored += e.ignored;
-      kind.reported += e.reported;
-    }
-    std::printf(
+```python
+def main(argv):
+    if len(argv) < 3:
+        print(__doc__)
+        return 1
+    fg, files = os.path.abspath(argv[1]), argv[2:]
+    faces, edges = collections.Counter(), collections.Counter()
+    types = collections.Counter()      # type -> instances reported
+    in_files = collections.Counter()   # type -> files it was reported in
+    codes = collections.Counter()
+    code_files = collections.Counter()
+    totals = collections.Counter()
+    slowest = (0.0, '')
+    for path in files:
+        start = time.perf_counter()
+        run = subprocess.run([fg, 'inspect', path, '--json'], capture_output=True)
+        took = time.perf_counter() - start
+        slowest = max(slowest, (took, path))
+        if run.returncode not in (0, 2):
+            print('FAILED (exit %d): %s: %s' % (run.returncode, path,
+                                               run.stderr.decode('utf-8', 'replace').strip()))
+            totals['files that could not be read'] += 1
+            continue
+        report = json.loads(run.stdout.decode('utf-8'))
+        s = report['summary']
+        totals['files'] += 1
+        for key in ('parts', 'solids', 'solids_closed', 'faces', 'edges', 'faces_not_exact',
+                    'errors', 'warnings'):
+            totals[key] += s[key]
+        totals['files without a solid'] += 1 if s['solids'] == 0 else 0
+        totals['edges not measured'] += s['box']['edges_not_measured']
+        faces.update(s['faces_by_kind'])
+        edges.update(s['edges_by_kind'])
+        for c in report['census']:
+            if c['treatment'] in ('unsupported', 'unknown', 'deferred') and c['reported']:
+                name = '%s (%s)' % (c['type'], c['treatment'])
+                types[name] += c['reported']
+                in_files[name] += 1
+        for c in report['diagnostics']['by_code']:
+            codes[c['code']] += c['count']
+            code_files[c['code']] += 1
+
+    print('totals: ' + ', '.join('%d %s' % (v, k) for k, v in totals.items()))
+    for title, kinds in (('faces', faces), ('edges', edges)):
+        n = sum(kinds.values()) or 1
+        print('%s by kind: ' % title + ', '.join(
+            '%s %d (%.1f%%)' % (k, v, 100.0 * v / n) for k, v in kinds.most_common() if v))
+    print('slowest file: %.2f s for %s (the whole tool run, starting the program included)' % slowest)
+    print('reported instead of converted (instances, files):')
+    for name, n in types.most_common():
+        print('  %7d  %3d  %s' % (n, in_files[name], name))
+    print('diagnostics (count, files):')
+    for code, n in codes.most_common():
+        print('  %7d  %3d  %s' % (n, code_files[code], code))
+    return 0
 ```
-*… 20 more lines: [bench/census.cpp:38-137](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:38)*
 <!-- context:end -->
 
 ## Connections
-- [[census.cpp]] - `contains` [EXTRACTED]
-- [[since()_7]] - `calls` [EXTRACTED]
+- [[collections]] - `calls` [EXTRACTED]
+- [[samples_census.py]] - `contains` [EXTRACTED]
+- [[subprocess]] - `calls` [EXTRACTED]
+- [[time]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_68

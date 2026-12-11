@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 28"
-location: "L35"
+community: "Community 288"
+location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_288
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:35)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:484](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:484)
 
 ```cpp
-  std::uint32_t face = 0;
+  std::uint32_t face;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `defines` [EXTRACTED]
+- [[Near_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_288

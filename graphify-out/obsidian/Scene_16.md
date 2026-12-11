@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 236"
+community: "Community 217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_217
 ---
 
 # Scene
@@ -17,6 +17,13 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Loaded_1]] - `references` [EXTRACTED]
+- [[dot-Builder()_1]] - `references` [EXTRACTED]
+- [[Builder_4]] - `references` [EXTRACTED]
+- [[build_scene()]] - `references` [EXTRACTED]
+- [[changed()]] - `references` [EXTRACTED]
+- [[describe()_1]] - `references` [EXTRACTED]
+- [[path_text()]] - `references` [EXTRACTED]
+- [[resources()]] - `references` [EXTRACTED]
+- [[shape_scene()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Community_217

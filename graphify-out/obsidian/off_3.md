@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 258"
-location: "L94"
+community: "Community 210"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_210
 ---
 
 # off
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:94)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:83)
 
 ```cpp
-  R len;  // of a line
-  R fat;  // a link: it and its edge are within this of the segment between its ends
-  R off;  // a link: how far its edge may be off
+    double off = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveT]] - `defines` [EXTRACTED]
+- [[Range_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_210

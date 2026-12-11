@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 149"
+community: "Community 239"
 location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_239
 ---
 
 # Reader::diag()
@@ -35,11 +35,11 @@ void Reader::diag(Severity s, std::string_view code, Inst i, std::string message
 ## Connections
 - [[dot-type_text()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [INFERRED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_239

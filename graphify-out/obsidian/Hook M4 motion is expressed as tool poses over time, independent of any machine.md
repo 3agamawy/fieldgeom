@@ -19,7 +19,7 @@ tags:
 > |---|---|---|
 > | C4 | A strategy is a function from (target faces, stock, tool, parameters, job context) to a toolpath, registered by name | Q2.3 |
 
-Open in VS Code: [docs/PRODUCT_ROADMAP.md:130](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:130)
+Open in VS Code: [docs/PRODUCT_ROADMAP.md:131](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:131)
 <!-- context:end -->
 
 ## Connections

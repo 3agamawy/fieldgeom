@@ -68,7 +68,7 @@ bool visit(const Assembly& assembly, std::uint64_t max_nodes,
 
 ## Connections
 - [[Assembly]] - `references` [EXTRACTED]
-- [[compose()_1]] - `calls` [INFERRED]
+- [[compose()]] - `calls` [INFERRED]
 - [[function_9]] - `references` [EXTRACTED]
 - [[importer.cpp]] - `contains` [EXTRACTED]
 - [[measure()]] - `calls` [INFERRED]

@@ -18,7 +18,7 @@ tags:
 > 7. LEGAL / LICENSING
 > Do not let legal or patent concerns steer design. If you notice one, tell me in one line in chat, keep working, and keep it out of the repo, commits and docs. Keep the spatial structure and swept-volume method behind interfaces so they are cheap to change. Ask me first before copying third-party code or documents, or relying on a dependency whose license would constrain us. This will ship as a pro …
 
-Open in VS Code: [docs/PROJECT_BRIEF.md:91](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJECT_BRIEF.md:91)
+Open in VS Code: [docs/PROJECT_BRIEF.md:92](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJECT_BRIEF.md:92)
 <!-- context:end -->
 
 ## Connections

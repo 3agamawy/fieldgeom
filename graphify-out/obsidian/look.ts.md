@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 4"
+community: "Community 107"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_107
 ---
 
 # look.ts
@@ -256,13 +256,13 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_2]] - `contains` [EXTRACTED]
+- [[BOUND_1]] - `contains` [EXTRACTED]
 - [[Branch]] - `contains` [EXTRACTED]
 - [[CAP]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `imports` [EXTRACTED]
 - [[HUE_GLSL]] - `contains` [EXTRACTED]
 - [[Hidden]] - `contains` [EXTRACTED]
-- [[INSIDE_1]] - `contains` [EXTRACTED]
+- [[INSIDE_2]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `imports` [EXTRACTED]
 - [[LESS_1]] - `contains` [EXTRACTED]
 - [[MORE_1]] - `contains` [EXTRACTED]
@@ -287,12 +287,12 @@ Opening comment:
 - [[hue()]] - `contains` [EXTRACTED]
 - [[isOff()]] - `contains` [EXTRACTED]
 - [[look.test.ts]] - `imports_from` [EXTRACTED]
-- [[mm()_1]] - `contains` [EXTRACTED]
+- [[mm()]] - `contains` [EXTRACTED]
 - [[niceStep()]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports_from` [EXTRACTED]
 - [[partlyOff()]] - `contains` [EXTRACTED]
 - [[plane()]] - `contains` [EXTRACTED]
-- [[point()_2]] - `contains` [EXTRACTED]
+- [[point()]] - `contains` [EXTRACTED]
 - [[readPoint()]] - `contains` [EXTRACTED]
 - [[seamLine()]] - `contains` [EXTRACTED]
 - [[switchGroup()]] - `contains` [EXTRACTED]
@@ -301,4 +301,4 @@ Opening comment:
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_107

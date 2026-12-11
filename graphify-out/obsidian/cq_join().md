@@ -26,6 +26,6 @@ def cq_join(kind, shapes):
 ## Connections
 - [[prep()]] - `indirect_call` [INFERRED]
 - [[race.py]] - `contains` [EXTRACTED]
-- [[run()_6]] - `indirect_call` [INFERRED]
+- [[run()_8]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_68

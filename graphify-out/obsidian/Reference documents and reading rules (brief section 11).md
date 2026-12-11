@@ -23,7 +23,7 @@ tags:
 > You may add up to 15 more papers you find yourself, marked "added by Claude", from open sources only. Search specifically for: closest point and distance to trimmed NURBS and analytic surfaces; signed distance from B-reps (pseudo-normals, winding numbers); GPU BVH distance queries; STEP/B-rep robustness issues; implicit/field-based CAD (blends, feature-preserving meshing, mass properties of implic …
 > Never copy text or figures from any paper into code or docs.
 
-Open in VS Code: [docs/PROJECT_BRIEF.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJECT_BRIEF.md:129)
+Open in VS Code: [docs/PROJECT_BRIEF.md:130](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJECT_BRIEF.md:130)
 <!-- context:end -->
 
 ## Connections

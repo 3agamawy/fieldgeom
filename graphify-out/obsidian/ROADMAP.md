@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ROADMAP.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md) · 794 lines
+File [docs/ROADMAP.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md) · 821 lines
 
 Recent commits:
 
+- 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
 - 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 
@@ -26,7 +27,7 @@ Recent commits:
 #### Roadmap: every phase and step of the plan
 
 **Status on 2026-12-10.** Phase 1 is built up to P6. Next come the open points of P6, then steps #1
-to #7, then the owner's review of Phase 1 (Gate 1). Nothing of Phases 1.5 to 4 is started.
+to #7 with the first part of #20, then the owner's review of Phase 1 (Gate 1). Nothing of Phases 1.5 to 4 is started.
 
 This page is the one plan of the project, in the order it is built. It holds two kinds of steps,
 and they are steps of the same plan:
@@ -81,6 +82,7 @@ does not bring them back).
 | #3 | Directed rounding behind a trait, and Linux CI | planned. Built today: outward rounding by `nextafter` on the processor |
 | #4 | Seam-free canonical primitives | planned. Built today: fingerprints that ignore seams, position and orientation |
 | #5 | `.shape.json` frozen as a wire format | planned. Built today: the shape file, version 1, deterministic |
+| #20, first part | Shapes written in Python, saved as `.shape.json` | planned. Built today: Python loads parts and runs simulations |
 | #6 | Field certification apart from process data and motion | planned. Built today: the layering of the modules, checked in the build |
 | #7 | Onboarding and reproducibility | planned. Built today: build scripts, generated test models, example shape files |
 | Gate 1 | The owner's review of Phase 1 | after #7 |
@@ -99,7 +101,7 @@ does not bring them back).
 | C4 | Simple toolpath generators | planned |
 | #15 | Cutter offsets by support functions | planned |
 | #16 | Integrals with bounds | planned |
-| #17 | Tools that do not spin, and force per flute | planned. The force half waits for the owner's word (C8) |
+| #17 | Tools that do not spin, and force per flute | planned |
 | Gate G1 | Thesis check: the GPU against the processor at equal error | planned |
 | **Phase 3** | **Deeper engine** | **planned** |
 | M4 | Continuous 5-axis swept volumes | planned |
@@ -108,7 +110,7 @@ does not bring them back).
 | M5 | Curve tracing as field intersection, and 3D constant engagement | planned |
 | M6 | Accessibility and sequencing | planned |
 | M7 | CAD modelling layer | planned. Built today: the feature layer of P2 |
-| #20 | Python authoring layer | planned. Built today: Python loads parts and runs simulations |
+| #20, the rest | Python authoring layer: sub-assemblies, constraints, bindings to processes | planned. Its first part runs in Phase 1, after #5 |
 | **Phase 4** | **The CAD/CAM product, built last** | **plan only** |
 | Q1 | CAD application | planned |
 | Q2 | CAM application | planned |
@@ -116,7 +118,7 @@ does not bring them back).
 | Q4 | Drawings and 2D import | planned |
 | Q5 | Inspection (CMM) | planned. Built today: a scan compared with the part, in the viewer |
 | #21 | Derivatives by parameter, boundary integrals | planned. Built today: named parameters, many versions in one call |
-| #22 | Meshes with a certified tolerance, selective STEP export | planned. Built today: display meshes checked against the field. STEP export waits for the owner's word (C8) |
+| #22 | Meshes with a certified tolerance, selective STEP export | planned. Built today: display meshes checked against the field |
 
 **The order.** In Phase 1 it is the order that was built. In the later phases it follows what each
 step needs, and it is confirmed with the owner when the phase starts.
@@ -330,7 +332,7 @@ the owner is in [[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], B17.
   coordinates and never through inverse trigonometric functions
   ([[docsARCHITECTURE|ARCHITECTURE.md]], section 6.4). The fingerprint of a part ignores seams, the
   order in the file and its unit, and stays the same when the part is moved or turned: all four of
-  its marks pass (reports/FINGERPRINT.md (`docs/reports/FINGERPRINT.md`);
+  its marks pass ([[FINGERPRINT_5|reports/FINGERPRINT.md]];
   [[docsDECISIONS|DECISIONS.md]], G21 to G24). In STEP input the seams are those the file writes, and
   the reader handles them case by case. One such case gave 31 wrong sides on a public file before
   it was fixed (E9).
@@ -357,6 +359,25 @@ the owner is in [[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], B17.
   `schema_version` is a change of format. Status lives in the answers today
   (certified, bound-only, unknown). What the file itself should say about it, for example the
   distance class of each node, is decided in the step's spec.
+
+###### #20, first part. Shapes written in Python
+
+- **Goes with:** #5, and P2, parts 2b and 2c.
+- **Moved here by the owner on 2026-12-10** ([[docsDECISIONS|DECISIONS.md]], U40). The step was
+  listed whole at the end of Phase 3. Its first part runs here, so that the format frozen in #5 is
+  tried by a real user while a change is still cheap. The rest stays in Phase 3.
+- **Planned / Roadmap (Modelled, not yet measured):** a shape is written in Python as functions:
+  the basic shapes the format already accepts, joined, cut and moved, with named parameters. The
+  script saves a `.shape.json` that the engine reads like any other. Profiles and revolves follow
+  when #5 accepts them. Blends wait for M7.
+- **Implemented & Measured:** the Python package loads parts, asks distances and runs simulations
+  ([[SIMULATE|reports/SIMULATE.md]]). It does not write shapes. A shape file is written
+  by hand or by a tool.
+- **How it would be checked (proposal):** the same script gives the same bytes on every run. A
+  shape written in Python and the same shape written by hand give the same file and the same
+  fingerprint. A parameter changed in the script changes the shape as expected.
+- **Open:** whether the Python layer writes the file itself or calls the engine to write it, which
+  decides where the format lives. Settled in the step's spec.
 
 ###### #6. Field certification apart from process data and trajectory kinematics
 
@@ -391,7 +412,7 @@ the owner is in [[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], B17.
 ###### Gate 1
 
 The owner's review of Phase 1. By the brief it follows P6. Since 2026-12-10 it also follows steps
-#1 to #7 (U36). Nothing of Phase 1.5 or of Phase 2 starts before the owner approves Phase 1.
+#1 to #7 (U36) and the first part of #20 (U40). Nothing of Phase 1.5 or of Phase 2 starts before the owner approves Phase 1.
 
 ##### Phase 1.5: live surface without a mesh, inspection and DFM
 
@@ -621,10 +642,15 @@ the machine runs it, and integrals with bounds.
   probes, broaching, and the oriented retract of a boring bar (`G76`, `G87`). It is also used for
   integrals of one flute against the stock over one revolution, which give the cutting force
   `F(t)`, the deflection of thin walls and chatter.
-- **Beyond the brief:** the second half is cutting physics. Brief section 6 lists force and wear
-  physics as not planned, and U29 of 2026-12-07 keeps them out "for now". It is in the plan as
-  the owner's later word and is asked back before anything starts
-  ([[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], C8).
+- **Confirmed by the owner on 2026-12-10** ([[docsDECISIONS|DECISIONS.md]], U39): the second half is
+  cutting physics. Brief section 6 listed force and wear physics as not planned, and U29 of
+  2026-12-07 kept them out "for now". Force, wall deflection and chatter are planned now, in this
+  step, and the brief's line was changed. Wear physics stays out.
+- **Open (our note):** the force half cannot be checked by geometry alone. A force model needs
+  cutting coefficients for each material and tool, and chatter needs to know how tool and machine
+  vibrate. Both come from measurements on a real machine, so the pass marks of this half need data
+  from the owner. What the simulation of Phase 2 keeps for it is how much material the tool is in
+  ([[docsARCHITECTURE|ARCHITECTURE.md]], "Engagement").
 
 ###### Gate G1. Thesis check
 
@@ -641,7 +667,8 @@ the machine runs it, and integrals with bounds.
 ##### Phase 3: deeper engine
 
 Nothing of it is started. By the brief its steps run in the order M4, M5, M6, M7. The three steps
-added on 2026-12-10 stand where they are needed: #18 and #19 before M5, #20 with M7.
+added on 2026-12-10 stand where they are needed: #18 and #19 before M5, the rest of #20 with M7. The first part of #20 runs in Phase 1, after #5
+(U40).
 
 ###### M4. Continuous 5-axis swept volumes
 
@@ -702,9 +729,9 @@ added on 2026-12-10 stand where they are needed: #18 and #19 before M5, #20 with
   shape file, with named faces, datums, a state for every feature and edits as commands with undo
   (criteria 25 to 29, [[reportsP2|reports/P2.md]]).
 
-###### #20. Composable Python layer: geometry as code
+###### #20, the rest. Composable Python layer: geometry as code
 
-- **Goes with:** M7.
+- **Goes with:** M7. Its first part, shapes written in Python, runs in Phase 1 after #5 (U40).
 - **Planned / Roadmap (Modelled, not yet measured):** `python/` grows into an authoring layer with
   reusable sub-assemblies, constraints on parameters and bindings to processes. It compiles
   deterministically to the `.shape.json` of #5.
@@ -784,11 +811,11 @@ inside this phase is set when it is planned. #21 and #22 were added on 2026-12-1
   what is beyond its tolerance is drawn striped and counted ([[docsDECISIONS|DECISIONS.md]], V3). The
   engine reads STL and writes neither meshes for export nor STEP. For a design it already works out
   a read-only table of faces, edges and corners (U33).
-- **Beyond the brief:** section 6 lists STEP export as not planned, and
-  [[docsPRODUCT_ROADMAP|PRODUCT_ROADMAP.md]] says a design cannot leave as STEP. This step changes
-  that for Phase 4 and is asked back before anything starts
-  ([[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], C8). The rule against a B-rep modelling kernel is not
-  touched: nothing is modelled on the loops, they are written and forgotten.
+- **Confirmed by the owner on 2026-12-10** ([[docsDECISIONS|DECISIONS.md]], U39): brief section 6
+  listed STEP export as not planned, and [[docsPRODUCT_ROADMAP|PRODUCT_ROADMAP.md]] said a design
+  cannot leave as STEP. This step changes that for Phase 4, and the brief's line was changed. The
+  rule against a B-rep modelling kernel is not touched: nothing is modelled on the loops, they are
+  written and forgotten.
 - **How it would be checked (proposal):** the bound of a mesh is certified by the field in both
   directions. An exported STEP file, read back by our own reader, gives the same field within the
   stated bound, and an outside kernel reads it in tests.
@@ -800,10 +827,11 @@ more than the brief or an earlier decision did, and how each point stands.
 
 | Point | The brief or an earlier decision | The added step | Standing |
 |---|---|---|---|
-| STEP export | Brief section 6: not planned at all. [[docsPRODUCT_ROADMAP\|PRODUCT_ROADMAP.md]], section 2. [[docsOPEN_QUESTIONS\|OPEN_QUESTIONS.md]], C2 | #22: selective analytic STEP export in Phase 4 | Taken as the owner's later word. Asked back in C8 |
-| Cutting force, deflection, chatter | Brief section 6: force and wear physics not planned. U29: out for now, can be added later | #17: force per flute, thin-wall deflection and chatter in Phase 2 | Asked back in C8 |
+| STEP export | Brief section 6: not planned at all. [[docsPRODUCT_ROADMAP\|PRODUCT_ROADMAP.md]], section 2. [[docsOPEN_QUESTIONS\|OPEN_QUESTIONS.md]], C2 | #22: selective analytic STEP export in Phase 4 | Confirmed by the owner on 2026-12-10 (U39). The brief's line is changed |
+| Cutting force, deflection, chatter | Brief section 6: force and wear physics not planned. U29: out for now, can be added later | #17: force per flute, thin-wall deflection and chatter in Phase 2 | Confirmed by the owner on 2026-12-10 (U39). The brief's line is changed. Wear stays out |
 | A phase between Gate 1 and Phase 2 | Brief section 5: Phase 2 follows Gate 1 | Phase 1.5, #8 to #12 | New |
 | Steps #1 to #7 before Gate 1 | Brief section 9: Gate 1 follows P6 | #1 to #7 run in Phase 1 | Decided by the owner on 2026-12-10 (U36) |
+| First part of #20 before Gate 1 | Brief section 9: Gate 1 follows P6 | Shapes written in Python, after #5 | Decided by the owner on 2026-12-10 (U40) |
 | Gate G1 | Brief section 5: after C4 | Listed after #13 to #17, at the end of Phase 2 | Asked in B17 |
 | A licence | U13: no licence yet | #7: an explicit `LICENSE` | Set aside by the owner on 2026-12-10 (U37, C9) |
 | Linux and CI | T2: MSVC and clang-cl on Windows | #3: a headless Linux preset and CI | New |
@@ -822,7 +850,7 @@ smoothed step, and neural weights in the kernel.
 ## Connections
 - [[DESIGNS]] - `references` [EXTRACTED]
 - [[FINGERPRINT_5]] - `references` [EXTRACTED]
-- [[FORMULA_14]] - `references` [EXTRACTED]
+- [[FORMULA_15]] - `references` [EXTRACTED]
 - [[FREEFORM_2]] - `references` [EXTRACTED]
 - [[FREEFORM_GPU]] - `references` [EXTRACTED]
 - [[RACE]] - `references` [EXTRACTED]

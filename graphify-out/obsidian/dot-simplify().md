@@ -62,7 +62,7 @@ tags:
 - [[dot-stray()]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
 - [[Sample_2]] - `references` [EXTRACTED]
-- [[size_t_47]] - `references` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[size_t_50]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

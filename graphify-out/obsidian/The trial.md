@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/FREEFORM_GPU.md"
 type: "document"
-community: "Community 351"
+community: "Community 84"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_351
+  - community/Community_84
 ---
 
 # The trial
@@ -85,4 +85,4 @@ Open in VS Code: [docs/specs/FREEFORM_GPU.md:14](vscode://file/C:/Users/3agamawy
 - [[Freeform faces on the GPU]] - `contains` [EXTRACTED]
 - [[Result, 2026-12-08]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_351
+#graphify/document #graphify/EXTRACTED #community/Community_84

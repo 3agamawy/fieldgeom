@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 9"
+community: "Community 47"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_47
 ---
 
 # Plan first; ask about forks that are expensive to undo
@@ -15,7 +15,7 @@ tags:
 ## Context
 
 > [!quote] [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]
-> - Plan first. Ask me about any fork that is expensive to undo.
+> 8. WORKING AGREEMENTS
 
 Open in VS Code: [docs/PROJECT_BRIEF.md:95](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJECT_BRIEF.md:95)
 <!-- context:end -->
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:95](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/Community_47

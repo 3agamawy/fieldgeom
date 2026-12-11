@@ -1,12 +1,12 @@
 ---
 source_file: "docs/plans/VIEWER_FIXES.md"
 type: "document"
-community: "Community 287"
+community: "Community 72"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_287
+  - community/Community_72
 ---
 
 # Rules for the run
@@ -80,6 +80,6 @@ Open in VS Code: [docs/plans/VIEWER_FIXES.md:11](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Commands]] - `contains` [EXTRACTED]
 - [[Plan the eleven fixes from the test of the web viewer]] - `contains` [EXTRACTED]
-- [[The table after each item]] - `contains` [EXTRACTED]
+- [[The table after each item_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_287
+#graphify/document #graphify/EXTRACTED #community/Community_72

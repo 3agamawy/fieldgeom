@@ -54,7 +54,7 @@ void plane_cylinder(const Carrier& p, const Carrier& c, const Box3& where,
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[meet()_1]] - `calls` [EXTRACTED]
-- [[place()_4]] - `calls` [EXTRACTED]
+- [[place()_3]] - `calls` [EXTRACTED]
 - [[unit()_6]] - `calls` [EXTRACTED]
 - [[vector_114]] - `references` [EXTRACTED]
 

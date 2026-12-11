@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-id()_1]] - `references` [EXTRACTED]
-- [[Reader]] - `references` [EXTRACTED]
+- [[pair_key()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

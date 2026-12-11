@@ -81,7 +81,7 @@ struct Quick {
 - [[Formula_3]] - `references` [EXTRACTED]
 - [[asked]] - `defines` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
-- [[exact_3]] - `defines` [EXTRACTED]
+- [[exact_4]] - `defines` [EXTRACTED]
 - [[exact_by_edges]] - `defines` [EXTRACTED]
 - [[formula_4]] - `defines` [EXTRACTED]
 - [[map_11]] - `defines` [EXTRACTED]
@@ -89,8 +89,8 @@ struct Quick {
 - [[other_bits]] - `defines` [EXTRACTED]
 - [[side_12]] - `defines` [EXTRACTED]
 - [[size_t_19]] - `references` [EXTRACTED]
-- [[vector_56]] - `references` [EXTRACTED]
-- [[with_edges_1]] - `defines` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
+- [[with_edges]] - `defines` [EXTRACTED]
 - [[wrong_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_195

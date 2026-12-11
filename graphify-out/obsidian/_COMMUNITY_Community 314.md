@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 4
 ---
 
 # Community 314
 
-**Members:** 8 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[21. Derivatives by parameter, and Reynolds transport boundary integrals]] - document - docs/ROADMAP.md
-- [[22. Meshes with a certified tolerance, and selective analytic STEP export]] - document - docs/ROADMAP.md
-- [[Phase 4 the CADCAM product, built last]] - document - docs/ROADMAP.md
-- [[Q1. CAD application]] - document - docs/ROADMAP.md
-- [[Q2. CAM application]] - document - docs/ROADMAP.md
-- [[Q3. Output post-processors and G-code]] - document - docs/ROADMAP.md
-- [[Q4. Drawings and import]] - document - docs/ROADMAP.md
-- [[Q5. Inspection (CMM)]] - document - docs/ROADMAP.md
+- [[dot-memory()_2]] - code - src/api/gpu_evaluator.h
+- [[dot-use()]] - code - src/api/gpu_evaluator.h
+- [[MemoryUse_3]] - code
+- [[MemoryUse_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 292]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[Phase 4 the CADCAM product, built last]] - degree 8, connects to 1 community
+- [[dot-use()]] - degree 4, connects to 2 communities
+- [[dot-memory()_2]] - degree 4, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 19
 ---
 
 # Community 119
 
-**Members:** 9 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-eval()_5]] - code - src/eval/reference.cpp
 - [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
+- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
 - [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
+- [[Sample_4]] - code
 - [[Sample_5]] - code
 - [[SliceRequest_2]] - code
+- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[every_solid]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
+- [[gradient_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[probe()]] - code - src/query/query.cpp
 - [[slice()]] - code - src/query/query.cpp
 - [[slice_points()]] - code - src/query/query.cpp
-- [[span_1]] - code
-- [[vector_10]] - code
+- [[span_3]] - code
+- [[uint32_t_9]] - code
+- [[vector_11]] - code
+- [[within_mm]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +42,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 
 ## Top bridge nodes
-- [[probe()]] - degree 8, connects to 4 communities
+- [[EvalOptions]] - degree 21, connects to 8 communities
+- [[dot-eval()_5]] - degree 6, connects to 4 communities
+- [[probe()]] - degree 8, connects to 3 communities
 - [[slice()]] - degree 7, connects to 2 communities
 - [[slice_points()]] - degree 5, connects to 2 communities

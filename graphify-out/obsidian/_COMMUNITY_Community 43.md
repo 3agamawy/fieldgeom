@@ -53,16 +53,16 @@ Where its members come from:
 - [[number()_7]] - code - tests/service_test.cpp
 - [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
-- [[size_t_41]] - code
+- [[size_t_44]] - code
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
 - [[string_92]] - code
 - [[testingTest]] - code
 - [[uint64_t_35]] - code
-- [[unique_ptr_15]] - code
+- [[unique_ptr_14]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_93]] - code
+- [[vector_91]] - code
 
 ## Live Query (requires Dataview plugin)
 

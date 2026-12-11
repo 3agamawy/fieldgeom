@@ -18,6 +18,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[View_2]] - `references` [EXTRACTED]
-- [[look()]] - `references` [EXTRACTED]
+- [[look()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_277

@@ -35,7 +35,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - `references` [EXTRACTED]
 - [[FootPointsAtSpecialPositions]] - `references` [EXTRACTED]
 - [[FootPointsOfTheFiveSurfaces]] - `references` [EXTRACTED]
-- [[Kernel_1]] - `references` [EXTRACTED]
+- [[Kernel]] - `references` [EXTRACTED]
 - [[NearestPointAtSpecialPositions]] - `references` [EXTRACTED]
 - [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - `references` [EXTRACTED]
 - [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]

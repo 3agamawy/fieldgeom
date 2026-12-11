@@ -55,9 +55,9 @@ struct Memory::Impl {
 - [[meets]] - `defines` [EXTRACTED]
 - [[mutex_13]] - `defines` [EXTRACTED]
 - [[mutex_7]] - `references` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
+- [[string_74]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 - [[unordered_map_3]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_278

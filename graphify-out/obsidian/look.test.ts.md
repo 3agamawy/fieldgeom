@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/look.test.ts"
 type: "code"
-community: "Community 4"
+community: "Community 107"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_107
 ---
 
 # look.test.ts
@@ -176,7 +176,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_2]] - `imports` [EXTRACTED]
+- [[BOUND_1]] - `imports` [EXTRACTED]
 - [[Hidden]] - `imports` [EXTRACTED]
 - [[Off]] - `imports` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
@@ -186,11 +186,11 @@ Recent commits:
 - [[hue()]] - `imports` [EXTRACTED]
 - [[isOff()]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
-- [[mm()_1]] - `imports` [EXTRACTED]
+- [[mm()]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `indirect_call` [INFERRED]
 - [[partlyOff()]] - `imports` [EXTRACTED]
 - [[plane()]] - `imports` [EXTRACTED]
-- [[point()_2]] - `imports` [EXTRACTED]
+- [[point()]] - `imports` [EXTRACTED]
 - [[readPoint()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
@@ -200,4 +200,4 @@ Recent commits:
 - [[tree()]] - `imports` [EXTRACTED]
 - [[unpack()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_107

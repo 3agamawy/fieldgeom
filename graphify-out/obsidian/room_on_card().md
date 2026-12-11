@@ -34,6 +34,6 @@ std::size_t room_on_card(std::uint64_t given) {
 - [[CardBudgetCardBudget()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[size_t_22]] - `references` [EXTRACTED]
-- [[uint64_t_16]] - `references` [EXTRACTED]
+- [[uint64_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

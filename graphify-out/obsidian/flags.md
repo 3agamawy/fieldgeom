@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 258"
+community: "Community 106"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_106
 ---
 
 # flags
@@ -24,4 +24,4 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:97](vscode://file/
 ## Connections
 - [[CurveT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_106

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 91"
-location: "L57"
+community: "Community 89"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_89
 ---
 
 # pieces
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:57)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:121](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:121)
 
-```cpp
-  // An edge on a B-spline curve, a hyperbola or a parabola: its pieces in Data::curves. Then
-  // `st` says nothing.
-  std::uint32_t pieces = kNoIndex;
+```text
+    std::vector<std::pair<CUmemGenericAllocationHandle, std::size_t>> pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PEdge]] - `defines` [EXTRACTED]
+- [[Range_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_89

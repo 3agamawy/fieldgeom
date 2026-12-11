@@ -16,27 +16,27 @@ Where its members come from:
 ## Members
 - [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - code
 - [[AlongAFaceAndNonsense]] - code
-- [[Arc_2]] - code - src/brep/trim.cpp
-- [[Formula_9]] - code - tests/ray_test.cpp
+- [[Arc_3]] - code - src/brep/trim.cpp
+- [[Formula_10]] - code - tests/ray_test.cpp
 - [[Kind_1]] - code - src/brep/trim.cpp
 - [[Known]] - code - tests/ray_test.cpp
 - [[Ray_1]] - code - src/brep/trim.cpp
 - [[Rim]] - code - src/brep/trim.cpp
 - [[Ruling]] - code - src/brep/trim.cpp
-- [[Scene_20]] - code
+- [[Scene_21]] - code
 - [[StartsInsideAndInAHollow]] - code
 - [[TEST()_22]] - code - tests/ray_test.cpp
 - [[Tube_2]] - code - src/brep/trim.cpp
 - [[box()_2]] - code - tests/ray_test.cpp
 - [[centre_6]] - code - tests/ray_test.cpp
-- [[file_2]] - code - tests/ray_test.cpp
-- [[formula_10]] - code - tests/ray_test.cpp
+- [[file_3]] - code - tests/ray_test.cpp
+- [[formula_11]] - code - tests/ray_test.cpp
 - [[known()]] - code - tests/ray_test.cpp
 - [[load()_1]] - code - tests/ray_test.cpp
 - [[reach_4]] - code - tests/ray_test.cpp
-- [[shared_ptr_25]] - code
-- [[string_81]] - code
-- [[vector_82]] - code
+- [[shared_ptr_24]] - code
+- [[string_83]] - code
+- [[vector_80]] - code
 - [[walk()]] - code - tests/ray_test.cpp
 
 ## Live Query (requires Dataview plugin)

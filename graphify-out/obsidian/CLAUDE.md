@@ -1,11 +1,11 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 9"
+community: "Community 47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_47
 ---
 
 # CLAUDE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 129 lines
+File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 131 lines
 
 Recent commits:
 
+- 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
 - 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
@@ -26,7 +27,7 @@ Recent commits:
 - 2026-12-03 · `1d5665071` · Update tasks, decisions and open questions for GATE 0
 - 2026-12-03 · `ce9bb12c7` · Adopt project brief v2 (STEP first) and archive the earlier versions
 - 2026-12-03 · `453721db7` · Record M0 outcome and update the task list
-- 2026-12-03 · `a54bf796f` · Add project brief, CLAUDE.md and task list
+- and 1 earlier
 
 ### Full text
 
@@ -50,16 +51,17 @@ are in `docs/TASKS.md`.
   and check that it is correct.
 - Phase 2 (cuts, items C1 to C4) starts only after the user approves Phase 1.
 - Out of scope until their phase: cutting, toolpaths and machining simulation (Phase 2), everything
-  in Phase 4. Not planned at all: STEP export, B-rep modeling operations, a B-rep kernel, force and
-  wear physics, error compensation, controller firmware.
+  in Phase 4. Not planned at all: B-rep modeling operations, a B-rep kernel, wear physics, error
+  compensation, controller firmware. STEP export and force physics were on that list until the
+  user's word of 2026-12-10 (`docs/DECISIONS.md`, U39). They are planned now, each in its phase:
+  selective STEP export as step #22 (Phase 4), and cutting force, wall deflection and chatter as
+  the second half of step #17 (Phase 2).
 - The plan in full, every phase and step in one sequence, is in `docs/ROADMAP.md`: the brief's
   steps (P, C, M, Q and the gates) and the 22 steps the user added on 2026-12-10, #1 to #22
   (`docs/DECISIONS.md`, U34). The added steps are part of the one plan, never a track beside it:
   an addition goes into the list, table or section that already exists, at its place (U38). They
-  are planned only: no step starts without its pass criteria confirmed. Step #22 (STEP export) and
-  the second half of step #17 (cutting force) go against the "not planned at all" line above.
-  Build nothing of them until the user confirms in so many words (`docs/OPEN_QUESTIONS.md`, C8).
-  The approaches ruled out with them are in `docs/DECISIONS.md`, X1 to X8.
+  are planned only: no step starts without its pass criteria confirmed. The approaches ruled out
+  with them are in `docs/DECISIONS.md`, X1 to X8.
 
 ##### Decisions already made (brief section 2)
 
@@ -119,7 +121,8 @@ are in `docs/TASKS.md`.
 - After that approval, P1 to P6 run in order without waiting between items. Stop only when a pass
   criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6). By the user's
   word of 2026-12-10, steps #1 to #7 of the plan (`docs/ROADMAP.md`) also run before GATE 1
-  (`docs/DECISIONS.md`, U36), each with its pass criteria confirmed first.
+  (`docs/DECISIONS.md`, U36), each with its pass criteria confirmed first. So does the first part
+  of #20, shapes written in Python, right after #5 (U40).
 - Each stop ends with a summary of at most 15 lines: what exists, what the reading changed, and the
   questions.
 
@@ -178,4 +181,4 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[docsTASKS]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_47

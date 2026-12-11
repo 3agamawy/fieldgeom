@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 271"
+community: "Community 147"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_147
 ---
 
 # V
@@ -39,7 +39,7 @@ struct V {
 - [[length()_1]] - `references` [EXTRACTED]
 - [[longest()]] - `references` [EXTRACTED]
 - [[most_of()]] - `references` [EXTRACTED]
-- [[moved()]] - `references` [EXTRACTED]
+- [[moved()_1]] - `references` [EXTRACTED]
 - [[off_at()]] - `references` [EXTRACTED]
 - [[out_of()]] - `references` [EXTRACTED]
 - [[outline()]] - `references` [EXTRACTED]
@@ -50,8 +50,8 @@ struct V {
 - [[times()_3]] - `references` [EXTRACTED]
 - [[to_edge()]] - `references` [EXTRACTED]
 - [[wedge()]] - `references` [EXTRACTED]
-- [[x_14]] - `defines` [EXTRACTED]
-- [[y_11]] - `defines` [EXTRACTED]
-- [[z_12]] - `defines` [EXTRACTED]
+- [[x_9]] - `defines` [EXTRACTED]
+- [[y_9]] - `defines` [EXTRACTED]
+- [[z_9]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_147

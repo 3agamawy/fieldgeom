@@ -33,7 +33,7 @@ std::size_t table_bytes(const brep::brick::Tables& t) {
 
 ## Connections
 - [[dot-in_parts()]] - `calls` [EXTRACTED]
-- [[Tables_4]] - `references` [EXTRACTED]
+- [[Tables_3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[size_t_22]] - `references` [EXTRACTED]
 

@@ -28,7 +28,7 @@ tags:
 ## Connections
 - [[Diagnostics]] - `contains` [EXTRACTED]
 - [[Diagnosticsby_code()]] - `references` [EXTRACTED]
-- [[code_1]] - `defines` [EXTRACTED]
+- [[code_3]] - `defines` [EXTRACTED]
 - [[kept_3]] - `defines` [EXTRACTED]
 - [[string_13]] - `references` [EXTRACTED]
 - [[total]] - `defines` [EXTRACTED]

@@ -90,14 +90,14 @@ bool measure(const fg::brep::FaceSet& set, const fg::trial::Part& part,
 ## Connections
 - [[FaceSet_20]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Part_14]] - `references` [EXTRACTED]
+- [[Part_19]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Query]] - `references` [EXTRACTED]
 - [[Settings_1]] - `references` [EXTRACTED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
 - [[nearest()_2]] - `calls` [EXTRACTED]
-- [[run()_8]] - `calls` [EXTRACTED]
+- [[run()_4]] - `calls` [EXTRACTED]
 - [[timed()_1]] - `calls` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[vector_121]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

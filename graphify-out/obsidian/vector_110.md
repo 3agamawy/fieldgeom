@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_65
 ---
 
 # vector
@@ -17,6 +17,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[some_points()]] - `references` [EXTRACTED]
+- [[dot-copy()_4]] - `references` [EXTRACTED]
+- [[dot-put()_4]] - `references` [EXTRACTED]
+- [[dot-ready()]] - `references` [EXTRACTED]
+- [[dot-score()_1]] - `references` [EXTRACTED]
+- [[dot-stand()]] - `references` [EXTRACTED]
+- [[BrickEnginejoin()]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
+- [[Range_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_65

@@ -34,8 +34,8 @@ class Registry {
 - [[Benchmark]] - `references` [EXTRACTED]
 - [[benchmarks_]] - `defines` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `references` [EXTRACTED]
+- [[run()_5]] - `references` [EXTRACTED]
 - [[run_benchmarks()]] - `references` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_256

@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 552 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 553 lines
 
 Recent commits:
 
+- 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
 - 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-10 · `7d8a50b7c` · bench: fg_face_work counts the work of a drawing by kind of face; open question A11
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
-- 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
-- and 24 earlier
+- and 25 earlier
 
 ### Full text
 
@@ -381,7 +381,8 @@ A first idea for the choice itself, not agreed: run the search with the fixture 
 alone, which is the best that any fixture allows for room around the tool, and compare the two on
 the faces the setup cuts. A small gap: the fixture stays. A large one: change it, the cheapest
 change first, by what the user puts first. Whether a fixture holds the part (vibration, stability)
-cannot be judged without cutting physics (U29). Until then the limits on clamping come from the
+cannot be judged without cutting physics (U29). Cutting force is planned since 2026-12-10, as the
+second half of step #17 in Phase 2 (U39). Until it is built the limits on clamping come from the
 user: judged by clearance alone, less fixture always looks better.
 
 **B15. Simulations that an AI can call. Done on 2026-12-08 (`reports/SIMULATE.md`).** A job in the
@@ -404,10 +405,11 @@ of the plan. What is open now:
 - **When steps #1 to #7 run. Answered on 2026-12-10: in Phase 1, before the gate** (`DECISIONS.md`,
   U36). I had recommended the Gate 1 review first. Within the seven, my proposal is #1 and #5
   first, because the binary form of an identity and the shape file are the two contracts that
-  everything later will depend on. #2, #3, #4, #6 and #7 can follow in any order.
+  everything later will depend on. #2, #3, #4, #6 and #7 can follow in any order. **On 2026-12-10 you moved the first part of #20,
+  shapes written in Python, to right after #5** (`DECISIONS.md`, U40).
 - **Where the added steps stand among the brief's steps in Phases 2 to 4.** You gave the phase of
   each. Inside a phase I ordered them by what each needs (`ROADMAP.md`, "All steps in order"):
-  C1, C2, C3, #13, #14, C4, #15, #16, #17 in Phase 2; M4, #18, #19, M5, M6, M7, #20 in Phase 3; Q1
+  C1, C2, C3, #13, #14, C4, #15, #16, #17 in Phase 2; M4, #18, #19, M5, M6, M7, the rest of #20 in Phase 3; Q1
   to Q5, #21, #22 in Phase 4. This is a proposal. It costs nothing to change until a phase starts,
   and it is confirmed with you then.
 - **Gate G1.** The brief places the thesis check right after C4. I have listed it at the end of
@@ -451,18 +453,20 @@ of the plan. What is open now:
 - Recommendation: keep all four possible, build nothing specific to any in Phase 1, decide after
   GATE 1 with measurements.
 
-**C2. No STEP export in the product.** The brief rules out STEP export and a B-rep kernel. A design
-made in the Phase 4 CAD application can therefore leave it only as a mesh, a drawing or a toolpath.
-Local edits of imported geometry (move a face, remove a fillet) are also unavailable. Both follow
-from decisions already made. Recorded here so they are a choice and not a surprise. No action
-needed now.
+**C2. No STEP export in the product. Closed on 2026-12-10 for the export: it is planned** (step
+#22, `DECISIONS.md`, U39). Until then the brief ruled out STEP export and a B-rep kernel, so a
+design made in the Phase 4 CAD application could leave it only as a mesh, a drawing or a toolpath.
+What still holds: local edits of imported geometry (move a face, remove a fillet) are unavailable,
+because the B-rep kernel stays ruled out. Recorded here so it is a choice and not a surprise. No
+action needed now.
 
 - Seen on 2026-12-06: a shape file can be rebuilt, node by node, in an outside kernel and written
   as STEP from there. A script did that for the RC chassis with CadQuery (Open CASCADE), outside
   the repo, and the two agreed at 20,000 points. A product route of that kind would change the
   brief's rule and is your decision, at the latest before Q1.
 - 2026-12-10: the plan now holds STEP export as step #22, which you added that day, written by the
-  engine itself and without an outside kernel. Whether that changes the brief's rule is question C8.
+  engine itself and without an outside kernel. You confirmed that it changes the brief's rule (C8,
+  U39).
 
 **C3. NanoVDB licence (the brief asked for a report before anything is built on it).** The OpenVDB
 repository, which contains NanoVDB, carries the Apache License 2.0, read from the repository on
@@ -497,25 +501,22 @@ was answered on 2026-12-07 (`DECISIONS.md`, U27 to U29).
 exports again, entity ids change. Whether faces can be matched by names in the file depends on the
 exporting system (question A2). I will report what your files contain after P6.
 
-**C8. Two of the steps you added on 2026-12-10 go against the brief. Please confirm each.** Brief
-section 6 says "Not planned at all: STEP export, B-rep modeling operations, a B-rep kernel, force
-and wear physics, error compensation, controller firmware". The 22 steps you added have both of
-these. I have written them into `ROADMAP.md` as you gave them and marked them there. Neither is
-started, and neither starts before you confirm it in so many words.
+**C8. Two of the steps you added on 2026-12-10 went against the brief. Answered that day: yes to
+both** (`DECISIONS.md`, U39). Brief section 6 said "Not planned at all: STEP export, B-rep modeling
+operations, a B-rep kernel, force and wear physics, error compensation, controller firmware", and
+the 22 steps you added had two of these.
 
-- **Step #22, selective analytic STEP export (Phase 4).** What it means: a design made here could
-  leave as a STEP file with real faces, where today it can leave only as a mesh, a drawing or a
-  toolpath (C2). The loops of the faces would be rebuilt when the file is written, by tracing where
-  fields meet (M5), and nothing is modelled on them, so the rule against a B-rep kernel is not
-  touched. If you say yes: brief section 6 and `PRODUCT_ROADMAP.md` are changed to say so, and C2 is
-  closed. If you say no: step #22 keeps only its meshes with a certified tolerance.
-- **Step #17, cutting force, deflection of thin walls and chatter (Phase 2).** On 2026-12-07 you
-  kept cutting physics out "for now" (`DECISIONS.md`, U29). The first half of step #17, tools that do
-  not spin (probes, broaching, oriented retracts), is geometry and fits the brief. The second half
-  is physics. If you say yes: brief section 6 loses "force and wear physics" and U29 is closed. If
-  you say no, or later: step #17 keeps its first half, and the plan of U29 stands, in which the
-  cutting simulation of Phase 2 keeps how much material the tool is in. A force model would start
-  from that.
+- **Step #22, selective analytic STEP export (Phase 4): planned.** A design made here can leave as
+  a STEP file with real faces, for the faces that have an exact analytic form. The outlines of the
+  faces are worked out when the file is written, by tracing where fields meet (M5), and nothing is
+  modelled on them, so the rule against a B-rep kernel is not touched. Brief section 6 and
+  `PRODUCT_ROADMAP.md` are changed, and C2 is closed.
+- **Step #17, cutting force, deflection of thin walls and chatter (Phase 2): planned.** The first
+  half of step #17, tools that do not spin (probes, broaching, oriented retracts), was never in
+  question. The second half is physics, which you had kept out "for now" on 2026-12-07
+  (`DECISIONS.md`, U29). Brief section 6 is changed: force physics is planned, wear physics is
+  still not. Still to come from you, when the step is specified: measurements from a real machine,
+  because a force model cannot be checked by geometry alone.
 
 **C9. A licence for the project (step #7).** The code has none (`DECISIONS.md`, U13; brief
 section 10, C5), and step #7 asks for an explicit `LICENSE`. Which one is your decision. Nothing is

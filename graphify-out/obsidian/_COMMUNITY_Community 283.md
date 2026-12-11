@@ -16,14 +16,14 @@ Where its members come from:
 ## Members
 - [[Crossing]] - code - include/fieldgeom/brep/bezier.h
 - [[Piece]] - code - include/fieldgeom/brep/bezier.h
-- [[at_20]] - code - include/fieldgeom/brep/bezier.h
-- [[box_14]] - code - include/fieldgeom/brep/bezier.h
+- [[at_22]] - code - include/fieldgeom/brep/bezier.h
+- [[box_16]] - code - include/fieldgeom/brep/bezier.h
 - [[certain_1]] - code - include/fieldgeom/brep/bezier.h
-- [[degree_2]] - code - include/fieldgeom/brep/bezier.h
-- [[first_9]] - code - include/fieldgeom/brep/bezier.h
+- [[degree_3]] - code - include/fieldgeom/brep/bezier.h
+- [[first_10]] - code - include/fieldgeom/brep/bezier.h
 - [[piece_9]] - code - include/fieldgeom/brep/bezier.h
 - [[rational]] - code - include/fieldgeom/brep/bezier.h
-- [[uint32_t_54]] - code
+- [[uint32_t_52]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -19,7 +19,7 @@ tags:
 > |---|---|---|
 > | P2 | Selections are stored in the project as lists of `PatchId`, not as screen state | Q2.3, Q4.2, Q5.1 |
 
-Open in VS Code: [docs/PRODUCT_ROADMAP.md:123](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:123)
+Open in VS Code: [docs/PRODUCT_ROADMAP.md:124](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:124)
 <!-- context:end -->
 
 ## Connections

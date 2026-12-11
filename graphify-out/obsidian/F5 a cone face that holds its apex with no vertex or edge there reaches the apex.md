@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F4 | **`PatchId.face` of an imported solid is the index of the face in the part's model** | One number for every solid and every use of the part, and it leads straight to the STEP entity | Moderate: selections will hold it |
 
-Open in VS Code: [docs/DECISIONS.md:162](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:162)
+Open in VS Code: [docs/DECISIONS.md:164](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:164)
 <!-- context:end -->
 
 ## Connections

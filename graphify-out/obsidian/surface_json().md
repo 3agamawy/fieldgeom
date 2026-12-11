@@ -99,7 +99,7 @@ void surface_json(const brep::Model& m, const brep::Face& face, const ToModel& t
 ## Connections
 - [[Face_20]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
+- [[Model_19]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
 - [[axis_json()]] - `calls` [EXTRACTED]
 - [[cone_ends()]] - `calls` [EXTRACTED]

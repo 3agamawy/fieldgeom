@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 277"
+community: "Community 329"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_329
 ---
 
 # evaluate()
@@ -41,6 +41,6 @@ __device__ Spot evaluate(const float3 (&c)[4][4], float s, float t) {
 ## Connections
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[look()]] - `calls` [EXTRACTED]
+- [[look()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_329

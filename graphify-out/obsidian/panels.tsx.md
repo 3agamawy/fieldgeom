@@ -226,7 +226,7 @@ Opening comment:
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[isOff()]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
-- [[mm()_1]] - `imports` [EXTRACTED]
+- [[mm()]] - `imports` [EXTRACTED]
 - [[partlyOff()]] - `imports` [EXTRACTED]
 - [[placesOf()]] - `contains` [EXTRACTED]
 - [[plural()]] - `contains` [EXTRACTED]

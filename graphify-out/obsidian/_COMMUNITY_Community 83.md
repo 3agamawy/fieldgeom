@@ -16,11 +16,11 @@ Where its members come from:
 ## Members
 - [[Extent]] - code - include/fieldgeom/brep/tessellate.h
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - rationale - docs/DECISIONS.md
-- [[Face_36]] - code
-- [[Model_30]] - code
+- [[Face_37]] - code
+- [[Model_31]] - code
 - [[Reach]] - code - include/fieldgeom/brep/tessellate.h
 - [[Solid_14]] - code
-- [[Surface_25]] - code
+- [[Surface_26]] - code
 - [[Transform_6]] - code
 - [[Two defects were found by the check on real files and fixed, each with a test of its own]] - concept - docs/reports/P2.md
 - [[arcs]] - code - include/fieldgeom/brep/tessellate.h
@@ -35,11 +35,11 @@ Where its members come from:
 - [[max_3]] - code - include/fieldgeom/brep/tessellate.h
 - [[merge()_1]] - code - src/brep/tessellate.cpp
 - [[min_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_19]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_20]] - code - include/fieldgeom/brep/tessellate.h
 - [[reach_of()_1]] - code - src/brep/tessellate.cpp
-- [[uint32_t_80]] - code
+- [[uint32_t_78]] - code
 - [[valid_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_118]] - code
+- [[vector_117]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,11 +53,10 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 343]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 153]]
 - 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 

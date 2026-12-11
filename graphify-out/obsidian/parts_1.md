@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 12"
-location: "L94"
+community: "Community 125"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_125
 ---
 
 # parts
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:94)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:106)
 
 ```cpp
-  std::vector<Box3> parts;  // freeform: boxes that together hold the face
+  std::uint64_t instances;  // 0: the text itself is damaged, so the count is not fixed
+  std::vector<XPart> parts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[XFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_125

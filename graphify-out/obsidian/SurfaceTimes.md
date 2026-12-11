@@ -34,10 +34,10 @@ struct SurfaceTimes {
 
 ## Connections
 - [[Surface_2]] - `references` [EXTRACTED]
-- [[check_2]] - `defines` [EXTRACTED]
+- [[check_3]] - `defines` [EXTRACTED]
 - [[corners_3]] - `defines` [EXTRACTED]
 - [[crossings]] - `defines` [EXTRACTED]
-- [[field_3]] - `defines` [EXTRACTED]
+- [[field_2]] - `defines` [EXTRACTED]
 - [[grow_1]] - `defines` [EXTRACTED]
 - [[rounds]] - `defines` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]

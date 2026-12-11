@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[18. Interval-valued gradients for topological certification]] - document - docs/ROADMAP.md
 - [[19. Exact Euclidean distance through Boolean cuts, by intersection-curve witnesses]] - document - docs/ROADMAP.md
-- [[20. Composable Python layer geometry as code]] - document - docs/ROADMAP.md
+- [[20, the rest. Composable Python layer geometry as code]] - document - docs/ROADMAP.md
 - [[M4. Continuous 5-axis swept volumes]] - document - docs/ROADMAP.md
 - [[M5. Curve tracing and 3D constant engagement]] - document - docs/ROADMAP.md
 - [[M6. Accessibility and sequencing]] - document - docs/ROADMAP.md
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 267]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 - 1 edge to [[_COMMUNITY_Community 292]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 217"
+community: "Community 179"
 location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_179
 ---
 
 # .check_triangles()
@@ -69,8 +69,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:800](vscode://file/C:/Users/3agamawy
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[size_4]] - `calls` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[size_3]] - `calls` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_179

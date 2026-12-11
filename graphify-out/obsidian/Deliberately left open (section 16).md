@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.3 Large models
-> - One mesh per part, drawn once per occurrence with its transform. A thousand identical bolts cost
->   one mesh.
-> - Meshes are extracted to a tolerance, coarse first and refined in the background as jobs, so a
->   large assembly is on screen early.
-> - Binary transfer, optional compression, downloads by content hash so the browser's own cache
->   works across sessions.
-> - Uploads are streamed to disk in chunks. The HTTP library's default limit on the size of a
->   request is raised deliberately, for uploads.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 15. What the reading changed, and what each source contributed
+> Sources for work that is planned and not built (Duff 1992, Knoll 2009, Roth 1982, Sharp and
+> Jacobson 2022, Müller 2022, Huang 2024, Fayolle and Maltsev 2025, Courter and Gradient Control
+> Laboratories) are in [[REFERENCES_1|REFERENCES.md]], with what is adopted from each and where
+> fieldgeom differs. Most of them have not been read by us yet, and that page says which.
+>
 
-Open in VS Code: [docs/ARCHITECTURE.md:1459](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1459)
+Open in VS Code: [docs/ARCHITECTURE.md:1656](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1656)
 <!-- context:end -->
 
 ## Connections

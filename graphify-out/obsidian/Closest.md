@@ -37,7 +37,7 @@ struct Closest {
 - [[Status_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_point()]] - `references` [EXTRACTED]
-- [[distance_1]] - `defines` [EXTRACTED]
+- [[distance]] - `defines` [EXTRACTED]
 - [[error_bound_1]] - `defines` [EXTRACTED]
 - [[found_3]] - `defines` [EXTRACTED]
 - [[patch_4]] - `defines` [EXTRACTED]

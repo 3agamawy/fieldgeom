@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 137"
+community: "Community 152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_152
 ---
 
 # Placement
@@ -17,6 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[frame_of()]] - `references` [EXTRACTED]
+- [[dot-world_box()]] - `references` [EXTRACTED]
+- [[finish_placement()]] - `references` [EXTRACTED]
+- [[to_own()]] - `references` [EXTRACTED]
+- [[to_world()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_152

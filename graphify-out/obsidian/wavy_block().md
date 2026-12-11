@@ -102,11 +102,11 @@ Model wavy_block(std::mt19937_64& rng, std::uint32_t degree, double wave, bool t
 <!-- context:end -->
 
 ## Connections
-- [[Model_25]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[TEST()_25]] - `calls` [EXTRACTED]
 - [[draw()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_10]] - `references` [EXTRACTED]
+- [[mt19937_64_11]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint32_t_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

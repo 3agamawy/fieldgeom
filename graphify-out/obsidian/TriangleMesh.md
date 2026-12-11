@@ -39,7 +39,7 @@ struct TriangleMesh {
 - [[stl.h]] - `contains` [EXTRACTED]
 - [[triangle()]] - `references` [EXTRACTED]
 - [[triangles]] - `defines` [EXTRACTED]
-- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 - [[vector_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

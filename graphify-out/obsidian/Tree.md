@@ -40,7 +40,7 @@ struct Tree {
 
 ## Connections
 - [[dot-Tree()]] - `method` [EXTRACTED]
-- [[Array_12]] - `references` [EXTRACTED]
+- [[Array_11]] - `references` [EXTRACTED]
 - [[Cell_6]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
@@ -52,7 +52,7 @@ struct Tree {
 - [[cells_4]] - `defines` [EXTRACTED]
 - [[grid_2]] - `defines` [EXTRACTED]
 - [[grid_level_1]] - `defines` [EXTRACTED]
-- [[grow()_2]] - `references` [EXTRACTED]
+- [[grow()_1]] - `references` [EXTRACTED]
 - [[lay_out()]] - `references` [EXTRACTED]
 - [[nodes_7]] - `defines` [EXTRACTED]
 - [[open_8]] - `defines` [EXTRACTED]

@@ -33,7 +33,7 @@ std::string key_of(const Curve& k) {
 - [[dot-stretches()]] - `calls` [EXTRACTED]
 - [[Curve_11]] - `references` [EXTRACTED]
 - [[add()_1]] - `calls` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
+- [[string_74]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_278

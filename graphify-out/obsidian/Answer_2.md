@@ -33,8 +33,8 @@ struct Answer {
 - [[lo_20]] - `defines` [EXTRACTED]
 - [[looks_1]] - `defines` [EXTRACTED]
 - [[open_6]] - `defines` [EXTRACTED]
-- [[side_17]] - `defines` [EXTRACTED]
+- [[side_18]] - `defines` [EXTRACTED]
 - [[uint16_t_2]] - `references` [EXTRACTED]
-- [[uint8_t_5]] - `references` [EXTRACTED]
+- [[uint8_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_331

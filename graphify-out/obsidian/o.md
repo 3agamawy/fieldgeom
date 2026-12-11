@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 111"
-location: "L510"
+community: "Community 106"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_106
 ---
 
 # o
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:510](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:510)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:86)
 
-```text
-  PoseScore o;
+```cpp
+  P<R> o;       // Line: its start. Circle: the centre. Point: the point
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Saved]] - `defines` [EXTRACTED]
+- [[CurveT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_106

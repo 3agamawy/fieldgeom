@@ -32,7 +32,7 @@ tags:
 >
 > Third-party components in use:
 
-Open in VS Code: [docs/DECISIONS.md:67](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:67)
+Open in VS Code: [docs/DECISIONS.md:69](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:69)
 <!-- context:end -->
 
 ## Connections

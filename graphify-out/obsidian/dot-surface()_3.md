@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 100"
+community: "Community 151"
 location: "L1227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_151
 ---
 
 # .surface()
@@ -69,6 +69,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1227](vscode://file/C:
 - [[dot-vec()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[is_freeform()]] - `calls` [INFERRED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_151

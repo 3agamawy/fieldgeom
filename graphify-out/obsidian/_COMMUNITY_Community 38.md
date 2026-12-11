@@ -39,12 +39,12 @@ Where its members come from:
 - [[most_bytes]] - code - apps/service/service.h
 - [[overlap_check_1]] - code - apps/service/service.h
 - [[port_1]] - code - apps/service/service.h
-- [[size_t_40]] - code
-- [[string_90]] - code
+- [[size_t_43]] - code
+- [[string_89]] - code
 - [[thread_3]] - code - apps/service/service.cpp
 - [[threads_4]] - code - apps/service/service.h
-- [[uint64_t_33]] - code
-- [[unique_ptr_13]] - code
+- [[uint64_t_32]] - code
+- [[unique_ptr_12]] - code
 - [[web_1]] - code - apps/service/service.h
 
 ## Live Query (requires Dataview plugin)
@@ -58,7 +58,7 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_Community 122]]
 - 11 edges to [[_COMMUNITY_Community 294]]
 - 5 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 
 ## Top bridge nodes
 - [[Config]] - degree 19, connects to 4 communities

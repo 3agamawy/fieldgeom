@@ -33,9 +33,9 @@ struct Truth {
 ## Connections
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[margin]] - `defines` [EXTRACTED]
-- [[nearest_6]] - `defines` [EXTRACTED]
+- [[nearest_7]] - `defines` [EXTRACTED]
 - [[second]] - `defines` [EXTRACTED]
-- [[size_t_51]] - `references` [EXTRACTED]
+- [[size_t_54]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
 - [[value_11]] - `defines` [EXTRACTED]
 

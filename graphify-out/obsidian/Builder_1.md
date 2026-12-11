@@ -141,7 +141,7 @@ class Builder {
 - [[cells__1]] - `defines` [EXTRACTED]
 - [[corners__1]] - `defines` [EXTRACTED]
 - [[edges__1]] - `defines` [EXTRACTED]
-- [[int64_t_2]] - `references` [EXTRACTED]
+- [[int64_t_3]] - `references` [EXTRACTED]
 - [[map_7]] - `references` [EXTRACTED]
 - [[memory_]] - `defines` [EXTRACTED]
 - [[pieces__3]] - `defines` [EXTRACTED]
@@ -149,7 +149,7 @@ class Builder {
 - [[threads__2]] - `defines` [EXTRACTED]
 - [[truth_]] - `defines` [EXTRACTED]
 - [[tuple]] - `references` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

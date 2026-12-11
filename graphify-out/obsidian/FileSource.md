@@ -50,7 +50,7 @@ class FileSource final : public ByteSource {
 - [[TEST()_34]] - `references` [EXTRACTED]
 - [[file_]] - `defines` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[string_52]] - `references` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_215

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 287
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Commands]] - document - docs/plans/VIEWER_FIXES.md
-- [[Plan the eleven fixes from the test of the web viewer]] - document - docs/plans/VIEWER_FIXES.md
-- [[Rules for the run_1]] - document - docs/plans/VIEWER_FIXES.md
-- [[The table after each item]] - document - docs/plans/VIEWER_FIXES.md
-- [[What to leave for the owner in the morning]] - document - docs/plans/VIEWER_FIXES.md
-- [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
+- [[Settings_1]] - code - bench/freeform_trial.cpp
+- [[check_2]] - code - bench/freeform_trial.cpp
+- [[points_12]] - code - bench/freeform_trial.cpp
+- [[size_t_37]] - code
+- [[timed()_1]] - code - bench/freeform_trial.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 210]]
 
 ## Top bridge nodes
-- [[Plan the eleven fixes from the test of the web viewer]] - degree 4, connects to 1 community
+- [[Settings_1]] - degree 6, connects to 3 communities
+- [[timed()_1]] - degree 4, connects to 3 communities
+- [[size_t_37]] - degree 3, connects to 1 community

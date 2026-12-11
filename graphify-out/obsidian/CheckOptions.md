@@ -33,10 +33,10 @@ struct CheckOptions {
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[imported_samples]] - `defines` [EXTRACTED]
 - [[sample_leaf()]] - `references` [EXTRACTED]
-- [[samples_2]] - `defines` [EXTRACTED]
+- [[samples_4]] - `defines` [EXTRACTED]
 - [[sectors_1]] - `defines` [EXTRACTED]
 - [[seed]] - `defines` [EXTRACTED]
-- [[uint32_t_60]] - `references` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_57]] - `references` [EXTRACTED]
+- [[uint64_t_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 172"
-location: "L79"
+community: "Community 131"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_131
 ---
 
 # shells
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:79)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:184](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:184)
 
 ```cpp
-  std::vector<XShell> shells;
+  std::vector<Shell> shells;  // the outer shell first
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XSolid]] - `defines` [EXTRACTED]
+- [[Solid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_131

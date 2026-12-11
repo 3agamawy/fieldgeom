@@ -82,7 +82,7 @@ Open in VS Code: [docs/reports/FORMULA.md:1](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[FORMULA_14]] - `contains` [EXTRACTED]
+- [[FORMULA_15]] - `contains` [EXTRACTED]
 - [[How it works]] - `contains` [EXTRACTED]
 - [[Simulated toolpaths]] - `contains` [EXTRACTED]
 - [[Single distances]] - `contains` [EXTRACTED]

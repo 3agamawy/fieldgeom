@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 9
 ---
 
 # Community 258
 
-**Members:** 16 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CurveT]] - code - include/fieldgeom/brep/brick_parts.h
-- [[err_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[fat_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[flags]] - code - include/fieldgeom/brep/brick_parts.h
-- [[hi_11]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_19]] - code - include/fieldgeom/brep/brick_parts.h
-- [[len]] - code - include/fieldgeom/brep/brick_parts.h
-- [[lo_12]] - code - include/fieldgeom/brep/brick_parts.h
-- [[n0]] - code - include/fieldgeom/brep/brick_parts.h
-- [[n1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[o_3]] - code - include/fieldgeom/brep/brick_parts.h
-- [[off_3]] - code - include/fieldgeom/brep/brick_parts.h
-- [[radius_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[v0_4]] - code - include/fieldgeom/brep/brick_parts.h
-- [[v1_4]] - code - include/fieldgeom/brep/brick_parts.h
-- [[z_10]] - code - include/fieldgeom/brep/brick_parts.h
+- [[Tally]] - code - src/feature/check.cpp
+- [[bound_only_1]] - code - src/feature/check.cpp
+- [[covered_1]] - code - src/feature/check.cpp
+- [[has_1]] - code - src/feature/check.cpp
+- [[samples_2]] - code - src/feature/check.cpp
+- [[shown_2]] - code - src/feature/check.cpp
+- [[shows_1]] - code - src/feature/check.cpp
+- [[uint8_t_5]] - code
+- [[unknown_5]] - code - src/feature/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,11 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 235]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 3 edges to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[CurveT]] - degree 25, connects to 5 communities
+- [[Tally]] - degree 12, connects to 2 communities

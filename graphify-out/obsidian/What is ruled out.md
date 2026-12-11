@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 292"
-location: "L788"
+location: "L815"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -23,7 +23,7 @@ tags:
 > tree, third derivatives of the field, hole checks by integrating curvature, voxel integrals with a
 > smoothed step, and neural weights in the kernel.
 
-Open in VS Code: [docs/ROADMAP.md:788](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:788)
+Open in VS Code: [docs/ROADMAP.md:815](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:815)
 <!-- context:end -->
 
 ## Connections

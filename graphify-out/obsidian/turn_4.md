@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 214"
-location: "L77"
+community: "Community 223"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_223
 ---
 
 # turn
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:77)
+in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h:25)
 
 ```cpp
-  float turn[12];  // world to own axes, by rows of four. Only where it is not upright
+  double turn[9];  // from the world to the solid's own frame: turn * p + move
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[Placed_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_223

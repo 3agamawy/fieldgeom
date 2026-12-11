@@ -116,8 +116,8 @@ class Checker {
 - [[options__1]] - `defines` [EXTRACTED]
 - [[program_]] - `defines` [EXTRACTED]
 - [[tallies_]] - `defines` [EXTRACTED]
-- [[uint32_t_61]] - `references` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
-- [[vector_84]] - `references` [EXTRACTED]
+- [[uint32_t_58]] - `references` [EXTRACTED]
+- [[uint64_t_31]] - `references` [EXTRACTED]
+- [[vector_83]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

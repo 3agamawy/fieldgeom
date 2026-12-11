@@ -14,6 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-PatchTracer()]] - code - src/brep/patch_trim.cpp
 - [[dot-add()_14]] - code - src/brep/patch_trim.cpp
 - [[dot-at_side()]] - code - src/brep/patch_trim.cpp
 - [[dot-follow()_1]] - code - src/brep/patch_trim.cpp
@@ -35,19 +36,18 @@ Where its members come from:
 - [[e_1]] - code - src/brep/patch_trim.cpp
 - [[f_1]] - code - src/brep/patch_trim.cpp
 - [[function_2]] - code
-- [[g_1]] - code - src/brep/patch_trim.cpp
+- [[g_2]] - code - src/brep/patch_trim.cpp
 - [[hi_]] - code - src/brep/patch_trim.cpp
 - [[lo_]] - code - src/brep/patch_trim.cpp
 - [[near_]] - code - src/brep/patch_trim.cpp
-- [[off_1]] - code - src/brep/patch_trim.cpp
+- [[off_2]] - code - src/brep/patch_trim.cpp
 - [[pieces__1]] - code - src/brep/patch_trim.cpp
 - [[point_]] - code - src/brep/patch_trim.cpp
 - [[samples_]] - code - src/brep/patch_trim.cpp
 - [[sense_]] - code - src/brep/patch_trim.cpp
-- [[span_5]] - code
-- [[steps_1]] - code - include/fieldgeom/brep/patch.h
+- [[steps]] - code - include/fieldgeom/brep/patch.h
 - [[t]] - code - src/brep/patch_trim.cpp
-- [[vector_31]] - code
+- [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,8 +63,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[dot-at_side()]] - degree 6, connects to 3 communities
 - [[dot-walk()_2]] - degree 11, connects to 2 communities
 - [[BoundaryRun]] - degree 8, connects to 2 communities
 - [[dot-settle()_2]] - degree 7, connects to 2 communities
+- [[dot-at_side()]] - degree 6, connects to 2 communities
 - [[PatchTracer]] - degree 27, connects to 1 community

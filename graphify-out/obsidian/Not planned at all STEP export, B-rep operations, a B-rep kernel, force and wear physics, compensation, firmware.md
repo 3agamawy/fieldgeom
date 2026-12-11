@@ -16,7 +16,8 @@ tags:
 
 > [!quote] [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]
 > 6. OUT OF SCOPE UNTIL THEIR PHASE
-> Cutting, toolpaths and machining simulation (Phase 2). Everything in Phase 4. Not planned at all: STEP export, B-rep modeling operations, a B-rep kernel, force and wear physics, error compensation, controller firmware.
+> Cutting, toolpaths and machining simulation (Phase 2). Everything in Phase 4. Not planned at all: B-rep modeling operations, a B-rep kernel, wear physics, error compensation, controller firmware.
+> Changed on 2026-12-10 on the owner's word ("yes to both", docs/DECISIONS.md, U39; section 12, paragraph e). Until then this list also named STEP export and force physics. Both are planned now and stay out of scope until their phase: selective STEP export of analytic faces in Phase 4 (step 22 of docs/ROADMAP.md), and cutting force, wall deflection and chatter in Phase 2 (the second half of step 17) …
 
 Open in VS Code: [docs/PROJECT_BRIEF.md:89](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJECT_BRIEF.md:89)
 <!-- context:end -->

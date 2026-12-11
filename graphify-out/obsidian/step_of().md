@@ -48,7 +48,7 @@ f::Step step_of(const Shape& s, const double* centre) {
 
 ## Connections
 - [[dot-leaf()_2]] - `calls` [EXTRACTED]
-- [[Shape_13]] - `references` [EXTRACTED]
+- [[Shape_15]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 

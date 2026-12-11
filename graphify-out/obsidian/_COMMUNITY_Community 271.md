@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 6
 ---
 
 # Community 271
 
-**Members:** 14 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Foot_1]] - code - include/fieldgeom/prim/formula.h
-- [[Near_1]] - code - include/fieldgeom/prim/formula.h
-- [[V]] - code - include/fieldgeom/prim/formula.h
-- [[at_19]] - code - include/fieldgeom/prim/formula.h
-- [[e_3]] - code - include/fieldgeom/prim/formula.h
-- [[face_17]] - code - include/fieldgeom/prim/formula.h
-- [[face_18]] - code - include/fieldgeom/prim/formula.h
-- [[hair]] - code - include/fieldgeom/prim/formula.h
-- [[out_6]] - code - include/fieldgeom/prim/formula.h
-- [[sum()]] - code - include/fieldgeom/prim/formula.h
-- [[to_3]] - code - include/fieldgeom/prim/formula.h
-- [[x_14]] - code - include/fieldgeom/prim/formula.h
-- [[y_11]] - code - include/fieldgeom/prim/formula.h
-- [[z_12]] - code - include/fieldgeom/prim/formula.h
+- [[dot-frame()]] - code - src/step/reader_impl.h
+- [[Context_3]] - code
+- [[Context_4]] - code
+- [[Placement_4]] - code
+- [[Placement_5]] - code
+- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,14 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 163]]
-- 10 edges to [[_COMMUNITY_Community 147]]
-- 4 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 288]]
-- 1 edge to [[_COMMUNITY_Community 253]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
-- [[V]] - degree 29, connects to 4 communities
-- [[Near_1]] - degree 7, connects to 2 communities
-- [[Foot_1]] - degree 6, connects to 2 communities
-- [[sum()]] - degree 3, connects to 2 communities
+- [[Readerplacement_frame()]] - degree 13, connects to 4 communities
+- [[dot-frame()]] - degree 4, connects to 2 communities

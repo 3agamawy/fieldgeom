@@ -24,7 +24,7 @@ Where its members come from:
 - [[P]] - code - include/fieldgeom/brep/brick_parts.h
 - [[across()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[anchors_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[at]] - code - include/fieldgeom/brep/brick_parts.h
+- [[at_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[away()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[axial()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[beaten()]] - code - include/fieldgeom/brep/brick_parts.h
@@ -51,7 +51,7 @@ Where its members come from:
 - [[upper]] - code - include/fieldgeom/brep/brick_parts.h
 - [[x]] - code - include/fieldgeom/brep/brick_parts.h
 - [[y]] - code - include/fieldgeom/brep/brick_parts.h
-- [[z]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_1]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,11 +61,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 106]]
-- 9 edges to [[_COMMUNITY_Community 39]]
+- 18 edges to [[_COMMUNITY_Community 106]]
+- 10 edges to [[_COMMUNITY_Community 39]]
 - 6 edges to [[_COMMUNITY_Community 120]]
 - 6 edges to [[_COMMUNITY_Community 269]]
-- 5 edges to [[_COMMUNITY_Community 258]]
 - 4 edges to [[_COMMUNITY_Community 66]]
 - 4 edges to [[_COMMUNITY_Community 182]]
 - 3 edges to [[_COMMUNITY_Community 318]]
@@ -73,15 +72,14 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 339]]
 - 2 edges to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 338]]
 - 1 edge to [[_COMMUNITY_Community 205]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[P]] - degree 41, connects to 13 communities
-- [[brick_parts.h]] - degree 40, connects to 13 communities
+- [[brick_parts.h]] - degree 40, connects to 12 communities
+- [[P]] - degree 41, connects to 11 communities
 - [[near_to()]] - degree 16, connects to 4 communities
 - [[dot-beats()]] - degree 16, connects to 3 communities
 - [[FG_HD]] - degree 31, connects to 2 communities

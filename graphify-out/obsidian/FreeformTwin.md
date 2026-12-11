@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 354"
+community: "Community 197"
 location: "L1184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_197
 ---
 
 # FreeformTwin
@@ -26,4 +26,4 @@ class FreeformTwin : public testing::TestWithParam<const char*> {};
 - [[TestWithParamconst char]] - `inherits` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_197

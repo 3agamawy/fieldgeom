@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,701 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,703 lines
 
 Recent commits:
 
+- 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
 - 2026-12-10 · `af03dae94` · docs: engineering roadmap of 22 items, where fieldgeom sits, references
 - 2026-12-10 · `96a9aa885` · docs: the reports of P6 and of the viewer's marks (P4)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
-- 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
-- and 13 earlier
+- and 14 earlier
 
 ### Full text
 
@@ -1379,7 +1379,9 @@ struct ImportResult {
   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
   investigation.
 - Exporters mirror this interface: meshes first (P4 uses one internally to send geometry to the
-  browser), drawings and others in Phase 4. A post-processor is not an exporter. It has its own
+  browser), drawings and others in Phase 4. Among the others, since the user's word of 2026-12-10
+  (`DECISIONS.md`, U39): a STEP exporter for faces of exact analytic form (step #22, planned, not
+  built). A post-processor is not an exporter. It has its own
   interface (section 14).
 
 ###### 12.6 Service interface

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 80"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_185
 ---
 
 # vec.h
@@ -116,7 +116,7 @@ Opening comment:
 - [[Frame3]] - `contains` [EXTRACTED]
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - `implements` [INFERRED]
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
-- [[Transform_5]] - `contains` [EXTRACTED]
+- [[Transform_3]] - `contains` [EXTRACTED]
 - [[Vec3]] - `contains` [EXTRACTED]
 - [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
@@ -126,9 +126,9 @@ Opening comment:
 - [[brick_scene.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compose()_1]] - `contains` [EXTRACTED]
+- [[compose()]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()_4]] - `contains` [EXTRACTED]
+- [[cross()_3]] - `contains` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
 - [[dot()_4]] - `contains` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
@@ -143,7 +143,7 @@ Opening comment:
 - [[is_finite()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_3]] - `contains` [EXTRACTED]
 - [[operator+()_2]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
@@ -152,14 +152,14 @@ Opening comment:
 - [[query.h]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[rotate()_1]] - `contains` [EXTRACTED]
+- [[rotate()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_local()]] - `contains` [EXTRACTED]
-- [[to_world()_2]] - `contains` [EXTRACTED]
+- [[to_world()_1]] - `contains` [EXTRACTED]
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_185

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Community 267"
+community: "Community 37"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/Community_37
 ---
 
 # exact_sum()
@@ -28,8 +28,8 @@ Exact exact_sum(double x, double y) {
 
 ## Connections
 - [[Exact]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 - [[sign()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_267
+#graphify/code #graphify/EXTRACTED #community/Community_37

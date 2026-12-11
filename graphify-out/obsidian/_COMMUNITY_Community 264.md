@@ -17,34 +17,34 @@ Where its members come from:
 - [[FaceSetinfo()]] - code - src/brep/face_set.cpp
 - [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
 - [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[Features_5]] - code - include/fieldgeom/brep/face_set.h
+- [[Features_6]] - code - include/fieldgeom/brep/face_set.h
 - [[None_2]] - code - include/fieldgeom/brep/face_set.h
 - [[Rays]] - code - include/fieldgeom/brep/face_set.h
 - [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_15]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_16]] - code - include/fieldgeom/brep/face_set.h
 - [[Walk_2]] - code - include/fieldgeom/brep/face_set.h
-- [[bound_only_1]] - code - include/fieldgeom/brep/face_set.h
+- [[bound_only_2]] - code - include/fieldgeom/brep/face_set.h
 - [[bounds]] - code - include/fieldgeom/brep/face_set.h
 - [[clear_1]] - code - include/fieldgeom/brep/face_set.h
 - [[closed_4]] - code - include/fieldgeom/brep/face_set.h
-- [[closest_2]] - code - include/fieldgeom/brep/face_set.h
+- [[closest_1]] - code - include/fieldgeom/brep/face_set.h
 - [[crossing_2]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_5]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_6]] - code - include/fieldgeom/brep/face_set.h
 - [[face_16]] - code - include/fieldgeom/brep/face_set.h
-- [[faces_10]] - code - include/fieldgeom/brep/face_set.h
+- [[faces_11]] - code - include/fieldgeom/brep/face_set.h
 - [[freeform_1]] - code - include/fieldgeom/brep/face_set.h
 - [[gaps]] - code - include/fieldgeom/brep/face_set.h
 - [[gradient_2]] - code - include/fieldgeom/brep/face_set.h
-- [[has_closest_1]] - code - include/fieldgeom/brep/face_set.h
+- [[has_closest]] - code - include/fieldgeom/brep/face_set.h
 - [[id_14]] - code - include/fieldgeom/brep/face_set.h
 - [[inside_out]] - code - include/fieldgeom/brep/face_set.h
 - [[lower_ok_1]] - code - include/fieldgeom/brep/face_set.h
 - [[sign_by]] - code - include/fieldgeom/brep/face_set.h
 - [[tolerance_4]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_51]] - code
+- [[uint32_t_49]] - code
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 - [[upper_ok_1]] - code - include/fieldgeom/brep/face_set.h
-- [[value_5]] - code - include/fieldgeom/brep/face_set.h
+- [[value_4]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 

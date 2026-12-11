@@ -48,12 +48,12 @@ struct Surface {
 - [[Trace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[c_7]] - `defines` [EXTRACTED]
-- [[face_19]] - `defines` [EXTRACTED]
+- [[face_17]] - `defines` [EXTRACTED]
 - [[formula_edges.cpp]] - `contains` [EXTRACTED]
 - [[n_2]] - `defines` [EXTRACTED]
 - [[r_2]] - `defines` [EXTRACTED]
 - [[step_4]] - `defines` [EXTRACTED]
 - [[tube_1]] - `defines` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

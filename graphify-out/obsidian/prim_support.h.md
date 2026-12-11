@@ -249,7 +249,7 @@ Opening comment:
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[label()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[nearest()]] - `contains` [EXTRACTED]
+- [[nearest()_1]] - `contains` [EXTRACTED]
 - [[patches()]] - `contains` [EXTRACTED]
 - [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
@@ -261,7 +261,7 @@ Opening comment:
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[turned()]] - `contains` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
+- [[unit()_3]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 

@@ -25,7 +25,7 @@ class StoredReport : public testing::TestWithParam<std::string> {};
 ## Connections
 - [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - `references` [INFERRED]
 - [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - `references` [INFERRED]
-- [[TEST_P()_1]] - `references` [EXTRACTED]
+- [[TEST_P()]] - `references` [EXTRACTED]
 - [[TestWithParamstdstring]] - `inherits` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 

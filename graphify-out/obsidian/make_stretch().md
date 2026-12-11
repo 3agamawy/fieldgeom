@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 12"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_12
 ---
 
 # make_stretch()
@@ -80,9 +80,9 @@ bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
 - [[dot-edge()_4]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Edge_7]] - `references` [EXTRACTED]
+- [[Edge_6]] - `references` [EXTRACTED]
 - [[Model_7]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_12

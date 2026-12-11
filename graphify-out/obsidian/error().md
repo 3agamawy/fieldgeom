@@ -38,6 +38,6 @@ Diagnostic error(const Node& n, std::string_view code, std::string message, std:
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `calls` [EXTRACTED]
 - [[string_88]] - `references` [EXTRACTED]
-- [[string_view_26]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

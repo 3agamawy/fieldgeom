@@ -45,8 +45,8 @@ std::vector<Vec3> boundary_points(const Model& m, const Face& face) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_11]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Face_9]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_corners()]] - `calls` [EXTRACTED]
 - [[keep_one_stretch()]] - `calls` [EXTRACTED]

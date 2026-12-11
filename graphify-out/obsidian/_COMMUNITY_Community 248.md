@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 36
 ---
 
 # Community 248
 
-**Members:** 35 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,6 +18,7 @@ Where its members come from:
 - [[CLOSED_2]] - code - apps/web/src/data.ts
 - [[Drawing]] - code - apps/web/src/workspace.tsx
 - [[GpuUse_1]] - code - apps/web/src/gpu.ts
+- [[Instance_1]] - code - apps/web/src/data.ts
 - [[JobStatus]] - code - apps/web/src/data.ts
 - [[MemoryUse_1]] - code - apps/web/src/gpu.ts
 - [[ModelState]] - code - apps/web/src/data.ts
@@ -58,9 +59,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 107]]
-- 5 edges to [[_COMMUNITY_Community 98]]
+- 20 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 107]]
+- 6 edges to [[_COMMUNITY_Community 98]]
 - 5 edges to [[_COMMUNITY_Community 252]]
 - 2 edges to [[_COMMUNITY_Community 93]]
 - 2 edges to [[_COMMUNITY_Community 240]]
@@ -68,6 +69,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[data.ts]] - degree 37, connects to 3 communities
 - [[app.tsx]] - degree 14, connects to 3 communities
+- [[Instance_1]] - degree 4, connects to 3 communities
 - [[finished()]] - degree 7, connects to 2 communities
 - [[gpuLine()]] - degree 5, connects to 2 communities
-- [[SliceRequest_1]] - degree 3, connects to 2 communities

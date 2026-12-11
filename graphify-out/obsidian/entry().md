@@ -34,6 +34,6 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:661](vscode://file
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
 - [[distance_error()]] - `calls` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

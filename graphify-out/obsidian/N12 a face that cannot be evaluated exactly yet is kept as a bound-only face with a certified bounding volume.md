@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 168"
+community: "Community 9"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_168
+  - community/Community_9
 ---
 
 # N12: a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume
@@ -16,12 +16,12 @@ tags:
 
 **Why:** Real files load and are exact where they can be; nothing is dropped or guessed
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | S8 | **An importer cannot skip an entity silently: every instance is used, ignored by a stated rule, or reported, and the three counts must add up** | The brief's "never fail silently", enforced by a test instead of by care | Cheap |
+> | N11 | **The tolerance of a file is measured at import and `2 x tau` is part of every error bound** | A STEP file defines its solid only up to the exporter's tolerance. Reporting less would be a false claim | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:105)
+Open in VS Code: [docs/DECISIONS.md:124](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:124)
 
 Groups it belongs to:
 
@@ -34,4 +34,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `semantically_similar_to` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_168
+#graphify/rationale #graphify/INFERRED #community/Community_9

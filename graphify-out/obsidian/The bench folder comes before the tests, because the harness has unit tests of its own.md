@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 78"
+community: "Community 355"
 location: "L56"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_355
 ---
 
 # The bench folder comes before the tests, because the harness has unit tests of its own
@@ -49,4 +49,4 @@ target_compile_definitions(
 - [[CMakeLists.txt]] - `references` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_78
+#graphify/concept #graphify/EXTRACTED #community/Community_355

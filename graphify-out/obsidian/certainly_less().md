@@ -26,7 +26,7 @@ constexpr bool certainly_less(const Interval& a, const Interval& b) { return a.h
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_37

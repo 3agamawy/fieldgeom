@@ -1,12 +1,12 @@
 ---
 source_file: "tools/race.py"
 type: "code"
-community: "Community 265"
+community: "Community 68"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_68
 ---
 
 # occt_open()
@@ -29,7 +29,7 @@ def occt_open(path):
 ## Connections
 - [[prep()]] - `calls` [EXTRACTED]
 - [[race.py]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()_8]] - `calls` [EXTRACTED]
 - [[worker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_68

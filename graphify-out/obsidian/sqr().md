@@ -37,7 +37,7 @@ inline Interval sqr(const Interval& a) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [INFERRED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[add_hyperbola()]] - `calls` [INFERRED]
 - [[add_parabola()]] - `calls` [INFERRED]
@@ -58,7 +58,7 @@ inline Interval sqr(const Interval& a) {
 - [[in_torus()]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[is()]] - `calls` [EXTRACTED]
-- [[nearest_on()_1]] - `calls` [INFERRED]
+- [[nearest_on()_2]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
@@ -76,6 +76,6 @@ inline Interval sqr(const Interval& a) {
 - [[sqr_norm()]] - `calls` [INFERRED]
 - [[stretch_box()]] - `calls` [INFERRED]
 - [[torus_value()]] - `calls` [INFERRED]
-- [[up()]] - `calls` [EXTRACTED]
+- [[up()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_322

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/faces.cpp"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 145"
-location: "L231"
+community: "Community 102"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_102
 ---
 
 # labels_
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[faces.cpp]] · [src/mesh/faces.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:231)
+in [[history.h]] · [include/fieldgeom/graph/history.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:90)
 
 ```cpp
-  std::vector<Vec3> places_;             // different places, the cuts behind the corners
-  std::vector<std::uint32_t> place_of_;  // by corner
-  std::vector<Triangle> labels_;         // by triangle: the face at each of its corners
+  std::vector<std::string> labels_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cutter]] - `defines` [EXTRACTED]
+- [[History]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_102

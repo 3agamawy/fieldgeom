@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[SurfaceTimes]] - code - include/fieldgeom/mesh/surface.h
-- [[check_2]] - code - include/fieldgeom/mesh/surface.h
+- [[check_3]] - code - include/fieldgeom/mesh/surface.h
 - [[corners_3]] - code - include/fieldgeom/mesh/surface.h
 - [[crossings]] - code - include/fieldgeom/mesh/surface.h
-- [[field_3]] - code - include/fieldgeom/mesh/surface.h
+- [[field_2]] - code - include/fieldgeom/mesh/surface.h
 - [[grow_1]] - code - include/fieldgeom/mesh/surface.h
 - [[rounds]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_2]] - code - include/fieldgeom/mesh/surface.h

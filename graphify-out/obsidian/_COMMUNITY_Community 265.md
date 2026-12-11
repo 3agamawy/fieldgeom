@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Community 265
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Json]] - code
-- [[One share of the points. The file is opened before the clock starts.]] - rationale - tools/race.py
-- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
-- [[ask()_2]] - code - tools/race.py
-- [[collections]] - concept
-- [[main()_4]] - code - tools/samples_census.py
-- [[occt_open()]] - code - tools/race.py
-- [[os]] - concept
-- [[samples_census.py]] - code - tools/samples_census.py
-- [[subprocess]] - concept
-- [[time]] - concept
-- [[worker()]] - code - tools/race.py
+- [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
+- [[at_20]] - code - include/fieldgeom/brep/patch.h
+- [[u_4]] - code - include/fieldgeom/brep/patch.h
+- [[uu_1]] - code - include/fieldgeom/brep/patch.h
+- [[uv_2]] - code - include/fieldgeom/brep/patch.h
+- [[v_8]] - code - include/fieldgeom/brep/patch.h
+- [[vv_1]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 317]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[time]] - degree 9, connects to 3 communities
-- [[os]] - degree 7, connects to 3 communities
-- [[Json]] - degree 4, connects to 3 communities
-- [[samples_census.py]] - degree 8, connects to 1 community
-- [[worker()]] - degree 6, connects to 1 community
+- [[SurfacePoint]] - degree 10, connects to 4 communities

@@ -33,7 +33,7 @@ std::unique_ptr<SurfaceJob> Engine::surface(std::shared_ptr<const Scene> scene,
 
 ## Connections
 - [[Engine_1]] - `method` [EXTRACTED]
-- [[Scene_25]] - `references` [EXTRACTED]
+- [[Scene_26]] - `references` [EXTRACTED]
 - [[SurfaceJob]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]

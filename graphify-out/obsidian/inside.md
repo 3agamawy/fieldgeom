@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 201"
-location: "L52"
+community: "Community 136"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_136
 ---
 
 # inside
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:52)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:83)
 
 ```cpp
-  std::function<bool(double, double)> inside;
+  bool inside = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Profile]] - `defines` [EXTRACTED]
+- [[KnownPoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 262
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,16 +15,15 @@ Where its members come from:
 
 ## Members
 - [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[dot-info()_2]] - code - tests/api_test.cpp
 - [[Seen_1]] - code - tests/api_test.cpp
 - [[TestImporter]] - code - tests/api_test.cpp
 - [[atomic]] - code
-- [[cancelled_1]] - code - tests/api_test.cpp
+- [[cancelled_2]] - code - tests/api_test.cpp
 - [[finished]] - code - tests/api_test.cpp
 - [[ioImporter]] - code
 - [[promise]] - code
 - [[seen__1]] - code - tests/api_test.cpp
-- [[shared_ptr_21]] - code
+- [[shared_ptr_22]] - code
 - [[started]] - code - tests/api_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -35,13 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 3 communities
-- [[dot-info()_2]] - degree 3, connects to 2 communities
+- [[TestImporter]] - degree 9, connects to 4 communities
 - [[Seen_1]] - degree 8, connects to 1 community

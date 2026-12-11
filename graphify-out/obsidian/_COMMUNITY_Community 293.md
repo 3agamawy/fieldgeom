@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 293
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[MemoryUse]] - code - include/fieldgeom/api/engine.h
-- [[allowed]] - code - include/fieldgeom/api/engine.h
-- [[from_4]] - code - include/fieldgeom/api/engine.h
-- [[string_76]] - code
-- [[uint64_t_26]] - code
-- [[used_4]] - code - include/fieldgeom/api/engine.h
+- [[Full]] - code - include/fieldgeom/brep/kernel.h
+- [[Half_1]] - code - include/fieldgeom/brep/kernel.h
+- [[Major]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 241]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[uint64_t_26]] - degree 4, connects to 3 communities
-- [[string_76]] - degree 3, connects to 2 communities
-- [[MemoryUse]] - degree 6, connects to 1 community
+- [[Sweep]] - degree 6, connects to 2 communities

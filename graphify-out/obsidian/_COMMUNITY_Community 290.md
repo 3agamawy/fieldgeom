@@ -19,13 +19,13 @@ Where its members come from:
 - [[dot-point()]] - code - apps/service/face.cpp
 - [[dot-way()]] - code - apps/service/face.cpp
 - [[Curve_16]] - code
-- [[Edge_15]] - code
+- [[Edge_14]] - code
 - [[Face_20]] - code
-- [[Model_20]] - code
-- [[Scene_18]] - code
-- [[Surface_16]] - code
+- [[Model_19]] - code
+- [[Scene_20]] - code
+- [[Surface_17]] - code
 - [[ToModel]] - code - apps/service/face.cpp
-- [[a_6]] - code - apps/service/face.cpp
+- [[a_7]] - code - apps/service/face.cpp
 - [[axis_json()]] - code - apps/service/face.cpp
 - [[cone_ends()]] - code - apps/service/face.cpp
 - [[curve_of()]] - code - apps/service/face.cpp

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 232
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Level()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[Level]] - code - include/fieldgeom/brep/brick_tree.h
-- [[Place_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[block_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[cells_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_14]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[level_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[place_7]] - code - include/fieldgeom/brep/brick_tree.h
-- [[upper_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_13]] - code - include/fieldgeom/brep/brick_tree.h
-- [[y_10]] - code - include/fieldgeom/brep/brick_tree.h
-- [[z_9]] - code - include/fieldgeom/brep/brick_tree.h
+- [[FaceSet_11]] - code
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child_2]] - code - include/fieldgeom/api/scene.h
+- [[node_11]] - code - include/fieldgeom/api/scene.h
+- [[node_12]] - code - include/fieldgeom/api/scene.h
+- [[parent_1]] - code - include/fieldgeom/api/scene.h
+- [[part_13]] - code - include/fieldgeom/api/scene.h
+- [[set_4]] - code - include/fieldgeom/api/scene.h
+- [[solid_8]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,10 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 172]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 
 ## Top bridge nodes
-- [[Level]] - degree 17, connects to 3 communities
-- [[Place_1]] - degree 10, connects to 2 communities
+- [[SceneSolid]] - degree 10, connects to 4 communities
+- [[SceneOccurrence]] - degree 7, connects to 3 communities
+- [[uint32_t_39]] - degree 3, connects to 1 community

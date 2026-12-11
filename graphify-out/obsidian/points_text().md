@@ -31,10 +31,10 @@ std::string points_text(const std::vector<Vec3>& points) {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[mm()]] - `calls` [EXTRACTED]
+- [[mm()_1]] - `calls` [EXTRACTED]
 - [[spline_numbers()]] - `calls` [EXTRACTED]
-- [[string_62]] - `references` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

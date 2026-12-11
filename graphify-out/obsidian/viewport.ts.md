@@ -520,14 +520,14 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_2]] - `imports` [EXTRACTED]
+- [[BOUND_1]] - `imports` [EXTRACTED]
 - [[CAP]] - `imports` [EXTRACTED]
 - [[Camera]] - `contains` [EXTRACTED]
 - [[Chosen_1]] - `contains` [EXTRACTED]
 - [[Cut]] - `contains` [EXTRACTED]
 - [[HUE_GLSL]] - `imports` [EXTRACTED]
 - [[Hidden]] - `imports` [EXTRACTED]
-- [[INSIDE_1]] - `imports` [EXTRACTED]
+- [[INSIDE_2]] - `imports` [EXTRACTED]
 - [[Instance_1]] - `imports` [EXTRACTED]
 - [[LAYERS]] - `contains` [EXTRACTED]
 - [[LESS_1]] - `imports` [EXTRACTED]

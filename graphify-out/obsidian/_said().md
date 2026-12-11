@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 143"
+community: "Community 32"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_32
 ---
 
 # _said()
@@ -23,14 +23,14 @@ def _said(text) -> str:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_2]] - `calls` [EXTRACTED]
+- [[dot-__init__()_6]] - `calls` [EXTRACTED]
+- [[dot-__init__()_7]] - `calls` [EXTRACTED]
 - [[dot-__init__()_8]] - `calls` [EXTRACTED]
 - [[dot-__init__()_9]] - `calls` [EXTRACTED]
-- [[dot-__init__()_3]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [EXTRACTED]
 - [[dot-distances()]] - `calls` [EXTRACTED]
 - [[dot-load_bytes()]] - `calls` [EXTRACTED]
 - [[dot-simulate()_2]] - `calls` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ROADMAP.md"
 type: "document"
-community: "Community 314"
-location: "L693"
+community: "Community 292"
+location: "L719"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Community_292
 ---
 
 # Phase 4: the CAD/CAM product, built last
@@ -78,7 +78,7 @@ tags:
 >
 > *… 18 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:693](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:693)
+Open in VS Code: [docs/ROADMAP.md:719](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:719)
 <!-- context:end -->
 
 ## Connections
@@ -91,4 +91,4 @@ Open in VS Code: [docs/ROADMAP.md:693](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Q5. Inspection (CMM)]] - `contains` [EXTRACTED]
 - [[Roadmap every phase and step of the plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_314
+#graphify/document #graphify/EXTRACTED #community/Community_292

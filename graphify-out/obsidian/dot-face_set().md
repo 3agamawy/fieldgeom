@@ -83,7 +83,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:344](vscode://file/C:/Users/3agam
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Node_18]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[describe()_1]] - `calls` [EXTRACTED]
+- [[describe()_2]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]
 - [[to_hex()]] - `calls` [INFERRED]
 

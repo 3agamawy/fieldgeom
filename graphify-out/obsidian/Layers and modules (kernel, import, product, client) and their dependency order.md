@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 3"
+community: "Community 100"
 location: "L83"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_100
 ---
 
 # Layers and modules (kernel, import, product, client) and their dependency order
@@ -63,4 +63,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:83](vscode://file/C:/Users/3agamawy/field
 - [[Test layering which module may include which]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_100

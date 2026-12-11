@@ -509,7 +509,7 @@ Opening comment:
 - [[picture()]] - `contains` [EXTRACTED]
 - [[press()]] - `contains` [EXTRACTED]
 - [[profile_2]] - `contains` [EXTRACTED]
-- [[readout()]] - `contains` [EXTRACTED]
+- [[readout()_1]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_child_process]] - `imports_from` [EXTRACTED]
 - [[ref_node_fs]] - `imports_from` [EXTRACTED]

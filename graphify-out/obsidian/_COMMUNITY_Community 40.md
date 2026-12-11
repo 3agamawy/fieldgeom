@@ -32,19 +32,19 @@ Where its members come from:
 - [[args_2]] - code - include/fieldgeom/graph/feature.h
 - [[by_name]] - code - include/fieldgeom/graph/feature.h
 - [[datums]] - code - include/fieldgeom/graph/feature.h
-- [[faces_13]] - code - include/fieldgeom/graph/feature.h
+- [[faces_14]] - code - include/fieldgeom/graph/feature.h
 - [[how]] - code - include/fieldgeom/graph/feature.h
 - [[id_18]] - code - include/fieldgeom/graph/feature.h
-- [[kind_25]] - code - include/fieldgeom/graph/feature.h
+- [[kind_26]] - code - include/fieldgeom/graph/feature.h
 - [[list_3]] - code - include/fieldgeom/graph/feature.h
 - [[missing_4]] - code - include/fieldgeom/graph/feature.h
 - [[name_34]] - code - include/fieldgeom/graph/feature.h
 - [[next_datum]] - code - include/fieldgeom/graph/feature.h
 - [[next_feature]] - code - include/fieldgeom/graph/feature.h
 - [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_34]] - code
+- [[uint64_t_33]] - code
 - [[v_12]] - code - include/fieldgeom/graph/feature.h
-- [[vector_90]] - code
+- [[vector_88]] - code
 - [[waiting_3]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)

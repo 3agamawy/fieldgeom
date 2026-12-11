@@ -27,6 +27,6 @@ FG_OUT void fg_result_problem(void* result, std::uint32_t version, char* text, i
 ## Connections
 - [[FG_OUT]] - `references` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
+- [[uint32_t_79]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

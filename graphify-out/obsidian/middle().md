@@ -29,7 +29,7 @@ def middle(work):
 
 ## Connections
 - [[race.py]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()_8]] - `calls` [EXTRACTED]
 - [[time]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

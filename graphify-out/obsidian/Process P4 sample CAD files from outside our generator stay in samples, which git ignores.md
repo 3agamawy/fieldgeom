@@ -19,7 +19,7 @@ tags:
 > |---|---|---|
 > | P3 | **Legal and patent observations are reported in chat only** | Brief section 7 |
 
-Open in VS Code: [docs/DECISIONS.md:133](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:133)
+Open in VS Code: [docs/DECISIONS.md:135](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:135)
 <!-- context:end -->
 
 ## Connections

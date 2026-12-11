@@ -73,7 +73,7 @@ bool pipe_and_bend(const Carrier& pipe, const Carrier& bend, const Box3& where,
 - [[frame_about()]] - `calls` [EXTRACTED]
 - [[grown()_2]] - `calls` [EXTRACTED]
 - [[meet()_1]] - `calls` [EXTRACTED]
-- [[place()_4]] - `calls` [EXTRACTED]
+- [[place()_3]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
 - [[unit()_6]] - `calls` [EXTRACTED]

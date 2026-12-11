@@ -36,7 +36,7 @@ FG_OUT void fg_result_read(void* result, float* floats, std::uint32_t* counts,
 ## Connections
 - [[FG_OUT]] - `references` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
-- [[uint64_t_48]] - `references` [EXTRACTED]
+- [[uint32_t_79]] - `references` [EXTRACTED]
+- [[uint64_t_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

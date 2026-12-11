@@ -43,7 +43,7 @@ struct PatchId {
 - [[Sheet]] - `references` [EXTRACTED]
 - [[Surface_2]] - `references` [EXTRACTED]
 - [[Watch]] - `references` [EXTRACTED]
-- [[describe()_2]] - `references` [EXTRACTED]
+- [[describe()_1]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[face_30]] - `defines` [EXTRACTED]
 - [[face_json()]] - `references` [EXTRACTED]
@@ -53,7 +53,7 @@ struct PatchId {
 - [[patch_json()]] - `references` [EXTRACTED]
 - [[put()_2]] - `references` [EXTRACTED]
 - [[to_model()]] - `references` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 - [[uint64_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

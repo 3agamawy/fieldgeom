@@ -25,14 +25,14 @@ Where its members come from:
 - [[bound_mm]] - code - bench/harness.h
 - [[error_mm]] - code - bench/harness.h
 - [[metrics]] - code - bench/harness.h
-- [[name_28]] - code - bench/harness.h
 - [[name_29]] - code - bench/harness.h
+- [[name_30]] - code - bench/harness.h
 - [[no_accuracy_reason]] - code - bench/harness.h
 - [[optional_1]] - code
 - [[repetitions_1]] - code - bench/harness.h
 - [[seconds_median]] - code - bench/harness.h
 - [[seconds_min]] - code - bench/harness.h
-- [[string_80]] - code
+- [[string_82]] - code
 - [[unit]] - code - bench/harness.h
 - [[value_7]] - code - bench/harness.h
 
@@ -54,7 +54,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Context]] - degree 12, connects to 3 communities
-- [[string_80]] - degree 7, connects to 3 communities
+- [[string_82]] - degree 7, connects to 3 communities
 - [[Result]] - degree 13, connects to 2 communities
 - [[Metric]] - degree 8, connects to 2 communities
 - [[Accuracy]] - degree 7, connects to 2 communities

@@ -15,7 +15,7 @@ tags:
 ## Context
 
 > [!quote] [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]
-> - Tests before implementation. Every accuracy or speed claim comes from a test or benchmark you ran, with the numbers shown.
+> - Plan first. Ask me about any fork that is expensive to undo.
 
 Open in VS Code: [docs/PROJECT_BRIEF.md:96](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJECT_BRIEF.md:96)
 <!-- context:end -->

@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 89"
-location: "L121"
+community: "Community 61"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_61
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:121](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:121)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:36)
 
-```text
-    std::vector<std::pair<CUmemGenericAllocationHandle, std::size_t>> pieces;
+```cpp
+  std::uint32_t pieces = 0;             // groups of faces joined through shared edges
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range_1]] - `defines` [EXTRACTED]
+- [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_61

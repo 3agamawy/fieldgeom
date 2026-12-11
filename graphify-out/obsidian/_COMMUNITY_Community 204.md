@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 13
 ---
 
 # Community 204
 
-**Members:** 17 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundsContainTheSurface]] - code
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
-- [[ConeTipAgainstBruteForce]] - code
-- [[FaceNumbers_1]] - code
-- [[GradientMatchesCentralDifferences]] - code
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
-- [[HandComputedValues]] - code
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
-- [[Prim_1]] - code
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
-- [[SignAgreesWithTheDefinitionOfEachShape]] - code
-- [[SizesAreChecked]] - code
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
-- [[TEST()_14]] - code - tests/prim_test.cpp
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
-- [[label()]] - code - tests/prim_support.h
-- [[string_47]] - code
+- [[Edge_3]] - code - src/boundary/table.cpp
+- [[Use]] - code - src/boundary/table.cpp
+- [[array_6]] - code
+- [[c0]] - code - src/boundary/table.cpp
+- [[c1]] - code - src/boundary/table.cpp
+- [[carrier_3]] - code - src/boundary/table.cpp
+- [[curve_12]] - code - src/boundary/table.cpp
+- [[forward_1]] - code - src/boundary/table.cpp
+- [[out_4]] - code - src/boundary/table.cpp
+- [[probe_2]] - code - src/boundary/table.cpp
+- [[t0_4]] - code - src/boundary/table.cpp
+- [[t1_4]] - code - src/boundary/table.cpp
+- [[use_1]] - code - src/boundary/table.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,12 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 20]]
 - 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[TEST()_14]] - degree 22, connects to 5 communities
-- [[label()]] - degree 4, connects to 2 communities
+- [[Use]] - degree 9, connects to 3 communities
+- [[Edge_3]] - degree 11, connects to 2 communities

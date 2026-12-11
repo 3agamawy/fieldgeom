@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 349"
+community: "Community 41"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/Community_41
 ---
 
 # is_exact()
@@ -41,8 +41,8 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 
 ## Connections
 - [[dot-surface()_4]] - `calls` [INFERRED]
-- [[Face_24]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Face_27]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
 - [[fingerprint()_2]] - `calls` [INFERRED]
@@ -50,4 +50,4 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 - [[is_exact()]] - `calls` [EXTRACTED]
 - [[is_freeform()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/Community_41

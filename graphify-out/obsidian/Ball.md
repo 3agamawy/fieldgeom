@@ -31,7 +31,7 @@ struct Ball {
 - [[Motions]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
 - [[ToolBalls]] - `references` [EXTRACTED]
-- [[ask()_4]] - `references` [EXTRACTED]
+- [[ask()_3]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check_poses()]] - `references` [EXTRACTED]
 - [[fill()]] - `references` [EXTRACTED]

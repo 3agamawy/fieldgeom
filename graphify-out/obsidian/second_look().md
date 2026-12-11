@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 182"
+community: "Community 86"
 location: "L73"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/Community_86
 ---
 
 # second_look()
@@ -38,4 +38,4 @@ FG_HD Answer second_look(const View& view, double px, double py, double pz) {
 - [[score_solid()]] - `calls` [INFERRED]
 - [[settle_side()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/Community_86

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 28
 ---
 
 # Community 102
 
-**Members:** 19 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[GeneratedFile]] - code - tests/reader_test.cpp
-- [[ReadsAsWritten]] - code
-- [[TEST_P()]] - code - tests/reader_test.cpp
-- [[XFile]] - code - tests/reader_test.cpp
-- [[add_file()]] - code - tests/reader_test.cpp
-- [[all_files()]] - code - tests/reader_test.cpp
-- [[diags]] - code - tests/reader_test.cpp
-- [[exact_codes]] - code - tests/reader_test.cpp
-- [[expect_accounting()]] - code - tests/reader_test.cpp
-- [[expect_assembly()]] - code - tests/reader_test.cpp
-- [[expect_diagnostics()]] - code - tests/reader_test.cpp
-- [[expected_files()]] - code - tests/reader_test.cpp
-- [[group_3]] - code - tests/reader_test.cpp
-- [[instances]] - code - tests/reader_test.cpp
-- [[name_3]] - code - tests/reader_test.cpp
-- [[occurrences]] - code - tests/reader_test.cpp
-- [[parts]] - code - tests/reader_test.cpp
-- [[testingTestWithParamstdsize_t]] - code
+- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
+- [[dot-at()_4]] - code - include/fieldgeom/graph/history.h
+- [[dot-head()]] - code - include/fieldgeom/graph/history.h
+- [[dot-label()_2]] - code - include/fieldgeom/graph/history.h
+- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
+- [[dot-size()_2]] - code - include/fieldgeom/graph/history.h
+- [[Apply]] - code - src/graph/history.cpp
+- [[Command]] - code - include/fieldgeom/graph/history.h
+- [[History]] - code - include/fieldgeom/graph/history.h
+- [[HistoryHistory()]] - code - src/graph/history.cpp
+- [[Historyapply()]] - code - src/graph/history.cpp
+- [[Historyredo()]] - code - src/graph/history.cpp
+- [[Historyundo()]] - code - src/graph/history.cpp
+- [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
+- [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
+- [[Shape_4]] - code
+- [[Shape_5]] - code
+- [[apply()]] - code - src/graph/history.cpp
+- [[history.cpp]] - code - src/graph/history.cpp
+- [[labels_]] - code - include/fieldgeom/graph/history.h
+- [[revisions_]] - code - include/fieldgeom/graph/history.h
+- [[size_t_1]] - code
+- [[span_2]] - code
+- [[string_1]] - code
+- [[string_view_3]] - code
+- [[string_view_4]] - code
+- [[type_of()]] - code - src/graph/history.cpp
 - [[vector_4]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -42,22 +51,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 128]]
-- 3 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 237]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 255]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[XFile]] - degree 18, connects to 5 communities
-- [[vector_4]] - degree 10, connects to 5 communities
-- [[expect_diagnostics()]] - degree 6, connects to 4 communities
-- [[TEST_P()]] - degree 9, connects to 3 communities
-- [[expect_accounting()]] - degree 4, connects to 3 communities
+- [[history.cpp]] - degree 15, connects to 4 communities
+- [[History]] - degree 18, connects to 3 communities
+- [[apply()]] - degree 9, connects to 3 communities
+- [[Command]] - degree 5, connects to 2 communities
+- [[Historyapply()]] - degree 9, connects to 1 community

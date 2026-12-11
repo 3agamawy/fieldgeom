@@ -40,6 +40,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[chunks()]] - `references` [EXTRACTED]
 - [[corner_of()]] - `references` [EXTRACTED]
 - [[half_of()]] - `references` [EXTRACTED]
-- [[low()]] - `references` [EXTRACTED]
+- [[low()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_39

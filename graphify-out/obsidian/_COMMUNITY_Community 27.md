@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 27
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -33,16 +33,15 @@ Where its members come from:
 - [[Op_8]] - code
 - [[Resources_1]] - code - include/fieldgeom/compile/program.h
 - [[Slot_1]] - code - src/compile/compile.cpp
-- [[at_18]] - code - src/compile/compile.cpp
-- [[box_13]] - code - src/compile/compile.cpp
-- [[describe()_1]] - code - src/compile/compile.cpp
+- [[at_21]] - code - src/compile/compile.cpp
+- [[box_15]] - code - src/compile/compile.cpp
+- [[describe()_2]] - code - src/compile/compile.cpp
 - [[identity_1]] - code - src/compile/compile.cpp
-- [[intersection()]] - code - src/compile/compile.cpp
 - [[number()_6]] - code - src/compile/compile.cpp
 - [[path_7]] - code - src/compile/compile.cpp
 - [[scale_3]] - code - src/compile/compile.cpp
-- [[string_69]] - code
-- [[vector_73]] - code
+- [[string_72]] - code
+- [[vector_72]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,23 +53,23 @@ SORT file.name ASC
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Community 152]]
 - 5 edges to [[_COMMUNITY_Community 230]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 178]]
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 90]]
+- 5 edges to [[_COMMUNITY_Community 178]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 151]]
+- 3 edges to [[_COMMUNITY_Community 90]]
 - 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 196]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
+- [[dot-lower()]] - degree 16, connects to 5 communities
 - [[Context_1]] - degree 12, connects to 5 communities
 - [[Lowering]] - degree 18, connects to 4 communities
-- [[dot-lower()]] - degree 16, connects to 4 communities
 - [[dot-face_set()]] - degree 13, connects to 3 communities
 - [[dot-world_box()]] - degree 8, connects to 3 communities

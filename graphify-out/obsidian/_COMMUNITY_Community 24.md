@@ -40,11 +40,11 @@ Where its members come from:
 - [[round__1]] - code - src/brep/bricks_build.cpp
 - [[start_]] - code - src/brep/bricks_build.cpp
 - [[stop_]] - code - src/brep/bricks_build.cpp
-- [[string_61]] - code
+- [[string_64]] - code
 - [[thread_1]] - code
-- [[uint64_t_20]] - code
+- [[uint64_t_22]] - code
 - [[v_]] - code - src/brep/bricks_build.cpp
-- [[vector_61]] - code
+- [[vector_60]] - code
 - [[why__2]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -55,14 +55,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 157]]
 - 7 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 
 ## Top bridge nodes
 - [[OnThreads]] - degree 30, connects to 3 communities
-- [[vector_61]] - degree 13, connects to 2 communities
+- [[vector_60]] - degree 13, connects to 3 communities
 - [[dot-resize()]] - degree 4, connects to 2 communities
 - [[Array_1]] - degree 9, connects to 1 community
 - [[dot-grow()_2]] - degree 3, connects to 1 community

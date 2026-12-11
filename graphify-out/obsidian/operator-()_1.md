@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 37"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_37
 ---
 
 # operator-()
@@ -30,6 +30,6 @@ constexpr Interval operator-(const Interval& a) { return {-a.hi(), -a.lo()}; }
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[is()]] - `calls` [EXTRACTED]
 - [[product()]] - `calls` [EXTRACTED]
-- [[up()]] - `calls` [EXTRACTED]
+- [[up()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_37

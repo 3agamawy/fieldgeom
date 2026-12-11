@@ -57,7 +57,7 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
 - [[expect_bricks()]] - `calls` [INFERRED]
 - [[fine_of()]] - `calls` [INFERRED]
 - [[patches_of()_1]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [INFERRED]
+- [[run()_2]] - `calls` [INFERRED]
 - [[shared_ptr_36]] - `references` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
 

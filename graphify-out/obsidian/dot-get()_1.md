@@ -67,8 +67,8 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[megabytes()]] - `calls` [EXTRACTED]
-- [[shared_ptr_16]] - `references` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[shared_ptr_18]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
 - [[use_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

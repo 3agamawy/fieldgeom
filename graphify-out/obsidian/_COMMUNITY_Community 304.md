@@ -17,11 +17,11 @@ Where its members come from:
 - [[dot-add()_2]] - code - bench/harness.h
 - [[dot-metric()]] - code - bench/harness.h
 - [[dot-no_accuracy()]] - code - bench/harness.h
-- [[Context_3]] - code
+- [[Context_5]] - code
 - [[function_7]] - code
-- [[main()_6]] - code - bench/main.cpp
+- [[main()_9]] - code - bench/main.cpp
 - [[probe_model()]] - code - bench/main.cpp
-- [[string_view_20]] - code
+- [[string_view_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,4 +43,4 @@ SORT file.name ASC
 - [[probe_model()]] - degree 6, connects to 2 communities
 - [[dot-metric()]] - degree 4, connects to 2 communities
 - [[dot-no_accuracy()]] - degree 4, connects to 2 communities
-- [[string_view_20]] - degree 4, connects to 1 community
+- [[string_view_22]] - degree 4, connects to 1 community

@@ -36,6 +36,7 @@ tags:
 > | #3 | Directed rounding behind a trait, and Linux CI | planned. Built today: outward rounding by `nextafter` on the processor |
 > | #4 | Seam-free canonical primitives | planned. Built today: fingerprints that ignore seams, position and orientation |
 > | #5 | `.shape.json` frozen as a wire format | planned. Built today: the shape file, version 1, deterministic |
+> | #20, first part | Shapes written in Python, saved as `.shape.json` | planned. Built today: Python loads parts and runs simulations |
 > | #6 | Field certification apart from process data and motion | planned. Built today: the layering of the modules, checked in the build |
 > | #7 | Onboarding and reproducibility | planned. Built today: build scripts, generated test models, example shape files |
 > | Gate 1 | The owner's review of Phase 1 | after #7 |
@@ -54,7 +55,7 @@ tags:
 > | C4 | Simple toolpath generators | planned |
 > | #15 | Cutter offsets by support functions | planned |
 > | #16 | Integrals with bounds | planned |
-> | #17 | Tools that do not spin, and force per flute | planned. The force half waits for the owner's word (C8) |
+> | #17 | Tools that do not spin, and force per flute | planned |
 > | Gate G1 | Thesis check: the GPU against the processor at equal error | planned |
 > | **Phase 3** | **Deeper engine** | **planned** |
 > | M4 | Continuous 5-axis swept volumes | planned |
@@ -63,7 +64,7 @@ tags:
 > | M5 | Curve tracing as field intersection, and 3D constant engagement | planned |
 > | M6 | Accessibility and sequencing | planned |
 > | M7 | CAD modelling layer | planned. Built today: the feature layer of P2 |
-> | #20 | Python authoring layer | planned. Built today: Python loads parts and runs simulations |
+> | #20, the rest | Python authoring layer: sub-assemblies, constraints, bindings to processes | planned. Its first part runs in Phase 1, after #5 |
 > | **Phase 4** | **The CAD/CAM product, built last** | **plan only** |
 > | Q1 | CAD application | planned |
 > | Q2 | CAM application | planned |
@@ -71,12 +72,11 @@ tags:
 > | Q4 | Drawings and 2D import | planned |
 > | Q5 | Inspection (CMM) | planned. Built today: a scan compared with the part, in the viewer |
 > | #21 | Derivatives by parameter, boundary integrals | planned. Built today: named parameters, many versions in one call |
-> | #22 | Meshes with a certified tolerance, selective STEP export | planned. Built today: display meshes checked against the field. STEP export waits for the owner's word (C8) |
+> | #22 | Meshes with a certified tolerance, selective STEP export | planned. Built today: display meshes checked against the field |
 >
 > **The order.** In Phase 1 it is the order that was built. In the later phases it follows what each
-> step needs, and it is confirmed with the owner when the phase starts.
 >
-> *… 1 more lines in the source.*
+> *… 2 more lines in the source.*
 
 Open in VS Code: [docs/ROADMAP.md:38](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:38)
 <!-- context:end -->

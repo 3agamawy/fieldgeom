@@ -1,12 +1,12 @@
 ---
-source_file: "bench/draw_check.cpp"
+source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 294"
-location: "L24"
+community: "Community 225"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_225
 ---
 
 # Clock
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[draw_check.cpp]] · [bench/draw_check.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp:24)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:36)
 
 ```cpp
 using Clock = std::chrono::steady_clock;
@@ -22,6 +22,6 @@ using Clock = std::chrono::steady_clock;
 <!-- context:end -->
 
 ## Connections
-- [[draw_check.cpp]] - `contains` [EXTRACTED]
+- [[design_speed.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_225

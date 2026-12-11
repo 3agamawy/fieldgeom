@@ -28,11 +28,11 @@ enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
 <!-- context:end -->
 
 ## Connections
-- [[Axis_4]] - `case_of` [EXTRACTED]
+- [[Axis_5]] - `case_of` [EXTRACTED]
 - [[Datum]] - `references` [EXTRACTED]
 - [[Frame_9]] - `case_of` [EXTRACTED]
 - [[Plane_5]] - `case_of` [EXTRACTED]
-- [[Point_10]] - `case_of` [EXTRACTED]
+- [[Point_11]] - `case_of` [EXTRACTED]
 - [[datum_arg_count()]] - `references` [EXTRACTED]
 - [[datum_name()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]

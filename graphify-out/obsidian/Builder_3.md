@@ -91,9 +91,9 @@ struct Builder {
 - [[dot-build()_3]] - `method` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[pieces_2]] - `defines` [EXTRACTED]
+- [[pieces_3]] - `defines` [EXTRACTED]
 - [[size_t_27]] - `references` [EXTRACTED]
-- [[solids_6]] - `defines` [EXTRACTED]
+- [[solids_7]] - `defines` [EXTRACTED]
 - [[too_many]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_224

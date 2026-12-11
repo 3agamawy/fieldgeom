@@ -35,10 +35,10 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:297](vscode://file/C:/User
 - [[Vec3]] - `references` [EXTRACTED]
 - [[by_1]] - `defines` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[name_15]] - `defines` [EXTRACTED]
+- [[name_18]] - `defines` [EXTRACTED]
 - [[normal_2]] - `defines` [EXTRACTED]
 - [[uint32_t_22]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
-- [[x_9]] - `defines` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
+- [[x_11]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

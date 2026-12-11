@@ -39,7 +39,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[everything()]] - `calls` [EXTRACTED]
 - [[part_of()_1]] - `calls` [EXTRACTED]
 - [[parts()]] - `calls` [EXTRACTED]
-- [[placed()]] - `calls` [EXTRACTED]
+- [[placed()_1]] - `calls` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_254

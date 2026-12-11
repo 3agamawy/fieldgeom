@@ -24,17 +24,17 @@ inline Vec3 random_point(std::mt19937_64& rng, double reach) {
 <!-- context:end -->
 
 ## Connections
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[TEST()_16]] - `calls` [INFERRED]
-- [[TEST()_17]] - `calls` [INFERRED]
-- [[TEST()_12]] - `calls` [INFERRED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_14]] - `calls` [INFERRED]
-- [[TEST()_26]] - `calls` [INFERRED]
+- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()_27]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [EXTRACTED]
 - [[expect_distance()]] - `calls` [INFERRED]
-- [[mt19937_64_1]] - `references` [EXTRACTED]
+- [[mt19937_64_6]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[query_point()]] - `calls` [INFERRED]
 - [[query_points()]] - `calls` [EXTRACTED]

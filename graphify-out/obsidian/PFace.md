@@ -88,7 +88,7 @@ struct PFace {
 - [[nodes]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[order]] - `defines` [EXTRACTED]
-- [[parts_1]] - `defines` [EXTRACTED]
+- [[parts]] - `defines` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]
 - [[prepare_torus_rings()]] - `references` [EXTRACTED]
@@ -101,7 +101,7 @@ struct PFace {
 - [[trim]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_83]] - `references` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

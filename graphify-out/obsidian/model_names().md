@@ -29,7 +29,7 @@ std::vector<std::string> model_names() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]
 - [[vector_13]] - `references` [EXTRACTED]

@@ -19,7 +19,7 @@ tags:
 > |---|---|---|
 > | P2 | Every result carries a `PatchId`. Each imported solid has a face table with a geometric signature. The graph has a canonical text form | Q1.3 face selection, Q2.3 target faces, Q4.2, Q5.1 |
 
-Open in VS Code: [docs/PRODUCT_ROADMAP.md:122](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:122)
+Open in VS Code: [docs/PRODUCT_ROADMAP.md:123](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PRODUCT_ROADMAP.md:123)
 <!-- context:end -->
 
 ## Connections

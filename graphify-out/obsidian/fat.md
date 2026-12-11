@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 157"
-location: "L61"
+community: "Community 106"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_106
 ---
 
 # fat
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:61)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:93)
 
 ```cpp
-  double fat = 0.0;  // the piece and what stands in for it are within this of the segment
+  R len;  // of a line
+  R fat;  // a link: it and its edge are within this of the segment between its ends
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Link]] - `defines` [EXTRACTED]
+- [[CurveT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_106

@@ -59,7 +59,7 @@ Model two_boxes(const Vec3& by) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_25]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[TEST()_25]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]

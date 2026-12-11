@@ -46,7 +46,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[alone()]] - `calls` [EXTRACTED]
 - [[area()]] - `calls` [INFERRED]
 - [[brute()]] - `calls` [EXTRACTED]
-- [[by_definition()]] - `calls` [EXTRACTED]
+- [[by_definition()_1]] - `calls` [EXTRACTED]
 - [[draw()_1]] - `calls` [EXTRACTED]
 - [[expect_body()]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]

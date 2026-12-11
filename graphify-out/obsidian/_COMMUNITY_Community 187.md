@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 14
 ---
 
 # Community 187
 
-**Members:** 18 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Brute_1]] - code - tests/bezier_test.cpp
-- [[Ref]] - code - tests/bezier_test.cpp
-- [[at_14]] - code - tests/bezier_test.cpp
-- [[brute_nearest()]] - code - tests/bezier_test.cpp
-- [[distance_2]] - code - tests/bezier_test.cpp
-- [[first_2]] - code - tests/bezier_test.cpp
-- [[function_4]] - code
-- [[pair_4]] - code
-- [[pieces_1]] - code - tests/bezier_test.cpp
-- [[pts]] - code - tests/bezier_test.cpp
-- [[size_t_15]] - code
-- [[spans]] - code - tests/bezier_test.cpp
-- [[string_42]] - code
-- [[t_3]] - code - tests/bezier_test.cpp
-- [[to_ref]] - code - tests/bezier_test.cpp
-- [[ts]] - code - tests/bezier_test.cpp
+- [[DesignFacesfailed()]] - code - src/api/scene.cpp
+- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
+- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
+- [[face_8]] - code - include/fieldgeom/api/scene.h
+- [[has_face]] - code - include/fieldgeom/api/scene.h
+- [[known_4]] - code - include/fieldgeom/api/scene.h
+- [[occurrence()]] - code - src/api/scene.cpp
+- [[part_9]] - code - include/fieldgeom/api/scene.h
+- [[path_5]] - code - include/fieldgeom/api/scene.h
+- [[path_text()]] - code - src/api/scene.cpp
+- [[root_3]] - code - include/fieldgeom/api/scene.h
+- [[solid_6]] - code - include/fieldgeom/api/scene.h
+- [[string_43]] - code
 - [[vector_46]] - code
-- [[what_2]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,12 +37,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 217]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 206]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 309]]
 
 ## Top bridge nodes
-- [[Ref]] - degree 24, connects to 3 communities
-- [[brute_nearest()]] - degree 5, connects to 2 communities
-- [[Brute_1]] - degree 4, connects to 1 community
-- [[at_14]] - degree 2, connects to 1 community
+- [[PatchInfo]] - degree 14, connects to 4 communities
+- [[string_43]] - degree 5, connects to 3 communities
+- [[path_text()]] - degree 5, connects to 2 communities
+- [[DesignFacesfailed()]] - degree 3, connects to 2 communities
+- [[occurrence()]] - degree 2, connects to 1 community

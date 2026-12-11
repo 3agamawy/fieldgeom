@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 131"
-location: "L37"
+community: "Community 177"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_177
 ---
 
 # centre
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:37)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:43)
 
 ```cpp
-  std::vector<std::uint32_t> from;        // per step: its leaf, or kPlateFrom + where in `plates`
-  std::vector<std::vector<From>> plates;  // per plate: for each of its 18 faces
-  double centre[3] = {0.0, 0.0, 0.0};
+  double radius = 0.0;  // 0: straight
+  Vec3 centre{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_177

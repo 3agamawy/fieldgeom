@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 156
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,14 +18,13 @@ Where its members come from:
 - [[ExchangeFileLayer]] - code
 - [[FreeformPublicPartsHaveAFullFingerprint]] - code
 - [[RealFiles]] - code
-- [[TEST()_7]] - code - tests/real_files_test.cpp
+- [[TEST()_8]] - code - tests/real_files_test.cpp
 - [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
 - [[WholeImport]] - code
-- [[brute()]] - code - tests/patch_test.cpp
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_30]] - code
+- [[string_28]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_32]] - code
+- [[vector_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 311]]
-- 2 edges to [[_COMMUNITY_Community 354]]
+- 3 edges to [[_COMMUNITY_Community 80]]
 - 2 edges to [[_COMMUNITY_Community 234]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 354]]
 
 ## Top bridge nodes
-- [[brute()]] - degree 6, connects to 4 communities
+- [[TEST()_8]] - degree 10, connects to 2 communities
 - [[sample_files()]] - degree 5, connects to 2 communities
 - [[top_folder()]] - degree 5, connects to 2 communities
-- [[TEST()_7]] - degree 10, connects to 1 community

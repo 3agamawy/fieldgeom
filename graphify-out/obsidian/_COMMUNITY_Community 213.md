@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 213
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -28,9 +28,8 @@ Where its members come from:
 - [[dot-vector()]] - code - src/brep/fingerprint_text.cpp
 - [[Line]] - code - src/brep/fingerprint_text.cpp
 - [[s_]] - code - src/brep/fingerprint_text.cpp
-- [[size_t_25]] - code
-- [[string_view_13]] - code
-- [[uint32_t_36]] - code
+- [[string_view_16]] - code
+- [[uint32_t_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,11 +41,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 
 ## Top bridge nodes
 - [[Line]] - degree 22, connects to 2 communities
-- [[string_view_13]] - degree 9, connects to 1 community
+- [[string_view_16]] - degree 9, connects to 1 community
 - [[dot-number()_2]] - degree 8, connects to 1 community
 - [[dot-list()_2]] - degree 6, connects to 1 community
-- [[dot-vector()]] - degree 3, connects to 1 community
+- [[dot-index()_1]] - degree 6, connects to 1 community

@@ -68,7 +68,7 @@ const char* profile_of(const Model& m, const Curve& c, double t0, double t1, Pro
 
 ## Connections
 - [[Curve_8]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
 - [[Profile_1]] - `references` [EXTRACTED]
 - [[cuts_of()]] - `calls` [EXTRACTED]
 - [[ellipse()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
+community: "Community 314"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_314
 ---
 
 # .memory()
@@ -25,6 +25,6 @@ tags:
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[Enginememory()]] - `calls` [INFERRED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
-- [[MemoryUse_3]] - `references` [EXTRACTED]
+- [[MemoryUse_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_314

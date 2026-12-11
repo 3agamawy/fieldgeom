@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 139"
-location: "L92"
+community: "Community 187"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_187
 ---
 
 # part
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:92)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:145)
 
 ```cpp
-  const char* part;
+  bool known = false;       // false: the patch does not belong to a solid of this scene
+  std::uint32_t part = 0;   // index into ImportResult::parts
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XOcc]] - `defines` [EXTRACTED]
+- [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_187

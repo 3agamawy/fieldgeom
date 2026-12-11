@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 138"
+community: "Community 125"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_125
 ---
 
 # by_entity()
@@ -29,10 +29,10 @@ std::map<std::uint64_t, std::uint32_t> by_entity(const std::vector<T>& items) {
 ## Connections
 - [[expect_geometry()]] - `calls` [EXTRACTED]
 - [[expect_part()]] - `calls` [EXTRACTED]
-- [[map_5]] - `references` [EXTRACTED]
+- [[map_2]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_125

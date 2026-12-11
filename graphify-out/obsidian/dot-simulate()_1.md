@@ -35,7 +35,7 @@ tags:
 - [[Simulator]] - `method` [EXTRACTED]
 - [[make_version()]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[since()_5]] - `calls` [EXTRACTED]
-- [[string_78]] - `references` [EXTRACTED]
+- [[since()_4]] - `calls` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_309

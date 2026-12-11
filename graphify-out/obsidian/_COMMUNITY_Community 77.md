@@ -30,7 +30,7 @@ Where its members come from:
 - [[part_used_]] - code - src/api/scene.cpp
 - [[placed__1]] - code - src/api/scene.cpp
 - [[rank_]] - code - src/api/scene.cpp
-- [[uint32_t_79]] - code
+- [[uint32_t_77]] - code
 - [[uint64_t_45]] - code
 - [[vector_116]] - code
 
@@ -42,15 +42,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 309]]
+- 4 edges to [[_COMMUNITY_Community 217]]
 - 2 edges to [[_COMMUNITY_Community 135]]
 - 2 edges to [[_COMMUNITY_Community 178]]
 - 2 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 309]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[Builder_4]] - degree 23, connects to 3 communities
+- [[Builder_4]] - degree 23, connects to 4 communities
 - [[dot-unite()]] - degree 7, connects to 2 communities
 - [[dot-run()_6]] - degree 7, connects to 1 community
 - [[dot-at()_1]] - degree 5, connects to 1 community

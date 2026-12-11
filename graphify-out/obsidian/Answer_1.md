@@ -34,12 +34,12 @@ struct Answer {
 - [[gx_1]] - `defines` [EXTRACTED]
 - [[gy_1]] - `defines` [EXTRACTED]
 - [[gz_1]] - `defines` [EXTRACTED]
-- [[hi_16]] - `defines` [EXTRACTED]
-- [[lo_17]] - `defines` [EXTRACTED]
+- [[hi_17]] - `defines` [EXTRACTED]
+- [[lo_18]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `references` [EXTRACTED]
 - [[state_8]] - `defines` [EXTRACTED]
 - [[step_5]] - `defines` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[uint32_t_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_303

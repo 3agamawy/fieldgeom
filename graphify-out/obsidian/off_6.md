@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 335"
-location: "L95"
+community: "Community 308"
+location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_335
+  - community/Community_308
 ---
 
 # off
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:95)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:258](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:258)
 
 ```cpp
-  // Proven: every point of the part has a point of the segment or arc within this distance, and
-  // the other way round. Infinite when nothing is proven.
-  double off = 0.0;
+  float s;        // the signed distance to the surface, positive outside the solid
+  V3 n;           // the unit normal of the surface's own side
+  float off;      // the distance along n
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[FootF]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_335
+#graphify/code #graphify/EXTRACTED #community/Community_308

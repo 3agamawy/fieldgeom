@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 11
 ---
 
 # Community 229
 
-**Members:** 16 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Maker()]] - code - src/compile/formula.cpp
-- [[dot-add()_9]] - code - src/compile/formula.cpp
-- [[dot-join()_1]] - code - src/compile/formula.cpp
-- [[dot-leaf()_2]] - code - src/compile/formula.cpp
-- [[dot-open_cone()]] - code - src/compile/formula.cpp
-- [[dot-open_faces()]] - code - src/compile/formula.cpp
-- [[dot-put()]] - code - src/compile/formula.cpp
-- [[Formula_5]] - code
-- [[Leaf_10]] - code
-- [[Maker]] - code - src/compile/formula.cpp
-- [[Op_6]] - code
-- [[bounded_]] - code - src/compile/formula.cpp
-- [[make_formula()]] - code - src/compile/formula.cpp
-- [[shape_of()_1]] - code - src/compile/formula.cpp
-- [[string_56]] - code
-- [[uint32_t_42]] - code
+- [[Sample_19]] - code
+- [[Slice]] - code - apps/fg/view.h
+- [[SliceRequest_3]] - code
+- [[Slices]] - code - apps/fg/view.h
+- [[at_18]] - code - apps/fg/view.h
+- [[axis_2]] - code - apps/fg/view.h
+- [[list_1]] - code - apps/fg/view.h
+- [[note_1]] - code - apps/fg/view.h
+- [[request_1]] - code - apps/fg/view.h
+- [[samples_1]] - code - apps/fg/view.h
+- [[string_59]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,15 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 214]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 
 ## Top bridge nodes
-- [[shape_of()_1]] - degree 6, connects to 3 communities
-- [[Maker]] - degree 12, connects to 2 communities
-- [[make_formula()]] - degree 5, connects to 2 communities
-- [[dot-add()_9]] - degree 10, connects to 1 community
-- [[uint32_t_42]] - degree 10, connects to 1 community
+- [[Slices]] - degree 10, connects to 5 communities
+- [[Slice]] - degree 9, connects to 2 communities

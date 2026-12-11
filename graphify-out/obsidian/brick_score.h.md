@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 92"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_111
 ---
 
 # brick_score.h
@@ -568,7 +568,7 @@ Opening comment:
 
 ## Connections
 - [[Ball]] - `contains` [EXTRACTED]
-- [[Formula_16]] - `imports` [EXTRACTED]
+- [[Formula_5]] - `imports` [EXTRACTED]
 - [[Go]] - `contains` [EXTRACTED]
 - [[Later]] - `contains` [EXTRACTED]
 - [[Open]] - `contains` [EXTRACTED]
@@ -594,7 +594,7 @@ Opening comment:
 - [[full_score()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[is_open()]] - `contains` [EXTRACTED]
-- [[least()_2]] - `contains` [EXTRACTED]
+- [[least()_1]] - `contains` [EXTRACTED]
 - [[look_closer()]] - `contains` [EXTRACTED]
 - [[merge()]] - `contains` [EXTRACTED]
 - [[nearer()]] - `contains` [EXTRACTED]
@@ -609,4 +609,4 @@ Opening comment:
 - [[turn_of()]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_111

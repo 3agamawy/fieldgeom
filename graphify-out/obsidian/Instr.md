@@ -30,10 +30,10 @@ struct Instr {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Op_1]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[a_4]] - `defines` [EXTRACTED]
-- [[b_4]] - `defines` [EXTRACTED]
+- [[a_5]] - `defines` [EXTRACTED]
+- [[b_5]] - `defines` [EXTRACTED]
 - [[c_5]] - `defines` [EXTRACTED]
-- [[op_7]] - `defines` [EXTRACTED]
+- [[op_6]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[uint32_t_85]] - `references` [EXTRACTED]
 

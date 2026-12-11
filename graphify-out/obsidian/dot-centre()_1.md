@@ -29,7 +29,7 @@ tags:
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[ask()]] - `calls` [INFERRED]
 - [[centre_of()]] - `calls` [EXTRACTED]
-- [[low()]] - `calls` [EXTRACTED]
+- [[low()_1]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_39

@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | E2 | **A hyperbola is one rational piece of degree 2 in s = tanh(u / 2), a parabola one polynomial piece of degree 2.** Only add, subtract, multiply, divide and square root are used | The kernel's rule (N5): the same bits on every platform (criterion 35). No hyperbolic function is ever called | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:218](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:218)
+Open in VS Code: [docs/DECISIONS.md:220](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:220)
 <!-- context:end -->
 
 ## Connections

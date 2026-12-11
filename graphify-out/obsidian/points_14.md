@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L49"
+community: "Diagnostics Counts"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Diagnostics_Counts
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:49)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:89)
 
 ```cpp
-  std::vector<Control> points;  // patch by patch, each one row after row: [a * (dv + 1) + b]
+  int points = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchSurface]] - `defines` [EXTRACTED]
+- [[Tally_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

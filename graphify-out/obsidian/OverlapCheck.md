@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 150"
+community: "Community 143"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_143
 ---
 
 # OverlapCheck
@@ -34,4 +34,4 @@ enum class OverlapCheck : std::uint8_t {
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[overlap_check()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_143

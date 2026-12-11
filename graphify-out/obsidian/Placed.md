@@ -32,7 +32,7 @@ struct Placed {
 - [[Transform_2]] - `references` [EXTRACTED]
 - [[component_2]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[path_3]] - `defines` [EXTRACTED]
+- [[path_4]] - `defines` [EXTRACTED]
 - [[to_root]] - `defines` [EXTRACTED]
 - [[uint32_t_14]] - `references` [EXTRACTED]
 - [[vector_20]] - `references` [EXTRACTED]

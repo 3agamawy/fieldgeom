@@ -25,9 +25,9 @@ Where its members come from:
 - [[minor_1]] - code - include/fieldgeom/api/engine.h
 - [[open_6]] - code - bench/freeform_trial.h
 - [[patch_7]] - code - include/fieldgeom/api/engine.h
-- [[side_17]] - code - bench/freeform_trial.h
+- [[side_18]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
-- [[uint8_t_5]] - code
+- [[uint8_t_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,7 +37,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 212]]
 

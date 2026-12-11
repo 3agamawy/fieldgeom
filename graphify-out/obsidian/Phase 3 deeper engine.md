@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 313"
-location: "L616"
+location: "L641"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -18,7 +18,8 @@ tags:
 > **Phase 3: deeper engine**
 >
 > Nothing of it is started. By the brief its steps run in the order M4, M5, M6, M7. The three steps
-> added on 2026-12-10 stand where they are needed: #18 and #19 before M5, #20 with M7.
+> added on 2026-12-10 stand where they are needed: #18 and #19 before M5, the rest of #20 with M7. The first part of #20 runs in Phase 1, after #5
+> (U40).
 >
 > **M4. Continuous 5-axis swept volumes**
 >
@@ -74,17 +75,16 @@ tags:
 >
 > - **Planned / Roadmap (Modelled, not yet measured):** parametric editing, sketches, blends, shell,
 >   patterns, mass properties, meshing that keeps features, and the naming of faces that an edit
->   splits or merges, only as far as the history of features needs it.
 >
-> *… 17 more lines in the source.*
+> *… 18 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:616](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:616)
+Open in VS Code: [docs/ROADMAP.md:641](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:641)
 <!-- context:end -->
 
 ## Connections
 - [[18. Interval-valued gradients for topological certification]] - `contains` [EXTRACTED]
 - [[19. Exact Euclidean distance through Boolean cuts, by intersection-curve witnesses]] - `contains` [EXTRACTED]
-- [[20. Composable Python layer geometry as code]] - `contains` [EXTRACTED]
+- [[20, the rest. Composable Python layer geometry as code]] - `contains` [EXTRACTED]
 - [[M4. Continuous 5-axis swept volumes]] - `contains` [EXTRACTED]
 - [[M5. Curve tracing and 3D constant engagement]] - `contains` [EXTRACTED]
 - [[M6. Accessibility and sequencing]] - `contains` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 338
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[OnPatch]] - code - include/fieldgeom/brep/brick_tree.h
-- [[far_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_19]] - code - include/fieldgeom/brep/brick_tree.h
+- [[dot-range_of()]] - code - tools/gen_step_fixtures.py
+- [[Where edge number ei runs on its curve.]] - rationale - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[OnPatch]] - degree 4, connects to 2 communities
+- [[dot-range_of()]] - degree 3, connects to 2 communities

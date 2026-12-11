@@ -119,6 +119,6 @@ bool follow_ray(const FaceSet::Data& d, Scratch& s, const Vec3& p, bool turns, i
 - [[for_edges()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [INFERRED]
-- [[sign_of()]] - `calls` [EXTRACTED]
+- [[sign_of()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 232"
-location: "L97"
+community: "Community 298"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_298
 ---
 
 # cells
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:97)
+in [[surface.cpp]] · [src/mesh/surface.cpp:220](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:220)
 
 ```cpp
-  u32 cells = 0;
+  std::array<std::uint32_t, 4> cells{};  // around the edge, counter-clockwise seen from outside
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Level]] - `defines` [EXTRACTED]
+- [[Crossing_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_298

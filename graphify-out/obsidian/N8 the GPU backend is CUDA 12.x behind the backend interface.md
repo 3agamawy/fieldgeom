@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 168"
+community: "Community 73"
 location: "L101"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_168
+  - community/Community_73
 ---
 
 # N8: the GPU backend is CUDA 12.x behind the backend interface
@@ -16,12 +16,12 @@ tags:
 
 **Why:** The only GPU is a GTX 1080; CUDA offers directed rounding; CUDA 13 dropped this card
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | N7 | **Culling is value-preserving: a primitive is dropped only when ranges prove it cannot win** | Makes "identical with and without culling" true by construction | Moderate |
+> | S2 | **Modules and dependency order as in `ARCHITECTURE.md` section 2** | Keeps the model (graph) free of evaluation code and keeps the cache, sweep method and backend replaceable, as the brief requires | Expensive once M2 exists |
 
-Open in VS Code: [docs/DECISIONS.md:118](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:118)
+Open in VS Code: [docs/DECISIONS.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:101)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/DECISIONS.md:118](vscode://file/C:/Users/3agamawy/fieldge
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 - [[U10 CUDA is not installed until it is approved when P3 is next (12.x on D or E)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_168
+#graphify/rationale #graphify/INFERRED #community/Community_73

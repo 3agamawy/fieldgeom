@@ -189,7 +189,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_11]] - `imports` [EXTRACTED]
 - [[CardBudget]] - `contains` [EXTRACTED]
 - [[CardEvaluator]] - `contains` [EXTRACTED]
 - [[DesignBricks]] - `contains` [EXTRACTED]

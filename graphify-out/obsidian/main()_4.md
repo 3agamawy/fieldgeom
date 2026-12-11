@@ -1,12 +1,12 @@
 ---
-source_file: "tools/samples_census.py"
+source_file: "apps/service/main.cpp"
 type: "code"
-community: "Community 265"
-location: "L18"
+community: "Community 184"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_184
 ---
 
 # main()
@@ -14,70 +14,84 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[samples_census.py]] · [tools/samples_census.py:18](vscode://file/C:/Users/3agamawy/fieldgeom/tools/samples_census.py:18)
+in [[servicemain.cpp]] · [apps/service/main.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp:47)
 
-```python
-def main(argv):
-    if len(argv) < 3:
-        print(__doc__)
-        return 1
-    fg, files = os.path.abspath(argv[1]), argv[2:]
-    faces, edges = collections.Counter(), collections.Counter()
-    types = collections.Counter()      # type -> instances reported
-    in_files = collections.Counter()   # type -> files it was reported in
-    codes = collections.Counter()
-    code_files = collections.Counter()
-    totals = collections.Counter()
-    slowest = (0.0, '')
-    for path in files:
-        start = time.perf_counter()
-        run = subprocess.run([fg, 'inspect', path, '--json'], capture_output=True)
-        took = time.perf_counter() - start
-        slowest = max(slowest, (took, path))
-        if run.returncode not in (0, 2):
-            print('FAILED (exit %d): %s: %s' % (run.returncode, path,
-                                               run.stderr.decode('utf-8', 'replace').strip()))
-            totals['files that could not be read'] += 1
-            continue
-        report = json.loads(run.stdout.decode('utf-8'))
-        s = report['summary']
-        totals['files'] += 1
-        for key in ('parts', 'solids', 'solids_closed', 'faces', 'edges', 'faces_not_exact',
-                    'errors', 'warnings'):
-            totals[key] += s[key]
-        totals['files without a solid'] += 1 if s['solids'] == 0 else 0
-        totals['edges not measured'] += s['box']['edges_not_measured']
-        faces.update(s['faces_by_kind'])
-        edges.update(s['edges_by_kind'])
-        for c in report['census']:
-            if c['treatment'] in ('unsupported', 'unknown', 'deferred') and c['reported']:
-                name = '%s (%s)' % (c['type'], c['treatment'])
-                types[name] += c['reported']
-                in_files[name] += 1
-        for c in report['diagnostics']['by_code']:
-            codes[c['code']] += c['count']
-            code_files[c['code']] += 1
-
-    print('totals: ' + ', '.join('%d %s' % (v, k) for k, v in totals.items()))
-    for title, kinds in (('faces', faces), ('edges', edges)):
-        n = sum(kinds.values()) or 1
-        print('%s by kind: ' % title + ', '.join(
-            '%s %d (%.1f%%)' % (k, v, 100.0 * v / n) for k, v in kinds.most_common() if v))
-    print('slowest file: %.2f s for %s (the whole tool run, starting the program included)' % slowest)
-    print('reported instead of converted (instances, files):')
-    for name, n in types.most_common():
-        print('  %7d  %3d  %s' % (n, in_files[name], name))
-    print('diagnostics (count, files):')
-    for code, n in codes.most_common():
-        print('  %7d  %3d  %s' % (n, code_files[code], code))
-    return 0
+```cpp
+int main(int argc, char** argv) {
+  fg::service::Config config;
+  // Some processors stay free for everything else.
+  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
+  config.threads = std::clamp(all > 4 ? all - 4 : 1U, 1U, 8U);
+  config.gpu = true;
+  bool open = true;
+  for (int i = 1; i < argc; ++i) {
+    const std::string arg = argv[i];
+    const bool more = i + 1 < argc;
+    if (arg == "--port" && more) {
+      config.port = std::atoi(argv[++i]);
+    } else if (arg == "--listen" && more) {
+      config.listen = argv[++i];
+    } else if (arg == "--threads" && more) {
+      config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
+    } else if (arg == "--web" && more) {
+      config.web = argv[++i];
+    } else if (arg == "--gpu-memory" && more) {
+      const long long mb = std::clamp(std::atoll(argv[++i]), 1LL, 1LL << 30);
+      config.gpu_memory = static_cast<std::uint64_t>(mb) << 20;
+    } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "all") {
+      config.overlap_check = fg::brep::OverlapCheck::All;
+      ++i;
+    } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "freeform") {
+      config.overlap_check = fg::brep::OverlapCheck::Freeform;
+      ++i;
+    } else if (arg == "--no-gpu") {
+      config.gpu = false;
+    } else if (arg == "--no-open") {
+      open = false;
+    } else {
+      std::fputs(kUsage, arg == "--help" ? stdout : stderr);
+      return arg == "--help" ? 0 : 1;
+    }
+  }
+  if (config.web.empty()) {
+    std::error_code none;
+    config.web = (std::filesystem::absolute(argv[0], none).parent_path() / "web").string();
+  }
+  if (!std::filesystem::exists(std::filesystem::path(config.web) / "index.html")) {
+    std::fprintf(stderr, "fg_service: the page is not in \"%s\" (docs/RUNBOOK.md)\n",
+                 config.web.c_str());
+    return 1;
+  }
+  if (!config.listen.empty()) {
+    const std::string problem = fg::service::listen_problem(config.listen);
+    if (!problem.empty()) {
+      std::fprintf(stderr, "fg_service: --listen %s: %s\n", config.listen.c_str(), problem.c_str());
+      return 1;
+    }
+  }
+  fg::service::Service service(config);
+  if (!service.start()) {
+    if (config.listen.empty()) {
+      std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
+    } else {
+      std::fprintf(stderr,
+                   "fg_service: cannot listen at %s port %d: the port is taken, or the address is "
+                   "not one of this computer's\n",
+                   config.listen.c_str(), config.port);
+    }
+    return 1;
+  }
+  std::fputs(service.banner().c_str(), stdout);
+  std::fflush(stdout);
+  if (open) open_browser(service.url());
+  service.wait();
+  return 0;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[collections]] - `calls` [EXTRACTED]
-- [[samples_census.py]] - `contains` [EXTRACTED]
-- [[subprocess]] - `calls` [EXTRACTED]
-- [[time]] - `calls` [EXTRACTED]
+- [[open_browser()]] - `calls` [EXTRACTED]
+- [[servicemain.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_184

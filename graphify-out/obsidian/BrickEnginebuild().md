@@ -27,10 +27,10 @@ std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables&, doub
 
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[Tables_3]] - `references` [EXTRACTED]
+- [[Tables_2]] - `references` [EXTRACTED]
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
 - [[size_t_21]] - `references` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 - [[unique_ptr_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

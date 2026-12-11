@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 4
 ---
 
 # Community 306
 
-**Members:** 8 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Build it]] - document - docs/RUNBOOK.md
-- [[RUNBOOK]] - document - docs/RUNBOOK.md
-- [[Runbook the web viewer]] - document - docs/RUNBOOK.md
-- [[Share it on the local network]] - document - docs/RUNBOOK.md
-- [[Start it]] - document - docs/RUNBOOK.md
-- [[Two more options]] - document - docs/RUNBOOK.md
-- [[What to try]] - document - docs/RUNBOOK.md
-- [[When something is wrong]] - document - docs/RUNBOOK.md
+- [[NewSize]] - code - include/fieldgeom/api/scene.h
+- [[name_28]] - code - include/fieldgeom/api/scene.h
+- [[string_79]] - code
+- [[value_6]] - code - include/fieldgeom/api/scene.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[RUNBOOK]] - degree 2, connects to 1 community
+- [[NewSize]] - degree 5, connects to 2 communities
+- [[string_79]] - degree 2, connects to 1 community

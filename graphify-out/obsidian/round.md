@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 131"
-location: "L27"
+community: "Community 214"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_214
 ---
 
 # round
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:27)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:73)
 
 ```cpp
-    double round = 0.0;  // of a plate
+  std::uint16_t flip;  // the metal is outside of it
+  float round;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_214

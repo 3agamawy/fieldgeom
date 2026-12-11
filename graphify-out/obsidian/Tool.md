@@ -33,7 +33,7 @@ class Tool:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_8]] - `references` [EXTRACTED]
+- [[dot-__init__()_7]] - `references` [EXTRACTED]
 - [[dot-__init__()_10]] - `method` [EXTRACTED]
 - [[A tool as balls x, y, z and radius, with the tip at 0 and the axis along z.…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]

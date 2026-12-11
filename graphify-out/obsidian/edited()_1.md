@@ -31,7 +31,7 @@ std::string edited(const std::string& from, const std::string& to) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_29]] - `calls` [EXTRACTED]
+- [[TEST()_30]] - `calls` [EXTRACTED]
 - [[block_with_hole()_2]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 - [[string_99]] - `references` [EXTRACTED]

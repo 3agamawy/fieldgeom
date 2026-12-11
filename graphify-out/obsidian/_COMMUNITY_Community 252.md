@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 252
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -26,9 +26,7 @@ Where its members come from:
 - [[dropMap()]] - code - apps/web/src/workspace.tsx
 - [[job()]] - code - apps/web/src/workspace.tsx
 - [[learn()]] - code - apps/web/src/workspace.tsx
-- [[niceStep()]] - code - apps/web/src/look.ts
 - [[picture()_1]] - code - apps/web/src/workspace.tsx
-- [[readPoint()]] - code - apps/web/src/look.ts
 - [[reason()]] - code - apps/web/src/workspace.tsx
 - [[say()]] - code - apps/web/src/workspace.tsx
 - [[seconds()]] - code - apps/web/src/workspace.tsx
@@ -43,8 +41,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 107]]
+- 13 edges to [[_COMMUNITY_Community 107]]
+- 6 edges to [[_COMMUNITY_Community 4]]
 - 5 edges to [[_COMMUNITY_Community 248]]
 - 3 edges to [[_COMMUNITY_Community 98]]
 - 1 edge to [[_COMMUNITY_Community 72]]
@@ -52,6 +50,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Workspace()]] - degree 32, connects to 4 communities
 - [[drawingOf()]] - degree 7, connects to 2 communities
-- [[niceStep()]] - degree 4, connects to 1 community
-- [[readPoint()]] - degree 4, connects to 1 community
-- [[css()]] - degree 3, connects to 1 community
+- [[css()]] - degree 3, connects to 2 communities
+- [[reason()]] - degree 2, connects to 1 community
+- [[Scale()]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 330
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[TrimNode]] - code - include/fieldgeom/brep/brick_patch.h
-- [[band_4]] - code - include/fieldgeom/brep/brick_patch.h
-- [[child_6]] - code - include/fieldgeom/brep/brick_patch.h
-- [[count_13]] - code - include/fieldgeom/brep/brick_patch.h
-- [[first_10]] - code - include/fieldgeom/brep/brick_patch.h
-- [[hi_18]] - code - include/fieldgeom/brep/brick_patch.h
-- [[lo_19]] - code - include/fieldgeom/brep/brick_patch.h
+- [[Context_2]] - code - src/step/reader_impl.h
+- [[Units_5]] - code
+- [[stated_2]] - code - src/step/reader_impl.h
+- [[units_4]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 260]]
-- 1 edge to [[_COMMUNITY_Community 235]]
-- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[TrimNode]] - degree 12, connects to 4 communities
+- [[Context_2]] - degree 4, connects to 1 community

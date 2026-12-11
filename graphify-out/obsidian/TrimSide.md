@@ -38,6 +38,6 @@ struct TrimSide {
 - [[band_5]] - `defines` [EXTRACTED]
 - [[before_3]] - `defines` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
-- [[uint32_t_72]] - `references` [EXTRACTED]
+- [[uint32_t_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

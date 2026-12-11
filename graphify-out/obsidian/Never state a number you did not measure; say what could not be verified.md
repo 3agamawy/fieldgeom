@@ -15,7 +15,7 @@ tags:
 ## Context
 
 > [!quote] [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]
-> - Never state a number you did not measure. Say what you could not verify.
+> - Tests before implementation. Every accuracy or speed claim comes from a test or benchmark you ran, with the numbers shown.
 
 Open in VS Code: [docs/PROJECT_BRIEF.md:97](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJECT_BRIEF.md:97)
 <!-- context:end -->

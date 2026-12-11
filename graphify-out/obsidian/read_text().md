@@ -60,8 +60,8 @@ bool read_text(std::string_view bytes, TriangleMesh& out, std::string& why) {
 - [[TriangleMesh]] - `references` [EXTRACTED]
 - [[read_stl()]] - `calls` [EXTRACTED]
 - [[stl.cpp]] - `contains` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
-- [[string_view_2]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
 - [[triangle()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

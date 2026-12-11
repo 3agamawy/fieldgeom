@@ -38,9 +38,9 @@ class PatchTable {
 - [[PatchTableindex()]] - `method` [EXTRACTED]
 - [[map_9]] - `references` [EXTRACTED]
 - [[tuple_1]] - `references` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
 - [[uint64_t_40]] - `references` [EXTRACTED]
-- [[vector_103]] - `references` [EXTRACTED]
+- [[vector_102]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 

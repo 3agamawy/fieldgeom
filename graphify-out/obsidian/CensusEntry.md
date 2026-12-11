@@ -40,7 +40,7 @@ struct CensusEntry {
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[kind_29]] - `defines` [EXTRACTED]
 - [[reported_3]] - `defines` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[treatment_2]] - `defines` [EXTRACTED]
 - [[type_2]] - `defines` [EXTRACTED]
 - [[uint64_t_43]] - `references` [EXTRACTED]

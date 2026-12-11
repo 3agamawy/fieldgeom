@@ -25,7 +25,7 @@ FG_HD u32 chunks(u32 n) { return (n + kChunk - 1) / kChunk; }
 ## Connections
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[grow()_2]] - `calls` [EXTRACTED]
+- [[grow()_1]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

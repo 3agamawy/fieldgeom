@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 14"
-location: "L56"
+community: "Community 107"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_107
 ---
 
 # unit()
@@ -14,19 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:56)
+in [[look.ts]] · [apps/web/src/look.ts:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:134)
 
-```cpp
-// 53 random bits: the same sequence on every compiler, unlike the standard distributions.
-inline double unit(std::mt19937_64& rng) {
-  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
-}
+```text
+  const unit = (k: number): Vec => [0, 1, 2].map((i) => (i === k ? 1 : 0)) as Vec;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[between()]] - `calls` [EXTRACTED]
-- [[mt19937_64_1]] - `references` [EXTRACTED]
-- [[prim_support.h]] - `contains` [EXTRACTED]
+- [[plane()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_107

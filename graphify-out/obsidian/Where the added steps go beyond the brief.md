@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 292"
-location: "L771"
+location: "L797"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -22,10 +22,11 @@ tags:
 >
 > | Point | The brief or an earlier decision | The added step | Standing |
 > |---|---|---|---|
-> | STEP export | Brief section 6: not planned at all. [[docsPRODUCT_ROADMAP\|PRODUCT_ROADMAP.md]], section 2. [[docsOPEN_QUESTIONS\|OPEN_QUESTIONS.md]], C2 | #22: selective analytic STEP export in Phase 4 | Taken as the owner's later word. Asked back in C8 |
-> | Cutting force, deflection, chatter | Brief section 6: force and wear physics not planned. U29: out for now, can be added later | #17: force per flute, thin-wall deflection and chatter in Phase 2 | Asked back in C8 |
+> | STEP export | Brief section 6: not planned at all. [[docsPRODUCT_ROADMAP\|PRODUCT_ROADMAP.md]], section 2. [[docsOPEN_QUESTIONS\|OPEN_QUESTIONS.md]], C2 | #22: selective analytic STEP export in Phase 4 | Confirmed by the owner on 2026-12-10 (U39). The brief's line is changed |
+> | Cutting force, deflection, chatter | Brief section 6: force and wear physics not planned. U29: out for now, can be added later | #17: force per flute, thin-wall deflection and chatter in Phase 2 | Confirmed by the owner on 2026-12-10 (U39). The brief's line is changed. Wear stays out |
 > | A phase between Gate 1 and Phase 2 | Brief section 5: Phase 2 follows Gate 1 | Phase 1.5, #8 to #12 | New |
 > | Steps #1 to #7 before Gate 1 | Brief section 9: Gate 1 follows P6 | #1 to #7 run in Phase 1 | Decided by the owner on 2026-12-10 (U36) |
+> | First part of #20 before Gate 1 | Brief section 9: Gate 1 follows P6 | Shapes written in Python, after #5 | Decided by the owner on 2026-12-10 (U40) |
 > | Gate G1 | Brief section 5: after C4 | Listed after #13 to #17, at the end of Phase 2 | Asked in B17 |
 > | A licence | U13: no licence yet | #7: an explicit `LICENSE` | Set aside by the owner on 2026-12-10 (U37, C9) |
 > | Linux and CI | T2: MSVC and clang-cl on Windows | #3: a headless Linux preset and CI | New |
@@ -33,7 +34,7 @@ tags:
 > | B-rep kernel | Brief section 2: no B-rep modelling kernel | Unchanged. #22 rebuilds loops only at export | Consistent. U33 draws the same line |
 >
 
-Open in VS Code: [docs/ROADMAP.md:771](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:771)
+Open in VS Code: [docs/ROADMAP.md:797](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:797)
 <!-- context:end -->
 
 ## Connections
