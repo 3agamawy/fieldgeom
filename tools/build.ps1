@@ -23,6 +23,11 @@
 .PARAMETER Only
   Run only the tests whose names match this pattern (a ctest -R pattern), for a quick look while
   developing. Without it every test runs.
+
+.PARAMETER Quick
+  Run every test but the slow ones listed in tests/slow_tests.txt, for a look after each change
+  while developing. A full run, without this switch, stays the rule before a commit, with both
+  compilers.
 #>
 [CmdletBinding()]
 param(
@@ -32,7 +37,8 @@ param(
   [switch]$Format,
   [switch]$FixFormat,
   [switch]$Clean,
-  [string]$Only = ''
+  [string]$Only = '',
+  [switch]$Quick
 )
 
 $ErrorActionPreference = 'Stop'
@@ -98,7 +104,24 @@ try {
 
   Invoke-Step 'configure' { cmake --preset $Preset }
   Invoke-Step 'build' { cmake --build --preset $Preset }
-  Invoke-Step 'test' { if ($Only) { ctest --preset $Preset -R $Only } else { ctest --preset $Preset } }
+  if ($Quick -and $Only) { throw '-Quick and -Only cannot be used together' }
+  if ($Quick) {
+    # Every test but the slow ones. The list holds names as ctest gives them. A name that takes
+    # values is followed by a space and its value, so a name ends at a space or at the end.
+    $list = Join-Path $root 'tests/slow_tests.txt'
+    $slow = @(Get-Content $list | ForEach-Object { $_.Trim() } | Where-Object { $_ -and -not $_.StartsWith('#') })
+    if ($slow.Count -eq 0) { throw "quick tier: no test is listed in $list" }
+    $known = @(ctest --preset $Preset -N) -join "`n"
+    $gone = @($slow | Where-Object { $known -notmatch ('(?m)#\d+: ' + [regex]::Escape($_) + '( |\r?$)') })
+    if ($gone.Count -gt 0) { throw "quick tier: tests/slow_tests.txt names tests that no longer exist: $($gone -join ', ')" }
+    $leaveOut = '^(' + (($slow | ForEach-Object { [regex]::Escape($_) }) -join '|') + ')( |$)'
+    Write-Host "quick tier: $($slow.Count) slow tests are left out. A full run is still due before a commit."
+    Invoke-Step 'test (quick tier)' { ctest --preset $Preset -E $leaveOut }
+  } elseif ($Only) {
+    Invoke-Step 'test' { ctest --preset $Preset -R $Only }
+  } else {
+    Invoke-Step 'test' { ctest --preset $Preset }
+  }
 
   if ($Format) {
     # Tracked files and new files that are not ignored.
