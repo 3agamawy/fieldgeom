@@ -76,6 +76,7 @@ export function seamLine(s: Seam, part?: string): string {
 // surface, its edges and its neighbours. Read only: nothing here names a chamfer or a round.
 export function faceLines(f: FaceNumbers): string[] {
   const s = f.surface;
+  if (!s) return [];
   const len = (v: number | undefined) => mm(v) + ' mm';
   const axis = s.axis ? `Axis through ${point(s.axis.point)} along ${point(s.axis.direction)}` : '';
   const out: string[] = [];
@@ -110,15 +111,35 @@ export function faceLines(f: FaceNumbers): string[] {
     default:
       out.push(`A ${s.kind} surface`);
   }
-  if (f.edges.length) {
+  if (f.edges?.length) {
     out.push('Edges: ' + f.edges.map((e) => {
-      const size = e.radius !== undefined ? ` radius ${len(e.radius)} (${len(e.length)} long)`
+      // On a design the diameter stands beside the radius: a design states its sizes as diameters.
+      const size = e.radius !== undefined ? ` radius ${len(e.radius)}${f.shape ? `, diameter ${len(e.diameter)}` : ''} (${len(e.length)} long)`
         : e.length === undefined ? '' : e.measured_within !== undefined ? ` about ${len(e.length)} long` : ` ${len(e.length)} long`;
-      return `${e.kind} #${e.id}${size}`;
+      // An edge of a file has its number there. An edge of a design has none.
+      return `${e.kind}${e.id ? ` #${e.id}` : ''}${size}`;
     }).join(', '));
   }
-  if (f.neighbours.length) out.push('Next to faces ' + f.neighbours.map((n) => `#${n.id} (${n.surface})`).join(', '));
+  if (f.neighbours?.length) {
+    out.push((f.shape ? 'Next to ' : 'Next to faces ') + f.neighbours.map((n) => n.id !== undefined
+      ? `#${n.id} (${n.surface})`
+      : `the ${n.side || n.surface} face of ${n.name || `${n.kind} ${n.node}`}`).join(', '));
+  }
   if (f.placed) out.push("Moved from the part's own frame to the model's");
+  return out;
+}
+
+// The sizes of the shape behind a picked face of a design, as lines for the panel: what the design
+// states, each with the parameter that holds it, and the note of the feature that names the face.
+export function sizeLines(f: FaceNumbers): string[] {
+  if (!f.shape) return [];
+  const out: string[] = [];
+  const sizes = f.shape.sizes.filter((x) => x.value !== undefined)
+    .map((x) => `${x.what} ${mm(x.value)} mm${x.param ? ` (${x.param})` : ''}`);
+  const who = f.name || `${f.shape.kind} ${f.node}`;
+  if (sizes.length) out.push(`${who}: ${sizes.join(', ')}`);
+  if (f.shape.scale !== undefined) out.push(`Scaled by ${mm(f.shape.scale)} in the model`);
+  if (f.feature?.note) out.push(`${f.feature.name || f.feature.kind}: ${f.feature.note}`);
   return out;
 }
 

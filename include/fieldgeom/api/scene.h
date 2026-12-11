@@ -16,6 +16,7 @@
 #include <limits>
 #include <memory>
 #include <mutex>
+#include <optional>
 #include <span>
 #include <string>
 #include <string_view>
@@ -25,6 +26,8 @@
 #include "fieldgeom/compile/program.h"
 #include "fieldgeom/core/diagnostic.h"
 #include "fieldgeom/core/job.h"
+#include "fieldgeom/core/json.h"
+#include "fieldgeom/core/json_value.h"
 #include "fieldgeom/eval/evaluator.h"
 #include "fieldgeom/graph/feature.h"
 #include "fieldgeom/graph/graph.h"
@@ -60,6 +63,10 @@ class DesignFaces {
   explicit DesignFaces(std::shared_ptr<const compile::Program> design, unsigned threads = 1,
                        std::shared_ptr<boundary::Memory> memory = nullptr);
   const std::shared_ptr<const compile::Program>& get() const;
+  // The same faces with their edges and corners, for whoever describes one of them. Face number f
+  // of it is face number f of the solid in get(), which says where each came from (Leaf::from).
+  // Null: there are none.
+  std::shared_ptr<const brep::Model> model() const;
   // False: there are none, or one of them cannot be evaluated. Near that one nothing is certain.
   bool whole() const;
   // Not empty: they were needed, and could not be worked out.
@@ -75,6 +82,7 @@ class DesignFaces {
   mutable std::mutex mutex_;
   mutable bool tried_ = false;
   mutable std::shared_ptr<const compile::Program> made_;
+  mutable std::shared_ptr<const brep::Model> model_;
   mutable std::string why_;
 };
 
@@ -150,6 +158,13 @@ struct PatchInfo {
   std::vector<std::uint32_t> path;    // indices into Scene::occurrences, from the root down
 };
 PatchInfo describe(const Scene& scene, const eval::PatchId& patch);
+
+// The provenance record as JSON, the same from every client:
+//   {"id": "0100007000140003", "role": "imported_face", "op_id": 7, "parent_a": 5, "parent_b": 3}
+// "id" is the whole record (fg::to_text) and the only member that is read back. The others say the
+// same in numbers, for people and scripts, and reading refuses a document in which they disagree.
+void patch_json(const eval::PatchId& patch, JsonWriter& w);
+std::optional<eval::PatchId> patch_from_json(const JsonValue& value);
 // The occurrence a path entry stands for.
 const io::Occurrence& occurrence(const Scene& scene, std::uint32_t index);
 // The names along a path, root first, joined by '/': "pinset_1/pin_2". Empty for a part that is

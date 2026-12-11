@@ -110,7 +110,7 @@ class Cutter {
 
  private:
   using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
-  static Key key(const eval::PatchId& p) { return {p.node, p.face, p.instance}; }
+  static Key key(const eval::PatchId& p) { return {p.node(), p.face(), p.instance()}; }
 
   Triangle corners(std::uint32_t t) const {
     return {place_of_[s_.triangles[3 * t]], place_of_[s_.triangles[3 * t + 1]],

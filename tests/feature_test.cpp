@@ -370,9 +370,9 @@ TEST(FeatureLayer, TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack) {
         EXPECT_LE(std::abs(at.value), at.error_bound + (exact ? 0.0 : 2e-15))
             << "radius " << radius << ", sample " << k << ", z " << z;
         largest = std::max(largest, std::abs(at.value));
-        EXPECT_EQ(at.patch.node, kDrill.v);
+        EXPECT_EQ(at.patch.node(), kDrill.v);
         const fg::graph::Owner owner =
-            fg::graph::owner_of(s.features, s.graph, {NodeId{at.patch.node}, at.patch.face});
+            fg::graph::owner_of(s.features, s.graph, {NodeId{at.patch.node()}, at.patch.face()});
         EXPECT_EQ(owner.feature, kHole);
         EXPECT_EQ(owner.role, "wall");
       }
@@ -436,7 +436,7 @@ TEST(FeatureLayer, TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack) {
     const fg::eval::Sample a = fg::query::probe(*before, {x, y, z});
     const fg::eval::Sample b = fg::query::probe(*after, {x, y, z});
     ++far;
-    EXPECT_EQ(a.patch.node, kBlock.v) << x << " " << y << " " << z;
+    EXPECT_EQ(a.patch.node(), kBlock.v) << x << " " << y << " " << z;
     if (!same_bits(a, b) && ++differ <= 3) {
       ADD_FAILURE() << "at " << x << " " << y << " " << z << ": " << a.value << " +- "
                     << a.error_bound << " (" << fg::eval::to_string(a.status) << ") became "
@@ -655,7 +655,7 @@ TEST(FeatureLayer, AReferenceIsFoundByItsNameOrReportedNeverGuessed) {
   const auto owner_at = [&](const fg::Vec3& p) {
     const fg::eval::Sample at = fg::query::probe(*program, p);
     EXPECT_LE(std::abs(at.value), at.error_bound) << p.x << " " << p.y << " " << p.z;
-    return fg::graph::owner_of(now.features, now.graph, {NodeId{at.patch.node}, at.patch.face});
+    return fg::graph::owner_of(now.features, now.graph, {NodeId{at.patch.node()}, at.patch.face()});
   };
   EXPECT_EQ(owner_at({5.0, 0.0, 0.0}).role, "wall");
   EXPECT_EQ(owner_at({5.0, 0.0, 0.0}).feature, kHole);

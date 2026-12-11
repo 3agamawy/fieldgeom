@@ -1,5 +1,6 @@
 // Built in place of brick_engine.cu when there is no CUDA toolkit.
 #include "fieldgeom/gpu/brick_engine.h"
+#include "fieldgeom/gpu/interval_probe.h"
 
 namespace fg::gpu {
 
@@ -27,5 +28,15 @@ std::size_t free_memory(int) { return 0; }
 bool short_of_memory(const std::string&) { return false; }
 void* pinned(std::size_t) { return nullptr; }
 void unpin(void*) {}
+bool interval_probe(IntervalOp, std::span<const Bounds<float>>, std::span<const Bounds<float>>,
+                    std::span<Bounds<float>>, std::string& why, int) {
+  why = "built without the CUDA toolkit";
+  return false;
+}
+bool interval_probe(IntervalOp, std::span<const Bounds<double>>, std::span<const Bounds<double>>,
+                    std::span<Bounds<double>>, std::string& why, int) {
+  why = "built without the CUDA toolkit";
+  return false;
+}
 
 }  // namespace fg::gpu

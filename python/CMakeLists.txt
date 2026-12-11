@@ -8,6 +8,9 @@ set_target_properties(
   fieldgeom_native PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/fieldgeom
                               LIBRARY_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/fieldgeom)
 configure_file(fieldgeom/__init__.py ${CMAKE_CURRENT_BINARY_DIR}/fieldgeom/__init__.py COPYONLY)
+# Shapes written in Python and saved as .shape.json (step #20, first part). Plain Python: it
+# writes the file itself and needs the library only to load it afterwards.
+configure_file(fieldgeom/shapes.py ${CMAKE_CURRENT_BINARY_DIR}/fieldgeom/shapes.py COPYONLY)
 
 # The test needs a Python with numpy. The first one that has it is used.
 if(FG_BUILD_TESTS AND NOT FG_PYTHON)
@@ -31,6 +34,25 @@ if(FG_BUILD_TESTS AND FG_PYTHON)
   set_tests_properties(
     python.simulate PROPERTIES LABELS unit ENVIRONMENT
                                "FIELDGEOM_NATIVE=$<TARGET_FILE:fieldgeom_native>;PYTHONDONTWRITEBYTECODE=1")
+  # Step #20, first part: shapes written in Python give the bytes the engine writes, and the
+  # engine reads them. Step #7: the example of the README runs as it stands.
+  foreach(case "shapes:test_shapes.py:${PROJECT_SOURCE_DIR}/tests/data"
+               "readme:test_readme.py:${PROJECT_SOURCE_DIR}")
+    string(REPLACE ":" ";" case "${case}")
+    list(GET case 0 name)
+    list(GET case 1 script)
+    list(REMOVE_AT case 0 1)
+    list(JOIN case ":" where)  # a Windows path holds a colon of its own
+    add_test(NAME python.${name} COMMAND ${FG_PYTHON} ${CMAKE_CURRENT_SOURCE_DIR}/${script} ${where})
+    set_tests_properties(
+      python.${name} PROPERTIES LABELS unit ENVIRONMENT
+                                "FIELDGEOM_NATIVE=$<TARGET_FILE:fieldgeom_native>;PYTHONDONTWRITEBYTECODE=1")
+  endforeach()
+  # Step #5: every shape file of the repository against the published schema of version 1, and
+  # the shared cases, good and bad. The checker is plain Python: it needs no package.
+  add_test(NAME shape.schema COMMAND ${FG_PYTHON} ${PROJECT_SOURCE_DIR}/tools/check_shape_schema.py
+                                     ${PROJECT_SOURCE_DIR})
+  set_tests_properties(shape.schema PROPERTIES LABELS unit ENVIRONMENT "PYTHONDONTWRITEBYTECODE=1")
 elseif(FG_BUILD_TESTS)
   message(STATUS "No Python with numpy: the Python module is built and not tested")
 endif()

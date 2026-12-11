@@ -146,7 +146,7 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
 }
 
 std::uint32_t PatchTable::index(const eval::PatchId& p) {
-  const auto [it, fresh] = index_.try_emplace({p.node, p.face, p.instance}, 0U);
+  const auto [it, fresh] = index_.try_emplace({p.node(), p.face(), p.instance()}, 0U);
   if (fresh) {
     list_.push_back(p);
     it->second = static_cast<std::uint32_t>(list_.size());
@@ -158,7 +158,7 @@ void patch_json(const api::Scene& scene, const eval::PatchId& p, JsonWriter& j) 
   const api::PatchInfo info = api::describe(scene, p);
   if (!info.known) {
     // Not an imported solid: a primitive of the graph, named by its node.
-    const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
+    const graph::Node* node = scene.graph.find(graph::NodeId{p.node()});
     if (node == nullptr) {
       j.null();
       return;
@@ -167,15 +167,15 @@ void patch_json(const api::Scene& scene, const eval::PatchId& p, JsonWriter& j) 
     j.key("node").count(node->id.v);
     j.key("kind").text(graph::kind_name(node->kind));
     j.key("name").text(node->name);
-    j.key("face").count(p.face);
+    j.key("face").count(p.face());
     // The side as a person calls it, and the node that puts it there.
     const bool primitive = static_cast<int>(node->kind) < prim::kShapeCount;
     j.key("side").text(
-        primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face))
-                  : "face " + std::to_string(p.face));
+        primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face()))
+                  : "face " + std::to_string(p.face()));
     std::string path;
-    if (p.instance < scene.program->instances.size()) {
-      for (const graph::NodeId id : scene.program->instances[p.instance].path) {
+    if (p.instance() < scene.program->instances.size()) {
+      for (const graph::NodeId id : scene.program->instances[p.instance()].path) {
         const graph::Node* placing = scene.graph.find(id);
         if (placing == nullptr) continue;
         path += (path.empty() ? "" : " / ") +

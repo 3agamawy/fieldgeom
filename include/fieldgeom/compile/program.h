@@ -15,6 +15,7 @@
 #include "fieldgeom/core/distance_class.h"
 #include "fieldgeom/core/interval.h"
 #include "fieldgeom/core/ivec.h"
+#include "fieldgeom/core/patch_id.h"
 #include "fieldgeom/core/vec.h"
 #include "fieldgeom/graph/graph.h"
 #include "fieldgeom/prim/primitive.h"
@@ -73,6 +74,18 @@ struct Leaf {
 inline FaceFrom named(const Leaf& leaf, std::uint32_t face) {
   if (leaf.from != nullptr && face < leaf.from->size()) return (*leaf.from)[face];
   return {leaf.source, face, leaf.instance};
+}
+// The record that a result carries for face number `face` of the leaf (fieldgeom/core/patch_id.h).
+// THE one place where a record is formed. A face of an imported solid is an ImportedFace. A face
+// of a shape designed here is a PrimitiveFace, also where the design was worked out into a solid
+// first (`from`). compile() has refused whatever does not fit the record, so nothing is cut off
+// here. A leaf that names no face (far from every face of an imported solid) gives kNoFace.
+inline PatchId patch_of(const Leaf& leaf, std::uint32_t face) {
+  const bool designed =
+      leaf.kind != LeafKind::FaceSet || (leaf.from != nullptr && face < leaf.from->size());
+  const FaceFrom from = named(leaf, face);
+  return PatchId(designed ? SurfaceRole::PrimitiveFace : SurfaceRole::ImportedFace, from.source.v,
+                 from.face >= PatchId::kNoFace ? PatchId::kNoFace : from.face, from.instance);
 }
 
 // Operands a and b are the positions of earlier instructions, except for Leaf, where a is the

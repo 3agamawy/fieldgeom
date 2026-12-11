@@ -1,6 +1,7 @@
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 #include "fieldgeom/graph/shape.h"
 
+#include <algorithm>
 #include <array>
 #include <utility>
 #include <vector>
@@ -77,26 +78,44 @@ class Reader {
   explicit Reader(Diagnostics& found) : found_(found) {}
 
   bool read(const JsonValue& doc, Shape& out) {
-    if (doc.type != Type::Object || doc.get("fieldgeom_shape") == nullptr) {
+    // "fieldgeom_shape" is the earlier spelling of "schema_version": read, and never written.
+    const JsonValue* now = doc.type == Type::Object ? doc.get("schema_version") : nullptr;
+    const JsonValue* earlier = doc.type == Type::Object ? doc.get("fieldgeom_shape") : nullptr;
+    if (now == nullptr && earlier == nullptr) {
       fail("shape.not_a_shape", doc.line,
-           "this JSON document is not a shape: it has no \"fieldgeom_shape\" member");
+           "this JSON document is not a shape: it has no \"schema_version\" member");
       return false;
     }
-    const JsonValue& version = *doc.get("fieldgeom_shape");
+    if (now != nullptr && earlier != nullptr) {
+      fail("shape.version", earlier->line,
+           "the file states its version twice, as \"schema_version\" and under the earlier name "
+           "\"fieldgeom_shape\": only one of them may be there");
+      return false;
+    }
+    const JsonValue& version = now != nullptr ? *now : *earlier;
     if (version.type != Type::Number || !version.is_count || version.count == 0) {
       fail("shape.version", version.line,
-           "\"fieldgeom_shape\" must be the version of the layout, a whole number from 1");
+           std::string("\"") + (now != nullptr ? "schema_version" : "fieldgeom_shape") +
+               "\" must be the version of the layout, a whole number from 1");
       return false;
     }
-    if (version.count > kShapeVersion) {
+    if (version.count != kShapeVersion) {
       fail("shape.version", version.line,
            "the file has layout version " + std::to_string(version.count) +
-               ", and this program reads up to version " + std::to_string(kShapeVersion));
+               ", and this program reads version " + std::to_string(kShapeVersion));
       return false;
     }
-    known(
-        doc, "the file",
-        {"fieldgeom_shape", "units", "root", "next_ids", "params", "nodes", "datums", "features"});
+    // Names that version 1 holds back for what is to come (docs/specs/SHAPE_FORMAT.md).
+    for (const char* held : {"profiles", "revolves"}) {
+      if (const JsonValue* v = doc.get(held)) {
+        fail("shape.reserved", v->line,
+             std::string("the file has a member \"") + held +
+                 "\", which is reserved: it is a name of version 1 that no file may use yet");
+      }
+    }
+    known(doc, "the file",
+          {"schema_version", "fieldgeom_shape", "units", "root", "next_ids", "params", "nodes",
+           "datums", "features", "profiles", "revolves"});
     if (const JsonValue* units = doc.get("units")) {
       if (units->type != Type::String || units->text != "mm") {
         fail("shape.units", units->line, "\"units\" must be \"mm\": a shape is in millimetres");
@@ -213,7 +232,17 @@ class Reader {
       return false;
     }
     shape.features = std::move(features);
-    std::vector<Diagnostic> wrong = shape.graph.validate(shape.root);
+    // Every node by itself, also one that the shape does not use, and then the graph under the
+    // root.
+    std::vector<Diagnostic> wrong = shape.graph.check_nodes();
+    for (Diagnostic& d : shape.graph.validate(shape.root)) {
+      const bool said = std::any_of(wrong.begin(), wrong.end(), [&d](const Diagnostic& w) {
+        return w.code == d.code && w.entity_id == d.entity_id && w.message == d.message;
+      });
+      if (!said) {
+        wrong.push_back(std::move(d));
+      }
+    }
     const std::vector<Diagnostic> records = validate(shape.features, shape.graph);
     wrong.insert(wrong.end(), records.begin(), records.end());
     for (Diagnostic& d : wrong) {
@@ -339,6 +368,11 @@ class Reader {
         fail("shape.kind", kind->line,
              who + " is of kind \"" + kind->text +
                  "\", which is no kind of node (the kinds: " + known_kinds() + ")");
+        good = false;
+      } else if (n.kind == Kind::Profile2D || n.kind == Kind::Revolve || n.kind == Kind::Sweep) {
+        fail("shape.reserved", kind->line,
+             who + " is of kind \"" + kind->text +
+                 "\", which is reserved: it is a name of version 1 that no file may use yet");
         good = false;
       }
     } else {
@@ -602,7 +636,7 @@ std::string to_json(const Shape& shape) {
   const Graph& g = shape.graph;
   JsonWriter j;
   j.begin_object();
-  j.key("fieldgeom_shape").count(kShapeVersion);
+  j.key("schema_version").count(kShapeVersion);
   j.key("units").text("mm");
   j.key("root").count(shape.root.v);
   const Features& fs = shape.features;

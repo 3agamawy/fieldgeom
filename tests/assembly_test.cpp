@@ -174,8 +174,7 @@ TEST(Assembly, EachSolidIsStoredOnceAndPlacedByItsOccurrences) {
     }
     std::vector<std::string> got;
     for (const fg::compile::Leaf& leaf : scene->program->leaves) {
-      const PatchInfo info =
-          fg::api::describe(*scene, fg::eval::PatchId{leaf.source.v, 0, leaf.instance});
+      const PatchInfo info = fg::api::describe(*scene, fg::compile::patch_of(leaf, 0));
       ASSERT_TRUE(info.known);
       EXPECT_EQ(info.root, scene->import.assembly.roots.at(0));
       got.push_back(scene->import.parts[info.part].name + " at " +
@@ -302,8 +301,12 @@ TEST(Scene, APartAloneIsItsSolid) {
   }
   EXPECT_GT(faces, 400);
   // A patch of another scene is not known here.
-  EXPECT_FALSE(fg::api::describe(*scene, fg::eval::PatchId{987654, 0, 0}).known);
-  EXPECT_FALSE(fg::api::describe(*scene, fg::eval::PatchId{scene->root.v, 0, 77}).known);
+  EXPECT_FALSE(
+      fg::api::describe(*scene, fg::eval::PatchId{fg::SurfaceRole::ImportedFace, 987654, 0, 0})
+          .known);
+  EXPECT_FALSE(fg::api::describe(
+                   *scene, fg::eval::PatchId{fg::SurfaceRole::ImportedFace, scene->root.v, 0, 77})
+                   .known);
 }
 
 // ----------------------------------------------------------------- what cannot be answered

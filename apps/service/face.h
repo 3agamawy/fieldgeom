@@ -16,4 +16,11 @@ namespace fg::service {
 // writing nothing, when the patch is not a face of a file the scene read.
 bool face_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& w);
 
+// The same for a face of a basic shape of a design: the shape with its sizes as the design states
+// them, each with the parameter that holds it, the feature that names the face with its note, and,
+// where the faces of the design were worked out, the face as it is on the finished part: its
+// surface, the edges where it meets other shapes, and those shapes. False, writing nothing, when
+// the patch is not a face of a basic shape.
+bool design_face_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& w);
+
 }  // namespace fg::service

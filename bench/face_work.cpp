@@ -30,7 +30,7 @@ using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
 double since(Clock::time_point from) {
   return std::chrono::duration<double>(Clock::now() - from).count();
 }
-Key key(const fg::eval::PatchId& p) { return {p.node, p.face, p.instance}; }
+Key key(const fg::eval::PatchId& p) { return {p.node(), p.face(), p.instance()}; }
 
 struct Watch final : fg::eval::Evaluator {
   const fg::eval::Evaluator& within;
@@ -99,8 +99,11 @@ int main(int argc, char** argv) {
       if (!i.known || !i.has_face) return "no face named";
       const auto& model = scene->import.parts[i.part].model;
       const std::string kind = to_string(model.surfaces[model.faces[i.face].surface].kind);
-      const bool round = kind == "cylinder" || kind == "cone" || kind == "sphere" || kind == "torus";
-      return std::string(kind == "plane" ? "flat" : round ? "round" : "freeform") +
+      const bool round =
+          kind == "cylinder" || kind == "cone" || kind == "sphere" || kind == "torus";
+      return std::string(kind == "plane" ? "flat"
+                         : round         ? "round"
+                                         : "freeform") +
              (triangles.contains(key(p)) ? ", shown" : ", NOT shown");
     };
     std::map<Key, std::string> names;
@@ -114,9 +117,9 @@ int main(int argc, char** argv) {
     for (const auto& [k, n] : triangles) {
       if (names.contains(k)) classes[names[k]].triangles += n;
     }
-    std::printf("file %zu: drawing %.2f s on %u threads, %zu points asked in %.2f s, %zu triangles\n",
-                f + 1, drawing, threads, watch.points.size(), watch.seconds,
-                surface.triangles.size() / 3);
+    std::printf(
+        "file %zu: drawing %.2f s on %u threads, %zu points asked in %.2f s, %zu triangles\n",
+        f + 1, drawing, threads, watch.points.size(), watch.seconds, surface.triangles.size() / 3);
     std::mt19937_64 rng(7);
     for (auto& [n, c] : classes) {
       std::shuffle(c.points.begin(), c.points.end(), rng);
@@ -125,12 +128,12 @@ int main(int argc, char** argv) {
       const Clock::time_point at = Clock::now();
       reference->eval(std::span(c.points).first(some), watch.last, out);
       const double each = since(at) / static_cast<double>(some);
-      std::printf("  %-22s %5zu faces  %9zu points (%5.1f%%)  about %7.2f s  %8llu triangles\n",
-                  n.c_str(), c.faces.size(), c.points.size(),
-                  100.0 * static_cast<double>(c.points.size()) /
-                      static_cast<double>(watch.points.size()),
-                  each * static_cast<double>(c.points.size()),
-                  static_cast<unsigned long long>(c.triangles));
+      std::printf(
+          "  %-22s %5zu faces  %9zu points (%5.1f%%)  about %7.2f s  %8llu triangles\n", n.c_str(),
+          c.faces.size(), c.points.size(),
+          100.0 * static_cast<double>(c.points.size()) / static_cast<double>(watch.points.size()),
+          each * static_cast<double>(c.points.size()),
+          static_cast<unsigned long long>(c.triangles));
     }
     std::fflush(stdout);
   }

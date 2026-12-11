@@ -15,6 +15,7 @@
 #include <vector>
 
 #include "face_set_data.h"
+#include "fieldgeom/core/interval_math.h"
 
 namespace fg::brep {
 
@@ -571,15 +572,15 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   // The band the unsigned distance lies in, widened by what the file's gaps and the rounding of
   // its frames can hide.
   const double widen = d.slack + 64.0 * 2.3e-16 * norm(p);
-  const double a = std::nextafter(lo - widen, -kInf);
-  double b = std::nextafter(best + widen, kInf);
+  const double a = IntervalMath<double>::sub_down(lo, widen);
+  double b = IntervalMath<double>::add_up(best, widen);
   // What is stated adds only the gaps that can matter here (docs/specs/P2.md, section 14). So does
   // the one decision that rests on it, whether the band holds the surface. Every other decision
   // keeps the gaps of the whole solid.
   out.gaps = query.gaps_here ? gaps_near(p, best) : d.slack;
   const double here = out.gaps + 64.0 * 2.3e-16 * norm(p);
-  const double a_here = std::nextafter(lo - here, -kInf);
-  double b_here = std::nextafter(best + here, kInf);
+  const double a_here = IntervalMath<double>::sub_down(lo, here);
+  double b_here = IntervalMath<double>::add_up(best, here);
   const double dark = unevaluated(p);
   out.clear = std::max(0.0, std::min(a, dark));
 

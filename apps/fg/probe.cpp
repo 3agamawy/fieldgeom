@@ -111,11 +111,11 @@ struct Named {
 Named name(const api::Scene& scene, const eval::Sample& s) {
   Named out;
   out.owner =
-      graph::owner_of(scene.features, scene.graph, {graph::NodeId{s.patch.node}, s.patch.face});
+      graph::owner_of(scene.features, scene.graph, {graph::NodeId{s.patch.node()}, s.patch.face()});
   out.feature = scene.features.find(out.owner.feature);
   out.info = api::describe(scene, s.patch);
   if (!out.info.known) {
-    out.node = scene.graph.find(graph::NodeId{s.patch.node});
+    out.node = scene.graph.find(graph::NodeId{s.patch.node()});
     return out;
   }
   out.part = &scene.import.parts[out.info.part];
@@ -137,6 +137,10 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
   out += "  error bound  " + text_of(s.error_bound) + " mm\n";
   out += std::string("  status       ") + eval::to_string(s.status) + "\n";
   out += "  gradient     " + text_of(s.gradient) + "\n";
+  if (!s.patch.none()) {
+    const char* role = role_name(s.patch.role());
+    out += "  face id      " + to_text(s.patch) + " (" + (role != nullptr ? role : "?") + ")\n";
+  }
   if (n.part != nullptr) {
     out += "  part         \"" + n.part->name + "\"";
     if (n.part->model.solids.size() > 1) out += ", solid " + std::to_string(n.info.solid + 1);
@@ -153,7 +157,7 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     out += "  node         #" + std::to_string(n.node->id.v) + " " +
            std::string(graph::kind_name(n.node->kind));
     if (!n.node->name.empty()) out += " \"" + n.node->name + "\"";
-    out += ", face " + std::to_string(s.patch.face) + "\n";
+    out += ", face " + std::to_string(s.patch.face()) + "\n";
   }
   if (n.feature != nullptr) {
     out += "  feature      #" + std::to_string(n.feature->id.v) +
@@ -185,6 +189,8 @@ void sample_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
   w.key("side").text(side_of(s));
   w.key("gradient");
   vector(w, s.gradient);
+  w.key("provenance");
+  api::patch_json(s.patch, w);
   if (n.part != nullptr) {
     w.key("part").text(n.part->name);
     w.key("part_index").count(n.info.part);
@@ -205,7 +211,7 @@ void sample_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     w.key("id").count(n.node->id.v);
     w.key("kind").text(graph::kind_name(n.node->kind));
     w.key("name").text(n.node->name);
-    w.key("face").count(s.patch.face);
+    w.key("face").count(s.patch.face());
     w.end_object();
   }
   if (n.feature != nullptr) {

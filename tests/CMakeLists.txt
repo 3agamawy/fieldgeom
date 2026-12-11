@@ -46,6 +46,13 @@ add_executable(
   feature_test.cpp
   fingerprint_test.cpp
   mesh_test.cpp
+  patch_id_test.cpp
+  far_from_origin_test.cpp
+  interval_math_test.cpp
+  seam_free_test.cpp
+  shape_v1_test.cpp
+  field_apart_test.cpp
+  surface_golden_test.cpp
   oracle_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
@@ -68,6 +75,28 @@ endif()
 add_test(NAME layering COMMAND ${CMAKE_COMMAND} -DFG_ROOT=${PROJECT_SOURCE_DIR} -P
                                ${PROJECT_SOURCE_DIR}/tools/check_layering.cmake)
 set_tests_properties(layering PROPERTIES LABELS unit)
+# The check can fail: a tree with a planted fault is refused, and for the reason planted.
+add_test(NAME layering.sees_rounding
+         COMMAND ${CMAKE_COMMAND} -DFG_ROOT=${CMAKE_CURRENT_SOURCE_DIR}/data/layering/rounding -P
+                 ${PROJECT_SOURCE_DIR}/tools/check_layering.cmake)
+set_tests_properties(
+  layering.sees_rounding PROPERTIES LABELS unit PASS_REGULAR_EXPRESSION
+                                    "planted.cpp:[ \r\n]+rounds outside fieldgeom/core/interval_math.h")
+# Step #4: a module that answers a point asks for no angle. Step #6: no geometry module includes
+# `process` or `motion`, and none holds one of their terms.
+foreach(case "angles:asks for an angle where a point is answered"
+             "process:module 'eval' must not include module 'process'"
+             "terms:module 'eval' holds a term of process or motion")
+  string(REPLACE ":" ";" case "${case}")
+  list(GET case 0 fault)
+  list(GET case 1 said)
+  string(REPLACE " " "[ \r\n]+" said "${said}")  # a long message is wrapped
+  add_test(NAME layering.sees_${fault}
+           COMMAND ${CMAKE_COMMAND} -DFG_ROOT=${CMAKE_CURRENT_SOURCE_DIR}/data/layering/${fault} -P
+                   ${PROJECT_SOURCE_DIR}/tools/check_layering.cmake)
+  set_tests_properties(layering.sees_${fault} PROPERTIES LABELS unit PASS_REGULAR_EXPRESSION
+                                                         "planted.cpp:[ \r\n]+${said}")
+endforeach()
 
 # The tool itself, as a user starts it: what `fg inspect --json` prints is the stored report,
 # byte for byte, and its exit code says whether the model has errors.

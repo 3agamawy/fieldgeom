@@ -339,10 +339,10 @@ TEST(Shape, EveryDamagedOrUnknownInputIsRefusedWithItsReason) {
       {"ISO-10303-21;\nHEADER;\n", "shape.syntax", "not a JSON value"},
       {edited("\"value\": 10", "\"value\": NaN"), "shape.syntax", "line 6"},
       {edited("\"id\": 2, \"kind\"", "\"id\": 2, \"id\": 2, \"kind\""), "shape.syntax", "twice"},
-      {"[1, 2, 3]", "shape.not_a_shape", "fieldgeom_shape"},
-      {"{\"nodes\": []}", "shape.not_a_shape", "fieldgeom_shape"},
-      {edited("\"fieldgeom_shape\": 1", "\"fieldgeom_shape\": 2"), "shape.version", "version 2"},
-      {edited("\"fieldgeom_shape\": 1", "\"fieldgeom_shape\": \"1\""), "shape.version", "whole"},
+      {"[1, 2, 3]", "shape.not_a_shape", "schema_version"},
+      {"{\"nodes\": []}", "shape.not_a_shape", "schema_version"},
+      {edited("\"schema_version\": 1", "\"schema_version\": 2"), "shape.version", "version 2"},
+      {edited("\"schema_version\": 1", "\"schema_version\": \"1\""), "shape.version", "whole"},
       {edited("\"units\": \"mm\"", "\"units\": \"inch\""), "shape.units", "millimetres"},
       {edited("\"root\": 3,", "\"root\": 3,\n  \"colour\": \"red\","), "shape.unknown_member",
        "colour"},
@@ -364,7 +364,7 @@ TEST(Shape, EveryDamagedOrUnknownInputIsRefusedWithItsReason) {
       {edited("\"name\": \"drill\"", "\"name\": \"drill\", \"suppressed\": 1"), "shape.value",
        "true or false"},
       {edited("[40, 30, 12]", "[40, 30]"), "graph.args", "3"},
-      {edited("\"kind\": \"difference\"", "\"kind\": \"sweep\""), "graph.unsupported", "sweep"},
+      {edited("\"kind\": \"difference\"", "\"kind\": \"sweep\""), "shape.reserved", "sweep"},
       {cycle, "graph.", ""},
   };
   int index = 0;

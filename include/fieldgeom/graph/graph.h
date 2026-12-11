@@ -148,6 +148,10 @@ class Graph {
   // Everything wrong with the graph under `root`. Empty when it can be compiled. Sizes of
   // primitives and imported data are checked later, by compile, which knows them.
   std::vector<Diagnostic> validate(NodeId root) const;
+  // What is wrong with each node taken by itself, also one that no shape uses: its kind, how many
+  // inputs and numbers it has, and the numbers. Empty when nothing is. The reader of a shape file
+  // asks this, so that a file is never half understood.
+  std::vector<Diagnostic> check_nodes() const;
 
   friend bool operator==(const Graph&, const Graph&) = default;
 

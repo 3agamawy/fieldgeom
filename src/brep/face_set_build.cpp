@@ -983,6 +983,7 @@ struct Builder {
       e.seam = e.uses == 2 && e.face[0] == e.face[1];
     }
     d.info.faces = static_cast<std::uint32_t>(d.faces.size());
+    d.info.model_faces = static_cast<std::uint32_t>(m.faces.size());
 
     // What is exact, and a box for every face.
     const double pad0 = d.info.tolerance;

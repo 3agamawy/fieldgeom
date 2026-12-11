@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "root": 4,
+  "params": [
+    {"id": 1, "name": "width", "value": 40},
+    {"id": 2, "name": "hole \"A\" <size>", "value": 6.5},
+    {"id": 5, "value": 0.1}
+  ],
+  "nodes": [
+    {"id": 1, "kind": "box", "name": "block", "args": [{"param": 1}, 30, 12]},
+    {"id": 2, "kind": "cylinder", "name": "drill", "args": [{"param": 2}, 40]},
+    {"id": 3, "kind": "sphere", "name": "not used now", "args": [{"param": 5}], "suppressed": true},
+    {"id": 4, "kind": "difference", "inputs": [1, 2, 3]}
+  ]
+}

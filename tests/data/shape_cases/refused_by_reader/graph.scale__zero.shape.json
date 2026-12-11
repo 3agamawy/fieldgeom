@@ -1,0 +1,1 @@
+{"schema_version": 1, "root": 2, "nodes": [{"id": 1, "kind": "sphere", "args": [10]}, {"id": 2, "kind": "scale", "inputs": [1], "args": [0]}]}

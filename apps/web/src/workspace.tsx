@@ -4,7 +4,7 @@ import type { ReactNode, RefObject } from 'react';
 
 import { CLOSED, api, finished } from './data.ts';
 import type { FaceNumbers, JobStatus, Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
-import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, faceLines, groupsOf, hidden, mm, niceStep, plane, point, readPoint, switchGroup, switchMember } from './look.ts';
+import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, faceLines, groupsOf, hidden, mm, niceStep, plane, point, readPoint, sizeLines, switchGroup, switchMember } from './look.ts';
 import type { Off } from './look.ts';
 import { gpuLine } from './gpu.ts';
 import type { GpuUse } from './gpu.ts';
@@ -115,7 +115,9 @@ function Readout({ spot }: { spot: Spot }) {
       {s.part && <tr><th>Part</th><td>{s.part}{s.occurrence && <span className="dim"> at {s.occurrence}</span>}</td></tr>}
       {s.node && <tr><th>Made by</th><td>{s.node.name || s.node.kind} <span className="dim">({s.node.kind}, node {s.node.id})</span></td></tr>}
       {s.feature && <tr><th>Feature</th><td>{s.feature.name || s.feature.kind} {s.feature.role}</td></tr>}
-      {spot.numbers && <tr><th>The face</th>
+      {spot.numbers && sizeLines(spot.numbers).length > 0 && <tr><th>Sizes</th>
+        <td id="shape-sizes">{sizeLines(spot.numbers).map((line, i) => <div key={i}>{line}</div>)}</td></tr>}
+      {spot.numbers && faceLines(spot.numbers).length > 0 && <tr><th>{spot.numbers.shape ? 'The face, on the part' : 'The face'}</th>
         <td id="face-numbers">{faceLines(spot.numbers).map((line, i) => <div key={i}>{line}</div>)}</td></tr>}
       {s.closest && <tr><th>Nearest surface point</th><td className="mono">{point(s.closest)}</td></tr>}
       {step && <tr><th>From the spot before</th>
@@ -369,9 +371,11 @@ export function Workspace({ model, addMap, fail }: {
         const p = patches[seen.patch];
         setChosen({ part: p?.part_index, face: p?.face, patch: seen.patch });
         say({ sample: s, what: 'On the surface', certain: true, within: s.value !== null && s.error_bound !== null ? Math.abs(s.value) + s.error_bound : undefined });
-        if (p?.part_index !== undefined) {
-          const numbers = await api.face(model, seen.patch);
-          setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+        // The numbers of the face, of a file or of a shape of a design. A face that has none
+        // (of a shape that is not a basic one) leaves the panel as it is.
+        if (p?.part_index !== undefined || p?.node !== undefined) {
+          const numbers = await api.face(model, seen.patch).catch(() => undefined);
+          if (numbers) setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
         }
         return;
       }
@@ -387,10 +391,10 @@ export function Workspace({ model, addMap, fail }: {
       const s = p.sample!;
       setChosen({ part: s.part_index, face: s.face?.index, patch: p.patch });
       say({ sample: s, what: p.cut ? 'On the cut, inside the material' : 'On the surface', certain: p.certain, within: p.within });
-      // The numbers of a face of the file, when they come, while this spot is still shown.
-      if (!p.cut && s.face && p.patch) {
-        const numbers = await api.face(model, p.patch);
-        setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+      // The numbers of the face, when they come, while this spot is still shown.
+      if (!p.cut && (s.face || s.node) && p.patch) {
+        const numbers = await api.face(model, p.patch).catch(() => undefined);
+        if (numbers) setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
       }
     } catch (e) {
       wrong(e);

@@ -539,7 +539,9 @@ struct Service::Impl {
       patch = m.table.list()[number - 1];
     }
     JsonWriter w;
-    if (!face_json(*scene, patch, w)) throw Refused(404, "that face is not a face of the file");
+    if (!face_json(*scene, patch, w) && !design_face_json(*scene, patch, w)) {
+      throw Refused(404, "that face is not a face of the file or of a shape of the design");
+    }
     return w.take();
   }
 

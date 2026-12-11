@@ -336,6 +336,16 @@ std::vector<NodeId> Graph::active_inputs(const Node& node) const {
 
 DistanceClass Graph::classify(NodeId id) const { return Classifier(*this).of(id); }
 
+std::vector<Diagnostic> Graph::check_nodes() const {
+  std::vector<Diagnostic> out;
+  for (const Node& n : nodes_) {
+    for (Diagnostic& d : check_node(*this, n)) {
+      out.push_back(std::move(d));
+    }
+  }
+  return out;
+}
+
 std::vector<Diagnostic> Graph::validate(NodeId root) const {
   std::vector<Diagnostic> out;
   const Node* top = find(root);

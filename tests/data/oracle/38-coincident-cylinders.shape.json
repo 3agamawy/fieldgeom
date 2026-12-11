@@ -1,5 +1,5 @@
 {
-  "fieldgeom_shape": 1,
+  "schema_version": 1,
   "units": "mm",
   "root": 5,
   "params": [],

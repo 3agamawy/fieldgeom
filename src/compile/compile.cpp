@@ -5,6 +5,7 @@
 #include <cmath>
 #include <cstdio>
 #include <limits>
+#include <map>
 #include <string>
 
 #include "fieldgeom/brep/face_set.h"
@@ -141,6 +142,7 @@ class Lowering {
   Lowering(const Graph& g, const Resources& resources, Program& out, std::vector<Diagnostic>& d)
       : g_(g), resources_(resources), out_(out), diagnostics_(d) {
     out_.instances.push_back({});
+    instance_index_.emplace(std::vector<NodeId>{}, 0U);
   }
 
   Slot lower(NodeId id, const Context& ctx) {
@@ -263,14 +265,15 @@ class Lowering {
     return true;
   }
 
+  // The same numbers as a search of the list from its start would give, without the search: an
+  // assembly of very many occurrences would spend its time there.
   std::uint32_t instance_of(const std::vector<NodeId>& path) {
-    const InstanceInfo wanted{path};
-    const auto it = std::find(out_.instances.begin(), out_.instances.end(), wanted);
-    if (it != out_.instances.end()) {
-      return static_cast<std::uint32_t>(it - out_.instances.begin());
+    const auto [at, fresh] =
+        instance_index_.try_emplace(path, static_cast<std::uint32_t>(out_.instances.size()));
+    if (fresh) {
+      out_.instances.push_back(InstanceInfo{path});
     }
-    out_.instances.push_back(wanted);
-    return static_cast<std::uint32_t>(out_.instances.size() - 1);
+    return at->second;
   }
 
   // Reads a primitive's numbers and turns them into the kernel's: radii and half sizes.
@@ -418,7 +421,53 @@ class Lowering {
   const Resources& resources_;
   Program& out_;
   std::vector<Diagnostic>& diagnostics_;
+  std::map<std::vector<NodeId>, std::uint32_t> instance_index_;  // of out_.instances
 };
+
+// Every surface must have a name that fits the provenance record (fieldgeom/core/patch_id.h). A
+// shape beyond its limits is refused here, so that no record is ever cut short. One diagnostic for
+// each kind of limit, at the first leaf that is beyond it.
+void check_identity(const Graph& g, const Program& program, std::vector<Diagnostic>& found) {
+  bool said[3] = {false, false, false};
+  const auto refuse = [&](int which, NodeId at, const std::string& what, std::uint64_t is,
+                          std::uint64_t most) {
+    if (said[which]) return;
+    said[which] = true;
+    Diagnostic d;
+    d.severity = Severity::Error;
+    d.code = "identity.limit";
+    d.entity_id = at.v;
+    if (const Node* n = g.find(at)) d.entity_type = std::string(graph::kind_name(n->kind));
+    d.message = what + " is " + std::to_string(is) +
+                ", and the identity of a surface holds at most " + std::to_string(most);
+    d.effect = "The shape is not compiled: its surfaces could not all be told apart.";
+    found.push_back(std::move(d));
+  };
+  const auto check = [&](NodeId at, std::uint64_t node, std::uint64_t faces,
+                         std::uint64_t instance) {
+    if (node > PatchId::kMaxOp)
+      refuse(0, at, "the id of a node that owns a surface", node, PatchId::kMaxOp);
+    // The largest face number says "no face", so there is room for one face less.
+    if (faces > PatchId::kNoFace)
+      refuse(1, at, "the number of faces of one solid's model", faces, PatchId::kNoFace);
+    if (instance > PatchId::kMaxParent) {
+      refuse(2, at, "the number of placements", instance, PatchId::kMaxParent);
+    }
+  };
+  for (const Leaf& leaf : program.leaves) {
+    std::uint64_t faces = 0;
+    if (leaf.kind == LeafKind::FaceSet && leaf.resource < program.face_sets.size() &&
+        program.face_sets[leaf.resource] != nullptr) {
+      faces = program.face_sets[leaf.resource]->info().model_faces;
+    }
+    check(leaf.source, leaf.source.v, faces, leaf.instance);
+    if (leaf.from != nullptr) {
+      for (const FaceFrom& from : *leaf.from) {
+        check(leaf.source, from.source.v, std::uint64_t{from.face} + 1, from.instance);
+      }
+    }
+  }
+}
 
 // The leaf's own-frame box that contains the image of a world box.
 IVec3 to_own(const Placement& place, const IVec3& world) {
@@ -436,6 +485,10 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
   auto program = std::make_shared<Program>();
   Lowering lowering(graph, resources, *program, result.diagnostics);
   const Slot top = lowering.lower(root, Context{});
+  if (!result.diagnostics.empty()) {
+    return result;
+  }
+  check_identity(graph, *program, result.diagnostics);
   if (!result.diagnostics.empty()) {
     return result;
   }

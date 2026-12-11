@@ -322,10 +322,10 @@ TEST(Engine, AShapeFileLoadsAsTheFieldOfItsGraph) {
   // The block is 40 x 30 x 12 about the origin, and the hole is 10 across, along z.
   const fg::eval::Sample beside = fg::query::probe(*scene->program, {25.0, 0.0, 0.0});
   EXPECT_EQ(beside.value, 5.0);
-  EXPECT_EQ(beside.patch.node, 1U) << "the block";
+  EXPECT_EQ(beside.patch.node(), 1U) << "the block";
   const fg::eval::Sample in_hole = fg::query::probe(*scene->program, {0.0, 0.0, 0.0});
   EXPECT_EQ(in_hole.value, 5.0);
-  EXPECT_EQ(in_hole.patch.node, 2U) << "the drill";
+  EXPECT_EQ(in_hole.patch.node(), 2U) << "the drill";
   const fg::eval::Sample in_metal = fg::query::probe(*scene->program, {15.0, 0.0, 0.0});
   EXPECT_EQ(in_metal.value, -5.0);
 
@@ -851,7 +851,7 @@ TEST(Engine, ADesignedPartRunsOnTheGraphicsCard) {
       good +=
           b.status == fg::eval::Status::Certified && off <= 1e-3 && b.error_bound <= 1.1e-3 ? 1 : 0;
       // The face is named by the piece of the design that makes it.
-      const fg::graph::Node* const node = scene->graph.find({b.patch.node});
+      const fg::graph::Node* const node = scene->graph.find({b.patch.node()});
       unnamed += node == nullptr || node->kind > fg::graph::Kind::Torus ? 1 : 0;
     }
     EXPECT_EQ(wrong, 0U);

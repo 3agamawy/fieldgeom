@@ -40,7 +40,8 @@ function(fg_add_gpu target)
             include/fieldgeom/brep/bricks.h include/fieldgeom/brep/check.h
             include/fieldgeom/brep/face_set.h include/fieldgeom/brep/kernel.h
             include/fieldgeom/brep/model.h include/fieldgeom/core/diagnostic.h
-            include/fieldgeom/core/interval.h include/fieldgeom/core/ivec.h
+            include/fieldgeom/core/interval.h include/fieldgeom/core/interval_math.h
+            include/fieldgeom/core/ivec.h include/fieldgeom/gpu/interval_probe.h
             include/fieldgeom/core/sha256.h include/fieldgeom/core/vec.h
             include/fieldgeom/gpu/brick_engine.h include/fieldgeom/prim/formula.h
             include/fieldgeom/prim/formula_edges.h

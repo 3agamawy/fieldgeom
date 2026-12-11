@@ -119,8 +119,18 @@ std::string edge_text(const Model& m, const Edge& e) {
       return "line" + ends;
     case CurveKind::Circle:
       return "circle" + o + z + " r=" + mm(c.params[0]) + ends;
-    case CurveKind::Ellipse:
-      return "ellipse" + axes + " a=" + mm(c.params[0]) + " b=" + mm(c.params[1]) + ends;
+    case CurveKind::Ellipse: {
+      // An ellipse is the same with x and with -x. One of the two is written, whichever the file
+      // chose: the one whose first coordinate that is not zero is positive (step #4).
+      Vec3 x = c.frame.x;
+      for (const double v : {x.x, x.y, x.z}) {
+        if (std::fabs(v) <= 1e-9) continue;
+        if (v < 0.0) x = -1.0 * x;
+        break;
+      }
+      return "ellipse" + o + " x=" + way(x) + z + " a=" + mm(c.params[0]) +
+             " b=" + mm(c.params[1]) + ends;
+    }
     case CurveKind::Hyperbola:
       return "hyperbola" + axes + " a=" + mm(c.params[0]) + " b=" + mm(c.params[1]) + ends;
     case CurveKind::Parabola:

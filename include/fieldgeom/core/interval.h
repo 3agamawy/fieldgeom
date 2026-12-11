@@ -3,10 +3,10 @@
 // Interval arithmetic in float64 with outward rounding. Every bound in the engine rests on this.
 //
 // A result always contains the exact result of the operation on every pair of points of its
-// operands. Each computed bound is stepped to the next representable number (std::nextafter):
-// add, subtract, multiply, divide and square root are correctly rounded by IEEE 754, so one step
-// is enough. The rounding mode is never changed, so there is no hidden global state. This needs a
-// build without fast-math and without fused multiply-add contraction, which a unit test checks.
+// operands. The rounding itself is in one place, fieldgeom/core/interval_math.h: here each end is
+// worked out to nearest and stepped to the next number outward. The rounding mode is never
+// changed, so there is no hidden global state. This needs a build without fast-math and without
+// fused multiply-add contraction, which a unit test checks.
 //
 // Negation, abs, min, max and hull are exact. An interval is never compared with `<`: use
 // certainly_less and possibly_less, which say which of the three cases holds.
@@ -15,6 +15,8 @@
 #include <algorithm>
 #include <cmath>
 #include <limits>
+
+#include "fieldgeom/core/interval_math.h"
 
 namespace fg {
 
@@ -45,7 +47,7 @@ class Interval {
   // A radius r with [mid - r, mid + r] containing the interval.
   double rad() const {
     const double m = mid();
-    return std::nextafter(std::max(m - lo_, hi_ - m), std::numeric_limits<double>::infinity());
+    return IntervalMath<double>::up(std::max(m - lo_, hi_ - m));
   }
 
   friend constexpr bool operator==(const Interval&, const Interval&) = default;
@@ -56,10 +58,10 @@ class Interval {
 };
 
 namespace detail {
-inline double down(double x) { return std::nextafter(x, -std::numeric_limits<double>::infinity()); }
-inline double up(double x) { return std::nextafter(x, std::numeric_limits<double>::infinity()); }
-// A product in which zero times infinity is zero, as it is for sets of real numbers.
-inline double product(double x, double y) { return (x == 0.0 || y == 0.0) ? 0.0 : x * y; }
+inline double down(double x) { return IntervalMath<double>::down(x); }
+inline double up(double x) { return IntervalMath<double>::up(x); }
+inline Interval from(const Bounds<double>& b) { return {b.lo, b.hi}; }
+constexpr Bounds<double> ends(const Interval& a) { return {a.lo(), a.hi()}; }
 // Is the interval exactly this one number?
 constexpr bool is(const Interval& a, double x) { return a.lo() == x && a.hi() == x; }
 }  // namespace detail
@@ -76,7 +78,7 @@ inline Interval operator+(const Interval& a, const Interval& b) {
   if (detail::is(b, 0.0)) {
     return a;
   }
-  return {detail::down(a.lo() + b.lo()), detail::up(a.hi() + b.hi())};
+  return detail::from(IntervalMath<double>::add(detail::ends(a), detail::ends(b)));
 }
 inline Interval operator-(const Interval& a, const Interval& b) {
   if (detail::is(a, 0.0)) {
@@ -85,7 +87,7 @@ inline Interval operator-(const Interval& a, const Interval& b) {
   if (detail::is(b, 0.0)) {
     return a;
   }
-  return {detail::down(a.lo() - b.hi()), detail::up(a.hi() - b.lo())};
+  return detail::from(IntervalMath<double>::sub(detail::ends(a), detail::ends(b)));
 }
 inline Interval operator*(const Interval& a, const Interval& b) {
   if (a.lo() == a.hi() && a.is_valid() && b.is_valid()) {
@@ -110,24 +112,11 @@ inline Interval operator*(const Interval& a, const Interval& b) {
       return -a;
     }
   }
-  const double p1 = detail::product(a.lo(), b.lo());
-  const double p2 = detail::product(a.lo(), b.hi());
-  const double p3 = detail::product(a.hi(), b.lo());
-  const double p4 = detail::product(a.hi(), b.hi());
-  return {detail::down(std::min(std::min(p1, p2), std::min(p3, p4))),
-          detail::up(std::max(std::max(p1, p2), std::max(p3, p4)))};
+  return detail::from(IntervalMath<double>::mul(detail::ends(a), detail::ends(b)));
 }
 // A divisor that contains zero gives the whole line.
 inline Interval operator/(const Interval& a, const Interval& b) {
-  if (!(b.lo() > 0.0 || b.hi() < 0.0)) {
-    return (a.is_valid() && b.is_valid()) ? Interval::entire() : Interval::invalid();
-  }
-  const double q1 = a.lo() / b.lo();
-  const double q2 = a.lo() / b.hi();
-  const double q3 = a.hi() / b.lo();
-  const double q4 = a.hi() / b.hi();
-  return {detail::down(std::min(std::min(q1, q2), std::min(q3, q4))),
-          detail::up(std::max(std::max(q1, q2), std::max(q3, q4)))};
+  return detail::from(IntervalMath<double>::div(detail::ends(a), detail::ends(b)));
 }
 inline Interval& operator+=(Interval& a, const Interval& b) { return a = a + b; }
 inline Interval& operator-=(Interval& a, const Interval& b) { return a = a - b; }
@@ -151,11 +140,7 @@ inline Interval sqr(const Interval& a) {
 }
 // The square root of the part of the interval that is not negative. Invalid if there is none.
 inline Interval sqrt(const Interval& a) {
-  if (!(a.hi() >= 0.0)) {
-    return Interval::invalid();
-  }
-  const double lo = a.lo() <= 0.0 ? 0.0 : std::max(0.0, detail::down(std::sqrt(a.lo())));
-  return {lo, a.hi() == 0.0 ? 0.0 : detail::up(std::sqrt(a.hi()))};
+  return detail::from(IntervalMath<double>::sqrt(detail::ends(a)));
 }
 constexpr Interval abs(const Interval& a) {
   if (a.lo() >= 0.0) {

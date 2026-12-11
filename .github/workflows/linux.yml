@@ -1,0 +1,32 @@
+# The engine built and tested on Linux with Clang, without a GPU (docs/specs/STEPS_1_TO_7.md,
+# step #3, mark 74). Windows with MSVC and clang-cl stays the development build: tools/build.ps1.
+name: linux
+
+on:
+  push:
+    branches: [main, "plan/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: linux-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends clang ninja-build python3-numpy
+      - name: Configure
+        run: cmake --preset linux-clang
+      - name: Build
+        run: cmake --build --preset linux-clang
+      - name: Test
+        run: ctest --preset linux-clang

@@ -16,6 +16,7 @@
 #include "fieldgeom/brep/brick_score.h"
 #include "fieldgeom/brep/brick_tree.h"
 #include "fieldgeom/gpu/brick_engine.h"
+#include "fieldgeom/gpu/interval_probe.h"
 
 namespace fg::gpu {
 
@@ -1112,6 +1113,97 @@ std::size_t free_memory(int device) {
 
 bool short_of_memory(const std::string& why) {
   return why == OnCard::kUsedUp || why == cudaGetErrorString(cudaErrorMemoryAllocation);
+}
+
+// fieldgeom/gpu/interval_probe.h: the one place that rounds outward, run on the device.
+template <class R>
+__global__ void interval_ops(std::uint32_t op, const Bounds<R>* a, const Bounds<R>* b,
+                             Bounds<R>* out, unsigned n) {
+  const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+  if (i >= n) {
+    return;
+  }
+  using M = IntervalMath<R>;
+  switch (op) {
+    case 0:
+      out[i] = M::add(a[i], b[i]);
+      break;
+    case 1:
+      out[i] = M::sub(a[i], b[i]);
+      break;
+    case 2:
+      out[i] = M::mul(a[i], b[i]);
+      break;
+    case 3:
+      out[i] = M::div(a[i], b[i]);
+      break;
+    default:
+      out[i] = M::sqrt(a[i]);
+      break;
+  }
+}
+
+template <class R>
+static bool probe(IntervalOp op, std::span<const Bounds<R>> a, std::span<const Bounds<R>> b,
+                  std::span<Bounds<R>> out, std::string& why, int device) {
+  if (!card_there(device, why)) {
+    return false;
+  }
+  if (a.size() != b.size() || a.size() != out.size()) {
+    why = "the three lists are not of one length";
+    return false;
+  }
+  if (a.empty()) {
+    return true;
+  }
+  const std::size_t bytes = a.size() * sizeof(Bounds<R>);
+  void* on_card[3] = {nullptr, nullptr, nullptr};
+  cudaError_t e = cudaSetDevice(device);
+  for (void*& p : on_card) {
+    if (e == cudaSuccess) {
+      e = cudaMalloc(&p, bytes);
+    }
+  }
+  if (e == cudaSuccess) {
+    e = cudaMemcpy(on_card[0], a.data(), bytes, cudaMemcpyHostToDevice);
+  }
+  if (e == cudaSuccess) {
+    e = cudaMemcpy(on_card[1], b.data(), bytes, cudaMemcpyHostToDevice);
+  }
+  if (e == cudaSuccess) {
+    const unsigned n = static_cast<unsigned>(a.size());
+    interval_ops<R><<<(n + 255U) / 256U, 256>>>(
+        static_cast<std::uint32_t>(op), static_cast<const Bounds<R>*>(on_card[0]),
+        static_cast<const Bounds<R>*>(on_card[1]), static_cast<Bounds<R>*>(on_card[2]), n);
+    e = cudaGetLastError();
+  }
+  if (e == cudaSuccess) {
+    e = cudaDeviceSynchronize();
+  }
+  if (e == cudaSuccess) {
+    e = cudaMemcpy(out.data(), on_card[2], bytes, cudaMemcpyDeviceToHost);
+  }
+  for (void* p : on_card) {
+    if (p != nullptr) {
+      cudaFree(p);
+    }
+  }
+  if (e != cudaSuccess) {
+    why = cudaGetErrorString(e);
+    return false;
+  }
+  return true;
+}
+
+bool interval_probe(IntervalOp op, std::span<const Bounds<float>> a,
+                    std::span<const Bounds<float>> b, std::span<Bounds<float>> out,
+                    std::string& why, int device) {
+  return probe<float>(op, a, b, out, why, device);
+}
+bool interval_probe(IntervalOp op, std::span<const Bounds<double>> a,
+                    std::span<const Bounds<double>> b, std::span<Bounds<double>> out,
+                    std::string& why, int device) {
+  return probe<double>(op, a, b, out, why, device);
 }
 
 std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks& bricks, std::string& why,

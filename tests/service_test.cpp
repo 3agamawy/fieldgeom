@@ -14,6 +14,7 @@
 #include <map>
 #include <memory>
 #include <random>
+#include <set>
 #include <sstream>
 #include <string>
 #include <thread>
@@ -392,6 +393,12 @@ TEST_F(ServiceTest, APickedFaceGivesTheNumbersOfTheFile) {
   EXPECT_TRUE(same(vec_of(s->get("axis")->get("point")), {5.0, -3.0, 2.0}));
   EXPECT_TRUE(same(vec_of(s->get("axis")->get("direction")), {0.0, 0.0, 1.0}));
   EXPECT_FALSE(f.get("placed")->flag);
+  // The face carries its provenance record (step #1): a face of the file, placed by nothing.
+  const auto record = fg::api::patch_from_json(*f.get("provenance"));
+  ASSERT_TRUE(record.has_value());
+  EXPECT_EQ(record->role(), fg::SurfaceRole::ImportedFace);
+  EXPECT_EQ(record->parent_b(), 0U);
+  EXPECT_EQ(f.get("provenance")->get("id")->text, fg::to_text(*record));
   int circles = 0;
   int lines = 0;
   for (const JsonValue& e : f.get("edges")->items) {
@@ -452,6 +459,81 @@ TEST_F(ServiceTest, APickedFaceGivesTheNumbersOfTheFile) {
   get("/models/" + box + "/face?patch=0", 400);
   get("/models/" + box + "/face?patch=x", 400);
   get("/models/" + box + "/face?patch=999", 404);
+}
+
+// A picked face of a design gives the sizes of the shape behind it as the design states them,
+// each with its parameter, the feature that names the face, and the face as it is on the part.
+TEST_F(ServiceTest, APickedFaceOfADesignGivesItsSizes) {
+  // A 40 x 30 x 12 block minus a hole of 10, the parameter "hole_diameter", declared as "H1".
+  const std::string name = "block_with_hole_feature.shape.json";
+  const std::string id =
+      id_of(post("/models?name=" + name, slurp(std::string(FG_TEST_DATA_DIR) + "/shape/" + name)));
+  ASSERT_EQ(ended("models", id), "succeeded");
+  const auto face_hit = [&](const char* ray) {
+    const JsonValue hit = parse(post("/models/" + id + "/pick", ray));
+    EXPECT_TRUE(hit.get("hit")->flag) << ray;
+    return parse(get("/models/" + id + "/face?patch=" + std::to_string(hit.get("patch")->count)));
+  };
+
+  // From the middle of the hole to its wall.
+  const JsonValue wall = face_hit(R"({"origin":[0,0,0],"direction":[1,0,0]})");
+  EXPECT_EQ(wall.get("kind")->text, "cylinder");
+  EXPECT_EQ(wall.get("name")->text, "drill");
+  EXPECT_EQ(wall.get("side")->text, "side");
+  const auto record = fg::api::patch_from_json(*wall.get("provenance"));
+  ASSERT_TRUE(record.has_value());
+  EXPECT_EQ(record->role(), fg::SurfaceRole::PrimitiveFace);
+  const JsonValue* sizes = wall.get("shape")->get("sizes");
+  ASSERT_EQ(sizes->items.size(), 2U);
+  EXPECT_EQ(sizes->items[0].get("what")->text, "diameter");
+  EXPECT_EQ(sizes->items[0].get("value")->number, 10.0);
+  EXPECT_EQ(sizes->items[0].get("param")->text, "hole_diameter");
+  EXPECT_EQ(sizes->items[1].get("what")->text, "height");
+  EXPECT_EQ(sizes->items[1].get("value")->number, 20.0);
+  EXPECT_EQ(sizes->items[1].get("param"), nullptr);
+  const JsonValue* feature = wall.get("feature");
+  ASSERT_NE(feature, nullptr);
+  EXPECT_EQ(feature->get("name")->text, "H1");
+  EXPECT_EQ(feature->get("kind")->text, "hole");
+  EXPECT_EQ(feature->get("role")->text, "wall");
+  EXPECT_EQ(feature->get("note")->text, "clearance hole for a pin");
+  // On the part the wall is a cylinder of radius 5 that ends in two circles, on the block's top
+  // and bottom. The block is 12 high, so each circle is 10 pi long.
+  const JsonValue* s = wall.get("surface");
+  ASSERT_NE(s, nullptr);
+  EXPECT_EQ(s->get("kind")->text, "cylinder");
+  EXPECT_DOUBLE_EQ(s->get("radius")->number, 5.0);
+  EXPECT_DOUBLE_EQ(s->get("diameter")->number, 10.0);
+  int circles = 0;
+  for (const JsonValue& e : wall.get("edges")->items) {
+    if (e.get("kind")->text != "circle") continue;
+    ++circles;
+    EXPECT_DOUBLE_EQ(e.get("radius")->number, 5.0);
+    EXPECT_DOUBLE_EQ(e.get("diameter")->number, 10.0);
+  }
+  EXPECT_EQ(circles, 2);
+  std::set<std::string> beside;
+  for (const JsonValue& n : wall.get("neighbours")->items) {
+    EXPECT_EQ(n.get("name")->text, "block");
+    EXPECT_EQ(n.get("kind")->text, "box");
+    EXPECT_EQ(n.get("surface")->text, "plane");
+    beside.insert(n.get("side")->text);
+  }
+  EXPECT_EQ(beside, (std::set<std::string>{"z-", "z+"}));
+
+  // The top of the block: a face of the base, a plane at z = 6 that faces up.
+  const JsonValue top = face_hit(R"({"origin":[15,10,30],"direction":[0,0,-1]})");
+  EXPECT_EQ(top.get("kind")->text, "box");
+  EXPECT_EQ(top.get("side")->text, "z+");
+  ASSERT_EQ(top.get("shape")->get("sizes")->items.size(), 3U);
+  EXPECT_EQ(top.get("shape")->get("sizes")->items[0].get("value")->number, 40.0);
+  EXPECT_EQ(top.get("shape")->get("sizes")->items[1].get("value")->number, 30.0);
+  EXPECT_EQ(top.get("shape")->get("sizes")->items[2].get("value")->number, 12.0);
+  EXPECT_EQ(top.get("feature")->get("role")->text, "top");
+  ASSERT_NE(top.get("surface"), nullptr);
+  EXPECT_EQ(top.get("surface")->get("kind")->text, "plane");
+  EXPECT_DOUBLE_EQ(top.get("surface")->get("point")->items[2].number, 6.0);
+  EXPECT_DOUBLE_EQ(top.get("surface")->get("normal")->items[2].number, 1.0);
 }
 
 TEST_F(ServiceTest, TheLoosestSeamsAreListed) {

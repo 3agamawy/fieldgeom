@@ -365,8 +365,9 @@ engine not to depend on where the GPU runs (C1). An evaluator on the bricks of t
 close that.
 
 **B17. The 22 steps you added to the plan on 2026-12-10: their order, and what each needs from
-you.** They are steps #1 to #22 of `ROADMAP.md` (`DECISIONS.md`, U34 and U38). None is started.
-Before any of them starts, its pass marks are explained and confirmed with you, as for every step
+you.** They are steps #1 to #22 of `ROADMAP.md` (`DECISIONS.md`, U34 and U38). Steps #1 to #7 and
+the first part of #20 were built on 2026-12-10 (`reports/STEPS_1_TO_7.md`), and none of the others
+is started. Before any of them starts, its pass marks are explained and confirmed with you, as for every step
 of the plan. What is open now:
 
 - **When steps #1 to #7 run. Answered on 2026-12-10: in Phase 1, before the gate** (`DECISIONS.md`,
@@ -379,16 +380,39 @@ of the plan. What is open now:
   C1, C2, C3, #13, #14, C4, #15, #16, #17 in Phase 2; M4, #18, #19, M5, M6, M7, the rest of #20 in Phase 3; Q1
   to Q5, #21, #22 in Phase 4. This is a proposal. It costs nothing to change until a phase starts,
   and it is confirmed with you then.
+- **Steps #23 and #24, added by you on 2026-12-11** (`DECISIONS.md`, U47): round features
+  recognised on an imported part, and edits of them as field operations with undo, both in Phase
+  1.5. Open before either starts: the draft pass marks, where the true list of features of the
+  counted files comes from, the values for precision and recall, whether an edit that reaches a
+  neighbour is refused or applied and reported, how an edited part is saved, and the width of the
+  provenance record (`specs/STEPS_23_24.md`).
+- **Steps #25 to #27, added by you on 2026-12-11** (`DECISIONS.md`, U49): the engine's controls in
+  the viewer, a parameter change evaluated in place, and a mark on results that an edit made
+  stale. Open before any of them starts: the pass marks (a proposal stands under each step in
+  `ROADMAP.md`). **Answered on 2026-12-11 for #27:** after an undo back to the state a result was
+  made on, the result stays marked (`DECISIONS.md`, U50).
 - **Gate G1.** The brief places the thesis check right after C4. I have listed it at the end of
   Phase 2, after #13 to #17, by your rule for Phase 1 that the steps of a phase run before its
   gate (U36). If it should run right after C4, so that the check comes before the work of #15 to
   #17, say so and I move it.
-- **Step #1, the provenance record.** The widths of its four fields and how today's
-  `(node, face, instance)` maps into them. Expensive to undo once saved selections and the service
-  hold it, so it gets a spec of its own for you to approve.
-- **Step #3, CI.** Which service runs the Linux build. Nothing private can reach it, because sample
-  files are never in the repository.
-- **Step #8, the live surface.** On which GPU the two plans are measured (the GTX 1080 here, or the
+- **Step #1, the provenance record: built. The widths: answered on 2026-12-11, 64 bits stay for
+  now** (`DECISIONS.md`, U43 and U46). You asked for 16 bytes only if nothing but the size
+  changed, and more would: Python would hold a pair in place of one number, the text form would
+  double, and your instruction for the step names 64 bits. It comes back when the record of a
+  swept cut is designed (C1 to C3), where 20 bits may not hold every move of a toolpath. One
+  record of 64 bits: role 8, operation 20, and two parents of 18 bits
+  each. So a node id goes up to 1,048,575, a face number to 262,142, and there are at most 262,143
+  placements. A record of 16 bytes would lift all three, at twice the size. It is cheap to change
+  until a saved selection or a customer's file holds it.
+- **Step #3, CI: written for GitHub's own service, and not run.** There is no Linux on this
+  computer, so the first run comes with the first push of `.github/workflows/linux.yml`. It will
+  probably find things: the second path of every `_WIN32` branch was never compiled. Nothing
+  private can reach it, because sample files are never in the repository.
+- **Step #5, what the frozen format promises: for your review at GATE 1** (`DECISIONS.md`, U44;
+  `specs/SHAPE_FORMAT.md`). The engine reads version 1 and refuses every other version by name.
+  The earlier spelling of the version member is still read and never written. It is cheap to
+  reword until a file outside this repository depends on it.
+- **Step #8, the three surface paths.** On which GPU today's triangles and the two plans are measured (the GTX 1080 here, or the
   one a customer would have), and what counts as a pass for the time from an edit to the picture.
 - **Step #13, the tool twin.** Two files of yours would be needed: a vendor's STEP of a tool with
   its holder, and what your presetter exports for the same tool. Both would be private and stay on
@@ -485,11 +509,15 @@ the 22 steps you added had two of these.
   still not. Still to come from you, when the step is specified: measurements from a real machine,
   because a force model cannot be checked by geometry alone.
 
-**C9. A licence for the project (step #7).** The code has none (`DECISIONS.md`, U13; brief
+**C9. A licence for the project (step #7). Closed on 2026-12-11: "c9 forget it"** (`DECISIONS.md`,
+U45). No licence is added and the question is not raised again unless you raise it. What follows
+is its history. The code has none (`DECISIONS.md`, U13; brief
 section 10, C5), and step #7 asks for an explicit `LICENSE`. Which one is your decision. Nothing is
 added until you choose. **Set aside by you on 2026-12-10** ("not sure disregard for now, but notify
 me if it comes up again"; `DECISIONS.md`, U37). The rest of step #7 goes on without it, and I raise
-this again when it comes up.
+this again when it comes up. **It came up on 2026-12-10, when step #7 was built:** no `LICENSE`
+file and no licence statement was added, and the report at GATE 1 tells you so. The fetch script
+of that step names the terms of each public source and changes none of them.
 
 ## D. What I needed and could not get
 

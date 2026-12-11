@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "root": 15,
+  "nodes": [
+    {"id": 1, "kind": "box", "args": [40, 30, 12]},
+    {"id": 2, "kind": "cylinder", "args": [8, 30]},
+    {"id": 3, "kind": "transform", "inputs": [1], "args": [10, 0, 0]},
+    {"id": 4, "kind": "sphere", "args": [9]},
+    {"id": 5, "kind": "capsule", "args": [4, 12]},
+    {"id": 6, "kind": "cone", "args": [9, 3, 8]},
+    {"id": 7, "kind": "torus", "args": [12, 3]},
+    {"id": 8, "kind": "plane", "args": [0, 0, 1, 5]},
+    {"id": 9, "kind": "scale", "inputs": [5], "args": [2]},
+    {"id": 10, "kind": "offset", "inputs": [4], "args": [1]},
+    {"id": 11, "kind": "transform", "inputs": [6], "args": [8, -6, 10, 0, 1, 0, -1, 0, 0, 0, 0, 1]},
+    {"id": 12, "kind": "union", "inputs": [3, 9, 10, 11, 7]},
+    {"id": 13, "kind": "difference", "inputs": [12, 2]},
+    {"id": 14, "kind": "complement", "inputs": [4]},
+    {"id": 15, "kind": "intersection", "inputs": [13, 8, 14]},
+    {"id": 16, "kind": "face_set", "args": [1], "resources": ["0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"]}
+  ]
+}

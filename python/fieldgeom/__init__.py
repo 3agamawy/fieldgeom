@@ -29,7 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-_ABI = 1
+_ABI = 2
 _ROOM = 4096
 FAR = 1e30  # a clearance this large: none is known
 
@@ -50,7 +50,7 @@ def _find() -> c.CDLL:
         ("fg_scene_free", None, (p,)),
         ("fg_scene_about", i, (p, p, p, i)),
         ("fg_changed", p, (p, s, p, p, i)),
-        ("fg_distances", i, (p, p, p, u64, d, p, p, p, p, i)),
+        ("fg_distances", i, (p, p, p, u64, d, p, p, p, p, p, i)),
         ("fg_tool", i, (p, p, i, p)),
         ("fg_motions", p, (p, u32, p, p, u32, u32, p, i)),
         ("fg_motions_free", None, (p,)),
@@ -58,6 +58,7 @@ def _find() -> c.CDLL:
         ("fg_result_free", None, (p,)),
         ("fg_result_about", None, (p, p, p, p, i)),
         ("fg_result_read", None, (p, p, p, p)),
+        ("fg_result_patches", None, (p, p)),
         ("fg_result_problem", None, (p, u32, p, i)),
     ):
         getattr(lib, function).restype = result
@@ -66,6 +67,43 @@ def _find() -> c.CDLL:
 
 
 _lib = _find()
+
+# The provenance record of a surface, the Face ID: one whole number of 64 bits that says which
+# surface an answer belongs to (include/fieldgeom/core/patch_id.h). These numbers are fixed.
+ROLES = {
+    0: "none",
+    1: "imported_face",
+    2: "primitive_face",
+    3: "feature_face",
+    16: "swept_cut",
+    17: "cutting_flute",
+    18: "non_center_core",
+    19: "neck_relief",
+    20: "shank",
+    21: "holder_taper",
+    32: "blend",
+}
+NO_FACE = 262143  # parent_a of an answer that names no face
+
+
+def face_id(patch):
+    """The four numbers of provenance records: role, op_id, parent_a, parent_b.
+
+    `patch` is one record or an array of them (uint64). For a face of today, op_id is the node
+    that owns the surface, parent_a the node's own face number and parent_b its placement.
+    """
+    bits = np.asarray(patch, dtype=np.uint64)
+    return (
+        (bits >> np.uint64(56)).astype(np.uint8),
+        (bits >> np.uint64(36)) & np.uint64(0xFFFFF),
+        ((bits >> np.uint64(18)) & np.uint64(0x3FFFF)).astype(np.uint32),
+        (bits & np.uint64(0x3FFFF)).astype(np.uint32),
+    )
+
+
+def face_id_text(patch) -> str:
+    """One record as the engine writes it in JSON: 16 hexadecimal digits."""
+    return f"{int(patch):016x}"
 
 
 class Error(RuntimeError):
@@ -198,6 +236,7 @@ class Result:
     step        at which step of the motion
     what        what is nearest there: 0 the part, 1 the first of `around`
     node, face  and which face of it
+    patch       the same as one provenance record of 64 bits, see face_id()
     cuts        steps at which the tool cuts in
     unsure      steps at which nobody can tell
     way_out     (versions, motions, 3): the direction away from what is nearest
@@ -220,6 +259,8 @@ class Result:
             _lib.fg_result_read(
                 handle, floats.ctypes.data, counts.ctypes.data, self.node.ctypes.data
             )
+            self.patch = np.zeros((versions, runs), dtype=np.uint64)
+            _lib.fg_result_patches(handle, self.patch.ctypes.data)
             self.clearance, self.bound, self.at_least = (floats[..., k] for k in range(3))
             self.way_out = floats[..., 3:]
             pose, self.ball, self.what, self.face, self.cuts, self.unsure = (
@@ -278,14 +319,16 @@ class Engine:
             raise Error(f"{name}: {_said(why)}")
         return Scene(handle)
 
-    def distances(self, scene: Scene, points, within: float = 0.001):
+    def distances(self, scene: Scene, points, within: float = 0.001, faces: bool = False):
         """The distances at points (n, 3), how far off each can be, and which are exact.
 
-        The others are only bounds. within=0 asks the slow reference.
+        The others are only bounds. within=0 asks the slow reference. With faces=True a fourth
+        array follows: the provenance record of the nearest face at each point, see face_id().
         """
         points = _doubles(points, None, 3)
         n = len(points)
         value, error, state = np.zeros(n), np.zeros(n), np.zeros(n, dtype=np.uint8)
+        patch = np.zeros(n, dtype=np.uint64) if faces else None
         why = c.create_string_buffer(_ROOM)
         if _lib.fg_distances(
             self._handle,
@@ -296,10 +339,13 @@ class Engine:
             value.ctypes.data,
             error.ctypes.data,
             state.ctypes.data,
+            patch.ctypes.data if faces else None,
             why,
             _ROOM,
         ):
             raise Error(_said(why))
+        if faces:
+            return value, error, state.astype(bool), patch
         return value, error, state.astype(bool)
 
     def simulate(

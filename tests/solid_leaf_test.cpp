@@ -180,8 +180,8 @@ TEST(SolidLeaf, AloneItAnswersAsItsFaceSet) {
           got.field == want.value && got.distance == want.value &&
           got.sample.status == Status::Certified && got.sample.value == want.value.mid() &&
           got.sample.error_bound == want.value.rad() && got.sample.gradient == want.gradient &&
-          got.sample.patch.node == leaf.v && got.sample.patch.face == want.face &&
-          got.sample.patch.instance == 0U && got.has_closest;
+          got.sample.patch.node() == leaf.v && got.sample.patch.face() == want.face &&
+          got.sample.patch.instance() == 0U && got.has_closest;
       if (!same && ++failures <= 5) {
         ADD_FAILURE() << file << ": the program and the face set differ at (" << p.x << ", " << p.y
                       << ", " << p.z << ")";
@@ -231,7 +231,7 @@ TEST(SolidLeaf, PlacedAndScaledItAnswersLikeItsTwin) {
                           << ")";
           }
         };
-        if (d.sample.patch.node != pair.leaf.v || d.sample.patch.instance == 0U) {
+        if (d.sample.patch.node() != pair.leaf.v || d.sample.patch.instance() == 0U) {
           fail("the patch does not name the solid and its placement");
         }
         if (!d.has_closest) {
@@ -347,10 +347,10 @@ TEST(SolidLeaf, ASolidUsedTwiceIsSharedAndKeepsItsPlacements) {
   EXPECT_EQ(second.sample.status, Status::Certified);
   EXPECT_NEAR(first.sample.value, 1.5, 1e-9);
   EXPECT_NEAR(second.sample.value, 1.5, 1e-9);
-  EXPECT_EQ(first.sample.patch.face, second.sample.patch.face);
-  EXPECT_NE(first.sample.patch.instance, second.sample.patch.instance);
-  EXPECT_EQ(c.program->instances[first.sample.patch.instance].path, std::vector<NodeId>{a});
-  EXPECT_EQ(c.program->instances[second.sample.patch.instance].path, std::vector<NodeId>{b});
+  EXPECT_EQ(first.sample.patch.face(), second.sample.patch.face());
+  EXPECT_NE(first.sample.patch.instance(), second.sample.patch.instance());
+  EXPECT_EQ(c.program->instances[first.sample.patch.instance()].path, std::vector<NodeId>{a});
+  EXPECT_EQ(c.program->instances[second.sample.patch.instance()].path, std::vector<NodeId>{b});
 }
 
 // ------------------------------------------------------------------- what is refused

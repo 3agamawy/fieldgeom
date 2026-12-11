@@ -162,6 +162,8 @@ TEST(Cli, ProbeSaysWhatTheFieldIsAtAPoint) {
   EXPECT_NE(r.out.find("part         \"box\""), std::string::npos) << r.out;
   EXPECT_NE(r.out.find("ADVANCED_FACE"), std::string::npos) << r.out;
   EXPECT_NE(r.out.find("plane"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("face id      01"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("(imported_face)"), std::string::npos) << r.out;
   EXPECT_NE(r.out.find("closest      (0, 10, 5)"), std::string::npos) << r.out;
   EXPECT_EQ(r.out.find("occurrence"), std::string::npos) << "the box is placed by nothing";
 
@@ -209,6 +211,14 @@ TEST(Cli, ProbeNamesTheOccurrenceAndWritesJson) {
   ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded);
   const fg::eval::Sample s = fg::query::probe(*load->scene()->program, {40.0, 25.0, 23.0});
   EXPECT_NEAR(s.value, 3.0, 1e-9);
+  // And so is the provenance record of the face (step #1): a face of the file, in one occurrence.
+  EXPECT_EQ(s.patch.role(), fg::SurfaceRole::ImportedFace);
+  EXPECT_NE(s.patch.parent_b(), 0U) << "the pin is placed";
+  EXPECT_NE(r.out.find("\"provenance\": {\"id\": \"" + fg::to_text(s.patch) +
+                       "\", \"role\": \"imported_face\", \"op_id\": " +
+                       std::to_string(s.patch.op_id()) + ","),
+            std::string::npos)
+      << r.out;
   EXPECT_NE(r.out.find("\"value\": " + json_number(s.value) + ","), std::string::npos) << r.out;
   EXPECT_NE(r.out.find("\"error_bound\": " + json_number(s.error_bound) + ","), std::string::npos)
       << r.out;

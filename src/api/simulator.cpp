@@ -331,18 +331,16 @@ bool Simulator::simulate(const Simulation& ask, unsigned threads, JobContext& jo
       s.at_least -= static_cast<float>(slack);
       if (s.pose == brick::kNoPose) continue;
       s.pose %= static_cast<std::uint32_t>(motions.poses.size());
-      compile::FaceFrom face;
       if (s.solid < all.size()) {
         const Stands& hit = all[s.solid];
         m.what = hit.what;
         s.bound += static_cast<float>(slack);
-        face = compile::named(hit.program->leaves[hit.leaf], s.face);
+        m.patch = compile::patch_of(hit.program->leaves[hit.leaf], s.face);
       } else {
         const Version& v = made[good[g]];
         const compile::Formula::From from = v.formula.source(s.face / 32, s.face % 32);
-        face = compile::named(v.program->leaves[from.leaf], from.face);
+        m.patch = compile::patch_of(v.program->leaves[from.leaf], from.face);
       }
-      m.patch = {face.source.v, face.face, face.instance};
     }
   }
   return true;

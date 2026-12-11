@@ -296,8 +296,10 @@ int simulate(const std::vector<std::string>& args, std::string& out, std::string
           const brick::Pose& p = motions->poses[s.pose];
           w.key("near").text(names[m.what]);
           w.key("with").text(s.ball >= body.holder ? "holder" : "tool");
-          w.key("node").count(m.patch.node);
-          w.key("face").count(m.patch.face);
+          w.key("node").count(m.patch.node());
+          w.key("face").count(m.patch.face());
+          w.key("provenance");
+          api::patch_json(m.patch, w);
           w.key("tip").begin_array(true).number(p.x).number(p.y).number(p.z).end_array();
         }
         w.key("cuts_in").count(s.gouging);

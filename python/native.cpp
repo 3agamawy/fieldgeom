@@ -78,7 +78,7 @@ bool ended_well(api::Job& job, const Text& why) {
 }  // namespace
 
 // Changes with every change of these functions.
-FG_OUT int fg_abi() { return 1; }
+FG_OUT int fg_abi() { return 2; }
 
 FG_OUT void* fg_engine(unsigned threads, int gpu, char* why, int room) {
   return guarded<void*>({why, room}, nullptr, [&]() -> void* {
@@ -151,9 +151,10 @@ FG_OUT void* fg_changed(void* scene, const char* names, const double* values, ch
 
 // Distances, with a stated error for each. `within`: how far off they may be, so that the GPU can
 // answer. 0: the reference does. state: 1 exact within the error, 0 only a bound.
+// `patch`: null, or room for the provenance record of every point (fieldgeom/core/patch_id.h).
 FG_OUT int fg_distances(void* engine, void* scene, const double* points, std::uint64_t count,
-                        double within, double* value, double* error, std::uint8_t* state, char* why,
-                        int room) {
+                        double within, double* value, double* error, std::uint8_t* state,
+                        std::uint64_t* patch, char* why, int room) {
   const Text said{why, room};
   return guarded<int>(said, -1, [&] {
     std::vector<fg::Vec3> at(static_cast<std::size_t>(count));
@@ -170,6 +171,7 @@ FG_OUT int fg_distances(void* engine, void* scene, const double* points, std::ui
       value[i] = s.value;
       error[i] = s.error_bound;
       state[i] = s.status == fg::eval::Status::Certified ? 1 : 0;
+      if (patch != nullptr) patch[i] = s.patch.bits;
     }
     return 0;
   });
@@ -272,10 +274,16 @@ FG_OUT void fg_result_read(void* result, float* floats, std::uint32_t* counts,
   for (const api::MotionScore& m : static_cast<api::SimulationResult*>(result)->scores) {
     const brick::Score& s = m.score;
     for (const float v : {s.clearance, s.bound, s.at_least, s.gx, s.gy, s.gz}) *floats++ = v;
-    for (const std::uint32_t v : {s.pose, s.ball, m.what, m.patch.face, s.gouging, s.unsure}) {
+    for (const std::uint32_t v : {s.pose, s.ball, m.what, m.patch.face(), s.gouging, s.unsure}) {
       *counts++ = v;
     }
-    *nodes++ = m.patch.node;
+    *nodes++ = m.patch.node();
+  }
+}
+// The provenance record of the nearest face, for each score.
+FG_OUT void fg_result_patches(void* result, std::uint64_t* patches) {
+  for (const api::MotionScore& m : static_cast<api::SimulationResult*>(result)->scores) {
+    *patches++ = m.patch.bits;
   }
 }
 FG_OUT void fg_result_problem(void* result, std::uint32_t version, char* text, int room) {

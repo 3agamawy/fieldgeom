@@ -5,7 +5,7 @@
 // graph's own format (docs/ARCHITECTURE.md, "Serialization"): there is no second one.
 //
 //   {
-//     "fieldgeom_shape": 1,                  the version of this layout
+//     "schema_version": 1,                   the version of this layout
 //     "units": "mm",
 //     "root": 4,                             the id of the node that is the shape
 //     "params": [
@@ -42,6 +42,11 @@
 //
 // Writing leaves out what is empty. Reading accepts the members of an object in any order, and
 // refuses everything it does not know: a file is never half understood.
+//
+// Version 1 is frozen (docs/specs/SHAPE_FORMAT.md, docs/specs/shape_v1.schema.json). The first
+// member was called "fieldgeom_shape" before the freeze: that spelling is still read, and never
+// written. "profiles" and "revolves", and the kinds profile2d, revolve and sweep, are names that
+// version 1 holds back: a file that uses one is refused.
 #pragma once
 
 #include <cstdint>

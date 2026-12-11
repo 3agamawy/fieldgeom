@@ -24,6 +24,20 @@ quick, error, exact = engine.distances(part, points)
 slow, slow_error, _ = engine.distances(part, points, within=0)
 assert exact.all() and (np.abs(quick - slow) <= error + slow_error).all()
 
+# Every answer says which face it belongs to, as one provenance record (step #1). The quick way
+# and the reference give the same record wherever both are sure of the nearest face.
+_, _, _, record = engine.distances(part, points, faces=True)
+_, _, _, slow_record = engine.distances(part, points, within=0, faces=True)
+role, node, face, placed = fg.face_id(record)
+assert record.dtype == np.uint64 and (role == 2).all(), "a design: faces of primitives"
+assert set(np.unique(node)) <= {1, 2} and (face < 6).all() and (placed == 0).all()
+clear = np.abs(quick) > error + slow_error + 1e-6
+assert (record[clear] == slow_record[clear]).mean() > 0.99
+assert fg.ROLES[int(role[0])] == "primitive_face" and len(fg.face_id_text(record[0])) == 16
+low_v, high_v = vise.box
+_, _, _, of_step = engine.distances(vise, rng.uniform(low_v - 5, high_v + 5, (500, 3)), faces=True)
+assert (fg.face_id(of_step)[0] == 1).all(), "a STEP file: faces of the file"
+
 tool = fg.ball_nose(radius=3, length=45, holder_radius=12, holder_length=60)
 assert 0 < tool.miss < 1.5
 runs, steps = 50, 64
@@ -38,6 +52,10 @@ values[17] = np.nan
 first = engine.simulate(part, motions, around, {name: values})
 assert first.clearance.shape == (200, runs) and first.prepared == 2
 assert list(first.problems) == [17] and not first.clear()[17].any()
+# The nearest face of each motion, as a record: the same node and face as the two arrays say.
+_, of_node, of_face, _ = fg.face_id(first.patch)
+named = first.patch != 0
+assert named.any() and (of_node == first.node)[named].all() and (of_face == first.face)[named].all()
 begin = time.perf_counter()
 again = engine.simulate(part, motions, around, {name: values})
 took = time.perf_counter() - begin

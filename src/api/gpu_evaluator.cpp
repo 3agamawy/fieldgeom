@@ -325,13 +325,11 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
     return impl_->alone->gaps_near(to_local(impl_->alone_at, points[i]), upper);
   };
   const auto take = [&](std::size_t i, const brep::brick::Answer& a) {
-    const compile::FaceFrom face =
-        compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
     eval::Sample& s = out[i];
     s.value = a.value;
     s.error_bound = static_cast<double>(a.bound) + gaps(i, a);
     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
-    s.patch = {face.source.v, face.face, face.instance};
+    s.patch = compile::patch_of(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
     s.status = eval::Status::Certified;
   };
   std::vector<std::size_t> left;

@@ -24,6 +24,7 @@
 #include <numeric>
 #include <span>
 
+#include "fieldgeom/core/interval_math.h"
 #include "patch_math.h"
 
 namespace fg::brep {
@@ -151,12 +152,8 @@ class PatchExport {
   static constexpr std::size_t kFewest = 1024;  // pieces that any face may have
   static constexpr double kUneven = 0.15;       // cut until the second derivatives change by less
 
-  static float down(double x) {
-    return std::nextafter(static_cast<float>(x), -std::numeric_limits<float>::infinity());
-  }
-  static float up(double x) {
-    return std::nextafter(static_cast<float>(x), std::numeric_limits<float>::infinity());
-  }
+  static float down(double x) { return IntervalMath<float>::down(static_cast<float>(x)); }
+  static float up(double x) { return IntervalMath<float>::up(static_cast<float>(x)); }
   static void values(int n, double t, double* to) {
     const patch::Basis b(n, t);
     std::copy(b.b[0], b.b[0] + n + 1, to);

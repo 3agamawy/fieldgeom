@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { unpack } from '../src/data.ts';
-import { bound, faceLines, hidden, hue, isOff, mm, niceStep, partlyOff, plane, point, readPoint, seamLine, switchGroup, switchMember, tree } from '../src/look.ts';
+import { bound, faceLines, hidden, hue, isOff, mm, niceStep, partlyOff, plane, point, readPoint, seamLine, sizeLines, switchGroup, switchMember, tree } from '../src/look.ts';
 import type { Off } from '../src/look.ts';
+import type { FaceNumbers } from '../src/data.ts';
 
 test('a pack comes apart as apps/service/pack.h puts it together', () => {
   let header = JSON.stringify({
@@ -106,6 +107,34 @@ test('a picked face says its numbers as the file gives them', () => {
   assert.equal(sphere[0], 'Sphere, radius 12.5 mm, diameter 25 mm, centre 1,  2,  3');
   const spline = faceLines({ ...base, edges: [], neighbours: [], placed: true, surface: { kind: 'b_spline', degrees: [3, 2], counts: [8, 6], rational: true } });
   assert.deepEqual(spline, ['B-spline surface, degrees 3 and 2, 8 by 6 control points, with weights', "Moved from the part's own frame to the model's"]);
+
+  // A face of a basic shape of a design: the sizes the design states, each with its parameter, and
+  // the face as it is on the part. Its edges have no number, and its neighbours are shapes.
+  const sink: FaceNumbers = {
+    name: 'countersink C', placed: false, node: 12, kind: 'cone', side: 'side',
+    shape: { kind: 'cone', sizes: [
+      { what: 'diameter at the bottom', value: 6, param: 'c_diameter' },
+      { what: 'diameter at the top', value: 18 }, { what: 'height', value: 3.5 }] },
+    feature: { name: 'C', kind: 'countersunk_hole', role: 'countersink', number: 1, note: '12 wide at the top' },
+    surface: { kind: 'cone', axis: { point: [40, -25, 10], direction: [0, 0, 1] }, half_angle_degrees: 60, radii_at_ends: [3, 6] },
+    edges: [{ id: 0, kind: 'circle', radius: 6, diameter: 12, length: 37.699112 }],
+    neighbours: [{ node: 1, name: 'plate', kind: 'box', side: 'z+', surface: 'plane' }, { node: 10, name: '', kind: 'cylinder', side: 'side', surface: 'cylinder' }],
+  };
+  assert.deepEqual(sizeLines(sink), [
+    'countersink C: diameter at the bottom 6 mm (c_diameter), diameter at the top 18 mm, height 3.5 mm',
+    'C: 12 wide at the top',
+  ]);
+  assert.deepEqual(faceLines(sink), [
+    'Cone, half angle 60°, radii 3 mm and 6 mm at its ends',
+    'Axis through 40,  -25,  10 along 0,  0,  1',
+    'Edges: circle radius 6 mm, diameter 12 mm (37.699112 mm long)',
+    'Next to the z+ face of plate, the side face of cylinder 10',
+  ]);
+  // A face of a file has no sizes of a shape, and a design without worked-out faces has no face.
+  assert.deepEqual(sizeLines({ ...base, surface: { kind: 'plane', point: [0, 0, 0], normal: [0, 0, 1] } }), []);
+  assert.deepEqual(faceLines({ name: 'ball', placed: false, shape: { kind: 'sphere', sizes: [{ what: 'diameter', value: 8 }] } }), []);
+  assert.deepEqual(sizeLines({ name: '', placed: false, node: 4, shape: { kind: 'sphere', scale: 2, sizes: [{ what: 'diameter', value: 8 }] } }),
+    ['sphere 4: diameter 8 mm', 'Scaled by 2 in the model']);
 });
 
 test('parts and faces go off and on', () => {

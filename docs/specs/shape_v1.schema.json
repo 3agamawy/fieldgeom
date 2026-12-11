@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/3agamawy/fieldgeom/blob/main/docs/specs/shape_v1.schema.json",
+  "title": "fieldgeom shape file, version 1",
+  "description": "A design as a field graph: primitives, placements and Booleans, with named parameters. Sizes are in millimetres. Every round size is a diameter, every other size a full length. The file holds numbers and references only: no expressions, no conditions, no loops. What this schema cannot say (ids in increasing order, references that lead somewhere, how many numbers each kind takes when a kind is not listed below) the reader checks: docs/specs/SHAPE_FORMAT.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["root", "nodes"],
+  "oneOf": [{"required": ["schema_version"]}, {"required": ["fieldgeom_shape"]}],
+  "properties": {
+    "schema_version": {"description": "The version of this layout. Always the first member of a file the engine writes.", "const": 1},
+    "fieldgeom_shape": {"description": "The earlier spelling of schema_version. It is read and never written.", "const": 1},
+    "units": {"const": "mm"},
+    "root": {"$ref": "#/$defs/id", "description": "The node that is the whole shape."},
+    "next_ids": {
+      "description": "The next id of a node and of a parameter, then of a feature and of a datum. Written only when an id was given out and its record removed: ids are never given out twice.",
+      "type": "array",
+      "items": {"$ref": "#/$defs/id"},
+      "oneOf": [{"minItems": 2, "maxItems": 2}, {"minItems": 4, "maxItems": 4}]
+    },
+    "params": {"type": "array", "items": {"$ref": "#/$defs/param"}},
+    "nodes": {"type": "array", "items": {"$ref": "#/$defs/node"}},
+    "datums": {"type": "array", "items": {"$ref": "#/$defs/datum"}},
+    "features": {"type": "array", "items": {"$ref": "#/$defs/feature"}},
+    "profiles": false,
+    "revolves": false
+  },
+  "$comment": "profiles and revolves are reserved: they are names of version 1 that no file may use yet. So are the node kinds profile2d, revolve and sweep.",
+  "$defs": {
+    "id": {"description": "A whole number from 1. Given out once and never reused.", "type": "integer", "minimum": 1},
+    "count": {"type": "integer", "minimum": 0, "maximum": 4294967295},
+    "scalar": {
+      "description": "A number, or one named parameter. Nothing else: a formula belongs in the program that writes the file.",
+      "oneOf": [
+        {"type": "number"},
+        {"type": "object", "additionalProperties": false, "required": ["param"], "properties": {"param": {"$ref": "#/$defs/id"}}}
+      ]
+    },
+    "scalars": {"type": "array", "items": {"$ref": "#/$defs/scalar"}},
+    "ids": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+    "param": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "value"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "name": {"type": "string"}, "value": {"type": "number"}}
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {
+          "description": "profile2d, revolve and sweep are reserved: they are names of version 1 that no file may use yet, and a file that holds one is refused.",
+          "enum": ["plane", "sphere", "box", "cylinder", "capsule", "cone", "torus", "face_set", "transform", "scale", "union", "intersection", "difference", "complement", "offset"]
+        },
+        "name": {"type": "string"},
+        "inputs": {"$ref": "#/$defs/ids"},
+        "args": {"$ref": "#/$defs/scalars"},
+        "resources": {"type": "array", "items": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+        "suppressed": {"type": "boolean"}
+      },
+      "allOf": [
+        {"if": {"properties": {"kind": {"const": "plane"}}}, "then": {"$ref": "#/$defs/takes_4"}},
+        {"if": {"properties": {"kind": {"const": "sphere"}}}, "then": {"$ref": "#/$defs/takes_1"}},
+        {"if": {"properties": {"kind": {"const": "box"}}}, "then": {"$ref": "#/$defs/takes_3"}},
+        {"if": {"properties": {"kind": {"const": "cylinder"}}}, "then": {"$ref": "#/$defs/takes_2"}},
+        {"if": {"properties": {"kind": {"const": "capsule"}}}, "then": {"$ref": "#/$defs/takes_2"}},
+        {"if": {"properties": {"kind": {"const": "cone"}}}, "then": {"$ref": "#/$defs/takes_3"}},
+        {"if": {"properties": {"kind": {"const": "torus"}}}, "then": {"$ref": "#/$defs/takes_2"}},
+        {
+          "if": {"properties": {"kind": {"const": "face_set"}}},
+          "then": {
+            "required": ["args", "resources"],
+            "properties": {
+              "args": {"minItems": 1, "maxItems": 1},
+              "resources": {"minItems": 1, "maxItems": 1},
+              "inputs": {"maxItems": 0}
+            }
+          },
+          "else": {"properties": {"resources": {"maxItems": 0}}}
+        },
+        {
+          "if": {"properties": {"kind": {"const": "transform"}}},
+          "then": {
+            "required": ["inputs", "args"],
+            "properties": {
+              "inputs": {"minItems": 1, "maxItems": 1},
+              "args": {"oneOf": [{"minItems": 3, "maxItems": 3}, {"minItems": 12, "maxItems": 12}]}
+            }
+          }
+        },
+        {"if": {"properties": {"kind": {"const": "scale"}}}, "then": {"$ref": "#/$defs/one_input_one_number"}},
+        {"if": {"properties": {"kind": {"const": "offset"}}}, "then": {"$ref": "#/$defs/one_input_one_number"}},
+        {"if": {"properties": {"kind": {"const": "union"}}}, "then": {"$ref": "#/$defs/inputs_from_1"}},
+        {"if": {"properties": {"kind": {"const": "intersection"}}}, "then": {"$ref": "#/$defs/inputs_from_1"}},
+        {
+          "if": {"properties": {"kind": {"const": "difference"}}},
+          "then": {"required": ["inputs"], "properties": {"inputs": {"minItems": 2}, "args": {"maxItems": 0}}}
+        },
+        {
+          "if": {"properties": {"kind": {"const": "complement"}}},
+          "then": {"required": ["inputs"], "properties": {"inputs": {"minItems": 1, "maxItems": 1}, "args": {"maxItems": 0}}}
+        }
+      ]
+    },
+    "takes_1": {"required": ["args"], "properties": {"args": {"minItems": 1, "maxItems": 1}, "inputs": {"maxItems": 0}}},
+    "takes_2": {"required": ["args"], "properties": {"args": {"minItems": 2, "maxItems": 2}, "inputs": {"maxItems": 0}}},
+    "takes_3": {"required": ["args"], "properties": {"args": {"minItems": 3, "maxItems": 3}, "inputs": {"maxItems": 0}}},
+    "takes_4": {"required": ["args"], "properties": {"args": {"minItems": 4, "maxItems": 4}, "inputs": {"maxItems": 0}}},
+    "one_input_one_number": {
+      "required": ["inputs", "args"],
+      "properties": {"inputs": {"minItems": 1, "maxItems": 1}, "args": {"minItems": 1, "maxItems": 1}}
+    },
+    "inputs_from_1": {"required": ["inputs"], "properties": {"inputs": {"minItems": 1}, "args": {"maxItems": 0}}},
+    "datum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "args"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"enum": ["point", "axis", "plane", "frame"]},
+        "name": {"type": "string"},
+        "args": {"$ref": "#/$defs/scalars"}
+      }
+    },
+    "feature": {
+      "description": "What a group of nodes is as a design: a hole, a pocket. The kinds are those of the engine's catalogue, which the reader checks.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"type": "string"},
+        "name": {"type": "string"},
+        "makers": {"$ref": "#/$defs/ids"},
+        "faces": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["role", "node", "face"],
+            "properties": {
+              "role": {"type": "string"},
+              "number": {"$ref": "#/$defs/count"},
+              "node": {"$ref": "#/$defs/id"},
+              "face": {"$ref": "#/$defs/count"}
+            }
+          }
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["feature", "role"],
+            "properties": {
+              "feature": {"$ref": "#/$defs/id"},
+              "role": {"type": "string"},
+              "number": {"$ref": "#/$defs/count"}
+            }
+          }
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind", "to"],
+            "properties": {
+              "kind": {"enum": ["owns", "depends_on", "adjacent_to", "pattern_of"]},
+              "to": {"$ref": "#/$defs/id"}
+            }
+          }
+        },
+        "note": {"type": "string"},
+        "suppressed": {"type": "boolean"}
+      }
+    }
+  }
+}

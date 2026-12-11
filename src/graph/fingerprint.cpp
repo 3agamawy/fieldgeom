@@ -263,10 +263,34 @@ std::string along(Vec3 d, Vec3 from, bool even) {
 }
 std::string squared(const std::string& s) { return (s.size() == 1 ? s : "(" + s + ")") + "^2"; }
 
-// How far from the axis of a round leaf.
+// One direction for d and for -d: the first coordinate that is not zero is positive.
+bool turned_round(Vec3 d) {
+  for (const double v : {d.x, d.y, d.z}) {
+    if (std::fabs(v) <= 1e-12) continue;
+    return v < 0.0;
+  }
+  return false;
+}
+Vec3 either_way(Vec3 d) { return turned_round(d) ? -d : d; }
+// An order of directions that does not depend on which of them a leaf calls its x: by the x
+// coordinate, then y, then z, the larger first. The three axes come out as x, y, z.
+bool comes_before(Vec3 a, Vec3 b) {
+  a = either_way(a);
+  b = either_way(b);
+  const std::array<double, 3> by{a.x - b.x, a.y - b.y, a.z - b.z};
+  for (const double v : by) {
+    if (std::fabs(v) > 1e-9) return v > 0.0;
+  }
+  return false;
+}
+
+// How far from the axis of a round leaf. The two directions across the axis are taken from the
+// axis alone, and are the same for an axis and for its opposite. Never the leaf's own x and y: a
+// round leaf has no angle to count from, and its text must not hold one (step #4).
 std::string from_axis(const Frame3& f) {
-  Vec3 a = f.x;
-  Vec3 b = f.y;
+  const Vec3 z = either_way(f.z);
+  Vec3 a = any_perpendicular(z);
+  Vec3 b = cross(z, a);
   const std::array<Vec3, 3> axes{Vec3{1, 0, 0}, Vec3{0, 1, 0}, Vec3{0, 0, 1}};
   for (std::size_t i = 0; i < 3; ++i) {
     if (norm(cross(f.z, axes[i])) > 1e-12) continue;
@@ -313,8 +337,19 @@ struct Writer {
         return "sqrt(" + squared(along({1, 0, 0}, f.origin, true)) + " + " +
                squared(along({0, 1, 0}, f.origin, true)) + " + " +
                squared(along({0, 0, 1}, f.origin, true)) + ")" + plus(-s[0]);
-      case Kind::Box:
-        return most({beyond(f.x, s[0]), beyond(f.y, s[1]), beyond(f.z, s[2])}, exact);
+      case Kind::Box: {
+        // The sides in an order of their own: a box turned a quarter, with two of its sizes
+        // changed over, is the same box and gets the same text (step #4).
+        std::array<std::pair<Vec3, double>, 3> sides{std::pair{f.x, s[0]}, std::pair{f.y, s[1]},
+                                                     std::pair{f.z, s[2]}};
+        std::stable_sort(sides.begin(), sides.end(), [](const auto& a, const auto& b) {
+          return comes_before(a.first, b.first);
+        });
+        return most(
+            {beyond(sides[0].first, sides[0].second), beyond(sides[1].first, sides[1].second),
+             beyond(sides[2].first, sides[2].second)},
+            exact);
+      }
       case Kind::Cylinder:
         return most({from_axis(f) + plus(-s[0]), beyond(f.z, s[1])}, exact);
       case Kind::Capsule:
@@ -322,12 +357,15 @@ struct Writer {
                plus(-s[0]);
       case Kind::Cone: {
         no_cone = no_cone || exact;
-        const double k = 0.5 * (s[1] - s[0]) / s[2];
+        // A cone can be written from either end. The text counts along one direction of the
+        // axis, whichever end the leaf starts from (step #4).
+        const bool round = turned_round(f.z);
+        const double k = (round ? -0.5 : 0.5) * (s[1] - s[0]) / s[2];
         const std::string slope = number(std::fabs(k), 1e12);
-        const std::string side = "(" + from_axis(f) + (k > 0.0 ? " - " : " + ") +
-                                 (slope == "1" ? "(" : slope + "*(") + along(f.z, f.origin, false) +
-                                 ")" + plus(-0.5 * (s[0] + s[1])) + ")/" +
-                                 number(std::sqrt(1.0 + k * k), 1e12);
+        const std::string side =
+            "(" + from_axis(f) + (k > 0.0 ? " - " : " + ") + (slope == "1" ? "(" : slope + "*(") +
+            along(round ? -f.z : f.z, f.origin, false) + ")" + plus(-0.5 * (s[0] + s[1])) + ")/" +
+            number(std::sqrt(1.0 + k * k), 1e12);
         return most({side, beyond(f.z, s[2])}, false);
       }
       case Kind::Torus:

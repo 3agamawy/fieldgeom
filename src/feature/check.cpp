@@ -131,7 +131,7 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
       continue;
     }
     t.bound_only += at.sample.status == eval::Status::BoundOnly ? 1 : 0;
-    if (at.sample.patch == eval::PatchId{leaf.source.v, on_leaf.face, leaf.instance}) {
+    if (at.sample.patch == compile::patch_of(leaf, on_leaf.face)) {
       ++t.shown;
       t.shows[sector] = 1;
     } else {

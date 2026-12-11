@@ -902,7 +902,7 @@ class Builder {
     for (const Triangle& t : triangles) {
       const eval::PatchId& id = crossings_[t.crossing].patch;
       const auto [patch, fresh] = patches.try_emplace(
-          Key{id.node, id.face, id.instance}, static_cast<std::uint32_t>(out.patches.size()));
+          Key{id.node(), id.face(), id.instance()}, static_cast<std::uint32_t>(out.patches.size()));
       if (fresh) out.patches.push_back(id);
       for (const std::uint32_t c : t.c) {
         const auto [at, added] =

@@ -94,9 +94,9 @@ void put(fg::Sha256& h, const fg::Vec3& v) {
   put(h, v.z);
 }
 void put(fg::Sha256& h, const fg::eval::PatchId& id) {
-  put(h, id.node);
-  put(h, std::uint64_t{id.face});
-  put(h, std::uint64_t{id.instance});
+  put(h, id.node());
+  put(h, std::uint64_t{id.face()});
+  put(h, std::uint64_t{id.instance()});
 }
 void put(fg::Sha256& h, fg::eval::Status s) { put(h, static_cast<std::uint64_t>(s)); }
 

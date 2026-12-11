@@ -25,7 +25,8 @@ are in `docs/TASKS.md`.
   the second half of step #17 (Phase 2).
 - The plan in full, every phase and step in one sequence, is in `docs/ROADMAP.md`: the brief's
   steps (P, C, M, Q and the gates) and the 22 steps the user added on 2026-12-10, #1 to #22
-  (`docs/DECISIONS.md`, U34). The added steps are part of the one plan, never a track beside it:
+  (`docs/DECISIONS.md`, U34), with #23 to #27 added to Phase 1.5 on 2026-12-11 (U47, U49). The added
+  steps are part of the one plan, never a track beside it:
   an addition goes into the list, table or section that already exists, at its place (U38). They
   are planned only: no step starts without its pass criteria confirmed. The approaches ruled out
   with them are in `docs/DECISIONS.md`, X1 to X8.

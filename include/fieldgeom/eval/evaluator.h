@@ -19,6 +19,7 @@
 #include "fieldgeom/compile/program.h"
 #include "fieldgeom/core/interval.h"
 #include "fieldgeom/core/ivec.h"
+#include "fieldgeom/core/patch_id.h"
 #include "fieldgeom/core/vec.h"
 
 namespace fg::eval {
@@ -36,14 +37,11 @@ constexpr const char* to_string(Status s) {
   return "?";
 }
 
-// Which surface a result belongs to: the node that owns it, the node's own face number, and the
-// placement (an index into Program::instances).
-struct PatchId {
-  std::uint64_t node = 0;
-  std::uint32_t face = 0;
-  std::uint32_t instance = 0;
-  friend constexpr bool operator==(const PatchId&, const PatchId&) = default;
-};
+// Which surface a result belongs to: the provenance record of fieldgeom/core/patch_id.h, 64 bits.
+// For a face of today it holds the node that owns the surface, the node's own face number, and the
+// placement (an index into Program::instances). compile::patch_of forms it, and nothing in the
+// evaluator reads it back: no value, bound or status depends on a record.
+using PatchId = fg::PatchId;
 
 struct Sample {
   double value = 0.0;        // field value in mm, negative inside
