@@ -20,12 +20,12 @@ struct JsonMember;  // one named member of an object: defined below
 struct JsonValue {
   enum class Type : std::uint8_t { Null, Bool, Number, String, Array, Object };
   Type type = Type::Null;
-  bool flag = false;             // Bool
-  double number = 0.0;           // Number
-  bool is_count = false;         // Number: written as plain digits that fit 64 bits, as an id is
-  std::uint64_t count = 0;       // the digits, when is_count
-  std::string text;              // String, as UTF-8
-  std::vector<JsonValue> items;  // Array
+  bool flag = false;                // Bool
+  double number = 0.0;              // Number
+  bool is_count = false;            // Number: written as plain digits that fit 64 bits, as an id is
+  std::uint64_t count = 0;          // the digits, when is_count
+  std::string text;                 // String, as UTF-8
+  std::vector<JsonValue> items;     // Array
   std::vector<JsonMember> members;  // Object, in the order of the text
   std::uint32_t line = 0;           // where the value starts, from 1
 
