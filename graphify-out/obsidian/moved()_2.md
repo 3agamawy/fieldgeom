@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 178"
-location: "L65"
+community: "Community 163"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_163
 ---
 
 # moved()
@@ -14,24 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:65)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:165)
 
 ```cpp
-inline NodeId moved(Graph& g, NodeId n, Vec3 by) {
-  return g.add(Kind::Transform, {n}, {by.x, by.y, by.z});
+FG_HOT Point moved(const Point& p, V d) {
+  Point q;
+  float rest = 0.0F;
+  q.hi.x = exact_sum(p.hi.x, d.x, rest);
+  q.lo.x = p.lo.x + rest;
+  q.hi.y = exact_sum(p.hi.y, d.y, rest);
+  q.lo.y = p.lo.y + rest;
+  q.hi.z = exact_sum(p.hi.z, d.z, rest);
+  q.lo.z = p.lo.z + rest;
+  return q;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [INFERRED]
-- [[TEST()_24]] - `calls` [INFERRED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[box_between()]] - `calls` [EXTRACTED]
-- [[brep_support.h]] - `contains` [EXTRACTED]
-- [[part_twin()]] - `calls` [INFERRED]
-- [[twin_of()]] - `calls` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
+- [[Point]] - `references` [EXTRACTED]
+- [[V]] - `references` [EXTRACTED]
+- [[close_look()]] - `calls` [EXTRACTED]
+- [[exact_sum()]] - `calls` [EXTRACTED]
+- [[finish()]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[rim_look()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_163

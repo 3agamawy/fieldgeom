@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 288"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_288
 ---
 
 # edge_count
@@ -24,4 +24,4 @@ in [[primformula.h]] · [include/fieldgeom/prim/formula.h:91](vscode://file/C:/U
 ## Connections
 - [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_288

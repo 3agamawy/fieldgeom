@@ -121,7 +121,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[PatchTable]] - `contains` [EXTRACTED]
 - [[Slice]] - `contains` [EXTRACTED]
 - [[Slices]] - `contains` [EXTRACTED]
@@ -138,7 +138,7 @@ Opening comment:
 - [[report.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tuple_2]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]

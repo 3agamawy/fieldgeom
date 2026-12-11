@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 45"
+community: "Community 90"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_90
 ---
 
 # FaceCheck
@@ -42,16 +42,16 @@ struct FaceCheck {
 - [[bound_only_3]] - `defines` [EXTRACTED]
 - [[checked]] - `defines` [EXTRACTED]
 - [[covered_1]] - `defines` [EXTRACTED]
-- [[expect_1]] - `defines` [EXTRACTED]
+- [[expect_2]] - `defines` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[finding()]] - `references` [EXTRACTED]
-- [[name_31]] - `defines` [EXTRACTED]
+- [[name_37]] - `defines` [EXTRACTED]
 - [[resolved_1]] - `defines` [EXTRACTED]
-- [[samples_5]] - `defines` [EXTRACTED]
+- [[samples_6]] - `defines` [EXTRACTED]
 - [[sectors_1]] - `defines` [EXTRACTED]
 - [[sectors_shown]] - `defines` [EXTRACTED]
 - [[shown_2]] - `defines` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
-- [[unknown_5]] - `defines` [EXTRACTED]
+- [[uint32_t_80]] - `references` [EXTRACTED]
+- [[unknown_7]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_90

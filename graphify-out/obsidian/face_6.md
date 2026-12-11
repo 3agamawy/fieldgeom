@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 17"
-location: "L34"
+community: "Community 144"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_144
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:34)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:43)
 
 ```cpp
-  std::uint32_t face = 0;  // index into Data::faces
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[PatchId]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_144

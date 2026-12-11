@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 89"
 location: "L1161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_89
 ---
 
 # pinned()
@@ -26,6 +26,6 @@ void* pinned(std::size_t bytes) {
 
 ## Connections
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[size_t_54]] - `references` [EXTRACTED]
+- [[size_t_55]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_89

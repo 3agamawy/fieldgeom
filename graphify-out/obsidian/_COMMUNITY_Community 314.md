@@ -30,8 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[Trace]] - degree 9, connects to 2 communities
+- [[Trace]] - degree 9, connects to 1 community

@@ -17,7 +17,7 @@ Where its members come from:
 - [[Ran]] - code - tests/cli_test.cpp
 - [[code_4]] - code - tests/cli_test.cpp
 - [[err_4]] - code - tests/cli_test.cpp
-- [[out_6]] - code - tests/cli_test.cpp
+- [[out_7]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 289]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Ran]] - degree 6, connects to 3 communities

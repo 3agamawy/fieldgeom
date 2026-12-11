@@ -101,7 +101,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Simulator]] - `contains` [EXTRACTED]
 - [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
@@ -110,7 +110,7 @@ Opening comment:
 - [[map_15]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[simulator.cpp]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 14
 ---
 
 # Community 214
 
-**Members:** 18 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,14 +17,10 @@ Where its members come from:
 - [[Step]] - code - include/fieldgeom/prim/formula.h
 - [[at_15]] - code - include/fieldgeom/prim/formula.h
 - [[flip]] - code - include/fieldgeom/prim/formula.h
-- [[into()]] - code - include/fieldgeom/prim/formula.h
 - [[k_2]] - code - include/fieldgeom/prim/formula.h
-- [[near_of()_1]] - code - include/fieldgeom/prim/formula.h
 - [[off_2]] - code - include/fieldgeom/prim/formula.h
 - [[op_4]] - code - include/fieldgeom/prim/formula.h
-- [[open_3]] - code - include/fieldgeom/prim/formula.h
-- [[out_of()]] - code - include/fieldgeom/prim/formula.h
-- [[read()_1]] - code - include/fieldgeom/prim/formula.h
+- [[open_4]] - code - include/fieldgeom/prim/formula.h
 - [[rest_2]] - code - include/fieldgeom/prim/formula.h
 - [[round]] - code - include/fieldgeom/prim/formula.h
 - [[shape_10]] - code - include/fieldgeom/prim/formula.h
@@ -41,17 +37,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 147]]
-- 14 edges to [[_COMMUNITY_Community 163]]
-- 8 edges to [[_COMMUNITY_Community 159]]
+- 8 edges to [[_COMMUNITY_Community 147]]
+- 5 edges to [[_COMMUNITY_Community 163]]
 - 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 288]]
-- 2 edges to [[_COMMUNITY_Community 253]]
+- 2 edges to [[_COMMUNITY_Community 288]]
+- 2 edges to [[_COMMUNITY_Community 159]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
 - [[Step]] - degree 34, connects to 6 communities
-- [[read()_1]] - degree 18, connects to 5 communities
-- [[near_of()_1]] - degree 12, connects to 3 communities
-- [[into()]] - degree 8, connects to 3 communities
-- [[out_of()]] - degree 7, connects to 3 communities

@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-cancelled()_4]] - code - src/core/job.cpp
-- [[dot-report()_5]] - code - src/core/job.cpp
-- [[NullJobContext]] - code - src/core/job.cpp
-- [[string_view_23]] - code
+- [[LeafRange]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[value_9]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 241]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[NullJobContext]] - degree 4, connects to 2 communities
+- [[LeafRange]] - degree 6, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 72
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,13 +24,7 @@ Where its members come from:
 - [[6. The fingerprint covers freeform faces]] - document - docs/plans/VIEWER_FIXES.md
 - [[8 (C). Drawing measure it, a picture early, more cores, an honest bar]] - document - docs/plans/VIEWER_FIXES.md
 - [[9 (D). The points the GPU leaves to the processor]] - document - docs/plans/VIEWER_FIXES.md
-- [[Commands]] - document - docs/plans/VIEWER_FIXES.md
-- [[Plan the eleven fixes from the test of the web viewer]] - document - docs/plans/VIEWER_FIXES.md
-- [[Rules for the run_1]] - document - docs/plans/VIEWER_FIXES.md
 - [[The items_1]] - document - docs/plans/VIEWER_FIXES.md
-- [[The table after each item_1]] - document - docs/plans/VIEWER_FIXES.md
-- [[What to leave for the owner in the morning]] - document - docs/plans/VIEWER_FIXES.md
-- [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,12 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 171]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 252]]
+- 1 edge to [[_COMMUNITY_Community 287]]
 
 ## Top bridge nodes
+- [[The items_1]] - degree 12, connects to 2 communities
 - [[3 (A). The page says what the GPU did]] - degree 3, connects to 2 communities
-- [[The items_1]] - degree 12, connects to 1 community
 - [[1. A box far too large around a part with slightly sloped walls]] - degree 2, connects to 1 community

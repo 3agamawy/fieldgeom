@@ -24,14 +24,14 @@ Where its members come from:
 - [[devices()]] - code - src/gpu/brick_engine_none.cpp
 - [[free_memory()]] - code - src/gpu/brick_engine_none.cpp
 - [[pinned()]] - code - src/gpu/brick_engine_none.cpp
-- [[shared_ptr_19]] - code
+- [[shared_ptr_17]] - code
 - [[short_of_memory()]] - code - src/gpu/brick_engine_none.cpp
-- [[size_t_22]] - code
-- [[span_13]] - code
-- [[string_48]] - code
-- [[unique_ptr_7]] - code
+- [[size_t_24]] - code
+- [[span_12]] - code
+- [[string_46]] - code
+- [[unique_ptr_6]] - code
 - [[unpin()]] - code - src/gpu/brick_engine_none.cpp
-- [[vector_50]] - code
+- [[vector_54]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 352"
+community: "Community 18"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_352
+  - community/Community_18
 ---
 
 # Type
@@ -29,7 +29,7 @@ tags:
 - [[Null]] - `case_of` [EXTRACTED]
 - [[Number]] - `case_of` [EXTRACTED]
 - [[Object]] - `case_of` [EXTRACTED]
-- [[String_114]] - `case_of` [EXTRACTED]
+- [[String_112]] - `case_of` [EXTRACTED]
 - [[type_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_352
+#graphify/code #graphify/EXTRACTED #community/Community_18

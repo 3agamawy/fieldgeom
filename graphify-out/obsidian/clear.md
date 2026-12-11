@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 141"
 location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_141
 ---
 
 # clear
@@ -25,4 +25,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:288](vscode://file/C:/
 - [[dot-flush()]] - `calls` [EXTRACTED]
 - [[ApexSide]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_141

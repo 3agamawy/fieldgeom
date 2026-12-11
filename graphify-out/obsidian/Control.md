@@ -42,7 +42,7 @@ struct Control {
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[Profile_1]] - `references` [EXTRACTED]
 - [[add()]] - `references` [EXTRACTED]
-- [[box_of()_1]] - `references` [EXTRACTED]
+- [[box_of()_2]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[halve()]] - `references` [EXTRACTED]
 - [[keep()]] - `references` [EXTRACTED]

@@ -14,24 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application
-> **13.2 Rendering, picking and what the browser computes**
->
-> The browser draws. It does not compute geometry.
->
-> - **Orbit view.** The engine extracts meshes from the field (on the GPU from P3) and sends them.
->   Each triangle carries its patch id, so colouring by face, highlighting a picked face and hiding a
->   part are done in the shader.
-> - **Picking and probing.** A click becomes a ray. The engine casts it against the field itself,
->   not against the mesh, and returns the point, the distance, the error bound and the patch id.
->   What the user reads off is therefore the engine's certified answer, at any zoom.
-> - **Cross-sections.** The engine evaluates the field on a grid in the section plane and sends
->   value, error bound and patch id per sample. The browser maps them to colours.
-> - **Error-bound heat map and deviation map.** The same samples, coloured by `error_bound`, or by
->   the deviation of an uploaded STL from the STEP-derived field.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+> **Drawing generation.** A view is a projection of the model: visible edges are where the patch id
+> changes or where the surface turns away from the viewer, both of which the field and the mesh with
+> identity give. A section is the field restricted to a plane, which is a 2D field of the same kind
+> as a sketch profile. A dimension is attached to faces and edges by `PatchId`, so it follows the
+> model through edits. Output formats (DXF, PDF) are exporters. Nothing in the kernel is specific to
+> drawings.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1415](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1415)
+Open in VS Code: [docs/ARCHITECTURE.md:1582](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1582)
 <!-- context:end -->
 
 ## Connections

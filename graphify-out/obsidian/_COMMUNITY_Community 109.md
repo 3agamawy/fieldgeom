@@ -39,7 +39,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
 - [[express_attrs.py]] - degree 14, connects to 3 communities

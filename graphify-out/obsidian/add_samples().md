@@ -44,7 +44,7 @@ void add_samples(Pack& pack, std::span<const eval::Sample> samples, Model& model
 - [[dot-add()_17]] - `calls` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Pack]] - `references` [EXTRACTED]
-- [[Sample_9]] - `references` [EXTRACTED]
+- [[Sample_11]] - `references` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 25"
-location: "L89"
+community: "Community 183"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_183
 ---
 
 # faces
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:89)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:94)
 
 ```cpp
-    std::vector<Formula::From> faces;
+  // A shape file only. Null for an import.
+  std::shared_ptr<const DesignFaces> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plate]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_183

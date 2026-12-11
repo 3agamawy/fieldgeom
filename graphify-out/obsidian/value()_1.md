@@ -53,7 +53,7 @@ double value(const Carrier& c, const Vec3& p) {
 - [[meet()_1]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
-- [[to_local]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 - [[touching_point()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

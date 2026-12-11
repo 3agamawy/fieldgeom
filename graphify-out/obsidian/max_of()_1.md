@@ -2,7 +2,7 @@
 source_file: "src/eval/reference.cpp"
 type: "code"
 community: "Community 51"
-location: "L62"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:62)
+in [[reference.cpp]] · [src/eval/reference.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:63)
 
 ```cpp
 Slot max_of(const Slot& a, const Slot& b) {
@@ -36,6 +36,6 @@ Slot max_of(const Slot& a, const Slot& b) {
 ## Connections
 - [[Slot_2]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
+- [[run()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

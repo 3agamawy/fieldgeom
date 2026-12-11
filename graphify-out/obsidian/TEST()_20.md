@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "tests/reader_fuzz_test.cpp"
 type: "code"
-community: "Community 315"
-location: "L91"
+community: "Community 256"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_256
 ---
 
 # TEST()
@@ -14,26 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
+in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Ray.AClickLandsOnTheSurfaceAndNeverGoesThroughAWall`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
-- [`Ray.StartsInsideAndInAHollow`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:136)
-- [`Ray.AlongAFaceAndNonsense`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:152)
+- [`ReaderFuzz.TenThousandCorruptedCopiesNeitherCrashNorHang`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
 <!-- context:end -->
 
 ## Connections
-- [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - `references` [EXTRACTED]
-- [[AlongAFaceAndNonsense]] - `references` [EXTRACTED]
-- [[Ray_1]] - `references` [EXTRACTED]
-- [[StartsInsideAndInAHollow]] - `references` [EXTRACTED]
-- [[box()_2]] - `calls` [EXTRACTED]
-- [[formula_10]] - `calls` [EXTRACTED]
-- [[known()]] - `calls` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
-- [[normal_6]] - `calls` [INFERRED]
-- [[ray_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()_1]] - `calls` [EXTRACTED]
+- [[dot-has_errors()]] - `calls` [INFERRED]
+- [[ReaderFuzz]] - `references` [EXTRACTED]
+- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
+- [[corrupt()]] - `calls` [EXTRACTED]
+- [[read_file()_4]] - `calls` [EXTRACTED]
+- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_256

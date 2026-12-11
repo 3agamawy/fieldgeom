@@ -117,8 +117,8 @@ class Lowering {
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Resources]] - `references` [EXTRACTED]
+- [[Resources_1]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[vector_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

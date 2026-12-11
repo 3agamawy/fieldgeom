@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 207"
+community: "Community 37"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_37
 ---
 
 # .needed()
@@ -34,6 +34,6 @@ std::uint64_t DesignBricks::needed() const {
 ## Connections
 - [[DesignBricks]] - `method` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_19]] - `references` [EXTRACTED]
+- [[uint64_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_37

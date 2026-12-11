@@ -27,7 +27,7 @@ std::string data(const std::string& name) {
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
+- [[string_55]] - `references` [EXTRACTED]
 - [[without_a_box()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

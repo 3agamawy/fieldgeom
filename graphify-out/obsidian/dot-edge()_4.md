@@ -57,6 +57,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:733](vscode://file/C:/
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[make_stretch()]] - `calls` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

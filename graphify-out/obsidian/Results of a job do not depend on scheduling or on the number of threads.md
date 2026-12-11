@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 275"
+community: "Community 3"
 location: "L1080"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_3
 ---
 
 # Results of a job do not depend on scheduling or on the number of threads
@@ -24,10 +24,10 @@ tags:
 > - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
 >   from the store, and a large output can be fetched in pieces.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1208](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1208)
+Open in VS Code: [docs/ARCHITECTURE.md:1211](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1211)
 <!-- context:end -->
 
 ## Connections
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_275
+#graphify/rationale #graphify/EXTRACTED #community/Community_3

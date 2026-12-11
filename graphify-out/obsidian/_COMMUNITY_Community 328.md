@@ -17,7 +17,7 @@ Where its members come from:
 - [[Outline]] - code - src/boundary/curves.cpp
 - [[dp]] - code - src/boundary/curves.cpp
 - [[dz_1]] - code - src/boundary/curves.cpp
-- [[p_5]] - code - src/boundary/curves.cpp
+- [[p_6]] - code - src/boundary/curves.cpp
 - [[r_5]] - code - src/boundary/curves.cpp
 - [[round_3]] - code - src/boundary/curves.cpp
 - [[z_17]] - code - src/boundary/curves.cpp

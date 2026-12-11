@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 115"
+community: "Community 183"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_183
 ---
 
 # Scene
@@ -60,7 +60,7 @@ struct Scene {
 - [[DesignFaces]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - `rationale_for` [INFERRED]
-- [[Features_1]] - `references` [EXTRACTED]
+- [[Features_4]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
@@ -68,20 +68,20 @@ struct Scene {
 - [[Sceneno_faces()]] - `method` [EXTRACTED]
 - [[SceneOccurrence]] - `references` [EXTRACTED]
 - [[SceneSolid]] - `references` [EXTRACTED]
-- [[components]] - `defines` [EXTRACTED]
+- [[components_1]] - `defines` [EXTRACTED]
 - [[diagnostics_2]] - `defines` [EXTRACTED]
-- [[faces_2]] - `defines` [EXTRACTED]
-- [[features_3]] - `defines` [EXTRACTED]
-- [[graph_1]] - `defines` [EXTRACTED]
+- [[faces_6]] - `defines` [EXTRACTED]
+- [[features_6]] - `defines` [EXTRACTED]
+- [[graph_3]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
 - [[occurrences_1]] - `defines` [EXTRACTED]
 - [[probe()_1]] - `references` [INFERRED]
-- [[program_2]] - `defines` [EXTRACTED]
-- [[root_1]] - `defines` [EXTRACTED]
+- [[program_3]] - `defines` [EXTRACTED]
+- [[root_4]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[solids_3]] - `defines` [EXTRACTED]
-- [[vector_72]] - `references` [EXTRACTED]
+- [[shared_ptr_14]] - `references` [EXTRACTED]
+- [[solids_4]] - `defines` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_183

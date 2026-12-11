@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 62"
+community: "Community 79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_79
 ---
 
 # uint64_t
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Accounting]] - `references` [EXTRACTED]
-- [[CensusEntry]] - `references` [EXTRACTED]
-- [[FileInfo]] - `references` [EXTRACTED]
-- [[ImportOptions]] - `references` [EXTRACTED]
+- [[Classifier]] - `references` [EXTRACTED]
+- [[Graphrestore()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_79

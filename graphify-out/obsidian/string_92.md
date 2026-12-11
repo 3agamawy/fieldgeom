@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Status]] - `references` [EXTRACTED]
+- [[Datum]] - `references` [EXTRACTED]
+- [[FaceName]] - `references` [EXTRACTED]
+- [[FaceRef]] - `references` [EXTRACTED]
+- [[Feature]] - `references` [EXTRACTED]
+- [[Owner]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

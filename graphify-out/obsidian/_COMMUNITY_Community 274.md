@@ -22,10 +22,10 @@ Where its members come from:
 - [[6. Larger assemblies]] - document - docs/plans/P6.md
 - [[7. Loose ends from the viewer fixes]] - document - docs/plans/P6.md
 - [[8. Report and documents]] - document - docs/plans/P6.md
-- [[P6]] - document - docs/plans/P6.md
 - [[Plan P6, hardening on real files]] - document - docs/plans/P6.md
 - [[Rules for the run]] - document - docs/plans/P6.md
 - [[The items]] - document - docs/plans/P6.md
+- [[plansP6]] - document - docs/plans/P6.md
 
 ## Live Query (requires Dataview plugin)
 

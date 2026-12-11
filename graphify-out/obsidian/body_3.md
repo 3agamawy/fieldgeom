@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 310"
-location: "L50"
+community: "Community 48"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_48
 ---
 
 # body
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:50)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:408)
 
 ```cpp
-  std::function<void(Context&)> body;
+  std::vector<brick::Ball> body;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Benchmark]] - `defines` [EXTRACTED]
+- [[Motion]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_48

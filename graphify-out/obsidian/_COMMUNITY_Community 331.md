@@ -23,11 +23,11 @@ Where its members come from:
 - [[looks_1]] - code - bench/freeform_trial.h
 - [[major_1]] - code - include/fieldgeom/api/engine.h
 - [[minor_1]] - code - include/fieldgeom/api/engine.h
-- [[open_6]] - code - bench/freeform_trial.h
-- [[patch_7]] - code - include/fieldgeom/api/engine.h
+- [[open_7]] - code - bench/freeform_trial.h
+- [[patch_6]] - code - include/fieldgeom/api/engine.h
 - [[side_17]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
-- [[uint8_t_6]] - code
+- [[uint8_t_7]] - code
 
 ## Live Query (requires Dataview plugin)
 

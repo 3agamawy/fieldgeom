@@ -14,15 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Piece_1]] - code - bench/freeform_trial.h
-- [[c_4]] - code - bench/freeform_trial.h
-- [[centre_4]] - code - bench/freeform_trial.h
-- [[ends_4]] - code - bench/freeform_trial.h
-- [[err_2]] - code - bench/freeform_trial.h
-- [[loss]] - code - bench/freeform_trial.h
-- [[root_5]] - code - bench/freeform_trial.h
-- [[uv_2]] - code - bench/freeform_trial.h
-- [[vary]] - code - bench/freeform_trial.h
+- [[FREEFORM_2]] - document - docs/reports/FREEFORM.md
+- [[Freeform faces (item 3, P5)]] - document - docs/reports/FREEFORM.md
+- [[Later the same day]] - document - docs/reports/FREEFORM.md
+- [[Speed]] - document - docs/reports/FREEFORM.md
+- [[Springs that run through themselves]] - document - docs/reports/FREEFORM.md
+- [[The checks]] - document - docs/reports/FREEFORM.md
+- [[The three marks]] - document - docs/reports/FREEFORM.md
+- [[The top of a dome]] - document - docs/reports/FREEFORM.md
+- [[What is refused, with a reason]] - document - docs/reports/FREEFORM.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[Piece_1]] - degree 11, connects to 2 communities
+- [[FREEFORM_2]] - degree 2, connects to 1 community

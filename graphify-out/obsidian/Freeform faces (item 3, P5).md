@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 84"
+community: "Community 267"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_267
 ---
 
 # Freeform faces (item 3, P5)
@@ -91,4 +91,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:1](vscode://file/C:/Users/3agamawy/fi
 - [[The top of a dome]] - `contains` [EXTRACTED]
 - [[What is refused, with a reason]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_267

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 75"
-location: "L90"
+community: "Community 185"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_185
 ---
 
 # truth()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:90)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:91)
 
 ```cpp
 Truth truth(const std::vector<RefPart>& parts, Vec3 p) {
@@ -46,10 +46,10 @@ Truth truth(const std::vector<RefPart>& parts, Vec3 p) {
 
 ## Connections
 - [[RefPart]] - `references` [EXTRACTED]
-- [[TEST()_34]] - `calls` [EXTRACTED]
+- [[TEST()_35]] - `calls` [EXTRACTED]
 - [[Truth]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_113]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_185

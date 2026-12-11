@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 16"
 location: "L805"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_16
 ---
 
 # Not adopted for values: replacing far-away parts of the tree by a constant
@@ -23,7 +23,7 @@ tags:
 > more than a margin. At each max node, every other child must be negative at `q` by more than the
 > margin. The margin is the position error of `q` plus the error bounds of the sibling values.
 
-Open in VS Code: [docs/ARCHITECTURE.md:805](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:805)
+Open in VS Code: [docs/ARCHITECTURE.md:806](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:806)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:805](vscode://file/C:/Users/3agamawy/fiel
 - [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - `semantically_similar_to` [INFERRED]
 - [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

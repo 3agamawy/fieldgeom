@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[P4|docs/specs/P4.md]] › P4: the web viewer
+> [!quote] [[specsP4|docs/specs/P4.md]] › P4: the web viewer
 > **Not in this step**
 >
 > Saved projects, editing, several users, freeform faces on the GPU. Near freeform faces the solid and

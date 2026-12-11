@@ -30,7 +30,7 @@ struct SurfacePoint {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_25]] - `defines` [EXTRACTED]
+- [[at_24]] - `defines` [EXTRACTED]
 - [[divided()]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[point_at()_1]] - `references` [EXTRACTED]

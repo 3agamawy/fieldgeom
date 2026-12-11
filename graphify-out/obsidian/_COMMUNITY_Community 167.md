@@ -31,8 +31,8 @@ Where its members come from:
 - [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
 - [[Job]] - code - include/fieldgeom/api/engine.h
 - [[Jobcancel()]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
 - [[LoadJob]] - code - include/fieldgeom/api/engine.h
+- [[LoadJobscene()]] - code - src/api/engine.cpp
 - [[core_]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
@@ -43,21 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 90]]
+- 8 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 122]]
 - 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 275]]
 - 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 - 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Job]] - degree 22, connects to 7 communities
 - [[LoadJob]] - degree 9, connects to 5 communities
 - [[EvalJob]] - degree 9, connects to 4 communities
+- [[LoadJobscene()]] - degree 4, connects to 2 communities
 - [[EvalJobgpu()]] - degree 3, connects to 2 communities
-- [[Jobfailure()]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 69"
-location: "L291"
+community: "Community 82"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_82
 ---
 
 # poses
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:291](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:291)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:209](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:209)
 
 ```cpp
-  std::vector<brick::Pose> poses;  // half of the runs from above, half from all sides
+  std::vector<brick::Pose> poses;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_2]] - `defines` [EXTRACTED]
+- [[Runs]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_82

@@ -41,7 +41,7 @@ tags:
 > }  // namespace fg::sweep
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:981](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:981)
+Open in VS Code: [docs/ARCHITECTURE.md:980](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:980)
 <!-- context:end -->
 
 ## Connections

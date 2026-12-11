@@ -38,7 +38,7 @@ struct FormulaCard {
 - [[mutex_12]] - `defines` [EXTRACTED]
 - [[mutex_2]] - `references` [EXTRACTED]
 - [[next_1]] - `defines` [EXTRACTED]
-- [[shared_ptr_8]] - `references` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[shared_ptr_27]] - `references` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

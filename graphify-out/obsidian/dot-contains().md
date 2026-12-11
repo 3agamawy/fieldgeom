@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 373"
+community: "Community 246"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/Community_246
 ---
 
 # .contains()
@@ -27,4 +27,4 @@ tags:
 - [[Box3]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/EXTRACTED #community/Community_246

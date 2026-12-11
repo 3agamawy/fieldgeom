@@ -1,11 +1,11 @@
 ---
 type: community
-members: 58
+members: 59
 ---
 
 # Community 56
 
-**Members:** 58 nodes
+**Members:** 59 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-PatchSolver()]] - code - src/brep/patch.cpp
 - [[dot-PatchTracer()]] - code - src/brep/patch_trim.cpp
 - [[dot-box()_4]] - code - include/fieldgeom/brep/patch.h
 - [[dot-boxes()]] - code - include/fieldgeom/brep/patch.h
@@ -25,15 +24,13 @@ Where its members come from:
 - [[dot-grow()]] - code - include/fieldgeom/brep/patch.h
 - [[dot-grow_sides()]] - code - include/fieldgeom/brep/patch.h
 - [[dot-inside()]] - code - include/fieldgeom/brep/patch.h
-- [[dot-leaves()]] - code - include/fieldgeom/brep/patch.h
 - [[dot-meets()]] - code - include/fieldgeom/brep/patch.h
 - [[dot-middle()]] - code - include/fieldgeom/brep/patch.h
 - [[dot-nearest()]] - code - include/fieldgeom/brep/patch.h
 - [[dot-nearest_untrimmed()]] - code - include/fieldgeom/brep/patch.h
 - [[dot-normal_near()]] - code - include/fieldgeom/brep/patch.h
-- [[dot-patches()]] - code - include/fieldgeom/brep/patch.h
-- [[dot-size()_1]] - code - include/fieldgeom/brep/patch.h
-- [[dot-surface()_5]] - code - include/fieldgeom/brep/patch.h
+- [[Leaf_1]] - code - include/fieldgeom/brep/patch.h
+- [[Node_3]] - code - include/fieldgeom/brep/patch.h
 - [[PatchFace]] - code - include/fieldgeom/brep/patch.h
 - [[PatchFaceboxes()]] - code - src/brep/patch_trim.cpp
 - [[PatchFacebuild()]] - code - src/brep/patch_trim.cpp
@@ -43,35 +40,39 @@ Where its members come from:
 - [[PatchFacegrow_sides()]] - code - src/brep/patch_trim.cpp
 - [[PatchFaceinside()]] - code - src/brep/patch_trim.cpp
 - [[PatchFacemeets()]] - code - src/brep/patch_trim.cpp
-- [[PatchFacenearest()]] - code - src/brep/patch.cpp
-- [[PatchFacenearest_untrimmed()]] - code - src/brep/patch.cpp
 - [[PatchFacenormal_near()]] - code - src/brep/patch.cpp
-- [[PatchSurface]] - code - include/fieldgeom/brep/patch.h
-- [[box_of()_1]] - code - src/brep/patch_trim.cpp
+- [[Side_1]] - code - include/fieldgeom/brep/patch.h
+- [[a_8]] - code - include/fieldgeom/brep/patch.h
+- [[after_1]] - code - include/fieldgeom/brep/patch.h
+- [[b_7]] - code - include/fieldgeom/brep/patch.h
+- [[band_3]] - code - include/fieldgeom/brep/patch.h
+- [[before_3]] - code - include/fieldgeom/brep/patch.h
+- [[box_17]] - code - include/fieldgeom/brep/patch.h
+- [[box_18]] - code - include/fieldgeom/brep/patch.h
+- [[box_of()_2]] - code - src/brep/patch_trim.cpp
+- [[child_6]] - code - include/fieldgeom/brep/patch.h
+- [[count_13]] - code - include/fieldgeom/brep/patch.h
 - [[cross2()_1]] - code - src/brep/patch_trim.cpp
-- [[du]] - code - include/fieldgeom/brep/patch.h
-- [[dv]] - code - include/fieldgeom/brep/patch.h
+- [[cut_3]] - code - include/fieldgeom/brep/patch.h
 - [[ends_]] - code - include/fieldgeom/brep/patch.h
-- [[error_7]] - code - include/fieldgeom/brep/patch.h
-- [[ku]] - code - include/fieldgeom/brep/patch.h
-- [[kv]] - code - include/fieldgeom/brep/patch.h
+- [[first_8]] - code - include/fieldgeom/brep/patch.h
+- [[first_9]] - code - include/fieldgeom/brep/patch.h
 - [[nodes_]] - code - include/fieldgeom/brep/patch.h
-- [[open_7]] - code - include/fieldgeom/brep/patch.h
 - [[patch_trim.cpp]] - code - src/brep/patch_trim.cpp
-- [[points_14]] - code - include/fieldgeom/brep/patch.h
 - [[points__1]] - code - include/fieldgeom/brep/patch.h
-- [[rational_1]] - code - include/fieldgeom/brep/patch.h
 - [[reach__1]] - code - include/fieldgeom/brep/patch.h
 - [[scale_]] - code - include/fieldgeom/brep/patch.h
 - [[side_nodes_]] - code - include/fieldgeom/brep/patch.h
 - [[side_order_]] - code - include/fieldgeom/brep/patch.h
 - [[sides_]] - code - include/fieldgeom/brep/patch.h
-- [[size_t_47]] - code
-- [[size_t_48]] - code
-- [[uint32_t_70]] - code
-- [[uint8_t_9]] - code
+- [[size_t_50]] - code
+- [[u0_3]] - code - include/fieldgeom/brep/patch.h
+- [[u1_2]] - code - include/fieldgeom/brep/patch.h
+- [[uint32_t_65]] - code
+- [[uint32_t_66]] - code
 - [[uneven()]] - code - src/brep/patch_trim.cpp
-- [[vector_104]] - code
+- [[v0_5]] - code - include/fieldgeom/brep/patch.h
+- [[v1_5]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,30 +82,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 155]]
-- 12 edges to [[_COMMUNITY_Community 190]]
+- 11 edges to [[_COMMUNITY_Community 155]]
+- 9 edges to [[_COMMUNITY_Community 184]]
 - 6 edges to [[_COMMUNITY_Community 153]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 116]]
-- 5 edges to [[_COMMUNITY_Community 188]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 74]]
+- 6 edges to [[_COMMUNITY_Community 246]]
+- 5 edges to [[_COMMUNITY_Community 301]]
 - 4 edges to [[_COMMUNITY_Community 158]]
-- 4 edges to [[_COMMUNITY_Community 301]]
-- 4 edges to [[_COMMUNITY_Community 373]]
-- 3 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Community 190]]
+- 4 edges to [[_COMMUNITY_Community 17]]
 - 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 210]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 210]]
+- 2 edges to [[_COMMUNITY_Community 260]]
+- 2 edges to [[_COMMUNITY_Community 188]]
 - 1 edge to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 
 ## Top bridge nodes
-- [[PatchFace]] - degree 76, connects to 16 communities
-- [[PatchSurface]] - degree 26, connects to 7 communities
-- [[patch_trim.cpp]] - degree 17, connects to 4 communities
+- [[PatchFace]] - degree 76, connects to 18 communities
 - [[PatchFacenormal_near()]] - degree 7, connects to 4 communities
-- [[PatchFacenearest()]] - degree 5, connects to 3 communities
+- [[patch_trim.cpp]] - degree 17, connects to 3 communities
+- [[PatchFacebuild()]] - degree 13, connects to 3 communities
+- [[box_of()_2]] - degree 6, connects to 2 communities

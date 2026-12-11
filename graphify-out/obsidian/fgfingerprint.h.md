@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/fingerprint.h"
 type: "code"
-community: "Community 294"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_344
 ---
 
 # fg/fingerprint.h
@@ -46,7 +46,7 @@ Opening comment:
 ## Connections
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_344

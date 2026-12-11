@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 16"
 location: "L789"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_16
 ---
 
 # Pruning rule: a child is dropped only when its lower bound exceeds the smallest upper bound
@@ -17,9 +17,9 @@ tags:
 **Why:** Results with culling are identical to results without, because nothing that could affect a result is removed
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
-> In every status the point is certainly inside when `value < -error_bound` and certainly outside
-> when `value > error_bound`. Values from nodes with a `lipschitz` above 1 are divided by it before
-> they are returned, so a bound-only value is always a bound in millimetres.
+> | Status | Promise |
+> |---|---|
+> | bound-only | `d` has the sign of `value`, and `abs(d) >= abs(value) - error_bound`. Nothing is promised about how much larger `abs(d)` is |
 
 Open in VS Code: [docs/ARCHITECTURE.md:789](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:789)
 
@@ -41,4 +41,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

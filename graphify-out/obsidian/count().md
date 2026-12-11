@@ -32,7 +32,7 @@ std::size_t count(std::string_view text, std::string_view what) {
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[TEST()_3]] - `calls` [INFERRED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_35]] - `references` [EXTRACTED]
-- [[string_view_18]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_289

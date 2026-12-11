@@ -29,6 +29,6 @@ std::string stored(const std::string& name) {
 ## Connections
 - [[TEST()_3]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

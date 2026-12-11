@@ -81,7 +81,7 @@ bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Edge_5]] - `references` [EXTRACTED]
-- [[Model_6]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 

@@ -30,13 +30,13 @@ Where its members come from:
 - [[SeveralSolidsAreAnsweredAsOne]] - code
 - [[SeveralSolidsAreScoredAsOne]] - code
 - [[Standing]] - code - tests/bricks_test.cpp
-- [[TEST()_26]] - code - tests/bricks_test.cpp
+- [[TEST()_28]] - code - tests/bricks_test.cpp
 - [[TheBricksOfTheTestPartsAreTheBitsKept]] - code
 - [[TheGraphicsCardBuildsTheSameBricks]] - code
 - [[TheGraphicsCardGivesTheSameBits]] - code
 - [[TheSecondLookIsRight]] - code
 - [[at_28]] - code - tests/bricks_test.cpp
-- [[body_4]] - code - tests/bricks_test.cpp
+- [[body_3]] - code - tests/bricks_test.cpp
 - [[bricks_4]] - code - tests/bricks_test.cpp
 - [[bricks_of()_1]] - code - tests/bricks_test.cpp
 - [[file_5]] - code - tests/bricks_test.cpp
@@ -45,23 +45,23 @@ Where its members come from:
 - [[most_left]] - code - tests/bricks_test.cpp
 - [[motion_of()]] - code - tests/bricks_test.cpp
 - [[mt19937_64_11]] - code
-- [[name_33]] - code - tests/bricks_test.cpp
+- [[name_32]] - code - tests/bricks_test.cpp
 - [[placed_8]] - code - tests/bricks_test.cpp
 - [[places]] - code - tests/bricks_test.cpp
-- [[points_13]] - code - tests/bricks_test.cpp
+- [[points_15]] - code - tests/bricks_test.cpp
 - [[points_of()_1]] - code - tests/bricks_test.cpp
-- [[poses_4]] - code - tests/bricks_test.cpp
+- [[poses_3]] - code - tests/bricks_test.cpp
 - [[runs_4]] - code - tests/bricks_test.cpp
-- [[shared_ptr_31]] - code
-- [[size_t_45]] - code
+- [[shared_ptr_32]] - code
+- [[size_t_48]] - code
 - [[slack_5]] - code - tests/bricks_test.cpp
 - [[solids_8]] - code - tests/bricks_test.cpp
 - [[stand()]] - code - tests/bricks_test.cpp
 - [[stands_1]] - code - tests/bricks_test.cpp
 - [[tool()]] - code - tests/bricks_test.cpp
 - [[turn_7]] - code - tests/bricks_test.cpp
-- [[uint64_t_42]] - code
-- [[vector_97]] - code
+- [[uint64_t_36]] - code
+- [[vector_96]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,16 +76,17 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 111]]
 - 4 edges to [[_COMMUNITY_Community 123]]
 - 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 373]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[TEST()_26]] - degree 31, connects to 8 communities
+- [[TEST()_28]] - degree 31, connects to 8 communities
 - [[Standing]] - degree 15, connects to 4 communities
 - [[bricks_of()_1]] - degree 8, connects to 4 communities
 - [[Motion]] - degree 9, connects to 3 communities

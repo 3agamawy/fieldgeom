@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[Failed_1]] - `case_of` [EXTRACTED]
-- [[Ok_2]] - `case_of` [EXTRACTED]
+- [[Ok_3]] - `case_of` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[Unsupported_1]] - `case_of` [EXTRACTED]
 

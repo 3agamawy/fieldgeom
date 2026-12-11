@@ -31,6 +31,6 @@ std::string plus(double v) {
 - [[along()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[number()]] - `calls` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

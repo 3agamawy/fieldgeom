@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 251"
+community: "Community 38"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_38
 ---
 
 # .banner()
@@ -41,6 +41,6 @@ std::string Service::banner() const {
 - [[dot-url()]] - `calls` [EXTRACTED]
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_38

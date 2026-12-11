@@ -2,7 +2,7 @@
 source_file: "tests/assembly_test.cpp"
 type: "code"
 community: "Community 75"
-location: "L348"
+location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:348)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:349)
 
 ```cpp
 // The box of box.stp, used ten times by a component that is used ten times, and so on.
@@ -41,9 +41,9 @@ fg::io::ImportResult tower(std::uint32_t levels) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_34]] - `calls` [EXTRACTED]
+- [[TEST()_35]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[uint32_t_77]] - `references` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

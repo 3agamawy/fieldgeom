@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 211"
-location: "L365"
+community: "Community 28"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_28
 ---
 
 # from
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:365](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:365)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:304](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:304)
 
 ```cpp
-  double from;                 // the x where the slow side begins
+    double from, to;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SlowOnOneSide]] - `defines` [EXTRACTED]
+- [[Piece_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_28

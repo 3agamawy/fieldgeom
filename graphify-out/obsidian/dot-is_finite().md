@@ -28,6 +28,7 @@ tags:
 - [[dot-freeform()_1]] - `calls` [INFERRED]
 - [[dot-world_box()]] - `calls` [INFERRED]
 - [[Box3]] - `method` [EXTRACTED]
+- [[away_from()]] - `calls` [INFERRED]
 - [[digest_of()]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [INFERRED]
 - [[extract()]] - `calls` [INFERRED]

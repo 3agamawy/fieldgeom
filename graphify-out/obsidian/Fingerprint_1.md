@@ -34,8 +34,8 @@ struct Fingerprint {
 - [[complete_1]] - `defines` [EXTRACTED]
 - [[formula_5]] - `defines` [EXTRACTED]
 - [[graphfingerprint.h]] - `contains` [EXTRACTED]
-- [[missing]] - `defines` [EXTRACTED]
+- [[missing_1]] - `defines` [EXTRACTED]
 - [[place_8]] - `defines` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[string_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_233

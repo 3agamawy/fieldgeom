@@ -20,9 +20,9 @@ Where its members come from:
 - [[ARefusedCommandChangesNothingAndSaysWhy]] - code
 - [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - code
 - [[FeatureLayer]] - code
-- [[Features_2]] - code
+- [[Features_1]] - code
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
-- [[Sample_5]] - code
+- [[Sample_6]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
 - [[Shape_4]] - code
 - [[Status_3]] - code
@@ -36,12 +36,12 @@ Where its members come from:
 - [[must()]] - code - tests/feature_test.cpp
 - [[plate_with_two_holes()]] - code - tests/feature_test.cpp
 - [[same_bits()]] - code - tests/feature_test.cpp
-- [[shared_ptr_5]] - code
+- [[shared_ptr_4]] - code
 - [[status_of()]] - code - tests/feature_test.cpp
 - [[stored()]] - code - tests/feature_test.cpp
-- [[string_13]] - code
+- [[string_15]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_16]] - code
+- [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,12 +52,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 265]]
+- 2 edges to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 289]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 

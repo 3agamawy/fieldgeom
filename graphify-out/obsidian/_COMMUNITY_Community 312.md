@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
-- [[at_25]] - code - include/fieldgeom/brep/patch.h
+- [[at_24]] - code - include/fieldgeom/brep/patch.h
 - [[u_5]] - code - include/fieldgeom/brep/patch.h
 - [[uu_2]] - code - include/fieldgeom/brep/patch.h
 - [[uv_3]] - code - include/fieldgeom/brep/patch.h
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 301]]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
 community: "Community 51"
-location: "L88"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Detail` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:88)
+`fg::eval::Detail` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:91)
 
 ```cpp
 // Everything the reference backend knows about one point.
@@ -35,13 +35,13 @@ struct Detail {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
-- [[closest_4]] - `defines` [EXTRACTED]
+- [[closest_3]] - `defines` [EXTRACTED]
 - [[distance_6]] - `defines` [EXTRACTED]
 - [[evaluate()_4]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field_3]] - `defines` [EXTRACTED]
-- [[has_closest_2]] - `defines` [EXTRACTED]
-- [[sample_20]] - `defines` [EXTRACTED]
+- [[has_closest_1]] - `defines` [EXTRACTED]
+- [[sample_21]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

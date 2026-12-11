@@ -29,7 +29,7 @@ Where its members come from:
 - [[document()]] - code - tools/race.py
 - [[draw()_3]] - code - tools/race.py
 - [[glob]] - concept
-- [[main()_11]] - code - tools/samples_census.py
+- [[main()_13]] - code - tools/samples_census.py
 - [[middle()]] - code - tools/race.py
 - [[multiprocessing]] - concept
 - [[occt_ask()]] - code - tools/race.py
@@ -57,7 +57,7 @@ Where its members come from:
 - [[parts_of()]] - code - tools/race.py
 - [[prep()]] - code - tools/race.py
 - [[race.py]] - code - tools/race.py
-- [[run()_7]] - code - tools/race.py
+- [[run()_8]] - code - tools/race.py
 - [[samples_census.py]] - code - tools/samples_census.py
 - [[struct]] - concept
 - [[subprocess]] - concept

@@ -66,7 +66,7 @@ bool pipe_and_bend(const Carrier& pipe, const Carrier& bend, const Box3& where,
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_18]] - `references` [EXTRACTED]
+- [[Curve_19]] - `references` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `calls` [EXTRACTED]
@@ -75,8 +75,8 @@ bool pipe_and_bend(const Carrier& pipe, const Carrier& bend, const Box3& where,
 - [[meet()_1]] - `calls` [EXTRACTED]
 - [[place()_3]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
-- [[to_local]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 - [[unit()_6]] - `calls` [EXTRACTED]
-- [[vector_112]] - `references` [EXTRACTED]
+- [[vector_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

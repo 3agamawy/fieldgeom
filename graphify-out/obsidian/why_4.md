@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.cpp"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 304"
-location: "L35"
+community: "Community 349"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/Community_349
 ---
 
 # why
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.cpp]] · [src/api/simulator.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:35)
+in [[curves.h]] · [src/boundary/curves.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:25)
 
 ```cpp
   std::string why;
@@ -22,6 +22,6 @@ in [[simulator.cpp]] · [src/api/simulator.cpp:35](vscode://file/C:/Users/3agama
 <!-- context:end -->
 
 ## Connections
-- [[Version_1]] - `defines` [EXTRACTED]
+- [[Refused]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_304
+#graphify/code #graphify/EXTRACTED #community/Community_349

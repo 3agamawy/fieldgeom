@@ -92,7 +92,7 @@ FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
 - [[loosened()]] - `calls` [EXTRACTED]
 - [[past()]] - `calls` [EXTRACTED]
 - [[radial()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
+- [[uint32_t_78]] - `references` [EXTRACTED]
 - [[unit_of()]] - `calls` [EXTRACTED]
 - [[v3()]] - `calls` [INFERRED]
 - [[vote()]] - `calls` [EXTRACTED]

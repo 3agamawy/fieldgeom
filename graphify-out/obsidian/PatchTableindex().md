@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 247"
+community: "Community 144"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_144
 ---
 
 # PatchTable::index()
@@ -31,7 +31,7 @@ std::uint32_t PatchTable::index(const eval::PatchId& p) {
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchTable]] - `method` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_144

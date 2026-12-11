@@ -27,10 +27,10 @@ fg::compile::Resources only(const std::shared_ptr<const FaceSet>& set) {
 
 ## Connections
 - [[FaceSet_17]] - `references` [EXTRACTED]
-- [[Resources]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[Resources_1]] - `references` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[both()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_28]] - `references` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Node_13]] - code
+- [[Node_15]] - code
 - [[Piece_8]] - code
 - [[Side_14]] - code
 - [[View_2]] - code - bench/freeform_trial.cu
 - [[answer()]] - code - bench/freeform_trial.cu
 - [[ask()_2]] - code - bench/freeform_trial.cu
-- [[centre_5]] - code - bench/freeform_trial.cu
+- [[centre_4]] - code - bench/freeform_trial.cu
 - [[cross2()]] - code - bench/freeform_trial.cu
 - [[double3]] - code
 - [[double4]] - code
 - [[inside()_3]] - code - bench/freeform_trial.cu
 - [[look()_1]] - code - bench/freeform_trial.cu
 - [[nodes_4]] - code - bench/freeform_trial.cu
-- [[pieces_5]] - code - bench/freeform_trial.cu
+- [[pieces_6]] - code - bench/freeform_trial.cu
 - [[side_nodes_1]] - code - bench/freeform_trial.cu
 - [[sides_3]] - code - bench/freeform_trial.cu
-- [[uint32_t_50]] - code
+- [[uint32_t_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 238]]
+- 6 edges to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 245]]
 - 1 edge to [[_COMMUNITY_Community 291]]
 - 1 edge to [[_COMMUNITY_Community 210]]
 - 1 edge to [[_COMMUNITY_Community 286]]
 
 ## Top bridge nodes
-- [[look()_1]] - degree 10, connects to 3 communities
+- [[look()_1]] - degree 10, connects to 4 communities
 - [[View_2]] - degree 14, connects to 2 communities
 - [[answer()]] - degree 6, connects to 2 communities
 - [[inside()_3]] - degree 5, connects to 1 community

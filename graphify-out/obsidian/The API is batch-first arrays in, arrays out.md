@@ -24,7 +24,7 @@ tags:
 > The API is batch-first (arrays in, arrays out) because that is the only shape that maps to a GPU,
 > to NumPy and to a network request without copies or chatter.
 
-Open in VS Code: [docs/ARCHITECTURE.md:792](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:792)
+Open in VS Code: [docs/ARCHITECTURE.md:795](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:795)
 <!-- context:end -->
 
 ## Connections

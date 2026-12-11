@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Community 275
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-result()]] - code - include/fieldgeom/api/engine.h
-- [[ImportJob]] - code - include/fieldgeom/api/engine.h
-- [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[Jobprogress()]] - code - src/api/engine.cpp
-- [[JobProgress]] - code - include/fieldgeom/api/engine.h
-- [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - concept - docs/ARCHITECTURE.md
-- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
-- [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - rationale - docs/DECISIONS.md
-- [[Results of a job do not depend on scheduling or on the number of threads]] - rationale - docs/ARCHITECTURE.md
-- [[fraction]] - code - include/fieldgeom/api/engine.h
-- [[stage]] - code - include/fieldgeom/api/engine.h
-- [[state_7]] - code - include/fieldgeom/api/engine.h
+- [[Item 1. The viewer shares its memory, and says how much it has]] - document - docs/reports/P6.md
+- [[Item 2. Freeform points left to the processor]] - document - docs/reports/P6.md
+- [[Item 3. Large parts reach the GPU]] - document - docs/reports/P6.md
+- [[Item 4. The overlap check on every solid]] - document - docs/reports/P6.md
+- [[Item 6. Larger assemblies]] - document - docs/reports/P6.md
+- [[Item 7. Loose ends]] - document - docs/reports/P6.md
+- [[P6 report hardening on real files]] - document - docs/reports/P6.md
+- [[reportsP6]] - document - docs/reports/P6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,21 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 167]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 259]]
-- 1 edge to [[_COMMUNITY_Community 189]]
-- 1 edge to [[_COMMUNITY_Community 241]]
-- 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 153]]
 
 ## Top bridge nodes
-- [[JobProgress]] - degree 9, connects to 3 communities
-- [[ImportJob]] - degree 9, connects to 3 communities
-- [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - degree 8, connects to 2 communities
-- [[P1.10 engine facade, importer registry, import as a job]] - degree 4, connects to 2 communities
-- [[ImportJobresult()]] - degree 3, connects to 2 communities
+- [[P6 report hardening on real files]] - degree 8, connects to 1 community

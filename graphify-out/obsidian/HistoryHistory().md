@@ -25,7 +25,7 @@ History::History(Shape first) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_15]] - `references` [EXTRACTED]
+- [[Shape_16]] - `references` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

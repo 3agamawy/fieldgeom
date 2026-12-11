@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 173"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_36
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 315 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 318 lines
 
 Recent commits:
 
+- 2026-12-10 · `96a9aa885` · docs: the reports of P6 and of the viewer's marks (P4)
 - 2026-12-10 · `bf23d964c` · GPU: building the bricks takes half the memory it took
 - 2026-12-10 · `408a338ec` · docs: the overlap check's load times, measured again on a quiet computer
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
-- 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
-- and 31 earlier
+- and 32 earlier
 
 ### Full text
 
@@ -346,6 +346,9 @@ commercial licence.
 | G53 | **On the GPU a large buffer grows where it is: addresses are set aside for all the memory the GPU has, and memory is put behind them as it is needed** (`OnCard::Range`). **The GPU takes a quarter as much work in hand at once as the processor. On the processor a buffer grows by an eighth more than it needs** (item 3) | While a buffer is copied into a larger one, the old and the new are held at once, and with the lists in hand that was more than half of what building took. Growing by an eighth on the GPU too, the first try, made it worse on one NIST part, which no longer fitted under the limit of the tests. The bits of the 20 test parts are unchanged (digests kept in `tests/data/bricks/digests.txt`). Building the bricks part of space by part from the start, and finer cells where lists are long, were not done | Cheap: a GPU whose driver cannot do it copies as before |
 | G54 | **Every solid is searched for a surface that passes through itself, as it is read (`OverlapCheck::All`, the default); `--overlap-check freeform` keeps the way before, freeform solids only. For flat and round faces the search also starts from the middle of each face's corners (at most 96), and it finds flat pieces lying on top of each other; a solid that touches itself along a line, where it has an edge, is not found** (item 4, the owner's decision of 2026-12-09) | A solid made of exact faces can overlap itself too, and was read without a word. Measured over the 1,595 public sample files (the middle of three runs for each file): loading takes 91.9 s with `freeform` and 107.9 s with `all`, on the middle file without freeform faces 1 and 8 ms; the same 10 solids were found in both | Cheap: `--overlap-check freeform`, or the default in `EngineConfig` |
 | G55 | **A point that several placed solids together do not settle is left with the reason of the solid that left it, or with its own reason `kTogether`; "outside the cube" is said only where the point is outside the cube of every solid** (`brick_scene.h`, item 7) | Such points were all counted as outside the bricks' cube, which read as bricks that do not cover the part | Cheap |
+| G56 | **In a union, as of an assembly, the reference asks first the solid whose box is nearest, and then only those whose box is not certainly farther** (`src/eval/reference.cpp`, item 6). Only of solids that are closed, with every face evaluated and not passing through themselves | It asked every placed solid at every point, so a cut through five parts took 19 s. No bit of an answer changes, and a test compares them | Cheap: `EvalOptions::every_solid` |
+| G57 | **The GPU's code is compiled once with and once without what freeform faces need** (`kPatches`, item 7) | In one kernel it made parts without such faces 14 to 32% slower in whole answers, though they never ran it | Cheap: one template parameter |
+| G58 | **Where the processor answers a drawing, a piece of a question takes points from all over it, and the first piece is small** (`src/mesh/surface.cpp`, item 7) | Points that take long lie together, so one piece could hold thousands of them and the bar stood still. With the GPU the order stays, because spreading the points made drawings up to 13% slower | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -358,4 +361,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_173
+#graphify/document #graphify/EXTRACTED #community/Community_36

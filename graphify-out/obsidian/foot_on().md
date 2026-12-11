@@ -114,6 +114,6 @@ FG_HOT bool foot_on(const Step& l, V q, std::uint32_t face, float e, Foot& out) 
 - [[length()_1]] - `calls` [INFERRED]
 - [[max_of()]] - `calls` [INFERRED]
 - [[outline()]] - `calls` [INFERRED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_159

@@ -30,9 +30,9 @@ struct NearT {
 ## Connections
 - [[P]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dist_1]] - `defines` [EXTRACTED]
+- [[dist]] - `defines` [EXTRACTED]
 - [[on]] - `defines` [EXTRACTED]
-- [[w_2]] - `defines` [EXTRACTED]
-- [[x_13]] - `defines` [EXTRACTED]
+- [[w_1]] - `defines` [EXTRACTED]
+- [[x_11]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_198

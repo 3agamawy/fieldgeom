@@ -40,8 +40,9 @@ tags:
 >
 > Dragging turns the part, the wheel zooms, the right mouse button moves it.
 >
-> Parts with freeform (B-spline) faces work, and their solid and cuts are slow: the processor computes
-> them. Everything that runs long has a Cancel button. Clicks work without the solid.
+> Parts with freeform (B-spline) faces work too. Where the GPU cannot decide, as close to some of
+> their edges, the processor answers, and that is slow. Everything that runs long has a Cancel button.
+> Clicks work without the solid.
 >
 
 Open in VS Code: [docs/RUNBOOK.md:58](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md:58)

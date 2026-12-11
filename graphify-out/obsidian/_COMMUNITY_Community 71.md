@@ -32,7 +32,7 @@ Where its members come from:
 - [[NullContextNeverCancels]] - code
 - [[SeverityNames]] - code
 - [[StandardExamples]] - code
-- [[TEST()_33]] - code - tests/core_test.cpp
+- [[TEST()_34]] - code - tests/core_test.cpp
 - [[mt19937_64_14]] - code
 - [[random_vec()]] - code - tests/core_test.cpp
 - [[uniform()_1]] - code - tests/core_test.cpp
@@ -45,18 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 301]]
 - 2 edges to [[_COMMUNITY_Community 215]]
-- 2 edges to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 196]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 212]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 336]]
 
 ## Top bridge nodes
-- [[TEST()_33]] - degree 31, connects to 10 communities
+- [[TEST()_34]] - degree 31, connects to 10 communities
 - [[random_vec()]] - degree 5, connects to 2 communities
 - [[uniform()_1]] - degree 4, connects to 1 community

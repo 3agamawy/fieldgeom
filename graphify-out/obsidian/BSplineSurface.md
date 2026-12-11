@@ -43,11 +43,11 @@ struct BSplineSurface {
 - [[from_spline()]] - `references` [EXTRACTED]
 - [[knots_u]] - `defines` [EXTRACTED]
 - [[knots_v]] - `defines` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
+- [[points_12]] - `defines` [EXTRACTED]
 - [[rows]] - `defines` [EXTRACTED]
 - [[sheet()]] - `references` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
+- [[uint32_t_79]] - `references` [EXTRACTED]
+- [[vector_120]] - `references` [EXTRACTED]
 - [[weights_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

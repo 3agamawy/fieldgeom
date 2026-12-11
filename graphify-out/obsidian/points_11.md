@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 40"
-location: "L293"
+community: "Community 266"
+location: "L446"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_266
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:293)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:446](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:446)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::size_t points = 200000;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[Settings_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_266

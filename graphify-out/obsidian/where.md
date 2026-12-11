@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 330"
-location: "L73"
+community: "Community 115"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_330
+  - community/Community_115
 ---
 
 # where
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:73)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:59)
 
 ```cpp
-  std::uint8_t where = 0;  // every place the nearest point may be: kInside, kStart, kEnd
+  std::string what;    // what failed; empty when ok
+  std::string where;   // on which node or face
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Nearest]] - `defines` [EXTRACTED]
+- [[Status]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_330
+#graphify/code #graphify/EXTRACTED #community/Community_115

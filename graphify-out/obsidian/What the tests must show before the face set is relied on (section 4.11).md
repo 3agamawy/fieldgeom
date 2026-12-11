@@ -19,7 +19,7 @@ tags:
 > the same, and they come at the processor's speed. The search itself does not run on the GPU yet.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:661](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:661)
+Open in VS Code: [docs/ARCHITECTURE.md:664](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:664)
 <!-- context:end -->
 
 ## Connections

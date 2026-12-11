@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[P4|docs/specs/P4.md]] › P4: the web viewer
+> [!quote] [[specsP4|docs/specs/P4.md]] › P4: the web viewer
 > **How it is built**
 >
 > - `fg_service` is a small program around the engine. It listens on this computer only and wants a key

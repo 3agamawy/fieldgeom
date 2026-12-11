@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 266"
+community: "Community 144"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_266
+  - community/Community_144
 ---
 
 # Slice
@@ -28,14 +28,14 @@ struct Slice {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_19]] - `references` [EXTRACTED]
+- [[Sample_9]] - `references` [EXTRACTED]
 - [[SliceRequest_3]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[at_20]] - `defines` [EXTRACTED]
-- [[axis_3]] - `defines` [EXTRACTED]
+- [[at_5]] - `defines` [EXTRACTED]
+- [[axis_1]] - `defines` [EXTRACTED]
 - [[request_1]] - `defines` [EXTRACTED]
-- [[samples_1]] - `defines` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[samples]] - `defines` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_266
+#graphify/code #graphify/EXTRACTED #community/Community_144

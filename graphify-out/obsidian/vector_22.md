@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 142"
+community: "Community 137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_137
 ---
 
 # vector
@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[CardBudget]] - `references` [EXTRACTED]
-- [[GpuKeeper]] - `references` [EXTRACTED]
+- [[dot-place()]] - `references` [EXTRACTED]
+- [[dot-prepare()]] - `references` [EXTRACTED]
+- [[fill()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_137

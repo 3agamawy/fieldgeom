@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 141
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -32,13 +32,14 @@ Where its members come from:
 - [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
 - [[Curve_6]] - code
 - [[Dump]] - code - src/brep/face_set_build.cpp
-- [[Solid_5]] - code
+- [[Solid_4]] - code
 - [[bytes_]] - code - src/brep/face_set_build.cpp
+- [[clear]] - code - src/brep/face_set_build.cpp
 - [[edge_numbers_]] - code - src/brep/face_set_build.cpp
 - [[hash_]] - code - src/brep/face_set_build.cpp
 - [[next_edge_]] - code - src/brep/face_set_build.cpp
 - [[next_vertex_]] - code - src/brep/face_set_build.cpp
-- [[uint8_t_1]] - code
+- [[uint8_t_2]] - code
 - [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -52,7 +53,7 @@ SORT file.name ASC
 - 15 edges to [[_COMMUNITY_Community 151]]
 - 2 edges to [[_COMMUNITY_Community 196]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 270]]
 
 ## Top bridge nodes

@@ -30,11 +30,11 @@ Where its members come from:
 - [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - code
 - [[TheWayOfWritingDoesNotMatter]] - code
 - [[WhereASweptCurveIsWrittenDoesNotMatter]] - code
-- [[code_of()_1]] - code - tests/fingerprint_test.cpp
+- [[code_of()]] - code - tests/fingerprint_test.cpp
 - [[mirrored()]] - code - tests/fingerprint_test.cpp
 - [[model_of()]] - code - tests/fingerprint_test.cpp
 - [[stretched()]] - code - tests/fingerprint_test.cpp
-- [[string_29]] - code
+- [[string_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,20 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
+- 7 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 373]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 276]]
-- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[TEST()_8]] - degree 26, connects to 8 communities
+- [[TEST()_8]] - degree 26, connects to 6 communities
 - [[model_of()]] - degree 6, connects to 2 communities
-- [[code_of()_1]] - degree 5, connects to 2 communities
+- [[code_of()]] - degree 5, connects to 2 communities
 - [[stretched()]] - degree 4, connects to 2 communities
 - [[mirrored()]] - degree 3, connects to 1 community

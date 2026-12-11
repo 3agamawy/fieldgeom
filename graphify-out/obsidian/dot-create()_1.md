@@ -62,8 +62,8 @@ std::shared_ptr<FormulaEvaluator> FormulaEvaluator::create(std::shared_ptr<const
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[Scene_7]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
-- [[since()_1]] - `calls` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[since()_4]] - `calls` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_148

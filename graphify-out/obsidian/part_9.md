@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 185"
-location: "L35"
+community: "Community 139"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_139
 ---
 
 # part
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:35)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:92)
 
 ```cpp
-  // A design is held by its formula, an import by its faces. May be null.
-  std::shared_ptr<const Scene> part;
+  const char* part;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Simulation]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_139

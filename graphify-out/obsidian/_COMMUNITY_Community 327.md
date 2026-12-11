@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 327
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
-- [[array_9]] - code
-- [[hash_1]] - code - include/fieldgeom/graph/graph.h
-- [[hex_of()]] - code - src/graph/shape.cpp
-- [[uint8_t_4]] - code
+- [[In]] - code - bench/freeform_trial.cu
+- [[kMaybe]] - code - bench/freeform_trial.cu
+- [[kNo]] - code - bench/freeform_trial.cu
+- [[kYes]] - code - bench/freeform_trial.cu
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[ResourceId]] - degree 9, connects to 4 communities
-- [[hex_of()]] - degree 4, connects to 3 communities
+- [[In]] - degree 4, connects to 1 community

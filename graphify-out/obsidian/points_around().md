@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 22"
+community: "Community 17"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_17
 ---
 
 # points_around()
@@ -43,11 +43,11 @@ std::vector<Vec3> points_around(const fg::boundary::Table& t, int count) {
 
 ## Connections
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[TEST()_14]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_17

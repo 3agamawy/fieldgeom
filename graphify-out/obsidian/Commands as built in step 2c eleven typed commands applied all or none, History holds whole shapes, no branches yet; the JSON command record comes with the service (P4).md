@@ -14,17 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.3 Commands, revisions, undo and redo
-> *As built in step 2c* (`graph/history.h`; `DECISIONS.md`, L8 to L10). Eleven commands exist as
-> typed values, under the names their JSON form will have: `graph.set_param`, `graph.add_node`,
-> `graph.set_node`, `graph.suppress`, `graph.remove_node`, `graph.set_root`, `feature.declare`,
-> `feature.set`, `feature.remove`, `datum.add` and `datum.remove`. Several applied together are one
-> history entry and are all applied or none. `History` holds whole shapes, so a revision does not
-> yet share what it did not change with the one before, and an edit after an undo drops what was
-> undone instead of starting a branch. The command record with `type`, `version` and JSON `args`
-> comes with the service (P4).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.1 The facade
+> ```cpp
+> namespace fg::api {
+>
+> struct ApiVersion { std::uint16_t major, minor, patch; };   // a major change may break clients
+>
+> class Engine {                       // owns the backend, the job system and the plugin registry
+>  public:
+>   static std::unique_ptr<Engine> create(const EngineConfig&);   // threads, backend, memory limit, seed
+>   ApiVersion version() const;
+>   BackendInfo backend() const;
+>   std::unique_ptr<Project> new_project();
+>   std::unique_ptr<Project> open_project(ByteSource&);
+>   ImporterRegistry& importers();
+>   ExporterRegistry& exporters();
+> };
+>
+> class Project {                      // one document: a history of immutable revisions
+>  public:
+>   RevisionId head() const;
+>   const project::State& state(RevisionId) const;     // a snapshot that never changes
+>   CommandResult apply(const Command&);                // the only way to change a project
+>   bool undo();
+>   bool redo();
+>   std::span<const HistoryEntry> history() const;
+>   std::unique_ptr<Job> start(const JobRequest&);      // import, build cache, slice, mesh, report ...
+>   void save(ByteSink&, RevisionId) const;             // deterministic bytes
+> };
+>
+> }  // namespace fg::api
+> ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1264](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1264)
+Open in VS Code: [docs/ARCHITECTURE.md:1172](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1172)
 <!-- context:end -->
 
 ## Connections

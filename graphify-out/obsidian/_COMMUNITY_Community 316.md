@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 5
 ---
 
 # Community 316
 
-**Members:** 11 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Settings]] - code - bench/speed_check.cpp
-- [[bricks_3]] - code - bench/speed_check.cpp
-- [[check_2]] - code - bench/speed_check.cpp
-- [[near_7]] - code - bench/speed_check.cpp
-- [[only_build]] - code - bench/speed_check.cpp
-- [[points_8]] - code - bench/speed_check.cpp
-- [[raster]] - code - bench/speed_check.cpp
-- [[reference_1]] - code - bench/speed_check.cpp
-- [[runs_3]] - code - bench/speed_check.cpp
-- [[show_gaps]] - code - bench/speed_check.cpp
-- [[threads_1]] - code - bench/speed_check.cpp
+- [[Fault]] - code - tests/spline_test.cpp
+- [[at_25]] - code - tests/spline_test.cpp
+- [[code_6]] - code - tests/spline_test.cpp
+- [[name_27]] - code - tests/spline_test.cpp
+- [[written_1]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[Settings]] - degree 14, connects to 3 communities
+- [[Fault]] - degree 6, connects to 2 communities

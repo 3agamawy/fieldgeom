@@ -37,7 +37,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[ARefusedCommandChangesNothingAndSaysWhy]] - `references` [EXTRACTED]
 - [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - `references` [EXTRACTED]
 - [[FeatureLayer]] - `references` [EXTRACTED]
-- [[Features_2]] - `references` [EXTRACTED]
+- [[Features_1]] - `references` [EXTRACTED]
 - [[History]] - `references` [EXTRACTED]
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - `references` [EXTRACTED]
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - `references` [EXTRACTED]

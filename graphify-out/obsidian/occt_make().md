@@ -40,6 +40,6 @@ def occt_make(kind, a, shapes):
 
 ## Connections
 - [[race.py]] - `contains` [EXTRACTED]
-- [[run()_7]] - `indirect_call` [INFERRED]
+- [[run()_8]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

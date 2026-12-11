@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 310"
-location: "L22"
+community: "Community 297"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_297
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:22)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:29)
 
 ```cpp
-  double value = 0.0;
+  Interval value;          // contains the exact signed distance
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Metric]] - `defines` [EXTRACTED]
+- [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_297

@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[P4|docs/specs/P4.md]]
+> [!quote] [[specsP4|docs/specs/P4.md]]
 > **P4: the web viewer**
 >
 > Started on 2026-12-08 on your word. What the brief asks for: load a STEP file in the browser, look at
@@ -80,8 +80,8 @@ Open in VS Code: [docs/specs/P4.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/
 ## Connections
 - [[How it is built]] - `contains` [EXTRACTED]
 - [[Not in this step_1]] - `contains` [EXTRACTED]
-- [[P4]] - `contains` [EXTRACTED]
 - [[Pass marks_1]] - `contains` [EXTRACTED]
 - [[What you get]] - `contains` [EXTRACTED]
+- [[specsP4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_307

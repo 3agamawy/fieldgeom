@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 0"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_0
 ---
 
 # utf8_sequence()
@@ -53,4 +53,4 @@ std::size_t utf8_sequence(const char* p, const char* end) {
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[size_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_0

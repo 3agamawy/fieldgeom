@@ -19,7 +19,7 @@ tags:
 >   in a file named by its hash. The text file can be read, compared and versioned. The original CAD
 >   file is kept as a resource, so a part can be re-imported by a newer reader.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1288](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1288)
+Open in VS Code: [docs/ARCHITECTURE.md:1291](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1291)
 <!-- context:end -->
 
 ## Connections

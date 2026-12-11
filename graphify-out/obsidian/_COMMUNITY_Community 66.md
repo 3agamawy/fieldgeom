@@ -65,14 +65,14 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 235]]
 - 5 edges to [[_COMMUNITY_Community 232]]
 - 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 301]]
 - 3 edges to [[_COMMUNITY_Community 60]]
 - 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 120]]
 - 2 edges to [[_COMMUNITY_Community 131]]
 - 2 edges to [[_COMMUNITY_Community 96]]
 - 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 323]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 132]]
@@ -81,11 +81,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[brick_tree.h]] - degree 36, connects to 14 communities
+- [[brick_tree.h]] - degree 36, connects to 13 communities
 - [[grow()_1]] - degree 16, connects to 7 communities
 - [[fine_of()]] - degree 7, connects to 5 communities
 - [[Tree]] - degree 22, connects to 4 communities

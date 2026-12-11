@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 258"
-location: "L96"
+community: "Community 224"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_224
 ---
 
 # kind
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:96)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:23)
 
 ```cpp
-  R off;  // a link: how far its edge may be off
-  R err;  // what the arithmetic may add to a distance
-  std::uint32_t kind;
+  Kind kind = Kind::Union;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveT]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_224

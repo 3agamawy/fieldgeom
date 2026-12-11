@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 293"
+community: "Community 110"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_110
 ---
 
 # max_bytes
@@ -24,4 +24,4 @@ in [[json_value.h]] · [include/fieldgeom/core/json_value.h:41](vscode://file/C:
 ## Connections
 - [[JsonLimits]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_110

@@ -39,7 +39,7 @@ struct FaceSum {
 - [[limit]] - `defines` [EXTRACTED]
 - [[lower]] - `defines` [EXTRACTED]
 - [[lowest_1]] - `defines` [EXTRACTED]
-- [[ok]] - `defines` [EXTRACTED]
+- [[ok_1]] - `defines` [EXTRACTED]
 - [[own]] - `defines` [EXTRACTED]
 - [[q_1]] - `defines` [EXTRACTED]
 - [[told_1]] - `defines` [EXTRACTED]

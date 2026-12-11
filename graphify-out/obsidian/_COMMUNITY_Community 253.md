@@ -19,10 +19,10 @@ Where its members come from:
 - [[e_2]] - code - include/fieldgeom/prim/formula.h
 - [[grown()_2]] - code - include/fieldgeom/prim/formula.h
 - [[has]] - code - include/fieldgeom/prim/formula.h
-- [[hi_9]] - code - include/fieldgeom/prim/formula.h
-- [[line_3]] - code - include/fieldgeom/prim/formula.h
-- [[lo_9]] - code - include/fieldgeom/prim/formula.h
-- [[lo_10]] - code - include/fieldgeom/prim/formula.h
+- [[hi_12]] - code - include/fieldgeom/prim/formula.h
+- [[line_5]] - code - include/fieldgeom/prim/formula.h
+- [[lo_12]] - code - include/fieldgeom/prim/formula.h
+- [[lo_13]] - code - include/fieldgeom/prim/formula.h
 - [[main]] - code - include/fieldgeom/prim/formula.h
 - [[other_2]] - code - include/fieldgeom/prim/formula.h
 - [[slack_2]] - code - include/fieldgeom/prim/formula.h
@@ -37,13 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 147]]
-- 5 edges to [[_COMMUNITY_Community 163]]
-- 2 edges to [[_COMMUNITY_Community 214]]
+- 7 edges to [[_COMMUNITY_Community 147]]
+- 7 edges to [[_COMMUNITY_Community 163]]
 - 2 edges to [[_COMMUNITY_Community 288]]
-- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[Plain]] - degree 10, connects to 4 communities
-- [[Hint]] - degree 14, connects to 3 communities
-- [[grown()_2]] - degree 7, connects to 3 communities
+- [[Plain]] - degree 10, connects to 3 communities
+- [[Hint]] - degree 14, connects to 2 communities
+- [[grown()_2]] - degree 7, connects to 2 communities

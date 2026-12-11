@@ -33,7 +33,7 @@ struct FaceCloud {
 - [[cover_3]] - `defines` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
-- [[points_16]] - `defines` [EXTRACTED]
+- [[points_17]] - `defines` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[vector_109]] - `references` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 56"
+community: "Community 184"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_184
 ---
 
 # ku
@@ -25,4 +25,4 @@ in [[patch.h]] · [include/fieldgeom/brep/patch.h:47](vscode://file/C:/Users/3ag
 ## Connections
 - [[PatchSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_184

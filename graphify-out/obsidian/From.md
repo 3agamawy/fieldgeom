@@ -30,8 +30,8 @@ tags:
 - [[dot-source()]] - `references` [EXTRACTED]
 - [[Formula]] - `defines` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
-- [[face_13]] - `defines` [EXTRACTED]
+- [[face_16]] - `defines` [EXTRACTED]
 - [[leaf_10]] - `defines` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

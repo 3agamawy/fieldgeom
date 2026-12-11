@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[Link]] - code - src/brep/bricks_build.cpp
-- [[arc_1]] - code - src/brep/bricks_build.cpp
+- [[arc_2]] - code - src/brep/bricks_build.cpp
 - [[fat_1]] - code - src/brep/bricks_build.cpp
 - [[middle_2]] - code - src/brep/bricks_build.cpp
 - [[past_end]] - code - src/brep/bricks_build.cpp
 - [[past_start]] - code - src/brep/bricks_build.cpp
-- [[way_2]] - code - src/brep/bricks_build.cpp
+- [[way_1]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +32,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 335]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
 - [[Link]] - degree 12, connects to 5 communities

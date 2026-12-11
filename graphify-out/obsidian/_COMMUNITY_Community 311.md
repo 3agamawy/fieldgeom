@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 311
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-around()_1]] - code - bench/freeform_trial.cpp
-- [[dot-grow()_3]] - code - bench/freeform_trial.cpp
-- [[Box_2]] - code - bench/freeform_trial.cpp
-- [[hi_17]] - code - bench/freeform_trial.cpp
-- [[lo_18]] - code - bench/freeform_trial.cpp
-- [[span_25]] - code
-- [[uint32_t_57]] - code
+- [[Near_1]] - code - include/fieldgeom/prim/formula.h
+- [[e_3]] - code - include/fieldgeom/prim/formula.h
+- [[face_25]] - code - include/fieldgeom/prim/formula.h
+- [[hair]] - code - include/fieldgeom/prim/formula.h
+- [[to_4]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 210]]
-- 4 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 288]]
+- 1 edge to [[_COMMUNITY_Community 163]]
 
 ## Top bridge nodes
-- [[dot-grow()_3]] - degree 10, connects to 2 communities
-- [[dot-around()_1]] - degree 6, connects to 2 communities
-- [[Box_2]] - degree 7, connects to 1 community
-- [[uint32_t_57]] - degree 3, connects to 1 community
+- [[Near_1]] - degree 7, connects to 3 communities

@@ -47,12 +47,12 @@ struct Piece {
 - [[root_8]] - `defines` [EXTRACTED]
 - [[sense_3]] - `defines` [EXTRACTED]
 - [[spot_at()]] - `references` [EXTRACTED]
-- [[stretch_4]] - `defines` [EXTRACTED]
-- [[uint32_t_72]] - `references` [EXTRACTED]
+- [[stretch_5]] - `defines` [EXTRACTED]
+- [[uint32_t_68]] - `references` [EXTRACTED]
 - [[uv_5]] - `defines` [EXTRACTED]
 - [[vary_1]] - `defines` [EXTRACTED]
-- [[x_22]] - `defines` [EXTRACTED]
-- [[y_18]] - `defines` [EXTRACTED]
-- [[z_20]] - `defines` [EXTRACTED]
+- [[x_21]] - `defines` [EXTRACTED]
+- [[y_16]] - `defines` [EXTRACTED]
+- [[z_19]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

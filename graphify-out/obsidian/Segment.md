@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 372"
+community: "Community 103"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_372
+  - community/Community_103
 ---
 
 # Segment
@@ -26,4 +26,4 @@ in [[elements.h]] · [src/mesh/elements.h:23](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Kind_5]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_372
+#graphify/code #graphify/EXTRACTED #community/Community_103

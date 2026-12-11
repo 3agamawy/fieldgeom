@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 95"
+community: "Community 266"
 location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_266
 ---
 
 # timed()
@@ -39,7 +39,7 @@ double timed(std::size_t n, const Work& work) {
 ## Connections
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
 - [[measure()_1]] - `calls` [EXTRACTED]
-- [[run()_8]] - `calls` [EXTRACTED]
-- [[size_t_55]] - `references` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
+- [[size_t_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_266

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 212
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,6 +21,7 @@ Where its members come from:
 - [[dot-probe()]] - code - include/fieldgeom/io/importer.h
 - [[dot-probe()_1]] - code - tests/api_test.cpp
 - [[dot-probe()_2]] - code - src/step/reader.cpp
+- [[dot-read()_3]] - code - src/api/engine.cpp
 - [[dot-read_at()]] - code - include/fieldgeom/io/source.h
 - [[dot-size()]] - code - include/fieldgeom/io/source.h
 - [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
@@ -32,7 +33,7 @@ Where its members come from:
 - [[StepImporter]] - code - src/step/reader.cpp
 - [[make_importer()]] - code - src/step/reader.cpp
 - [[read_all()]] - code - src/io/source.cpp
-- [[unique_ptr_8]] - code
+- [[unique_ptr_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,20 +43,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 241]]
+- 12 edges to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 137]]
 - 4 edges to [[_COMMUNITY_Community 149]]
 - 3 edges to [[_COMMUNITY_Community 215]]
-- 3 edges to [[_COMMUNITY_Community 88]]
 - 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 135]]
 - 2 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 167]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 262]]
@@ -63,8 +63,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[ByteSource]] - degree 20, connects to 8 communities
-- [[Engineload()]] - degree 12, connects to 6 communities
+- [[ByteSource]] - degree 20, connects to 7 communities
+- [[Engineload()]] - degree 12, connects to 5 communities
 - [[dot-import()_3]] - degree 9, connects to 5 communities
-- [[Importer]] - degree 11, connects to 4 communities
-- [[StepImporter]] - degree 6, connects to 2 communities
+- [[dot-read()_3]] - degree 10, connects to 4 communities
+- [[Importer]] - degree 11, connects to 3 communities

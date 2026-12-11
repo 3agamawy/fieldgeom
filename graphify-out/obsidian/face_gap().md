@@ -48,9 +48,9 @@ double face_gap(const Model& m, const ModelCheck& c, std::uint32_t face) {
 
 ## Connections
 - [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
-- [[Model_6]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

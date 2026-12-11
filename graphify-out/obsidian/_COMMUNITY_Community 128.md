@@ -28,10 +28,10 @@ Where its members come from:
 - [[UnitVariantsAreTheSamePart]] - code
 - [[file_label()]] - code - tests/reader_test.cpp
 - [[import()]] - code - tests/reader_test.cpp
-- [[read_file()_2]] - code - tests/reader_test.cpp
-- [[size_t_8]] - code
+- [[read_file()_1]] - code - tests/reader_test.cpp
+- [[size_t_9]] - code
 - [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_11]] - code
+- [[string_13]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -44,7 +44,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 294]]
 - 3 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 
@@ -53,4 +53,4 @@ SORT file.name ASC
 - [[import()]] - degree 6, connects to 3 communities
 - [[file_label()]] - degree 5, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
-- [[string_11]] - degree 6, connects to 1 community
+- [[string_13]] - degree 6, connects to 1 community

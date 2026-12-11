@@ -17,10 +17,10 @@ Where its members come from:
 - [[data()_1]] - code - tests/cli_test.cpp
 - [[fresh_folder()]] - code - tests/cli_test.cpp
 - [[json_number()]] - code - tests/cli_test.cpp
-- [[path_6]] - code
-- [[read_file()_3]] - code - tests/cli_test.cpp
+- [[path_7]] - code
+- [[read_file()_2]] - code - tests/cli_test.cpp
 - [[shape()_1]] - code - tests/cli_test.cpp
-- [[string_57]] - code
+- [[string_55]] - code
 - [[without_a_box()]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -32,7 +32,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 294]]
+- 6 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 236]]
 - 2 edges to [[_COMMUNITY_Community 156]]
 - 1 edge to [[_COMMUNITY_Community 19]]
@@ -40,8 +40,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 289]]
 
 ## Top bridge nodes
-- [[string_57]] - degree 10, connects to 3 communities
+- [[string_55]] - degree 10, connects to 3 communities
 - [[data()_1]] - degree 5, connects to 3 communities
 - [[json_number()]] - degree 4, connects to 3 communities
 - [[without_a_box()]] - degree 6, connects to 2 communities
-- [[read_file()_3]] - degree 5, connects to 2 communities
+- [[read_file()_2]] - degree 5, connects to 2 communities

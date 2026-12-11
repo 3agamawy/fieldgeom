@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 9"
+community: "Community 32"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_32
 ---
 
 # entity_type
@@ -25,4 +25,4 @@ in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:24](vscode://file/C:
 ## Connections
 - [[SourceRef]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_32

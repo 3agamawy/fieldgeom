@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[P6|docs/plans/P6.md]] › Plan: P6, hardening on real files
+> [!quote] [[plansP6|docs/plans/P6.md]] › Plan: P6, hardening on real files
 > **Rules for the run**
 >
 > Read `CLAUDE.md`, `docs/PROJECT_BRIEF.md` and `docs/reports/VIEWER_FIXES.md` first. Then:

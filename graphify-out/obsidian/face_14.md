@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 264"
-location: "L70"
+community: "Community 232"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_232
 ---
 
 # face
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:70)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:93)
 
 ```cpp
-      0.0;        // no surface is nearer than this, and neither is a face that is not evaluated
-  Vec3 gradient;  // unit vector: the direction in which the distance grows
-  std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
+  Array<u32> block;        // where the entries of its eight children are, in eights
+  Array<u32> face0, use0;  // where its lists start, with one more at the end
+  Array<u32> face;         // index, with kInBit
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[Level]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_232

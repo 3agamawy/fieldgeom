@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 246"
+community: "Community 217"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_217
 ---
 
 # near_count
@@ -26,4 +26,4 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:202](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Cell_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_217

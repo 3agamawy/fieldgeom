@@ -45,9 +45,9 @@ std::vector<Group> groups() {
 
 ## Connections
 - [[Group_2]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_28]] - `calls` [EXTRACTED]
 - [[bricks_of()_1]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_97]] - `references` [EXTRACTED]
+- [[vector_96]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

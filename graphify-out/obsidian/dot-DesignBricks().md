@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
+community: "Community 37"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_37
 ---
 
 # .DesignBricks()
@@ -26,7 +26,7 @@ tags:
 ## Connections
 - [[CardBudget]] - `references` [EXTRACTED]
 - [[DesignBricks]] - `method` [EXTRACTED]
-- [[Scene_5]] - `references` [EXTRACTED]
-- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[Scene_19]] - `references` [EXTRACTED]
+- [[shared_ptr_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_37

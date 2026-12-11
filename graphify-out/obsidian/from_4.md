@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 28"
-location: "L304"
+community: "Community 293"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_293
 ---
 
 # from
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:304](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:304)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:61)
 
 ```cpp
-    double from, to;
+  std::uint64_t allowed = 0;  // bytes, for all scenes together
+  std::uint64_t used = 0;     // what their bricks take now
+  std::string from;           // where `allowed` came from
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_4]] - `defines` [EXTRACTED]
+- [[MemoryUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_293

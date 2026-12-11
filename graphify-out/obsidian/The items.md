@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[P6|docs/plans/P6.md]] › Plan: P6, hardening on real files
+> [!quote] [[plansP6|docs/plans/P6.md]] › Plan: P6, hardening on real files
 > **The items**
 >
 > **1. The viewer shares its memory fairly, and says how much it has**

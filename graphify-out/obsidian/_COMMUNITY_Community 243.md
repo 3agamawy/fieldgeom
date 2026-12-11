@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[Curve_13]] - code
 - [[Edge_10]] - code
-- [[Face_11]] - code
+- [[Face_15]] - code
 - [[Model_19]] - code
-- [[Surface_12]] - code
+- [[Surface_13]] - code
 - [[any_perpendicular()]] - code - src/core/vec.cpp
 - [[edge_text()]] - code - src/brep/fingerprint_text.cpp
 - [[equation_text()]] - code - src/brep/fingerprint_text.cpp
@@ -38,10 +38,10 @@ Where its members come from:
 - [[read_spline()]] - code - src/brep/fingerprint_text.cpp
 - [[read_swept()]] - code - src/brep/fingerprint_text.cpp
 - [[spline_numbers()]] - code - src/brep/fingerprint_text.cpp
-- [[string_61]] - code
+- [[string_58]] - code
 - [[surface_text()]] - code - src/brep/fingerprint_text.cpp
 - [[swept_text()]] - code - src/brep/fingerprint_text.cpp
-- [[vector_58]] - code
+- [[vector_60]] - code
 - [[way()]] - code - src/brep/fingerprint_text.cpp
 - [[weights_ok()]] - code - src/brep/fingerprint_text.cpp
 
@@ -54,24 +54,25 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 136]]
-- 5 edges to [[_COMMUNITY_Community 373]]
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 294]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 301]]
 - 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 276]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 161]]
 - 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 270]]
 - 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
 - [[any_perpendicular()]] - degree 12, connects to 9 communities
-- [[fingerprint_text.cpp]] - degree 30, connects to 4 communities
+- [[fingerprint_text.cpp]] - degree 30, connects to 5 communities
 - [[surface_text()]] - degree 14, connects to 2 communities
 - [[equation_text()]] - degree 8, connects to 2 communities
 - [[read_equation()]] - degree 7, connects to 2 communities

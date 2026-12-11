@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 75"
-location: "L126"
+community: "Community 185"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_185
 ---
 
 # assembly_points()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:126)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:127](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:127)
 
 ```cpp
 // Points all over a box twice the size of the assembly, and points near the two large faces of
@@ -45,12 +45,12 @@ std::vector<Vec3> assembly_points(const std::vector<RefPart>& parts, std::mt1993
 
 ## Connections
 - [[RefPart]] - `references` [EXTRACTED]
-- [[TEST()_34]] - `calls` [EXTRACTED]
+- [[TEST()_35]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[box_of()_2]] - `calls` [EXTRACTED]
-- [[mt19937_64_15]] - `references` [EXTRACTED]
-- [[vector_113]] - `references` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
+- [[mt19937_64_11]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_185

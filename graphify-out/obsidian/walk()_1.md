@@ -40,7 +40,7 @@ double walk(const Formula& f, const Vec3& o, const Vec3& d, double far, double& 
 
 ## Connections
 - [[Formula_9]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[TEST()_22]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L123"
+community: "Community 45"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_45
 ---
 
 # role
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:123)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:152](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:152)
 
 ```cpp
-  std::string_view role;
+  std::string role;  // empty: the face is under a maker of the feature but has no name
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoleRule]] - `defines` [EXTRACTED]
+- [[Owner]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_45

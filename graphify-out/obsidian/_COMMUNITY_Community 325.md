@@ -22,17 +22,17 @@ Where its members come from:
 - [[leaf_15]] - code - src/api/gpu_evaluator.cpp
 - [[level_4]] - code - src/api/gpu_evaluator.cpp
 - [[limit_1]] - code - src/api/gpu_evaluator.cpp
-- [[mutex_7]] - code
+- [[mutex_8]] - code
 - [[mutex_14]] - code - src/api/gpu_evaluator.cpp
-- [[parts_6]] - code - src/api/gpu_evaluator.cpp
+- [[parts_5]] - code - src/api/gpu_evaluator.cpp
 - [[program_7]] - code - src/api/gpu_evaluator.cpp
 - [[reference_2]] - code - src/api/gpu_evaluator.cpp
 - [[shown]] - code - src/api/gpu_evaluator.cpp
 - [[slack_3]] - code - src/api/gpu_evaluator.cpp
-- [[threads_2]] - code - src/api/gpu_evaluator.cpp
-- [[uint32_t_61]] - code
-- [[unique_ptr_12]] - code
-- [[vector_83]] - code
+- [[threads_3]] - code - src/api/gpu_evaluator.cpp
+- [[uint32_t_56]] - code
+- [[unique_ptr_10]] - code
+- [[vector_85]] - code
 - [[whole]] - code - src/api/gpu_evaluator.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -50,7 +50,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 303]]
 
 ## Top bridge nodes
 - [[impl__1]] - degree 30, connects to 8 communities

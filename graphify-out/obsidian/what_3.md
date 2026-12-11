@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 45"
-location: "L58"
+community: "Community 362"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_362
 ---
 
 # what
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:58)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:56)
 
 ```cpp
-  std::string what;    // what failed; empty when ok
+  std::uint32_t what = 0;  // what the tool is nearest to: 0 the part, 1 the first one of `around`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status]] - `defines` [EXTRACTED]
+- [[MotionScore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_362

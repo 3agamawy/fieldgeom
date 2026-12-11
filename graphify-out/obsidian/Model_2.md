@@ -59,7 +59,7 @@ struct Model {
 - [[Work]] - `references` [EXTRACTED]
 - [[add_samples()]] - `references` [EXTRACTED]
 - [[bytes]] - `defines` [EXTRACTED]
-- [[id]] - `defines` [EXTRACTED]
+- [[id_1]] - `defines` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
 - [[load]] - `defines` [EXTRACTED]
 - [[mutex_9]] - `defines` [EXTRACTED]
@@ -67,11 +67,11 @@ struct Model {
 - [[name_5]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `references` [EXTRACTED]
 - [[table_1]] - `defines` [EXTRACTED]
-- [[uint64_t_4]] - `references` [EXTRACTED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[uint64_t_5]] - `references` [EXTRACTED]
+- [[unique_ptr]] - `references` [EXTRACTED]
 - [[view_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

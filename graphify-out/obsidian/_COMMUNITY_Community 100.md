@@ -38,7 +38,7 @@ Where its members come from:
 - [[size_t_1]] - code
 - [[solids_1]] - code - src/graph/fingerprint.cpp
 - [[squared()]] - code - src/graph/fingerprint.cpp
-- [[string]] - code
+- [[string_1]] - code
 - [[too_many]] - code - src/graph/fingerprint.cpp
 - [[turned()]] - code - src/graph/fingerprint.cpp
 
@@ -52,19 +52,19 @@ SORT file.name ASC
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Community 224]]
 - 6 edges to [[_COMMUNITY_Community 320]]
-- 5 edges to [[_COMMUNITY_Community 178]]
 - 4 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 373]]
-- 2 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 301]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 276]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[graphfingerprint.cpp]] - degree 28, connects to 6 communities
-- [[fingerprint()]] - degree 11, connects to 3 communities
+- [[graphfingerprint.cpp]] - degree 28, connects to 5 communities
+- [[fingerprint()]] - degree 11, connects to 4 communities
 - [[dot-build()_3]] - degree 9, connects to 3 communities
 - [[frame_of()]] - degree 6, connects to 2 communities
 - [[inside()]] - degree 6, connects to 2 communities

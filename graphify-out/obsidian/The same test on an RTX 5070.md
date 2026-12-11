@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
+> [!quote] [[FORMULA_11|docs/reports/FORMULA.md]] › The formula of a design on the GPU
 > **The same test on an RTX 5070**
 >
 > You ran `speedtest` on another computer on 2026-12-07, twice: RTX 5070, Ryzen 7 9800X3D slowed to

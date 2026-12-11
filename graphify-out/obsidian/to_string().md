@@ -33,6 +33,7 @@ constexpr const char* to_string(Status s) {
 
 ## Connections
 - [[Status_1]] - `references` [EXTRACTED]
+- [[TEST()_35]] - `calls` [INFERRED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_118

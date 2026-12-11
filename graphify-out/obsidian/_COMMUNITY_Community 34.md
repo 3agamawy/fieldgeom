@@ -25,34 +25,34 @@ Where its members come from:
 - [[QueryTimeWithSuchEdgesIsReported]] - code
 - [[Refused_1]] - code - tests/curve_edges_test.cpp
 - [[SideAndDistanceAgreeWithTheTwin]] - code
-- [[TEST()_21]] - code - tests/curve_edges_test.cpp
+- [[TEST()_24]] - code - tests/curve_edges_test.cpp
 - [[as_splines()]] - code - tests/curve_edges_test.cpp
 - [[ask_refused()]] - code - tests/curve_edges_test.cpp
-- [[at()_3]] - code - tests/curve_edges_test.cpp
+- [[at()_4]] - code - tests/curve_edges_test.cpp
 - [[bound_only_2]] - code - tests/curve_edges_test.cpp
-- [[box_18]] - code - tests/curve_edges_test.cpp
+- [[box_16]] - code - tests/curve_edges_test.cpp
 - [[cases()_1]] - code - tests/curve_edges_test.cpp
 - [[certified_1]] - code - tests/curve_edges_test.cpp
 - [[cloud_2]] - code - tests/curve_edges_test.cpp
-- [[diagnostics_5]] - code - tests/curve_edges_test.cpp
+- [[diagnostics_4]] - code - tests/curve_edges_test.cpp
 - [[faces_of()]] - code - tests/curve_edges_test.cpp
-- [[half_width()]] - code - tests/curve_edges_test.cpp
+- [[half_width()_1]] - code - tests/curve_edges_test.cpp
 - [[has()_2]] - code - tests/curve_edges_test.cpp
 - [[make_case()]] - code - tests/curve_edges_test.cpp
 - [[model_22]] - code - tests/curve_edges_test.cpp
-- [[name_27]] - code - tests/curve_edges_test.cpp
+- [[name_28]] - code - tests/curve_edges_test.cpp
 - [[program_8]] - code - tests/curve_edges_test.cpp
 - [[rewritten]] - code - tests/curve_edges_test.cpp
-- [[said]] - code - tests/curve_edges_test.cpp
+- [[said_1]] - code - tests/curve_edges_test.cpp
 - [[set_6]] - code - tests/curve_edges_test.cpp
-- [[shared_ptr_26]] - code
-- [[string_83]] - code
+- [[shared_ptr_25]] - code
+- [[string_82]] - code
 - [[tolerance_5]] - code - tests/curve_edges_test.cpp
 - [[twin_2]] - code - tests/curve_edges_test.cpp
-- [[uint32_t_64]] - code
+- [[uint32_t_58]] - code
 - [[unbounded_1]] - code - tests/curve_edges_test.cpp
-- [[unique_ptr_13]] - code
-- [[vector_85]] - code
+- [[unique_ptr_11]] - code
+- [[vector_87]] - code
 - [[wrong_3]] - code - tests/curve_edges_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -65,20 +65,19 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 67]]
 - 11 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 178]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 178]]
 - 2 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 373]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 
 ## Top bridge nodes
-- [[TEST()_21]] - degree 27, connects to 6 communities
+- [[TEST()_24]] - degree 27, connects to 6 communities
 - [[Case_1]] - degree 23, connects to 5 communities
 - [[ask_refused()]] - degree 9, connects to 5 communities
-- [[make_case()]] - degree 9, connects to 4 communities
-- [[at()_3]] - degree 5, connects to 2 communities
+- [[make_case()]] - degree 9, connects to 3 communities
+- [[at()_4]] - degree 5, connects to 2 communities

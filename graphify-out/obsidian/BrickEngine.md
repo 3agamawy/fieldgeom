@@ -96,7 +96,7 @@ class BrickEngine {
 - [[check()_4]] - `references` [EXTRACTED]
 - [[compare()_2]] - `references` [EXTRACTED]
 - [[impl__1]] - `references` [EXTRACTED]
-- [[load()_3]] - `references` [EXTRACTED]
+- [[load()_2]] - `references` [EXTRACTED]
 - [[on_gpu()]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
 - [[steady()]] - `references` [EXTRACTED]

@@ -24,11 +24,11 @@ Where its members come from:
 - [[Frustum]] - code - tests/face_set_test.cpp
 - [[angle_2]] - code - tests/face_set_test.cpp
 - [[apex_1]] - code - tests/face_set_test.cpp
-- [[axis_2]] - code - tests/face_set_test.cpp
+- [[axis_3]] - code - tests/face_set_test.cpp
 - [[base]] - code - tests/face_set_test.cpp
 - [[halves_1]] - code - tests/face_set_test.cpp
 - [[height_1]] - code - tests/face_set_test.cpp
-- [[name_19]] - code - tests/face_set_test.cpp
+- [[name_20]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,8 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 373]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 175]]

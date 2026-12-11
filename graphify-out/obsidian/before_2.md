@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 278"
-location: "L39"
+community: "Community 40"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_40
 ---
 
 # before
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:39)
+in [[engine.cpp]] · [src/api/engine.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:140)
 
 ```cpp
-    std::unordered_map<std::string, T> before;
+  GpuUse before;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kept]] - `defines` [EXTRACTED]
+- [[Chosen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Community_40

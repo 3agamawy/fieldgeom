@@ -47,13 +47,13 @@ struct Surface {
 - [[Kind_2]] - `defines` [EXTRACTED]
 - [[Trace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[c_6]] - `defines` [EXTRACTED]
-- [[face_17]] - `defines` [EXTRACTED]
+- [[c_5]] - `defines` [EXTRACTED]
+- [[face_20]] - `defines` [EXTRACTED]
 - [[formula_edges.cpp]] - `contains` [EXTRACTED]
 - [[n_2]] - `defines` [EXTRACTED]
 - [[r_1]] - `defines` [EXTRACTED]
 - [[step_5]] - `defines` [EXTRACTED]
 - [[tube_1]] - `defines` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 12"
+community: "Community 22"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_22
 ---
 
 # IVec3
@@ -64,18 +64,19 @@ struct IVec3 {
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `references` [EXTRACTED]
+- [[TEST()_34]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `references` [EXTRACTED]
+- [[away_from()]] - `references` [EXTRACTED]
 - [[box_foot()]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
-- [[cross()_1]] - `references` [EXTRACTED]
+- [[cross()_2]] - `references` [EXTRACTED]
 - [[crossings()_1]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[direction()]] - `references` [EXTRACTED]
 - [[divide()]] - `references` [EXTRACTED]
-- [[dot()_4]] - `references` [EXTRACTED]
+- [[dot()_5]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
 - [[end_of()_1]] - `references` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
@@ -85,7 +86,7 @@ struct IVec3 {
 - [[field_range()]] - `references` [EXTRACTED]
 - [[foot()_2]] - `references` [EXTRACTED]
 - [[from_frame()]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[hull_of()]] - `references` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
@@ -100,13 +101,13 @@ struct IVec3 {
 - [[nearest_on_circle()]] - `references` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
 - [[nearest_on_line()]] - `references` [EXTRACTED]
-- [[norm()_2]] - `references` [EXTRACTED]
+- [[norm()_3]] - `references` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offer_ends()]] - `references` [EXTRACTED]
 - [[on_arc()]] - `references` [EXTRACTED]
 - [[on_path()]] - `references` [EXTRACTED]
-- [[operator+()_2]] - `references` [EXTRACTED]
+- [[operator+()_3]] - `references` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
 - [[point_at()_4]] - `references` [EXTRACTED]
@@ -131,8 +132,8 @@ struct IVec3 {
 - [[turned()_2]] - `references` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
-- [[x_3]] - `defines` [EXTRACTED]
-- [[y_3]] - `defines` [EXTRACTED]
-- [[z_3]] - `defines` [EXTRACTED]
+- [[x_13]] - `defines` [EXTRACTED]
+- [[y_9]] - `defines` [EXTRACTED]
+- [[z_9]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_22

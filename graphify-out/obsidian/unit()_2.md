@@ -26,7 +26,7 @@ inline double unit(std::mt19937_64& rng) {
 
 ## Connections
 - [[between()]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

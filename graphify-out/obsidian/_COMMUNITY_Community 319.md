@@ -19,7 +19,7 @@ Where its members come from:
 - [[low]] - code - include/fieldgeom/brep/brick_patch.h
 - [[n_5]] - code - include/fieldgeom/brep/brick_patch.h
 - [[told_2]] - code - include/fieldgeom/brep/brick_patch.h
-- [[y_14]] - code - include/fieldgeom/brep/brick_patch.h
+- [[y_13]] - code - include/fieldgeom/brep/brick_patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes

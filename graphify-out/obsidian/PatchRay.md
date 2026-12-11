@@ -110,7 +110,7 @@ class PatchRay {
 - [[Part_3]] - `contains` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[budget__3]] - `defines` [EXTRACTED]
+- [[budget__2]] - `defines` [EXTRACTED]
 - [[err__1]] - `defines` [EXTRACTED]
 - [[kDeepest_1]] - `defines` [EXTRACTED]
 - [[kMostParts_1]] - `defines` [EXTRACTED]
@@ -119,7 +119,7 @@ class PatchRay {
 - [[patch_ray.cpp]] - `contains` [EXTRACTED]
 - [[right_]] - `defines` [EXTRACTED]
 - [[size__2]] - `defines` [EXTRACTED]
-- [[size_t_13]] - `references` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
 - [[up_]] - `defines` [EXTRACTED]
 - [[way_]] - `defines` [EXTRACTED]
 

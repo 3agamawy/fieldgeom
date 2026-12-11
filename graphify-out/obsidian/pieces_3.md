@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 235"
-location: "L1069"
+community: "Community 219"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Community_219
 ---
 
 # pieces
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1069](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1069)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:108)
 
 ```cpp
-  // The freeform faces (brick_patch.h).
-  std::vector<Piece> pieces;
+  PieceCurve pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Community_219

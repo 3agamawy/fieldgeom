@@ -29,13 +29,13 @@ struct SideNode {
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
 - [[View_2]] - `references` [EXTRACTED]
-- [[band_3]] - `defines` [EXTRACTED]
+- [[band_2]] - `defines` [EXTRACTED]
 - [[child_4]] - `defines` [EXTRACTED]
-- [[count_9]] - `defines` [EXTRACTED]
-- [[first_7]] - `defines` [EXTRACTED]
+- [[count_7]] - `defines` [EXTRACTED]
+- [[first_5]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[hi_8]] - `defines` [EXTRACTED]
-- [[lo_8]] - `defines` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[hi_9]] - `defines` [EXTRACTED]
+- [[lo_9]] - `defines` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

@@ -36,12 +36,12 @@ struct Tally {
 - [[covered]] - `defines` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[has_1]] - `defines` [EXTRACTED]
-- [[samples_3]] - `defines` [EXTRACTED]
+- [[samples_2]] - `defines` [EXTRACTED]
 - [[shown_1]] - `defines` [EXTRACTED]
 - [[shows_1]] - `defines` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_57]] - `references` [EXTRACTED]
+- [[uint8_t_8]] - `references` [EXTRACTED]
 - [[unknown_4]] - `defines` [EXTRACTED]
-- [[vector_84]] - `references` [EXTRACTED]
+- [[vector_86]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

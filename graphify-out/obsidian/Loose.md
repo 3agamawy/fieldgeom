@@ -31,8 +31,8 @@ tags:
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `defines` [EXTRACTED]
 - [[box_21]] - `defines` [EXTRACTED]
-- [[face_38]] - `defines` [EXTRACTED]
+- [[face_37]] - `defines` [EXTRACTED]
 - [[gap_1]] - `defines` [EXTRACTED]
-- [[uint32_t_83]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

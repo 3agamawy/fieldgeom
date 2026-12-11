@@ -42,7 +42,7 @@ Table build(const compile::Program& design, unsigned threads, Memory* memory) {
 ## Connections
 - [[dot-Builder()]] - `calls` [EXTRACTED]
 - [[dot-impl()]] - `calls` [INFERRED]
-- [[Memory_5]] - `references` [EXTRACTED]
+- [[Memory_6]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]

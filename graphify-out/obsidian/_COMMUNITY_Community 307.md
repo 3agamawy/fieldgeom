@@ -16,10 +16,10 @@ Where its members come from:
 ## Members
 - [[How it is built]] - document - docs/specs/P4.md
 - [[Not in this step_1]] - document - docs/specs/P4.md
-- [[P4]] - document - docs/specs/P4.md
 - [[P4 the web viewer]] - document - docs/specs/P4.md
 - [[Pass marks_1]] - document - docs/specs/P4.md
 - [[What you get]] - document - docs/specs/P4.md
+- [[specsP4]] - document - docs/specs/P4.md
 
 ## Live Query (requires Dataview plugin)
 

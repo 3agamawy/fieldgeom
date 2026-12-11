@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 22"
-location: "L20"
+community: "Community 17"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_17
 ---
 
 # face
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:20)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:34)
 
 ```cpp
-  Vec3 normal;  // outward unit normal of the face there
-  std::uint32_t face = 0;
+  std::uint32_t face = 0;  // index into Data::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_2]] - `defines` [EXTRACTED]
+- [[Hit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_17

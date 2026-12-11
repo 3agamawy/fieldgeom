@@ -59,7 +59,7 @@ Brute brute_nearest(const Stretch& st, double t0, double span, const Vec3& p, in
 - [[Brute]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[expect_nearest()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 

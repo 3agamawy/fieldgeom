@@ -27,11 +27,11 @@ struct Benchmark {
 ## Connections
 - [[dot-all()_2]] - `references` [EXTRACTED]
 - [[Registry]] - `references` [EXTRACTED]
-- [[body_3]] - `defines` [EXTRACTED]
-- [[function_8]] - `references` [EXTRACTED]
+- [[body_1]] - `defines` [EXTRACTED]
+- [[function_7]] - `references` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `references` [EXTRACTED]
-- [[name_24]] - `defines` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
+- [[name_26]] - `defines` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_310

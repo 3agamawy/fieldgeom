@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[P4|docs/specs/P4.md]] › P4: the web viewer
+> [!quote] [[specsP4|docs/specs/P4.md]] › P4: the web viewer
 > **What you get**
 >
 > - Open a STEP file, or a shape file made here, by dropping it on the page. A progress bar, and a

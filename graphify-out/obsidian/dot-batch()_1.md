@@ -23,6 +23,6 @@ in [[mesh_test.cpp]] · [tests/mesh_test.cpp:384](vscode://file/C:/Users/3agamaw
 
 ## Connections
 - [[SlowOnOneSide]] - `method` [EXTRACTED]
-- [[size_t_44]] - `references` [EXTRACTED]
+- [[size_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

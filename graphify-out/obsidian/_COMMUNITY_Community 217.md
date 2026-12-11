@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 29
 ---
 
 # Community 217
 
-**Members:** 15 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,14 +21,28 @@ Where its members come from:
 - [[dot-locate()_1]] - code - src/mesh/surface.cpp
 - [[dot-look()_1]] - code - src/mesh/surface.cpp
 - [[dot-make_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-picture()_1]] - code - src/mesh/surface.cpp
 - [[dot-place()_1]] - code - src/mesh/surface.cpp
+- [[dot-place_corners()]] - code - src/mesh/surface.cpp
+- [[dot-run()_5]] - code - src/mesh/surface.cpp
 - [[dot-split()]] - code - src/mesh/surface.cpp
 - [[dot-step()]] - code - src/mesh/surface.cpp
+- [[dot-write()_2]] - code - src/mesh/surface.cpp
+- [[Cell_1]] - code - src/mesh/surface.cpp
+- [[Surface_12]] - code
+- [[child_2]] - code - src/mesh/surface.cpp
 - [[int64_t_4]] - code
+- [[live]] - code - src/mesh/surface.cpp
+- [[meet()]] - code - src/mesh/surface.cpp
+- [[near_7]] - code - src/mesh/surface.cpp
+- [[near_count]] - code - src/mesh/surface.cpp
 - [[part_of()]] - code - src/brep/bricks_build.cpp
 - [[size_4]] - code - src/mesh/surface.cpp
 - [[uint32_t_33]] - code
 - [[unit()_1]] - code - src/mesh/surface.cpp
+- [[x_12]] - code - src/mesh/surface.cpp
+- [[y_8]] - code - src/mesh/surface.cpp
+- [[z_8]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,22 +52,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 179]]
+- 18 edges to [[_COMMUNITY_Community 179]]
+- 7 edges to [[_COMMUNITY_Community 263]]
 - 6 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 250]]
-- 4 edges to [[_COMMUNITY_Community 373]]
-- 4 edges to [[_COMMUNITY_Community 369]]
-- 4 edges to [[_COMMUNITY_Community 263]]
-- 2 edges to [[_COMMUNITY_Community 298]]
-- 2 edges to [[_COMMUNITY_Community 246]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 298]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 369]]
+- 2 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 201]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
-- [[uint32_t_33]] - degree 18, connects to 6 communities
-- [[dot-grow()_1]] - degree 8, connects to 3 communities
-- [[dot-split()]] - degree 6, connects to 3 communities
-- [[dot-check_triangles()]] - degree 6, connects to 3 communities
+- [[uint32_t_33]] - degree 18, connects to 5 communities
+- [[meet()]] - degree 5, connects to 4 communities
+- [[dot-write()_2]] - degree 6, connects to 3 communities
 - [[part_of()]] - degree 4, connects to 3 communities
+- [[dot-run()_5]] - degree 12, connects to 2 communities

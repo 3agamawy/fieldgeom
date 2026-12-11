@@ -28,12 +28,12 @@ struct XEdge {
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
 - [[curve_7]] - `defines` [EXTRACTED]
-- [[id_6]] - `defines` [EXTRACTED]
+- [[id_7]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_1]] - `defines` [EXTRACTED]
 - [[t0_2]] - `defines` [EXTRACTED]
 - [[t1_2]] - `defines` [EXTRACTED]
-- [[uint64_t_5]] - `references` [EXTRACTED]
+- [[uint64_t_7]] - `references` [EXTRACTED]
 - [[v0_1]] - `defines` [EXTRACTED]
 - [[v1_1]] - `defines` [EXTRACTED]
 

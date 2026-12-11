@@ -862,7 +862,7 @@ Opening comment:
 - [[sstream]] - `imports` [EXTRACTED]
 - [[status_of()]] - `contains` [EXTRACTED]
 - [[stored()]] - `contains` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[text_of()]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 

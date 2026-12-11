@@ -83,7 +83,7 @@ Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamaw
 
 ## Connections
 - [[Item 9 why points go to the processor]] - `contains` [EXTRACTED]
-- [[The table after each item]] - `contains` [EXTRACTED]
+- [[The table after each item_1]] - `contains` [EXTRACTED]
 - [[Where a drawing's time goes (item 8)]] - `contains` [EXTRACTED]
 - [[Why `testsdatadeterminismfield.txt` changed (items 1 and 5)]] - `contains` [EXTRACTED]
 - [[reportsVIEWER_FIXES]] - `contains` [EXTRACTED]

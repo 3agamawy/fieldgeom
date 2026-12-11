@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 234 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 237 lines
 
 Recent commits:
 
+- 2026-12-10 · `96a9aa885` · docs: the reports of P6 and of the viewer's marks (P4)
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `d2d05e375` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
 - 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
-- 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
-- and 35 earlier
+- and 36 earlier
 
 ### Full text
 
@@ -232,16 +232,19 @@ None of these blocks P1 or P2.
   - [x] The eleven fixes from your test of the viewer (`plans/VIEWER_FIXES.md`), run unattended on
     the night of 2026-12-08 to 2026-12-09: committed on this computer, nothing pushed. Results and
     what was not verified: `reports/VIEWER_FIXES.md`
-  - [ ] Your questions from that night (top of `reports/VIEWER_FIXES.md`): your two parts, the bar
-    without the card, the test assembly's points outside the bricks, F6
+  - [x] From that night: the bar without the GPU, the test assembly's points, F6 (P6, item 7). The
+    questions about your own files are in the private notes
+  - [x] The marks, with what was measured (`reports/P4.md`)
+  - [ ] Your own check of the viewer
 - [ ] Right after P4, by your word of 2026-12-08: freeform faces on the GPU. First a trial of about $5
   that measures the gain, then the search itself, then solids that run through themselves. Guess: $20
   to $45 together
 - [x] P5. Freeform faces, on the processor (`reports/FREEFORM.md`). Open: the search on the GPU itself
-- [ ] P6. Hardening on real files
-  - [ ] Memory for large parts: the bricks of a large part are built whole before they are split
-    (item 4), so their peak does not fit beside other programs; build them part by part, with finer
-    cells and buffers that grow only as needed. Agreed on 2026-12-09 to leave this for P6
+- [~] P6. Hardening on real files (`plans/P6.md`, `reports/P6.md`), run unattended on 2026-12-09 and
+  2026-12-10: committed on this computer, nothing pushed. Items 1 and 4 to 7 done, item 2 stopped
+  - [~] Memory for large parts (item 3): buffers grow where they are, and building takes half the GPU
+    memory it took. Open: building the bricks a part of space at a time, with finer cells
+  - [ ] Your answers to the questions at the top of `reports/P6.md`
 - [ ] GATE 1. Stop for your review of Phase 1
 
 ##### Phase 2: cuts (only after you approve Phase 1)

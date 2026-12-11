@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 186
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,17 +16,15 @@ Where its members come from:
 ## Members
 - [[FaceSet_8]] - code
 - [[Fingerprint_3]] - code
-- [[Model_14]] - code
-- [[Scene_14]] - code
-- [[any_place()]] - code - apps/fg/fingerprint.cpp
+- [[Model_13]] - code
+- [[Scene_11]] - code
 - [[check()_1]] - code - apps/fg/fingerprint.cpp
-- [[fingerprint()_2]] - code - apps/fg/fingerprint.cpp
-- [[mt19937_64_1]] - code
+- [[fingerprint()_1]] - code - apps/fg/fingerprint.cpp
 - [[shape()]] - code - apps/fg/fingerprint.cpp
 - [[short_number()]] - code - apps/fg/fingerprint.cpp
-- [[string_39]] - code
-- [[uint32_t_26]] - code
-- [[vector_44]] - code
+- [[string_41]] - code
+- [[uint32_t_30]] - code
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[check()_1]] - degree 13, connects to 3 communities
-- [[fingerprint()_2]] - degree 10, connects to 3 communities
-- [[any_place()]] - degree 6, connects to 2 communities
-- [[shape()]] - degree 6, connects to 2 communities
+- [[check()_1]] - degree 13, connects to 4 communities
+- [[fingerprint()_1]] - degree 10, connects to 3 communities
+- [[shape()]] - degree 6, connects to 3 communities
 - [[short_number()]] - degree 4, connects to 1 community

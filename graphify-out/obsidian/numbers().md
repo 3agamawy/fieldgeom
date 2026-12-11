@@ -31,7 +31,7 @@ std::vector<double> numbers(const JsonValue* v, const std::string& what) {
 - [[place_of()]] - `calls` [EXTRACTED]
 - [[simulate()_1]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]
-- [[string_112]] - `references` [EXTRACTED]
+- [[string_111]] - `references` [EXTRACTED]
 - [[vector_122]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

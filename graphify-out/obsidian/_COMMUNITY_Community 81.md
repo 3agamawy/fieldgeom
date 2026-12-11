@@ -86,13 +86,12 @@ SORT file.name ASC
 - 69 edges to [[_COMMUNITY_Community 23]]
 - 33 edges to [[_COMMUNITY_Community 199]]
 - 6 edges to [[_COMMUNITY_Community 317]]
+- 2 edges to [[_COMMUNITY_Community 294]]
 - 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 343]]
-- 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 204]]
 
 ## Top bridge nodes
 - [[gen_step_fixtures.py]] - degree 76, connects to 8 communities

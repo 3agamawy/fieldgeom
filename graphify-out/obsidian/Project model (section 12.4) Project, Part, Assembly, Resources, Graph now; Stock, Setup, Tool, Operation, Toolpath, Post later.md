@@ -14,7 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 11. Compute backends
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
+> **11. Compute backends**
+>
 > ```cpp
 > namespace fg {
 > class Backend {                       // CPU reference now, CUDA in P3
@@ -26,8 +28,19 @@ tags:
 > };
 > }
 > ```
+>
+> - The CPU reference backend is the definition of correct. It is float64, interval-based and
+>   deterministic at any thread count (reductions use index-ordered tie-breaks and a fixed summation
+>   order).
+> - The CUDA backend must return results within the stated bound of the reference's. The same test
+>   suites run against both backends through this interface.
+> - No file outside `fg::gpu` includes a CUDA header. The build works with no toolkit installed.
+> - Because everything above this interface is backend-neutral, a different GPU technology is one
+>   more backend and not a redesign. That matters for the open question of where the GPU runs
+>   (section 13.5).
+>
 
-Open in VS Code: [docs/ARCHITECTURE.md:1111](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1111)
+Open in VS Code: [docs/ARCHITECTURE.md:1112](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1112)
 
 Groups it belongs to:
 

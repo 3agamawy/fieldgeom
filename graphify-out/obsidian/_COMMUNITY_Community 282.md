@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # Community 282
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
-- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
-- [[describe()_2]] - code - src/api/scene.cpp
-- [[face_18]] - code - include/fieldgeom/api/scene.h
-- [[has_face]] - code - include/fieldgeom/api/scene.h
-- [[known_4]] - code - include/fieldgeom/api/scene.h
-- [[part_11]] - code - include/fieldgeom/api/scene.h
-- [[path_8]] - code - include/fieldgeom/api/scene.h
-- [[root_6]] - code - include/fieldgeom/api/scene.h
-- [[solid_7]] - code - include/fieldgeom/api/scene.h
-- [[vector_72]] - code
+- [[dot-accuracy()]] - code - bench/harness.h
+- [[dot-reported_accuracy()]] - code - bench/harness.h
+- [[Accuracy]] - code - bench/harness.h
+- [[Context]] - code - bench/harness.h
+- [[bound_mm]] - code - bench/harness.h
+- [[error_mm]] - code - bench/harness.h
+- [[optional_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 310]]
+- 3 edges to [[_COMMUNITY_Community 265]]
+- 2 edges to [[_COMMUNITY_Community 272]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 268]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[PatchInfo]] - degree 14, connects to 4 communities
-- [[describe()_2]] - degree 4, connects to 3 communities
-- [[vector_72]] - degree 2, connects to 1 community
+- [[Context]] - degree 12, connects to 4 communities
+- [[Accuracy]] - degree 7, connects to 3 communities
+- [[dot-reported_accuracy()]] - degree 4, connects to 1 community
+- [[optional_1]] - degree 3, connects to 1 community
+- [[dot-accuracy()]] - degree 2, connects to 1 community

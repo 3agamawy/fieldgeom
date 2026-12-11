@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 74"
+community: "Community 246"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_246
 ---
 
 # Box3
@@ -91,9 +91,9 @@ struct Box3 {
 - [[bounds()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
 - [[box_lower()]] - `references` [EXTRACTED]
-- [[box_of()]] - `references` [EXTRACTED]
 - [[box_of()_1]] - `references` [EXTRACTED]
 - [[box_of()_2]] - `references` [EXTRACTED]
+- [[box_of()]] - `references` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[expect_honest()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
@@ -103,20 +103,20 @@ struct Box3 {
 - [[grown()_3]] - `references` [EXTRACTED]
 - [[grown()_1]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
-- [[hi_21]] - `defines` [EXTRACTED]
+- [[hi_10]] - `defines` [EXTRACTED]
 - [[holds()_1]] - `references` [EXTRACTED]
 - [[holds()]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[lo_22]] - `defines` [EXTRACTED]
+- [[lo_10]] - `defines` [EXTRACTED]
 - [[make_points()_1]] - `references` [EXTRACTED]
 - [[make_points()]] - `references` [EXTRACTED]
 - [[meet()_1]] - `references` [EXTRACTED]
 - [[near_points()]] - `references` [EXTRACTED]
 - [[overlap()]] - `references` [EXTRACTED]
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
-- [[placed()_1]] - `references` [EXTRACTED]
+- [[placed()]] - `references` [EXTRACTED]
 - [[plane_cylinder()]] - `references` [EXTRACTED]
 - [[points_around()_1]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
@@ -124,4 +124,4 @@ struct Box3 {
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_246

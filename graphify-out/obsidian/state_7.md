@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 275"
-location: "L110"
+community: "Community 271"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_271
 ---
 
 # state
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:110)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:133](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:133)
 
 ```cpp
-  JobState state = JobState::Queued;
+  std::uint32_t state;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JobProgress]] - `defines` [EXTRACTED]
+- [[Answer_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_275
+#graphify/code #graphify/EXTRACTED #community/Community_271

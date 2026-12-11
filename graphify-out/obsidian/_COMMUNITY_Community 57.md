@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 57
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -28,7 +28,6 @@ Where its members come from:
 - [[SetParam]] - code - include/fieldgeom/graph/history.h
 - [[SetRoot]] - code - include/fieldgeom/graph/history.h
 - [[SetSuppressed]] - code - include/fieldgeom/graph/history.h
-- [[TypeOf]] - code - src/graph/history.cpp
 - [[datum_1]] - code - include/fieldgeom/graph/history.h
 - [[feature_5]] - code - include/fieldgeom/graph/history.h
 - [[feature_6]] - code - include/fieldgeom/graph/history.h
@@ -40,7 +39,7 @@ Where its members come from:
 - [[node_21]] - code - include/fieldgeom/graph/history.h
 - [[node_22]] - code - include/fieldgeom/graph/history.h
 - [[root_7]] - code - include/fieldgeom/graph/history.h
-- [[string_100]] - code
+- [[string_97]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
 - [[value_11]] - code - include/fieldgeom/graph/history.h
 
@@ -54,7 +53,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 344]]
 - 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 178]]
+- 3 edges to [[_COMMUNITY_Community 146]]
 - 3 edges to [[_COMMUNITY_Community 255]]
 - 2 edges to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 35]]

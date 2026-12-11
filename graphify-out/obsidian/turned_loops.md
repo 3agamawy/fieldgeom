@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 61"
+community: "Community 152"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_152
 ---
 
 # turned_loops
@@ -24,4 +24,4 @@ in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:46](vscode://file/C:/Users
 ## Connections
 - [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_152

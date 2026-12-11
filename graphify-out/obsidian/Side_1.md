@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 188"
+community: "Community 56"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_56
 ---
 
 # Side
@@ -30,11 +30,11 @@ tags:
 
 ## Connections
 - [[PatchFace]] - `contains` [EXTRACTED]
-- [[a_2]] - `defines` [EXTRACTED]
-- [[after]] - `defines` [EXTRACTED]
-- [[b_2]] - `defines` [EXTRACTED]
-- [[band_1]] - `defines` [EXTRACTED]
-- [[before]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[a_8]] - `defines` [EXTRACTED]
+- [[after_1]] - `defines` [EXTRACTED]
+- [[b_7]] - `defines` [EXTRACTED]
+- [[band_3]] - `defines` [EXTRACTED]
+- [[before_3]] - `defines` [EXTRACTED]
+- [[uint32_t_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_56

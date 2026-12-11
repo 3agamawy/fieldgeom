@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
 community: "Community 115"
-location: "L94"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:94)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:61)
 
 ```cpp
-  // A shape file only. Null for an import.
-  std::shared_ptr<const DesignFaces> faces;
+  std::string where;   // on which node or face
+  std::string remedy;  // what to do about it
+  std::vector<FaceCheck> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Status]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_115

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 9"
-location: "L180"
+community: "Community 40"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_40
 ---
 
 # source
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:180](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:180)
+in [[engine.cpp]] · [src/api/engine.cpp:280](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:280)
 
 ```cpp
-  bool closed = false;   // set by the topology check
-  bool is_void = false;  // bounds a cavity inside the solid
-  SourceRef source;
+  std::unique_ptr<io::ByteSource> source;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shell]] - `defines` [EXTRACTED]
+- [[LoadJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_40

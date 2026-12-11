@@ -21,7 +21,7 @@ Where its members come from:
 - [[distance_1]] - code - include/fieldgeom/query/query.h
 - [[error_bound_1]] - code - include/fieldgeom/query/query.h
 - [[found_4]] - code - include/fieldgeom/query/query.h
-- [[patch_5]] - code - include/fieldgeom/query/query.h
+- [[patch_4]] - code - include/fieldgeom/query/query.h
 - [[point_5]] - code - include/fieldgeom/query/query.h
 - [[point_error]] - code - include/fieldgeom/query/query.h
 - [[status_6]] - code - include/fieldgeom/query/query.h
@@ -34,13 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 373]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 301]]
 
 ## Top bridge nodes
 - [[Closest]] - degree 14, connects to 4 communities

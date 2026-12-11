@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 28"
-location: "L35"
+community: "Community 264"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_264
 ---
 
 # face
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:35)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:70)
 
 ```cpp
-  std::uint32_t face = 0;
+      0.0;        // no surface is nearer than this, and neither is a face that is not evaluated
+  Vec3 gradient;  // unit vector: the direction in which the distance grows
+  std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `defines` [EXTRACTED]
+- [[FaceSetSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_264

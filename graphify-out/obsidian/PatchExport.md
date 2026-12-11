@@ -132,7 +132,7 @@ class PatchExport {
 - [[at_u_]] - `defines` [EXTRACTED]
 - [[at_v_]] - `defines` [EXTRACTED]
 - [[boxes__1]] - `defines` [EXTRACTED]
-- [[budget__4]] - `defines` [EXTRACTED]
+- [[budget__3]] - `defines` [EXTRACTED]
 - [[control_]] - `defines` [EXTRACTED]
 - [[errors_]] - `defines` [EXTRACTED]
 - [[first__1]] - `defines` [EXTRACTED]
@@ -160,11 +160,11 @@ class PatchExport {
 - [[sense__1]] - `defines` [EXTRACTED]
 - [[size__3]] - `defines` [EXTRACTED]
 - [[size_of_face_]] - `defines` [EXTRACTED]
-- [[size_t_31]] - `references` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
 - [[solid_]] - `defines` [EXTRACTED]
 - [[steepest_]] - `defines` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 - [[uneven_]] - `defines` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[vector_68]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

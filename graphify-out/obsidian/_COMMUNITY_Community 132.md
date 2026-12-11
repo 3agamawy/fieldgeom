@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 49
 ---
 
 # Community 132
 
-**Members:** 47 nodes
+**Members:** 49 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-ask_of()]] - code - src/gpu/brick_engine.cu
 - [[dot-card()]] - code - src/gpu/brick_engine.cu
+- [[dot-score_of()]] - code - src/gpu/brick_engine.cu
 - [[dot-~Engine()]] - code - src/gpu/brick_engine.cu
 - [[Engine]] - code - src/gpu/brick_engine.cu
 - [[Fine_2]] - code
@@ -70,15 +72,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 131]]
-- 9 edges to [[_COMMUNITY_Community 82]]
+- 25 edges to [[_COMMUNITY_Community 131]]
+- 8 edges to [[_COMMUNITY_Community 82]]
 - 5 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 260]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 288]]
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 269]]
@@ -87,5 +88,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 97, connects to 15 communities
+- [[Engine]] - degree 97, connects to 14 communities
+- [[dot-ask_of()]] - degree 2, connects to 1 community
+- [[dot-score_of()]] - degree 2, connects to 1 community
 - [[dot-~Engine()]] - degree 2, connects to 1 community

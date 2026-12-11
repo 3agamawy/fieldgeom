@@ -33,7 +33,7 @@ FG_HOT Slot greatest(const Slot& a, const Slot& b) {
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[negated()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[wedge()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

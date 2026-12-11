@@ -37,7 +37,7 @@ tags:
 - [[at_9]] - `defines` [EXTRACTED]
 - [[e_1]] - `defines` [EXTRACTED]
 - [[f_1]] - `defines` [EXTRACTED]
-- [[g_1]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[off]] - `defines` [EXTRACTED]
 - [[t]] - `defines` [EXTRACTED]
 

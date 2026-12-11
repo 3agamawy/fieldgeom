@@ -31,7 +31,7 @@ Vec3 on_stand_in(const fg::brep::ShortArc& arc, double s) {
 
 ## Connections
 - [[ShortArc]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 

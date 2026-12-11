@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 10
 ---
 
 # Community 265
 
-**Members:** 14 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
-- [[dot-at()_4]] - code - include/fieldgeom/graph/history.h
-- [[dot-head()]] - code - include/fieldgeom/graph/history.h
-- [[dot-label()_2]] - code - include/fieldgeom/graph/history.h
-- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
-- [[dot-size()_2]] - code - include/fieldgeom/graph/history.h
-- [[History]] - code - include/fieldgeom/graph/history.h
-- [[Shape_16]] - code
-- [[labels__1]] - code - include/fieldgeom/graph/history.h
-- [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_33]] - code
-- [[string_65]] - code
-- [[string_view_15]] - code
-- [[vector_68]] - code
+- [[dot-no_accuracy_reason()]] - code - bench/harness.h
+- [[BuildInfo]] - code - bench/harness.h
+- [[Metric]] - code - bench/harness.h
+- [[build_type]] - code - bench/harness.h
+- [[compiler]] - code - bench/harness.h
+- [[library_version]] - code - bench/harness.h
+- [[name_21]] - code - bench/harness.h
+- [[string_66]] - code
+- [[unit]] - code - bench/harness.h
+- [[value_5]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,11 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 282]]
+- 3 edges to [[_COMMUNITY_Community 310]]
+- 2 edges to [[_COMMUNITY_Community 272]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 251]]
 
 ## Top bridge nodes
-- [[History]] - degree 18, connects to 4 communities
-- [[dot-head()]] - degree 3, connects to 1 community
+- [[Metric]] - degree 8, connects to 4 communities
+- [[string_66]] - degree 7, connects to 4 communities
+- [[BuildInfo]] - degree 6, connects to 2 communities
+- [[dot-no_accuracy_reason()]] - degree 3, connects to 2 communities

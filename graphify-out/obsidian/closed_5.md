@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 61"
-location: "L42"
+community: "Community 4"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_4
 ---
 
 # closed
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:42)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:35)
 
-```cpp
-  std::uint32_t misoriented_edges = 0;  // used twice in the same direction
-  std::uint32_t incomplete_faces = 0;   // faces whose boundary could not be read in full
-  bool closed = false;                  // none of the defects above
+```text
+// Models being closed: their jobs go with them.
+const closed = new Set<number>();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_4

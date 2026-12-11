@@ -42,7 +42,7 @@ tags:
 > }  // namespace fg::cache
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:872](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:872)
+Open in VS Code: [docs/ARCHITECTURE.md:873](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:873)
 <!-- context:end -->
 
 ## Connections

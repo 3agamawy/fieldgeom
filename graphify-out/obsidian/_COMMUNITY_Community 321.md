@@ -17,7 +17,7 @@ Where its members come from:
 - [[Hand]] - code - tests/prim_test.cpp
 - [[Shape_19]] - code
 - [[k_5]] - code - tests/prim_test.cpp
-- [[p_4]] - code - tests/prim_test.cpp
+- [[p_5]] - code - tests/prim_test.cpp
 - [[shape_20]] - code - tests/prim_test.cpp
 - [[value_8]] - code - tests/prim_test.cpp
 
@@ -29,9 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 373]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
 - [[Hand]] - degree 8, connects to 3 communities

@@ -35,12 +35,12 @@ struct Face {
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[complete_6]] - `defines` [EXTRACTED]
 - [[loops_3]] - `defines` [EXTRACTED]
-- [[name_36]] - `defines` [EXTRACTED]
+- [[name_35]] - `defines` [EXTRACTED]
 - [[same_sense_2]] - `defines` [EXTRACTED]
-- [[source_7]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 - [[string_110]] - `references` [EXTRACTED]
-- [[surface_26]] - `defines` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
+- [[surface_27]] - `defines` [EXTRACTED]
+- [[uint32_t_79]] - `references` [EXTRACTED]
+- [[vector_120]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

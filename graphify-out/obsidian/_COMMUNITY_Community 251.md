@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 11
 ---
 
 # Community 251
 
-**Members:** 16 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Service()]] - code - apps/service/service.h
-- [[dot-SetUp()]] - code - tests/service_test.cpp
-- [[dot-address()]] - code - apps/service/service.cpp
-- [[dot-banner()]] - code - apps/service/service.h
-- [[dot-configure()_2]] - code - tests/service_test.cpp
-- [[dot-key()_1]] - code - apps/service/service.h
-- [[dot-operator=()_7]] - code - apps/service/service.h
-- [[dot-port()]] - code - apps/service/service.h
-- [[dot-start()]] - code - apps/service/service.h
-- [[dot-url()]] - code - apps/service/service.h
-- [[dot-wait()_1]] - code - apps/service/service.h
-- [[Impl_3]] - code
-- [[Service]] - code - apps/service/service.h
-- [[listen_problem()]] - code - apps/service/service.cpp
-- [[thread_3]] - code - apps/service/service.cpp
-- [[unique_ptr_11]] - code
+- [[Options]] - code - bench/harness.h
+- [[ParseOutcome]] - code - bench/harness.cpp
+- [[commit]] - code - bench/harness.h
+- [[error_4]] - code - bench/harness.cpp
+- [[filter]] - code - bench/harness.h
+- [[help]] - code - bench/harness.cpp
+- [[list_2]] - code - bench/harness.h
+- [[options_1]] - code - bench/harness.cpp
+- [[out_path]] - code - bench/harness.h
+- [[parse_arguments()]] - code - bench/harness.cpp
+- [[repetitions]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,15 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 122]]
-- 7 edges to [[_COMMUNITY_Community 171]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 310]]
+- 2 edges to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 265]]
 - 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[Service]] - degree 14, connects to 4 communities
-- [[dot-url()]] - degree 5, connects to 2 communities
-- [[dot-banner()]] - degree 4, connects to 2 communities
-- [[dot-key()_1]] - degree 4, connects to 2 communities
-- [[dot-configure()_2]] - degree 3, connects to 2 communities
+- [[Options]] - degree 11, connects to 4 communities
+- [[ParseOutcome]] - degree 7, connects to 2 communities
+- [[parse_arguments()]] - degree 3, connects to 2 communities

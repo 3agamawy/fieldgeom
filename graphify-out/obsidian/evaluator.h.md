@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/eval/evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h) · 107 lines
+File [include/fieldgeom/eval/evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h) · 110 lines
 
 Recent commits:
 
+- 2026-12-10 · `a56fe08aa` · Assemblies: a solid that is certainly farther is not asked
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-05 · `2a1153101` · eval: the reference evaluator (P2 criteria 3 to 6)
@@ -39,7 +40,7 @@ Opening comment:
 // when value > error_bound.
 ```
 
-> [!abstract]- Full source (107 lines)
+> [!abstract]- Full source (110 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -115,6 +116,9 @@ Opening comment:
 >   // allow. An engine with a graphics card then answers there (api::EngineConfig), and the bound
 >   // it states holds both. 0: the answers are those of the reference.
 >   double within_mm = 0.0;
+>   // A solid that is certainly farther than another one is not asked: it changes no bit of the
+>   // answer. true: every solid is asked, to check that.
+>   bool every_solid = false;
 > };
 >
 > class Evaluator {
@@ -156,7 +160,7 @@ Opening comment:
 - [[Detail]] - `contains` [EXTRACTED]
 - [[EvalOptions]] - `contains` [EXTRACTED]
 - [[Evaluator]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[PatchId]] - `contains` [EXTRACTED]
 - [[Range]] - `contains` [EXTRACTED]
 - [[Sample_1]] - `contains` [EXTRACTED]
@@ -185,7 +189,7 @@ Opening comment:
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[span_35]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[to_string()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]

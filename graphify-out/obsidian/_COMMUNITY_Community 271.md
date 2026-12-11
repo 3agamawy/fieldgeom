@@ -15,13 +15,13 @@ Where its members come from:
 
 ## Members
 - [[Answer_1]] - code - include/fieldgeom/prim/formula.h
-- [[face_16]] - code - include/fieldgeom/prim/formula.h
+- [[face_19]] - code - include/fieldgeom/prim/formula.h
 - [[gx]] - code - include/fieldgeom/prim/formula.h
 - [[gy]] - code - include/fieldgeom/prim/formula.h
 - [[gz]] - code - include/fieldgeom/prim/formula.h
-- [[hi_14]] - code - include/fieldgeom/prim/formula.h
-- [[lo_15]] - code - include/fieldgeom/prim/formula.h
-- [[state_6]] - code - include/fieldgeom/prim/formula.h
+- [[hi_16]] - code - include/fieldgeom/prim/formula.h
+- [[lo_17]] - code - include/fieldgeom/prim/formula.h
+- [[state_7]] - code - include/fieldgeom/prim/formula.h
 - [[step_4]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)

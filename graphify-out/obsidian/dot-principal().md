@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[Ent]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

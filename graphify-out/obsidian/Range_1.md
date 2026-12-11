@@ -42,7 +42,7 @@ tags:
 - [[bytes_2]] - `defines` [EXTRACTED]
 - [[pair_3]] - `references` [EXTRACTED]
 - [[pieces_10]] - `defines` [EXTRACTED]
-- [[size_t_54]] - `references` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[size_t_55]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

@@ -30,7 +30,7 @@ Where its members come from:
 - [[p_2]] - code - include/fieldgeom/brep/brick_fine.h
 - [[parts_2]] - code - include/fieldgeom/brep/brick_fine.h
 - [[second_look()]] - code - include/fieldgeom/brep/brick_fine.h
-- [[uint32_t_24]] - code
+- [[uint32_t_28]] - code
 
 ## Live Query (requires Dataview plugin)
 

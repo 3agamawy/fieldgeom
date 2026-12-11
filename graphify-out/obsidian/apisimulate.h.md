@@ -139,7 +139,7 @@ Opening comment:
 
 ## Connections
 - [[BallNoseTool]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[MotionScore]] - `contains` [EXTRACTED]
 - [[Motions]] - `contains` [EXTRACTED]
 - [[PlacedScene]] - `contains` [EXTRACTED]
@@ -151,7 +151,7 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulator.h_1]] - `imports` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 204"
+community: "Community 47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_47
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,629 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,632 lines
 
 Recent commits:
 
+- 2026-12-10 · `96a9aa885` · docs: the reports of P6 and of the viewer's marks (P4)
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
-- 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
-- and 10 earlier
+- and 11 earlier
 
 ### Full text
 
@@ -615,6 +615,9 @@ gets an entry in the instance table (section 9).
   places are listed in the P6 report, as the brief decides.
 - Every occurrence is also a node of its own, so the viewer can evaluate, mesh and show one part
   without its neighbours.
+- At a point the reference asks the part whose box is nearest, and then only those whose box is not
+  certainly farther than what it found (since P6, `src/eval/reference.cpp`, decision G56). No bit of
+  an answer changes by it: `EvalOptions::every_solid` asks them all, for the test.
 
 As built in step 2 (`api::Scene`, `include/fieldgeom/api/scene.h`): an import becomes one field.
 Each solid is one `FaceSet` node, stored once. A part is the union of its solids, a component is
@@ -1685,4 +1688,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_204
+#graphify/document #graphify/EXTRACTED #community/Community_47

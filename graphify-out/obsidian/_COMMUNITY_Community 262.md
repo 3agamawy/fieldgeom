@@ -19,12 +19,12 @@ Where its members come from:
 - [[Seen_1]] - code - tests/api_test.cpp
 - [[TestImporter]] - code - tests/api_test.cpp
 - [[atomic]] - code
-- [[cancelled_2]] - code - tests/api_test.cpp
+- [[cancelled_1]] - code - tests/api_test.cpp
 - [[finished]] - code - tests/api_test.cpp
 - [[ioImporter]] - code
 - [[promise]] - code
 - [[seen__1]] - code - tests/api_test.cpp
-- [[shared_ptr_23]] - code
+- [[shared_ptr_22]] - code
 - [[started]] - code - tests/api_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes

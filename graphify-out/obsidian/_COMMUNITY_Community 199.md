@@ -46,7 +46,7 @@ Where its members come from:
 - [[drop_context()]] - code - tools/gen_step_fixtures.py
 - [[end_patch()]] - code - tools/gen_step_fixtures.py
 - [[extrusion()]] - code - tools/gen_step_fixtures.py
-- [[main()_2]] - code - tools/gen_step_fixtures.py
+- [[main()_3]] - code - tools/gen_step_fixtures.py
 - [[no_part()]] - code - tools/gen_step_fixtures.py
 - [[overlapping_boxes_solid()]] - code - tools/gen_step_fixtures.py
 - [[rational_curve()]] - code - tools/gen_step_fixtures.py
@@ -78,7 +78,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[main()_2]] - degree 7, connects to 3 communities
+- [[main()_3]] - degree 7, connects to 3 communities
 - [[write_parts()]] - degree 47, connects to 2 communities
 - [[write_assembly()]] - degree 14, connects to 2 communities
 - [[Out]] - degree 5, connects to 2 communities

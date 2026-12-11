@@ -642,15 +642,15 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_5]] - `imports` [EXTRACTED]
+- [[Fingerprint_4]] - `imports` [EXTRACTED]
 - [[TEST()_8]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any()]] - `contains` [EXTRACTED]
-- [[any_place()_1]] - `contains` [EXTRACTED]
+- [[any_place()]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[code_of()_1]] - `contains` [EXTRACTED]
+- [[code_of()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
@@ -660,7 +660,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[set_9]] - `imports` [EXTRACTED]
 - [[stretched()]] - `contains` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

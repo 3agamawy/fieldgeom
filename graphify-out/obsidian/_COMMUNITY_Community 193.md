@@ -17,10 +17,10 @@ Where its members come from:
 - [[Curve_9]] - code
 - [[Edge_7]] - code
 - [[Found_1]] - code - tests/spline_test.cpp
-- [[Model_16]] - code
+- [[Model_15]] - code
 - [[curve_10]] - code - tests/spline_test.cpp
 - [[edge_8]] - code - tests/spline_test.cpp
-- [[model_17]] - code - tests/spline_test.cpp
+- [[model_16]] - code - tests/spline_test.cpp
 - [[one_edge()]] - code - tests/spline_test.cpp
 - [[one_spline_edge()]] - code - tests/spline_test.cpp
 

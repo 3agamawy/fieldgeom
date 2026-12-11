@@ -29,7 +29,7 @@ Where its members come from:
 - [[PatchRay]] - code - src/brep/patch_ray.cpp
 - [[Unsure]] - code - src/brep/patch_ray.cpp
 - [[at_11]] - code - include/fieldgeom/brep/patch.h
-- [[budget__3]] - code - src/brep/patch_ray.cpp
+- [[budget__2]] - code - src/brep/patch_ray.cpp
 - [[depth_1]] - code - src/brep/patch_ray.cpp
 - [[err__1]] - code - src/brep/patch_ray.cpp
 - [[in_3]] - code - include/fieldgeom/brep/patch.h
@@ -42,12 +42,12 @@ Where its members come from:
 - [[s1]] - code - src/brep/patch_ray.cpp
 - [[side_10]] - code - include/fieldgeom/brep/patch.h
 - [[size__2]] - code - src/brep/patch_ray.cpp
-- [[size_t_13]] - code
+- [[size_t_14]] - code
 - [[t_1]] - code - include/fieldgeom/brep/patch.h
 - [[t0_1]] - code - src/brep/patch_ray.cpp
 - [[t1_1]] - code - src/brep/patch_ray.cpp
 - [[up_]] - code - src/brep/patch_ray.cpp
-- [[vector_33]] - code
+- [[vector_37]] - code
 - [[way_]] - code - src/brep/patch_ray.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -58,13 +58,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 373]]
+- 4 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 56]]
 - 3 edges to [[_COMMUNITY_Community 301]]
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 
 ## Top bridge nodes
 - [[PatchCrossing]] - degree 12, connects to 4 communities

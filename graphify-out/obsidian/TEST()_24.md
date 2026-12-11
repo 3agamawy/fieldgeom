@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L160"
+community: "Community 34"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_34
 ---
 
 # TEST()
@@ -14,47 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:180](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
-- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:204): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
-- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:268): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
-- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:283): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
-- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:330): One solid used twice is one resource, two leaves and two placements.
-- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:357): ------------------------------------------------------------------- what is refused
-- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:383): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
-- [`SolidLeaf.AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:440): The witness check completes a result only on the side the point is known to be on (ARCHITECTURE 6.2). Next to a face that is not evaluated the side is not known, and a surface point found elsewhere then says only how far the surface is at most. Calling that certified gave answers like "0, give or take 39.5 mm, certified" on a public propeller file (found after part 2d).
-- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:488): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
+- [`CurveEdges.EveryFaceWithSuchEdgesIsEvaluated`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180): ------------------------------------------------------------------------- preparation
+- [`CurveEdges.InTrimAgreesWithTheSlowTestOrCannotTell`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:204): ----------------------------------------------------------------------------- criterion 31
+- [`CurveEdges.SideAndDistanceAgreeWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:305): ----------------------------------------------------------------------------- criterion 32
+- [`CurveEdges.AJointOnAPathsPlaneIsCountedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:466): The planes through the middle of a model, along its axes, pass through the joints between the pieces of its curves: the cross hole's fitted curves have joints at y = 3 and y = -3 on the plane z = 0, and an arc written as a B-spline curve has one every quarter turn. A path in such a plane meets a curve exactly at a joint, and both pieces that meet there report it. Found after part 2d (A9): the answer was then certain but up to 2.5 mm wide.
+- [`CurveEdges.ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:507)
+- [`CurveEdges.QueryTimeWithSuchEdgesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:625): --------------------------------------------------------------- reported, without a gate What a query costs on a model whose edges are B-spline curves, against the same model with its lines and circles.
 <!-- context:end -->
 
 ## Connections
-- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
-- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
-- [[AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown]] - `references` [EXTRACTED]
-- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
-- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
-- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
-- [[SolidLeaf]] - `references` [EXTRACTED]
+- [[ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy]] - `references` [EXTRACTED]
+- [[AJointOnAPathsPlaneIsCountedOnce]] - `references` [EXTRACTED]
+- [[CurveEdges]] - `references` [EXTRACTED]
+- [[EveryFaceWithSuchEdgesIsEvaluated]] - `references` [EXTRACTED]
+- [[InTrimAgreesWithTheSlowTestOrCannotTell]] - `references` [EXTRACTED]
+- [[QueryTimeWithSuchEdgesIsReported]] - `references` [EXTRACTED]
+- [[SideAndDistanceAgreeWithTheTwin]] - `references` [EXTRACTED]
+- [[as_splines()]] - `calls` [EXTRACTED]
+- [[ask_refused()]] - `calls` [EXTRACTED]
+- [[at()_4]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[both()_1]] - `calls` [EXTRACTED]
-- [[code_of()_1]] - `calls` [INFERRED]
-- [[compare()_1]] - `calls` [EXTRACTED]
-- [[cylinder_at()]] - `calls` [INFERRED]
+- [[cases()_1]] - `calls` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
+- [[face_loops()]] - `calls` [INFERRED]
+- [[faces_of()]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
+- [[half_width()_1]] - `calls` [EXTRACTED]
+- [[has()_2]] - `calls` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[load()_2]] - `calls` [EXTRACTED]
-- [[moved()_2]] - `calls` [INFERRED]
-- [[only()]] - `calls` [EXTRACTED]
-- [[place()_2]] - `calls` [EXTRACTED]
-- [[placed()_2]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[nearest_face()]] - `calls` [INFERRED]
+- [[on_twin_surface()]] - `calls` [INFERRED]
+- [[plain_field()]] - `calls` [INFERRED]
 - [[solid_points()]] - `calls` [INFERRED]
-- [[with_unevaluated_splines()]] - `calls` [INFERRED]
+- [[surface_point()]] - `calls` [INFERRED]
+- [[to_boundary()]] - `calls` [INFERRED]
+- [[twin_of()]] - `calls` [INFERRED]
+- [[winding()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_34

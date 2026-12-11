@@ -37,7 +37,7 @@ struct Tally {
 - [[points_3]] - `defines` [EXTRACTED]
 - [[redone]] - `defines` [EXTRACTED]
 - [[report()_1]] - `references` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
+- [[size_t_48]] - `references` [EXTRACTED]
 - [[unknown_2]] - `defines` [EXTRACTED]
 - [[used]] - `defines` [EXTRACTED]
 - [[worst_bound]] - `defines` [EXTRACTED]

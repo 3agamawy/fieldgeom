@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 137"
-location: "L41"
+community: "Community 115"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_115
 ---
 
 # what
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[src/api/simulator.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:41)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:58)
 
 ```cpp
-    std::uint32_t what = 0;
+  std::string what;    // what failed; empty when ok
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stands]] - `defines` [EXTRACTED]
+- [[Status]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_115

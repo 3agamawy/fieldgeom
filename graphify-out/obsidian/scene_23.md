@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 46"
-location: "L36"
+community: "Community 40"
+location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_40
 ---
 
 # scene
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:36)
+in [[engine.cpp]] · [src/api/engine.cpp:341](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:341)
 
 ```cpp
-  std::shared_ptr<const fg::api::Scene> scene;
+  std::shared_ptr<const Scene> scene;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Drawn]] - `defines` [EXTRACTED]
-- [[TEST()_25]] - `calls` [EXTRACTED]
-- [[draw()_2]] - `calls` [EXTRACTED]
+- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_40

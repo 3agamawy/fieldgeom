@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 39
 ---
 
 # Community 177
 
-**Members:** 38 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,19 +22,20 @@ Where its members come from:
 - [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - code
 - [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - code
 - [[Loop_3]] - code
-- [[Model_13]] - code
+- [[Model_12]] - code
 - [[Profile]] - code - tests/shell_test.cpp
 - [[Side_3]] - code - tests/shell_test.cpp
-- [[TEST()_10]] - code - tests/shell_test.cpp
+- [[TEST()_12]] - code - tests/shell_test.cpp
 - [[Touching]] - code - tests/shell_test.cpp
 - [[along()_1]] - code - tests/shell_test.cpp
 - [[arc_frame()]] - code - tests/shell_test.cpp
 - [[at_13]] - code - tests/shell_test.cpp
-- [[centre_1]] - code - tests/shell_test.cpp
+- [[centre]] - code - tests/shell_test.cpp
 - [[corners_2]] - code - tests/shell_test.cpp
 - [[draw_out()]] - code - tests/shell_test.cpp
 - [[drawn_out()]] - code - tests/shell_test.cpp
 - [[from_1]] - code - tests/shell_test.cpp
+- [[function_3]] - code
 - [[in_box()]] - code - tests/shell_test.cpp
 - [[in_disc()]] - code - tests/shell_test.cpp
 - [[in_plane()_1]] - code - tests/shell_test.cpp
@@ -50,8 +51,8 @@ Where its members come from:
 - [[to_1]] - code - tests/shell_test.cpp
 - [[touching()]] - code - tests/shell_test.cpp
 - [[turn()]] - code - tests/shell_test.cpp
-- [[uint32_t_21]] - code
-- [[vector_39]] - code
+- [[uint32_t_25]] - code
+- [[vector_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,15 +63,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 373]]
+- 5 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[TEST()_10]] - degree 18, connects to 4 communities
-- [[Profile]] - degree 16, connects to 3 communities
+- [[TEST()_12]] - degree 18, connects to 4 communities
+- [[Profile]] - degree 16, connects to 2 communities
 - [[Side_3]] - degree 11, connects to 2 communities
 - [[arc_frame()]] - degree 8, connects to 2 communities
 - [[Touching]] - degree 7, connects to 2 communities

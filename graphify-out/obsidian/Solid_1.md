@@ -30,13 +30,13 @@ tags:
 ## Connections
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
-- [[FaceSet_4]] - `references` [EXTRACTED]
+- [[FaceSet_3]] - `references` [EXTRACTED]
 - [[Simulator]] - `contains` [EXTRACTED]
 - [[bricks_1]] - `defines` [EXTRACTED]
 - [[cards]] - `defines` [EXTRACTED]
-- [[set_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[set_1]] - `defines` [EXTRACTED]
+- [[shared_ptr_6]] - `references` [EXTRACTED]
 - [[slack_1]] - `defines` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

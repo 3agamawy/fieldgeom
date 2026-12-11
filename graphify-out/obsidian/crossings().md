@@ -32,6 +32,6 @@ std::size_t crossings(const JsonValue& view) {
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_42]] - `references` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 245"
-location: "L48"
+community: "Community 278"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_278
 ---
 
 # before
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:48)
+in [[table.cpp]] · [src/boundary/table.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:39)
 
 ```cpp
-  std::uint32_t before, after;
+    std::unordered_map<std::string, T> before;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side]] - `defines` [EXTRACTED]
+- [[Kept]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_278

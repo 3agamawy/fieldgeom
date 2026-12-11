@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 159"
+community: "Community 147"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_147
 ---
 
 # abs_of()
@@ -38,4 +38,4 @@ FG_HOT float abs_of(float a) { return a < 0.0F ? -a : a; }
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[stduint32_t cell_on()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_147

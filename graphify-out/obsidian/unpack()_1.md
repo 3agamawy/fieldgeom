@@ -34,7 +34,7 @@ Unpacked unpack(const std::string& bytes) {
 ## Connections
 - [[dot-result()_2]] - `calls` [EXTRACTED]
 - [[Unpacked]] - `references` [EXTRACTED]
-- [[parse()]] - `calls` [EXTRACTED]
+- [[parse()_1]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 - [[string_91]] - `references` [EXTRACTED]
 

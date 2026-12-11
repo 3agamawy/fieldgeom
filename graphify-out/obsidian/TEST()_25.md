@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 46"
-location: "L196"
+community: "Community 354"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_354
 ---
 
 # TEST()
@@ -14,40 +14,47 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:196](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:196)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Mesh.TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:196): Criterion 39, on the two shapes it names and on the smallest one.
-- [`Mesh.TheDemoBlockEnclosesItsVolume`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:226): Sizes that can be worked out by hand: 60 x 40 x 20, two holes of 8, a pocket 30 x 16 x 4.
-- [`Mesh.NormalsPointOutOfTheMaterial`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:234): Normals point out of the material: a short step along one is outside, against it inside.
-- [`Mesh.ATriangleCarriesTheFaceItLiesOn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:249): Where one face runs smoothly into the next there is no edge for the triangles to follow. They are cut there, so that a face has its own colour up to its end and not beyond.
-- [`Mesh.TheSameWhateverTheNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:280)
-- [`Mesh.AHopelessShapeEndsAndClaimsNothingWrong`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:290): A shape 123 km long with a ball of 1.3 mm in it: what cannot be resolved must not hang, and must not be claimed.
-- [`Mesh.AShapeWithoutAnEndHasNoSurfaceAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:297)
-- [`Mesh.TheBarNeverGoesBackAndPicturesChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:319)
-- [`Mesh.TheBarMovesWherePointsThatTakeLongLieTogether`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:387)
+- [`Patch.ASurfaceInPatchesIsTheSurfaceOfTheDefinition`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
+- [`Patch.TheNearestPointOfASheetAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:208)
+- [`Patch.ASmallFaceGetsFewPiecesHoweverItsParameterRuns`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:269): A face whose parameter crawls at one end and races at the other, as on a blend, wants many pieces before their second derivatives change little. When it is small against its solid it gets about as many as its share, and those still make up all of it.
+- [`Patch.ASolidWithAWavyTopAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:433)
+- [`Patch.TheCrossingsOfARayAreCountedAndCertain`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:507): The crossings of a ray with a wavy surface, against the places where the ray passes through its height, looked for in many small steps.
+- [`Patch.TheTopOfADomeDoesNotGuessASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:589): A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small tip. The surface shrinks to a point there and has no normal of its own. From inside, the bottom of the dimple is the nearest place for everything near the axis.
+- [`Patch.ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:763): The block's wavy top dips through its bottom. Below the bottom the surface is inside out.
+- [`Patch.ExactSolidsThatOverlapOrTouchThemselvesAreFoundWhenEverySolidIsChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:865): The overlap check on every solid (plans/P6.md, item 4): solids with exact faces alone that overlap or touch themselves are found when every solid is checked, as the default does, and not when only solids with freeform faces are, the way before.
+- [`Patch.PiecesThatOverlapAreOneBody`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:899): Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
+- [`FreeformTwin.GivesTheDistancesOfTheExactSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1188): A solid is written again with freeform surfaces, all of them or half of them, and must give the same distances as with its exact ones.
 <!-- context:end -->
 
 ## Connections
-- [[AHopelessShapeEndsAndClaimsNothingWrong]] - `references` [EXTRACTED]
-- [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - `references` [EXTRACTED]
-- [[ATriangleCarriesTheFaceItLiesOn]] - `references` [EXTRACTED]
-- [[Mesh_1]] - `references` [EXTRACTED]
-- [[NormalsPointOutOfTheMaterial]] - `references` [EXTRACTED]
-- [[TheBarMovesWherePointsThatTakeLongLieTogether]] - `references` [EXTRACTED]
-- [[TheBarNeverGoesBackAndPicturesChangeNothing]] - `references` [EXTRACTED]
-- [[TheDemoBlockEnclosesItsVolume]] - `references` [EXTRACTED]
-- [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - `references` [EXTRACTED]
-- [[TheSameWhateverTheNumberOfThreads]] - `references` [EXTRACTED]
-- [[draw()_2]] - `calls` [EXTRACTED]
-- [[farthest_drawn_point()]] - `calls` [EXTRACTED]
-- [[farthest_true_point()]] - `calls` [EXTRACTED]
-- [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[open_sides()]] - `calls` [EXTRACTED]
-- [[scene_23]] - `calls` [EXTRACTED]
-- [[shape()_2]] - `calls` [EXTRACTED]
-- [[triangle()_1]] - `calls` [EXTRACTED]
-- [[volume()]] - `calls` [EXTRACTED]
+- [[dot-total()]] - `calls` [INFERRED]
+- [[ASmallFaceGetsFewPiecesHoweverItsParameterRuns]] - `references` [EXTRACTED]
+- [[ASolidWithAWavyTopAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - `references` [EXTRACTED]
+- [[ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide]] - `references` [EXTRACTED]
+- [[ExactSolidsThatOverlapOrTouchThemselvesAreFoundWhenEverySolidIsChecked]] - `references` [EXTRACTED]
+- [[Patch_7]] - `references` [EXTRACTED]
+- [[PiecesThatOverlapAreOneBody]] - `references` [EXTRACTED]
+- [[TheCrossingsOfARayAreCountedAndCertain]] - `references` [EXTRACTED]
+- [[TheNearestPointOfASheetAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[TheTopOfADomeDoesNotGuessASide]] - `references` [EXTRACTED]
+- [[above()]] - `calls` [INFERRED]
+- [[alone()]] - `calls` [EXTRACTED]
+- [[area()]] - `calls` [INFERRED]
+- [[brute()]] - `calls` [EXTRACTED]
+- [[by_definition()]] - `calls` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
+- [[expect_body()]] - `calls` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[height_1]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[patch_test.cpp]] - `contains` [EXTRACTED]
+- [[sheet()]] - `calls` [EXTRACTED]
+- [[two_boxes()]] - `calls` [EXTRACTED]
+- [[wavy_block()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_354

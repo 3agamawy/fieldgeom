@@ -29,7 +29,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:141](vscode://file/C:/Users/3agam
 - [[Graph]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Resources]] - `references` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[Resources_1]] - `references` [EXTRACTED]
+- [[vector_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

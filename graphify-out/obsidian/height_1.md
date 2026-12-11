@@ -25,6 +25,6 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1377](vscode://file/C:/User
 
 ## Connections
 - [[Frustum]] - `defines` [EXTRACTED]
-- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_25]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_242

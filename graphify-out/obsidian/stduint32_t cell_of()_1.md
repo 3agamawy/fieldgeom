@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 288"
 location: "L779"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_288
 ---
 
 # std::uint32_t cell_of()
@@ -34,4 +34,4 @@ FG_HOT std::uint32_t cell_of(const View& v, const Point& p) {
 - [[View_1]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_288

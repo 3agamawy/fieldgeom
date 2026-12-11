@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/RUNBOOK.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md) · 116 lines
+File [docs/RUNBOOK.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md) · 117 lines
 
 Recent commits:
 
+- 2026-12-10 · `96a9aa885` · docs: the reports of P6 and of the viewer's marks (P4)
 - 2026-12-10 · `408a338ec` · docs: the overlap check's load times, measured again on a quiet computer
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
@@ -108,8 +109,9 @@ Both go after `start_viewer.bat`, as `--listen` does.
 
 Dragging turns the part, the wheel zooms, the right mouse button moves it.
 
-Parts with freeform (B-spline) faces work, and their solid and cuts are slow: the processor computes
-them. Everything that runs long has a Cancel button. Clicks work without the solid.
+Parts with freeform (B-spline) faces work too. Where the GPU cannot decide, as close to some of
+their edges, the processor answers, and that is slow. Everything that runs long has a Cancel button.
+Clicks work without the solid.
 
 ##### Build it
 

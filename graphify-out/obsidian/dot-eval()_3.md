@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
 community: "Community 54"
-location: "L79"
+location: "L82"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Evaluator::eval` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:79)
+`fg::eval::Evaluator::eval` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:82)
 
 ```cpp
   virtual void eval(std::span<const Vec3> points, const EvalOptions& options,

@@ -30,10 +30,10 @@ struct Solid {
 - [[Shell]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[name_37]] - `defines` [EXTRACTED]
+- [[name_36]] - `defines` [EXTRACTED]
 - [[shells_3]] - `defines` [EXTRACTED]
-- [[source_9]] - `defines` [EXTRACTED]
+- [[source_11]] - `defines` [EXTRACTED]
 - [[string_110]] - `references` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
+- [[vector_120]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

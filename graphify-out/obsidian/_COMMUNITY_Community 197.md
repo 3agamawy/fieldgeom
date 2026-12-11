@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 14
 ---
 
 # Community 197
 
-**Members:** 19 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_3]] - code - tests/part21_test.cpp
-- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-report()_4]] - code - tests/part21_test.cpp
-- [[RecordingJob]] - code - tests/part21_test.cpp
-- [[all_messages()]] - code - tests/part21_test.cpp
-- [[cancel_after_]] - code - tests/part21_test.cpp
-- [[codes()_2]] - code - tests/part21_test.cpp
-- [[dump()_1]] - code - tests/part21_test.cpp
-- [[first()]] - code - tests/part21_test.cpp
-- [[fractions]] - code - tests/part21_test.cpp
-- [[many_instances()]] - code - tests/part21_test.cpp
-- [[polls_]] - code - tests/part21_test.cpp
-- [[stages]] - code - tests/part21_test.cpp
-- [[string_44]] - code
-- [[string_view_10]] - code
-- [[vector_47]] - code
-- [[vector_48]] - code
-- [[wrap()]] - code - tests/part21_test.cpp
+- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-linear()_1]] - code - include/fieldgeom/core/ivec.h
+- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[Placement]] - code - include/fieldgeom/compile/program.h
+- [[back]] - code - include/fieldgeom/compile/program.h
+- [[c_1]] - code - include/fieldgeom/core/ivec.h
+- [[g_3]] - code - include/fieldgeom/compile/program.h
+- [[identity]] - code - include/fieldgeom/compile/program.h
+- [[m_2]] - code - include/fieldgeom/core/ivec.h
+- [[stretch_2]] - code - include/fieldgeom/compile/program.h
+- [[then()]] - code - include/fieldgeom/core/ivec.h
+- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[to_local]] - code - include/fieldgeom/compile/program.h
+- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,31 +37,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 59]]
-- 7 edges to [[_COMMUNITY_Community 344]]
-- 5 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 239]]
-- 1 edge to [[_COMMUNITY_Community 241]]
-- 1 edge to [[_COMMUNITY_Community 300]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 301]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 
 ## Top bridge nodes
-- [[dot-items()]] - degree 24, connects to 17 communities
-- [[first()]] - degree 6, connects to 4 communities
-- [[codes()_2]] - degree 6, connects to 3 communities
-- [[all_messages()]] - degree 5, connects to 3 communities
-- [[dump()_1]] - degree 4, connects to 3 communities
+- [[IAffine]] - degree 14, connects to 4 communities
+- [[world_to_frame()]] - degree 6, connects to 4 communities
+- [[Placement]] - degree 9, connects to 3 communities
+- [[dot-apply()_1]] - degree 5, connects to 3 communities
+- [[then()]] - degree 4, connects to 2 communities

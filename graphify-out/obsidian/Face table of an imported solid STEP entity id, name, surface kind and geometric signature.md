@@ -20,7 +20,7 @@ tags:
 > bounding box, neighbours). Picking returns the `PatchId`, and the table turns it into what a person
 > recognizes.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1020](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1020)
+Open in VS Code: [docs/ARCHITECTURE.md:1023](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1023)
 <!-- context:end -->
 
 ## Connections

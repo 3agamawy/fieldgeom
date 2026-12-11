@@ -600,7 +600,7 @@ Opening comment:
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[sizes_of()]] - `contains` [EXTRACTED]
-- [[string_115]] - `imports` [EXTRACTED]
+- [[string_114]] - `imports` [EXTRACTED]
 - [[to_own()]] - `contains` [EXTRACTED]
 - [[to_world()]] - `contains` [EXTRACTED]
 

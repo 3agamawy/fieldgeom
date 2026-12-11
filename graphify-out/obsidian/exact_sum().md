@@ -29,7 +29,7 @@ FG_HOT float exact_sum(float a, float b, float& rest) {
 
 ## Connections
 - [[FG_HOT]] - `references` [EXTRACTED]
-- [[moved()_1]] - `calls` [EXTRACTED]
+- [[moved()_2]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

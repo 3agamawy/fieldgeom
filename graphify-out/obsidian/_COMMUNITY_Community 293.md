@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 6
 ---
 
 # Community 293
 
-**Members:** 15 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()]] - code - src/core/json_value.cpp
-- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
-- [[JsonError]] - code - include/fieldgeom/core/json_value.h
-- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValueget()]] - code - src/core/json_value.cpp
-- [[column]] - code - include/fieldgeom/core/json_value.h
-- [[line_4]] - code - include/fieldgeom/core/json_value.h
-- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
-- [[max_depth]] - code - include/fieldgeom/core/json_value.h
-- [[message]] - code - include/fieldgeom/core/json_value.h
-- [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_38]] - code
-- [[string_74]] - code
-- [[string_view_19]] - code
-- [[uint32_t_54]] - code
+- [[MemoryUse]] - code - include/fieldgeom/api/engine.h
+- [[allowed]] - code - include/fieldgeom/api/engine.h
+- [[from_4]] - code - include/fieldgeom/api/engine.h
+- [[string_75]] - code
+- [[uint64_t_27]] - code
+- [[used_4]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,15 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 189]]
 
 ## Top bridge nodes
-- [[parse_json()]] - degree 10, connects to 5 communities
-- [[JsonError]] - degree 9, connects to 2 communities
-- [[JsonLimits]] - degree 8, connects to 2 communities
-- [[JsonValueget()]] - degree 3, connects to 2 communities
-- [[string_view_19]] - degree 5, connects to 1 community
+- [[uint64_t_27]] - degree 4, connects to 3 communities
+- [[string_75]] - degree 3, connects to 2 communities
+- [[MemoryUse]] - degree 6, connects to 1 community

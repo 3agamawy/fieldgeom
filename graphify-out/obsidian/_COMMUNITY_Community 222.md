@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 11
 ---
 
 # Community 222
 
-**Members:** 21 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,19 +22,9 @@ Where its members come from:
 - [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
 - [[RefusesAFrameThatIsNotRigid]] - code
 - [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
-- [[SceneOptions]] - code - tests/scene_support.h
 - [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_13]] - code - tests/compile_test.cpp
+- [[TEST()_15]] - code - tests/compile_test.cpp
 - [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
-- [[complements]] - code - tests/scene_support.h
-- [[mt19937_64_6]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[random_frame()_2]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 178]]
-- 7 edges to [[_COMMUNITY_Community 219]]
-- 6 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 213]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 19, connects to 5 communities
-- [[random_part()]] - degree 10, connects to 3 communities
-- [[random_tree()]] - degree 10, connects to 3 communities
-- [[random_frame()_2]] - degree 6, connects to 3 communities
-- [[random_scene()]] - degree 5, connects to 3 communities
+- [[TEST()_15]] - degree 19, connects to 6 communities

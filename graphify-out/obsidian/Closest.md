@@ -40,7 +40,7 @@ struct Closest {
 - [[distance_1]] - `defines` [EXTRACTED]
 - [[error_bound_1]] - `defines` [EXTRACTED]
 - [[found_4]] - `defines` [EXTRACTED]
-- [[patch_5]] - `defines` [EXTRACTED]
+- [[patch_4]] - `defines` [EXTRACTED]
 - [[point_5]] - `defines` [EXTRACTED]
 - [[point_error]] - `defines` [EXTRACTED]
 - [[query.h]] - `contains` [EXTRACTED]

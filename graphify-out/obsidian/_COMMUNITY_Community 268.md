@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Community 268
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
-- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
-- [[bound_only]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
-- [[closed_2]] - code - include/fieldgeom/brep/face_set.h
-- [[crossing_2]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_4]] - code - include/fieldgeom/brep/face_set.h
-- [[faces_7]] - code - include/fieldgeom/brep/face_set.h
-- [[freeform_1]] - code - include/fieldgeom/brep/face_set.h
-- [[id_10]] - code - include/fieldgeom/brep/face_set.h
-- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_4]] - code - include/fieldgeom/brep/face_set.h
-- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-add()_2]] - code - bench/harness.h
+- [[dot-metric()]] - code - bench/harness.h
+- [[dot-no_accuracy()]] - code - bench/harness.h
+- [[Context_3]] - code
+- [[function_6]] - code
+- [[main()_8]] - code - bench/main.cpp
+- [[probe_model()]] - code - bench/main.cpp
+- [[string_view_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,13 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 282]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[FaceSetInfo]] - degree 17, connects to 5 communities
-- [[FaceSetinfo()]] - degree 3, connects to 1 community
+- [[dot-add()_2]] - degree 5, connects to 3 communities
+- [[probe_model()]] - degree 6, connects to 2 communities
+- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[string_view_19]] - degree 4, connects to 1 community

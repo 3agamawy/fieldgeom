@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[P6|docs/plans/P6.md]]
+> [!quote] [[plansP6|docs/plans/P6.md]]
 > **Plan: P6, hardening on real files**
 >
 > Written 2026-12-09 for unattended runs. Brief section on P6: run on all samples, report which
@@ -82,8 +82,8 @@ Open in VS Code: [docs/plans/P6.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/
 <!-- context:end -->
 
 ## Connections
-- [[P6]] - `contains` [EXTRACTED]
 - [[Rules for the run]] - `contains` [EXTRACTED]
 - [[The items]] - `contains` [EXTRACTED]
+- [[plansP6]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_274
