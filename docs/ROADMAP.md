@@ -9,10 +9,15 @@ wait for the owner's review. Phase 2 was ordered by the owner on 2026-12-11, in 
 ([DECISIONS.md](DECISIONS.md), U57). Its first milestone is built: steps #31, #32 and #33 and C1
 ([reports/PHASE_2_M1.md](reports/PHASE_2_M1.md)). Their pass marks, 146 to 167, were written by
 the writer before each step, and the owner accepted them as written on 2026-12-11
-([DECISIONS.md](DECISIONS.md), U59). With it the suite has 626 tests,
-and all pass with MSVC and with clang-cl. Nothing of that milestone runs on the GPU. The second
-milestone, C2, is started, with marks 168 to 175 ([specs/C2.md](specs/C2.md)): nothing of it is
-measured yet. Nothing of Phases 3 and 4 is started.
+([DECISIONS.md](DECISIONS.md), U59). Nothing of that milestone runs on the GPU. The second
+milestone, C2, is built too ([reports/PHASE_2_M2.md](reports/PHASE_2_M2.md)): marks 168 to 175
+([specs/C2.md](specs/C2.md)) pass. An index of the moves leaves out what cannot matter and
+changes no bit of an answer, on a workload of 500,000 cutter locations. A float32 path of a
+cut runs on the GPU, and every answer of it lies within its stated bound of the reference.
+The third milestone is started: step #34, requirements as code, is built
+([reports/STEP_34.md](reports/STEP_34.md)): marks 176 to 185
+([specs/STEP_34.md](specs/STEP_34.md)) pass, on the float64 reference. With it the suite has
+653 tests, and all pass with MSVC and with clang-cl. Nothing of Phases 3 and 4 is started.
 
 This page is the one plan of the project, in the order it is built. It holds two kinds of steps,
 and they are steps of the same plan:
@@ -50,7 +55,7 @@ Related pages: [TASKS.md](TASKS.md) (the same steps as a checklist, with the sta
 [COST_PLAN.md](COST_PLAN.md) (the build order of Phase 1), [PRODUCT_ROADMAP.md](PRODUCT_ROADMAP.md)
 (the breakdown of Phase 4 and what the earlier phases must leave in place),
 [REFERENCES.md](REFERENCES.md) (the prior art each step draws on), and [DECISIONS.md](DECISIONS.md)
-(why things are built as they are, and X1 to X8: approaches that are ruled out, so that later work
+(why things are built as they are, and X1 to X9: approaches that are ruled out, so that later work
 does not bring them back).
 
 ## All steps in order
@@ -81,7 +86,7 @@ does not bring them back).
 | **Phase 1.5** | **Three surface paths side by side, inspection and DFM** | **built, 2026-12-11: marks 94 to 141. The marks wait for the owner's review (U51)** |
 | #8 | Three surface paths side by side: today's checked triangles, Plan A and Plan B | built, 2026-12-11: all three are requests of one engine and a switch in the page, marks 94 to 100 pass, and marks 101 and 102 are measured side by side. No path is removed. The targets are open with the owner |
 | #9 | Scan read-outs by status, coverage per face | built, 2026-12-11: marks 103 to 106 pass. Certified apart from bound-only, and coverage from each face to the scan, with faces at 0% flagged |
-| #10 | Curvature on the winning leaf, crease checks by Face ID | built, 2026-12-11: marks 107 to 111 pass. Closed forms to 1.9e-16, the local evaluation to 1.2e-8, creases by record |
+| #10 | Curvature on the winning leaf, crease checks by Face ID | built, 2026-12-11: marks 107 to 111 pass. Closed forms to 1.9e-16, the local evaluation to 1.2e-8, creases by record. Extended by the owner on 2026-12-11 (U60), planned with C3: on a cut surface, the curvature where one pass wins and the crease angle at a ridge |
 | #11 | Relations between bodies, DFM queries | built, 2026-12-11: marks 112 to 117 pass. Clearance and interference, wall thickness, corner radius against a tool, reach from a direction. Geometry only |
 | #12 | Dual contouring with sharp edges from Face IDs | built, 2026-12-11: marks 118 to 121 pass. `fg mesh` puts its corners on the edges where two records meet. The display mesh is untouched |
 | #23 | Round features recognised on an imported part: holes, bores and cones | built, 2026-12-11: marks 122 to 125, with two stated gaps (no test part for a bore next to a rim and a ring of holes; the true feature lists of the public files are open) |
@@ -89,20 +94,21 @@ does not bring them back).
 | #25 | Viewer and service surface for the engine controls that exist: sizes, features with their state, undo and redo, the provenance record, the fingerprint check, datums and notes | built, 2026-12-11: marks 131 to 134 |
 | #26 | Warm re-evaluation in place when a parameter changes | built, 2026-12-11: marks 135 to 137. A change of sizes through the service took 0.0011 s against 0.053 s for the same file opened cold |
 | #27 | A "dirty, re-check needed" mark on earlier results after an edit | built, 2026-12-11: marks 138 to 141 pass. A result stays marked after an undo (U50) |
-| **Phase 2** | **Cuts, and CAM for the shop floor** | **started on 2026-12-11 on the owner's order (U57). Milestone 1 of 4 is built: marks 146 to 167, accepted by the owner on 2026-12-11 (U59). Milestone 2 is started** |
+| **Phase 2** | **Cuts, and CAM for the shop floor** | **started on 2026-12-11 on the owner's order (U57). Milestones 1 and 2 of 4 are built: marks 146 to 167, accepted by the owner on 2026-12-11 (U59), and marks 168 to 175 of C2. Milestone 3 waits for the owner's word** |
 | #31 | Stock state during sweeps and cuts, with exact against lower-bound status kept honest | built, 2026-12-11 (milestone 1): marks 153 to 158 pass. The stock is a starting shape minus its sweeps, with a state after every move. In the air an answer is exact only with a witness |
 | #32 | Frames of several bodies: explicit transforms and precision rules from machine zero to the tool | built, 2026-12-11 (milestone 1): marks 159 to 163 pass. A setup 1,000,000 mm from machine zero, turned and tilted, gives the answers of the one at machine zero within its bounds. Mixed frames are refused by name |
-| #33 | Limits of memory and time: large parts and heavy sweeps are tiled or fall back, and say so | built as a layer over any evaluator, 2026-12-11 (milestone 1): marks 164 to 167 pass, with a stand-in for the GPU. Not wired into the service, and no sweep runs on the GPU before C2 |
-| C1 | Cusp test and the tool-sweep tests | built, 2026-12-11 (milestone 1): marks 146 to 152 pass on the float64 reference. The cusp height is enclosed with a half-width of 4.7e-10 mm. The mark for the GPU moves to C2 |
-| C2 | Guaranteed interval culling for tool sweeps, 500,000 cutter locations | started, 2026-12-11: milestone 2. Marks 168 to 175, accepted by the owner as written (U59), in [specs/C2.md](specs/C2.md). Nothing of it is measured yet |
-| #34 | Requirements as code: a design carries its requirements, and one call of the engine answers each with yes, no or cannot say | planned: first in milestone 3 (U58). Built today: the checks of #11, many versions of a design in one call, and limits answered only where proven |
-| #21, first part | Derivatives of a check by each named size, carried forward through the tree | planned: milestone 3, after #34 (U58). Moved up from Phase 4. Built today: the gradient in space on every answer. No derivative by a size |
+| #33 | Limits of memory and time: large parts and heavy sweeps are tiled or fall back, and say so | built as a layer over any evaluator, 2026-12-11 (milestone 1): marks 164 to 167 pass, with a stand-in for the GPU. Since milestone 2 it is around the float32 path of a cut on the GPU (mark 174). Not wired into the service |
+| C1 | Cusp test and the tool-sweep tests | built, 2026-12-11 (milestone 1): marks 146 to 152 pass on the float64 reference. The cusp height is enclosed with a half-width of 4.7e-10 mm. The mark for the GPU is met with C2: mark 173, a half-width of 9.5e-7 mm |
+| C2 | Guaranteed interval culling for tool sweeps, 500,000 cutter locations | built, 2026-12-11 (milestone 2): marks 168 to 175 pass ([reports/PHASE_2_M2.md](reports/PHASE_2_M2.md)). On 500,000 cutter locations a point takes 93.3 µs on the float64 reference and asks 83.3 of 999,998 entries. The GPU answers 1,000,000 points in 4.53 s on a GTX 1080. The float32 path answers a block less one swept solid: any other stock is answered by the reference |
+| #34 | Requirements as code: a design carries its requirements, and one call of the engine answers each with yes, no or cannot say | **built** on 2026-12-11, marks 176 to 185 ([reports/STEP_34.md](reports/STEP_34.md)): seven kinds, from the API, Python, `fg require` and the service. One call on the test plate takes 13.20 s on the float64 reference. No page, nothing on the GPU |
+| #34, second part | Three kinds of requirement proven everywhere, from the design's own exact faces: corner radius, feature state, pocket depth. A file can ask for that proof | planned: before the first part of #21 (U62). Marks 186 to 193 are confirmed (U63, [specs/STEP_34.md](specs/STEP_34.md)). Built today: the three kinds proven at points |
+| #21, first part | Derivatives of a check by each named size, carried forward through the tree | planned: milestone 3, after #34 (U58). Moved up from Phase 4. Built today: the gradient in space on every answer. No derivative by a size. Since U60 it also covers the numbers of a toolpath: cutter location, stepover, tool radius. First order only (X9) |
 | #35 | Fillet, chamfer and shell as exact features of a design | planned: milestone 3 (U58). A slice of M7 moved up. Built today: rounded shapes by `offset`, which are bound-only in most places and slow |
 | #20, second part | An authoring vocabulary in the style language models write most, over the same shape file | planned: milestone 3, after #35 (U58). Moved up from Phase 3. Built today: `shapes.py` (#20, first part) |
-| C3 | Cut playback, 3-axis and 3+2 | planned: milestone 3. The spec with draft marks is written ([specs/C3.md](specs/C3.md)). B10 was answered on 2026-12-11, and the first G-code is that of the Mazatrol 640M control (U59) |
-| C4 | Simple toolpath generators | planned: milestone 3 |
+| C3 | Cut playback, 3-axis and 3+2 | planned: milestone 3. The spec with draft marks is written ([specs/C3.md](specs/C3.md)). B10 was answered on 2026-12-11, and the first G-code is that of the Mazatrol 640M control (U59). Added by the owner the same day (U60): playback with no rebuild of the index, a refresh of only what changed, the gradient on the GPU, and the maps of deviation and scallop height |
+| C4 | Simple toolpath generators | planned: milestone 3. The stepover comes from a target cusp height and the curvature of the nominal design surface (#10; U60) |
 | #15 | Cutter offsets by support functions | planned: milestone 3 |
-| #16 | Integrals with bounds, and cutter engagement from 1D rays and arcs | planned: milestone 3. Named again by the owner on 2026-12-11 (U56) |
+| #16 | Integrals with bounds, and cutter engagement from 1D rays and arcs | planned: milestone 3. Named again by the owner on 2026-12-11 (U56). With it since U60: roughness `Ra` and `Rz` along a line and over a patch, with interval bounds, asked when wanted |
 | #29 | A trigonometry of the engine's own: the same bits and the same fingerprint on every operating system | planned: milestone 3 (U55). Today: 2 of 32 stored results have bits of their own on Linux |
 | #30 | One panel for both kinds of part: an imported part lists the sizes of its recognised features as a design does | planned: milestone 3 (U55). Built today: named sizes on a design, and resize, move and remove on an import, in two panels |
 | Gate G1 | Thesis check: the GPU against the processor at equal error | planned. The work stops and reports before milestone 4, where the owner confirms the gate (U57) |
@@ -660,7 +666,20 @@ below is against a mark the writer set. Nothing of this phase has run on Linux y
 ### #10. Principal curvature on the winning leaf, and crease checks by Face ID
 
 - **Goes with:** C4 and M7.
-- **Planned / Roadmap (Modelled, not yet measured):** nothing of this step is left.
+- **Planned / Roadmap (Modelled, not yet measured):** curvature on a cut surface, added by the
+  owner on 2026-12-11 ([DECISIONS.md](DECISIONS.md), U60), strictly leaf by leaf. Today the
+  request is refused there by name. It runs with C3, in milestone 3.
+  - **Where one pass wins**, one move and one stage of the tool: the principal curvatures of
+    the swept surface in closed form. A stage moved along a straight line sweeps a surface
+    that is straight along the move: one curvature is zero, and the other is that of the
+    outline of the stage seen along the move. For a ball end it is one over its radius. Along
+    an arc (C3) a ball end sweeps a canal surface, a piece of a torus.
+  - **Where the record changes**, at a ridge between two passes: the dihedral angle of the two
+    pieces, as at the edge between two faces today. No curvature is given across a ridge.
+  - Nothing of second order is carried through the tree, and nothing of it runs on the GPU
+    (X4).
+  - Draft marks, to be confirmed before it starts: [specs/PHASE_1_5.md](specs/PHASE_1_5.md),
+    section #10.
 - **Implemented & Measured:** since 2026-12-11 the principal curvatures `k1` and `k2` are read in
   closed form on the analytic face that wins: plane, ball, cylinder, cone and torus. On a freeform
   face the second derivatives of that one face are worked out, only on demand and only at the
@@ -967,10 +986,13 @@ engagement, is step #16.
 
 1. **Specs and foundations: #31, #32, #33 and C1.** Built on 2026-12-11
    ([specs/PHASE_2_M1.md](specs/PHASE_2_M1.md), [reports/PHASE_2_M1.md](reports/PHASE_2_M1.md)).
-2. **Culling at scale: C2** ([specs/C2.md](specs/C2.md)).
+2. **Culling at scale: C2** ([specs/C2.md](specs/C2.md)). Built on 2026-12-11
+   ([reports/PHASE_2_M2.md](reports/PHASE_2_M2.md)).
 3. **Design with AI, then playback, G-code and the early CAM steps.** First the four steps the
    owner added on 2026-12-11 (U58): #34, the first part of #21, #35 and the second part of #20.
-   Then C3, C4, #15, #16, #29 and #30 ([specs/C3.md](specs/C3.md)).
+   Then C3, C4, #15, #16, #29 and #30 ([specs/C3.md](specs/C3.md)). On 2026-12-11 the owner
+   set what C3, C4, #16 and the first part of #21 hold, and extended #10 to cut surfaces,
+   which runs with C3 (U60). Nothing moved in the order.
 4. **The gate, and the measured tool: Gate G1, then #13 and #14.** The work stops and reports
    before this milestone, so that the owner confirms the gate and gives the presetter's files.
 
@@ -1014,8 +1036,11 @@ have corner radii.
   - **Leaving moves out changes no bit**: 1,000 points and 1,000 boxes on a cube with 60 moves,
     0 answers differ, and 3.6 of the 60 moves were asked for each point.
 - **Planned / Roadmap (Modelled, not yet measured):**
-  - **The spatial cache** that keeps a list of leaves for each cell, prunes it, and records the
-    first move that may have reached the cell: C2. Today every move's box is looked at.
+  - **The spatial cache** that keeps a list of leaves for each cell and prunes it. C2 built
+    the index of the moves another way: a tree of rounded boxes, which also gives the first
+    move that may have reached a region ([reports/PHASE_2_M2.md](reports/PHASE_2_M2.md)).
+    Lists of moves for each cell of space are left for later ([DECISIONS.md](DECISIONS.md),
+    G106).
   - **Where the status goes.** The deviation map, the flags for gouges and collisions, the
     engagement and the first-cut move of C3 each say whether they rest on an exact value or on a
     bound. The answers they will be made from exist. The map and the flags do not.
@@ -1056,18 +1081,22 @@ have corner radii.
     float64 before any float32 number is squared, and the same part 2,000 mm away gives 0 of
     46,000 points outside the bound.
 - **Planned / Roadmap (Modelled, not yet measured):**
-  - **The float32 rules for sweeps on the GPU**: a coordinate reaches float32 only in the local
-    frame of a brick or of the tool. That meets sweeps with C2. Nothing of this step runs on the
-    GPU.
+  - **The frames of a setup together with the float32 path of a cut.** C2 built the float32
+    rule for sweeps on the GPU: a place is held as two float32 numbers from a centre, so a
+    point and a move near it are subtracted with nothing lost
+    ([reports/PHASE_2_M2.md](reports/PHASE_2_M2.md)). That path takes points in the frame of
+    the cut. It is not tested with a far or a tilted setup yet.
   - **The tool's gauge length and the machine's own axes** as frames, with C3 and #13.
   - **Poses that are ranges** (`pose_range`, section 8), with M4.
 - **Where it stands in the order:** second in Phase 2, in milestone 1. The mark proposed for the
-  cusp on the GPU, 50 nm, is a mark on float32 numbers in a local frame, and it is set with C2.
+  cusp on the GPU, 50 nm, is a mark on float32 numbers in a local frame. It is mark 173 of C2,
+  and it is met.
 - **Open (our note):** the travel the marks must cover and the rotary axes come from the owner's
   machine. The marks reach 1,000,000 mm to show how the bound grows, which is far beyond any
   machine. The allowance of the simulations for tool motions, 0.001 mm at 100 mm (G20), is 20
   times the 50 nm proposed for the cusp on the GPU (arithmetic): the float64 path of this step
-  needs no such allowance, and what the GPU needs is settled with C2.
+  needs no such allowance. The float32 path of C2 states its own bound for every answer: at most
+  1.7e-5 mm on the workload of C2.
 
 ### #33. GPU memory and time limits: large parts and heavy sweeps are tiled or fall back, and say so
 
@@ -1093,12 +1122,18 @@ have corner radii.
   again in that job. Measured on 600 points of a stock with a sweep of 2,000 moves: 12 tiles of
   50 points give the bits of the whole run, 0 differ; planted faults at three places are each
   reported and 0 wrong answers leave. **The fast evaluator of these tests is a stand-in that can
-  be made to fail.** No sweep runs on the GPU, and the layer is not wired into the jobs of the
-  service.
+  be made to fail.** The layer is not wired into the jobs of the service.
+- **Implemented & Measured (2026-12-11, milestone 2;
+  [reports/PHASE_2_M2.md](reports/PHASE_2_M2.md), mark 174):** the layer is around the
+  float32 path of a cut on the GPU (`process::make_float32_evaluator`). The stock of 500,000
+  cutter locations under a forced limit of memory is answered in 16 tiles of 625 points, and 0
+  answers differ from the run without tiles. Six faults planted between the GPU and the layer
+  are each reported, and 0 wrong answers leave. With no room for the lists of the moves there
+  is no engine on the GPU, and the reference answers and says why.
 - **Planned / Roadmap (Modelled, not yet measured):**
-  - **The layer over the GPU evaluator of sweeps**, with C2: what a job needs is compared with
-    what is free on the GPU, and a sweep that is too heavy is worked a block of moves or a region
-    at a time.
+  - **Tiling of the moves.** A sweep whose lists do not fit the GPU as a whole is worked a
+    block of moves or a region at a time. Today the points are tiled, and such a sweep is
+    answered by the reference.
   - **The layer in the jobs of the service**, so that the page shows the shares and the reasons
     for sweeps as it does for parts.
   - **A large part worked a region of space at a time while it is built** (P6, item 3).
@@ -1125,60 +1160,106 @@ have corner radii.
   (`fieldgeom/sweep/profile.h`). The swept field is the least distance to the tool over every
   place it takes (`fieldgeom/sweep/sweep.h`): exact outside the swept solid, an upper bound
   inside that says so. A level move is a closed form. Any other straight move is enclosed by
-  samples and chords. A sweep is a leaf of the graph.
-- **Planned / Roadmap (Modelled, not yet measured):** the float32 path on the GPU, with its mark
-  of 50 nm: C2. Arcs: C3. Tapered and barrel stages: #15.
+  samples and chords, and since milestone 2 by planes behind the stage, which is far tighter.
+  A sweep is a leaf of the graph.
+- **Implemented & Measured (2026-12-11, milestone 2; [reports/PHASE_2_M2.md](reports/PHASE_2_M2.md),
+  mark 173):** the cusp from the float32 path on the GPU. The height is enclosed in
+  [0.000623703, 0.000625610] mm above the tip, a half-width of 9.5e-7 mm against the mark of
+  50 nm (5e-5 mm), and the closed form is inside.
+- **Planned / Roadmap (Modelled, not yet measured):** arcs: C3. Tapered and barrel stages: #15.
 - **The marks** were written by the writer before the step ([specs/PHASE_2_M1.md](specs/PHASE_2_M1.md)),
   and the owner accepted them as written on 2026-12-11 (U59). [specs/C1.md](specs/C1.md) says where the build differs from
   the first text.
 
 ### C2. Guaranteed interval culling for tool sweeps
 
-- **Planned / Roadmap (Modelled, not yet measured):** culling that changes no answer. With it and
-  without it, value, gradient, patch id and status are the same bit for bit on randomised scenes.
-  The workload is synthetic: at least 500,000 cutter locations, a raster finishing pattern of a
-  ball-end tool over a smooth analytic surface on a block of 100 mm, with time and memory reported.
-  It is designed for 16 GB of memory. The float64 reference comes first, then the GPU.
-- **Implemented & Measured (milestone 1):** leaving out a move by its box changes no bit, on a
-  cube with 60 moves (mark 156). Every box is still looked at: the index that makes it scale is
-  this step.
-- **Started on 2026-12-11.** The owner accepted the draft marks as written: they are marks 168
-  to 175 of [specs/C2.md](specs/C2.md). The surface of the workload is a shallow dome, 10,000
-  points are checked with every move asked, times are reported for the GTX 1080 of the
-  development computer, and no target for time is set (U59).
+- **Goes with:** C1, #31, #32 and #33, and [ARCHITECTURE.md](ARCHITECTURE.md), sections 7.4, 8
+  and 11.
+- **Implemented & Measured (2026-12-11, milestone 2; [reports/PHASE_2_M2.md](reports/PHASE_2_M2.md),
+  marks 168 to 175 of [specs/C2.md](specs/C2.md), accepted by the owner as written, U59):**
+  - **Culling that changes no answer.** The moves have an index, a tree of rounded boxes. With
+    it and with every entry asked, value, bound, gradient, record and status are the same bits:
+    40 random scenes, 6,000 points and 6,000 boxes, 0 differ (mark 168).
+  - **The workload**: 500,000 cutter locations of a ball end in a holder, a raster over a
+    shallow dome on a block of 100 mm. The index is built in 0.737 s and takes 79.0 MB. A point
+    takes 93.3 µs on the float64 reference and asks 83.3 of the 999,998 entries. The most
+    memory taken was 539.1 MB, against the 16 GB it is designed for (mark 171).
+  - **No false cull.** At 10,000 points of the workload, each of the 9,999,147,344 entries the
+    index left out was asked by itself: 0 are nearer than the answer, 0 would be named in its
+    place (mark 169).
+  - **No missed contact.** 240 placements of a ball against the stock: the answer is the same
+    with and without the index, and every "stays clear" is proven by its bound (mark 170).
+  - **The float32 path and the GPU.** One kernel for the processor and the GPU, with outward
+    rounding. On the GPU, 10,000 points of the workload: 0 answers outside their stated bound of
+    the reference, the widest stated bound 1.717e-05 mm, and 0 answers certified that the
+    reference does not certify (mark 172). 1,000,000 points take 4.530 s on a GTX 1080.
+  - **The cusp of C1 from the float32 path on the GPU**: a half-width of 9.5e-7 mm, against a
+    mark of 50 nm (mark 173).
+  - **Limits**: under a forced limit of memory the workload is answered in 16 tiles and gives
+    the bits of the run without tiles. Planted faults are reported and no wrong answer leaves
+    (mark 174).
+  - **Both compilers** give the same bits for the reference (mark 175).
+- **Planned / Roadmap (Modelled, not yet measured):**
+  - **A stock of any shape on the float32 path.** Today it answers a block that is a box, less
+    one swept solid, and the swept solid alone. Any other stock is answered by the float64
+    reference.
+  - **A witness, a gradient and the record of the face on the GPU.** Today the GPU certifies a
+    side only from its own range, so it certifies fewer points than the reference.
+  - **Tiling of the moves**, for a sweep whose lists do not fit the GPU as a whole (#33).
+  - **The service and the viewer**: nothing of Phase 2 is in them yet.
+  - **Numbers for the RTX 5070.** Times are those of the GTX 1080 of the development computer.
+    No target for time is set (U59).
 
 ### #34. Requirements as code: the engine referees a design against what is asked of it
 
 - **Goes with:** #11, #16, #20, C3 and Q1.
 - **Added by the owner on 2026-12-11** ([DECISIONS.md](DECISIONS.md), U58), as the first of four
   steps for design with AI.
-- **Implemented & Measured (today, 2026-12-11):** the checks exist one by one: clearance and
-  interference of two bodies, wall thickness, corner radius against a tool and reach from a
-  direction (#11, [reports/PHASE_1_5.md](reports/PHASE_1_5.md)). The state of every feature is
-  worked out after an edit, for example a hole that now breaks out (P2). Many versions of a
-  design are evaluated in one call from Python ([reports/SIMULATE.md](reports/SIMULATE.md)). On
-  a stock, a limit is answered yes or no only where the bound of the value proves it, and
-  "cannot say" otherwise (#31, [reports/PHASE_2_M1.md](reports/PHASE_2_M1.md)). There is no
-  place where a design says what is asked of it, and no call that answers all of it at once.
+- **Implemented & Measured ([reports/STEP_34.md](reports/STEP_34.md), 2026-12-11):** marks 176
+  to 185 of [specs/STEP_34.md](specs/STEP_34.md).
+  - **A requirements file** stands beside the shape file, which is not touched (U59). It is
+    read strictly and written back with the same bytes. What is wrong in it is refused with
+    the name of the requirement and the reason.
+  - **Seven kinds** (U61): wall thickness, clearance to another body, corner radius against a
+    tool, reach from a direction, the state of a named feature, the depth of a pocket over its
+    width, the depth of a hole over its diameter.
+  - **One call** answers every requirement with yes, no or cannot say, each with the value, its
+    bound, the place and the record of the face there. A verdict says what it rests on:
+    proven everywhere (clearance, hole depth) or at the points that were looked at, with their
+    number and spacing (the other five). A target that is missing is answered "no target",
+    never yes.
+  - **Measured on a test plate with a hole, a pocket and a jaw beside it:** seven planted
+    violations are each answered no, by name, with the place. The plate that meets everything
+    gets seven yes. With limits at the true value, 60 of 60 answers are cannot say, and of 100
+    answers none is against the truth. 100 versions in one call give each the bytes it gives
+    alone. The same bytes come from 1, 2 and 3 threads, from MSVC and clang-cl, and from
+    Python, `fg require` and the service.
+  - **One form of verdict** (`core/verdict.h`) for designs and for cuts: the flags of C3 use it.
+  - **Time:** one call with the seven requirements takes 13.20 s at the engine's own spacing
+    (48,798 points), on the float64 reference with 2 threads. 100 versions take 77.49 s at a
+    spacing of 5 mm.
 - **Planned / Roadmap (Modelled, not yet measured):**
-  - **A requirement** is a named statement that stands with the design: a check, the faces,
-    features or bodies it applies to, and a limit. For example: this wall is at least 0.6 mm
-    thick, this opening stays open, this body keeps 0.3 mm from that one, a tool of this radius
-    reaches this pocket.
-  - **One call** answers every requirement: yes, no or cannot say, each with the value, its
-    bound, the place where it is worst and the record of the face there. A yes or a no is given
-    only where the bound proves it.
-  - **Many versions in one call:** the same requirements over a batch of versions of the design,
-    so that a program or an AI proposes variants and keeps those that pass.
-  - **One form of verdict** for designs and for cuts: the flags of C3 use it.
-  - Pass marks, to be written and confirmed before it starts: planted violations are each found
-    by name; a design that meets everything gets a yes for each, with bounds that prove it; no
-    yes and no no without such a bound; a batch of versions gives what the versions give one by
-    one; the same requirements and design give the same bytes on every run.
+  - **A second part, before the first part of #21 (U62):** corner radius, the state of a
+    feature and the depth of a pocket answered from the design's own exact faces, which
+    proves them everywhere and takes most of the corner check's time away. A requirements
+    file can ask for a proof everywhere, for a sign-off. Marks 186 to 193 are in
+    [specs/STEP_34.md](specs/STEP_34.md), confirmed by the owner on 2026-12-11 (U63).
+  - **With C3 (U62):** wall thickness and reach proven everywhere by a search over boxes,
+    points skipped where a range shows that nothing can matter, points kept between
+    versions, and lines followed on the GPU. Targets, not measurements: about 1 s a version
+    on the processor, about 0.1 s with the GPU.
+  - The list of verdicts on the page, with #30.
+  - Tolerances of a drawing as requirements, with Q4 and Q5.
+  - The same checks fast enough for a search over thousands of versions: nothing of this step
+    runs on the GPU.
+  - How each verdict changes with each size: #21, first part.
 - **Where it stands in the order:** first in milestone 3, before C3.
-- **Open (our note):** where requirements are written. The shape file is frozen at version 1
-  (#5), so they are a file of their own or a new version of the format: the owner's choice. And
-  which kinds of requirement come first.
+- **Answered on 2026-12-11 (U59):** requirements are written in a file of their own beside the
+  shape file, which stays frozen at version 1 (#5). The engine fixes no limit of its own: a
+  requirement names its limit.
+- **Answered on 2026-12-11 (U61):** seven kinds, and no page in this step.
+- **Answered on 2026-12-11 (U62):** a yes at points counts as a yes for a search and stays
+  labelled; a sign-off asks for a proof everywhere. The second part above comes before #21.
 
 ### #21, first part. Derivatives of a check by each named size, carried forward through the tree
 
@@ -1199,11 +1280,22 @@ have corner radii.
     between two values. A search can then drop a whole range of sizes at once.
   - **Where the winning piece changes** there is no single derivative. The answer says so. It is
     never an average of the two sides.
-  - First order only. Nothing of second order runs through the tree on the GPU (#10).
-  - Pass marks, to be written and confirmed before it starts: the derivative agrees with
-    differences of the float64 reference at seeded points and sizes, within a stated bound; the
-    interval encloses the derivative at every sampled size of its range; a requirement proven
-    over a range holds at every sampled size in it; a place where the winner changes is reported.
+  - **By the numbers of a toolpath as well** (the owner's word of 2026-12-11,
+    [DECISIONS.md](DECISIONS.md), U60): the first derivative of a distance on a cut stock, and of
+    each check, by a cutter location, by a stepover and by the radius of the tool. It is given
+    where one move wins and the contact is smooth. Where the move that wins changes, at a
+    ridge between two passes, the answer is flagged as a ridge with its two records. Nothing
+    is differentiated across a min or a max.
+  - First order only. A second derivative by a size or by a number of a toolpath is ruled out
+    (X9): an optimiser uses first-order methods, or builds its second-order estimate from
+    first derivatives (Gauss-Newton, L-BFGS). Nothing of second order runs through the tree
+    on the GPU (#10, X4).
+  - Draft marks, to be confirmed before it starts ([specs/STEP_21.md](specs/STEP_21.md)): the
+    derivative agrees with differences of the float64 reference at seeded points and sizes,
+    within a stated bound; the interval encloses the derivative at every sampled size of its
+    range; a requirement proven over a range holds at every sampled size in it; a place where
+    the winner changes is reported; and the same for the numbers of a toolpath on a cut
+    stock, where a ridge is flagged and never differentiated across.
 - **Where it stands in the order:** in milestone 3, right after #34.
 - **Open (our note):** it steers sizes, not structure: how many holes, or which features exist,
   still needs the search of #34. And it is local: the paper read for #21 needed another search to
@@ -1287,6 +1379,24 @@ have corner radii.
   EIA/ISO program of the Mazatrol 640M control of the owner's Variaxis 630-5X. No number for a
   gouge is fixed in the engine: every overcut is reported with its depth and its bound, and the
   limit is an input of each job.
+- **Added by the owner on 2026-12-11 ([DECISIONS.md](DECISIONS.md), U60), planned:**
+  - **Playback with no rebuild of the index.** The index of the moves is built once for a
+    program. A state "after move k" is the same tree asked with a limit on the move. An entry
+    holds its move, and a node holds the earliest move below it and is to hold the latest, so
+    a branch that has only later moves is left out whole. A seek forward, backward or anywhere
+    costs one number. Today a state is built from its moves when it is asked, which takes
+    0.74 s for 500,000 cutter locations ([reports/PHASE_2_M2.md](reports/PHASE_2_M2.md)).
+  - **Only what changed is refreshed.** Between two states, the boxes of the moves in between
+    say where the surface can have changed. Only the kept points there (#8, Plan B) and the
+    cells there (#8, Plan A) are done again. Vice and fixtures stay as they are. Tool and
+    holder are one body, moved by a frame (#32).
+  - **The gradient in space on the GPU**, for a cut stock: in closed form, from the stage and
+    the move that win, with no differences of neighbouring values. It shades the picture, and
+    it gives the GPU a witness of its own, so that it certifies more than it does today
+    ([reports/PHASE_2_M2.md](reports/PHASE_2_M2.md)).
+  - **The finish as a picture.** The map of deviation is signed, and a map of scallop height
+    stands beside it, both over the faces of the nominal part. Roughness as a certified number
+    is a query of #16.
 - **Before it starts:** the draft marks of [specs/C3.md](specs/C3.md), whether work offsets and
   a tool table are read, and the travel of the machine. Its flags use the form of verdict that
   #34 defines.
@@ -1294,7 +1404,11 @@ have corner radii.
 ### C4. Simple toolpath generators
 
 - **Planned / Roadmap (Modelled, not yet measured):** drop-cutter raster finishing and Z-level
-  roughing for 3 axes, generated on the field and shown in the playback of C3.
+  roughing for 3 axes, generated on the field and shown in the playback of C3. The stepover of
+  a finishing raster is chosen from a target cusp height and the principal curvatures `k1` and
+  `k2` of the nominal design surface under the tool (#10, built). It is the nominal surface
+  that is asked, not the stock (the owner's word of 2026-12-11, [DECISIONS.md](DECISIONS.md),
+  U60).
 
 ### #15. Cutter offsets for general cutters, by convex support functions
 
@@ -1322,6 +1436,13 @@ have corner radii.
   value; the stock field that the rays and arcs run against is the one of #31, with its status;
   and the coupling stays outside the kernel, which the build holds already (#6, marks 88 to 90:
   the layering check refuses a term of motion in the geometry modules).
+- **Added by the owner on 2026-12-11 ([DECISIONS.md](DECISIONS.md), U60), planned:** roughness
+  as a certified number, asked when wanted. `Ra` and `Rz` of a cut surface, along a line and
+  over a patch, as integrals with interval bounds, measured from the nominal surface. It is a
+  query for measuring, run on demand. The picture of the finish, the maps of deviation and of
+  scallop height, is C3's. What it gives is the roughness of the simulated geometry: what the
+  shape of the tool and the path leave. Chatter, wear and the material are not in it. Draft
+  marks: [specs/STEP_16.md](specs/STEP_16.md).
 - **Depends on:** C2 and C3 for removed stock, #31 for the stock and its status, #32 for the
   frames, and #10 for curvature.
 - **Draws on:** the divergence theorem. Sharp and Jacobson 2022 are a precedent for the scheme:
@@ -1697,8 +1818,9 @@ more than the brief or an earlier decision did, and how each point stands.
 
 ## What is ruled out
 
-Recorded in [DECISIONS.md](DECISIONS.md), X1 to X8, and summarised in
+Recorded in [DECISIONS.md](DECISIONS.md), X1 to X9, and summarised in
 [ARCHITECTURE.md](ARCHITECTURE.md), section 17: warping depth images for the live view, subtracting
 a raw fluted tool, sphere tracing made safe by a gradient at one point, Hessians through the whole
 tree, third derivatives of the field, hole checks by integrating curvature, voxel integrals with a
-smoothed step, and neural weights in the kernel.
+smoothed step, neural weights in the kernel, and second derivatives by a size of a design or by
+a number of a toolpath (X9, the owner's word of 2026-12-11).

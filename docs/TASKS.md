@@ -139,12 +139,56 @@ Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B13):
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
 from the Phase 1 list below, `COST_PLAN.md` wins.
 
-**Current state (2026-12-11, later): Phase 2 is started on your order (U57), and its first
-milestone is built: #31, #32, #33 and C1. I stopped at the end of the milestone, as your order
+**Current state (2026-12-11, night): step #34, requirements as code, is built: the first step
+of milestone 3. Marks 176 to 185 pass (`specs/STEP_34.md`, `reports/STEP_34.md`). It was
+committed and pushed with milestone 2 on your word of 2026-12-11 (U63).** A design carries a requirements file beside its shape file, with
+seven kinds of requirement (U61): wall thickness, clearance, corner radius for a tool, reach,
+the state of a feature, pocket depth over width, hole depth over diameter. One call answers
+each with yes, no or cannot say, with the value, its bound, the place and the face. On the
+test plate seven planted violations are each answered no by name, the plate that meets
+everything gets seven yes, and with limits at the true value 60 of 60 answers are cannot say.
+100 versions in one call give each the bytes it gives alone. The API, Python, `fg require`
+and the service give the same bytes. One call takes 13.20 s on the float64 reference, which
+is far from what a search over thousands of versions needs. All 653 tests pass with MSVC and
+with clang-cl, and the format check passes. **Not built:** the list of verdicts on the page
+(#30), a batch in the service, and anything of it on the GPU. **You answered two of the three
+questions of the stop (U62):** a yes at points counts as a yes for a search and stays
+labelled, and a second part of #34 comes before #21: corner radius, feature state and pocket
+depth proven everywhere from the design's own faces. **You confirmed its marks, 186 to 193
+(`specs/STEP_34.md`), and ordered the push (U63). It is being built now.**
+
+**Before that, the same evening: milestone 2 of Phase 2, C2, is built, and I stopped at
+its end, as your order says. Marks 168 to 175 pass (`specs/C2.md`, `reports/PHASE_2_M2.md`).
+Nothing of it is committed or pushed: that waits for your word.** The moves have an index, a
+tree of rounded boxes, and the answer with it is the answer of asking every move, bit for bit.
+On 500,000 cutter locations a point asks 83.3 of 999,998 entries and takes 93.3 µs on the
+float64 reference. Each of the 9,999,147,344 entries left out at 10,000 points was asked by
+itself, and 0 would have changed an answer. The same cut runs on the GPU in float32: 0 of
+10,000 answers outside their stated bound, the widest bound 1.7e-5 mm, 1,000,000 points in
+4.53 s on the GTX 1080. The cusp of C1 from the GPU has a half-width of 9.5e-7 mm, against the
+mark of 50 nm. Under a forced limit of memory the workload is answered in 16 tiles with the
+bits of the whole run. All 639 tests pass with MSVC and with clang-cl, the format check
+passes, and both compilers give the same bits. **Not built:** a stock of any shape on the
+float32 path (it answers a block less one swept solid), a witness or a gradient on the GPU,
+tiling of the moves themselves, and anything of Phase 2 in the service or the viewer. The RTX
+5070 was not run. Next is milestone 3: #34 first. Its draft marks are written
+(`specs/STEP_34.md`). Before it starts I need them confirmed, and which kinds of requirement
+come first. **The same evening you set what
+milestone 3 holds for playback, derivatives and finish (U60).** It is plan only, and no code is
+written before the marks are confirmed: C3 gets states with no rebuild of the index, a refresh
+of only what changed, the gradient on the GPU, and the maps of deviation and scallop height;
+the first part of #21 also gives first derivatives by the numbers of a toolpath, with ridges
+flagged and never crossed; second derivatives by a size or a toolpath number are ruled out
+(X9); C4 takes its stepover from the curvature of the nominal surface; #16 gets `Ra` and `Rz`
+with bounds as a query; and #10 is extended to cut surfaces, leaf by leaf. The draft marks are
+in `specs/C3.md` (k to o), `specs/STEP_21.md`, `specs/STEP_16.md` and section #10 of
+`specs/PHASE_1_5.md`.
+
+**Before that, 2026-12-11: Phase 2 was started on your order (U57), and its first
+milestone was built: #31, #32, #33 and C1. I stopped at the end of the milestone, as your order
 says. You answered the same day (U59): its marks are accepted, it is committed and pushed, and
 milestone 2, C2, is started with marks 168 to 175 (`specs/C2.md`).** Your message reached me
-from its item 4 on: items 1 to 3 did not arrive, and your "yes" to resending them came without
-their text. The marks, 146 to 167, are in `specs/PHASE_2_M1.md`, and what was measured
+from its item 4 on: items 1 to 3 did not arrive, and you said to ignore them. The marks, 146 to 167, are in `specs/PHASE_2_M1.md`, and what was measured
 is in `reports/PHASE_2_M1.md`. I wrote the marks before each step, as for Phase 1.5, and you
 accepted them as written. All of it is the float64 reference on the processor: no sweep runs on the
 GPU yet (that is C2), the layer for limits of memory and time is tested with a stand-in for the
@@ -155,8 +199,8 @@ with draft marks (`specs/C3.md`). The order of Phase 2 is yours, and confirmed: 
 is C2; milestone 3 is the four steps below, then C3, C4, #15, #16, #29 and #30; then I stop
 before Gate G1, #13 and #14.
 Tools are nominal until then. The Linux run on GitHub for the push of Phase 1.5 ended in
-success. Milestone 1 of Phase 2 was pushed on your word on 2026-12-11, and its Linux run is
-read after that push. **The same day you added four
+success. Milestone 1 of Phase 2 was pushed on your word on 2026-12-11, and its Linux run on GitHub
+ended in success. **The same day you added four
 steps for design with AI at the start of milestone 3 (U58), planned only:** requirements as code
 (#34), derivatives of a check by each size (#21, first part), fillet, chamfer and shell as exact
 features (#35), and an authoring vocabulary the models already know (#20, second part).
@@ -212,8 +256,10 @@ mark on results that an edit made stale.
   It was pushed on your word on 2026-12-11, and you ordered Phase 2 the same day (U57)
 - [x] Phase 2, milestone 1: marks 146 to 167 accepted as written on 2026-12-11, and your word to
   commit and push it given (U59)
-- [!] Items 1 to 3 of your order for Phase 2: the message reached me from item 4 on (U57), and
-  your "yes" to resending them came without their text (U59). I carry on without them
+- [x] Items 1 to 3 of your order for Phase 2: the message reached me from item 4 on (U57). You
+  said "ignore 1-3" on 2026-12-11 (U59): nothing waits for them
+- [x] Where the requirements of a design are written (#34): a file of their own beside the shape
+  file, on your word of 2026-12-11 (U59)
 - [x] My readings of that order (U57): confirmed on 2026-12-11 (U59): the order of the steps,
   #17 after #14, a stop after each milestone, marks written by me and reviewed by you
 - [x] Before C2 (milestone 2): answered on 2026-12-11 (U59). The marks are 168 to 175, the
@@ -231,8 +277,13 @@ mark on results that an edit made stale.
   the machine and hold no figure for the travel (U59). To be read from the control's stroke
   limits or the maker's data sheet, and shown to you before C3. #33: how much memory and how
   long a job may take, for each kind of job: not answered, they stay inputs of a job
-- [!] Before #34: which kinds of requirement are built first. You put it off on 2026-12-11,
-  because their limits vary with material, tooling and conditions (U59)
+- [x] Before #34: which kinds of requirement are built first. Answered on 2026-12-11 (U61):
+  seven kinds, and no page in this step
+- [x] After #34: does a yes that is proven at the points looked at count as a yes, and are
+  the checks made faster before #21? Answered on 2026-12-11 (U62): yes for a search, labelled;
+  a sign-off asks for a proof everywhere; a second part of #34 comes before #21
+- [x] Before the second part of #34: its marks, 186 to 193 (`specs/STEP_34.md`). Confirmed on
+  2026-12-11 (U63)
 - [!] Step #8, the targets (B17): how fast an edit must reach the picture, how much memory is too
   much, and which of the three paths the page starts with. All three stay either way (U41)
 - [!] Whether the engine gets a trigonometry of its own, so that every part has the same bits on
@@ -424,37 +475,56 @@ with a stop and a report after each (U57). Tools are nominal until milestone 4.
   machine zero over fixture and stock to a tilted work frame. Mixed frames are refused by name
 - [x] #33. Limits of memory and time: marks 164 to 167, as a layer over any evaluator, tested
   with a stand-in for the GPU
-  - [ ] under the GPU evaluator of sweeps (with C2), and in the jobs of the service
+  - [x] around the float32 path of a cut on the GPU: mark 174, with C2
+  - [ ] in the jobs of the service, and tiling of the moves themselves
 - [x] C1. Cusp test and sweep tests: marks 146 to 152. The cusp height is enclosed with a
   half-width of 4.7e-10 mm, against a mark of 1 nm
-  - [ ] the cusp on the float32 path of the GPU, 50 nm: with C2
+  - [x] the cusp on the float32 path of the GPU: mark 173, a half-width of 9.5e-7 mm against
+    the mark of 50 nm
 
-**Milestone 2: culling at scale. Started on 2026-12-11** (`specs/C2.md`, marks 168 to 175,
-accepted by you as written, U59).
+**Milestone 2: culling at scale. Built on 2026-12-11** (`specs/C2.md`, marks 168 to 175,
+accepted by you as written, U59; `reports/PHASE_2_M2.md`). Not committed: it waits for your
+word.
 
-- [ ] C2. Guaranteed culling for sweeps, 500,000 cutter locations over a shallow dome, the
-  float64 reference first and then the GPU
+- [x] C2. Guaranteed culling for sweeps, 500,000 cutter locations over a shallow dome, the
+  float64 reference first and then the GPU. Marks 168 to 175 pass
+  - [ ] a stock of any shape on the float32 path; a witness, a gradient and the record of the
+    face on the GPU; the numbers of the RTX 5070
 
 **Milestone 3: design with AI, then playback, G-code and the early CAM steps.** The first four
 were added by you on 2026-12-11 (U58). I report when they are built, before C3 starts.
 
-- [ ] #34. Requirements as code: a design carries its requirements, and one call answers each
-  with yes, no or cannot say, also over many versions at once. **For you before it starts:**
-  where requirements are written (a file of their own, or a new version of the shape format),
-  and which kinds come first
+- [x] #34. Requirements as code: a design carries its requirements, and one call answers each
+  with yes, no or cannot say, also over many versions at once. **Built on 2026-12-11**
+  (`specs/STEP_34.md`, marks 176 to 185, `reports/STEP_34.md`): seven kinds (U61), in a file
+  of their own beside the shape file (U59), from the API, Python, `fg require` and the
+  service. No page, and nothing on the GPU
+- [ ] #34, second part (U62). Corner radius, feature state and pocket depth answered from the
+  design's own exact faces, proven everywhere, and a file can ask for that proof. Marks
+  186 to 193 (`specs/STEP_34.md`), confirmed (U63). **Being built**
 - [ ] #21, first part. The derivative of a distance and of each check by each named size, carried
-  forward through the tree, also as intervals over a range of sizes. Moved up from Phase 4
+  forward through the tree, also as intervals over a range of sizes. Moved up from Phase 4.
+  Since U60 also by the numbers of a toolpath (cutter location, stepover, tool radius), with
+  ridges flagged and never crossed. First order only (X9). Draft marks: `specs/STEP_21.md`
 - [ ] #35. Fillet, chamfer and shell as exact features of a design, on straight and circular
   edges. A slice of M7 moved up from Phase 3
 - [ ] #20, second part. A second way to write a design, in the style language models write most,
   over the same shape file. With it: how fast a first draft is, measured here and with a B-rep
-  library as the baseline. **For you before it starts:** which baseline
-- [ ] C3. Cut playback, 3-axis and 3+2 (`specs/C3.md`). **Reminder for you before it starts:**
-  what the toolpath format keeps (`OPEN_QUESTIONS.md`, B10)
-- [ ] C4. Simple toolpath generators
+  library as the baseline. Answered (U59): the fastest other system I can reach
+- [ ] C3. Cut playback, 3-axis and 3+2 (`specs/C3.md`). B10 is answered (U59). Since U60 it
+  also holds: a state after any move with no rebuild of the index, a refresh of only what
+  changed, the gradient in space on the GPU, and the maps of deviation and scallop height
+  (draft marks k to o). **For you before it starts:** its draft marks, the travel of the
+  machine, and whether work offsets and a tool table are read
+  - [ ] #10 on cut surfaces, with C3 (U60): curvature where one pass wins, the crease angle at
+    a ridge. Draft marks in section #10 of `specs/PHASE_1_5.md`
+- [ ] C4. Simple toolpath generators. The stepover comes from a target cusp height and the
+  curvature of the nominal design surface (#10; U60)
 - [ ] #15. Cutter offsets by support functions
 - [ ] #16. Integrals with bounds, and cutter engagement from 1D rays and arcs. Named again by you
-  on 2026-12-11 (U56)
+  on 2026-12-11 (U56). With it since U60: roughness `Ra` and `Rz` along a line and over a
+  patch, with bounds, asked when wanted. Draft marks: `specs/STEP_16.md`. **For you before it
+  starts:** which rules of a standard `Ra` and `Rz` follow
 - [ ] #29. A trigonometry of the engine's own, so that every operating system gives the same bits
   and the same fingerprint. Added by you on 2026-12-11 (U55). Fingerprints of parts with cones
   change once. The proof needs a run on Linux

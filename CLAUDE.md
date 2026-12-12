@@ -21,8 +21,12 @@ are in `docs/TASKS.md`.
   (`docs/DECISIONS.md`, U57): (1) #31, #32, #33 and C1; (2) C2; (3) #34, #21 first part, #35, #20 second part (the four steps for design with AI, U58), then C3,
   C4, #15, #16, #29, #30;
   (4) Gate G1, then #13 and #14. Tools are nominal until milestone 4. Milestone 1 is built
-  (`docs/reports/PHASE_2_M1.md`) and its marks accepted (U59). Milestone 2, C2, is started, with
-  marks 168 to 175 (`docs/specs/C2.md`).
+  (`docs/reports/PHASE_2_M1.md`) and its marks accepted (U59). Milestone 2, C2, is built too:
+  marks 168 to 175 (`docs/specs/C2.md`) pass (`docs/reports/PHASE_2_M2.md`). Milestone 3 is
+  started on the user's word (U61): #34, requirements as code, is built, marks 176 to 185
+  (`docs/specs/STEP_34.md`, `docs/reports/STEP_34.md`). Next, by the user's word (U62), is a
+  second part of #34 before the first part of #21: three kinds proven everywhere from the
+  design's own faces. Its marks, 186 to 193, are confirmed (U63).
 - Out of scope until their phase: cutting, toolpaths and machining simulation (Phase 2), everything
   in Phase 4. Not planned at all: B-rep modeling operations, a B-rep kernel, wear physics, error
   compensation, controller firmware. STEP export and force physics were on that list until the
@@ -41,10 +45,14 @@ are in `docs/TASKS.md`.
   steps are part of the one plan, never a track beside it:
   an addition goes into the list, table or section that already exists, at its place (U38). Built
   of them: #1 to #7, the first part of #20, and all of Phase 1.5, #8 to #12 and #23 to #27, on the
-  user's order of 2026-12-11 (U51, `docs/reports/PHASE_1_5.md`), and the first milestone of
-  Phase 2, #31 to #33 and C1 (U57, `docs/reports/PHASE_2_M1.md`). The others are planned only: no
+  user's order of 2026-12-11 (U51, `docs/reports/PHASE_1_5.md`), and the first two milestones
+  of Phase 2: #31 to #33 and C1 (U57, `docs/reports/PHASE_2_M1.md`), and C2
+  (`docs/reports/PHASE_2_M2.md`), and #34, the first step of milestone 3
+  (`docs/reports/STEP_34.md`). The others are planned only: no
   step starts without its pass criteria confirmed. The approaches ruled out with them are in
-  `docs/DECISIONS.md`, X1 to X8.
+  `docs/DECISIONS.md`, X1 to X9. On 2026-12-11 the user set what C3, C4, #16 and the first part
+  of #21 hold in milestone 3, and extended #10 to cut surfaces (U60): planned only, with draft
+  marks in `docs/specs/C3.md`, `STEP_16.md`, `STEP_21.md` and section #10 of `PHASE_1_5.md`.
 
 ## Decisions already made (brief section 2)
 
@@ -138,7 +146,7 @@ are in `docs/TASKS.md`.
 ./tools/build.ps1                    # configure + build + run tests (loads the MSVC environment itself)
 ./tools/build.ps1 -Preset clang-cl   # second compiler; run both before committing
 ./tools/build.ps1 -Bench -Format     # also run the benchmark harness and the format check
-./tools/build.ps1 -Quick             # while working: every test but the 73 slow ones (tests/slow_tests.txt)
+./tools/build.ps1 -Quick             # while working: every test but the 51 slow ones (tests/slow_tests.txt)
 ```
 
 The development computer cannot take a full load: heavy runs have made it restart. Run every build,

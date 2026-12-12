@@ -92,7 +92,7 @@ New in this version:
 | kernel | graph | `fg::graph` | nodes, parameters, editing, validation, distance-class inference, serialization, diff; from step 2c the feature records, the commands and their history | core |
 | kernel | prim | `fg::prim` | one kernel per primitive: value, range, gradient, closest point | core |
 | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
-| kernel | sweep (new, Phase 2, milestone 1) | `fg::sweep` | the shape of a tool as round stages in `(r, z)` with interval numbers (`profile.h`), straight moves, the method for them behind `SweepMethod`, and the swept solid of a tool along its moves as a field (`sweep.h`). Planned: arcs (C3), general motion (M4) | core |
+| kernel | sweep (new, Phase 2, milestone 1) | `fg::sweep` | the shape of a tool as round stages in `(r, z)` with interval numbers (`profile.h`), straight moves, the method for them behind `SweepMethod`, and the swept solid of a tool along its moves as a field (`sweep.h`). Since milestone 2 the index of the moves, a tree of rounded boxes (`move_index.h`), and the float32 path of a cut: one kernel that the processor and the GPU both compile (`kernel32.h`) and the lists it reads (`packed.h`). Planned: arcs (C3), general motion (M4) | core |
 | kernel | compile | `fg::compile` | lowering a graph to a program (tape), pruned sub-programs | graph, prim, brep, sweep |
 | kernel | boundary (new, 2026-12-07) | `fg::boundary` | the faces, edges and corners of a part designed here, worked out from its program as a read-only `brep` solid with exact distances (`DECISIONS.md`, U33 and G32) | compile |
 | kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates; since Phase 2 the limits of memory and time as a layer over any evaluator (`budget.h`, step #33) | compile |
@@ -103,11 +103,11 @@ New in this version:
 | kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction; since Phase 1.5 also a mesh for export with its sharp edges where two records meet, and the creases of a shape (`export.h`, steps #12 and #10), beside the display mesh | query, view |
 | kernel | scan (new, Phase 1.5) | `fg::scan` | a scan against a part: deviations by status, and how much of every face the scan covers (step #9) | eval, io |
 | kernel | dfm (new, Phase 1.5) | `fg::dfm` | the questions a milled part is judged by, as geometry only: clearance and interference of two bodies, wall thickness, corner radius against a tool, reach from a direction (step #11) | query, view, mesh |
-| kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
+| kernel | gpu (P3) | `fg::gpu` | CUDA backend; since Phase 2, milestone 2, also the float32 kernel of a cut on the GPU (`sweep_engine.h`) | compile, eval, cache interfaces, sweep |
 | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
 | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |
 | product | project (new) | `fg::project` | project model, commands, revisions, stored resources | graph, brep, io |
-| product | process (new, Phase 2, milestone 1; the name is held since step #6) | `fg::process` | built: the stock, a starting shape minus what the tools swept, with a state after every move and what an answer may claim (`stock.h`, step #31), and the frames of a setup from machine zero to a tilted work frame (`frames.h`, step #32). Planned: what a machine is told about a cut: feeds, spindle speeds, materials, cutting force (step #17) | the kernel modules |
+| product | process (new, Phase 2, milestone 1; the name is held since step #6) | `fg::process` | built: the stock, a starting shape minus what the tools swept, with a state after every move and what an answer may claim (`stock.h`, step #31), and the frames of a setup from machine zero to a tilted work frame (`frames.h`, step #32), and since milestone 2 the float32 path of a cut as an evaluator, so the limits of memory and time go around it (`float32.h`). Planned: what a machine is told about a cut: feeds, spindle speeds, materials, cutting force (step #17) | the kernel modules |
 | product | motion (planned, Phase 2; the name is held since step #6) | `fg::motion` | a toolpath in time: velocity, acceleration, jerk and the distance along the path | process, the kernel modules |
 | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry; since Phase 1.5 `api::Document`, the open model with its history and one state number that goes up with every edit (`document.h`, steps #24 to #27), and the checks of steps #9 to #11 as requests (`checks.h`) | all of the above |
 | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
@@ -972,6 +972,21 @@ surface names the move the answer comes from. The cells, their pruned lists and
 over any evaluator (`eval::evaluate_within`): it is tested with a stand-in and is not under the
 GPU or in the service yet.
 
+**As built in Phase 2, milestone 2 (2026-12-11, `specs/C2.md`, `DECISIONS.md`, G95 to G106).**
+The moves have an index, and it is a tree of boxes, not cells with lists
+(`sweep/move_index.h`, behind `sweep::MoveIndex`). An entry is one stage of the tool on one
+move. Its box is rounded: the box of the core of the stage along the move, and the corner
+radius around it. A node holds the box of everything below it and the earliest move below it,
+so `Swept::first_move_in` gives the first move that may have cut in a region. That is the
+conservative meaning `first_cut_move` has above, asked when it is wanted and not stored in a
+cell. The walk goes to the nearer branch first and leaves out a branch or an entry whose
+rounded box is certainly farther than the best answer so far. It changes no bit of the
+answer: the lower end of every entry is raised to what its own box says, and ties are named
+by a fixed rule. Nothing is pruned for good, so nothing has to be recorded at insertion: the
+stock is still the starting shape minus one `Sweep` leaf for every cut. The limits of memory
+and time are now around the float32 path of a cut, on the processor and on the GPU
+(`process::make_float32_evaluator`, section 8). They are not in the service yet.
+
 ### 7.5 GPU bricks and local frames (P3)
 
 Each leaf cell (brick) has an origin kept in float64 on the CPU. Before upload, everything the
@@ -1062,6 +1077,40 @@ class Swept;                                         // a tool along its moves, 
 - **The swept field says what it is worth:** exact outside the swept solid, an upper bound of the
   signed distance inside, and both ends where a point of the surface was found near the answer.
 - **A sweep is a leaf** (`LeafKind::Sweep`), and its record is `(swept cut, move, stage, cut)`.
+
+**As built in Phase 2, milestone 2 (2026-12-11, `specs/C2.md`, `DECISIONS.md`, G95 to G106).**
+
+- **A move that is not level** is no longer bounded by chords. A stage is convex, so the
+  farthest point of it in a direction is a closed form (its support), and the planes that
+  touch the swept stage bound the distance from below. The enclosure is far narrower than the
+  chords gave (the numbers are in `reports/PHASE_2_M2.md`). The chords are kept as a second
+  method (`chord_move_sweep`) and the two are tested against each other.
+- **The index** is the tree of rounded boxes of section 7.4. The answer with the index and the
+  answer with every entry asked are the same bits, and that is tested.
+- **The float32 path** is one header (`sweep/kernel32.h`) that the processor and the GPU both
+  compile. It mirrors the reference with float32 ranges that are rounded outward, so every
+  answer is a range that holds the true distance. A point and the start of a move are held as
+  two float32 numbers from a centre, so a large workpiece costs no precision. The lists it
+  reads (stages, moves, nodes, entries) are made once from the reference (`sweep::Packed`).
+  With a block given, the answer is the cut stock: the larger of the block and the swept solid
+  turned inside out.
+- **What the GPU may claim.** It certifies a side only from its own range: outside the swept
+  solid where the lower end is above zero, inside the stock where the upper end is below zero.
+  It has no witness, no gradient and no record of its own. Where its range holds zero the
+  answer is bound-only and the reference decides.
+- **Not on the float32 path:** a stock with more than one block or more than one swept cut,
+  and lists too large for the memory of the GPU as a whole. Both are refused with a reason.
+
+**Planned for C3 (the owner's word of 2026-12-11, `DECISIONS.md`, U60; `specs/C3.md`). Nothing
+of this paragraph is built.** The index of the moves is built once for a program. A node is to
+hold the latest move below it beside the earliest, and a walk is to take a limit `k`: an entry
+of a later move is not asked, and a node whose earliest move is later is left out whole. That
+is the state after move `k`, with no rebuild. By G97 the answer depends on the set of entries
+asked and not on the tree, so its bits should be those of a stock built from the first `k`
+moves: draft mark k of the spec is to show it. The boxes of the moves between two states bound what a picture has to do again. The
+float32 kernel is to give the gradient in space from the stage and the move that win, in closed
+form, which is first order and so within the rule that the GPU holds nothing of second order
+(X4). Curvature on a cut surface is a query on the processor, leaf by leaf (#10).
 
 The swept field at `p` is the smallest tool distance over the motion, computed by following `p`
 backward in the tool's frame (the inverted trajectory, as in Sullivan 2012 and Wang 2025).
@@ -1208,6 +1257,23 @@ MassProperties mass_properties(const Scene&, double tolerance);
 | Engagement | volume enclosure and the engaged region of the tool surface | interval subdivision of space and of the tool surface (the surface map because force models consume it, Bank 2026) | C3 |
 | Mass properties | volume and moment enclosures | interval subdivision: cells certainly inside are integrated exactly, boundary cells are split until the enclosure is narrower than the tolerance | M7 |
 
+**As built in step #34 (requirements as code, `reports/STEP_34.md`).** Two pieces sit on top of
+the queries and the checks:
+
+- `core/verdict.h`: one form of answer to "does this hold?". A `Verdict` holds yes, no or
+  cannot say, what it rests on (`everywhere`, or `at_points` with the number of points and
+  their spacing), the value and its bound, the place, the record of the face there, and the
+  reason in words. `at_least` and `at_most` give yes or no only where the bound clears the
+  limit. It knows nothing of a design, so the flags of C3 use the same form.
+- `api/requirements.h`: a requirements file (version 1, beside the shape file), its strict
+  reader and its writer, and `judge`, which answers every requirement of a file on a scene.
+  Each of the seven kinds is answered by a check that exists: `dfm::thin_walls`,
+  `dfm::clearance`, `dfm::corners`, `dfm::reach`, `feature::check_one`, `feature::recognise`,
+  and for the depth of a pocket the design's own faces with `query::ray_cast`. The points of
+  the part are found once a call and shared by the kinds. `judge_versions` answers a batch of
+  versions, each as the single call would. The bytes of the answer hold no time and no state
+  number, so they are the same on every run and from every client.
+
 ## 11. Compute backends
 
 ```cpp
@@ -1228,6 +1294,12 @@ class Backend {                       // CPU reference now, CUDA in P3
 - The CUDA backend must return results within the stated bound of the reference's. The same test
   suites run against both backends through this interface.
 - No file outside `fg::gpu` includes a CUDA header. The build works with no toolkit installed.
+- Since Phase 2, milestone 2, a cut has a second GPU engine beside the bricks
+  (`gpu::SweepEngine`). It does not go through `Backend` yet: it takes the float32 lists of a
+  cut and a list of queries, and it is reached through `process::make_float32_evaluator`, so
+  the limits of step #33 (`eval::evaluate_within`) tile the queries and catch its faults. The
+  processor runs the same kernel from the same header, with ranges one step wider, so the two
+  agree as ranges and not bit for bit.
 - Because everything above this interface is backend-neutral, a different GPU technology is one
   more backend and not a redesign. That matters for the open question of where the GPU runs
   (section 13.5).
@@ -1444,6 +1516,9 @@ is asked for (`GET /api/v1/state`) instead of streamed, and meshes, cuts and map
 container of plain arrays (`apps/service/pack.h`) instead of glTF. The service listens on 127.0.0.1
 only, makes a new key at each start, and refuses a request without the key, from another origin or
 under another host name. Projects, commands and undo come with the phases that need them.
+Since step #34, `POST /api/v1/models/ID/require` takes a requirements file as the body's object
+and the other bodies as ids of loaded models. It answers with the engine's own bytes, the state
+of the document around them, and one version a call.
 
 The service is a thin process around one `Engine`. Its protocol is versioned (`/api/v1/...`) and
 described by a schema file in the repository, from which client code is checked.
@@ -1754,7 +1829,8 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 
 Given by the user with the 22 steps added to the plan on 2026-12-10 ([ROADMAP.md](ROADMAP.md);
 [DECISIONS.md](DECISIONS.md), U34). They are written down so that later work does not bring back a
-known way to fail. The full reasons are in [DECISIONS.md](DECISIONS.md), rows X1 to X8. As
+known way to fail. The full reasons are in [DECISIONS.md](DECISIONS.md), rows X1 to X9: X9 is the
+owner's word of 2026-12-11 (U60). As
 everywhere in this document, no figure here was measured by us: each is arithmetic or an estimate,
 and says which.
 
@@ -1791,3 +1867,4 @@ and says which.
 | X6 | counting holes by integrating Gaussian curvature over smooth faces | topology read from the faces, edges and corners of the model, as the checks at import already do, and interval gradients for proofs (#18) |
 | X7 | integrals over voxels with a smoothed step | an octree pruned by intervals with the divergence theorem (#16), and integrals over `f = 0` for sensitivities (#21) |
 | X8 | a neural network in place of the field | exact leaves with certified bounds and identity |
+| X9 | second derivatives by a size of a design or by a number of a toolpath | first derivatives by parameter (#21), and an optimiser that works from them: Gauss-Newton, L-BFGS. Curvature in space stays leaf by leaf (#10) |

@@ -101,6 +101,32 @@ smooth. Nothing second-order is carried through the tree, on the processor or on
 | 110 | No Hessian of the tree | One curvature costs one evaluation of one face, counted in a test. `src/gpu` holds no second derivative |
 | 111 | One answer | `fg probe --curvature`, the API and the service agree, and the page shows the two radii under a click |
 
+**Extension to cut surfaces, planned (the owner's word of 2026-12-11, `DECISIONS.md`, U60).
+Nothing of it is built: on a cut surface the request is refused by name today.** It is strictly
+leaf by leaf, like the rest of the step. It runs with C3, in milestone 3, and no code is written
+before its marks are confirmed.
+
+- **Where one pass wins**, one move and one stage of the tool at the point: `k1` and `k2` of the
+  swept surface in closed form, with their directions. Along a straight move the surface is
+  straight along the move, so one curvature is zero. The other is that of the outline of the
+  stage seen along the move: one over the radius in the groove of a ball end, zero under a flat
+  end, one over the corner radius on the corner of a bull nose on a level move. Along an arc (C3)
+  a ball end sweeps a canal surface, a piece of a torus.
+- **Where the record changes**, at a ridge between two passes: `query::creases` gives the
+  dihedral angle of the two passes. No curvature is answered on the ridge itself.
+- The sign rule is the one above. Nothing of second order is carried through the tree or runs on
+  the GPU (X4).
+
+| Draft | What is measured | Pass |
+|---|---|---|
+| a | One pass, straight moves | In the groove of a ball end, under a flat end and on the corner of a bull nose, on level and slanted moves: `k1` and `k2` against the values the tool and the move give, relative error at most 1e-9. The answer names the move and the stage |
+| b | One pass, arcs | On the surface a ball end leaves along an arc of C3: the two curvatures of the torus, relative error at most 1e-9 |
+| c | Ridges | On the cusp case of C1: every ridge between two passes is reported as a crease with its two records, and its angle is the closed form for the ball and the stepover within 1e-6 degrees |
+| d | Never across a ridge | At points on a ridge the query gives the crease and no curvature. Curvatures answered there: 0 |
+| e | No Hessian of the tree | One curvature costs one evaluation of one pass, counted in a test. `src/gpu` holds no second derivative |
+
+These marks get their numbers when the step starts, and they are the owner's to change.
+
 ## #11. Relations between bodies, and DFM queries
 
 **What is built** (`fieldgeom/dfm/`), all on the queries of Phase 1:

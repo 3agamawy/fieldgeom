@@ -382,12 +382,27 @@ of the plan. What is open now:
   milestones; #17, which your plan does not name, after #14; a stop and a report after each
   milestone; and pass marks written by me before each step and reviewed by you at the stop, as
   for Phase 1.5. You accepted marks 146 to 167 of milestone 1 as written (`specs/PHASE_2_M1.md`),
-  and it was committed and pushed on your word. **Still open: items 1 to 3.** Your "yes" came
-  without their text. I carry on without them and take them in when they come.
+  and it was committed and pushed on your word. **Items 1 to 3 are closed:** you said
+  "ignore 1-3" the same day, so nothing waits for them.
 - **Before milestone 2 (C2): answered on 2026-12-11 (U59).** The draft marks of `specs/C2.md`
   are accepted and are marks 168 to 175. The workload is a shallow dome. 10,000 points are
   checked with every move asked. Times are reported for the GTX 1080 here, and for the RTX 5070
   when the second computer runs the benchmark. No target for time is set.
+- **At the stop after milestone 2 (C2), 2026-12-11.** It is built and marks 168 to 175 pass
+  (`reports/PHASE_2_M2.md`). For you: the word to commit and push it, and the word to start
+  milestone 3. Open with it: whether the RTX 5070 runs the benchmark (`fg_c2_raster
+  --no-check`, 30 s here), and the limits of memory and time for each kind of job, which are
+  yours to set. What the float32 path does not answer is in the report: a stock that is not a
+  block less one swept solid goes to the float64 reference.
+- **Answered the same evening (U60): what milestone 3 holds for playback, derivatives and
+  finish.** Three questions of yours in chat led to it, and my three recommendations are
+  decided: states with no rebuild of the index and a refresh of only what changed, in C3;
+  first derivatives by the numbers of a toolpath in #21, and no second derivatives by a size
+  or a toolpath number (X9); roughness as a number in #16, the maps in C3, and curvature on
+  cut surfaces in #10. All of it is plan. **Open with it, each asked when its step starts:**
+  the draft marks (`specs/C3.md` k to o, `specs/STEP_21.md`, `specs/STEP_16.md`, section #10
+  of `specs/PHASE_1_5.md`); which rules of a standard `Ra` and `Rz` follow; and whether the
+  derivatives by a toolpath number are wanted on the GPU or on the reference only at first.
 - **Before milestone 3 (C3)**, from `specs/C3.md`. Answered on 2026-12-11 (U59): B10; the first
   G-code is that of the Mazatrol 640M control of your Variaxis; no number for a gouge is fixed in
   the engine, every overcut is reported and the limit is an input of each job. **Still open:**
@@ -396,12 +411,17 @@ of the plan. What is open now:
 - **The four steps for design with AI, added by you on 2026-12-11** (`DECISIONS.md`, U58): #34,
   the first part of #21, #35 and the second part of #20, at the start of milestone 3. Planned
   only. Answered on 2026-12-11 (U59): requirements are written in a file of their own beside the
-  shape file; which kinds come first is not decided now, because their limits vary with
+  shape file ("yes to item 11"); which kinds come first is not decided now, because their limits vary with
   material, tooling and conditions, so the engine fixes no limit and it is asked again when #34
   starts; the baseline for the first-draft measurement is whichever other system is fastest, so
   more than one is measured where I can reach it (a link to a commercial CAD system would be
   yours to set up). My reading that I report when the four are built, before C3 starts, stands
-  with the order you confirmed.
+  with the order you confirmed. **#34 is built** (2026-12-11, `reports/STEP_34.md`), with the
+  seven kinds you named when you started it (U61). **Answered after it (U62):** a yes that is proven at the points looked at counts as a yes
+  for a search and stays labelled, and a sign-off asks for a proof everywhere; a second part
+  of #34 (three kinds proven everywhere from the design's faces) comes before #21, and the
+  rest of the speed comes with C3. Its marks, 186 to 193 (`specs/STEP_34.md`), were confirmed
+  the same day (U63).
 - **Step #32, frames:** the travel of your machine and its rotary axes. **Still open.** You
   pointed me to the documents of the machine on 2026-12-11 (U59). They name it, a Variaxis 630-5X
   with an M640M 5X control, and hold no figure for the travel. It is to be read from the stroke

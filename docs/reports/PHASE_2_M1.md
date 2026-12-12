@@ -204,9 +204,12 @@ The owner answered the same day (`DECISIONS.md`, U59). Marks 146 to 167 are acce
 The order of Phase 2 is confirmed. The record stays at 64 bits. The milestone is committed and
 pushed. The draft marks of C2 are accepted too, with its four proposals, and are marks 168 to
 175. B10 is answered, the first G-code is that of the Mazatrol 640M control, and no number for a
-gouge is fixed in the engine. Still open of the list above: items 1 to 3 of the order, which
-were not seen; the travel and the rotary ranges of the machine; the limits of memory and time
+gouge is fixed in the engine. Items 1 to 3 of the order, which were not seen, are dropped on the
+owner's word ("ignore 1-3"). Still open of the list above: the travel and the rotary ranges of the machine; the limits of memory and time
 for each kind of job; which kinds of requirement come first; and the items from before.
+
+The Linux run on GitHub for that push (commit `d7c01dbe4`) ended in success, on `main` and on
+the work branch.
 
 ## What is not built
 
