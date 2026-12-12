@@ -14,24 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Answer_7]] - code
+- [[Answer_8]] - code
 - [[FG_HD_4]] - code
-- [[Placed_2]] - code - include/fieldgeom/brep/brick_scene.h
-- [[View_10]] - code
+- [[Placed_3]] - code - include/fieldgeom/brep/brick_scene.h
+- [[View_11]] - code
 - [[answer_at()]] - code - include/fieldgeom/brep/brick_scene.h
 - [[from_box()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[hi_11]] - code - include/fieldgeom/brep/brick_scene.h
+- [[hi_7]] - code - include/fieldgeom/brep/brick_scene.h
 - [[into()_1]] - code - include/fieldgeom/brep/brick_scene.h
-- [[lo_11]] - code - include/fieldgeom/brep/brick_scene.h
+- [[lo_7]] - code - include/fieldgeom/brep/brick_scene.h
 - [[lookup()]] - code - include/fieldgeom/brep/brick_scene.h
 - [[more]] - code - include/fieldgeom/brep/brick_scene.h
-- [[move_1]] - code - include/fieldgeom/brep/brick_scene.h
-- [[placed()_1]] - code - include/fieldgeom/brep/brick_scene.h
+- [[move_5]] - code - include/fieldgeom/brep/brick_scene.h
+- [[placed()_2]] - code - include/fieldgeom/brep/brick_scene.h
 - [[still]] - code - include/fieldgeom/brep/brick_scene.h
 - [[turn_4]] - code - include/fieldgeom/brep/brick_scene.h
 - [[turn_out()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[uint32_t_42]] - code
-- [[view_11]] - code - include/fieldgeom/brep/brick_scene.h
+- [[uint32_t_41]] - code
+- [[view_12]] - code - include/fieldgeom/brep/brick_scene.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,7 +51,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[lookup()]] - degree 14, connects to 4 communities
-- [[placed()_1]] - degree 8, connects to 4 communities
+- [[placed()_2]] - degree 8, connects to 4 communities
 - [[from_box()]] - degree 5, connects to 2 communities
 - [[turn_out()]] - degree 5, connects to 2 communities
-- [[Placed_2]] - degree 16, connects to 1 community
+- [[Placed_3]] - degree 16, connects to 1 community

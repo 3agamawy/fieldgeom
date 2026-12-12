@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 155"
-location: "L182"
+community: "Community 132"
+location: "L1071"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_132
 ---
 
 # points_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:182](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:182)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1071](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1071)
 
-```cpp
-  std::vector<Control> points_;
+```text
+  OnCard::Array<Vec3> points_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFace]] - `defines` [EXTRACTED]
+- [[Engine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_132

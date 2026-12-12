@@ -25,7 +25,7 @@ bool valid(const Camera& camera) {
 <!-- context:end -->
 
 ## Connections
-- [[Camera_7]] - `references` [EXTRACTED]
+- [[Camera_6]] - `references` [EXTRACTED]
 - [[axes()]] - `calls` [EXTRACTED]
 - [[camera.cpp]] - `contains` [EXTRACTED]
 - [[direct_view()]] - `calls` [INFERRED]

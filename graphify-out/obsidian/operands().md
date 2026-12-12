@@ -50,13 +50,13 @@ void operands(IntervalOp op, std::size_t count, std::vector<B<R>>& a, std::vecto
 <!-- context:end -->
 
 ## Connections
-- [[B_16]] - `references` [EXTRACTED]
+- [[B_15]] - `references` [EXTRACTED]
 - [[IntervalOp]] - `references` [EXTRACTED]
-- [[TEST()_49]] - `calls` [EXTRACTED]
+- [[TEST()_53]] - `calls` [EXTRACTED]
 - [[fallback_is_right()]] - `calls` [EXTRACTED]
 - [[gpu_is_right()]] - `calls` [EXTRACTED]
 - [[interval_math_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_67]] - `references` [EXTRACTED]
-- [[vector_151]] - `references` [EXTRACTED]
+- [[size_t_70]] - `references` [EXTRACTED]
+- [[vector_163]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

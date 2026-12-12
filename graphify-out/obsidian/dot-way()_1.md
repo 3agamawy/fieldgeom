@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/curvature.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 28"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_28
 ---
 
 # .way()
@@ -25,6 +25,6 @@ in [[querycurvature.cpp]] · [src/query/curvature.cpp:59](vscode://file/C:/Users
 - [[dot-linear()_1]] - `calls` [EXTRACTED]
 - [[Own]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[unit()_11]] - `calls` [EXTRACTED]
+- [[unit()_10]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_28

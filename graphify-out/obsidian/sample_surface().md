@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 178"
+community: "Community 81"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_81
 ---
 
 # sample_surface()
@@ -35,9 +35,9 @@ inline Cloud sample_surface(const Case& c, int n) {
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
 - [[Cloud]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[at_15]] - `calls` [EXTRACTED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[at_36]] - `calls` [EXTRACTED]
 - [[patches()]] - `calls` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_81

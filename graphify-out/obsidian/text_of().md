@@ -1,12 +1,12 @@
 ---
-source_file: "python/test_shapes.py"
+source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 109"
-location: "L37"
+community: "Community 13"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_13
 ---
 
 # text_of()
@@ -14,18 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[test_shapes.py]] · [python/test_shapes.py:37](vscode://file/C:/Users/3agamawy/fieldgeom/python/test_shapes.py:37)
+in [[feature_test.cpp]] · [tests/feature_test.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:110)
 
-```python
-def text_of(design, root):
-    text = design.to_json(root)
-    written.append(text)
-    return text
+```cpp
+std::string text_of(const fg::feature::Status& s) {
+  return std::string(fg::feature::state_name(s.state)) + ": " + s.what + " [" + s.where + "] " +
+         s.remedy;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[rebuilt()]] - `calls` [EXTRACTED]
-- [[test_shapes.py]] - `contains` [EXTRACTED]
+- [[Status_3]] - `references` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[feature_test.cpp]] - `contains` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_13

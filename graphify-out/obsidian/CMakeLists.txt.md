@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 184"
+community: "Community 355"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_355
 ---
 
 # CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 115 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 120 lines
 
 Recent commits:
 
+- 2026-12-11 · `203cdb1b1` · Phase 2, first milestone: the first cut, stock states, frames, and limits of memory and time
 - 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
-- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
-- and 25 earlier
+- and 26 earlier
 
-> [!abstract]- Full source (115 lines)
+> [!abstract]- Full source (120 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -80,10 +80,13 @@ Recent commits:
 >   src/brep/face_set.cpp
 >   src/brep/bricks_build.cpp
 >   src/brep/bricks_score.cpp
+>   src/sweep/profile.cpp
+>   src/sweep/sweep.cpp
 >   src/compile/compile.cpp
 >   src/compile/formula.cpp
 >   src/compile/formula_edges.cpp
 >   src/eval/reference.cpp
+>   src/eval/budget.cpp
 >   src/query/query.cpp
 >   src/query/curvature.cpp
 >   src/view/camera.cpp
@@ -113,6 +116,8 @@ Recent commits:
 >   src/step/reader_geometry.cpp
 >   src/step/reader_topology.cpp
 >   src/step/reader_assembly.cpp
+>   src/process/frames.cpp
+>   src/process/stock.cpp
 >   src/api/formula_evaluator.cpp
 >   src/api/gpu_evaluator.cpp
 >   src/api/scene.cpp
@@ -158,4 +163,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_184
+#graphify/document #graphify/EXTRACTED #community/Community_355

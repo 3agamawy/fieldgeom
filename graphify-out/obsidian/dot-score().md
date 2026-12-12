@@ -26,6 +26,6 @@ tags:
 
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[steady()]] - `calls` [INFERRED]
+- [[steady()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

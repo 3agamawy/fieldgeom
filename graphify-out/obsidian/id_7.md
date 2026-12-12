@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 255"
-location: "L54"
+community: "Community 239"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_239
 ---
 
 # id
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:54)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:70)
 
 ```cpp
-struct RemoveFeature {  // "feature.remove"
-  FeatureId id;
+  std::uint64_t id = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RemoveFeature]] - `defines` [EXTRACTED]
+- [[Instance]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_239

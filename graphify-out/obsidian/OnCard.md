@@ -104,7 +104,7 @@ class OnCard {
 ## Connections
 - [[dot-Array()_3]] - `references` [EXTRACTED]
 - [[dot-OnCard()]] - `method` [EXTRACTED]
-- [[dot-add()_18]] - `method` [EXTRACTED]
+- [[dot-add()_20]] - `method` [EXTRACTED]
 - [[dot-check()]] - `method` [EXTRACTED]
 - [[dot-close()_1]] - `method` [EXTRACTED]
 - [[dot-copy()_4]] - `method` [EXTRACTED]
@@ -137,8 +137,8 @@ class OnCard {
 - [[kUsedUp]] - `defines` [EXTRACTED]
 - [[kept__1]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
-- [[size_t_65]] - `references` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
-- [[uint64_t_71]] - `references` [EXTRACTED]
+- [[size_t_68]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
+- [[uint64_t_78]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

@@ -25,9 +25,9 @@ Where its members come from:
 - [[path_4]] - code
 - [[place()_1]] - code - tests/solid_leaf_test.cpp
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_30]] - code
+- [[string_32]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_33]] - code
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,7 +37,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 327]]
+- 3 edges to [[_COMMUNITY_Community 80]]
 - 2 edges to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 279]]
 - 1 edge to [[_COMMUNITY_Community 354]]

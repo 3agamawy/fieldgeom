@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 89"
+community: "Community 75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_75
 ---
 
 # size_t
@@ -17,32 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `references` [EXTRACTED]
-- [[dot-bytes()_2]] - `references` [EXTRACTED]
-- [[dot-copy()_4]] - `references` [EXTRACTED]
-- [[dot-designs()_1]] - `references` [EXTRACTED]
-- [[dot-give_back()_1]] - `references` [EXTRACTED]
-- [[dot-grow()_5]] - `references` [EXTRACTED]
-- [[dot-limit()]] - `references` [EXTRACTED]
-- [[dot-live()]] - `references` [EXTRACTED]
-- [[dot-none_again()]] - `references` [EXTRACTED]
-- [[dot-resize()_1]] - `references` [EXTRACTED]
-- [[dot-room()_3]] - `references` [EXTRACTED]
-- [[dot-room()_4]] - `references` [EXTRACTED]
-- [[dot-rounded()_1]] - `references` [EXTRACTED]
-- [[dot-stretch()_1]] - `references` [EXTRACTED]
-- [[dot-stretch()_2]] - `references` [EXTRACTED]
-- [[dot-take()_5]] - `references` [EXTRACTED]
-- [[dot-take()_6]] - `references` [EXTRACTED]
-- [[Array]] - `references` [EXTRACTED]
-- [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
-- [[BrickEnginecreate()]] - `references` [EXTRACTED]
-- [[Driver]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[OnCard]] - `references` [EXTRACTED]
-- [[Range_1]] - `references` [EXTRACTED]
-- [[follow()_3]] - `references` [EXTRACTED]
-- [[free_memory()]] - `references` [EXTRACTED]
-- [[pinned()]] - `references` [EXTRACTED]
+- [[Truth]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_75

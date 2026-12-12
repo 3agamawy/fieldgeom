@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 239"
-location: "L66"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:66)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:47)
 
 ```cpp
-  std::uint32_t count = 0;
+  std::uint32_t count;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Record]] - `defines` [EXTRACTED]
+- [[ValueSpan]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula_edges.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 159"
-location: "L24"
+community: "Community 206"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_206
 ---
 
 # radius
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:24)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:42)
 
 ```cpp
-  // By rows of four, as the GPU reads them. The first two are enough for most.
-  float at[3];  // the middle of a line, the centre of a circle, from the design's centre
-  float radius;
+  double radius = 0.0;  // 0: straight
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_206

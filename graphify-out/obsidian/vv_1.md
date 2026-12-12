@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 116"
+community: "Community 153"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_153
 ---
 
 # vv
@@ -24,4 +24,4 @@ in [[patch_math.h]] · [src/brep/patch_math.h:39](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[Jet]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_153

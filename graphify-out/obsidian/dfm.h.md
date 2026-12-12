@@ -240,11 +240,11 @@ Opening comment:
 - [[job.h]] - `imports` [EXTRACTED]
 - [[patch_id.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[to_string()_6]] - `contains` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[to_string()_8]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[witness.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

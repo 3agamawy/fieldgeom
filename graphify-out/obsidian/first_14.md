@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/direct.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 386"
-location: "L49"
+community: "Community 91"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_386
+  - community/Community_91
 ---
 
 # first
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[direct.h]] · [include/fieldgeom/view/direct.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:49)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:70)
 
 ```cpp
-  double side = 0.0;  // of a coarse cell, mm
-  Cell first;         // the coarse cell at the corner of the grid
+  std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
+  std::uint32_t first = 0;                        // leaf: its items are order[first .. first+count)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Occupancy]] - `defines` [EXTRACTED]
+- [[Node_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_386
+#graphify/code #graphify/EXTRACTED #community/Community_91

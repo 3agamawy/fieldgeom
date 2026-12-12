@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[Wall]] - code - include/fieldgeom/dfm/dfm.h
 - [[bound_4]] - code - include/fieldgeom/dfm/dfm.h
-- [[face_34]] - code - include/fieldgeom/dfm/dfm.h
-- [[found_9]] - code - include/fieldgeom/dfm/dfm.h
-- [[from_11]] - code - include/fieldgeom/dfm/dfm.h
+- [[face_31]] - code - include/fieldgeom/dfm/dfm.h
+- [[found_11]] - code - include/fieldgeom/dfm/dfm.h
+- [[from_10]] - code - include/fieldgeom/dfm/dfm.h
 - [[opposite]] - code - include/fieldgeom/dfm/dfm.h
 - [[thickness]] - code - include/fieldgeom/dfm/dfm.h
-- [[to_8]] - code - include/fieldgeom/dfm/dfm.h
-- [[why_8]] - code - include/fieldgeom/dfm/dfm.h
+- [[to_9]] - code - include/fieldgeom/dfm/dfm.h
+- [[why_6]] - code - include/fieldgeom/dfm/dfm.h
 
 ## Live Query (requires Dataview plugin)
 

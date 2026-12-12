@@ -123,9 +123,9 @@ Opening comment:
 - [[curves.cpp]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[model_37]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

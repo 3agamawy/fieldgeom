@@ -40,9 +40,9 @@ struct Held {
 - [[hold()]] - `references` [EXTRACTED]
 - [[outside_bound]] - `defines` [EXTRACTED]
 - [[points_11]] - `defines` [EXTRACTED]
-- [[report()_2]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
-- [[unknown_3]] - `defines` [EXTRACTED]
+- [[report()_1]] - `references` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[unknown_2]] - `defines` [EXTRACTED]
 - [[worst_certified]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

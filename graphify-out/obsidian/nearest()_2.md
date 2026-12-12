@@ -1,12 +1,12 @@
 ---
-source_file: "src/dfm/dfm.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 211"
-location: "L119"
+community: "Community 81"
+location: "L192"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_211
+  - graphify/EXTRACTED
+  - community/Community_81
 ---
 
 # nearest()
@@ -14,32 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.cpp]] · [src/dfm/dfm.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/dfm/dfm.cpp:119)
+in [[prim_support.h]] · [tests/prim_support.h:192](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:192)
 
 ```cpp
-// The point of a body's surface next to p, and how far off the stated place may be. False: the
-// field does not name one.
-bool nearest(const Body& body, const Vec3& p, Vec3& on, double& slack) {
-  const eval::Detail d = eval::evaluate(*body.program, p);
-  if (!d.has_closest) return false;
-  on = d.closest.mid();
-  const Vec3 half = 0.5 * (Vec3{d.closest.x.hi(), d.closest.y.hi(), d.closest.z.hi()} -
-                           Vec3{d.closest.x.lo(), d.closest.y.lo(), d.closest.z.lo()});
-  slack = norm(half);
-  return is_finite(on) && std::isfinite(slack);
+inline double nearest(const Cloud& cloud, Vec3 p) {
+  double best = std::numeric_limits<double>::infinity();
+  for (const Vec3& q : cloud.points) {
+    best = std::min(best, fg::dot(p - q, p - q));
+  }
+  return std::sqrt(best);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[dot-mid()]] - `calls` [INFERRED]
-- [[Body_2]] - `references` [EXTRACTED]
+- [[Cloud]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[clearance()]] - `calls` [EXTRACTED]
-- [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[is_finite()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_81

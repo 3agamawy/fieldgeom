@@ -1,12 +1,12 @@
 ---
 source_file: "python/test_shapes.py"
 type: "code"
-community: "Community 32"
+community: "Community 293"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_293
 ---
 
 # test_shapes.py
@@ -282,7 +282,7 @@ Shapes written in Python, saved as shape files of version 1 and read by the engi
 - [[subprocess]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 - [[tempfile]] - `imports` [EXTRACTED]
-- [[text_of()]] - `contains` [EXTRACTED]
+- [[text_of()_3]] - `contains` [EXTRACTED]
 - [[whole()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_293

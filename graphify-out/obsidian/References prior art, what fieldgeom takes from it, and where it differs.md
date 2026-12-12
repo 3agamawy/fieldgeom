@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/REFERENCES.md`
+> [!quote] [[REFERENCES_1|docs/REFERENCES.md]]
 > **References: prior art, what fieldgeom takes from it, and where it differs**
 >
 > For each source this page says what fieldgeom adopts, whether that is in use today or planned, and
@@ -76,7 +76,7 @@ tags:
 > | Courter, B. ([blakecourter.com](https://www.blakecourter.com/)): [Geometry as Code](https://www.blakecourter.com/2026/02/07/geometry-as-code.html) (2026), [Agentic Engineering](https://www.blakecourter.com/2025/01/20/agentic-engineering.html) (2025), [Differentiable Engineering](https://www.blakecourter.com/2024/04/12/differential-engineering.html) (2024), [LOOP and VEER: the Dawn of Surface Fie …
 > | Fayolle, P.-A., Maltsev, E. A. (2025). [PyFRep: Shape Modeling with Differentiable Function Representation](https://arxiv.org/abs/2504.14216). arXiv preprint 2504.14216 | **Planned, #21:** derivatives in space, `grad_x f`, kept apart from sensitivities to the parameters of a shape, `df / dtheta`, so that fitting parameters stays well posed on shapes with sharp creases | The derivatives would com …
 >
-> *… 81 more lines in the source.*
+> *… 91 more lines in the source.*
 
 Open in VS Code: [docs/REFERENCES.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/REFERENCES.md:1)
 <!-- context:end -->
@@ -91,6 +91,6 @@ Open in VS Code: [docs/REFERENCES.md:1](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Citations corrected]] - `contains` [EXTRACTED]
 - [[Credit, and what is fieldgeom's own]] - `contains` [EXTRACTED]
 - [[Other systems named in the README's comparison]] - `contains` [EXTRACTED]
-- [[REFERENCES]] - `contains` [EXTRACTED]
+- [[REFERENCES_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_282

@@ -26,7 +26,7 @@ Box3 box_of(const Cell& c, double side) {
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[Cell_7]] - `references` [EXTRACTED]
+- [[Cell_5]] - `references` [EXTRACTED]
 - [[cells.cpp]] - `contains` [EXTRACTED]
 - [[descend()]] - `calls` [EXTRACTED]
 

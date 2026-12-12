@@ -33,7 +33,7 @@ FG_HD void into(const Placed& s, double px, double py, double pz, double* q) {
 
 ## Connections
 - [[FG_HD_4]] - `references` [EXTRACTED]
-- [[Placed_2]] - `references` [EXTRACTED]
+- [[Placed_3]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 

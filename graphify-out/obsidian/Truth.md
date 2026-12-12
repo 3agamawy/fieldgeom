@@ -32,11 +32,11 @@ struct Truth {
 
 ## Connections
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[margin]] - `defines` [EXTRACTED]
-- [[nearest_8]] - `defines` [EXTRACTED]
-- [[second]] - `defines` [EXTRACTED]
-- [[size_t_63]] - `references` [EXTRACTED]
+- [[margin_1]] - `defines` [EXTRACTED]
+- [[nearest_7]] - `defines` [EXTRACTED]
+- [[second_1]] - `defines` [EXTRACTED]
+- [[size_t_65]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
-- [[value_13]] - `defines` [EXTRACTED]
+- [[value_17]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

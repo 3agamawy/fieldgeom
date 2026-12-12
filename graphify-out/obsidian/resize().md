@@ -28,7 +28,7 @@ RoundEdit resize(double radius) {
 
 ## Connections
 - [[RoundEdit_3]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[edit_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

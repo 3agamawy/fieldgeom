@@ -48,11 +48,11 @@ std::shared_ptr<const Scene> edited(const Scene& scene, const graph::Shape& shap
 
 ## Connections
 - [[Documentedit()]] - `calls` [EXTRACTED]
-- [[Scene_27]] - `references` [EXTRACTED]
-- [[Shape_23]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
+- [[Shape_22]] - `references` [EXTRACTED]
 - [[document.cpp]] - `contains` [EXTRACTED]
 - [[resources_1]] - `calls` [INFERRED]
-- [[shared_ptr_35]] - `references` [EXTRACTED]
-- [[string_74]] - `references` [EXTRACTED]
+- [[shared_ptr_42]] - `references` [EXTRACTED]
+- [[string_102]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_378

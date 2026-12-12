@@ -27,7 +27,7 @@ struct DeclareFeature {  // "feature.declare": feature.id is not used
 - [[dot-operator()()_1]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[feature_4]] - `defines` [EXTRACTED]
+- [[feature_2]] - `defines` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/compile_test.cpp"
+source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 222"
-location: "L47"
+community: "Community 35"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_35
 ---
 
 # codes()
@@ -14,12 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile_test.cpp]] · [tests/compile_test.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:47)
+in [[graph_test.cpp]] · [tests/graph_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:39)
 
 ```cpp
-std::vector<std::string> codes(const Compiled& c) {
+std::vector<std::string> codes(const Graph& g, NodeId root) {
   std::vector<std::string> out;
-  for (const fg::Diagnostic& d : c.diagnostics) {
+  for (const fg::Diagnostic& d : g.validate(root)) {
+    EXPECT_EQ(d.severity, fg::Severity::Error);
+    EXPECT_FALSE(d.message.empty());
+    EXPECT_FALSE(d.effect.empty());
     out.push_back(d.code);
   }
   return out;
@@ -28,10 +31,11 @@ std::vector<std::string> codes(const Compiled& c) {
 <!-- context:end -->
 
 ## Connections
-- [[Compiled]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
-- [[compile_test.cpp]] - `contains` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[TEST()_35]] - `calls` [EXTRACTED]
+- [[graph_test.cpp]] - `contains` [EXTRACTED]
+- [[string_97]] - `references` [EXTRACTED]
+- [[vector_109]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "tests/stock_test.cpp"
 type: "code"
-community: "Community 155"
-location: "L156"
+community: "Community 170"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_170
 ---
 
 # first
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:156)
+in [[stock_test.cpp]] · [tests/stock_test.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:24)
 
 ```cpp
-    std::uint32_t first = 0;
+  std::vector<sweep::Move> first;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_3]] - `defines` [EXTRACTED]
+- [[Scene_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_170

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 13
 ---
 
 # Community 335
 
-**Members:** 18 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval_1]] - code
-- [[OffsetsScaleAndComplement]] - code
+- [[ABallSweepsACapsule]] - code
+- [[AStageIsItsOutline]] - code
+- [[AToolThatCannotBeUsedIsRefused]] - code
+- [[Cusp]] - code
 - [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_28]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[g_5]] - code - tests/eval_test.cpp
-- [[hole_2]] - code - tests/eval_test.cpp
-- [[part_18]] - code - tests/eval_test.cpp
+- [[Sweep_5]] - code
+- [[TEST()_31]] - code - tests/sweep_test.cpp
+- [[TheHeightIsTheClosedFormWithinANanometre]] - code
+- [[TheHighestPointsAreMidwayBetweenTheMoves]] - code
+- [[TheLeastOverAMoveMatchesManyPlacesAlongIt]] - code
+- [[TheRecordNamesTheNearestMove]] - code
+- [[bits()]] - code - tests/sweep_test.cpp
+- [[uint64_t_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,14 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 178]]
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 222]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 178]]
 
 ## Top bridge nodes
-- [[TEST()_28]] - degree 21, connects to 6 communities
-- [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()_1]] - degree 3, connects to 1 community
+- [[TEST()_31]] - degree 14, connects to 2 communities
+- [[bits()]] - degree 3, connects to 1 community
+- [[RangesContainTheFieldOverABox]] - degree 2, connects to 1 community

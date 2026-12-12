@@ -28,8 +28,8 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:147](vscode://file/C:/Users/3aga
 - [[Design_2]] - `method` [EXTRACTED]
 - [[Full sizes along x, y and z.]] - `rationale_for` [EXTRACTED]
 - [[Shape_4]] - `references` [EXTRACTED]
-- [[build()_1]] - `calls` [INFERRED]
 - [[build()_2]] - `calls` [INFERRED]
+- [[build()_3]] - `calls` [INFERRED]
 - [[single_unbalanced()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

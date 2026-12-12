@@ -95,10 +95,10 @@ std::string view_json(const api::Scene& scene) {
 - [[dot-items()]] - `calls` [INFERRED]
 - [[dot-view()_3]] - `calls` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Scene_3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[Scene_4]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[put()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

@@ -26,8 +26,8 @@ struct Answer {
 
 ## Connections
 - [[Kind_6]] - `references` [EXTRACTED]
-- [[kind_37]] - `defines` [EXTRACTED]
+- [[kind_36]] - `defines` [EXTRACTED]
 - [[spans.h]] - `contains` [EXTRACTED]
-- [[t_12]] - `defines` [EXTRACTED]
+- [[t_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_436

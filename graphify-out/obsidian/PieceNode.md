@@ -32,9 +32,9 @@ struct PieceNode {
 - [[Tables]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
-- [[child_8]] - `defines` [EXTRACTED]
-- [[hi_28]] - `defines` [EXTRACTED]
-- [[lo_29]] - `defines` [EXTRACTED]
-- [[uint32_t_102]] - `references` [EXTRACTED]
+- [[child_6]] - `defines` [EXTRACTED]
+- [[hi_26]] - `defines` [EXTRACTED]
+- [[lo_27]] - `defines` [EXTRACTED]
+- [[uint32_t_103]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

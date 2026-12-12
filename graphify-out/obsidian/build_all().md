@@ -75,7 +75,7 @@ void build_all(Exec& run, const Tables& t, const Patches& patches, Tree<Exec>& t
 <!-- context:end -->
 
 ## Connections
-- [[dot-make()_1]] - `calls` [INFERRED]
+- [[dot-make()_2]] - `calls` [INFERRED]
 - [[Patches]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]

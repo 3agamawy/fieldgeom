@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/browser.mjs"
 type: "code"
-community: "Community 444"
+community: "Community 112"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_444
+  - community/Community_112
 ---
 
 # until()
@@ -31,8 +31,8 @@ const until = async (code, what = code, seconds = 60) => {
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
 - [[cutDone()]] - `calls` [EXTRACTED]
-- [[pause()_1]] - `calls` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
 - [[picture()]] - `calls` [EXTRACTED]
 - [[run()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_444
+#graphify/code #graphify/EXTRACTED #community/Community_112

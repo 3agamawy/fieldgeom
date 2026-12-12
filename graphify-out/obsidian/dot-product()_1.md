@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 78"
+community: "Community 95"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_95
 ---
 
 # .product()
@@ -27,4 +27,4 @@ tags:
 - [[mul_down()]] - `calls` [EXTRACTED]
 - [[mul_up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_95

@@ -38,6 +38,6 @@ std::vector<PatchId> faces_of(const DfmReport& r) {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[add()_2]] - `calls` [EXTRACTED]
 - [[apichecks.cpp]] - `contains` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[vector_123]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_390

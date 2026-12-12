@@ -47,14 +47,14 @@ Report report_of(const std::shared_ptr<const api::Scene>& held, const graph::Sha
 ## Connections
 - [[Document]] - `references` [EXTRACTED]
 - [[Report]] - `references` [EXTRACTED]
-- [[Scene_34]] - `references` [EXTRACTED]
-- [[Shape_26]] - `references` [EXTRACTED]
+- [[Scene_35]] - `references` [EXTRACTED]
+- [[Shape_24]] - `references` [EXTRACTED]
 - [[coverage_5]] - `calls` [EXTRACTED]
 - [[features()]] - `calls` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[features_json()]] - `calls` [EXTRACTED]
-- [[shared_ptr_48]] - `references` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
-- [[vector_133]] - `references` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
+- [[vector_144]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

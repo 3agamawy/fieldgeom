@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/view/cells.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
 community: "Community 246"
-location: "L55"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cells.h]] · [include/fieldgeom/view/cells.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:55)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:88)
 
 ```cpp
-  double size = 0.0;               // the side of a cell, mm
-  std::uint32_t levels = 0;        // the search started from cells 2^levels cells wide
+  double within_mm = 0.0;          // eval::EvalOptions::within_mm
+  std::uint64_t most = 4'000'000;  // cells
+  std::uint32_t levels = 0;        // CellOptions::levels
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceCells]] - `defines` [EXTRACTED]
+- [[WitnessOptions]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

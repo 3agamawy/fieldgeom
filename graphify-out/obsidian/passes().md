@@ -86,7 +86,7 @@ std::vector<brick::Pose> passes(const fg::brep::Bricks& bricks, std::size_t runs
 - [[check()_4]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[prepare()_2]] - `calls` [EXTRACTED]
-- [[size_t_61]] - `references` [EXTRACTED]
-- [[vector_144]] - `references` [EXTRACTED]
+- [[size_t_63]] - `references` [EXTRACTED]
+- [[vector_154]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

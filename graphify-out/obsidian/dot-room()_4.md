@@ -22,11 +22,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `calls` [EXTRACTED]
+- [[dot-add()_20]] - `calls` [EXTRACTED]
 - [[dot-evaluate()_2]] - `calls` [INFERRED]
 - [[dot-stretch()_2]] - `calls` [EXTRACTED]
 - [[dot-take()_6]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_65]] - `references` [EXTRACTED]
+- [[size_t_68]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

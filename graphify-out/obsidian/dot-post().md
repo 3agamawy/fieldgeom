@@ -31,9 +31,9 @@ in [[service_test.cpp]] · [tests/service_test.cpp:101](vscode://file/C:/Users/3
 - [[dot-edit()_1]] - `calls` [EXTRACTED]
 - [[dot-load()_2]] - `calls` [EXTRACTED]
 - [[dot-load_text()]] - `calls` [EXTRACTED]
-- [[dot-probe()_3]] - `calls` [EXTRACTED]
+- [[dot-probe()_4]] - `calls` [EXTRACTED]
 - [[ServiceTest]] - `method` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
-- [[string_113]] - `references` [EXTRACTED]
+- [[string_116]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

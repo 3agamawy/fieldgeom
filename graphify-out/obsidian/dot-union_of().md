@@ -2,7 +2,7 @@
 source_file: "src/graph/graph.cpp"
 type: "code"
 community: "Community 79"
-location: "L183"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:183](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:183)
+in [[graph.cpp]] · [src/graph/graph.cpp:186](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:186)
 
 ```cpp
   // What a union (min) of fields with these classes promises. Outside, the smaller distance is
@@ -37,7 +37,7 @@ in [[graph.cpp]] · [src/graph/graph.cpp:183](vscode://file/C:/Users/3agamawy/fi
 - [[Classifier]] - `method` [EXTRACTED]
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[bound_at_best()]] - `calls` [INFERRED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 - [[weaker()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

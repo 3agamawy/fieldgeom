@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 65"
+community: "Community 132"
 location: "L872"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_132
 ---
 
 # .score()
@@ -116,17 +116,17 @@ tags:
 - [[Ball]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Poses]] - `references` [EXTRACTED]
+- [[Poses_1]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
-- [[TEST()_40]] - `calls` [INFERRED]
+- [[TEST()_44]] - `calls` [INFERRED]
 - [[TakePoses]] - `references` [EXTRACTED]
-- [[follow()_3]] - `calls` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
-- [[since()_7]] - `calls` [EXTRACTED]
-- [[span_41]] - `references` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[since()_1]] - `calls` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
-- [[vector_143]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_132

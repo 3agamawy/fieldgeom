@@ -24,7 +24,8 @@ tags:
 ## Connections
 - [[dot-node()_1]] - `calls` [EXTRACTED]
 - [[PatchId]] - `method` [EXTRACTED]
+- [[Stockmove_of()]] - `calls` [INFERRED]
 - [[patch_json()_1]] - `calls` [INFERRED]
-- [[uint64_t_63]] - `references` [EXTRACTED]
+- [[uint64_t_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

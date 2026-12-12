@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 51"
+community: "Community 345"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_345
 ---
 
 # has_spans()
@@ -25,4 +25,4 @@ bool has_spans(const compile::Program& program) { return spans::possible(program
 - [[Program]] - `references` [EXTRACTED]
 - [[direct.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_345

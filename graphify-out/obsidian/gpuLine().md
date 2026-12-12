@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/gpu.ts"
 type: "code"
-community: "Community 240"
+community: "Community 248"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_248
 ---
 
 # gpuLine()
@@ -46,4 +46,4 @@ export function gpuLine(gpu: GpuUse | undefined): string {
 - [[megabytes()_1]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_248

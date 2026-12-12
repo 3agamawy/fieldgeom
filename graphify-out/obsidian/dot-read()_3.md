@@ -50,7 +50,7 @@ in [[recognise.cpp]] · [src/feature/recognise.cpp:108](vscode://file/C:/Users/3
 - [[dot-cover()]] - `calls` [EXTRACTED]
 - [[dot-ends()]] - `calls` [EXTRACTED]
 - [[dot-group()]] - `calls` [EXTRACTED]
-- [[dot-name()_1]] - `calls` [EXTRACTED]
+- [[dot-name()_2]] - `calls` [EXTRACTED]
 - [[dot-side()_1]] - `calls` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[RoundFeatures]] - `references` [EXTRACTED]

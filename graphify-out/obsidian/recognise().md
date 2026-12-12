@@ -26,10 +26,10 @@ RoundFeatures recognise(const brep::Model& model, std::uint32_t solid, const bre
 ## Connections
 - [[23. Round features recognised on an imported part_1]] - `references` [INFERRED]
 - [[dot-Reader()_1]] - `calls` [EXTRACTED]
-- [[FaceSet_11]] - `references` [EXTRACTED]
-- [[Model_21]] - `references` [EXTRACTED]
+- [[FaceSet_12]] - `references` [EXTRACTED]
+- [[Model_22]] - `references` [EXTRACTED]
 - [[RoundFeatures]] - `references` [EXTRACTED]
 - [[recognise.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_238

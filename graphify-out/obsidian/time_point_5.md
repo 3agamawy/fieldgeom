@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 309"
+community: "Community 179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_179
 ---
 
 # time_point
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[Builder]] - `references` [EXTRACTED]
 - [[since()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_179

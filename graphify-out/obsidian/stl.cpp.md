@@ -186,14 +186,14 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Array_14]] - `imports` [EXTRACTED]
+- [[Array_15]] - `imports` [EXTRACTED]
 - [[Corners_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[finite()]] - `contains` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[read_binary()]] - `contains` [EXTRACTED]
 - [[read_stl()]] - `contains` [EXTRACTED]
 - [[read_text()]] - `contains` [EXTRACTED]

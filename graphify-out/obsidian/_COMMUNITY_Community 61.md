@@ -20,7 +20,7 @@ Where its members come from:
 - [[SolidCheck]] - code - include/fieldgeom/brep/check.h
 - [[boundary_edges]] - code - include/fieldgeom/brep/check.h
 - [[closed_8]] - code - include/fieldgeom/brep/check.h
-- [[edge_21]] - code - include/fieldgeom/brep/check.h
+- [[edge_20]] - code - include/fieldgeom/brep/check.h
 - [[edge_gap]] - code - include/fieldgeom/brep/check.h
 - [[edges_9]] - code - include/fieldgeom/brep/check.h
 - [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
@@ -33,7 +33,7 @@ Where its members come from:
 - [[genus_1]] - code - include/fieldgeom/brep/check.h
 - [[has_extent]] - code - include/fieldgeom/brep/check.h
 - [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
-- [[int32_t_6]] - code
+- [[int32_t_7]] - code
 - [[loops_3]] - code - include/fieldgeom/brep/check.h
 - [[loosest]] - code - include/fieldgeom/brep/check.h
 - [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
@@ -41,14 +41,14 @@ Where its members come from:
 - [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
 - [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
 - [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces_15]] - code - include/fieldgeom/brep/check.h
+- [[pieces_14]] - code - include/fieldgeom/brep/check.h
 - [[shared_edges]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
 - [[solids_11]] - code - include/fieldgeom/brep/check.h
 - [[turned_loops]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_103]] - code
+- [[uint32_t_104]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_140]] - code
+- [[vector_152]] - code
 - [[vertex_gap]] - code - include/fieldgeom/brep/check.h
 - [[vertices_3]] - code - include/fieldgeom/brep/check.h
 
@@ -64,7 +64,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 151]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 

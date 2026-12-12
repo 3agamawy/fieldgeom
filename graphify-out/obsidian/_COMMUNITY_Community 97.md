@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 36
 ---
 
 # Community 97
 
-**Members:** 35 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,16 +16,17 @@ Where its members come from:
 ## Members
 - [[dot-get()]] - code - include/fieldgeom/core/json_value.h
 - [[dot-meta()]] - code - tests/service_test.cpp
+- [[dot-round_at()]] - code - tests/service_test.cpp
 - [[JsonMember]] - code - include/fieldgeom/core/json_value.h
 - [[JsonValue]] - code - include/fieldgeom/core/json_value.h
 - [[Motions_5]] - code
 - [[Place_2]] - code - apps/fg/simulate.cpp
 - [[Wrong]] - code - apps/fg/simulate.cpp
 - [[add_motion()]] - code - apps/fg/simulate.cpp
-- [[at_37]] - code - apps/fg/simulate.cpp
+- [[at_41]] - code - apps/fg/simulate.cpp
 - [[axis_6]] - code - apps/fg/simulate.cpp
 - [[count_21]] - code - include/fieldgeom/core/json_value.h
-- [[first_16]] - code - include/fieldgeom/core/json_value.h
+- [[first_18]] - code - include/fieldgeom/core/json_value.h
 - [[flag_1]] - code - include/fieldgeom/core/json_value.h
 - [[is_count]] - code - include/fieldgeom/core/json_value.h
 - [[items]] - code - include/fieldgeom/core/json_value.h
@@ -38,16 +39,16 @@ Where its members come from:
 - [[numbers()]] - code - apps/fg/simulate.cpp
 - [[place_of()]] - code - apps/fg/simulate.cpp
 - [[pose_of()]] - code - apps/fg/simulate.cpp
-- [[second_1]] - code - include/fieldgeom/core/json_value.h
+- [[second_2]] - code - include/fieldgeom/core/json_value.h
 - [[simulate()_1]] - code - apps/fg/simulate.cpp
-- [[string_137]] - code
-- [[string_138]] - code
+- [[string_144]] - code
+- [[string_145]] - code
 - [[text_4]] - code - include/fieldgeom/core/json_value.h
 - [[text_of()_6]] - code - apps/fg/simulate.cpp
-- [[uint32_t_112]] - code
-- [[uint64_t_72]] - code
-- [[vector_152]] - code
-- [[vector_153]] - code
+- [[uint32_t_115]] - code
+- [[uint64_t_79]] - code
+- [[vector_164]] - code
+- [[vector_165]] - code
 - [[why_14]] - code - apps/fg/simulate.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -59,13 +60,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 122]]
-- 13 edges to [[_COMMUNITY_Community 344]]
+- 12 edges to [[_COMMUNITY_Community 43]]
 - 11 edges to [[_COMMUNITY_Community 18]]
-- 11 edges to [[_COMMUNITY_Community 43]]
+- 11 edges to [[_COMMUNITY_Community 225]]
 - 10 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 111]]

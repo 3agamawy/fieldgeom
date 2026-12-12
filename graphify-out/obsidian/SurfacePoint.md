@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 116"
+community: "Community 153"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_153
 ---
 
 # SurfacePoint
@@ -30,14 +30,14 @@ struct SurfacePoint {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_2]] - `defines` [EXTRACTED]
+- [[at_7]] - `defines` [EXTRACTED]
 - [[divided()]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[point_at()]] - `references` [EXTRACTED]
-- [[u]] - `defines` [EXTRACTED]
+- [[u_2]] - `defines` [EXTRACTED]
 - [[uu]] - `defines` [EXTRACTED]
 - [[uv]] - `defines` [EXTRACTED]
-- [[v_2]] - `defines` [EXTRACTED]
+- [[v_5]] - `defines` [EXTRACTED]
 - [[vv]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_153

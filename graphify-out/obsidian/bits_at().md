@@ -25,9 +25,9 @@ std::uint64_t bits_at(const fg::api::Scene& scene, const Vec3& p) {
 
 ## Connections
 - [[Scene_13]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[edit_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

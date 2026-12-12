@@ -44,8 +44,8 @@ std::size_t open_sides(const Surface& s) {
 
 ## Connections
 - [[Surface_25]] - `references` [EXTRACTED]
-- [[TEST()_39]] - `calls` [EXTRACTED]
+- [[TEST()_33]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_56]] - `references` [EXTRACTED]
+- [[size_t_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

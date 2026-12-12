@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 153"
+community: "Community 151"
 location: "L1495"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_153
+  - community/Community_151
 ---
 
 # .walk()
@@ -61,6 +61,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1495](vscode://file/C:
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_153
+#graphify/code #graphify/INFERRED #community/Community_151

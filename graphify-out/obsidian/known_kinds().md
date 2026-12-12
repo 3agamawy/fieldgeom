@@ -32,6 +32,6 @@ std::string known_kinds() {
 - [[dot-node()]] - `calls` [EXTRACTED]
 - [[kind_name()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

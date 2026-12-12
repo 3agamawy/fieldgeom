@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 213"
+community: "Community 243"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_213
+  - community/Community_243
 ---
 
 # Line
@@ -115,6 +115,6 @@ class Line {
 - [[read_spline()]] - `references` [EXTRACTED]
 - [[read_swept()]] - `references` [EXTRACTED]
 - [[s_]] - `defines` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_213
+#graphify/code #graphify/EXTRACTED #community/Community_243

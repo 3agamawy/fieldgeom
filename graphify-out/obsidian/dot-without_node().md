@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 35"
-location: "L124"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::without_node` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:124)
+`fg::graph::Graph::without_node` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:128)
 
 ```cpp
   // Without the node, and without every mention of it as an input. Its id is not given out again.

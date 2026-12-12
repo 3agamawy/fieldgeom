@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "tests/cut_support.h"
 type: "code"
-community: "Community 303"
-location: "L133"
+community: "Community 30"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_303
+  - community/Community_30
 ---
 
 # state
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:133](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:133)
+in [[cut_support.h]] · [tests/cut_support.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cut_support.h:19)
 
 ```cpp
-  std::uint32_t state;
+  std::uint64_t state;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_1]] - `defines` [EXTRACTED]
+- [[Numbers]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_303
+#graphify/code #graphify/EXTRACTED #community/Community_30

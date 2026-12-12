@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 271"
+community: "Community 7"
 location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_7
 ---
 
 # Reader::placement_frame()
@@ -38,12 +38,12 @@ Reader::Placement Reader::placement_frame(Inst item, const Context& c, Frame3& o
 - [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[Context_3]] - `references` [EXTRACTED]
-- [[Context_4]] - `references` [EXTRACTED]
+- [[Context_5]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
-- [[Placement_4]] - `references` [EXTRACTED]
+- [[Placement_3]] - `references` [EXTRACTED]
 - [[Placement_5]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_7

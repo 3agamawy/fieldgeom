@@ -62,10 +62,10 @@ Picture drawn(const fg::mesh::Surface& s, const view::Camera& c) {
 
 ## Connections
 - [[dot-compare()]] - `calls` [EXTRACTED]
-- [[Camera_6]] - `references` [EXTRACTED]
+- [[Camera_5]] - `references` [EXTRACTED]
 - [[DirectView]] - `references` [EXTRACTED]
 - [[Picture]] - `references` [EXTRACTED]
-- [[Surface_22]] - `references` [EXTRACTED]
+- [[Surface_20]] - `references` [EXTRACTED]
 - [[WitnessCache]] - `references` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[plane_of()]] - `calls` [EXTRACTED]

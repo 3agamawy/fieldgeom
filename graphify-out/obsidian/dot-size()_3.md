@@ -27,6 +27,6 @@ tags:
 - [[Documentlabel()]] - `calls` [INFERRED]
 - [[Documentsize()]] - `calls` [INFERRED]
 - [[History]] - `method` [EXTRACTED]
-- [[size_t_39]] - `references` [EXTRACTED]
+- [[size_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_267

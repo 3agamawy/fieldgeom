@@ -1,12 +1,12 @@
 ---
-source_file: "tests/service_test.cpp"
+source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 43"
-location: "L810"
+community: "Community 64"
+location: "L621"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_64
 ---
 
 # .probe()
@@ -14,29 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:810](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:810)
+in [[reader.cpp]] · [src/step/reader.cpp:621](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:621)
 
 ```cpp
-  // The service's answers at these points.
-  std::vector<JsonValue> probe(const std::string& model, const std::vector<Vec3>& points) {
-    fg::JsonWriter w;
-    w.begin_object().key("points").begin_array();
-    for (const Vec3& p : points) w.begin_array(true).exact(p.x).exact(p.y).exact(p.z).end_array();
-    w.end_array().end_object();
-    return parse(post("/models/" + model + "/probe", w.take())).get("points")->items;
+  io::Probe probe(io::ByteSource& source) const override {
+    char head[64];
+    const std::size_t n = source.read_at(0, head);
+    std::string_view text(head, n);
+    if (text.starts_with("\xEF\xBB\xBF")) text.remove_prefix(3);
+    while (!text.empty() && static_cast<unsigned char>(text.front()) <= ' ') text.remove_prefix(1);
+    io::Probe p;
+    p.recognized = text.starts_with("ISO-10303-21");
+    if (p.recognized) p.detail = "an ISO 10303-21 exchange file";
+    return p;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-post()]] - `calls` [EXTRACTED]
-- [[JsonValue]] - `references` [EXTRACTED]
-- [[JsonWriter]] - `references` [INFERRED]
-- [[ServiceDocumentTest]] - `method` [EXTRACTED]
-- [[TEST_F()]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[parse()]] - `calls` [EXTRACTED]
-- [[string_113]] - `references` [EXTRACTED]
-- [[vector_123]] - `references` [EXTRACTED]
+- [[dot-read_at()]] - `calls` [INFERRED]
+- [[ByteSource]] - `references` [EXTRACTED]
+- [[Probe]] - `references` [EXTRACTED]
+- [[StepImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_64

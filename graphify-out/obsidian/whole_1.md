@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/recognise.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 343"
-location: "L84"
+community: "Community 325"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_343
+  - community/Community_325
 ---
 
 # whole
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise.cpp]] · [src/feature/recognise.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/recognise.cpp:84)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:60)
 
 ```cpp
-  double covered = 0.0;      // 0 to 1: the least of three heights
-  double covered_mid = 0.0;  // at the middle height
-  bool whole = false;
+  // When the card cannot hold the bricks of the one solid at once (plans/VIEWER_FIXES.md, item 4):
+  // the whole of them here, and the parts of space that go to the card one after the other.
+  std::shared_ptr<const brep::Bricks> whole;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Wall_1]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_343
+#graphify/code #graphify/EXTRACTED #community/Community_325

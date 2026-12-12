@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › The shape file, as built in step 2b
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Edges on B-spline curves, hyperbolas and parabolas, as built in part 2d
 > | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
-> | H7 | **An imported solid is named in a shape file by its content id, and its data is not stored yet.** Loading such a file gives no field and says which solid is missing | The architecture stores imported data beside the file. That store is not needed before parts are saved with their imports (P6) | Cheap |
+> | E4 | **A crossing of a path with such an edge counts only when it is certain**: one simple root, strictly inside a piece. Places that are not certain are settled by the ends of the stretch (the parity of all crossings is the parity the two ends give), or the path answers "cannot tell" and another path is tried | The in-trim test counts crossings. A crossing counted wrongly is a confident wrong a …
 
-Open in VS Code: [docs/DECISIONS.md:207](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:207)
+Open in VS Code: [docs/DECISIONS.md:242](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:242)
 <!-- context:end -->
 
 ## Connections

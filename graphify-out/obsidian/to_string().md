@@ -1,12 +1,12 @@
 ---
-source_file: "src/core/diagnostic.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 129"
-location: "L7"
+community: "Community 118"
+location: "L28"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_129
+  - graphify/INFERRED
+  - community/Community_118
 ---
 
 # to_string()
@@ -14,25 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.cpp]] · [src/core/diagnostic.cpp:7](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/diagnostic.cpp:7)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:28)
 
 ```cpp
-const char* to_string(Severity s) noexcept {
+constexpr const char* to_string(Status s) {
   switch (s) {
-    case Severity::Info:
-      return "info";
-    case Severity::Warning:
-      return "warning";
-    case Severity::Error:
-      return "error";
+    case Status::Certified:
+      return "certified";
+    case Status::BoundOnly:
+      return "bound-only";
+    case Status::Unknown:
+      return "unknown";
   }
-  return "unknown";
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Severity]] - `references` [EXTRACTED]
-- [[diagnostic.cpp]] - `contains` [EXTRACTED]
+- [[Status_1]] - `references` [EXTRACTED]
+- [[TEST()_52]] - `calls` [INFERRED]
+- [[compare()_1]] - `calls` [INFERRED]
+- [[evaluator.h]] - `contains` [EXTRACTED]
+- [[main()_1]] - `calls` [INFERRED]
+- [[surface_text()]] - `calls` [INFERRED]
+- [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/INFERRED #community/Community_118

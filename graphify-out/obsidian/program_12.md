@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/boundary/table.h"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 407"
-location: "L26"
+community: "Community 362"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_407
+  - community/Community_362
 ---
 
 # program
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.h]] · [include/fieldgeom/boundary/table.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:26)
+in [[frames.h]] · [include/fieldgeom/process/frames.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:85)
 
 ```cpp
-  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
+  std::shared_ptr<const compile::Program> program;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Table]] - `defines` [EXTRACTED]
+- [[FramedField]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_407
+#graphify/code #graphify/EXTRACTED #community/Community_362

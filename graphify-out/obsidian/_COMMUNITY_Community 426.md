@@ -16,12 +16,12 @@ Where its members come from:
 ## Members
 - [[Reach_1]] - code - include/fieldgeom/dfm/dfm.h
 - [[asked_15]] - code - include/fieldgeom/dfm/dfm.h
-- [[faces_19]] - code - include/fieldgeom/dfm/dfm.h
+- [[faces_17]] - code - include/fieldgeom/dfm/dfm.h
 - [[lift_1]] - code - include/fieldgeom/dfm/dfm.h
 - [[note_11]] - code - include/fieldgeom/dfm/dfm.h
 - [[rays_2]] - code - include/fieldgeom/dfm/dfm.h
 - [[unreached]] - code - include/fieldgeom/dfm/dfm.h
-- [[way_8]] - code - include/fieldgeom/dfm/dfm.h
+- [[way_6]] - code - include/fieldgeom/dfm/dfm.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -34,7 +34,7 @@ JsonValue body_of(const Request& q) {
 - [[dot-direct()]] - `calls` [EXTRACTED]
 - [[dot-edit()_2]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
-- [[dot-probe()_4]] - `calls` [EXTRACTED]
+- [[dot-probe()_5]] - `calls` [EXTRACTED]
 - [[dot-set()_3]] - `calls` [EXTRACTED]
 - [[dot-slice()]] - `calls` [EXTRACTED]
 - [[dot-surface()_6]] - `calls` [EXTRACTED]

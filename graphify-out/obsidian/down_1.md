@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_math_test.cpp"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 95"
-location: "L45"
+community: "Community 444"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_444
 ---
 
 # down
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_math_test.cpp]] · [tests/interval_math_test.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:45)
+in [[frames.h]] · [include/fieldgeom/process/frames.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:76)
 
 ```cpp
-  R down = 0;
+    IAffine down;  // parent -> this frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `defines` [EXTRACTED]
+- [[One_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_444

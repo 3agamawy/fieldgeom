@@ -33,8 +33,8 @@ std::string points_text(const std::vector<Vec3>& points) {
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[mm()]] - `calls` [EXTRACTED]
 - [[spline_numbers()]] - `calls` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
-- [[vector_70]] - `references` [EXTRACTED]
+- [[vector_75]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 116"
+community: "Community 153"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_153
 ---
 
 # minus()
@@ -27,4 +27,4 @@ inline Control minus(const Control& a, const Control& b) {
 - [[Control]] - `references` [EXTRACTED]
 - [[patch_math.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_153

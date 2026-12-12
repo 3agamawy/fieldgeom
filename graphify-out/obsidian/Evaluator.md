@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 211"
+community: "Community 246"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_246
 ---
 
 # Evaluator
@@ -32,7 +32,7 @@ class Evaluator {
 ## Connections
 - [[dot-Builder()_2]] - `references` [EXTRACTED]
 - [[dot-Cutter()]] - `references` [EXTRACTED]
-- [[dot-Field()]] - `references` [EXTRACTED]
+- [[dot-Field()_1]] - `references` [EXTRACTED]
 - [[dot-SlowOnOneSide()]] - `references` [EXTRACTED]
 - [[dot-Watch()]] - `references` [EXTRACTED]
 - [[dot-batch()_4]] - `method` [EXTRACTED]
@@ -50,6 +50,7 @@ class Evaluator {
 - [[Part_6]] - `references` [EXTRACTED]
 - [[Part_5]] - `references` [EXTRACTED]
 - [[Part_7]] - `references` [EXTRACTED]
+- [[Planted]] - `inherits` [EXTRACTED]
 - [[Reference]] - `inherits` [EXTRACTED]
 - [[SlowOnOneSide]] - `references` [EXTRACTED]
 - [[Watch]] - `references` [EXTRACTED]
@@ -59,6 +60,7 @@ class Evaluator {
 - [[cut_at_faces()]] - `references` [EXTRACTED]
 - [[descend()]] - `references` [EXTRACTED]
 - [[direct_view()]] - `references` [EXTRACTED]
+- [[evaluate_within()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[export_mesh()]] - `references` [EXTRACTED]
 - [[extract()]] - `references` [EXTRACTED]
@@ -66,9 +68,9 @@ class Evaluator {
 - [[impl__1]] - `references` [EXTRACTED]
 - [[make()]] - `references` [EXTRACTED]
 - [[make_reference_evaluator()]] - `references` [EXTRACTED]
-- [[refill()_1]] - `references` [EXTRACTED]
 - [[refill()]] - `references` [EXTRACTED]
+- [[refill()_1]] - `references` [EXTRACTED]
 - [[surface_cells()]] - `references` [EXTRACTED]
 - [[witnesses()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_246

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 113"
 location: "L1273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_113
 ---
 
 # .edge()
@@ -41,12 +41,12 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1273](vscode://file/C:
 ## Connections
 - [[dot-curve()_1]] - `calls` [EXTRACTED]
 - [[dot-f64()]] - `calls` [EXTRACTED]
-- [[dot-first()]] - `calls` [EXTRACTED]
+- [[dot-first()_1]] - `calls` [EXTRACTED]
 - [[dot-flag()_2]] - `calls` [EXTRACTED]
 - [[dot-known()]] - `calls` [EXTRACTED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_113

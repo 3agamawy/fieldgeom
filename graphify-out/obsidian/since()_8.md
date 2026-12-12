@@ -26,7 +26,7 @@ double since(Clock::time_point from) {
 ## Connections
 - [[check()_4]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
-- [[steady()]] - `calls` [EXTRACTED]
+- [[steady()_1]] - `calls` [EXTRACTED]
 - [[time_point_10]] - `references` [EXTRACTED]
 - [[versions()]] - `calls` [EXTRACTED]
 

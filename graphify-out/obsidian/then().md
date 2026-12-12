@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 27"
+community: "Community 251"
 location: "L138"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_27
+  - graphify/INFERRED
+  - community/Community_251
 ---
 
 # then()
@@ -34,7 +34,8 @@ inline IAffine then(const IAffine& a, const IAffine& b) {
 ## Connections
 - [[dot-linear()_2]] - `calls` [INFERRED]
 - [[dot-lower()]] - `calls` [INFERRED]
+- [[Framesbetween()]] - `calls` [INFERRED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/INFERRED #community/Community_251

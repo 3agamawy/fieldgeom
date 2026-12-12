@@ -31,6 +31,6 @@ enum class Severity : std::uint8_t { Info, Warning, Error };
 - [[Readerdiag()]] - `references` [EXTRACTED]
 - [[Warning]] - `case_of` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
-- [[to_string()]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_129

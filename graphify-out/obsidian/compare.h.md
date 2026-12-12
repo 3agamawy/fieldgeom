@@ -138,10 +138,10 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[patch_id.h]] - `imports` [EXTRACTED]
 - [[scan_test.cpp]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

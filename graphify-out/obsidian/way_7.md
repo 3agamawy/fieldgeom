@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/checks.h"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 400"
-location: "L65"
+community: "Community 439"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_400
+  - community/Community_439
 ---
 
 # way
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[checks.h]] · [include/fieldgeom/api/checks.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/checks.h:65)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:71)
 
 ```cpp
-  // corners: the axis of the tool. reach: the direction the tool comes from, pointing away
-  // from the part.
-  Vec3 way{0.0, 0.0, 1.0};
+  Vec3 across;  // one pixel to the right, mm
+  Vec3 down;    // one pixel down, mm
+  Vec3 way;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DfmRequest]] - `defines` [EXTRACTED]
+- [[Plane]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_400
+#graphify/code #graphify/EXTRACTED #community/Community_439

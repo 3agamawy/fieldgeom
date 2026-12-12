@@ -28,9 +28,9 @@ struct Answer {
 
 ## Connections
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[hi_22]] - `defines` [EXTRACTED]
+- [[hi_19]] - `defines` [EXTRACTED]
 - [[int8_t]] - `references` [EXTRACTED]
-- [[lo_23]] - `defines` [EXTRACTED]
+- [[lo_20]] - `defines` [EXTRACTED]
 - [[looks_1]] - `defines` [EXTRACTED]
 - [[open_11]] - `defines` [EXTRACTED]
 - [[side_17]] - `defines` [EXTRACTED]

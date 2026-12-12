@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 143"
-location: "L66"
+community: "Community 21"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_21
 ---
 
 # params
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:66)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:116)
 
 ```cpp
-  prim::Params params{};       // primitives: the sizes, in the leaf's own frame
+  // Circle: {r}. Ellipse: {a, b}. Hyperbola: {a, b}. Parabola: {f}.
+  std::array<double, 2> params{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[Curve_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_21

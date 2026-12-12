@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # end_of()
@@ -56,11 +56,11 @@ bool end_of(const Witness& w, const Vec3& normal, const Finder& f, End& out) {
 - [[End]] - `references` [EXTRACTED]
 - [[Finder_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[Witness_1]] - `references` [EXTRACTED]
+- [[Witness_4]] - `references` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[find_ends()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[unit()_6]] - `calls` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

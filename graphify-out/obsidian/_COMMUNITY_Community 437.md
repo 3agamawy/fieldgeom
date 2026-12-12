@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 437
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[build.mjs]] - code - apps/web/build.mjs
-- [[esbuild]] - concept - apps/web/package.json
-- [[esbuild@]] - code - apps/web/package.json
-- [[packages]] - code - apps/web/build.mjs
-- [[ref_node_fs]] - concept
-- [[texts]] - code - apps/web/build.mjs
+- [[Drawn]] - code - tests/mesh_test.cpp
+- [[Engine_14]] - code
+- [[Scene_33]] - code
+- [[draw()_2]] - code - tests/mesh_test.cpp
+- [[engine_15]] - code - tests/mesh_test.cpp
+- [[scene_34]] - code - tests/mesh_test.cpp
+- [[shared_ptr_49]] - code
+- [[surface_22]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 364]]
 
 ## Top bridge nodes
-- [[esbuild]] - degree 3, connects to 1 community
-- [[esbuild@]] - degree 2, connects to 1 community
-- [[ref_node_fs]] - degree 2, connects to 1 community
+- [[Drawn]] - degree 12, connects to 3 communities
+- [[draw()_2]] - degree 6, connects to 3 communities
+- [[scene_34]] - degree 3, connects to 1 community

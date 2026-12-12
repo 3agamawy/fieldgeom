@@ -54,6 +54,7 @@ bool finish_placement(Placement& place) {
 ## Connections
 - [[dot-face_set()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [EXTRACTED]
 - [[Placement_3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]

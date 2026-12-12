@@ -1,12 +1,11 @@
 ---
-source_file: "bench/engine_race.cpp"
+source_file: ""
 type: "code"
-community: "Community 228"
-location: "L34"
+community: "Community 201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/Community_201
 ---
 
 # Clock
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine_race.cpp]] · [bench/engine_race.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:34)
-
-```cpp
-using Clock = std::chrono::steady_clock;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[engine_race.cpp]] - `contains` [EXTRACTED]
+- [[evaluate_within()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_228
+#graphify/code #graphify/EXTRACTED #community/Community_201

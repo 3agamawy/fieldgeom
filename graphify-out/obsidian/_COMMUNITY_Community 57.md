@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 51
 ---
 
 # Community 57
 
-**Members:** 62 nodes
+**Members:** 51 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,30 +15,32 @@ Where its members come from:
 
 ## Members
 - [[dot-PatchId()]] - code - include/fieldgeom/core/patch_id.h
+- [[dot-face()_5]] - code - include/fieldgeom/core/patch_id.h
 - [[dot-fits()]] - code - include/fieldgeom/core/patch_id.h
 - [[dot-from_bits()]] - code - include/fieldgeom/core/patch_id.h
+- [[dot-index()]] - code - apps/fg/view.h
 - [[dot-instance()]] - code - include/fieldgeom/core/patch_id.h
+- [[dot-key()_2]] - code - src/mesh/faces.cpp
+- [[dot-list()_3]] - code - apps/fg/view.h
 - [[dot-node()_1]] - code - include/fieldgeom/core/patch_id.h
 - [[dot-op_id()]] - code - include/fieldgeom/core/patch_id.h
 - [[dot-parent_a()]] - code - include/fieldgeom/core/patch_id.h
 - [[dot-parent_b()]] - code - include/fieldgeom/core/patch_id.h
+- [[dot-parts()]] - code - include/fieldgeom/process/stock.h
 - [[dot-role()_1]] - code - include/fieldgeom/core/patch_id.h
-- [[Crossing_2]] - code - src/mesh/export.cpp
 - [[Key_4]] - code - bench/face_work.cpp
-- [[Kind_40]] - code
-- [[Node_23]] - code
 - [[PatchId]] - code - include/fieldgeom/core/patch_id.h
+- [[PatchTable]] - code - apps/fg/view.h
 - [[PatchTableindex()]] - code - apps/fg/view_slices.cpp
-- [[Scene_35]] - code
-- [[SurfaceGolden]] - code
-- [[TEST()_41]] - code - tests/surface_golden_test.cpp
-- [[TheSurfaceOfEveryExampleIsWhatItWasBeforeStepOne]] - code
-- [[basic()]] - code - apps/service/face.cpp
+- [[Scene_36]] - code
+- [[Stockmove_of()]] - code - src/process/stock.cpp
+- [[Stockprogram()]] - code - src/process/stock.cpp
+- [[Stockzone_of()]] - code - src/process/stock.cpp
 - [[bits]] - code - include/fieldgeom/core/patch_id.h
+- [[describe()_3]] - code - src/api/scene.cpp
 - [[design_face_json()]] - code - apps/service/face.cpp
 - [[face_json()]] - code - apps/service/face.cpp
 - [[feature_json()]] - code - apps/service/face.cpp
-- [[is_role()]] - code - include/fieldgeom/core/patch_id.h
 - [[kMaxOp]] - code - include/fieldgeom/core/patch_id.h
 - [[kMaxParent]] - code - include/fieldgeom/core/patch_id.h
 - [[kNoFace]] - code - include/fieldgeom/core/patch_id.h
@@ -46,36 +48,23 @@ Where its members come from:
 - [[kParentBits]] - code - include/fieldgeom/core/patch_id.h
 - [[kRoleBits]] - code - include/fieldgeom/core/patch_id.h
 - [[key()_1]] - code - bench/face_work.cpp
-- [[main()_12]] - code - bench/face_work.cpp
-- [[normal_14]] - code - src/mesh/export.cpp
-- [[optional_3]] - code
-- [[optional_4]] - code
-- [[patch_13]] - code - src/mesh/export.cpp
-- [[patch_from_json()]] - code - src/api/scene.cpp
-- [[patch_from_text()]] - code - include/fieldgeom/core/patch_id.h
+- [[map_14]] - code
+- [[patch_json()]] - code - apps/fg/view_slices.cpp
 - [[patch_json()_1]] - code - src/api/scene.cpp
-- [[point_21]] - code - src/mesh/export.cpp
 - [[put_face()]] - code - tests/surface_golden_test.cpp
-- [[role_name()]] - code - include/fieldgeom/core/patch_id.h
 - [[same_face()]] - code - tests/seam_free_test.cpp
-- [[side_name()]] - code - apps/service/face.cpp
-- [[since()_6]] - code - bench/face_work.cpp
-- [[size_names()]] - code - apps/service/face.cpp
 - [[sizes_json()]] - code - apps/service/face.cpp
-- [[span_40]] - code
-- [[string_122]] - code
-- [[string_123]] - code
-- [[string_view_36]] - code
-- [[string_view_37]] - code
-- [[surface_hash()]] - code - tests/surface_golden_test.cpp
-- [[time_point_8]] - code
+- [[string_130]] - code
 - [[to_model()]] - code - apps/service/face.cpp
 - [[to_text()_1]] - code - include/fieldgeom/core/patch_id.h
-- [[uint32_t_98]] - code
+- [[tuple_1]] - code
 - [[uint32_t_99]] - code
 - [[uint32_t_100]] - code
-- [[uint64_t_63]] - code
-- [[uint8_t_19]] - code
+- [[uint32_t_101]] - code
+- [[uint64_t_68]] - code
+- [[uint64_t_69]] - code
+- [[uint64_t_70]] - code
+- [[vector_146]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,25 +74,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 185]]
-- 12 edges to [[_COMMUNITY_Community 130]]
-- 6 edges to [[_COMMUNITY_Community 144]]
-- 5 edges to [[_COMMUNITY_Community 19]]
+- 8 edges to [[_COMMUNITY_Community 144]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 7 edges to [[_COMMUNITY_Community 100]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 130]]
+- 6 edges to [[_COMMUNITY_Community 122]]
+- 6 edges to [[_COMMUNITY_Community 123]]
+- 5 edges to [[_COMMUNITY_Community 179]]
+- 5 edges to [[_COMMUNITY_Community 146]]
 - 5 edges to [[_COMMUNITY_Community 290]]
-- 5 edges to [[_COMMUNITY_Community 294]]
-- 4 edges to [[_COMMUNITY_Community 211]]
-- 4 edges to [[_COMMUNITY_Community 122]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 145]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 145]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 403]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 185]]
 - 2 edges to [[_COMMUNITY_Community 390]]
 - 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 362]]
+- 2 edges to [[_COMMUNITY_Community 183]]
+- 2 edges to [[_COMMUNITY_Community 172]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 434]]
 - 1 edge to [[_COMMUNITY_Community 394]]
 - 1 edge to [[_COMMUNITY_Community 424]]
@@ -116,26 +108,26 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 230]]
 - 1 edge to [[_COMMUNITY_Community 399]]
-- 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 299]]
 - 1 edge to [[_COMMUNITY_Community 359]]
-- 1 edge to [[_COMMUNITY_Community 298]]
-- 1 edge to [[_COMMUNITY_Community 369]]
-- 1 edge to [[_COMMUNITY_Community 454]]
+- 1 edge to [[_COMMUNITY_Community 462]]
+- 1 edge to [[_COMMUNITY_Community 395]]
 - 1 edge to [[_COMMUNITY_Community 366]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 454]]
 - 1 edge to [[_COMMUNITY_Community 348]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[PatchId]] - degree 65, connects to 29 communities
-- [[dot-node()_1]] - degree 18, connects to 8 communities
+- [[PatchId]] - degree 68, connects to 26 communities
 - [[design_face_json()]] - degree 18, connects to 8 communities
-- [[dot-instance()]] - degree 14, connects to 6 communities
-- [[face_json()]] - degree 8, connects to 4 communities
+- [[dot-face()_5]] - degree 20, connects to 6 communities
+- [[dot-node()_1]] - degree 18, connects to 5 communities
+- [[Stockprogram()]] - degree 8, connects to 5 communities

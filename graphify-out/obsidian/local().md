@@ -36,7 +36,7 @@ Local local(const graph::Shape& shape, NodeId root, const compile::Resources& re
 - [[Resources]] - `references` [EXTRACTED]
 - [[Shape_7]] - `references` [EXTRACTED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[status()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

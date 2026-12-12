@@ -32,6 +32,6 @@ inline std::string to_text(PatchId p) {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[patch_id.h]] - `contains` [EXTRACTED]
 - [[patch_json()_1]] - `calls` [INFERRED]
-- [[string_122]] - `references` [EXTRACTED]
+- [[string_130]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

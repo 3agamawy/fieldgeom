@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Spot]] - code - bench/freeform_trial.cu
-- [[at_23]] - code - bench/freeform_trial.cu
+- [[at_24]] - code - bench/freeform_trial.cu
 - [[u_5]] - code - bench/freeform_trial.cu
 - [[uu_2]] - code - bench/freeform_trial.cu
 - [[uv_3]] - code - bench/freeform_trial.cu

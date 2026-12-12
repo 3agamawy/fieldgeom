@@ -55,8 +55,8 @@ void sizes_json(const api::Scene& scene, const graph::Node& node, JsonWriter& w)
 ## Connections
 - [[Graph]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Node_23]] - `references` [EXTRACTED]
-- [[Scene_35]] - `references` [EXTRACTED]
+- [[Node_20]] - `references` [EXTRACTED]
+- [[Scene_36]] - `references` [EXTRACTED]
 - [[design_face_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[size_names()]] - `calls` [EXTRACTED]

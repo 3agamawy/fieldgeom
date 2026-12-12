@@ -30,7 +30,7 @@ Vec3 grows_at(const Stretch& st, const Vec3& x) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[unit()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

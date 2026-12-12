@@ -72,7 +72,7 @@ class Simulator {
 - [[dot-run()_1]] - `method` [EXTRACTED]
 - [[dot-simulate()_1]] - `method` [EXTRACTED]
 - [[BrickEngine]] - `references` [EXTRACTED]
-- [[FaceSet_22]] - `references` [EXTRACTED]
+- [[FaceSet_21]] - `references` [EXTRACTED]
 - [[Motions_2]] - `references` [EXTRACTED]
 - [[Solid_1]] - `contains` [EXTRACTED]
 - [[Stands]] - `contains` [EXTRACTED]
@@ -88,6 +88,6 @@ class Simulator {
 - [[solids_]] - `defines` [EXTRACTED]
 - [[standing_]] - `defines` [EXTRACTED]
 - [[unique_ptr_1]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

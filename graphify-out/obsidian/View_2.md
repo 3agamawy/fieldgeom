@@ -28,7 +28,7 @@ struct View {
 <!-- context:end -->
 
 ## Connections
-- [[Node_21]] - `references` [EXTRACTED]
+- [[Node_18]] - `references` [EXTRACTED]
 - [[Piece_11]] - `references` [EXTRACTED]
 - [[Side_14]] - `references` [EXTRACTED]
 - [[SideNode]] - `references` [EXTRACTED]
@@ -36,10 +36,10 @@ struct View {
 - [[ask()_4]] - `references` [EXTRACTED]
 - [[centre_4]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[inside()_4]] - `references` [EXTRACTED]
+- [[inside()_1]] - `references` [EXTRACTED]
 - [[look()_1]] - `references` [EXTRACTED]
 - [[nodes_4]] - `defines` [EXTRACTED]
-- [[pieces_11]] - `defines` [EXTRACTED]
+- [[pieces_10]] - `defines` [EXTRACTED]
 - [[side_nodes_1]] - `defines` [EXTRACTED]
 - [[sides_3]] - `defines` [EXTRACTED]
 

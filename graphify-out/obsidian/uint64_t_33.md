@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[descend()]] - `references` [EXTRACTED]
+- [[points_around()_1]] - `references` [EXTRACTED]
+- [[put()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

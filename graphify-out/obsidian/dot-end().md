@@ -83,10 +83,10 @@ in [[recognise.cpp]] · [src/feature/recognise.cpp:327](vscode://file/C:/Users/3
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[Rim]] - `references` [EXTRACTED]
 - [[RoundEnd]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[same_axis()]] - `calls` [EXTRACTED]
 - [[slope_along()]] - `calls` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_238

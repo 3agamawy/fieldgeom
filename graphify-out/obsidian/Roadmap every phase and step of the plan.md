@@ -19,10 +19,17 @@ tags:
 >
 > **Status on 2026-12-11.** Phase 1 is built: P1 to P6, steps #1 to #7 and the first part of #20
 > ([[reportsSTEPS_1_TO_7|reports/STEPS_1_TO_7.md]]). Open in Phase 1: two items of P6 (A11). The
-> Linux build of #3 ran on GitHub on 2026-12-11. Phase 1.5 is built too, all ten of its steps, #8 to
+> Linux build of #3 ran on GitHub on 2026-12-11, and ran again with success for Phase 1.5 (commit 7df99710b). Phase 1.5 is built too, all ten of its steps, #8 to
 > #12 and #23 to #27 ([[reportsPHASE_1_5|reports/PHASE_1_5.md]]): the owner ordered them in one go on 2026-12-11, which is read as Gate 1
 > passed ([[docsDECISIONS|DECISIONS.md]], U51). Their pass marks, 94 to 141, were written by the writer before each step and
-> wait for the owner's review. Nothing of Phases 2 to 4 is started.
+> wait for the owner's review. Phase 2 was ordered by the owner on 2026-12-11, in four milestones
+> ([[docsDECISIONS|DECISIONS.md]], U57). Its first milestone is built: steps #31, #32 and #33 and C1
+> ([[reportsPHASE_2_M1|reports/PHASE_2_M1.md]]). Their pass marks, 146 to 167, were written by
+> the writer before each step, and the owner accepted them as written on 2026-12-11
+> ([[docsDECISIONS|DECISIONS.md]], U59). With it the suite has 626 tests,
+> and all pass with MSVC and with clang-cl. Nothing of that milestone runs on the GPU. The second
+> milestone, C2, is started, with marks 168 to 175 ([[C2|specs/C2.md]]): nothing of it is
+> measured yet. Nothing of Phases 3 and 4 is started.
 >
 > This page is the one plan of the project, in the order it is built. It holds two kinds of steps,
 > and they are steps of the same plan:
@@ -35,7 +42,10 @@ tags:
 >   #25, #26 and #27 (U49), and one for later, #28, which stands in Phase 3 (U53). The same day
 >   the owner added #29 and #30 at the end of Phase 2 (U55), and four engineering and safety items
 >   to Phase 2 (U56): #31, #32 and #33 are new steps, and the fourth is step #16, which held it
->   already.
+>   already. With the order to start Phase 2 the owner gave its sequence, in four milestones (U57).
+>   The same day the owner added four steps for design with AI at the start of milestone 3 (U58):
+>   #34 and #35 are new, and with them stand a first part of #21 and a second part of #20, moved
+>   up from Phases 4 and 3.
 >
 > Everything the plan held before 2026-12-10 still holds, done or not yet done. The additions take
 > nothing away. Where they go beyond the brief is listed
@@ -56,7 +66,7 @@ tags:
 > Related pages: [[docsTASKS|TASKS.md]] (the same steps as a checklist, with the status day by day),
 > [[docsCOST_PLAN|COST_PLAN.md]] (the build order of Phase 1), [[docsPRODUCT_ROADMAP|PRODUCT_ROADMAP.md]]
 > (the breakdown of Phase 4 and what the earlier phases must leave in place),
-> REFERENCES.md (`docs/REFERENCES.md`) (the prior art each step draws on), and [[docsDECISIONS|DECISIONS.md]]
+> [[REFERENCES_1|REFERENCES.md]] (the prior art each step draws on), and [[docsDECISIONS|DECISIONS.md]]
 > (why things are built as they are, and X1 to X8: approaches that are ruled out, so that later work
 > does not bring them back).
 >
@@ -65,18 +75,8 @@ tags:
 > "Built today" is short for **Implemented & Measured**. The figures are under each step.
 >
 > | Step | What it delivers | Status |
-> |---|---|---|
-> | **Phase 1** | **STEP in, distance-field engine, see it** | **in progress** |
-> | P0 | Repository, build, test runner, benchmark harness | done |
-> | P1 | STEP reader, with a first view | done, 2026-12-03 |
-> | Gate S1 | The owner checks the views and the sample files | passed, 2026-12-05 |
-> | P2 | B-rep to field: the float64 reference, with slices | done, 2026-12-05 and 2026-12-06 |
-> | View | The view, finished | done, 2026-12-06 |
-> | P3 | GPU evaluation: the speed check, then the engine on the GPU | done, 2026-12-07 and 2026-12-08 |
-> | P5 | Freeform faces, on the processor and on the GPU | done, 2026-12-08 and 2026-12-09 |
-> | P4 | The web viewer | built, marks measured on 2026-12-10. The owner's own check is to come |
 >
-> *… 1423 more lines in the source.*
+> *… 1644 more lines in the source.*
 
 Open in VS Code: [docs/ROADMAP.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:1)
 <!-- context:end -->

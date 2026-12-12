@@ -17,6 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
+- [[Slice]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[slice_points()]] - `references` [EXTRACTED]
 

@@ -109,12 +109,12 @@ Found compare(const std::string& name, fg::api::Engine& plain, fg::api::Engine& 
 - [[Engine_17]] - `references` [EXTRACTED]
 - [[Engine_1]] - `references` [INFERRED]
 - [[Found_3]] - `references` [EXTRACTED]
-- [[ScenePtr_2]] - `references` [EXTRACTED]
-- [[TEST()_45]] - `calls` [EXTRACTED]
+- [[ScenePtr_3]] - `references` [EXTRACTED]
+- [[TEST()_49]] - `calls` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
 - [[gaps_of()]] - `calls` [EXTRACTED]
 - [[gpu_2]] - `calls` [EXTRACTED]
 - [[like()]] - `calls` [EXTRACTED]
-- [[string_128]] - `references` [EXTRACTED]
+- [[string_134]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

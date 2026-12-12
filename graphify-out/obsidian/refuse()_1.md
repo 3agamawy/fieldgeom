@@ -30,6 +30,6 @@ Curvature refuse(Curvature out, std::string why) {
 - [[Curvature_4]] - `references` [EXTRACTED]
 - [[curvature()_2]] - `calls` [EXTRACTED]
 - [[querycurvature.cpp]] - `contains` [EXTRACTED]
-- [[string_121]] - `references` [EXTRACTED]
+- [[string_129]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

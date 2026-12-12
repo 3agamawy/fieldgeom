@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/direct.h"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 324"
-location: "L118"
+community: "Community 280"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_280
 ---
 
 # note
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[direct.h]] · [include/fieldgeom/view/direct.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:118)
+in [[cli.cpp]] · [apps/fg/cli.cpp:117](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:117)
 
 ```cpp
-  std::uint32_t rounds = 0;    // batches of points
-  bool spans_used = false;     // the design allows spans
-  std::string note;            // no picture: why
+  std::string note;    // what was left out, or why it failed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DirectView]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_280

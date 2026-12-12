@@ -100,12 +100,12 @@ Wall wall_at(const Body& body, const Vec3& p, double farthest, double reach) {
 
 ## Connections
 - [[dot-mid()]] - `calls` [INFERRED]
-- [[Body_2]] - `references` [EXTRACTED]
+- [[Body_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[Wall_2]] - `references` [EXTRACTED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[follow()_2]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[null_job_context()]] - `calls` [INFERRED]
 - [[size_of()_1]] - `calls` [EXTRACTED]
 - [[unit()_4]] - `calls` [EXTRACTED]

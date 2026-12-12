@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 384"
+community: "Community 35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_35
 ---
 
 # uint64_t
@@ -17,8 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Refilled]] - `references` [EXTRACTED]
-- [[WitnessCache]] - `references` [EXTRACTED]
-- [[WitnessOptions]] - `references` [EXTRACTED]
+- [[dot-next_node_id()]] - `references` [EXTRACTED]
+- [[dot-next_param_id()]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[ParamId]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_384
+#graphify/code #graphify/EXTRACTED #community/Community_35

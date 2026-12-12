@@ -26,8 +26,8 @@ bool same_axis(const Round& a, const Round& b, double tol) {
 ## Connections
 - [[dot-end()]] - `calls` [EXTRACTED]
 - [[Round]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[recognise.cpp]] - `contains` [EXTRACTED]
 - [[same_round()]] - `calls` [EXTRACTED]
 

@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | kernel | sweep (Phase 2) | `fg::sweep` | tool profile, motion, sweep methods | core, prim |
+> | kernel | sweep (new, Phase 2, milestone 1) | `fg::sweep` | the shape of a tool as round stages in `(r, z)` with interval numbers (`profile.h`), straight moves, the method for them behind `SweepMethod`, and the swept solid of a tool along its moves as a field (`sweep.h`). Planned: arcs (C3), general motion (M4) | core |
 
 Open in VS Code: [docs/ARCHITECTURE.md:95](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:95)
 <!-- context:end -->

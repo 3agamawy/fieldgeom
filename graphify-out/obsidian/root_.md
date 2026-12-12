@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.cpp"
+source_file: "include/fieldgeom/process/stock.h"
 type: "code"
-community: "Community 26"
-location: "L536"
+community: "Community 146"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_146
 ---
 
 # root_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:536](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:536)
+in [[stock.h]] · [include/fieldgeom/process/stock.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/stock.h:118)
 
 ```cpp
-  std::uint32_t root_;
+  graph::NodeId root_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchExport]] - `defines` [EXTRACTED]
+- [[Stock]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_146

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 443"
-location: "L89"
+community: "Community 48"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_443
+  - community/Community_48
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:89)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:478](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:478)
 
 ```cpp
-  int points = 0;
+  std::vector<Vec3> points;  // near the solids, and near where they meet
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_3]] - `defines` [EXTRACTED]
+- [[Standing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_443
+#graphify/code #graphify/EXTRACTED #community/Community_48

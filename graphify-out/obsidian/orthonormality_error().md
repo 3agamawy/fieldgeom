@@ -30,8 +30,8 @@ double orthonormality_error(const Frame3& f) {
 - [[dot-transform_of()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[placed()_1]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[placed()_2]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_28

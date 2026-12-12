@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 9"
+community: "Community 380"
 location: "L1300"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_380
 ---
 
 # Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU
@@ -21,7 +21,7 @@ tags:
 > asking and for which customer, and those two facts are checked in one place.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1525](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1525)
+Open in VS Code: [docs/ARCHITECTURE.md:1573](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1573)
 <!-- context:end -->
 
 ## Connections
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1525](vscode://file/C:/Users/3agamawy/fie
 - [[Where customer CAD files are stored in Phase 1 nothing leaves the machine; loopback only, with a random token]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers is not decided]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_9
+#graphify/concept #graphify/EXTRACTED #community/Community_380

@@ -17,10 +17,10 @@ Where its members come from:
 - [[Answer_3]] - code - src/view/spans.h
 - [[Entry_1]] - code - src/view/spans.h
 - [[Kind_6]] - code - src/view/spans.h
-- [[Miss_2]] - code - src/view/spans.h
+- [[Miss_1]] - code - src/view/spans.h
 - [[Unsure_3]] - code - src/view/spans.h
-- [[kind_37]] - code - src/view/spans.h
-- [[t_12]] - code - src/view/spans.h
+- [[kind_36]] - code - src/view/spans.h
+- [[t_13]] - code - src/view/spans.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[Kind_6]] - degree 5, connects to 1 community

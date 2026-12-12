@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/document.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 406"
-location: "L47"
+community: "Community 7"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_406
+  - community/Community_7
 ---
 
 # index
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[document.h]] · [include/fieldgeom/api/document.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:47)
+in [[schema.h]] · [src/step/schema.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:44)
 
 ```cpp
-  std::uint32_t solid = 0;  // index into Scene::solids
-  std::uint32_t index = 0;  // its number among that solid's features
+  std::uint16_t index = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoundEntry]] - `defines` [EXTRACTED]
+- [[Attr]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_406
+#graphify/code #graphify/EXTRACTED #community/Community_7

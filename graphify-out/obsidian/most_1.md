@@ -1,12 +1,12 @@
 ---
-source_file: "tests/boundary_test.cpp"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 195"
-location: "L59"
+community: "Community 246"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_246
 ---
 
 # most
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:59)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:46)
 
 ```cpp
-  std::size_t other_bits = 0;  // where leaving out the shapes that do not matter changes the value
-  double most = 0.0;           // the largest bound of an exact answer
+  std::uint64_t most = 4'000'000;  // cells. A grid that would hold more is not made
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Quick]] - `defines` [EXTRACTED]
+- [[CellOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_246

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 51"
-location: "L436"
+community: "Community 14"
+location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_14
 ---
 
 # check_identity()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:436](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:436)
+in [[compile.cpp]] · [src/compile/compile.cpp:474](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:474)
 
 ```cpp
 // Every surface must have a name that fits the provenance record (fieldgeom/core/patch_id.h). A
@@ -53,6 +53,22 @@ void check_identity(const Graph& g, const Program& program, std::vector<Diagnost
         program.face_sets[leaf.resource] != nullptr) {
       faces = program.face_sets[leaf.resource]->info().model_faces;
     }
+    if (leaf.kind == LeafKind::Sweep && leaf.resource < program.sweeps.size()) {
+      // The record of a swept surface holds the move, the stage of the tool and the sweep.
+      const sweep::Swept& swept = *program.sweeps[leaf.resource];
+      if (swept.moves().size() > PatchId::kMaxOp + 1) {
+        refuse(0, leaf.source, "the number of moves of one sweep", swept.moves().size(),
+               PatchId::kMaxOp + 1);
+      }
+      if (swept.tool().stages.size() > kSweepStages) {
+        refuse(1, leaf.source, "the number of stages of one tool", swept.tool().stages.size(),
+               kSweepStages);
+      }
+      if (leaf.resource > PatchId::kMaxParent) {
+        refuse(2, leaf.source, "the number of sweeps", leaf.resource, PatchId::kMaxParent);
+      }
+      continue;
+    }
     check(leaf.source, leaf.source.v, faces, leaf.instance);
     if (leaf.from != nullptr) {
       for (const FaceFrom& from : *leaf.from) {
@@ -65,11 +81,13 @@ void check_identity(const Graph& g, const Program& program, std::vector<Diagnost
 <!-- context:end -->
 
 ## Connections
+- [[dot-moves()]] - `calls` [INFERRED]
+- [[dot-tool()]] - `calls` [INFERRED]
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[compile()]] - `calls` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[vector_84]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_14

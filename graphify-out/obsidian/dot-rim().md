@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/recognise.cpp"
 type: "code"
-community: "Community 238"
+community: "Community 28"
 location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_28
 ---
 
 # .rim()
@@ -49,9 +49,9 @@ in [[recognise.cpp]] · [src/feature/recognise.cpp:220](vscode://file/C:/Users/3
 - [[dot-borders()]] - `calls` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[Round]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_28

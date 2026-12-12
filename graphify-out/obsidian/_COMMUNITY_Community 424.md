@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Corner]] - code - include/fieldgeom/dfm/dfm.h
-- [[a_12]] - code - include/fieldgeom/dfm/dfm.h
-- [[at_29]] - code - include/fieldgeom/dfm/dfm.h
-- [[b_11]] - code - include/fieldgeom/dfm/dfm.h
+- [[a_10]] - code - include/fieldgeom/dfm/dfm.h
+- [[at_31]] - code - include/fieldgeom/dfm/dfm.h
+- [[b_9]] - code - include/fieldgeom/dfm/dfm.h
 - [[fits]] - code - include/fieldgeom/dfm/dfm.h
 - [[points_26]] - code - include/fieldgeom/dfm/dfm.h
 - [[radius_12]] - code - include/fieldgeom/dfm/dfm.h

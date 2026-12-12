@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/view/direct.h"
 type: "code"
-community: "Community 315"
-location: "L303"
+community: "Community 28"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_28
 ---
 
 # normal
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:303)
+in [[direct.h]] · [include/fieldgeom/view/direct.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:81)
 
 ```cpp
-  Vec3 normal;         // of the surface there
+  Vec3 normal;  // of unit length
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
-- [[TEST()_25]] - `calls` [INFERRED]
+- [[CutPlane]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_28

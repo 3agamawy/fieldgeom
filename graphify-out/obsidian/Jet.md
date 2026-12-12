@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 116"
+community: "Community 153"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_153
 ---
 
 # Jet
@@ -26,16 +26,16 @@ struct Jet {
 
 ## Connections
 - [[Control]] - `references` [EXTRACTED]
-- [[at_3]] - `defines` [EXTRACTED]
+- [[at_8]] - `defines` [EXTRACTED]
 - [[divided()]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[low_point()]] - `references` [EXTRACTED]
 - [[one_low_point()]] - `references` [EXTRACTED]
 - [[patch_math.h]] - `contains` [EXTRACTED]
-- [[u_1]] - `defines` [EXTRACTED]
+- [[u_3]] - `defines` [EXTRACTED]
 - [[uu_1]] - `defines` [EXTRACTED]
 - [[uv_1]] - `defines` [EXTRACTED]
-- [[v_3]] - `defines` [EXTRACTED]
+- [[v_6]] - `defines` [EXTRACTED]
 - [[vv_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_153

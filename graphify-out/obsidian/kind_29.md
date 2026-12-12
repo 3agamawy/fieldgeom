@@ -1,12 +1,12 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 279"
-location: "L110"
+community: "Community 336"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_336
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:110)
+in [[program.h]] · [include/fieldgeom/compile/program.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:65)
 
 ```cpp
-  Kind kind;
+  LeafKind kind = LeafKind::Sphere;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Primitive]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_336

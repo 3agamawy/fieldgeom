@@ -26,6 +26,6 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:217](vscode://file/C:/Users/3aga
 - [[dot-node()_2]] - `calls` [EXTRACTED]
 - [[Design_2]] - `method` [EXTRACTED]
 - [[Shape_4]] - `references` [EXTRACTED]
-- [[build()_2]] - `calls` [INFERRED]
+- [[build()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

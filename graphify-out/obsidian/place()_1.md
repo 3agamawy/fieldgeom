@@ -30,7 +30,7 @@ NodeId place(Graph& g, NodeId n, const Frame3& f, double scale) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_36]] - `calls` [EXTRACTED]
+- [[TEST()_41]] - `calls` [EXTRACTED]
 - [[TEST()_7]] - `calls` [INFERRED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 

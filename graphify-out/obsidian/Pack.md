@@ -58,13 +58,13 @@ class Pack {
 
 ## Connections
 - [[dot-Pack()]] - `method` [EXTRACTED]
-- [[dot-add()_19]] - `method` [EXTRACTED]
+- [[dot-add()_21]] - `method` [EXTRACTED]
 - [[dot-take()_7]] - `method` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[add_samples()]] - `references` [EXTRACTED]
 - [[arrays_]] - `defines` [EXTRACTED]
 - [[data_]] - `defines` [EXTRACTED]
 - [[pack.h]] - `contains` [EXTRACTED]
-- [[string_35]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

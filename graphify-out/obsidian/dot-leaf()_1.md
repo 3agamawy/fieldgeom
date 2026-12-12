@@ -82,7 +82,7 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:327](vscode://file/C:/
 - [[number()_4]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
 - [[squared()]] - `calls` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 - [[turned_round()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

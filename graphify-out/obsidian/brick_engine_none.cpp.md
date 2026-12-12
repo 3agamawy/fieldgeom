@@ -86,11 +86,11 @@ Opening comment:
 - [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[devices()_1]] - `contains` [EXTRACTED]
-- [[free_memory()_1]] - `contains` [EXTRACTED]
+- [[free_memory()]] - `contains` [EXTRACTED]
 - [[interval_probe()_1]] - `contains` [EXTRACTED]
 - [[interval_probe.h]] - `imports` [EXTRACTED]
-- [[pinned()_1]] - `contains` [EXTRACTED]
+- [[pinned()]] - `contains` [EXTRACTED]
 - [[short_of_memory()_1]] - `contains` [EXTRACTED]
-- [[unpin()_1]] - `contains` [EXTRACTED]
+- [[unpin()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

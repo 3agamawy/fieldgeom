@@ -46,9 +46,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `calls` [EXTRACTED]
+- [[dot-add()_18]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
 - [[Sample_2]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 51"
-location: "L110"
+community: "Community 222"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_222
 ---
 
 # Program
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::Program` · in [[program.h]] · [include/fieldgeom/compile/program.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:110)
+`fg::compile::Program` · in [[program.h]] · [include/fieldgeom/compile/program.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:122)
 
 ```cpp
 struct Program {
   std::vector<Leaf> leaves;
   std::vector<Instr> tape;  // postfix order: the last instruction is the root
   std::vector<std::shared_ptr<const brep::FaceSet>> face_sets;
+  std::vector<std::shared_ptr<const sweep::Swept>> sweeps;  // by Leaf::resource of a Sweep leaf
   std::vector<InstanceInfo> instances;
   DistanceClass root_class;
   Box3 bounds;  // a world box that contains the whole shape, infinite when it has no end
@@ -35,12 +36,13 @@ struct Program {
 - [[dot-Finder()]] - `references` [EXTRACTED]
 - [[dot-Lowering()]] - `references` [EXTRACTED]
 - [[dot-Maker()]] - `references` [EXTRACTED]
+- [[dot-Planted()]] - `references` [EXTRACTED]
 - [[dot-Quick()]] - `references` [EXTRACTED]
 - [[dot-Reference()]] - `references` [EXTRACTED]
 - [[dot-create()_2]] - `references` [EXTRACTED]
 - [[dot-draw()]] - `references` [EXTRACTED]
 - [[dot-exact()_1]] - `references` [EXTRACTED]
-- [[dot-field()_1]] - `references` [EXTRACTED]
+- [[dot-field()_2]] - `references` [EXTRACTED]
 - [[dot-forget()_1]] - `references` [EXTRACTED]
 - [[dot-in_parts()]] - `references` [EXTRACTED]
 - [[dot-make()]] - `references` [EXTRACTED]
@@ -60,6 +62,8 @@ struct Program {
 - [[Elements]] - `references` [EXTRACTED]
 - [[ElementsElements()]] - `references` [EXTRACTED]
 - [[FaceSet]] - `references` [EXTRACTED]
+- [[FramedField]] - `references` [EXTRACTED]
+- [[Heavy]] - `references` [EXTRACTED]
 - [[Held_1]] - `references` [EXTRACTED]
 - [[InstanceInfo]] - `references` [EXTRACTED]
 - [[Instr]] - `references` [EXTRACTED]
@@ -77,14 +81,15 @@ struct Program {
 - [[Reference]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[Stands]] - `references` [EXTRACTED]
+- [[Swept_3]] - `references` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[Version_1]] - `references` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `references` [EXTRACTED]
 - [[as_design()]] - `references` [EXTRACTED]
 - [[away_from()]] - `references` [EXTRACTED]
-- [[bounds_3]] - `defines` [EXTRACTED]
+- [[bounds_1]] - `defines` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
-- [[build()_3]] - `references` [EXTRACTED]
+- [[build()_1]] - `references` [EXTRACTED]
 - [[by_the_field()]] - `references` [EXTRACTED]
 - [[cameras()]] - `references` [EXTRACTED]
 - [[cell_size()]] - `references` [EXTRACTED]
@@ -108,11 +113,12 @@ struct Program {
 - [[face_geometry()]] - `references` [EXTRACTED]
 - [[face_sets]] - `defines` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
-- [[foot()_4]] - `references` [EXTRACTED]
+- [[foot()_3]] - `references` [EXTRACTED]
 - [[has_spans()]] - `references` [EXTRACTED]
+- [[highest_point()]] - `references` [EXTRACTED]
 - [[hold()]] - `references` [EXTRACTED]
 - [[impl__1]] - `references` [EXTRACTED]
-- [[instances_2]] - `defines` [EXTRACTED]
+- [[instances_1]] - `defines` [EXTRACTED]
 - [[judged()]] - `references` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
@@ -129,21 +135,22 @@ struct Program {
 - [[probe()]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[ray_cast()]] - `references` [EXTRACTED]
-- [[refill()_1]] - `references` [EXTRACTED]
 - [[refill()]] - `references` [EXTRACTED]
+- [[refill()_1]] - `references` [EXTRACTED]
 - [[root_class]] - `defines` [EXTRACTED]
 - [[run()_6]] - `references` [EXTRACTED]
 - [[same_piece()]] - `references` [EXTRACTED]
 - [[sample_leaf()]] - `references` [EXTRACTED]
-- [[shared_ptr_45]] - `references` [EXTRACTED]
+- [[shared_ptr_25]] - `references` [EXTRACTED]
 - [[size_of()_1]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[surface_cells()]] - `references` [EXTRACTED]
 - [[surface_of()_1]] - `references` [EXTRACTED]
-- [[tape_2]] - `defines` [EXTRACTED]
+- [[sweeps]] - `defines` [EXTRACTED]
+- [[tape_1]] - `defines` [EXTRACTED]
 - [[truth_of()]] - `references` [EXTRACTED]
-- [[vector_130]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 - [[witnesses()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_222

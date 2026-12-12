@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 82"
-location: "L428"
+community: "Community 153"
+location: "L768"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_82
+  - graphify/EXTRACTED
+  - community/Community_153
 ---
 
 # .add()
@@ -14,17 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Again::add` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:428](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:428)
+`fg::brep::PatchSolver::add` · in [[patch.cpp]] · [src/brep/patch.cpp:768](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:768)
 
-```text
-  __device__ void add(unsigned i) const { list[atomicAdd(count, 1U)] = i; }
+```cpp
+  void add(const Found& f) {
+    if (!(f.lo > best_)) {
+      found().push_back(f);
+    }
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Again]] - `method` [EXTRACTED]
-- [[ask()_8]] - `calls` [INFERRED]
-- [[look_at_designs()]] - `calls` [INFERRED]
-- [[score_poses()]] - `calls` [INFERRED]
+- [[dot-found()]] - `calls` [INFERRED]
+- [[dot-leaf()_4]] - `calls` [EXTRACTED]
+- [[dot-settle()_1]] - `calls` [EXTRACTED]
+- [[Found]] - `references` [EXTRACTED]
+- [[PatchSolver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_153

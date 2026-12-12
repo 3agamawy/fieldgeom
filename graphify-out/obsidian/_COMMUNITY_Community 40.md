@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 34
 ---
 
 # Community 40
 
-**Members:** 33 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,39 +14,40 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-empty()_2]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
-- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
-- [[ByName]] - code - include/fieldgeom/graph/feature.h
-- [[Datum]] - code - include/fieldgeom/graph/feature.h
-- [[Datum_3]] - code
-- [[DatumId]] - code - include/fieldgeom/graph/feature.h
-- [[Features]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
-- [[Found_4]] - code - include/fieldgeom/graph/feature.h
-- [[Missing_2]] - code - include/fieldgeom/graph/feature.h
-- [[NotFound]] - code - include/fieldgeom/graph/feature.h
-- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
-- [[Resolved]] - code - include/fieldgeom/graph/feature.h
-- [[Waiting_2]] - code - include/fieldgeom/graph/feature.h
-- [[args_2]] - code - include/fieldgeom/graph/feature.h
-- [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[datums]] - code - include/fieldgeom/graph/feature.h
-- [[faces_18]] - code - include/fieldgeom/graph/feature.h
-- [[how]] - code - include/fieldgeom/graph/feature.h
-- [[id_17]] - code - include/fieldgeom/graph/feature.h
-- [[kind_35]] - code - include/fieldgeom/graph/feature.h
-- [[list_4]] - code - include/fieldgeom/graph/feature.h
-- [[missing_3]] - code - include/fieldgeom/graph/feature.h
-- [[name_38]] - code - include/fieldgeom/graph/feature.h
-- [[next_datum]] - code - include/fieldgeom/graph/feature.h
-- [[next_feature]] - code - include/fieldgeom/graph/feature.h
-- [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_50]] - code
-- [[v_12]] - code - include/fieldgeom/graph/feature.h
-- [[vector_117]] - code
-- [[waiting_3]] - code - include/fieldgeom/graph/feature.h
+- [[dot-distance_class()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-eval()_4]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-make()_1]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-range()_3]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-~SweepMethod()]] - code - include/fieldgeom/sweep/sweep.h
+- [[Extent_2]] - code
+- [[Move_9]] - code
+- [[Plain_5]] - code
+- [[Profile_7]] - code
+- [[Profile_8]] - code
+- [[SweepMethod]] - code - include/fieldgeom/sweep/sweep.h
+- [[Swept_5]] - code
+- [[Sweptasked()]] - code - src/sweep/sweep.cpp
+- [[Sweptasking_every_move()]] - code - src/sweep/sweep.cpp
+- [[Sweptfirst()]] - code - src/sweep/sweep.cpp
+- [[Sweptmake()]] - code - src/sweep/sweep.cpp
+- [[Sweptplain()]] - code - src/sweep/sweep.cpp
+- [[The tool]] - document - docs/reports/PHASE_2_M1.md
+- [[away()_1]] - code - src/sweep/sweep.cpp
+- [[ball_end()]] - code - src/sweep/profile.cpp
+- [[bull_nose()]] - code - src/sweep/profile.cpp
+- [[cutting_stage()]] - code - src/sweep/profile.cpp
+- [[difference()]] - code - src/sweep/sweep.cpp
+- [[extent_of()]] - code - src/sweep/profile.cpp
+- [[finite()_3]] - code - src/sweep/sweep.cpp
+- [[flat_end()]] - code - src/sweep/profile.cpp
+- [[linear_move_sweep()]] - code - src/sweep/sweep.cpp
+- [[profile.cpp]] - code - src/sweep/profile.cpp
+- [[shared_ptr_45]] - code
+- [[size_t_54]] - code
+- [[string_110]] - code
+- [[sweep.cpp]] - code - src/sweep/sweep.cpp
+- [[vector_127]] - code
+- [[with_stage()]] - code - src/sweep/profile.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,22 +57,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Community 344]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 19 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 228]]
 
 ## Top bridge nodes
-- [[Features]] - degree 19, connects to 7 communities
-- [[Datum]] - degree 13, connects to 6 communities
-- [[ReferenceCount]] - degree 9, connects to 3 communities
-- [[Resolved]] - degree 7, connects to 3 communities
-- [[DatumId]] - degree 6, connects to 2 communities
+- [[sweep.cpp]] - degree 22, connects to 6 communities
+- [[profile.cpp]] - degree 13, connects to 4 communities
+- [[Sweptmake()]] - degree 14, connects to 3 communities
+- [[SweepMethod]] - degree 8, connects to 3 communities
+- [[away()_1]] - degree 6, connects to 3 communities

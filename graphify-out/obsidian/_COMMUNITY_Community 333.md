@@ -17,18 +17,18 @@ Where its members come from:
 - [[dot-of()_2]] - code - src/view/witness.cpp
 - [[dot-root()]] - code - src/view/witness.cpp
 - [[Key]] - code - src/view/witness.cpp
-- [[Leaf_14]] - code
-- [[Op_8]] - code
+- [[Leaf_16]] - code
+- [[Op_9]] - code
 - [[Shapes]] - code - src/view/witness.cpp
-- [[a_9]] - code - src/view/witness.cpp
-- [[b_8]] - code - src/view/witness.cpp
-- [[hi_23]] - code - src/view/witness.cpp
+- [[a_8]] - code - src/view/witness.cpp
+- [[b_7]] - code - src/view/witness.cpp
+- [[hi_20]] - code - src/view/witness.cpp
 - [[kChanged]] - code - src/view/witness.cpp
 - [[kNoPiece]] - code - src/view/witness.cpp
 - [[known_5]] - code - src/view/witness.cpp
-- [[lo_24]] - code - src/view/witness.cpp
-- [[map_11]] - code
-- [[op_9]] - code - src/view/witness.cpp
+- [[lo_21]] - code - src/view/witness.cpp
+- [[map_10]] - code
+- [[op_10]] - code - src/view/witness.cpp
 - [[same()_4]] - code - src/view/witness.cpp
 - [[same_piece()]] - code - src/view/witness.cpp
 - [[uint32_t_70]] - code
@@ -42,9 +42,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 322]]
-- 2 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 246]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 222]]
 
 ## Top bridge nodes
 - [[same()_4]] - degree 8, connects to 2 communities

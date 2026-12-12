@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 35"
+community: "Diagnostics Counts"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Diagnostics_Counts
 ---
 
 # twin_of()
@@ -102,9 +102,9 @@ inline Twin twin_of(const std::string& file) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_48]] - `calls` [INFERRED]
-- [[TEST()_29]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
+- [[TEST()_52]] - `calls` [INFERRED]
+- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[both()_1]] - `calls` [INFERRED]
 - [[box_between()]] - `calls` [EXTRACTED]
@@ -112,9 +112,9 @@ inline Twin twin_of(const std::string& file) {
 - [[cylinder_at()]] - `calls` [EXTRACTED]
 - [[half_space()]] - `calls` [EXTRACTED]
 - [[load()_2]] - `calls` [INFERRED]
-- [[loaded()_4]] - `calls` [INFERRED]
+- [[loaded()_3]] - `calls` [INFERRED]
 - [[make_case()]] - `calls` [INFERRED]
 - [[moved()_2]] - `calls` [EXTRACTED]
-- [[string_132]] - `references` [EXTRACTED]
+- [[string_112]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/checks.cpp"
+source_file: "include/fieldgeom/eval/budget.h"
 type: "code"
-community: "Community 423"
-location: "L162"
+community: "Community 369"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/Community_369
 ---
 
 # to_string()
@@ -14,30 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apichecks.cpp]] · [src/api/checks.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/checks.cpp:162)
+in [[budget.h]] · [include/fieldgeom/eval/budget.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/budget.h:45)
 
 ```cpp
-// --------------------------------------------------------------------------------------- dfm
-const char* to_string(DfmCheck c) noexcept {
-  switch (c) {
-    case DfmCheck::Walls:
-      return "walls";
-    case DfmCheck::Corners:
-      return "corners";
-    case DfmCheck::Reach:
-      return "reach";
-    case DfmCheck::Clearance:
-      return "clearance";
-  }
-  return "walls";
+constexpr const char* to_string(Origin o) {
+  return o == Origin::Fast ? "fast" : o == Origin::Reference ? "reference" : "not done";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DfmCheck]] - `references` [EXTRACTED]
-- [[apichecks.cpp]] - `contains` [EXTRACTED]
-- [[dfm_check()]] - `calls` [EXTRACTED]
-- [[write_json()_2]] - `calls` [EXTRACTED]
+- [[Missing]] - `references` [EXTRACTED]
+- [[Origin]] - `references` [EXTRACTED]
+- [[budget.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_423
+#graphify/code #graphify/EXTRACTED #community/Community_369

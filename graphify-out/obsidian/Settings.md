@@ -35,8 +35,8 @@ struct Settings {
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[bricks_2]] - `defines` [EXTRACTED]
-- [[check_2]] - `defines` [EXTRACTED]
-- [[near_4]] - `defines` [EXTRACTED]
+- [[check_3]] - `defines` [EXTRACTED]
+- [[near_5]] - `defines` [EXTRACTED]
 - [[only_build]] - `defines` [EXTRACTED]
 - [[points_10]] - `defines` [EXTRACTED]
 - [[raster]] - `defines` [EXTRACTED]
@@ -44,8 +44,8 @@ struct Settings {
 - [[run()_1]] - `references` [EXTRACTED]
 - [[runs_1]] - `defines` [EXTRACTED]
 - [[show_gaps]] - `defines` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[threads_1]] - `defines` [EXTRACTED]
+- [[threads]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

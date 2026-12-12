@@ -18,6 +18,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[status_of()]] - `references` [EXTRACTED]
-- [[text_of()_1]] - `references` [EXTRACTED]
+- [[text_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

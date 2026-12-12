@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 70"
-location: "L152"
+community: "Community 58"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_58
 ---
 
 # TEST()
@@ -14,72 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:152)
+in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Spline.ARationalCurveOfDegreeTwoIsAnExactQuarterCircle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:152)
-- [`Spline.EvaluationAgreesWithTheDefinitionOfTheBasisFunctions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:170)
-- [`Spline.ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:186)
-- [`Spline.ParameterOfFindsTheNearestPointAndTheEndsExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:198)
-- [`Spline.ClosedMeansThatTheCurveEndsWhereItStarts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:229)
-- [`Polyline.ALineEdgeIsItsTwoEnds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:237)
-- [`Polyline.ACircleOrEllipseEdgeStaysWithinTheChordTolerance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:250)
-- [`Polyline.ASplineEdgeStaysWithinTheChordTolerance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:295)
-- [`Polyline.AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:330)
-- [`Polyline.AnEdgeOverTheStartOfAClosedCurveGoesAround`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:350)
-- [`Polyline.AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:381)
-- [`SplineReader.EveryFormOfABSplineCurveIsReadAsItIsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:540)
-- [`SplineReader.TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:679)
-- [`SplineReader.ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:700)
-- [`SplineReader.AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:847)
-- [`SplineReader.AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:875)
-- [`Extent.OfASolidWithCircleEdgesIsTheBoxOfItsCircles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:891)
-- [`Extent.CountsTheFacesThatCanReachBeyondTheirEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:931)
-- [`Extent.IncludesASplineEdgeThatLeavesTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:942)
+- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
+- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
+- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
+- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
+- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
+- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
+- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
+- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
+- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
+- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
+- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
 <!-- context:end -->
 
 ## Connections
-- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - `references` [EXTRACTED]
-- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - `references` [EXTRACTED]
-- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - `references` [EXTRACTED]
-- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - `references` [EXTRACTED]
-- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - `references` [EXTRACTED]
-- [[ALineEdgeIsItsTwoEnds]] - `references` [EXTRACTED]
-- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - `references` [EXTRACTED]
-- [[ASplineEdgeStaysWithinTheChordTolerance]] - `references` [EXTRACTED]
-- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - `references` [EXTRACTED]
-- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - `references` [EXTRACTED]
-- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - `references` [EXTRACTED]
-- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - `references` [EXTRACTED]
-- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - `references` [EXTRACTED]
-- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - `references` [EXTRACTED]
-- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - `references` [EXTRACTED]
-- [[Extent]] - `references` [EXTRACTED]
-- [[IncludesASplineEdgeThatLeavesTheBox]] - `references` [EXTRACTED]
-- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - `references` [EXTRACTED]
-- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - `references` [EXTRACTED]
-- [[Polyline]] - `references` [EXTRACTED]
-- [[Spline_2]] - `references` [EXTRACTED]
-- [[SplineReader]] - `references` [EXTRACTED]
-- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - `references` [EXTRACTED]
-- [[all_diagnostics()]] - `calls` [EXTRACTED]
-- [[by_definition()_1]] - `calls` [EXTRACTED]
-- [[circle()]] - `calls` [EXTRACTED]
-- [[count_at()]] - `calls` [EXTRACTED]
-- [[cubic()]] - `calls` [EXTRACTED]
-- [[distance_to_polyline()]] - `calls` [EXTRACTED]
-- [[distance_to_segment()]] - `calls` [EXTRACTED]
-- [[find_curve()]] - `calls` [EXTRACTED]
-- [[high()_1]] - `calls` [EXTRACTED]
-- [[import_text()]] - `calls` [EXTRACTED]
-- [[length_of()]] - `calls` [EXTRACTED]
-- [[low()_2]] - `calls` [EXTRACTED]
-- [[one_edge()]] - `calls` [EXTRACTED]
-- [[one_spline_edge()]] - `calls` [EXTRACTED]
-- [[quarter()]] - `calls` [EXTRACTED]
-- [[read_file()]] - `calls` [EXTRACTED]
-- [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[uniform()]] - `calls` [EXTRACTED]
+- [[dot-has_errors()]] - `calls` [INFERRED]
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
+- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
+- [[JsonReader]] - `references` [EXTRACTED]
+- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
+- [[Shape_25]] - `references` [EXTRACTED]
+- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
+- [[bits()_2]] - `calls` [EXTRACTED]
+- [[block_with_hole()_2]] - `calls` [EXTRACTED]
+- [[edited()_2]] - `calls` [EXTRACTED]
+- [[one_of_everything()]] - `calls` [EXTRACTED]
+- [[points()]] - `calls` [EXTRACTED]
+- [[same_bits()_4]] - `calls` [EXTRACTED]
+- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[stored()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_58

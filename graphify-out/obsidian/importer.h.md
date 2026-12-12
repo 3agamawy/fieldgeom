@@ -223,10 +223,10 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[string_view_44]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[string_view_45]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

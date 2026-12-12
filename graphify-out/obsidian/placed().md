@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/edit.cpp"
+source_file: "src/process/stock.cpp"
 type: "code"
-community: "Community 172"
-location: "L65"
+community: "Community 123"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_123
 ---
 
 # placed()
@@ -14,30 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[edit.cpp]] · [src/feature/edit.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/edit.cpp:65)
+in [[stock.cpp]] · [src/process/stock.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/process/stock.cpp:13)
 
 ```cpp
-Node placed(const Piece& p, NodeId input) {
-  const Frame3 f = frame_along(0.5 * (p.from + p.to), p.to - p.from);
-  Node n;
-  n.kind = Kind::Transform;
-  n.inputs = {input};
-  for (const Vec3& v : {f.origin, f.x, f.y, f.z}) {
-    n.args.push_back(Scalar{v.x});
-    n.args.push_back(Scalar{v.y});
-    n.args.push_back(Scalar{v.z});
+// `node` placed by a chain of frames, the outermost first: one Transform for each, the innermost
+// next to the node.
+graph::NodeId placed(graph::Graph& g, graph::NodeId node, const std::vector<Frame3>& chain) {
+  for (auto it = chain.rbegin(); it != chain.rend(); ++it) {
+    const Frame3& f = *it;
+    const graph::Scalar numbers[12] = {f.origin.x, f.origin.y, f.origin.z, f.x.x, f.x.y, f.x.z,
+                                       f.y.x,      f.y.y,      f.y.z,      f.z.x, f.z.y, f.z.z};
+    const graph::NodeId in[1] = {node};
+    node = g.add(graph::Kind::Transform, in, numbers);
   }
-  return n;
+  return node;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_7]] - `references` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Piece_5]] - `references` [EXTRACTED]
-- [[edit.cpp]] - `contains` [EXTRACTED]
-- [[frame_along()]] - `calls` [EXTRACTED]
-- [[plan_edit()]] - `calls` [EXTRACTED]
+- [[Stockprobe()]] - `references` [EXTRACTED]
+- [[Stockprogram()]] - `calls` [EXTRACTED]
+- [[stock.cpp]] - `contains` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_123

@@ -73,9 +73,12 @@ class Classifier {
       }
       case Kind::Offset:
         return offset(input(n, 0), g_.value(n.args[0]));
+      case Kind::Sweep:
+        // Outside, the least distance over the moves is the distance. Inside it is the depth in
+        // the tool at one place, which the swept solid may exceed.
+        return {DistanceKind::Exact, DistanceKind::LowerBound, 1.0, true};
       case Kind::Profile2D:
       case Kind::Revolve:
-      case Kind::Sweep:
         break;
     }
     return no_promise();
@@ -94,11 +97,8 @@ class Classifier {
     DistanceClass out = parts[0];
     for (std::size_t i = 1; i < parts.size(); ++i) {
       out.outside = weaker(out.outside, parts[i].outside);
-      out.inside = bound_at_best(weaker(out.inside, parts[i].inside));
-      out.lipschitz = std::max(out.lipschitz, parts[i].lipschitz);
-      out.complete = out.complete && parts[i].complete;
 ```
-*… 22 more lines: [src/graph/graph.cpp:110-211](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:110)*
+*… 25 more lines: [src/graph/graph.cpp:110-214](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:110)*
 <!-- context:end -->
 
 ## Connections
@@ -114,6 +114,6 @@ class Classifier {
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[map_15]] - `references` [EXTRACTED]
 - [[memo_]] - `defines` [EXTRACTED]
-- [[uint64_t_68]] - `references` [EXTRACTED]
+- [[uint64_t_75]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: "tests/patch_id_test.cpp"
 type: "code"
-community: "Community 279"
-location: "L425"
+community: "Community 230"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_230
 ---
 
 # TEST()
@@ -14,46 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:425](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:425)
+in [[patch_id_test.cpp]] · [tests/patch_id_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:48)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`SeamFree.APrimitiveAnswersTheSameWhereverItIsPut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:425): Mark 75, the reference. 200 motions for each primitive: 100 that put it elsewhere, and 100 that turn it onto itself.
-- [`SeamFree.TheGpuAnswersTheSameWhereverAPrimitiveIsPut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:473): Mark 75, the GPU: each primitive put elsewhere twice and turned onto itself twice, against the reference of the primitive at home.
-- [`SeamFree.OneDescriptionForOnePointSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:539): Mark 76. One set of points has one code and one equation, however its shapes are written and wherever it is put.
-- [`SeamFree.ADesignAnswersTheSameHoweverItsShapesAreWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:587): Marks 75 and 76 together: the three ways of writing the design give the answers of the first at the same points, on the processor and on the GPU.
-- [`SeamFree.WhereAFileWritesItsSeamsDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:660): Mark 77. A solid from a file, with every seam elsewhere and in another frame: the same code, and the same answers at the same points of the solid. The equation of a solid from a file lists the file's own edges, seam edges among them. So it is the same text when the solid is only moved, and it follows the file where a seam is written: that is counted, and it is no fault.
-- [`SeamFree.TwoFilesForOneSolidGiveTheSameAnswers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:712): Mark 77, two files for one solid: with a seam edge and without one.
+- [`PatchId.TheLayoutIsPinned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:48): Mark 60.
+- [`PatchId.EveryRoleKeepsItsValueAndItsName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:74)
+- [`PatchId.PackingAndUnpackingGiveTheTupleBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:93): Mark 61.
+- [`PatchId.WhatDoesNotFitIsRefusedAndNeverCutShort`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:128)
+- [`PatchId.RecordsSortByRoleThenOperationThenParents`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:147)
+- [`PatchId.EveryRoleGoesThroughJsonAndComesBackWithTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:161): Mark 62, second half: a record of every role through the JSON that the command line and the service write, and back.
+- [`PatchId.JsonWhoseNumbersDoNotAgreeWithItsIdIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:188)
+- [`PatchId.AnAnswerNamesTheRoleOfItsLeaf`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:210): What an answer says: the role by the kind of leaf, and the three numbers as before step #1.
+- [`PatchId.ANodeIdThatTheRecordCannotHoldIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:237): Mark 63.
+- [`PatchId.MorePlacementsThanTheRecordCanHoldAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_id_test.cpp:254)
 <!-- context:end -->
 
 ## Connections
-- [[ADesignAnswersTheSameHoweverItsShapesAreWritten]] - `references` [EXTRACTED]
-- [[APrimitiveAnswersTheSameWhereverItIsPut]] - `references` [EXTRACTED]
-- [[OneDescriptionForOnePointSet]] - `references` [EXTRACTED]
-- [[SeamFree]] - `references` [EXTRACTED]
-- [[TheGpuAnswersTheSameWhereverAPrimitiveIsPut]] - `references` [EXTRACTED]
-- [[TwoFilesForOneSolidGiveTheSameAnswers]] - `references` [EXTRACTED]
-- [[WhereAFileWritesItsSeamsDoesNotMatter]] - `references` [EXTRACTED]
-- [[any_place()_3]] - `calls` [EXTRACTED]
-- [[built()]] - `calls` [EXTRACTED]
-- [[compare()_1]] - `calls` [EXTRACTED]
-- [[design()_1]] - `calls` [EXTRACTED]
-- [[expect_none()]] - `calls` [EXTRACTED]
-- [[fingerprint()]] - `calls` [INFERRED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[in_box()_1]] - `calls` [EXTRACTED]
-- [[in_frame()]] - `calls` [INFERRED]
-- [[leaf()]] - `calls` [EXTRACTED]
-- [[loaded()_2]] - `calls` [EXTRACTED]
-- [[model_of()_1]] - `calls` [EXTRACTED]
-- [[onto_itself()]] - `calls` [EXTRACTED]
-- [[placed()_3]] - `calls` [EXTRACTED]
-- [[points_at()]] - `calls` [EXTRACTED]
-- [[primitives()]] - `calls` [EXTRACTED]
-- [[same_face()]] - `calls` [EXTRACTED]
-- [[same_face_or_as_near()]] - `calls` [EXTRACTED]
-- [[seam_free_test.cpp]] - `contains` [EXTRACTED]
-- [[seams_elsewhere()]] - `calls` [EXTRACTED]
-- [[to_world()]] - `calls` [INFERRED]
+- [[ANodeIdThatTheRecordCannotHoldIsRefused]] - `references` [EXTRACTED]
+- [[AnAnswerNamesTheRoleOfItsLeaf]] - `references` [EXTRACTED]
+- [[EveryRoleGoesThroughJsonAndComesBackWithTheSameBits]] - `references` [EXTRACTED]
+- [[EveryRoleKeepsItsValueAndItsName]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [INFERRED]
+- [[JsonWhoseNumbersDoNotAgreeWithItsIdIsRefused]] - `references` [EXTRACTED]
+- [[MorePlacementsThanTheRecordCanHoldAreRefused]] - `references` [EXTRACTED]
+- [[PackingAndUnpackingGiveTheTupleBack]] - `references` [EXTRACTED]
+- [[PatchId]] - `references` [EXTRACTED]
+- [[RecordsSortByRoleThenOperationThenParents]] - `references` [EXTRACTED]
+- [[TheLayoutIsPinned]] - `references` [EXTRACTED]
+- [[WhatDoesNotFitIsRefusedAndNeverCutShort]] - `references` [EXTRACTED]
+- [[compile_text()]] - `calls` [EXTRACTED]
+- [[has()_1]] - `calls` [EXTRACTED]
+- [[patch_id_test.cpp]] - `contains` [EXTRACTED]
+- [[shape()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_230

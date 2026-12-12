@@ -33,14 +33,14 @@ class MemorySource final : public ByteSource {
 <!-- context:end -->
 
 ## Connections
-- [[dot-name()_3]] - `method` [EXTRACTED]
+- [[dot-name()_4]] - `method` [EXTRACTED]
 - [[dot-read_at()_2]] - `method` [EXTRACTED]
 - [[dot-size()_5]] - `method` [EXTRACTED]
 - [[ByteSource]] - `inherits` [EXTRACTED]
 - [[MemorySourceread_at()]] - `method` [EXTRACTED]
-- [[TEST()_47]] - `references` [EXTRACTED]
+- [[TEST()_51]] - `references` [EXTRACTED]
 - [[bytes__2]] - `defines` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
-- [[string_91]] - `references` [EXTRACTED]
+- [[string_90]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_320

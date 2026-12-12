@@ -96,7 +96,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_14]] - `imports` [EXTRACTED]
+- [[Array_15]] - `imports` [EXTRACTED]
 - [[Params_3]] - `contains` [EXTRACTED]
 - [[Sample]] - `contains` [EXTRACTED]
 - [[Shape_2]] - `contains` [EXTRACTED]
@@ -110,8 +110,8 @@ Opening comment:
 - [[primitive.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[querycurvature.cpp]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[string_view_44]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[string_view_45]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 

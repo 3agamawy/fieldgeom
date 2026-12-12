@@ -102,21 +102,21 @@ Curvature curvature(const compile::Program& program, const Vec3& p, double reach
 <!-- context:end -->
 
 ## Connections
-- [[10. Curvature and creases]] - `references` [INFERRED]
+- [[10. Curvature and creases_1]] - `references` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-none()]] - `calls` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[basis()_3]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[curvature()_2]] - `calls` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[face_geometry()]] - `calls` [EXTRACTED]
 - [[is_finite()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[querycurvature.cpp]] - `contains` [EXTRACTED]
 - [[refuse()_1]] - `calls` [EXTRACTED]
-- [[unit()_11]] - `calls` [EXTRACTED]
+- [[unit()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

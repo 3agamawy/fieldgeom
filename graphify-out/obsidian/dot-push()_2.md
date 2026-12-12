@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L419"
+location: "L456"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:419](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:419)
+in [[compile.cpp]] · [src/compile/compile.cpp:456](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:456)
 
 ```cpp
   Slot push(const Leaf& leaf) {
@@ -29,7 +29,8 @@ in [[compile.cpp]] · [src/compile/compile.cpp:419](vscode://file/C:/Users/3agam
 ## Connections
 - [[dot-face_set()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
-- [[Leaf_12]] - `references` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [EXTRACTED]
+- [[Leaf_14]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
 

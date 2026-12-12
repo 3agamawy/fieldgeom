@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/checks.h"
+source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 295"
-location: "L41"
+community: "Community 315"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_295
+  - community/Community_315
 ---
 
 # reach
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[checks.h]] · [include/fieldgeom/api/checks.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/checks.h:41)
+in [[ray_test.cpp]] · [tests/ray_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:32)
 
 ```cpp
-  double spacing = 0.0;  // of the points of the part the coverage is counted on. 0: chosen
-  double reach = 0.0;    // a point is shown when a triangle is no farther than this. 0: spacing
+  double reach;  // a ball of this radius around the centre holds the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScanOptions]] - `defines` [EXTRACTED]
+- [[Known]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_295
+#graphify/code #graphify/EXTRACTED #community/Community_315

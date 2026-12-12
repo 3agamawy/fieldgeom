@@ -17,11 +17,11 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[cross()_1]] - `references` [EXTRACTED]
-- [[dot()_1]] - `references` [EXTRACTED]
+- [[cross()_2]] - `references` [EXTRACTED]
+- [[dot()_2]] - `references` [EXTRACTED]
 - [[larger()]] - `references` [EXTRACTED]
-- [[norm()_1]] - `references` [EXTRACTED]
-- [[operator+()_1]] - `references` [EXTRACTED]
+- [[norm()_2]] - `references` [EXTRACTED]
+- [[operator+()_2]] - `references` [EXTRACTED]
 - [[root()_1]] - `references` [EXTRACTED]
 - [[size()]] - `references` [EXTRACTED]
 - [[smaller()]] - `references` [EXTRACTED]

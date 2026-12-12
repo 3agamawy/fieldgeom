@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 96"
+community: "Community 162"
 location: "L756"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_162
 ---
 
 # patches_of()
@@ -31,8 +31,8 @@ brick::Patches patches_of(const brick::Tables& t) {
 ## Connections
 - [[Bricksview()]] - `calls` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
-- [[Tables_6]] - `references` [EXTRACTED]
+- [[Tables_3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_162

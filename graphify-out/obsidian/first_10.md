@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 245"
-location: "L54"
+community: "Community 278"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_278
 ---
 
 # first
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:54)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:70)
 
 ```cpp
-  std::uint32_t first, count;
+  std::vector<graph::NodeId> maker_leaves;  // the primitives under `makers`, in their order
+  graph::NodeId below;  // what stood for the solid before this feature was edited
+  graph::NodeId first;  // the two nodes that wrap it: `first` takes `below`, `last` takes `first`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SideNode]] - `defines` [EXTRACTED]
+- [[EditedRound]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_278

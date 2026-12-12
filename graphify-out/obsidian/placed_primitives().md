@@ -28,10 +28,10 @@ inline std::vector<Placed> placed_primitives(const Graph& g, NodeId root) {
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Placed_1]] - `references` [EXTRACTED]
+- [[Placed_2]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

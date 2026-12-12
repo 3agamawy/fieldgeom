@@ -25,7 +25,7 @@ Where its members come from:
 - [[note_8]] - code - include/fieldgeom/api/checks.h
 - [[reach_9]] - code - include/fieldgeom/api/checks.h
 - [[spacing_3]] - code - include/fieldgeom/api/checks.h
-- [[string_104]] - code
+- [[string_106]] - code
 - [[walls_2]] - code - include/fieldgeom/api/checks.h
 
 ## Live Query (requires Dataview plugin)
@@ -38,7 +38,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 390]]
 - 2 edges to [[_COMMUNITY_Community 405]]
-- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 423]]
 - 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 88]]

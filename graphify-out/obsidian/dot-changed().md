@@ -32,7 +32,7 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:159](vscode://file/C:/Users/
 
 ## Connections
 - [[26. Warm re-evaluation in place when a parameter changes]] - `references` [INFERRED]
-- [[Scene_2]] - `method` [EXTRACTED]
+- [[Scene_3]] - `method` [EXTRACTED]
 - [[The same design with other sizes.]] - `rationale_for` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]
 

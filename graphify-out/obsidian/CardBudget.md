@@ -55,9 +55,9 @@ class CardBudget {
 - [[mutex_1]] - `references` [EXTRACTED]
 - [[mutex__1]] - `defines` [EXTRACTED]
 - [[pair_2]] - `references` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 - [[taken_]] - `defines` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

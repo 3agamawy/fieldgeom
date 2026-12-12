@@ -25,8 +25,8 @@ std::shared_ptr<Document> Document::open(std::shared_ptr<const Scene> scene) {
 
 ## Connections
 - [[Document]] - `method` [EXTRACTED]
-- [[Scene_27]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
 - [[document.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_35]] - `references` [EXTRACTED]
+- [[shared_ptr_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_378

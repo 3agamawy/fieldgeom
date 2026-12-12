@@ -114,7 +114,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:472](vscode://file/C:/Users/3agamawy
 - [[normal()]] - `calls` [INFERRED]
 - [[place()_2]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 - [[unit()_3]] - `calls` [INFERRED]
 - [[value()]] - `calls` [INFERRED]
 

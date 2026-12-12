@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 177"
+community: "Community 206"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_206
 ---
 
 # arc_frame()
@@ -27,7 +27,7 @@ fg::Frame3 arc_frame(const Profile& profile, const Side& s) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Profile]] - `references` [EXTRACTED]
+- [[Profile_1]] - `references` [EXTRACTED]
 - [[Side_3]] - `references` [EXTRACTED]
 - [[along()_1]] - `calls` [EXTRACTED]
 - [[draw_out()]] - `calls` [EXTRACTED]
@@ -35,4 +35,4 @@ fg::Frame3 arc_frame(const Profile& profile, const Side& s) {
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_206

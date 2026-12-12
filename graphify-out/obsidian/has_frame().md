@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 94"
+community: "Community 287"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_287
 ---
 
 # has_frame()
@@ -28,4 +28,4 @@ bool has_frame(fg::brep::SurfaceKind k) { return fg::brep::is_exact(k); }
 - [[expect_geometry()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_287

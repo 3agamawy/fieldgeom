@@ -63,8 +63,8 @@ struct PatchSurface {
 - [[point_at()]] - `references` [EXTRACTED]
 - [[points_3]] - `defines` [EXTRACTED]
 - [[rational]] - `defines` [EXTRACTED]
-- [[turned()_3]] - `references` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[turned()]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

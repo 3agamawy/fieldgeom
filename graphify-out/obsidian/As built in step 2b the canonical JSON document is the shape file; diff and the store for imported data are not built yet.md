@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 33"
+community: "Community 347"
 location: "L1404"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_347
 ---
 
 # As built in step 2b: the canonical JSON document is the shape file; diff and the store for imported data are not built yet
@@ -14,15 +14,33 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.6 Service interface
-> | Need | Mechanism |
-> |---|---|
-> | Open, save, list projects; send a command; undo, redo | HTTP request with a JSON body, JSON answer with the new revision and diagnostics |
-> | Upload a CAD file | HTTP upload streamed to disk in chunks, never held in memory whole |
-> | Start, poll, cancel a job | HTTP: start returns a job id, cancel is a request on that id |
-> | Job progress, "the project changed" | one event stream per client (server-sent events) |
-> | Small queries (probe a point, pick along a ray) | HTTP request with a JSON body: batch of points or rays in, samples out |
-> | Large results (meshes, slices, heat maps) | binary download by content hash, fetchable in ranges, cacheable by the browser |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
+> ```cpp
+> class Importer {
+>  public:
+>   virtual ImporterInfo info() const = 0;                       // name, file extensions, version
+>   virtual Probe probe(ByteSource&) const = 0;                  // cheap: is it mine, which schema, how big
+>   virtual ImportResult import(ByteSource&, const ImportOptions&, JobContext&) const = 0;
+>   virtual ~Importer() = default;
+> };
+>
+> struct Diagnostic {
+>   Severity severity;                 // info, warning, error
+>   std::string code;                  // stable, e.g. "step.unsupported_surface"
+>   brep::SourceRef where;             // entity id and type in the file
+>   std::string message;               // plain language
+>   std::string effect;                // what it does to results, e.g. "face treated as bound-only"
+> };
+>
+> struct ImportResult {
+>   std::vector<brep::Model> parts;
+>   AssemblyTree assembly;             // occurrences and transforms
+>   Units units;                       // as found in the file, converted to mm
+>   double stated_tolerance, measured_tolerance;
+>   std::vector<Diagnostic> diagnostics;
+>   EntityCensus census;               // how many of each entity type the file contains
+> };
+> ```
 
 Open in VS Code: [docs/ARCHITECTURE.md:1404](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1404)
 <!-- context:end -->
@@ -32,4 +50,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1404](vscode://file/C:/Users/3agamawy/fie
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
 - [[Shape]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Community_347

@@ -22,7 +22,7 @@ FG_HOT V sum(V a, V b) { return {a.x + b.x, a.y + b.y, a.z + b.z}; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 

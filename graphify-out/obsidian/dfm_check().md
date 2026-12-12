@@ -33,7 +33,7 @@ bool dfm_check(std::string_view text, DfmCheck& out) {
 ## Connections
 - [[DfmCheck]] - `references` [EXTRACTED]
 - [[apichecks.cpp]] - `contains` [EXTRACTED]
-- [[string_view_30]] - `references` [EXTRACTED]
-- [[to_string()_5]] - `calls` [EXTRACTED]
+- [[string_view_31]] - `references` [EXTRACTED]
+- [[to_string()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_423

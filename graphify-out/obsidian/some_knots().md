@@ -40,8 +40,8 @@ std::vector<double> some_knots(std::mt19937_64& rng, std::size_t count, std::uin
 - [[mt19937_64_11]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[sheet()]] - `calls` [EXTRACTED]
-- [[size_t_48]] - `references` [EXTRACTED]
-- [[uint32_t_75]] - `references` [EXTRACTED]
-- [[vector_105]] - `references` [EXTRACTED]
+- [[size_t_49]] - `references` [EXTRACTED]
+- [[uint32_t_76]] - `references` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 336"
-location: "L125"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::LeafSample` · in [[program.h]] · [include/fieldgeom/compile/program.h:125](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:125)
+`fg::compile::LeafSample` · in [[program.h]] · [include/fieldgeom/compile/program.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:138)
 
 ```cpp
 // The whole leaf interface. Every kind of leaf answers through these two functions.
@@ -40,15 +40,15 @@ struct LeafSample {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[closest_2]] - `defines` [EXTRACTED]
-- [[face_25]] - `defines` [EXTRACTED]
-- [[gradient_3]] - `defines` [EXTRACTED]
-- [[has_closest_1]] - `defines` [EXTRACTED]
+- [[closest_3]] - `defines` [EXTRACTED]
+- [[face_23]] - `defines` [EXTRACTED]
+- [[gradient_4]] - `defines` [EXTRACTED]
+- [[has_closest_2]] - `defines` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]
-- [[lower_ok_2]] - `defines` [EXTRACTED]
+- [[lower_ok_3]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[upper_ok_2]] - `defines` [EXTRACTED]
-- [[value_11]] - `defines` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
+- [[upper_ok_3]] - `defines` [EXTRACTED]
+- [[value_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_336

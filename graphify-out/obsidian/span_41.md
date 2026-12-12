@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 65"
+community: "Community 395"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_395
 ---
 
 # span
@@ -17,14 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-designs()_1]] - `references` [EXTRACTED]
-- [[dot-evaluate()_2]] - `references` [EXTRACTED]
-- [[dot-keep()_3]] - `references` [EXTRACTED]
-- [[dot-score()_1]] - `references` [EXTRACTED]
-- [[dot-stand()]] - `references` [EXTRACTED]
-- [[BrickEnginejoin()]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[interval_probe()]] - `references` [EXTRACTED]
-- [[probe()_2]] - `references` [EXTRACTED]
+- [[coverage()_1]] - `references` [EXTRACTED]
+- [[read_out()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_395

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 51"
+community: "Community 222"
 location: "L711"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_222
 ---
 
 # make_edges()
@@ -31,8 +31,8 @@ bool make_edges(const Program& program, Formula& formula) {
 
 ## Connections
 - [[dot-Finder()]] - `calls` [EXTRACTED]
-- [[Formula_14]] - `references` [EXTRACTED]
+- [[Formula_6]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[formula_edges.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_222

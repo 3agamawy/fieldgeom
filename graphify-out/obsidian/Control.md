@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 116"
+community: "Community 153"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_153
 ---
 
 # Control
@@ -29,7 +29,7 @@ struct Control {
 
 ## Connections
 - [[dot-along()_4]] - `references` [EXTRACTED]
-- [[dot-cut()_1]] - `references` [EXTRACTED]
+- [[dot-cut()_2]] - `references` [EXTRACTED]
 - [[dot-fit()_1]] - `references` [EXTRACTED]
 - [[dot-fit()]] - `references` [EXTRACTED]
 - [[dot-middle()_1]] - `references` [EXTRACTED]
@@ -40,7 +40,7 @@ struct Control {
 - [[Look]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
-- [[Profile_1]] - `references` [EXTRACTED]
+- [[Profile_2]] - `references` [EXTRACTED]
 - [[add()]] - `references` [EXTRACTED]
 - [[box_of()]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
@@ -57,10 +57,10 @@ struct Control {
 - [[times()_2]] - `references` [EXTRACTED]
 - [[to_pieces()]] - `references` [EXTRACTED]
 - [[uneven()]] - `references` [EXTRACTED]
-- [[w]] - `defines` [EXTRACTED]
+- [[w_1]] - `defines` [EXTRACTED]
 - [[weighted()]] - `references` [EXTRACTED]
-- [[x_2]] - `defines` [EXTRACTED]
-- [[y_2]] - `defines` [EXTRACTED]
-- [[z_2]] - `defines` [EXTRACTED]
+- [[x_8]] - `defines` [EXTRACTED]
+- [[y_8]] - `defines` [EXTRACTED]
+- [[z_7]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_153

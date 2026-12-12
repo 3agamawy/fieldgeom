@@ -27,6 +27,6 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:326](vscode://file/C:/Users/
 - [[dot-load_bytes()]] - `calls` [EXTRACTED]
 - [[A STEP file or a shape file.]] - `rationale_for` [EXTRACTED]
 - [[Engine_2]] - `method` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
+- [[Scene_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

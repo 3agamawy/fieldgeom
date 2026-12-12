@@ -25,13 +25,13 @@ struct Built {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_14]] - `references` [EXTRACTED]
-- [[Model_25]] - `references` [EXTRACTED]
+- [[FaceSet_15]] - `references` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
 - [[built()]] - `references` [EXTRACTED]
-- [[compare()_1]] - `references` [EXTRACTED]
-- [[model_24]] - `defines` [EXTRACTED]
+- [[compare()]] - `references` [EXTRACTED]
+- [[model_25]] - `defines` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 - [[set_6]] - `defines` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[shared_ptr_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_301

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/PHASE_1_5.md"
 type: "document"
-community: "Community 211"
+community: "Community 350"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_350
 ---
 
 # Phase 1.5: pass marks for steps #8 to #12 and #23 to #27
@@ -82,17 +82,17 @@ Open in VS Code: [docs/specs/PHASE_1_5.md:1](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[10. Curvature and creases]] - `contains` [EXTRACTED]
-- [[11. Relations between bodies, and DFM queries]] - `contains` [EXTRACTED]
-- [[12. Sharp edges in export and utility meshes]] - `contains` [EXTRACTED]
+- [[10. Curvature and creases_1]] - `contains` [EXTRACTED]
+- [[11. Relations between bodies, and DFM queries_1]] - `contains` [EXTRACTED]
+- [[12. Sharp edges in export and utility meshes_1]] - `contains` [EXTRACTED]
 - [[23. Round features recognised on an imported part_1]] - `contains` [EXTRACTED]
-- [[24. Edits of a recognised feature as field operations, with undo]] - `contains` [EXTRACTED]
-- [[25. The engine's controls in the viewer]] - `contains` [EXTRACTED]
-- [[26. Warm re-evaluation in place]] - `contains` [EXTRACTED]
-- [[27. Dirty, re-check needed]] - `contains` [EXTRACTED]
-- [[8. Three ways to form the surface, side by side]] - `contains` [EXTRACTED]
-- [[9. Scan read-outs by status, and coverage in both directions]] - `contains` [EXTRACTED]
+- [[24. Edits of a recognised feature as field operations, with undo_1]] - `contains` [EXTRACTED]
+- [[25. The engine's controls in the viewer_1]] - `contains` [EXTRACTED]
+- [[26. Warm re-evaluation in place_1]] - `contains` [EXTRACTED]
+- [[27. Dirty, re-check needed_1]] - `contains` [EXTRACTED]
+- [[8. Three ways to form the surface, side by side_1]] - `contains` [EXTRACTED]
+- [[9. Scan read-outs by status, and coverage in both directions_1]] - `contains` [EXTRACTED]
 - [[What was built otherwise than written here]] - `contains` [EXTRACTED]
 - [[specsPHASE_1_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_211
+#graphify/document #graphify/EXTRACTED #community/Community_350

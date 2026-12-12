@@ -37,7 +37,7 @@ struct Corners {
 - [[tool_radius_1]] - `defines` [EXTRACTED]
 - [[tool_way]] - `defines` [EXTRACTED]
 - [[uint32_t_82]] - `references` [EXTRACTED]
-- [[uint64_t_51]] - `references` [EXTRACTED]
-- [[vector_118]] - `references` [EXTRACTED]
+- [[uint64_t_54]] - `references` [EXTRACTED]
+- [[vector_128]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_401

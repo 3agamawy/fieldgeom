@@ -20,8 +20,8 @@ Where its members come from:
 - [[Reach_12]] - code - include/fieldgeom/api/checks.h
 - [[Walls_4]] - code - include/fieldgeom/api/checks.h
 - [[dfm_check()]] - code - src/api/checks.cpp
-- [[string_view_30]] - code
-- [[to_string()_5]] - code - src/api/checks.cpp
+- [[string_view_31]] - code
+- [[to_string()_7]] - code - src/api/checks.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +34,9 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 390]]
 - 1 edge to [[_COMMUNITY_Community 400]]
 - 1 edge to [[_COMMUNITY_Community 392]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[DfmCheck]] - degree 9, connects to 3 communities
 - [[dfm_check()]] - degree 4, connects to 1 community
-- [[to_string()_5]] - degree 4, connects to 1 community
+- [[to_string()_7]] - degree 4, connects to 1 community

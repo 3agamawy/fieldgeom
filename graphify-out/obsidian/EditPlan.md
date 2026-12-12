@@ -37,8 +37,8 @@ struct EditPlan {
 - [[ok_1]] - `defines` [EXTRACTED]
 - [[plan_edit()]] - `references` [EXTRACTED]
 - [[refuse()]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 - [[why_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

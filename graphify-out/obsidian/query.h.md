@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/query/query.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h) · 76 lines
+File [include/fieldgeom/query/query.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h) · 96 lines
 
 Recent commits:
 
+- 2026-12-11 · `203cdb1b1` · Phase 2, first milestone: the first cut, stock states, frames, and limits of memory and time
 - 2026-12-08 · `6461e93ee` · query: ray_cast, marching by the proven lower bound
 - 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
@@ -35,7 +36,7 @@ Opening comment:
 // point is given that the evaluator could not stand behind.
 ```
 
-> [!abstract]- Full source (76 lines)
+> [!abstract]- Full source (96 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -112,15 +113,37 @@ Opening comment:
 > void slice(const compile::Program& program, const SliceRequest& request,
 >            std::span<eval::Sample> out);
 >
+> // The highest point of a shape over a window: the largest z at which a point (x, y, z) of the
+> // window is in the shape (docs/specs/PHASE_2_M1.md, C1). The search splits boxes and keeps only
+> // what the field's range says: a box that is certainly outside is dropped, and a box, or a
+> // point on the floor of a box, that is certainly inside raises the height known so far. So `z`
+> // encloses the height whatever the field looks like: nothing is decided by a value that has no
+> // bound.
+> struct Highest {
+>   bool found = false;       // false: no box of the window was certainly in the shape
+>   bool complete = true;     // false: the boxes ran out before `z` was as narrow as asked
+>   Interval z;               // encloses the height when found. Its radius is the error bound
+>   Vec3 at;                  // a point of the shape at the height z.lo()
+>   std::uint64_t boxes = 0;  // boxes looked at
+>   std::uint64_t cuts[3] = {0, 0, 0};  // how often a box was halved along x, y and z
+>   Box3 last;                          // the last box looked at
+> };
+> // `window` gives the ranges of x and y, and the range of z that is searched. `width` is how wide
+> // `z` may be at most, in mm. `most_boxes` ends a search that does not get there.
+> Highest highest_point(const compile::Program& program, const Box3& window, double width,
+>                       std::uint64_t most_boxes = 4'000'000);
+>
 > }  // namespace fg::query
 > ```
 <!-- context:end -->
 
 ## Connections
 - [[Closest]] - `contains` [EXTRACTED]
+- [[Highest]] - `contains` [EXTRACTED]
 - [[RayHit]] - `contains` [EXTRACTED]
 - [[SliceRequest]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curvature_test.cpp]] - `imports` [EXTRACTED]
@@ -134,10 +157,11 @@ Opening comment:
 - [[query.cpp]] - `imports` [EXTRACTED]
 - [[ray_test.cpp]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
 - [[surface_paths.cpp]] - `imports` [EXTRACTED]
+- [[sweep_test.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_test.cpp]] - `imports` [EXTRACTED]
 

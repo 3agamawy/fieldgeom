@@ -422,7 +422,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Report]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
@@ -441,8 +441,8 @@ Recent commits:
 - [[finding()]] - `contains` [EXTRACTED]
 - [[joined()]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
-- [[label()_1]] - `contains` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[label()]] - `contains` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[node_text()_1]] - `contains` [EXTRACTED]
 - [[point_text()_1]] - `contains` [EXTRACTED]
 - [[report_of()]] - `contains` [EXTRACTED]

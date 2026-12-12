@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 94
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -32,9 +32,8 @@ Where its members come from:
 - [[Torus_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_5]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_6]] - code - include/fieldgeom/brep/model.h
-- [[has_frame()]] - code - tests/reader_test.cpp
 - [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
-- [[to_string()_10]] - code - src/brep/model.cpp
+- [[to_string()_12]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,22 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 185]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 80]]
 - 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 287]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 261]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 287]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 452]]
 
 ## Top bridge nodes
 - [[CurveKind]] - degree 19, connects to 9 communities
 - [[SurfaceKind]] - degree 19, connects to 7 communities
-- [[has_frame()]] - degree 4, connects to 2 communities
 - [[is_exact()_1]] - degree 3, connects to 1 community
-- [[to_string()_10]] - degree 3, connects to 1 community
+- [[to_string()_12]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/export.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 57"
-location: "L100"
+community: "Community 91"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_91
 ---
 
 # point
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[export.cpp]] · [src/mesh/export.cpp:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/export.cpp:100)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:82)
 
 ```cpp
   Vec3 point;
@@ -22,6 +22,6 @@ in [[export.cpp]] · [src/mesh/export.cpp:100](vscode://file/C:/Users/3agamawy/f
 <!-- context:end -->
 
 ## Connections
-- [[Crossing_2]] - `defines` [EXTRACTED]
+- [[KnownPoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_91

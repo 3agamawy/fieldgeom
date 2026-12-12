@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 91"
-location: "L70"
+community: "Community 96"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_96
 ---
 
 # first
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:70)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:140)
 
 ```cpp
-  std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
-  std::uint32_t first = 0;                        // leaf: its items are order[first .. first+count)
+    std::uint32_t first = 0;  // its control points, in points_
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_1]] - `defines` [EXTRACTED]
+- [[Leaf_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_96

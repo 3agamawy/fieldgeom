@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 73"
+community: "Community 168"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_168
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,745 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,793 lines
 
 Recent commits:
 
+- 2026-12-11 · `936a3bb5d` · Documents: the report of the first milestone of Phase 2, the specs of the next two, and the owner's answers
 - 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
-- 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
-- and 16 earlier
+- and 17 earlier
 
 ### Full text
 
@@ -125,12 +125,12 @@ New in this version:
 | kernel | graph | `fg::graph` | nodes, parameters, editing, validation, distance-class inference, serialization, diff; from step 2c the feature records, the commands and their history | core |
 | kernel | prim | `fg::prim` | one kernel per primitive: value, range, gradient, closest point | core |
 | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
-| kernel | sweep (Phase 2) | `fg::sweep` | tool profile, motion, sweep methods | core, prim |
+| kernel | sweep (new, Phase 2, milestone 1) | `fg::sweep` | the shape of a tool as round stages in `(r, z)` with interval numbers (`profile.h`), straight moves, the method for them behind `SweepMethod`, and the swept solid of a tool along its moves as a field (`sweep.h`). Planned: arcs (C3), general motion (M4) | core |
 | kernel | compile | `fg::compile` | lowering a graph to a program (tape), pruned sub-programs | graph, prim, brep, sweep |
 | kernel | boundary (new, 2026-12-07) | `fg::boundary` | the faces, edges and corners of a part designed here, worked out from its program as a read-only `brep` solid with exact distances (`DECISIONS.md`, U33 and G32) | compile |
-| kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates | compile |
+| kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates; since Phase 2 the limits of memory and time as a layer over any evaluator (`budget.h`, step #33) | compile |
 | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
-| kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties; since Phase 1.5 the curvature of the one face that wins at a point (`curvature.h`, step #10) | cache |
+| kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties; since Phase 1.5 the curvature of the one face that wins at a point (`curvature.h`, step #10); since Phase 2 the certified height search of C1 (`highest_point`) | cache |
 | kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph. Since Phase 1.5 also the round features of an imported part, read by the side the material is on (`recognise.h`, step #23), and their edits as field operations: a plug joined on and a cutter taken away (`edit.h`, step #24) | eval |
 | kernel | view (new, Phase 1.5) | `fg::view` | the two new ways to form the surface (step #8): the cells of one fixed grid that may hold surface (`cells.h`), the direct view with a ray a pixel, which takes a cut plane with the camera (`direct.h`), and the kept surface points with their refill after an edit (`witness.h`). A point stands for a flat piece of the surface: the disc of its footprint, cut at up to two lines where its face ends. The triangles of `mesh` are untouched by it | query |
 | kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction; since Phase 1.5 also a mesh for export with its sharp edges where two records meet, and the creases of a shape (`export.h`, steps #12 and #10), beside the display mesh | query, view |
@@ -140,7 +140,7 @@ New in this version:
 | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
 | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |
 | product | project (new) | `fg::project` | project model, commands, revisions, stored resources | graph, brep, io |
-| product | process (planned, Phase 2; the name is held since step #6) | `fg::process` | what a machine is told about a cut: feeds, spindle speeds, materials, cutting force (step #17) | the kernel modules |
+| product | process (new, Phase 2, milestone 1; the name is held since step #6) | `fg::process` | built: the stock, a starting shape minus what the tools swept, with a state after every move and what an answer may claim (`stock.h`, step #31), and the frames of a setup from machine zero to a tilted work frame (`frames.h`, step #32). Planned: what a machine is told about a cut: feeds, spindle speeds, materials, cutting force (step #17) | the kernel modules |
 | product | motion (planned, Phase 2; the name is held since step #6) | `fg::motion` | a toolpath in time: velocity, acceleration, jerk and the distance along the path | process, the kernel modules |
 | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry; since Phase 1.5 `api::Document`, the open model with its history and one state number that goes up with every edit (`document.h`, steps #24 to #27), and the checks of steps #9 to #11 as requests (`checks.h`) | all of the above |
 | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
@@ -994,9 +994,16 @@ early moves that a later, deeper move has overtaken. Its meaning is conservative
 index whose swept volume may reach material in the cell. The exact first-cut index at a point is a
 query over the unpruned leaves near that point.
 
-In the plan (`ROADMAP.md`, added on 2026-12-11, `DECISIONS.md`, U56): step #31 gives the stock and
-the status of its answers their pass marks, before the first cut, and step #33 says what happens
-when a part or a sweep does not fit the GPU's memory or its time. Neither is built.
+**As built in Phase 2, milestone 1 (2026-12-11, `specs/PHASE_2_M1.md`, `DECISIONS.md`, G89 to
+G91 and G93).** The stock is held without a cache: a graph of the starting shape minus one
+`Sweep` leaf for every cut, where a cut is one tool along a row of moves (`process::Stock`). The
+stock after move `i` is state `i`, and a state is compiled from the cuts up to that move. Every
+move has a box, and a move whose box is certainly farther than the best answer so far is not
+asked, which changes no bit. The first move to cut at a point is not recorded: the record of the
+surface names the move the answer comes from. The cells, their pruned lists and
+`first_cut_move` of the paragraphs above are C2. The limits of memory and time (#33) are a layer
+over any evaluator (`eval::evaluate_within`): it is tested with a stand-in and is not under the
+GPU or in the service yet.
 
 ###### 7.5 GPU bricks and local frames (P3)
 
@@ -1045,8 +1052,49 @@ class SweepMethod {
 }  // namespace fg::sweep
 ```
 
-Nothing here is built in Phase 1. It is kept in the architecture because the leaf interface, the
-tape and the cache are shaped so that a sweep is one more leaf kind.
+The block above is the design as first written, and it was not built in Phase 1. It is kept
+because the leaf interface, the tape and the cache are shaped so that a sweep is one more leaf
+kind.
+
+**As built in Phase 2, milestone 1 (2026-12-11, `specs/PHASE_2_M1.md`, `DECISIONS.md`, G85 to
+G90).** The interfaces differ from the block above in these places:
+
+```cpp
+namespace fg::sweep {
+
+struct Stage { Interval radius, corner, bottom, top; SurfaceRole role; };  // one round stage
+struct Profile { std::vector<Stage> stages; };       // the lowest first; the solid is their union
+Interval stage_distance(const Stage&, const Interval& r, const Interval& z);  // closed form
+
+struct Move { Vec3 from, to; };                      // the tip, the axis along +z of the frame
+struct Least { Interval value; double at; };         // the least over one move, enclosed
+
+class SweepMethod {                                  // per stage and per move
+ public:
+  virtual Least eval(const Stage&, const IVec3& q, const IVec3& m) const = 0;
+  virtual Interval range(const Stage&, const IVec3& q, const IVec3& m) const = 0;
+  virtual DistanceClass distance_class() const = 0;
+};
+const SweepMethod& linear_move_sweep();
+
+class Swept;                                         // a tool along its moves, as a field
+
+}  // namespace fg::sweep
+```
+
+- **The tool** is a stack of round stages and not an outline of lines and arcs. Every number is
+  an interval, so a measured tool (#13) is the same structure with wider numbers, and every stage
+  names its zone for the record. The distance to a stage is one closed form in `(r, z)`.
+- **The method** answers for one stage and one straight move, with an enclosure that has both
+  ends. A level move is a closed form. Any other is sampled, and chords through neighbouring
+  samples bound the convex function from below. So the row `LinearMoveSweep` of the table below
+  is built, with a stronger guarantee than a bracket width: the enclosure holds whatever the
+  samples were.
+- **`Motion` is not built.** A move is two places of the tip. A tilted setup is a frame
+  (`process::Frames`). `Motion`, `pose_range` and the method for curved moves come with C3 and M4.
+- **The swept field says what it is worth:** exact outside the swept solid, an upper bound of the
+  signed distance inside, and both ends where a point of the surface was found near the answer.
+- **A sweep is a leaf** (`LeafKind::Sweep`), and its record is `(swept cut, move, stage, cut)`.
 
 The swept field at `p` is the smallest tool distance over the motion, computed by following `p`
 backward in the tool's frame (the inverted trajectory, as in Sullivan 2012 and Wang 2025).
@@ -1725,7 +1773,7 @@ What each source is used for:
 
 Sources for work that is planned and not built (Duff 1992, Knoll 2009, Roth 1982, Sharp and
 Jacobson 2022, Müller 2022, Huang 2024, Fayolle and Maltsev 2025, Courter and Gradient Control
-Laboratories) are in REFERENCES.md (`docs/REFERENCES.md`), with what is adopted from each and where
+Laboratories) are in [[REFERENCES_1|REFERENCES.md]], with what is adopted from each and where
 fieldgeom differs. Most of them have not been read by us yet, and that page says which.
 
 ##### 16. Deliberately left open
@@ -1791,7 +1839,7 @@ and says which.
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
-- [[REFERENCES]] - `references` [EXTRACTED]
+- [[REFERENCES_1]] - `references` [EXTRACTED]
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]
 - [[Sign convention negative inside (union = min)]] - `references` [EXTRACTED]
@@ -1803,4 +1851,4 @@ and says which.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_73
+#graphify/document #graphify/EXTRACTED #community/Community_168

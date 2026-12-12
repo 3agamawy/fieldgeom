@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_225
 ---
 
 # export.cpp
@@ -719,10 +719,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_14]] - `imports` [EXTRACTED]
+- [[Array_15]] - `imports` [EXTRACTED]
 - [[CellWork]] - `contains` [EXTRACTED]
 - [[Crossing_2]] - `contains` [EXTRACTED]
-- [[Numbers_2]] - `imports` [EXTRACTED]
+- [[Numbers_3]] - `imports` [EXTRACTED]
 - [[Plane_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[ask()_2]] - `contains` [EXTRACTED]
@@ -733,14 +733,14 @@ Opening comment:
 - [[export.h]] - `imports` [EXTRACTED]
 - [[export_mesh()]] - `contains` [EXTRACTED]
 - [[key()]] - `contains` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[onto()]] - `contains` [EXTRACTED]
 - [[open_sides()]] - `contains` [EXTRACTED]
 - [[querycurvature.h]] - `imports` [EXTRACTED]
 - [[records_text()]] - `contains` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
 - [[stl_bytes()]] - `contains` [EXTRACTED]
 - [[unordered_map_8]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_225

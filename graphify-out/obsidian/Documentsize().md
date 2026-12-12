@@ -28,6 +28,6 @@ std::size_t Document::size() const {
 - [[dot-size()_3]] - `calls` [INFERRED]
 - [[Document]] - `method` [EXTRACTED]
 - [[document.cpp]] - `contains` [EXTRACTED]
-- [[size_t_40]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_267

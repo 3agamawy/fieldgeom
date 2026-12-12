@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 25"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_25
 ---
 
 # .face()
@@ -28,6 +28,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:191](vscode://file/C:/Users/3agam
 - [[dot-deepen()]] - `calls` [EXTRACTED]
 - [[dot-slot()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -81,13 +81,13 @@ Tally judged(const fg::compile::Program& program, const view::Camera& c,
 
 ## Connections
 - [[dot-compare()]] - `calls` [EXTRACTED]
-- [[Camera_6]] - `references` [EXTRACTED]
+- [[Camera_5]] - `references` [EXTRACTED]
 - [[Picture]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[RayHit]] - `references` [EXTRACTED]
 - [[Tally_1]] - `references` [EXTRACTED]
 - [[least()_3]] - `calls` [EXTRACTED]
 - [[surface_paths.cpp]] - `contains` [EXTRACTED]
-- [[vector_109]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_374

@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
 community: "Community 28"
-location: "L82"
+location: "L611"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:82)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:611](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:611)
 
 ```cpp
-  double radius = 3.0;
+    double r, z;    // a point of the line, or the centre
+    double dr, dz;  // the line's direction
+    double radius;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BallNoseTool]] - `defines` [EXTRACTED]
+- [[Trace]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

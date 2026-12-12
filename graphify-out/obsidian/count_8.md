@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 239"
-location: "L47"
+community: "Community 260"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_260
 ---
 
 # count
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:47)
+in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:51)
 
 ```cpp
-  std::uint32_t count;
+  float band;              // the widest of the sides below it
+  std::uint32_t child[2];  // kNoTrim: a leaf
+  std::uint32_t first, count;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ValueSpan]] - `defines` [EXTRACTED]
+- [[TrimNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_260

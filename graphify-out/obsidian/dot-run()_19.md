@@ -35,11 +35,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `calls` [EXTRACTED]
+- [[dot-add()_18]] - `calls` [EXTRACTED]
 - [[dot-follow()_1]] - `calls` [EXTRACTED]
 - [[dot-join()_3]] - `calls` [EXTRACTED]
 - [[BoundaryRun]] - `references` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

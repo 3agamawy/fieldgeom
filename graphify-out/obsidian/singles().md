@@ -32,9 +32,9 @@ std::vector<float> singles(std::span<const Vec3> points) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[span_8]] - `references` [EXTRACTED]
+- [[span_11]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [EXTRACTED]
-- [[vector_111]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 - [[witness_pack()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

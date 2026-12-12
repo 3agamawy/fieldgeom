@@ -23,14 +23,14 @@ enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
 
 ## Connections
 - [[DistanceClass]] - `references` [EXTRACTED]
-- [[Exact_10]] - `case_of` [EXTRACTED]
+- [[Exact_11]] - `case_of` [EXTRACTED]
 - [[LowerBound]] - `case_of` [EXTRACTED]
 - [[Unknown_10]] - `case_of` [EXTRACTED]
 - [[bound_at_best()]] - `references` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
 - [[kinds()]] - `references` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
-- [[to_string()_9]] - `references` [EXTRACTED]
+- [[to_string()_11]] - `references` [EXTRACTED]
 - [[weaker()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

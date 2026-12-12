@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 78"
+community: "Community 95"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_95
 ---
 
 # IntervalMath
@@ -103,7 +103,7 @@ struct IntervalMath {
 
 ## Connections
 - [[3. Directed rounding behind a trait, and Linux CI]] - `references` [INFERRED]
-- [[dot-add()_12]] - `method` [EXTRACTED]
+- [[dot-add()_14]] - `method` [EXTRACTED]
 - [[dot-div()]] - `method` [EXTRACTED]
 - [[dot-down()]] - `method` [EXTRACTED]
 - [[dot-entire()_1]] - `method` [EXTRACTED]
@@ -119,9 +119,9 @@ struct IntervalMath {
 - [[dot-sqrt()]] - `method` [EXTRACTED]
 - [[dot-sub()]] - `method` [EXTRACTED]
 - [[dot-up()]] - `method` [EXTRACTED]
-- [[TEST()_49]] - `references` [EXTRACTED]
+- [[TEST()_53]] - `references` [EXTRACTED]
 - [[interval_math.h]] - `contains` [EXTRACTED]
 - [[kInfinity]] - `defines` [EXTRACTED]
 - [[kNoNumber]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_95

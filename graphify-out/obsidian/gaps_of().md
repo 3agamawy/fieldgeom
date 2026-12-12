@@ -28,8 +28,8 @@ double gaps_of(const fg::api::Scene& scene) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-field()_1]] - `calls` [INFERRED]
-- [[Scene_36]] - `references` [EXTRACTED]
+- [[dot-field()_2]] - `calls` [INFERRED]
+- [[Scene_37]] - `references` [EXTRACTED]
 - [[compare()_3]] - `calls` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 155"
+community: "Community 116"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_116
 ---
 
 # .grow_sides()
@@ -26,4 +26,4 @@ tags:
 - [[PatchFacebuild()]] - `calls` [EXTRACTED]
 - [[PatchFacegrow_sides()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_116

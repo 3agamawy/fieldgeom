@@ -85,10 +85,10 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 - [[grows_at()]] - `calls` [EXTRACTED]
 - [[hypot2()]] - `calls` [INFERRED]
 - [[left_of()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[plain()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]
-- [[unit()_1]] - `calls` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
+- [[vector_136]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

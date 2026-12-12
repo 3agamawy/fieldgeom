@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_v1_test.cpp"
+source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 217"
-location: "L76"
+community: "Community 178"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_178
 ---
 
 # TEST()
@@ -14,33 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_v1_test.cpp]] · [tests/shape_v1_test.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_v1_test.cpp:76)
+in [[eval_test.cpp]] · [tests/eval_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ShapeV1.TheVersionIsTheFirstMemberAndItIsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_v1_test.cpp:76): Mark 79.
-- [`ShapeV1.TheEarlierSpellingReadsAsTheSameShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_v1_test.cpp:85)
-- [`ShapeV1.AnotherVersionIsRefusedAndTheMessageNamesTheOneThatIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_v1_test.cpp:99)
-- [`ShapeV1.EveryGoodCaseIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_v1_test.cpp:117): Mark 80.
-- [`ShapeV1.EveryBadCaseIsRefusedWithItsCodeAndNothingIsHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_v1_test.cpp:135)
-- [`ShapeV1.AReservedNameIsRefusedByName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_v1_test.cpp:157)
-- [`ShapeV1.ReadingAFileAndWritingItGivesTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_v1_test.cpp:172): Mark 81. FG_REWRITE_SHAPES=1 writes each file as the engine writes it, where a file is to be brought into the one form on purpose.
+- [`Eval.TheTapeAgreesWithAPlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
+- [`Eval.WhatAResultPromisesHoldsOnRandomBooleanScenes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:85): P2 criterion 3. A result may be vague, but it may not be wrong: the surface is never nearer than a result says, a certified distance is the distance, and the sign is the sign.
+- [`Eval.DeclaredClassesAreTrue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:155): P2 criterion 4. A side that the graph declares exact is exact with no help from the witness check, and a side declared a lower bound is at least that.
+- [`Eval.ACreaseIsNotClaimedExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:195): The known case where min/max is not the distance: outside the corner of an intersection.
+- [`Eval.TheBlockWithAHole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:224): P2 criterion 5, by hand.
+- [`Eval.UnionOfTwoSpheres`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:273)
+- [`Eval.OffsetsScaleAndComplement`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:309)
+- [`Eval.TouchingPartsReportABoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:355): P2 criterion 6: parts that touch tie, and a tie is never certified.
+- [`Eval.ABatchEqualsOnePointAtATimeForAnyNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:382)
+- [`Eval.RangesContainTheFieldOverABox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:410)
 <!-- context:end -->
 
 ## Connections
-- [[AReservedNameIsRefusedByName]] - `references` [EXTRACTED]
-- [[AnotherVersionIsRefusedAndTheMessageNamesTheOneThatIsRead]] - `references` [EXTRACTED]
-- [[EveryBadCaseIsRefusedWithItsCodeAndNothingIsHalfRead]] - `references` [EXTRACTED]
-- [[EveryGoodCaseIsRead]] - `references` [EXTRACTED]
-- [[ReadingAFileAndWritingItGivesTheSameBytes]] - `references` [EXTRACTED]
-- [[ShapeV1]] - `references` [EXTRACTED]
-- [[TheEarlierSpellingReadsAsTheSameShape]] - `references` [EXTRACTED]
-- [[TheVersionIsTheFirstMemberAndItIsOne]] - `references` [EXTRACTED]
-- [[data()_1]] - `calls` [EXTRACTED]
-- [[read()_3]] - `calls` [EXTRACTED]
-- [[said()]] - `calls` [EXTRACTED]
-- [[set_to_rewrite()]] - `calls` [EXTRACTED]
-- [[shape_v1_test.cpp]] - `contains` [EXTRACTED]
-- [[shapes_in()]] - `calls` [EXTRACTED]
+- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - `references` [EXTRACTED]
+- [[ACreaseIsNotClaimedExact]] - `references` [EXTRACTED]
+- [[DeclaredClassesAreTrue]] - `references` [EXTRACTED]
+- [[Eval_1]] - `references` [EXTRACTED]
+- [[OffsetsScaleAndComplement]] - `references` [EXTRACTED]
+- [[RangesContainTheFieldOverABox]] - `references` [EXTRACTED]
+- [[TheBlockWithAHole]] - `references` [EXTRACTED]
+- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
+- [[TouchingPartsReportABoundOnly]] - `references` [EXTRACTED]
+- [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
+- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
+- [[changes_sign_near()]] - `calls` [INFERRED]
+- [[eval_test.cpp]] - `contains` [EXTRACTED]
+- [[nearest_7]] - `calls` [INFERRED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_scene()]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_178

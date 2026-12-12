@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 136"
+community: "Community 132"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_132
 ---
 
 # Bounds
@@ -37,4 +37,4 @@ struct Bounds {
 - [[lo_1]] - `defines` [EXTRACTED]
 - [[probe()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_132

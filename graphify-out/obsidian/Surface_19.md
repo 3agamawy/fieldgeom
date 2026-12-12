@@ -17,6 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
+- [[expect_foot()]] - `references` [EXTRACTED]
 - [[prepare()_1]] - `references` [EXTRACTED]
+- [[random_surface()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

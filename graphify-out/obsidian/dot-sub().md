@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 78"
+community: "Community 95"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_95
 ---
 
 # .sub()
@@ -22,10 +22,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[B_16]] - `references` [EXTRACTED]
+- [[B_15]] - `references` [EXTRACTED]
 - [[FG_IM]] - `references` [EXTRACTED]
 - [[IntervalMath]] - `method` [EXTRACTED]
 - [[sub_down()]] - `calls` [EXTRACTED]
 - [[sub_up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_95

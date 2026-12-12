@@ -646,11 +646,11 @@ Opening comment:
 - [[TEST()_8]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any()]] - `contains` [EXTRACTED]
-- [[any_place()]] - `contains` [EXTRACTED]
+- [[any_place()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check_7]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[code_of()]] - `contains` [EXTRACTED]
+- [[code_of()_1]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
@@ -660,7 +660,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[set_12]] - `imports` [EXTRACTED]
 - [[stretched()]] - `contains` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

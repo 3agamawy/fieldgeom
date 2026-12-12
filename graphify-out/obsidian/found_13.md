@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/curvature.h"
 type: "code"
 community: "Community 56"
-location: "L56"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcurvature.h]] · [include/fieldgeom/brep/curvature.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/curvature.h:56)
+in [[brepcurvature.h]] · [include/fieldgeom/brep/curvature.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/curvature.h:42)
 
 ```cpp
   bool found = false;
@@ -22,6 +22,6 @@ in [[brepcurvature.h]] · [include/fieldgeom/brep/curvature.h:56](vscode://file/
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceFoot]] - `defines` [EXTRACTED]
+- [[FaceSurface]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

@@ -22,8 +22,8 @@ Where its members come from:
 - [[group_3]] - code - .github/workflows/linux.yml
 - [[jobs]] - code - .github/workflows/linux.yml
 - [[linux.yml]] - code - .github/workflows/linux.yml
-- [[name_17]] - code - .github/workflows/linux.yml
-- [[name_18]] - code - .github/workflows/linux.yml
+- [[name_20]] - code - .github/workflows/linux.yml
+- [[name_21]] - code - .github/workflows/linux.yml
 - [[on_1]] - code - .github/workflows/linux.yml
 - [[permissions]] - code - .github/workflows/linux.yml
 - [[pull_request]] - code - .github/workflows/linux.yml
@@ -32,7 +32,7 @@ Where its members come from:
 - [[runs-on]] - code - .github/workflows/linux.yml
 - [[steps_2]] - code - .github/workflows/linux.yml
 - [[timeout-minutes]] - code - .github/workflows/linux.yml
-- [[uses_4]] - code - .github/workflows/linux.yml
+- [[uses_3]] - code - .github/workflows/linux.yml
 
 ## Live Query (requires Dataview plugin)
 

@@ -61,6 +61,6 @@ in [[compare.cpp]] · [src/scan/compare.cpp:97](vscode://file/C:/Users/3agamawy/
 - [[dot-key()_3]] - `calls` [EXTRACTED]
 - [[Grid]] - `method` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_396

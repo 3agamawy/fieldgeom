@@ -103,7 +103,7 @@ class PatchSolver {
 
 ## Connections
 - [[dot-PatchSolver()]] - `method` [EXTRACTED]
-- [[dot-add()_15]] - `method` [EXTRACTED]
+- [[dot-add()_17]] - `method` [EXTRACTED]
 - [[dot-along()_4]] - `method` [EXTRACTED]
 - [[dot-answer()]] - `method` [EXTRACTED]
 - [[dot-away()]] - `method` [EXTRACTED]
@@ -126,7 +126,7 @@ class PatchSolver {
 - [[p__1]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[size__1]] - `defines` [EXTRACTED]
-- [[size_t_6]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 - [[trimmed_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

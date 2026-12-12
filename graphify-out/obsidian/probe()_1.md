@@ -102,20 +102,20 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 <!-- context:end -->
 
 ## Connections
-- [[dot-field()_1]] - `calls` [INFERRED]
+- [[dot-field()_2]] - `calls` [INFERRED]
 - [[dot-has_errors()]] - `calls` [INFERRED]
 - [[dot-items()]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Scene]] - `references` [INFERRED]
 - [[load_model()]] - `calls` [INFERRED]
 - [[number()_3]] - `calls` [EXTRACTED]
-- [[overlap_check]] - `calls` [INFERRED]
+- [[overlap_check_1]] - `calls` [INFERRED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
 - [[run()_4]] - `calls` [INFERRED]
 - [[sample_json()]] - `calls` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 - [[write_curvature()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 

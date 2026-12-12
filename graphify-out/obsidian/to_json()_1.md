@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 278"
+community: "Community 35"
 location: "L635"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/Community_35
 ---
 
 # to_json()
@@ -114,6 +114,6 @@ std::string to_json(const Shape& shape) {
 - [[kind_name()]] - `calls` [INFERRED]
 - [[relation_name()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/Community_35

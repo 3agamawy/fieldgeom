@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 155"
-location: "L150"
+community: "Community 245"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_245
 ---
 
 # before
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:150)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:48)
 
 ```cpp
-    double band = 0.0;  // the true boundary is within this of it
-    std::uint32_t before = kNoIndex;
+  std::uint32_t before, after;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side_1]] - `defines` [EXTRACTED]
+- [[Side]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_245

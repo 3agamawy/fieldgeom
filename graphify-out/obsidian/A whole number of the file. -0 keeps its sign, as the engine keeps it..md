@@ -1,12 +1,12 @@
 ---
 source_file: "python/test_shapes.py"
 type: "rationale"
-community: "Community 109"
+community: "Community 293"
 location: "L53"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_293
 ---
 
 # A whole number of the file. "-0" keeps its sign, as the engine keeps it.
@@ -25,4 +25,4 @@ From [[test_shapes.py|python/test_shapes.py]] · [python/test_shapes.py:53-54](v
 ## Connections
 - [[whole()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_109
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

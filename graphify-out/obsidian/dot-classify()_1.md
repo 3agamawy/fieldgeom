@@ -43,13 +43,13 @@ Role Schema::classify(std::string_view name, std::string_view* label) const {
 
 ## Connections
 - [[dot-account()]] - `calls` [INFERRED]
-- [[dot-find()_4]] - `calls` [INFERRED]
+- [[dot-find()_5]] - `calls` [INFERRED]
 - [[Readeris_view()]] - `calls` [INFERRED]
 - [[Readerrole()]] - `calls` [INFERRED]
 - [[Role]] - `references` [EXTRACTED]
 - [[Schema]] - `method` [EXTRACTED]
 - [[matches()]] - `calls` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_1]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

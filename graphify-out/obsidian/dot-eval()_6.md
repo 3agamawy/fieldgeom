@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "tests/budget_test.cpp"
 type: "code"
-community: "Community 211"
-location: "L370"
+community: "Community 330"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_330
 ---
 
 # .eval()
@@ -14,29 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:370](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:370)
+in [[budget_test.cpp]] · [tests/budget_test.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/tests/budget_test.cpp:26)
 
 ```cpp
-  void eval(std::span<const Vec3> points, const fg::eval::EvalOptions& options,
-            std::span<fg::eval::Sample> out) const override {
-    const auto slow = static_cast<std::size_t>(
-        std::count_if(points.begin(), points.end(), [&](const Vec3& p) { return p.x > from; }));
-    const double seconds = kSeconds * static_cast<double>(slow);
-    std::this_thread::sleep_for(std::chrono::duration<double>(seconds));
-    longest = std::max(longest, seconds);
-    slow_points += slow;
-    ++calls;
-    within.eval(points, options, out);
+  void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
+            std::span<eval::Sample> out) const override {
+    const int call = calls++;
+    largest = std::max(largest, points.size());
+    if (call == throw_at) throw std::runtime_error("the card was lost");
+    inner_->eval(points, options, out);
+    if (call == wrong_at) {
+      for (eval::Sample& s : out) s.value += 1.0;
+    }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()_3]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[Sample_20]] - `references` [EXTRACTED]
-- [[SlowOnOneSide]] - `method` [EXTRACTED]
+- [[Planted]] - `method` [EXTRACTED]
+- [[Sample_29]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[span_18]] - `references` [EXTRACTED]
+- [[span_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_330

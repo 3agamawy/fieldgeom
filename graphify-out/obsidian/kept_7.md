@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/workspace.tsx"
+source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 4"
-location: "L38"
+community: "Community 345"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_345
 ---
 
 # kept
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:38)
+in [[direct.cpp]] · [src/view/direct.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/direct.cpp:123)
 
-```text
-const kept = new Map<number, Kept>();
+```cpp
+  double entry = 0.0;  // SpanOut, SpanIn: what the equations gave
+  eval::Sample kept;   // SpanOut: the answer just before the entry
 ```
 <!-- context:end -->
 
 ## Connections
-- [[workspace.tsx]] - `contains` [EXTRACTED]
+- [[Walker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_345

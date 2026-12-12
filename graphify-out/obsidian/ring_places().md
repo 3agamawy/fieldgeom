@@ -38,8 +38,8 @@ std::vector<Vec3> ring_places(const Vec3& from, const Vec3& to, double radius) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
 - [[frame_along()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[status()]] - `calls` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

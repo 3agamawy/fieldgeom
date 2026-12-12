@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 264"
-location: "L63"
+community: "Community 14"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_14
 ---
 
 # lower_ok
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:63)
+in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:80)
 
 ```cpp
+  Interval value;  // encloses the field at every point of the box
   bool lower_ok = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[SweptRange]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_14

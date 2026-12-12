@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 22"
+community: "Community 12"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_12
 ---
 
 # IVec3
@@ -40,12 +40,18 @@ struct IVec3 {
 
 ## Connections
 - [[dot-IVec3()]] - `method` [EXTRACTED]
+- [[dot-add()_5]] - `references` [EXTRACTED]
 - [[dot-apply()_1]] - `references` [EXTRACTED]
 - [[dot-box()_3]] - `method` [EXTRACTED]
 - [[dot-contains()_1]] - `method` [EXTRACTED]
+- [[dot-eval()_10]] - `references` [EXTRACTED]
 - [[dot-is_valid()]] - `method` [EXTRACTED]
 - [[dot-linear()_2]] - `references` [EXTRACTED]
 - [[dot-mid()]] - `method` [EXTRACTED]
+- [[dot-range()_10]] - `references` [EXTRACTED]
+- [[dot-range()_9]] - `references` [EXTRACTED]
+- [[dot-range_all()]] - `references` [EXTRACTED]
+- [[dot-sampled()]] - `references` [EXTRACTED]
 - [[dot-transposed()_1]] - `references` [EXTRACTED]
 - [[Crossing]] - `references` [EXTRACTED]
 - [[Detail]] - `references` [EXTRACTED]
@@ -54,6 +60,7 @@ struct IVec3 {
 - [[FaceSetSample]] - `references` [EXTRACTED]
 - [[Foot]] - `references` [EXTRACTED]
 - [[Foot_2]] - `references` [EXTRACTED]
+- [[Framesmove()]] - `references` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[LeafSample]] - `references` [EXTRACTED]
@@ -64,19 +71,25 @@ struct IVec3 {
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
-- [[TEST()_47]] - `references` [EXTRACTED]
+- [[Swept]] - `references` [EXTRACTED]
+- [[Sweptover()]] - `references` [EXTRACTED]
+- [[Sweptplain()]] - `references` [EXTRACTED]
+- [[SweptSample]] - `references` [EXTRACTED]
+- [[TEST()_51]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `references` [EXTRACTED]
+- [[along_move()]] - `references` [EXTRACTED]
+- [[away()_1]] - `references` [EXTRACTED]
 - [[away_from()]] - `references` [EXTRACTED]
 - [[box_foot()]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
-- [[cross()_2]] - `references` [EXTRACTED]
+- [[cross()_1]] - `references` [EXTRACTED]
 - [[crossings()_2]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[direction()]] - `references` [EXTRACTED]
 - [[divide()]] - `references` [EXTRACTED]
-- [[dot()_3]] - `references` [EXTRACTED]
+- [[dot()_1]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
 - [[end_of()_2]] - `references` [EXTRACTED]
 - [[end_of()_1]] - `references` [EXTRACTED]
@@ -96,18 +109,19 @@ struct IVec3 {
 - [[inflate()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
+- [[level()]] - `references` [EXTRACTED]
 - [[local()_1]] - `references` [EXTRACTED]
 - [[multiply()]] - `references` [EXTRACTED]
 - [[nearest_on_circle()]] - `references` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
 - [[nearest_on_line()]] - `references` [EXTRACTED]
-- [[norm()_3]] - `references` [EXTRACTED]
+- [[norm()_1]] - `references` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offer_ends()]] - `references` [EXTRACTED]
 - [[on_arc()]] - `references` [EXTRACTED]
 - [[on_path()]] - `references` [EXTRACTED]
-- [[operator+()_2]] - `references` [EXTRACTED]
+- [[operator+()_1]] - `references` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
 - [[point_at()_4]] - `references` [EXTRACTED]
@@ -132,8 +146,8 @@ struct IVec3 {
 - [[turned()_2]] - `references` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
-- [[x_11]] - `defines` [EXTRACTED]
-- [[y_8]] - `defines` [EXTRACTED]
-- [[z_9]] - `defines` [EXTRACTED]
+- [[x_2]] - `defines` [EXTRACTED]
+- [[y_2]] - `defines` [EXTRACTED]
+- [[z_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -53,8 +53,11 @@ enum class SurfaceRole : std::uint8_t {
 - [[Pinned]] - `references` [EXTRACTED]
 - [[PrimitiveFace]] - `case_of` [EXTRACTED]
 - [[Shank]] - `case_of` [EXTRACTED]
+- [[Stage]] - `references` [EXTRACTED]
+- [[Stockzone_of()]] - `references` [EXTRACTED]
 - [[SweptCut]] - `case_of` [EXTRACTED]
 - [[patch_id.h]] - `contains` [EXTRACTED]
 - [[role_name()]] - `references` [EXTRACTED]
+- [[with_stage()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

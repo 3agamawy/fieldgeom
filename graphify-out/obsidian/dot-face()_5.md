@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
-community: "Community 130"
+community: "Community 57"
 location: "L120"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_130
+  - community/Community_57
 ---
 
 # .face()
@@ -40,7 +40,7 @@ tags:
 - [[same_face()]] - `calls` [INFERRED]
 - [[sample_json()]] - `calls` [INFERRED]
 - [[status()]] - `calls` [INFERRED]
-- [[uint32_t_100]] - `references` [EXTRACTED]
+- [[uint32_t_101]] - `references` [EXTRACTED]
 - [[write_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_130
+#graphify/code #graphify/INFERRED #community/Community_57

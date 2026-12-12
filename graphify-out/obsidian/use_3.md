@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 207"
-location: "L57"
+community: "Community 250"
+location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_250
 ---
 
 # use
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:57)
+in [[engine.cpp]] · [src/api/engine.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:347)
 
 ```cpp
-  mutable GpuUse use;
+  GpuUse use;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-get()_1]] - `calls` [EXTRACTED]
-- [[dot-share()]] - `calls` [EXTRACTED]
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_250

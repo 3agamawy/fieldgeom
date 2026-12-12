@@ -40,7 +40,7 @@ std::string html_text(std::string_view s) {
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[index_page()]] - `calls` [EXTRACTED]
-- [[string_79]] - `references` [EXTRACTED]
-- [[string_view_22]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_280

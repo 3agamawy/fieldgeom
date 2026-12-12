@@ -30,7 +30,7 @@ enum class RoundKind : std::uint8_t {
 
 ## Connections
 - [[Boss]] - `case_of` [EXTRACTED]
-- [[Cone_2]] - `case_of` [EXTRACTED]
+- [[Cone_3]] - `case_of` [EXTRACTED]
 - [[Countersink]] - `case_of` [EXTRACTED]
 - [[Hole_1]] - `case_of` [EXTRACTED]
 - [[Made_1]] - `references` [EXTRACTED]

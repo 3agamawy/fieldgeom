@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 344"
+type: "code"
+community: "Community 429"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_429
 ---
 
 # optional
@@ -17,13 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[compare.cpp]] - `imports` [EXTRACTED]
-- [[direct.h]] - `imports` [EXTRACTED]
-- [[harness.h]] - `imports` [EXTRACTED]
-- [[patch_id.h]] - `imports` [EXTRACTED]
-- [[probe.cpp]] - `imports` [EXTRACTED]
-- [[probe.h]] - `imports` [EXTRACTED]
-- [[scene.h]] - `imports` [EXTRACTED]
-- [[service.cpp]] - `imports` [EXTRACTED]
+- [[DirectOptions]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_429

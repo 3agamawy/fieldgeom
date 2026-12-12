@@ -36,7 +36,7 @@ std::string_view edit_state_name(EditState s) {
 ## Connections
 - [[EditState]] - `references` [EXTRACTED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
+- [[string_view_11]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

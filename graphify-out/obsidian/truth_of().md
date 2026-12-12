@@ -42,11 +42,11 @@ std::vector<fg::query::RayHit> truth_of(const fg::compile::Program& program, con
 
 ## Connections
 - [[dot-compare()]] - `calls` [EXTRACTED]
-- [[Camera_6]] - `references` [EXTRACTED]
+- [[Camera_5]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[RayHit]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[surface_paths.cpp]] - `contains` [EXTRACTED]
-- [[vector_109]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_374

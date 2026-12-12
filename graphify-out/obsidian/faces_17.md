@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/cli.cpp"
+source_file: "include/fieldgeom/dfm/dfm.h"
 type: "code"
-community: "Community 367"
-location: "L118"
+community: "Community 426"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/Community_426
 ---
 
 # faces
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:118)
+in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:166](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:166)
 
 ```cpp
-  std::string note;    // what was left out, or why it failed
-  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
+  std::vector<FaceReach> faces;  // sorted by the record's bits
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `defines` [EXTRACTED]
+- [[Reach_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_367
+#graphify/code #graphify/EXTRACTED #community/Community_426

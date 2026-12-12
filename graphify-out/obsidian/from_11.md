@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 415"
-location: "L85"
+community: "Community 438"
+location: "L365"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_415
+  - community/Community_438
 ---
 
 # from
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:85)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:365](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:365)
 
 ```cpp
-  double thickness = 0.0;  // along the inward normal, to the face on the other side
-  double bound = 0.0;      // the true way through is within this of `thickness`
-  Vec3 from;               // the point of the surface asked about
+  double from;                 // the x where the slow side begins
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Wall]] - `defines` [EXTRACTED]
+- [[SlowOnOneSide]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_415
+#graphify/code #graphify/EXTRACTED #community/Community_438

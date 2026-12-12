@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "concept"
-community: "Community 168"
+community: "Community 84"
 location: "L111"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_168
+  - community/Community_84
 ---
 
 # C1 proposed pass criteria: the enclosure contains the closed form, half-width 50 nm (1 nm target on the CPU), zero violations, determinism
@@ -14,8 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[specsC1|docs/specs/C1.md]] › C1 specification (formerly M1): closed-form cusp test and property tests
-> **Proposed pass criteria (please confirm or change)**
+> [!quote] [[specsC1|docs/specs/C1.md]] › C1 specification (formerly M1): closed-form cusp test and property tests › Proposed pass criteria (please confirm or change)
 >
 > 1. **Cusp.** The closed-form height lies inside the reported enclosure, and the half-width is at
 >    most 50 nm (the brief's criterion).
@@ -31,11 +30,8 @@ tags:
 >    bit-identical between MSVC and clang-cl, which holds if the kernels use only correctly rounded
 >    operations. Say if you would rather not require this.
 > 7. **Both compilers** build without warnings and pass every test.
->
-> The M1 report will state every measured number: the enclosure, the half-width, the time, the
-> number of boxes, the scene and point counts, and the seeds.
 
-Open in VS Code: [docs/specs/C1.md:111](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C1.md:111)
+Open in VS Code: [docs/specs/C1.md:133](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C1.md:133)
 <!-- context:end -->
 
 ## Connections
@@ -43,4 +39,4 @@ Open in VS Code: [docs/specs/C1.md:111](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - `references` [INFERRED]
 - [[specsC1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_168
+#graphify/concept #graphify/INFERRED #community/Community_84

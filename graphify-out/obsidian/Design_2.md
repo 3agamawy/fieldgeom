@@ -110,7 +110,7 @@ class Design:
 - [[dot-cylinder()]] - `method` [EXTRACTED]
 - [[dot-difference()]] - `method` [EXTRACTED]
 - [[dot-intersection()]] - `method` [EXTRACTED]
-- [[dot-move()]] - `method` [EXTRACTED]
+- [[dot-move()_1]] - `method` [EXTRACTED]
 - [[dot-node()_2]] - `method` [EXTRACTED]
 - [[dot-offset()_2]] - `method` [EXTRACTED]
 - [[dot-param()_1]] - `method` [EXTRACTED]
@@ -124,8 +124,8 @@ class Design:
 - [[dot-turn()]] - `method` [EXTRACTED]
 - [[dot-union()]] - `method` [EXTRACTED]
 - [[The nodes and parameters of one shape file. Ids are given out in the order of…]] - `rationale_for` [EXTRACTED]
-- [[build()_1]] - `calls` [EXTRACTED]
 - [[build()_2]] - `calls` [EXTRACTED]
+- [[build()_3]] - `calls` [EXTRACTED]
 - [[rebuilt()]] - `calls` [EXTRACTED]
 - [[shapes.py]] - `contains` [EXTRACTED]
 

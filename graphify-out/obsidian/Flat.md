@@ -26,7 +26,7 @@ struct Flat {
 ## Connections
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[meet_flat()]] - `references` [EXTRACTED]
-- [[p_3]] - `defines` [EXTRACTED]
-- [[z_7]] - `defines` [EXTRACTED]
+- [[p_5]] - `defines` [EXTRACTED]
+- [[z_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

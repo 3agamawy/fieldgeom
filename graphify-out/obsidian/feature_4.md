@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 255"
-location: "L48"
+community: "Community 278"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_278
 ---
 
 # feature
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:48)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:60)
 
 ```cpp
-struct DeclareFeature {  // "feature.declare": feature.id is not used
-  Feature feature;
+  RoundFeature imported;           // the feature as it was recognised
+  std::vector<RoundFeature> with;  // a hole: the countersinks that go with it
+  graph::FeatureId feature;        // the record of the edit among the shape's features
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DeclareFeature]] - `defines` [EXTRACTED]
+- [[EditedRound]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_278

@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # far_from()
@@ -29,8 +29,8 @@ double far_from(const Vec3& p, const Box3& b) {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[refill()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[refill()_1]] - `calls` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

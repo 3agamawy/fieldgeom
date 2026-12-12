@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/edit.h"
+source_file: "include/fieldgeom/process/stock.h"
 type: "code"
-community: "Community 141"
-location: "L70"
+community: "Community 146"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_146
 ---
 
 # first
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[edit.h]] · [include/fieldgeom/feature/edit.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:70)
+in [[stock.h]] · [include/fieldgeom/process/stock.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/stock.h:108)
 
 ```cpp
-  std::vector<graph::NodeId> maker_leaves;  // the primitives under `makers`, in their order
-  graph::NodeId below;  // what stood for the solid before this feature was edited
-  graph::NodeId first;  // the two nodes that wrap it: `first` takes `below`, `last` takes `first`
+    std::uint64_t first = 0;  // the number of its first move, from 1
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EditedRound]] - `defines` [EXTRACTED]
+- [[Cut]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_146

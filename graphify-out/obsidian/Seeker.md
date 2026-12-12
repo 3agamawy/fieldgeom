@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # Seeker
@@ -29,16 +29,16 @@ struct Seeker {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_8]] - `references` [EXTRACTED]
+- [[Sample_26]] - `references` [EXTRACTED]
 - [[Step_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_5]] - `defines` [EXTRACTED]
-- [[cell_6]] - `defines` [EXTRACTED]
+- [[at_18]] - `defines` [EXTRACTED]
+- [[cell_7]] - `defines` [EXTRACTED]
 - [[got_1]] - `defines` [EXTRACTED]
 - [[moves]] - `defines` [EXTRACTED]
-- [[point_5]] - `defines` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
-- [[step_3]] - `defines` [EXTRACTED]
+- [[point_9]] - `defines` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
+- [[step_5]] - `defines` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

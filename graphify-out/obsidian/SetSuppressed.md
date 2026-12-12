@@ -29,7 +29,7 @@ struct SetSuppressed {  // "graph.suppress"
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[node_19]] - `defines` [EXTRACTED]
-- [[suppressed]] - `defines` [EXTRACTED]
+- [[node_16]] - `defines` [EXTRACTED]
+- [[suppressed_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

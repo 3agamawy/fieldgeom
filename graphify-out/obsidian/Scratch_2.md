@@ -40,7 +40,7 @@ struct Scratch {
 <!-- context:end -->
 
 ## Connections
-- [[dot-find()_5]] - `method` [EXTRACTED]
+- [[dot-find()_6]] - `method` [EXTRACTED]
 - [[any_same_way()]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
@@ -51,9 +51,9 @@ struct Scratch {
 - [[touched_vertices]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
 - [[uint32_t_8]] - `references` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[uint8_t_4]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 - [[vertex_seen]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

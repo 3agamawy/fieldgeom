@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 20"
-location: "L80"
+community: "Community 251"
+location: "L51"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_20
+  - graphify/EXTRACTED
+  - community/Community_251
 ---
 
 # to_local
@@ -14,26 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:80)
+in [[program.h]] · [include/fieldgeom/compile/program.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:51)
 
 ```cpp
-  IAffine to_local;
+  bool identity = true;   // no transform above the leaf: the two frames are the same
+  IAffine to_local;       // world -> the leaf's own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()_1]] - `calls` [INFERRED]
-- [[dot-leaf()]] - `calls` [INFERRED]
-- [[Context_1]] - `defines` [EXTRACTED]
-- [[bend()]] - `calls` [INFERRED]
-- [[make_stretch()_1]] - `calls` [INFERRED]
-- [[meet()]] - `calls` [INFERRED]
-- [[normal()]] - `calls` [INFERRED]
-- [[outline()_1]] - `calls` [INFERRED]
-- [[pipe_and_bend()]] - `calls` [INFERRED]
-- [[prepare_torus()]] - `calls` [INFERRED]
-- [[roundness()]] - `calls` [INFERRED]
-- [[same()_2]] - `calls` [INFERRED]
-- [[value()]] - `calls` [INFERRED]
+- [[Placement]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_251

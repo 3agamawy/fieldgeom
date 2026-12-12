@@ -1,8 +1,8 @@
 ---
-source_file: "docs/specs/P4.md"
+source_file: "docs/specs/C2.md"
 type: "document"
 community: "Community 84"
-location: "L40"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -14,27 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[specsP4|docs/specs/P4.md]] › P4: the web viewer
+> [!quote] [[C2|docs/specs/C2.md]] › C2 specification: guaranteed interval culling for tool sweeps
 > **Pass marks**
 >
-> | # | Mark |
-> |---|---|
-> | 43 | A probe through the service gives the same numbers as the engine, bit for bit, at 10,000 points on the test models |
-> | 44 | A click on a surface lands on it: at 2,000 rays on models with a known formula the place found is within 1e-5 mm of the true one, and no ray goes through a wall |
-> | 45 | Loading shows progress and can be cancelled. A cancelled load leaves nothing behind |
-> | 46 | A request without the key, or sent by another web page, is refused. With `--listen`, the same at that address, and a request to any other name is refused |
-> | 47 | The map against an STL finds an error put there on purpose: a 0.1 mm step shows as 0.1 mm within 0.001 mm |
-> | 48 | What the reader did not convert is listed on the page, with the reason |
-> | 49 | Every function above works in a real browser on the test models, shown with pictures |
-> | 50 | On this computer, a part like those in `samples/demo` is on screen as an outline within 1 second and as a solid within 5 seconds |
-> | 51 | No copyleft or unknown licence in what the page is built from |
-> | 52 | `docs/RUNBOOK.md` says how to start it and what to try, and its steps were followed here |
+> | Mark | What is measured | Pass |
+> |---|---|---|
+> | 168 | The same bits with and without culling | On randomised scenes (level, slanted and upright moves, plunges, crossing cuts): value, bound, gradient, record and status are the same bits with the index and with every move asked. 0 differ |
+> | 169 | No false cull | On a seeded sample of 10,000 points of the large workload, every move is asked as well. Moves left out that would have changed the answer: 0 |
+> | 170 | No missed contact | For seeded placements of a tool against the stock, the answer "touches" or "stays clear by at least this much" is the same with and without culling, and every "stays clear" is proven by its bound. 0 differ |
+> | 171 | The workload | At least 500,000 cutter locations over a shallow dome. Reported: the time to build the index, the time for each point, the moves asked for each point, and the most memory taken. It runs within 16 GB |
+> | 172 | The GPU against the reference | At seeded points every GPU answer lies within its stated bound of the reference. Answers certified on the GPU where the reference says bound-only: 0 |
+> | 173 | The cusp on the GPU | The height of the cusp of C1 from the float32 path: the closed form lies in the enclosure and the half-width is at most 50 nm (the mark held over from C1) |
+> | 174 | Limits | Under a forced small limit of memory the workload is tiled and gives the bits of the run that was not tiled. A planted fault is reported and no wrong answer leaves |
+> | 175 | Both compilers | The reference gives the same bits from MSVC and from clang-cl |
 >
 
-Open in VS Code: [docs/specs/P4.md:40](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P4.md:40)
+Open in VS Code: [docs/specs/C2.md:46](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C2.md:46)
 <!-- context:end -->
 
 ## Connections
-- [[P4 the web viewer]] - `contains` [EXTRACTED]
+- [[C2 specification guaranteed interval culling for tool sweeps]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_84

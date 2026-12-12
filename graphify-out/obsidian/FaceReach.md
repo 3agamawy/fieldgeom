@@ -33,8 +33,8 @@ struct FaceReach {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Reach_1]] - `references` [EXTRACTED]
 - [[dfm.h]] - `contains` [EXTRACTED]
-- [[face_31]] - `defines` [EXTRACTED]
-- [[points_24]] - `defines` [EXTRACTED]
+- [[face_29]] - `defines` [EXTRACTED]
+- [[points_23]] - `defines` [EXTRACTED]
 - [[reached]] - `defines` [EXTRACTED]
 - [[uint32_t_82]] - `references` [EXTRACTED]
 

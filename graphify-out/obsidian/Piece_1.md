@@ -36,14 +36,14 @@ struct Piece {
 
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
-- [[c_2]] - `defines` [EXTRACTED]
+- [[c_4]] - `defines` [EXTRACTED]
 - [[centre_2]] - `defines` [EXTRACTED]
 - [[ends_5]] - `defines` [EXTRACTED]
 - [[err_1]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[loss]] - `defines` [EXTRACTED]
-- [[root_5]] - `defines` [EXTRACTED]
-- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[root_6]] - `defines` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 - [[uv_2]] - `defines` [EXTRACTED]
 - [[vary]] - `defines` [EXTRACTED]
 

@@ -1,12 +1,11 @@
 ---
-source_file: "src/feature/recognise.cpp"
+source_file: ""
 type: "code"
-community: "Community 238"
-location: "L67"
+community: "Community 403"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_403
 ---
 
 # span
@@ -14,15 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise.cpp]] · [src/feature/recognise.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/recognise.cpp:67)
-
-```cpp
-  double w = 0.0;     // where on the axis
-  double span = 0.0;  // the angle its edges cover together
-```
+`std::span` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[Rim]] - `defines` [EXTRACTED]
+- [[size_names()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_403

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 25"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_25
 ---
 
 # Plates
@@ -109,7 +109,7 @@ class Plates {
 - [[dot-crossed()]] - `method` [EXTRACTED]
 - [[dot-deepen()]] - `method` [EXTRACTED]
 - [[dot-face()_1]] - `method` [EXTRACTED]
-- [[dot-find()_6]] - `method` [EXTRACTED]
+- [[dot-find()_7]] - `method` [EXTRACTED]
 - [[dot-find_one()]] - `method` [EXTRACTED]
 - [[dot-is()_1]] - `method` [EXTRACTED]
 - [[dot-rounded()]] - `method` [EXTRACTED]
@@ -123,6 +123,6 @@ class Plates {
 - [[Plate]] - `contains` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 - [[kSame]] - `defines` [EXTRACTED]
-- [[vector_95]] - `references` [EXTRACTED]
+- [[vector_83]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -27,7 +27,7 @@ IVec3 turned(const Frame3& f, const IVec3& l) {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[foot()_3]] - `calls` [EXTRACTED]
+- [[foot()_4]] - `calls` [EXTRACTED]
 - [[from_frame()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[normal_at()]] - `calls` [EXTRACTED]

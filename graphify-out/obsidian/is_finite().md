@@ -34,7 +34,7 @@ inline bool is_finite(Vec3 a) {
 - [[foot_on()_1]] - `calls` [INFERRED]
 - [[from_spline()]] - `calls` [INFERRED]
 - [[make_frame()]] - `calls` [INFERRED]
-- [[nearest()_2]] - `calls` [INFERRED]
+- [[nearest()_1]] - `calls` [INFERRED]
 - [[plan_edit()]] - `calls` [INFERRED]
 - [[profile_of()]] - `calls` [INFERRED]
 - [[refuse()_2]] - `calls` [INFERRED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 16
 ---
 
 # Community 271
 
-**Members:** 6 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-frame()]] - code - src/step/reader_impl.h
-- [[Context_3]] - code
-- [[Context_4]] - code
-- [[Placement_4]] - code
-- [[Placement_5]] - code
-- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
+- [[dot-Planted()]] - code - tests/budget_test.cpp
+- [[APlantedFaultIsReportedAndNoWrongAnswerLeaves]] - code
+- [[Budget]] - code
+- [[Heavy]] - code - tests/budget_test.cpp
+- [[OutOfTimeEveryPointHasAnAnswerOrAReason]] - code
+- [[Sample_29]] - code
+- [[TEST()_24]] - code - tests/budget_test.cpp
+- [[TilesGiveTheBitsOfTheWholeRun]] - code
+- [[differing()]] - code - tests/budget_test.cpp
+- [[heavy()]] - code - tests/budget_test.cpp
+- [[points_17]] - code - tests/budget_test.cpp
+- [[program_7]] - code - tests/budget_test.cpp
+- [[same_bits()_3]] - code - tests/budget_test.cpp
+- [[shared_ptr_29]] - code
+- [[vector_93]] - code
+- [[whole]] - code - tests/budget_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +39,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 5 edges to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 222]]
+- 2 edges to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[Readerplacement_frame()]] - degree 13, connects to 4 communities
-- [[dot-frame()]] - degree 4, connects to 2 communities
+- [[Heavy]] - degree 10, connects to 3 communities
+- [[dot-Planted()]] - degree 3, connects to 2 communities
+- [[TEST()_24]] - degree 8, connects to 1 community
+- [[differing()]] - degree 5, connects to 1 community
+- [[heavy()]] - degree 4, connects to 1 community

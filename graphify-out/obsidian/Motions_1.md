@@ -53,8 +53,8 @@ class Motions:
 
 ## Connections
 - [[dot-__del__()_1]] - `method` [EXTRACTED]
-- [[dot-__init__()_2]] - `references` [EXTRACTED]
-- [[dot-__init__()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_8]] - `method` [EXTRACTED]
 - [[dot-simulate()_2]] - `references` [EXTRACTED]
 - [[Motions of a tool. Make them once and use them often they stay on the GPU.…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]

@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N11 | **The tolerance of a file is measured at import and `2 x tau` is part of every error bound** | A STEP file defines its solid only up to the exporter's tolerance. Reporting less would be a false claim | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:141](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:141)
+Open in VS Code: [docs/DECISIONS.md:144](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:144)
 
 Groups it belongs to:
 

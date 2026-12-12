@@ -28,6 +28,6 @@ void add(std::vector<PatchId>& out, const PatchId& p) {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[apichecks.cpp]] - `contains` [EXTRACTED]
 - [[faces_of()_1]] - `calls` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[vector_123]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_390

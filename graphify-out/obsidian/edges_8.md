@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/export.h"
+source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 402"
-location: "L130"
+community: "Community 50"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_402
+  - community/Community_50
 ---
 
 # edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[export.h]] · [include/fieldgeom/mesh/export.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:130)
+in [[report.cpp]] · [src/io/report.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:16)
 
 ```cpp
-  std::vector<Crease> edges;  // sorted by the records' bits
+  std::uint64_t faces = 0, edges = 0, vertices = 0, faces_not_exact = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Creases]] - `defines` [EXTRACTED]
+- [[Totals]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_402
+#graphify/code #graphify/EXTRACTED #community/Community_50

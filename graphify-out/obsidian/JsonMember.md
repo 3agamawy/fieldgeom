@@ -23,9 +23,9 @@ struct JsonMember;  // one named member of an object: defined below
 
 ## Connections
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[first_16]] - `defines` [EXTRACTED]
+- [[first_18]] - `defines` [EXTRACTED]
 - [[json_value.h]] - `contains` [EXTRACTED]
-- [[second_1]] - `defines` [EXTRACTED]
-- [[string_138]] - `references` [EXTRACTED]
+- [[second_2]] - `defines` [EXTRACTED]
+- [[string_145]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

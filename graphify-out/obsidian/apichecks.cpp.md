@@ -429,8 +429,8 @@ Opening comment:
 - [[put_index()]] - `contains` [EXTRACTED]
 - [[scan_report()]] - `contains` [EXTRACTED]
 - [[status_name()]] - `contains` [EXTRACTED]
-- [[to_string()_5]] - `contains` [EXTRACTED]
-- [[unit()_6]] - `contains` [EXTRACTED]
+- [[to_string()_7]] - `contains` [EXTRACTED]
+- [[unit()_8]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[write_json()_2]] - `contains` [EXTRACTED]
 

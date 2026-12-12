@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 101"
-location: "L64"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Kind` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:64)
+`fg::graph::Kind` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:66)
 
 ```cpp
 enum class Kind : std::uint8_t {

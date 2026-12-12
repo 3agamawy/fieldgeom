@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 25"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_25
 ---
 
 # .crossed()
@@ -57,7 +57,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:195](vscode://file/C:/Users/3agam
 - [[dot-at()_4]] - `calls` [EXTRACTED]
 - [[dot-corners()_2]] - `calls` [EXTRACTED]
 - [[dot-face()_1]] - `calls` [EXTRACTED]
-- [[dot-find()_6]] - `calls` [EXTRACTED]
+- [[dot-find()_7]] - `calls` [EXTRACTED]
 - [[dot-is()_1]] - `calls` [EXTRACTED]
 - [[dot-same_turn()]] - `calls` [EXTRACTED]
 - [[dot-size_of()]] - `calls` [EXTRACTED]
@@ -65,6 +65,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:195](vscode://file/C:/Users/3agam
 - [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_47]] - `references` [EXTRACTED]
+- [[size_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_25

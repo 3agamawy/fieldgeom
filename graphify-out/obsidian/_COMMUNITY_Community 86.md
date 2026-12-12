@@ -34,7 +34,7 @@ Where its members come from:
 - [[size_of_face()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[stduint32_t cell_at()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[stduint32_t cell_of()]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[uint32_t_109]] - code
+- [[uint32_t_112]] - code
 - [[unit_of()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[v3()]] - code - include/fieldgeom/brep/brick_math.h
 - [[vote()]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -52,13 +52,13 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 296]]
 - 4 edges to [[_COMMUNITY_Community 111]]
 - 3 edges to [[_COMMUNITY_Community 182]]
+- 3 edges to [[_COMMUNITY_Community 185]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 446]]
 - 2 edges to [[_COMMUNITY_Community 308]]
 - 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 208]]
 - 1 edge to [[_COMMUNITY_Community 203]]
 - 1 edge to [[_COMMUNITY_Community 340]]
@@ -68,13 +68,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 209]]
 - 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 327]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[brick_kernel.h]] - degree 44, connects to 21 communities
+- [[brick_kernel.h]] - degree 44, connects to 19 communities
 - [[evaluate()_5]] - degree 20, connects to 7 communities
 - [[vote()]] - degree 11, connects to 4 communities
 - [[side_of()_1]] - degree 8, connects to 4 communities

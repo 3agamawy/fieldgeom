@@ -20,7 +20,7 @@ Where its members come from:
 - [[has_box]] - code - tests/reader_test.cpp
 - [[id_15]] - code - tests/reader_test.cpp
 - [[name_35]] - code - tests/reader_test.cpp
-- [[shells_2]] - code - tests/reader_test.cpp
+- [[shells_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +35,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 287]]
 - 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 213]]
 
 ## Top bridge nodes
 - [[XSolid]] - degree 12, connects to 6 communities

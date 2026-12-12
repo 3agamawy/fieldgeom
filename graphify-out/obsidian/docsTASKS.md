@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 423 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 504 lines
 
 Recent commits:
 
+- 2026-12-11 · `936a3bb5d` · Documents: the report of the first milestone of Phase 2, the specs of the next two, and the owner's answers
 - 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
 - 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-10 · `96a9aa885` · docs: the reports of P6 and of the viewer's marks (P4)
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `d2d05e375` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
-- 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
-- and 42 earlier
+- and 43 earlier
 
 ### Full text
 
@@ -172,13 +172,36 @@ Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B13):
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
 from the Phase 1 list below, `COST_PLAN.md` wins.
 
-**Current state (2026-12-11): Phase 1.5 is built, all ten steps, #8 to #12 and #23 to #27, on
-your order of that day (U51). It is not committed and not pushed. Phase 2 is not started.** Marks
+**Current state (2026-12-11, later): Phase 2 is started on your order (U57), and its first
+milestone is built: #31, #32, #33 and C1. I stopped at the end of the milestone, as your order
+says. You answered the same day (U59): its marks are accepted, it is committed and pushed, and
+milestone 2, C2, is started with marks 168 to 175 (`specs/C2.md`).** Your message reached me
+from its item 4 on: items 1 to 3 did not arrive, and your "yes" to resending them came without
+their text. The marks, 146 to 167, are in `specs/PHASE_2_M1.md`, and what was measured
+is in `reports/PHASE_2_M1.md`. I wrote the marks before each step, as for Phase 1.5, and you
+accepted them as written. All of it is the float64 reference on the processor: no sweep runs on the
+GPU yet (that is C2), the layer for limits of memory and time is tested with a stand-in for the
+GPU and is not in the service, and the page was not touched. All 626 tests pass with MSVC and
+with clang-cl, the format check passes, and both compilers give the same bits for the cusp. The
+spec of C3 is written
+with draft marks (`specs/C3.md`). The order of Phase 2 is yours, and confirmed: milestone 2
+is C2; milestone 3 is the four steps below, then C3, C4, #15, #16, #29 and #30; then I stop
+before Gate G1, #13 and #14.
+Tools are nominal until then. The Linux run on GitHub for the push of Phase 1.5 ended in
+success. Milestone 1 of Phase 2 was pushed on your word on 2026-12-11, and its Linux run is
+read after that push. **The same day you added four
+steps for design with AI at the start of milestone 3 (U58), planned only:** requirements as code
+(#34), derivatives of a check by each size (#21, first part), fillet, chamfer and shell as exact
+features (#35), and an authoring vocabulary the models already know (#20, second part).
+
+**Before that, 2026-12-11: Phase 1.5 is built, all ten steps, #8 to #12 and #23 to #27, on
+your order of that day (U51). It was pushed that day on your word ("git push"), with everything
+below.** Marks
 94 to 141 are in `specs/PHASE_1_5.md`, the results in `reports/PHASE_1_5.md`. I wrote the marks
 before each step, as your order asks, and they wait for your review. I read your order as GATE 1
 passed, and said so. All 604 tests pass with MSVC and with clang-cl, the format check passes, and
-the page's unit tests and its test in a browser pass. Nothing of Phase 1.5 has run on Linux,
-because it is not pushed. **Later the same day, after you looked at the three ways on a part of
+the page's unit tests and its test in a browser pass. After the push the Linux run on GitHub
+ended in success, on `main` and on the work branch (commit 7df99710b). **Later the same day, after you looked at the three ways on a part of
 your own (U52, U53):** the points are drawn by their pieces (marks 142 and 143), the direct
 picture takes the cut (marks 144 and 145), and the page's left side and its readout of a click
 are arranged as you said. Mark 143 passes on the plate and not on the thin wire of the spring.
@@ -218,8 +241,31 @@ mark on results that an edit made stale.
 - [!] GATE 1: your review of Phase 1, reached on 2026-12-11 (`reports/STEPS_1_TO_7.md`, "What
   waits for the owner at GATE 1"). The same day you ordered Phase 1.5 built, which I read as the
   gate passed (U51). The review itself is still yours to give
-- [!] Phase 1.5: your review of marks 94 to 141 (`specs/PHASE_1_5.md`, `reports/PHASE_1_5.md`),
-  and your word to commit and push it. Phase 2 waits for that
+- [!] Phase 1.5: your review of marks 94 to 145 (`specs/PHASE_1_5.md`, `reports/PHASE_1_5.md`).
+  It was pushed on your word on 2026-12-11, and you ordered Phase 2 the same day (U57)
+- [x] Phase 2, milestone 1: marks 146 to 167 accepted as written on 2026-12-11, and your word to
+  commit and push it given (U59)
+- [!] Items 1 to 3 of your order for Phase 2: the message reached me from item 4 on (U57), and
+  your "yes" to resending them came without their text (U59). I carry on without them
+- [x] My readings of that order (U57): confirmed on 2026-12-11 (U59): the order of the steps,
+  #17 after #14, a stop after each milestone, marks written by me and reviewed by you
+- [x] Before C2 (milestone 2): answered on 2026-12-11 (U59). The marks are 168 to 175, the
+  workload is a shallow dome, 10,000 points are checked with every move asked, times are for the
+  GTX 1080 here, and no target for time is set
+- [x] Before C3 (milestone 3): answered on 2026-12-11 (U59). B10: arcs, tool axis, smooth curves
+  and the surface of each stretch are kept, and nothing in the format assumes G-code. The first
+  G-code is that of the Mazatrol 640M of your Variaxis. No number for a gouge is fixed: every
+  overcut is reported, the limit is an input of each job
+- [!] Before C3, still open: whether work offsets and a tool table are read in C3, and where the
+  tools of a program come from until #13 (`specs/C3.md`)
+- [x] The record of a swept cut fits the 64 bits: 1,048,576 moves of one cut, 4,096 stages of one
+  tool, 262,144 cuts. 64 bits stay, on your word of 2026-12-11 (U59)
+- [!] #32: the travel and the rotary axes of your machine. The documents you pointed me to name
+  the machine and hold no figure for the travel (U59). To be read from the control's stroke
+  limits or the maker's data sheet, and shown to you before C3. #33: how much memory and how
+  long a job may take, for each kind of job: not answered, they stay inputs of a job
+- [!] Before #34: which kinds of requirement are built first. You put it off on 2026-12-11,
+  because their limits vary with material, tooling and conditions (U59)
 - [!] Step #8, the targets (B17): how fast an edit must reach the picture, how much memory is too
   much, and which of the three paths the page starts with. All three stay either way (U41)
 - [!] Whether the engine gets a trigonometry of its own, so that every part has the same bits on
@@ -362,7 +408,7 @@ None of these blocks P1 or P2.
 
 Added by you on 2026-12-10, and #23 to #27 on 2026-12-11. **Built on 2026-12-11 on your order**
 (U51): `reports/PHASE_1_5.md`. The marks, 94 to 141 (`specs/PHASE_1_5.md`), wait for your review.
-Not committed, not pushed, and not run on Linux yet.
+Pushed on 2026-12-11 on your word. The Linux run on GitHub for that push ended in success.
 
 - [x] #8. Three surface paths side by side: today's checked triangles (kept as they are, U41),
   Plan A (`Engine::view_direct`) and Plan B (`Engine::witnesses`), each a request of the service
@@ -391,38 +437,71 @@ Not committed, not pushed, and not run on Linux yet.
 - [x] #27. A "dirty, re-check needed" mark on earlier comparisons, overlays and checks after an
   edit, until they are run again. Added by you on 2026-12-11 (U49). Marks 138 to 141 pass
 
-##### Phase 2: cuts, and CAM for the shop floor (only after you approve Phase 1)
+##### Phase 2: cuts, and CAM for the shop floor (started on 2026-12-11 on your order, U57)
 
-C1 to C4 and Gate G1 are the brief's steps. #13 to #17 were added by you on 2026-12-10 and stand
-where they are needed. #29 and #30 were added by you on 2026-12-11, at the end of the phase (U55).
-#31, #32 and #33 were added by you the same day as engineering and safety items (U56). Each
-stands before the step that needs it. The fourth item of that word is #16. The order is confirmed with you when the phase starts.
+C1 to C4 and Gate G1 are the brief's steps. #13 to #17 were added by you on 2026-12-10. #29 and
+#30 were added by you on 2026-12-11 (U55), and #31, #32 and #33 the same day as engineering and
+safety items (U56). The fourth item of that word is #16. The order is yours, in four milestones
+with a stop and a report after each (U57). Tools are nominal until milestone 4.
 
-- [ ] #31. Stock state during sweeps and cuts: how the stock is held, and exact against
-  lower-bound status kept honest in every answer. Added by you on 2026-12-11 (U56)
-- [ ] #32. Frames of several bodies: explicit transforms and precision rules from machine zero
-  over fixture and stock to the tool. Added by you on 2026-12-11 (U56)
-- [ ] C1. Cusp test and sweep tests (`specs/C1.md`). Criteria confirmed with you first
-- [ ] C2. Guaranteed culling for sweeps, 500,000-move workload
-- [ ] #33. GPU memory and time limits: large parts and heavy sweeps are tiled or fall back to the
-  processor, and say so. Added by you on 2026-12-11 (U56)
-- [ ] C3. Cut playback, 3-axis and 3+2. **Reminder for you before it starts:** what the toolpath
-  format keeps (`OPEN_QUESTIONS.md`, B10)
-- [ ] #13. Calibrated tool twin with two envelopes. Needs two files of yours (B17)
-- [ ] #14. G-code certifier before cycle start
+**Milestone 1: specs and foundations. Built on 2026-12-11** (`specs/PHASE_2_M1.md`,
+`reports/PHASE_2_M1.md`). On the float64 reference on the processor.
+
+- [x] Specs: `specs/PHASE_2_M1.md` (marks 146 to 167), `specs/C1.md` confirmed and annotated,
+  `specs/C2.md` and `specs/C3.md` with draft marks. You accepted marks 146 to 167 on 2026-12-11
+  (U59)
+- [x] #31. Stock state during sweeps and cuts: marks 153 to 158. The stock is a starting shape
+  minus its sweeps, with a state after every move. In the material an answer is the true
+  distance. In the air it is a lower bound, and exact only with a witness
+- [x] #32. Frames of several bodies: marks 159 to 163. Transforms as enclosures in float64 from
+  machine zero over fixture and stock to a tilted work frame. Mixed frames are refused by name
+- [x] #33. Limits of memory and time: marks 164 to 167, as a layer over any evaluator, tested
+  with a stand-in for the GPU
+  - [ ] under the GPU evaluator of sweeps (with C2), and in the jobs of the service
+- [x] C1. Cusp test and sweep tests: marks 146 to 152. The cusp height is enclosed with a
+  half-width of 4.7e-10 mm, against a mark of 1 nm
+  - [ ] the cusp on the float32 path of the GPU, 50 nm: with C2
+
+**Milestone 2: culling at scale. Started on 2026-12-11** (`specs/C2.md`, marks 168 to 175,
+accepted by you as written, U59).
+
+- [ ] C2. Guaranteed culling for sweeps, 500,000 cutter locations over a shallow dome, the
+  float64 reference first and then the GPU
+
+**Milestone 3: design with AI, then playback, G-code and the early CAM steps.** The first four
+were added by you on 2026-12-11 (U58). I report when they are built, before C3 starts.
+
+- [ ] #34. Requirements as code: a design carries its requirements, and one call answers each
+  with yes, no or cannot say, also over many versions at once. **For you before it starts:**
+  where requirements are written (a file of their own, or a new version of the shape format),
+  and which kinds come first
+- [ ] #21, first part. The derivative of a distance and of each check by each named size, carried
+  forward through the tree, also as intervals over a range of sizes. Moved up from Phase 4
+- [ ] #35. Fillet, chamfer and shell as exact features of a design, on straight and circular
+  edges. A slice of M7 moved up from Phase 3
+- [ ] #20, second part. A second way to write a design, in the style language models write most,
+  over the same shape file. With it: how fast a first draft is, measured here and with a B-rep
+  library as the baseline. **For you before it starts:** which baseline
+- [ ] C3. Cut playback, 3-axis and 3+2 (`specs/C3.md`). **Reminder for you before it starts:**
+  what the toolpath format keeps (`OPEN_QUESTIONS.md`, B10)
 - [ ] C4. Simple toolpath generators
 - [ ] #15. Cutter offsets by support functions
 - [ ] #16. Integrals with bounds, and cutter engagement from 1D rays and arcs. Named again by you
   on 2026-12-11 (U56)
-- [ ] #17. Tools that do not spin, and force per flute. The force half is confirmed by you (U39).
-  Its pass marks will need measurements from a real machine
 - [ ] #29. A trigonometry of the engine's own, so that every operating system gives the same bits
   and the same fingerprint. Added by you on 2026-12-11 (U55). Fingerprints of parts with cones
   change once. The proof needs a run on Linux
 - [ ] #30. One panel for both kinds of part: an imported part lists the sizes of its recognised
   round features as a design does. Added by you on 2026-12-11 (U55)
-- [ ] Gate G1. Thesis check. The brief places it after C4. Whether it runs there or at the end of
-  the phase is open with you (B17)
+
+**Milestone 4: the gate, and the measured tool. I stop and report before it.**
+
+- [ ] Gate G1. Thesis check. You confirm the gate at that stop (U57)
+- [ ] #13. Calibrated tool twin with two envelopes. Needs two files of yours (B17)
+- [ ] #14. G-code certifier before cycle start
+- [ ] #17. Tools that do not spin, and force per flute. Not named in your order of milestones: it
+  stands after #14. The force half is confirmed by you (U39). Its pass marks will need
+  measurements from a real machine
 
 ##### Phase 3: deeper engine
 
@@ -433,12 +512,13 @@ M4 to M7 are the brief's steps, in the brief's order. #18 to #20 were added by y
 - [ ] #19. Exact distance through Boolean cuts. Partly there for designs (`reports/DESIGNS.md`)
 - [ ] M5. Curve tracing and 3D constant engagement
 - [ ] M6. Accessibility and sequencing
-- [ ] M7. CAD modeling layer
+- [ ] M7. CAD modelling layer. Fillet, chamfer and shell on straight and circular edges stand
+  earlier, as #35 in Phase 2 (U58)
 - [ ] #20, the rest. Python authoring layer: sub-assemblies, constraints, bindings to processes.
+  Its first part is in Phase 1, and its second part in Phase 2 after #35 (U58)
 - [ ] #28. A code for each feature, shown with the record under a click: on a design from the
   node of the feature, on an import from its faces. Added by you on 2026-12-11 as a step for
   later (U53). The notes of the conversation are in `ROADMAP.md`, #28.
-  Its first part is in Phase 1
 
 ##### Phase 4: the product
 
@@ -451,7 +531,8 @@ when Q3 is planned:** driving our own controllers and 3D printers without G-code
 - [ ] Q3. Post-processors and G-code output
 - [ ] Q4. Drawings and 2D import
 - [ ] Q5. Inspection (CMM)
-- [ ] #21. Derivatives by parameter, and boundary integrals
+- [ ] #21, the rest. Boundary integrals by the Reynolds transport theorem, and inverse fitting
+  from scans. Its first part, the derivative of a check by a size, is in Phase 2 after #34 (U58)
 - [ ] #22. Meshes with a certified tolerance, and selective STEP export. The export is confirmed by
   you (U39)
 <!-- context:end -->

@@ -29,9 +29,9 @@ struct TrimUse {
 - [[dot-inner_uses()]] - `references` [EXTRACTED]
 - [[dot-read_loops()]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
-- [[along_1]] - `defines` [EXTRACTED]
-- [[edge_6]] - `defines` [EXTRACTED]
+- [[along]] - `defines` [EXTRACTED]
+- [[edge_7]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[uint32_t_110]] - `references` [EXTRACTED]
+- [[uint32_t_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

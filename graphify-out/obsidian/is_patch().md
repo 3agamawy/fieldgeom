@@ -35,7 +35,7 @@ FG_HD bool is_patch(std::uint32_t kind) {
 - [[FG_HD_7]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [EXTRACTED]
-- [[grow()_1]] - `calls` [INFERRED]
-- [[uint32_t_109]] - `references` [EXTRACTED]
+- [[grow()_2]] - `calls` [INFERRED]
+- [[uint32_t_112]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 153"
 location: "L775"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_153
 ---
 
 # .settle()
@@ -98,7 +98,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_15]] - `calls` [EXTRACTED]
+- [[dot-add()_17]] - `calls` [EXTRACTED]
 - [[dot-along()_4]] - `calls` [EXTRACTED]
 - [[dot-away()]] - `calls` [EXTRACTED]
 - [[dot-gap()]] - `calls` [EXTRACTED]
@@ -107,8 +107,8 @@ tags:
 - [[Part_2]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchSolver]] - `method` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_153

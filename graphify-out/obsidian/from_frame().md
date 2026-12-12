@@ -24,7 +24,7 @@ IVec3 from_frame(const Frame3& f, const IVec3& l) { return IVec3(f.origin) + tur
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[foot()_3]] - `calls` [EXTRACTED]
+- [[foot()_4]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]

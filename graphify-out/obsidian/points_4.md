@@ -22,6 +22,6 @@ in [[patch.cpp]] · [src/brep/patch.cpp:174](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[Profile_1]] - `defines` [EXTRACTED]
+- [[Profile_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

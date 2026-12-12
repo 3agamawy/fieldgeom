@@ -25,7 +25,7 @@ IVec3 aim_radial(const IVec3& l) { return aim(l.x, l.y, Interval(0.0)); }
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[aim()]] - `calls` [EXTRACTED]
-- [[foot()_3]] - `calls` [EXTRACTED]
+- [[foot()_4]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "include/fieldgeom/eval/budget.h"
 type: "code"
-community: "Community 325"
-location: "L48"
+community: "Community 263"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_263
 ---
 
 # reference
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:48)
+in [[budget.h]] · [include/fieldgeom/eval/budget.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/budget.h:61)
 
 ```cpp
-  std::unique_ptr<eval::Evaluator> reference;
+  std::uint64_t peak = 0;         // bytes of the largest of them
+  std::uint64_t fast = 0;         // points by origin
+  std::uint64_t reference = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[Budgeted]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_325
+#graphify/code #graphify/EXTRACTED #community/Community_263

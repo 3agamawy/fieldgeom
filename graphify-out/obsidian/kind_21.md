@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/recognise.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 258"
-location: "L73"
+community: "Community 259"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_259
 ---
 
 # kind
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise.h]] · [include/fieldgeom/feature/recognise.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/recognise.h:73)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:96)
 
 ```cpp
-  RoundKind kind = RoundKind::RoundWall;
+  R off;  // a link: how far its edge may be off
+  R err;  // what the arithmetic may add to a distance
+  std::uint32_t kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoundFeature]] - `defines` [EXTRACTED]
+- [[CurveT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_259

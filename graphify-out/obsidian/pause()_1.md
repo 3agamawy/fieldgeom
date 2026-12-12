@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/test/browser.mjs"
+source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 444"
-location: "L14"
+community: "Community 248"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_444
+  - community/Community_248
 ---
 
 # pause()
@@ -14,17 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[browser.mjs]] · [apps/web/test/browser.mjs:14](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:14)
+in [[data.ts]] · [apps/web/src/data.ts:280](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:280)
 
 ```text
-const pause = (ms) => new Promise((done) => setTimeout(done, ms));
+const pause = (ms: number) => new Promise((done) => setTimeout(done, ms));
 ```
 <!-- context:end -->
 
 ## Connections
-- [[browser.mjs]] - `contains` [EXTRACTED]
-- [[cutDone()]] - `calls` [EXTRACTED]
-- [[picture()]] - `calls` [EXTRACTED]
-- [[until()]] - `calls` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
+- [[finished()]] - `calls` [EXTRACTED]
+- [[loaded()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_444
+#graphify/code #graphify/EXTRACTED #community/Community_248

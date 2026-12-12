@@ -100,7 +100,7 @@ std::string witness_pack(const Work& work) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_19]] - `calls` [INFERRED]
+- [[dot-add()_21]] - `calls` [INFERRED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-take()_7]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
@@ -109,6 +109,6 @@ std::string witness_pack(const Work& work) {
 - [[put()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[singles()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

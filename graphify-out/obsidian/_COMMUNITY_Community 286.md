@@ -18,15 +18,15 @@ Where its members come from:
 - [[dot-room()]] - code - bench/freeform_trial.cu
 - [[dot-~Memory()]] - code - bench/freeform_trial.cu
 - [[Memory_2]] - code - bench/freeform_trial.cu
-- [[Part_15]] - code
+- [[Part_13]] - code
 - [[all_2]] - code - bench/freeform_trial.cu
 - [[bad]] - code - bench/freeform_trial.cu
 - [[search()]] - code - bench/freeform_trial.cu
-- [[since()_2]] - code - bench/freeform_trial.cu
-- [[size_t_43]] - code
-- [[string_81]] - code
-- [[time_point_4]] - code
-- [[vector_91]] - code
+- [[since()_5]] - code - bench/freeform_trial.cu
+- [[size_t_41]] - code
+- [[string_78]] - code
+- [[time_point_7]] - code
+- [[vector_97]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,9 +37,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 420]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[search()]] - degree 8, connects to 2 communities
 - [[Memory_2]] - degree 7, connects to 1 community
-- [[since()_2]] - degree 3, connects to 1 community
+- [[since()_5]] - degree 3, connects to 1 community

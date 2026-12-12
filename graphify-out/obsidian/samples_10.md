@@ -1,0 +1,27 @@
+---
+source_file: "src/api/engine.cpp"
+type: "code"
+community: "Community 99"
+location: "L588"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_99
+---
+
+# samples
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[engine.cpp]] · [src/api/engine.cpp:588](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:588)
+
+```cpp
+  std::vector<eval::Sample> samples;
+```
+<!-- context:end -->
+
+## Connections
+- [[ScanJobImpl]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_99

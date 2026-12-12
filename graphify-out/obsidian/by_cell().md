@@ -27,10 +27,10 @@ std::map<view::Cell, const view::Witness*> by_cell(const view::WitnessCache& cac
 
 ## Connections
 - [[Cell_15]] - `references` [EXTRACTED]
-- [[TEST()_35]] - `calls` [EXTRACTED]
-- [[Witness_5]] - `references` [EXTRACTED]
+- [[TEST()_40]] - `calls` [EXTRACTED]
+- [[Witness_6]] - `references` [EXTRACTED]
 - [[WitnessCache]] - `references` [EXTRACTED]
-- [[map_14]] - `references` [EXTRACTED]
+- [[map_13]] - `references` [EXTRACTED]
 - [[view_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_455

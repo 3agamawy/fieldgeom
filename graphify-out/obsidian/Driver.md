@@ -74,7 +74,7 @@ struct Driver {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `references` [INFERRED]
+- [[dot-add()_20]] - `references` [INFERRED]
 - [[dot-close()_1]] - `references` [INFERRED]
 - [[dot-of_this_gpu()]] - `method` [EXTRACTED]
 - [[dot-open()_1]] - `references` [INFERRED]
@@ -84,10 +84,10 @@ struct Driver {
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[create]] - `defines` [EXTRACTED]
 - [[kind_42]] - `defines` [EXTRACTED]
-- [[map_19]] - `defines` [EXTRACTED]
+- [[map_20]] - `defines` [EXTRACTED]
 - [[release]] - `defines` [EXTRACTED]
 - [[reserve]] - `defines` [EXTRACTED]
-- [[size_t_65]] - `references` [EXTRACTED]
+- [[size_t_68]] - `references` [EXTRACTED]
 - [[step_11]] - `defines` [EXTRACTED]
 - [[total_4]] - `defines` [EXTRACTED]
 - [[unmap]] - `defines` [EXTRACTED]

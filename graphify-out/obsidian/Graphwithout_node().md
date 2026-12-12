@@ -2,7 +2,7 @@
 source_file: "src/graph/graph.cpp"
 type: "code"
 community: "Community 35"
-location: "L297"
+location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::without_node` · in [[graph.cpp]] · [src/graph/graph.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:297)
+`fg::graph::Graph::without_node` · in [[graph.cpp]] · [src/graph/graph.cpp:306](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:306)
 
 ```cpp
 Graph Graph::without_node(NodeId id) const {

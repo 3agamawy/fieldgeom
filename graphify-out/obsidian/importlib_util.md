@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 32"
+community: "Community 293"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_293
 ---
 
 # importlib_util
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[test_shapes.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_32
+#graphify/concept #graphify/EXTRACTED #community/Community_293

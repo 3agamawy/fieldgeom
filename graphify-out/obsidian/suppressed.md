@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 255"
-location: "L37"
+community: "Community 101"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_101
 ---
 
 # suppressed
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:37)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:98)
 
 ```cpp
-  bool suppressed = true;
+  // A suppressed node is treated as absent: a Boolean leaves it out. Nothing else can do without
+  // its input, so there it is an error (see validate).
+  bool suppressed = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetSuppressed]] - `defines` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_101

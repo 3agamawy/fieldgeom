@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 19
 ---
 
 # Community 152
 
-**Members:** 26 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-interpret_header()]] - code - src/step/part21.cpp
-- [[dot-lenient()]] - code - src/step/part21.cpp
-- [[dot-link()]] - code - src/step/part21.cpp
-- [[dot-list_param()]] - code - src/step/part21.cpp
-- [[dot-looking_at()]] - code - src/step/part21.cpp
-- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
-- [[dot-parse_enum()]] - code - src/step/part21.cpp
-- [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_string()]] - code - src/step/part21.cpp
-- [[dot-push()_1]] - code - src/step/part21.cpp
-- [[dot-rollback()]] - code - src/step/part21.cpp
-- [[dot-settle()]] - code - src/step/part21.cpp
-- [[dot-string_param()]] - code - src/step/part21.cpp
-- [[append_real()]] - code - src/step/part21.cpp
-- [[append_utf8()]] - code - src/step/part21.cpp
-- [[hex_value()]] - code - src/step/part21.cpp
-- [[is_digit()]] - code - src/step/part21.cpp
-- [[is_ignored()]] - code - src/step/part21.cpp
-- [[is_lower()]] - code - src/step/part21.cpp
-- [[is_upper()]] - code - src/step/part21.cpp
-- [[part21.cpp]] - code - src/step/part21.cpp
-- [[size_t_13]] - code
-- [[string_28]] - code
-- [[to_upper()]] - code - src/step/part21.cpp
-- [[utf8_sequence()]] - code - src/step/part21.cpp
-- [[vector_29]] - code
+- [[Brute_1]] - code - tests/bezier_test.cpp
+- [[Ref]] - code - tests/bezier_test.cpp
+- [[at_5]] - code - tests/bezier_test.cpp
+- [[brute_nearest()]] - code - tests/bezier_test.cpp
+- [[distance_1]] - code - tests/bezier_test.cpp
+- [[first_2]] - code - tests/bezier_test.cpp
+- [[function]] - code
+- [[pair_3]] - code
+- [[pieces_3]] - code - tests/bezier_test.cpp
+- [[pts]] - code - tests/bezier_test.cpp
+- [[size_2]] - code - tests/bezier_test.cpp
+- [[size_t_17]] - code
+- [[spans]] - code - tests/bezier_test.cpp
+- [[string_29]] - code
+- [[t]] - code - tests/bezier_test.cpp
+- [[to_ref]] - code - tests/bezier_test.cpp
+- [[ts]] - code - tests/bezier_test.cpp
+- [[vector_34]] - code
+- [[what_1]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,20 +42,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 66 edges to [[_COMMUNITY_Community 187]]
-- 24 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 239]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 456]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 327]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 184]]
+- 12 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 10 communities
-- [[string_28]] - degree 12, connects to 3 communities
-- [[dot-push()_1]] - degree 7, connects to 3 communities
-- [[dot-parse_enum()]] - degree 14, connects to 2 communities
-- [[dot-parse_string()]] - degree 12, connects to 2 communities
+- [[Ref]] - degree 24, connects to 3 communities
+- [[brute_nearest()]] - degree 5, connects to 2 communities
+- [[Brute_1]] - degree 4, connects to 1 community
+- [[at_5]] - degree 2, connects to 1 community
+- [[size_2]] - degree 2, connects to 1 community

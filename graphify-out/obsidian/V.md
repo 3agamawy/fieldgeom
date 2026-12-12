@@ -32,7 +32,7 @@ struct V {
 - [[beside()]] - `references` [EXTRACTED]
 - [[close_look()]] - `references` [EXTRACTED]
 - [[distance()]] - `references` [EXTRACTED]
-- [[dot()_2]] - `references` [EXTRACTED]
+- [[dot()_3]] - `references` [EXTRACTED]
 - [[edge_off()]] - `references` [EXTRACTED]
 - [[foot()_1]] - `references` [EXTRACTED]
 - [[foot_on()]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/fingerprint.h"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 432"
-location: "L25"
+community: "Community 362"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_432
+  - community/Community_362
 ---
 
 # frame
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.h]] · [include/fieldgeom/brep/fingerprint.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/fingerprint.h:25)
+in [[frames.h]] · [include/fieldgeom/process/frames.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:84)
 
 ```cpp
-  std::string missing;    // what, when it is not complete
-  std::string equation;   // the text, with the code in it
-  Frame3 frame;           // the part's own frame, in the coordinates of the model
+  FrameId frame;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint]] - `defines` [EXTRACTED]
+- [[FramedField]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_432
+#graphify/code #graphify/EXTRACTED #community/Community_362

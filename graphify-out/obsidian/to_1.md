@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/edit.cpp"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 172"
-location: "L46"
+community: "Community 14"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_14
 ---
 
 # to
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[edit.cpp]] · [src/feature/edit.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/edit.cpp:46)
+in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:32)
 
 ```cpp
   Vec3 to;
@@ -22,6 +22,6 @@ in [[edit.cpp]] · [src/feature/edit.cpp:46](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[Piece_5]] - `defines` [EXTRACTED]
+- [[Move]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_14

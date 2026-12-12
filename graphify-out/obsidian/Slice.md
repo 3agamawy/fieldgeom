@@ -28,14 +28,14 @@ struct Slice {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_9]] - `references` [EXTRACTED]
-- [[SliceRequest_3]] - `references` [EXTRACTED]
+- [[Sample_11]] - `references` [EXTRACTED]
+- [[SliceRequest_2]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[at_6]] - `defines` [EXTRACTED]
+- [[at_4]] - `defines` [EXTRACTED]
 - [[axis_1]] - `defines` [EXTRACTED]
-- [[request_2]] - `defines` [EXTRACTED]
-- [[samples]] - `defines` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[request_1]] - `defines` [EXTRACTED]
+- [[samples_1]] - `defines` [EXTRACTED]
+- [[vector_146]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_144

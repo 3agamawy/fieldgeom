@@ -21,7 +21,7 @@ tags:
 > Anything that can take longer than a frame runs as a job: importing a file, building a cache,
 > extracting a mesh, a large batch of probes.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1236](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1236)
+Open in VS Code: [docs/ARCHITECTURE.md:1284](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1284)
 
 Groups it belongs to:
 

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 248"
+community: "Community 107"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_107
 ---
 
 # View
@@ -50,4 +50,4 @@ export interface View {
 - [[panels.tsx]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_107

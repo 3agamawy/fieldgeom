@@ -35,6 +35,6 @@ enum class CreaseKind : std::uint8_t {
 - [[Mixed]] - `case_of` [EXTRACTED]
 - [[Smooth]] - `case_of` [EXTRACTED]
 - [[export.h]] - `contains` [EXTRACTED]
-- [[to_string()_3]] - `references` [EXTRACTED]
+- [[to_string()_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_394

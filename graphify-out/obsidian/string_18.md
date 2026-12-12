@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 136"
+community: "Community 130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_130
 ---
 
 # string
@@ -17,25 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-copy()_3]] - `references` [EXTRACTED]
-- [[dot-designs()_1]] - `references` [EXTRACTED]
-- [[dot-device()_1]] - `references` [EXTRACTED]
-- [[dot-evaluate()_2]] - `references` [EXTRACTED]
-- [[dot-fail()_6]] - `references` [EXTRACTED]
-- [[dot-keep()_3]] - `references` [EXTRACTED]
-- [[dot-score()_1]] - `references` [EXTRACTED]
-- [[dot-swap()_1]] - `references` [EXTRACTED]
-- [[dot-why()]] - `references` [EXTRACTED]
-- [[dot-why()_1]] - `references` [EXTRACTED]
-- [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
-- [[BrickEnginecreate()]] - `references` [EXTRACTED]
-- [[BrickEngineempty()]] - `references` [EXTRACTED]
-- [[BrickEnginejoin()]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[OnCard]] - `references` [EXTRACTED]
-- [[card_there()]] - `references` [EXTRACTED]
-- [[interval_probe()]] - `references` [EXTRACTED]
-- [[probe()_2]] - `references` [EXTRACTED]
-- [[short_of_memory()]] - `references` [EXTRACTED]
+- [[Named]] - `references` [EXTRACTED]
+- [[probe()_1]] - `references` [EXTRACTED]
+- [[read_points()]] - `references` [EXTRACTED]
+- [[text_of()_1]] - `references` [EXTRACTED]
+- [[write_curvature()]] - `references` [EXTRACTED]
+- [[write_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_130

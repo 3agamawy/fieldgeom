@@ -25,7 +25,7 @@ std::uint64_t mixed(std::uint64_t h, std::uint64_t v) {
 <!-- context:end -->
 
 ## Connections
-- [[fingerprint()]] - `calls` [INFERRED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[seen_from()]] - `calls` [INFERRED]
 - [[uint64_t_16]] - `references` [EXTRACTED]

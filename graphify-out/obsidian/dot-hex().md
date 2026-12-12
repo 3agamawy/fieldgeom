@@ -24,6 +24,6 @@ in [[surface_golden_test.cpp]] · [tests/surface_golden_test.cpp:35](vscode://fi
 ## Connections
 - [[Hasher]] - `method` [EXTRACTED]
 - [[Sha256]] - `references` [INFERRED]
-- [[string_123]] - `references` [EXTRACTED]
+- [[string_122]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_196

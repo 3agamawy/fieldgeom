@@ -1,12 +1,12 @@
 ---
-source_file: "tests/recognise_test.cpp"
+source_file: "tests/dfm_test.cpp"
 type: "code"
-community: "Community 353"
-location: "L99"
+community: "Community 332"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/Community_332
 ---
 
 # TEST()
@@ -14,25 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise_test.cpp]] · [tests/recognise_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:99)
+in [[dfm_test.cpp]] · [tests/dfm_test.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/tests/dfm_test.cpp:71)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Recognise.FindsEveryCleanFeatureOfTheGeneratedPlateAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:99): Marks 122 and 123 on the generated part: every clean feature is found, nothing is found that is not there, and no boss or half of a wall is a hole.
-- [`Recognise.ARecognizedHoleIsEmptyInsideByRaysAndABossIsFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:164): Mark 123, the second check: a recognized hole is empty along its axis and has material round it, by counting crossings along rays, which uses neither the recogniser nor a face's normal.
-- [`Recognise.WallsThatAreCrossedOrPartOfTheWayRoundAreNotRecognized`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:183): Mark 124: what is not a clean feature is never `recognized`, and says why.
-- [`Recognise.TheListIsTheSameEveryTimeAndAsJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:238): The list is written the same way for every client, and reading it twice gives the same list.
+- [`Dfm.TheClearanceIntervalHoldsTheGapAndIsAsNarrowAsAsked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/dfm_test.cpp:71): Mark 112.
+- [`Dfm.BodiesThatCutEachOtherAreNamedAndBodiesThatTouchGetABound`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/dfm_test.cpp:108): Mark 113.
+- [`Dfm.TheWallAndTheFloorOfATrayAreAsThickAsTheyWereMade`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/dfm_test.cpp:141): Mark 114.
+- [`Dfm.AToolFitsARoundCornerOfItsRadiusOrMoreAndNoSharpOneAlongIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/dfm_test.cpp:177): Mark 115.
+- [`Dfm.AnUndercutIsNotReachedFromAboveAndIsReachedFromTheSide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/dfm_test.cpp:234): Mark 116.
 <!-- context:end -->
 
 ## Connections
-- [[ARecognizedHoleIsEmptyInsideByRaysAndABossIsFull]] - `references` [EXTRACTED]
-- [[FindsEveryCleanFeatureOfTheGeneratedPlateAndNothingElse]] - `references` [EXTRACTED]
-- [[JsonWriter]] - `references` [INFERRED]
-- [[Recognise]] - `references` [EXTRACTED]
-- [[TheListIsTheSameEveryTimeAndAsJson]] - `references` [EXTRACTED]
-- [[WallsThatAreCrossedOrPartOfTheWayRoundAreNotRecognized]] - `references` [EXTRACTED]
-- [[is()_1]] - `calls` [EXTRACTED]
-- [[read()_4]] - `calls` [EXTRACTED]
-- [[recognise_test.cpp]] - `contains` [EXTRACTED]
+- [[AToolFitsARoundCornerOfItsRadiusOrMoreAndNoSharpOneAlongIt]] - `references` [EXTRACTED]
+- [[AnUndercutIsNotReachedFromAboveAndIsReachedFromTheSide]] - `references` [EXTRACTED]
+- [[BodiesThatCutEachOtherAreNamedAndBodiesThatTouchGetABound]] - `references` [EXTRACTED]
+- [[Dfm_1]] - `references` [EXTRACTED]
+- [[TheClearanceIntervalHoldsTheGapAndIsAsNarrowAsAsked]] - `references` [EXTRACTED]
+- [[TheWallAndTheFloorOfATrayAreAsThickAsTheyWereMade]] - `references` [EXTRACTED]
+- [[between()_1]] - `calls` [EXTRACTED]
+- [[box_at()]] - `calls` [EXTRACTED]
+- [[dfm_test.cpp]] - `contains` [EXTRACTED]
+- [[made()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[tray()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_353
+#graphify/code #graphify/EXTRACTED #community/Community_332

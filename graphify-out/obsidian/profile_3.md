@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "apps/web/test/browser.mjs"
 type: "code"
-community: "Community 177"
-location: "L213"
+community: "Community 112"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_112
 ---
 
 # profile
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:213](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:213)
+in [[browser.mjs]] · [apps/web/test/browser.mjs:30](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:30)
 
-```cpp
-  Profile profile;
+```text
+const profile = resolve(out, 'profile');
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Touching]] - `defines` [EXTRACTED]
+- [[browser.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_112

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 36"
+community: "Community 24"
 location: "L109"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_24
 ---
 
 # Process decisions (P1 to P9)
@@ -15,10 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
-> commercial licence.
+> | Component | Licence | Planned for | Reaches customers |
+> |---|---|---|---|
+> | three.js 0.187.0 | MIT | in use since P4: 3D rendering in the browser | Yes |
 
-Open in VS Code: [docs/DECISIONS.md:110](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:110)
+Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:109)
 <!-- context:end -->
 
 ## Connections
@@ -33,4 +34,4 @@ Open in VS Code: [docs/DECISIONS.md:110](vscode://file/C:/Users/3agamawy/fieldge
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_24

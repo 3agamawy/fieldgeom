@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 152"
+community: "Community 187"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_187
 ---
 
 # .parse_string()
@@ -35,4 +35,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:193](vscode://file/C:/Users/3agamawy/f
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[utf8_sequence()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_187

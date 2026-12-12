@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # witness.cpp
@@ -788,12 +788,12 @@ Opening comment:
 - [[BlockHash]] - `contains` [EXTRACTED]
 - [[Finder_1]] - `contains` [EXTRACTED]
 - [[Made]] - `contains` [EXTRACTED]
-- [[Numbers_2]] - `imports` [EXTRACTED]
+- [[Numbers_3]] - `imports` [EXTRACTED]
 - [[Seeker]] - `contains` [EXTRACTED]
 - [[Shapes]] - `contains` [EXTRACTED]
 - [[Step_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[beyond()]] - `contains` [EXTRACTED]
+- [[beyond()_1]] - `contains` [EXTRACTED]
 - [[block_of()]] - `contains` [EXTRACTED]
 - [[cell_options()]] - `contains` [EXTRACTED]
 - [[choose()_1]] - `contains` [EXTRACTED]
@@ -805,20 +805,20 @@ Opening comment:
 - [[end_of()]] - `contains` [EXTRACTED]
 - [[far_from()]] - `contains` [EXTRACTED]
 - [[find_ends()]] - `contains` [EXTRACTED]
-- [[grown()]] - `contains` [EXTRACTED]
+- [[grown()_3]] - `contains` [EXTRACTED]
 - [[hair_of()]] - `contains` [EXTRACTED]
 - [[make()]] - `contains` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[near_another_face()]] - `contains` [EXTRACTED]
-- [[refill()]] - `contains` [EXTRACTED]
+- [[refill()_1]] - `contains` [EXTRACTED]
 - [[same()_4]] - `contains` [EXTRACTED]
 - [[same_piece()]] - `contains` [EXTRACTED]
 - [[tolerance_of()]] - `contains` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
+- [[unit()_6]] - `contains` [EXTRACTED]
 - [[unordered_map_8]] - `imports` [EXTRACTED]
 - [[usable()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[witness.h]] - `imports` [EXTRACTED]
 - [[witnesses()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

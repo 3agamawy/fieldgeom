@@ -1,12 +1,12 @@
 ---
 source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 146"
+community: "Community 35"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_35
 ---
 
 # kinds()
@@ -23,8 +23,8 @@ std::pair<DistanceKind, DistanceKind> kinds(DistanceKind out, DistanceKind in) {
 
 ## Connections
 - [[DistanceKind]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[TEST()_35]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[pair_3]] - `references` [EXTRACTED]
+- [[pair_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_35

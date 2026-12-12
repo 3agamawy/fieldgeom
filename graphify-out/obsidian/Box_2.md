@@ -24,12 +24,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `references` [EXTRACTED]
+- [[dot-add()_16]] - `references` [EXTRACTED]
 - [[dot-around()_1]] - `references` [EXTRACTED]
-- [[dot-cut()]] - `references` [EXTRACTED]
+- [[dot-cut()_1]] - `references` [EXTRACTED]
 - [[dot-grow()_3]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
-- [[hi_10]] - `defines` [EXTRACTED]
-- [[lo_10]] - `defines` [EXTRACTED]
+- [[hi_6]] - `defines` [EXTRACTED]
+- [[lo_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

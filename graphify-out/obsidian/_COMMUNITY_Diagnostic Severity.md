@@ -45,7 +45,7 @@ Where its members come from:
 - [[ReadsFromMemoryAsFromAFile]] - code
 - [[SimulationsKeepTheFixtureAndTryManyVersions]] - code
 - [[StatesHaveNames]] - code
-- [[TEST()_44]] - code - tests/api_test.cpp
+- [[TEST()_48]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
 - [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - code
 - [[TheOverlapCheckLooksAtEverySolidUnlessToldOtherwise]] - code
@@ -54,9 +54,9 @@ Where its members come from:
 - [[data()_3]] - code - tests/api_test.cpp
 - [[report_of()_1]] - code - tests/api_test.cpp
 - [[some_points()]] - code - tests/api_test.cpp
-- [[string_126]] - code
-- [[uint64_t_66]] - code
-- [[vector_141]] - code
+- [[string_133]] - code
+- [[uint64_t_73]] - code
+- [[vector_153]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,15 +66,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 185]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 420]]
-- 1 edge to [[_COMMUNITY_Community 262]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 211]]
 
 ## Top bridge nodes
-- [[TEST()_44]] - degree 41, connects to 5 communities
+- [[TEST()_48]] - degree 41, connects to 4 communities
 - [[some_points()]] - degree 5, connects to 2 communities
 - [[report_of()_1]] - degree 4, connects to 2 communities
 - [[data()_3]] - degree 3, connects to 1 community

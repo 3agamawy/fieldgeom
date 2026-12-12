@@ -33,7 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
 - [[References prior art, what fieldgeom takes from it, and where it differs]] - degree 10, connects to 1 community

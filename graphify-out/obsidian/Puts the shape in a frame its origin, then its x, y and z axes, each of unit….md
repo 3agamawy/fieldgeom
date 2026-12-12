@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "rationale"
-community: "Community 47"
+community: "Community 377"
 location: "L171"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # Puts the shape in a frame: its origin, then its x, y and z axes, each of unit…
@@ -29,4 +29,4 @@ From [[shapes.py|python/fieldgeom/shapes.py]] · [python/fieldgeom/shapes.py:171
 ## Connections
 - [[dot-place()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_47
+#graphify/rationale #graphify/EXTRACTED #community/Community_377

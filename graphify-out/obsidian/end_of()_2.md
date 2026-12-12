@@ -31,6 +31,6 @@ IVec3 end_of(const PieceCurve& c) {
 - [[apex_side()]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[divide()]] - `calls` [EXTRACTED]
-- [[nearest_on()_2]] - `calls` [EXTRACTED]
+- [[nearest_on()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

@@ -38,6 +38,6 @@ struct Sample {
 - [[gradient]] - `defines` [EXTRACTED]
 - [[patch_2]] - `defines` [EXTRACTED]
 - [[status_2]] - `defines` [EXTRACTED]
-- [[value_2]] - `defines` [EXTRACTED]
+- [[value_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_118

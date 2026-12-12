@@ -20,17 +20,17 @@ Where its members come from:
 - [[by_spans]] - code - include/fieldgeom/view/direct.h
 - [[by_steps]] - code - include/fieldgeom/view/direct.h
 - [[cleared]] - code - include/fieldgeom/view/direct.h
-- [[hit_4]] - code - include/fieldgeom/view/direct.h
-- [[normal_8]] - code - include/fieldgeom/view/direct.h
-- [[note_4]] - code - include/fieldgeom/view/direct.h
+- [[hit_3]] - code - include/fieldgeom/view/direct.h
+- [[normal_9]] - code - include/fieldgeom/view/direct.h
+- [[note_5]] - code - include/fieldgeom/view/direct.h
 - [[on_cut]] - code - include/fieldgeom/view/direct.h
-- [[patch_8]] - code - include/fieldgeom/view/direct.h
+- [[patch_9]] - code - include/fieldgeom/view/direct.h
 - [[patches_4]] - code - include/fieldgeom/view/direct.h
 - [[rounds_1]] - code - include/fieldgeom/view/direct.h
-- [[rows_1]] - code - include/fieldgeom/view/direct.h
+- [[rows_2]] - code - include/fieldgeom/view/direct.h
 - [[skipped]] - code - include/fieldgeom/view/direct.h
 - [[spans_used]] - code - include/fieldgeom/view/direct.h
-- [[string_92]] - code
+- [[string_91]] - code
 - [[t_9]] - code - include/fieldgeom/view/direct.h
 - [[tolerance_6]] - code - include/fieldgeom/view/direct.h
 - [[width_1]] - code - include/fieldgeom/view/direct.h
@@ -54,7 +54,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 398]]
 - 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes

@@ -56,15 +56,15 @@ void judge(const Part& part, const view::Camera& camera, const view::DirectView&
 
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
-- [[Camera_3]] - `references` [EXTRACTED]
+- [[Camera_7]] - `references` [EXTRACTED]
 - [[Counts]] - `references` [EXTRACTED]
 - [[CutCounts]] - `references` [EXTRACTED]
 - [[CutPlane]] - `references` [EXTRACTED]
 - [[DirectView]] - `references` [EXTRACTED]
 - [[Part_7]] - `references` [EXTRACTED]
-- [[TEST()_35]] - `calls` [EXTRACTED]
+- [[TEST()_40]] - `calls` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[view_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

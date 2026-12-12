@@ -35,11 +35,11 @@ inline double to_boundary(const LoopPoints& loops, Vec3 q) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_16]] - `references` [EXTRACTED]
+- [[Face_12]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
-- [[TEST()_29]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
+- [[Model_21]] - `references` [EXTRACTED]
+- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_loops()]] - `calls` [EXTRACTED]

@@ -41,8 +41,8 @@ tags:
 - [[direct_pack()]] - `calls` [INFERRED]
 - [[map_pack()]] - `calls` [INFERRED]
 - [[slice_pack()]] - `calls` [INFERRED]
-- [[string_35]] - `references` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [INFERRED]
 - [[witness_pack()]] - `calls` [INFERRED]
 

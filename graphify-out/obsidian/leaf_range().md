@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L559"
+location: "L636"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:559](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:559)
+in [[compile.cpp]] · [src/compile/compile.cpp:636](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:636)
 
 ```cpp
 LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& box) {
@@ -41,6 +41,15 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
       out.lower_ok = s.lower_ok;
       out.upper_ok = s.upper_ok;
     }
+    return out;
+  }
+  if (leaf.kind == LeafKind::Sweep) {
+    // The value encloses the field over the box on both ends. Which end also bounds the true
+    // distance is what the two marks say.
+    const sweep::SweptRange r = program.sweeps[leaf.resource]->range(to_own(place, box));
+    out.value = place.identity ? r.value : r.value * place.stretch;
+    out.lower_ok = r.lower_ok;
+    out.upper_ok = r.upper_ok;
     return out;
   }
   if (!is_primitive(leaf.kind)) {
@@ -76,8 +85,8 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
 - [[Program]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[is_primitive()_1]] - `calls` [EXTRACTED]
-- [[shape_of()]] - `calls` [EXTRACTED]
+- [[shape_of()_1]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
-- [[uint32_t_60]] - `references` [EXTRACTED]
+- [[uint32_t_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

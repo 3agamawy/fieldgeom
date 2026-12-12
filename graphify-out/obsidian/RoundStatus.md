@@ -34,7 +34,7 @@ struct RoundStatus {
 - [[EditState]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[RoundEntry]] - `references` [EXTRACTED]
-- [[asked_3]] - `defines` [EXTRACTED]
+- [[asked_2]] - `defines` [EXTRACTED]
 - [[bound_only]] - `defines` [EXTRACTED]
 - [[edit.h]] - `contains` [EXTRACTED]
 - [[places]] - `defines` [EXTRACTED]
@@ -42,11 +42,11 @@ struct RoundStatus {
 - [[shown_1]] - `defines` [EXTRACTED]
 - [[state_7]] - `defines` [EXTRACTED]
 - [[status()]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
 - [[touched]] - `defines` [EXTRACTED]
 - [[uint32_t_17]] - `references` [EXTRACTED]
-- [[uint64_t_12]] - `references` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 - [[write_json()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

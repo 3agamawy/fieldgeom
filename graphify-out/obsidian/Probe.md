@@ -25,11 +25,11 @@ struct Probe {
 <!-- context:end -->
 
 ## Connections
+- [[dot-probe()_3]] - `references` [EXTRACTED]
 - [[dot-probe()_2]] - `references` [EXTRACTED]
-- [[dot-probe()_1]] - `references` [EXTRACTED]
 - [[detail_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[recognized]] - `defines` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

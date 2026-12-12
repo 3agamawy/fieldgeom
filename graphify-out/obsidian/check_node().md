@@ -55,7 +55,7 @@ std::vector<Diagnostic> check_node(const Graph& g, const Node& n) {
                           "The shape cannot be built."));
     }
   }
-  const std::size_t resources = n.kind == Kind::FaceSet ? 1 : 0;
+  const std::size_t resources = (n.kind == Kind::FaceSet || n.kind == Kind::Sweep) ? 1 : 0;
   if (n.resources.size() != resources) {
     out.push_back(error(n, "graph.resources",
                         who + ": takes " + std::to_string(resources) + " resource(s), but has " +
@@ -77,11 +77,11 @@ std::vector<Diagnostic> check_node(const Graph& g, const Node& n) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[Graphcheck_nodes()]] - `calls` [EXTRACTED]
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_5]] - `references` [EXTRACTED]
+- [[Node_4]] - `references` [EXTRACTED]
 - [[describe()]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

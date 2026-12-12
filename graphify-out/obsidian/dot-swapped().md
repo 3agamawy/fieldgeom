@@ -2,7 +2,7 @@
 source_file: "src/graph/graph.cpp"
 type: "code"
 community: "Community 79"
-location: "L178"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:178](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:178)
+in [[graph.cpp]] · [src/graph/graph.cpp:181](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:181)
 
 ```cpp
   static DistanceClass swapped(const DistanceClass& c) {

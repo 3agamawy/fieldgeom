@@ -61,7 +61,7 @@ tags:
 - [[impl_]] - `method` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [EXTRACTED]
 - [[witness_pack()]] - `calls` [EXTRACTED]
 

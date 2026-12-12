@@ -23,13 +23,13 @@ tags:
 
 ## Connections
 - [[dot-member()]] - `references` [EXTRACTED]
-- [[Array_13]] - `case_of` [EXTRACTED]
+- [[Array_14]] - `case_of` [EXTRACTED]
 - [[Bool]] - `case_of` [EXTRACTED]
 - [[JsonValue]] - `defines` [EXTRACTED]
 - [[Null]] - `case_of` [EXTRACTED]
 - [[Number]] - `case_of` [EXTRACTED]
 - [[Object]] - `case_of` [EXTRACTED]
-- [[String_139]] - `case_of` [EXTRACTED]
+- [[String_146]] - `case_of` [EXTRACTED]
 - [[type_name()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

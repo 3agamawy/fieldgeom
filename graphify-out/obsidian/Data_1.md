@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 12"
+community: "Community 17"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_17
 ---
 
 # Data
@@ -49,7 +49,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/f
 - [[in_torus()]] - `references` [EXTRACTED]
 - [[in_trim()]] - `references` [EXTRACTED]
 - [[middle_of()]] - `references` [EXTRACTED]
-- [[nearest_on()]] - `references` [EXTRACTED]
+- [[nearest_on()_2]] - `references` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]
@@ -64,4 +64,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/f
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[vertex_sign()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_17

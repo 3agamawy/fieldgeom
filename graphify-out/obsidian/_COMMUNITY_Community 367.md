@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 10
 ---
 
 # Community 367
 
-**Members:** 15 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Viewed]] - code - apps/fg/cli.cpp
-- [[edges_7]] - code - apps/fg/cli.cpp
-- [[errors]] - code - apps/fg/cli.cpp
-- [[faces_17]] - code - apps/fg/cli.cpp
-- [[faces_not_exact_1]] - code - apps/fg/cli.cpp
-- [[file_3]] - code - apps/fg/cli.cpp
-- [[not_drawn]] - code - apps/fg/cli.cpp
-- [[note_7]] - code - apps/fg/cli.cpp
-- [[page]] - code - apps/fg/cli.cpp
-- [[parts_5]] - code - apps/fg/cli.cpp
-- [[solids_7]] - code - apps/fg/cli.cpp
-- [[spline_edges]] - code - apps/fg/cli.cpp
-- [[status_14]] - code - apps/fg/cli.cpp
-- [[uint64_t_44]] - code
-- [[warnings]] - code - apps/fg/cli.cpp
+- [[Move_8]] - code
+- [[cube()]] - code - tests/cut_support.h
+- [[cusp_moves()]] - code - tests/cut_support.h
+- [[cusp_stock()]] - code - tests/cut_support.h
+- [[cut_support.h]] - code - tests/cut_support.h
+- [[frames_test.cpp]] - code - tests/frames_test.cpp
+- [[plain_swept()_1]] - code - tests/cut_support.h
+- [[plain_tool()]] - code - tests/cut_support.h
+- [[stock_test.cpp]] - code - tests/stock_test.cpp
+- [[vector_116]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,8 +33,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 280]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 12 edges to [[_COMMUNITY_Community 185]]
+- 7 edges to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 170]]
+- 6 edges to [[_COMMUNITY_Community 276]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 
 ## Top bridge nodes
-- [[Viewed]] - degree 17, connects to 2 communities
+- [[cut_support.h]] - degree 18, connects to 5 communities
+- [[stock_test.cpp]] - degree 15, connects to 5 communities
+- [[frames_test.cpp]] - degree 14, connects to 5 communities
+- [[cube()]] - degree 4, connects to 1 community
+- [[cusp_stock()]] - degree 4, connects to 1 community

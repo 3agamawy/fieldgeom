@@ -28,7 +28,7 @@ std::string text_of(double v) {
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[point_text()_1]] - `calls` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
 - [[write_round()]] - `calls` [EXTRACTED]
 - [[write_text()_2]] - `calls` [EXTRACTED]
 

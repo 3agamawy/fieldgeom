@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/look.test.ts"
 type: "code"
-community: "Community 4"
+community: "Community 252"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_252
 ---
 
 # look.test.ts
@@ -221,7 +221,7 @@ Recent commits:
 - [[niceStep()]] - `indirect_call` [INFERRED]
 - [[partlyOff()]] - `imports` [EXTRACTED]
 - [[plane()]] - `imports` [EXTRACTED]
-- [[point()_2]] - `imports` [EXTRACTED]
+- [[point()_1]] - `imports` [EXTRACTED]
 - [[readPoint()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
@@ -232,4 +232,4 @@ Recent commits:
 - [[tree()]] - `imports` [EXTRACTED]
 - [[unpack()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_252

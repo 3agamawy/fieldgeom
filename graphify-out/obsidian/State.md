@@ -56,12 +56,12 @@ struct State {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_4]] - `method` [EXTRACTED]
+- [[dot-add()_6]] - `method` [EXTRACTED]
 - [[best]] - `defines` [EXTRACTED]
-- [[count_13]] - `defines` [EXTRACTED]
+- [[count_11]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[hi_19]] - `defines` [EXTRACTED]
-- [[lo_20]] - `defines` [EXTRACTED]
+- [[hi_16]] - `defines` [EXTRACTED]
+- [[lo_17]] - `defines` [EXTRACTED]
 - [[look()_1]] - `references` [EXTRACTED]
 - [[open_10]] - `defines` [EXTRACTED]
 - [[side_15]] - `defines` [EXTRACTED]

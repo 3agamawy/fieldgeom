@@ -72,11 +72,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cut()_1]] - `calls` [EXTRACTED]
+- [[dot-cut()_2]] - `calls` [EXTRACTED]
 - [[dot-find_poles()]] - `calls` [EXTRACTED]
 - [[dot-grow()_4]] - `calls` [EXTRACTED]
 - [[dot-trim()]] - `calls` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -36,8 +36,8 @@ void refit(const brep::Model& m, brep::Edge& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Edge_15]] - `references` [EXTRACTED]
-- [[Model_25]] - `references` [EXTRACTED]
+- [[Edge_16]] - `references` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 - [[seams_elsewhere()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/edit.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 141"
-location: "L108"
+community: "Community 195"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_195
 ---
 
 # asked
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[edit.h]] · [include/fieldgeom/feature/edit.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:108)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:53)
 
 ```cpp
-  std::uint32_t shown = 0;       // of them, on the part and named as the edit's own face
-  std::uint32_t bound_only = 0;  // of the answers, those that are a bound only
-  std::uint64_t asked = 0;
+  std::size_t asked = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoundStatus]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_195

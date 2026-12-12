@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 96"
-location: "L26"
+community: "Community 75"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_75
 ---
 
 # margin
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:26)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:88)
 
 ```cpp
-  double margin = 0.25;  // how far the cube reaches past the solid, as a part of its size
+  // How far the nearest part's closest point is from every other part. Positive: that point is
+  // on the surface of the assembly, so `value` is the true signed distance. Zero or negative: it
+  // lies on or in another part, a contact.
+  double margin = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickOptions]] - `defines` [EXTRACTED]
+- [[Truth]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_75

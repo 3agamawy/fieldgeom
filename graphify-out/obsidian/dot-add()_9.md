@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 157"
-location: "L323"
+community: "Community 116"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_116
 ---
 
 # .add()
@@ -14,27 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:323](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:323)
+in [[patch.cpp]] · [src/brep/patch.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:287)
 
 ```cpp
-  std::uint32_t add(brick::CurveT<double> k, const Box3& b) {
-    k.lo = flat(b.lo - mid_);
-    k.hi = flat(b.hi - mid_);
-    t_.curves.push_back(k);
-    return static_cast<std::uint32_t>(t_.curves.size() - 1);
+  void add(double v) {
+    lo = std::min(lo, v);
+    hi = std::max(hi, v);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-box()]] - `calls` [EXTRACTED]
-- [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[Box3]] - `references` [EXTRACTED]
-- [[CurveT]] - `references` [EXTRACTED]
-- [[Filler]] - `method` [EXTRACTED]
-- [[Point_1]] - `calls` [EXTRACTED]
-- [[flat()]] - `calls` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[Range_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_116

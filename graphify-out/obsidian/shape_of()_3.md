@@ -25,9 +25,9 @@ graph::Shape shape_of(const std::shared_ptr<const Scene>& scene) {
 <!-- context:end -->
 
 ## Connections
-- [[Scene_27]] - `references` [EXTRACTED]
-- [[Shape_23]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
+- [[Shape_22]] - `references` [EXTRACTED]
 - [[document.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_35]] - `references` [EXTRACTED]
+- [[shared_ptr_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_378

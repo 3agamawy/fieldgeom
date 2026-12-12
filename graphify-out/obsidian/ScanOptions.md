@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/checks.h"
 type: "code"
-community: "Community 295"
+community: "Community 138"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_295
+  - community/Community_138
 ---
 
 # ScanOptions
@@ -28,8 +28,8 @@ struct ScanOptions {
 ## Connections
 - [[ScanRequest]] - `references` [EXTRACTED]
 - [[checks.h]] - `contains` [EXTRACTED]
-- [[reach_6]] - `defines` [EXTRACTED]
+- [[reach_2]] - `defines` [EXTRACTED]
 - [[scan_report()]] - `references` [EXTRACTED]
-- [[spacing_1]] - `defines` [EXTRACTED]
+- [[spacing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_295
+#graphify/code #graphify/EXTRACTED #community/Community_138

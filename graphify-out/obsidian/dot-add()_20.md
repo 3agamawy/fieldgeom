@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 122"
-location: "L618"
+community: "Community 89"
+location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_89
 ---
 
 # .add()
@@ -14,34 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::add` · in [[service.cpp]] · [apps/service/service.cpp:618](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:618)
+`fg::gpu::OnCard::add` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:362](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:362)
 
-```cpp
-  std::string add(std::shared_ptr<Work> work) {
-    const std::lock_guard<std::mutex> lock(mutex);
-    if (models.find(work->model->id) == models.end()) throw Refused(404, "the model was closed");
-    if (works.size() >= kMostJobs) throw Refused(429, "too many jobs are open");
-    work->id = next++;
-    const std::uint64_t id = work->id;
-    works.emplace(id, std::move(work));
-    return id_json(id);
+```text
+  // One more piece of memory behind the addresses. False: there is no room for it.
+  bool add(Range& r, std::size_t bytes) {
+    if (bytes > room() || bytes > r.addresses - r.bytes) {
+      return false;
+    }
+    CUmemGenericAllocationHandle handle = 0;
+    if (driver_.create(&handle, bytes, &driver_.kind, 0) != CUDA_SUCCESS) {
+      return false;
+    }
+    const CUdeviceptr at = r.at + r.bytes;
+    if (driver_.map(at, bytes, 0, handle, 0) != CUDA_SUCCESS) {
+      driver_.release(handle);
+      return false;
+    }
+    CUmemAccessDesc access{};
+    access.location = driver_.kind.location;
+    access.flags = CU_MEM_ACCESS_FLAGS_PROT_READWRITE;
+    if (driver_.access(at, bytes, &access, 1) != CUDA_SUCCESS) {
+      driver_.unmap(at, bytes);
+      driver_.release(handle);
+      return false;
+    }
+    r.pieces.emplace_back(handle, bytes);
+    r.bytes += bytes;
+    live_ += bytes;
+    return true;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-deviation()]] - `calls` [EXTRACTED]
-- [[dot-dfm()_1]] - `calls` [EXTRACTED]
-- [[dot-direct()]] - `calls` [EXTRACTED]
-- [[dot-find()_8]] - `calls` [EXTRACTED]
-- [[dot-slice()]] - `calls` [EXTRACTED]
-- [[dot-surface()_6]] - `calls` [EXTRACTED]
-- [[dot-witnesses()_1]] - `calls` [EXTRACTED]
-- [[Work]] - `references` [EXTRACTED]
-- [[id_json()]] - `calls` [EXTRACTED]
-- [[impl_]] - `method` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[dot-room()_4]] - `calls` [EXTRACTED]
+- [[dot-stretch()_2]] - `calls` [EXTRACTED]
+- [[Driver]] - `references` [INFERRED]
+- [[OnCard]] - `method` [EXTRACTED]
+- [[Range_1]] - `references` [EXTRACTED]
+- [[size_t_68]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_89

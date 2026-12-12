@@ -277,7 +277,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_14]] - `imports` [EXTRACTED]
+- [[Array_15]] - `imports` [EXTRACTED]
 - [[Cutter]] - `contains` [EXTRACTED]
 - [[Side_7]] - `contains` [EXTRACTED]
 - [[Triangle_2]] - `contains` [EXTRACTED]
@@ -285,7 +285,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cut_at_faces()]] - `contains` [EXTRACTED]
 - [[faces.h]] - `imports` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[tuple_2]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 

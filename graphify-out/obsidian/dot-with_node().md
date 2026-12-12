@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 35"
-location: "L122"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::with_node` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:122)
+`fg::graph::Graph::with_node` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:126)
 
 ```cpp
   Graph with_node(const Node& node) const;  // replaces the node that has node.id

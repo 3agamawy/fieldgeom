@@ -21,31 +21,31 @@ Where its members come from:
 - [[RepInfo]] - code - src/step/reader_impl.h
 - [[Usage]] - code - src/step/reader_impl.h
 - [[built_]] - code - src/step/reader_impl.h
-- [[child_7]] - code - src/step/reader_impl.h
+- [[child_5]] - code - src/step/reader_impl.h
 - [[child_group]] - code - src/step/reader_impl.h
 - [[component_3]] - code - src/step/reader_impl.h
 - [[done_3]] - code - src/step/reader_impl.h
 - [[group_5]] - code - src/step/reader_impl.h
 - [[inst]] - code - src/step/reader_impl.h
-- [[int32_t_5]] - code
+- [[int32_t_6]] - code
 - [[item_1]] - code - src/step/reader_impl.h
-- [[map_18]] - code - src/step/reader_impl.h
+- [[map_19]] - code - src/step/reader_impl.h
 - [[mapped_1]] - code - src/step/reader_impl.h
 - [[mapped_rep]] - code - src/step/reader_impl.h
-- [[origin_6]] - code - src/step/reader_impl.h
-- [[parent_3]] - code - src/step/reader_impl.h
+- [[origin_8]] - code - src/step/reader_impl.h
+- [[parent_4]] - code - src/step/reader_impl.h
 - [[parent_group]] - code - src/step/reader_impl.h
 - [[part_21]] - code - src/step/reader_impl.h
-- [[placed_8]] - code - src/step/reader_impl.h
+- [[placed_12]] - code - src/step/reader_impl.h
 - [[products]] - code - src/step/reader_impl.h
 - [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
 - [[solids_10]] - code - src/step/reader_impl.h
-- [[uint32_t_94]] - code
+- [[uint32_t_95]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid_1]] - code - src/step/reader_impl.h
-- [[vector_132]] - code
+- [[vector_143]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,4 +64,4 @@ SORT file.name ASC
 - [[Readerresolve_mapped()]] - degree 7, connects to 3 communities
 - [[RepInfo]] - degree 11, connects to 2 communities
 - [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_94]] - degree 7, connects to 2 communities
+- [[uint32_t_95]] - degree 7, connects to 2 communities

@@ -42,8 +42,24 @@ tags:
 >   and cones of an imported STEP part are recognised by the side the material is on, and a
 >   recognised one is resized, moved or removed with undo, as an operation on the field: the STEP
 >   file is never written (#23, #24).
+> - *Implemented & Measured, Phase 2, first milestone* ([[reportsPHASE_2_M1|report]],
+>   11 December 2026; its pass marks were accepted by the owner that day; on the float64 reference on the
+>   processor only, nothing of it on the GPU yet). The first cut. A tool is a stack of round stages
+>   in `(r, z)`: ball, flat and bull ends, with shank and holder as further stages. The stock is a
+>   starting shape minus what the tool swept, with a state after every move. A ball end of radius
+>   2 mm leaves a ridge between two passes 0.1 mm apart whose height has a closed form,
+>   0.000625097686779504 mm: the engine encloses it with a half-width of 4.7e-10 mm, by a search
+>   over boxes and not by sampling (C1). In the material an answer is the true distance. In the
+>   air it is a lower bound, and it is called exact only where a point of the surface was found
+>   that near: of 600 points, 452 were exact and 148 a lower bound, and none said more than is
+>   true (#31). The same setup 1,000,000 mm from machine zero, turned and tilted, gives the answers
+>   of the one at machine zero within its stated bounds, and a point of one frame asked of a field
+>   of another is refused by name (#32). A batch that does not fit its memory is answered in tiles
+>   with the bits of the whole run, and a planted fault is reported and no wrong answer leaves
+>   (#33, as a layer that is not yet under the GPU).
 > - *Not there yet:* no path is chosen as the page's first, and the targets for edit time and
->   memory are open. The triangle picture of a STEP part is the slow side: 839 ms, against 11 ms
+>   memory are open. Cuts are straight moves on the processor: no G-code is read, nothing is
+>   played back, and no sweep runs on the GPU. The triangle picture of a STEP part is the slow side: 839 ms, against 11 ms
 >   for Open CASCADE ([[RACE|race]]). An edited import cannot be saved yet.
 > - *Planned / Roadmap (Modelled, not yet measured):* calibrated tools and certified G-code (#13,
 >   #14), and the rest of authoring in Python: features, datums, profiles and revolves (#20).

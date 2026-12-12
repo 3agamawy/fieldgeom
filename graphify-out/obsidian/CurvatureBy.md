@@ -33,6 +33,6 @@ enum class CurvatureBy : std::uint8_t {
 - [[None_4]] - `case_of` [EXTRACTED]
 - [[SecondDerivatives]] - `case_of` [EXTRACTED]
 - [[querycurvature.h]] - `contains` [EXTRACTED]
-- [[to_string()_2]] - `references` [EXTRACTED]
+- [[to_string()_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_299

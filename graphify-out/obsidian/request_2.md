@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 144"
-location: "L44"
+community: "Community 88"
+location: "L658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_88
 ---
 
 # request
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:44)
+in [[engine.cpp]] · [src/api/engine.cpp:658](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:658)
 
 ```cpp
-  char axis = 'x';                    // the model axis the plane is at right angles to
-  double at = 0.0;                    // where it cuts that axis, mm
-  query::SliceRequest request;        // the plane and its points
+  DfmRequest request;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slice]] - `defines` [EXTRACTED]
+- [[DfmJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -43,6 +43,6 @@ double Curve::speed() const {
 - [[Curve]] - `method` [EXTRACTED]
 - [[crossings()]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_20

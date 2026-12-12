@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_92
 ---
 
 # patch_pieces.cpp
@@ -609,10 +609,10 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cut_into_pieces()]] - `contains` [EXTRACTED]
 - [[interval_math.h]] - `imports` [EXTRACTED]
-- [[limits_1]] - `imports` [EXTRACTED]
+- [[limits_2]] - `imports` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[patch_pieces.h]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_92

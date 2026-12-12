@@ -35,11 +35,11 @@ void sort_together(std::vector<Cell>& cells, std::vector<std::uint8_t>& open) {
 <!-- context:end -->
 
 ## Connections
-- [[Cell_7]] - `references` [EXTRACTED]
+- [[Cell_5]] - `references` [EXTRACTED]
 - [[cells.cpp]] - `contains` [EXTRACTED]
-- [[refill()_1]] - `calls` [EXTRACTED]
+- [[refill()]] - `calls` [EXTRACTED]
 - [[surface_cells()]] - `calls` [EXTRACTED]
-- [[uint8_t_8]] - `references` [EXTRACTED]
-- [[vector_73]] - `references` [EXTRACTED]
+- [[uint8_t_11]] - `references` [EXTRACTED]
+- [[vector_78]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

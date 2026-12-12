@@ -32,9 +32,9 @@ void touch(std::vector<PatchId>& touched, const PatchId& p) {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[descend()]] - `calls` [INFERRED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
-- [[refill()]] - `calls` [INFERRED]
+- [[refill()_1]] - `calls` [INFERRED]
 - [[status()]] - `calls` [EXTRACTED]
 - [[touches_any()]] - `calls` [INFERRED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

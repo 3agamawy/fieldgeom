@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "include/fieldgeom/sweep/profile.h"
 type: "code"
-community: "Community 83"
-location: "L41"
+community: "Community 461"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_461
 ---
 
 # Extent
@@ -14,36 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Extent` · in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:41)
+`fg::sweep::Extent` · in [[profile.h]] · [include/fieldgeom/sweep/profile.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/profile.h:68)
 
 ```cpp
+// The box of the tool in its own frame: the largest radius and the range of z.
 struct Extent {
-  bool valid = false;
-  Vec3 min;
-  Vec3 max;
-  // Faces that can reach beyond their edges and vertices: on spheres, tori and surfaces that
-  // are not exact. When this is not zero the box may be too small.
-  std::uint32_t faces_beyond_edges = 0;
-  std::uint32_t edges_not_measured = 0;  // their curve cannot be evaluated: vertices only
+  double radius = 0.0;
+  double bottom = 0.0;
+  double top = 0.0;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `references` [EXTRACTED]
-- [[TEST()_46]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[box()_3]] - `references` [EXTRACTED]
-- [[box_text()]] - `references` [EXTRACTED]
-- [[edges_not_measured_1]] - `defines` [EXTRACTED]
-- [[extent_of()]] - `references` [EXTRACTED]
-- [[faces_beyond_edges_1]] - `defines` [EXTRACTED]
-- [[grow()_3]] - `references` [EXTRACTED]
-- [[max_3]] - `defines` [EXTRACTED]
-- [[merge()_1]] - `references` [EXTRACTED]
-- [[min_3]] - `defines` [EXTRACTED]
-- [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_107]] - `references` [EXTRACTED]
-- [[valid_2]] - `defines` [EXTRACTED]
+- [[bottom_1]] - `defines` [EXTRACTED]
+- [[profile.h]] - `contains` [EXTRACTED]
+- [[radius_15]] - `defines` [EXTRACTED]
+- [[top_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_461

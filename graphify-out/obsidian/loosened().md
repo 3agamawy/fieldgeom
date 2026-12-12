@@ -33,6 +33,6 @@ FG_HD Near loosened(std::uint32_t flags, Near o) {
 - [[Near]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]
-- [[uint32_t_109]] - `references` [EXTRACTED]
+- [[uint32_t_112]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

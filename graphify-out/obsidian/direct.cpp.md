@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 345"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_345
 ---
 
 # direct.cpp
@@ -561,15 +561,15 @@ Opening comment:
 - [[direct_view()]] - `contains` [EXTRACTED]
 - [[floor_div()]] - `contains` [EXTRACTED]
 - [[has_spans()]] - `contains` [EXTRACTED]
-- [[inside()_2]] - `contains` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[inside()_3]] - `contains` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[next_run()]] - `contains` [EXTRACTED]
 - [[no_bound()]] - `contains` [EXTRACTED]
 - [[occupancy()]] - `contains` [EXTRACTED]
 - [[outside()_1]] - `contains` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
 - [[spans.h]] - `imports` [EXTRACTED]
-- [[to_string()_1]] - `contains` [EXTRACTED]
+- [[to_string()_4]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_345

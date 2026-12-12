@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "bench/census.cpp"
 type: "code"
-community: "Community 123"
-location: "L45"
+community: "Community 176"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_176
 ---
 
 # used
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:45)
+in [[census.cpp]] · [bench/census.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:33)
 
 ```cpp
-  std::size_t in_gaps = 0;   // off by more than the bound, and by no more than the file's gaps
-  double used = 0.0;         // the largest part of a stated bound that was needed
+  std::uint64_t files = 0, count = 0, used = 0, ignored = 0, reported = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_4]] - `defines` [EXTRACTED]
+- [[Kind]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_176

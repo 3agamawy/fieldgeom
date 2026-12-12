@@ -18,8 +18,8 @@ Where its members come from:
 - [[Cutting]] - code - include/fieldgeom/dfm/dfm.h
 - [[Relation_1]] - code - include/fieldgeom/dfm/dfm.h
 - [[Touching_1]] - code - include/fieldgeom/dfm/dfm.h
-- [[Unknown_8]] - code - include/fieldgeom/dfm/dfm.h
-- [[to_string()_6]] - code - include/fieldgeom/dfm/dfm.h
+- [[Unknown_7]] - code - include/fieldgeom/dfm/dfm.h
+- [[to_string()_8]] - code - include/fieldgeom/dfm/dfm.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,4 +34,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Relation_1]] - degree 7, connects to 2 communities
-- [[to_string()_6]] - degree 2, connects to 1 community
+- [[to_string()_8]] - degree 2, connects to 1 community

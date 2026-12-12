@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 246"
+community: "Community 151"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_151
 ---
 
 # box_of()
@@ -38,6 +38,6 @@ Box3 box_of(const Control* c, std::size_t size, double grow) {
 - [[edge_box()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[size_t_15]] - `references` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_151

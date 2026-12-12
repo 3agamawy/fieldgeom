@@ -48,9 +48,9 @@ struct Occupancy {
 - [[DirectRequest]] - `references` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[any_open]] - `defines` [EXTRACTED]
-- [[cells_7]] - `defines` [EXTRACTED]
+- [[cells_8]] - `defines` [EXTRACTED]
 - [[direct.h]] - `contains` [EXTRACTED]
-- [[first_14]] - `defines` [EXTRACTED]
+- [[first_12]] - `defines` [EXTRACTED]
 - [[full_1]] - `defines` [EXTRACTED]
 - [[next_run()]] - `references` [EXTRACTED]
 - [[nx_1]] - `defines` [EXTRACTED]
@@ -58,8 +58,8 @@ struct Occupancy {
 - [[nz]] - `defines` [EXTRACTED]
 - [[side_19]] - `defines` [EXTRACTED]
 - [[uint32_t_88]] - `references` [EXTRACTED]
-- [[uint64_t_47]] - `references` [EXTRACTED]
-- [[uint8_t_18]] - `references` [EXTRACTED]
-- [[vector_113]] - `references` [EXTRACTED]
+- [[uint64_t_50]] - `references` [EXTRACTED]
+- [[uint8_t_19]] - `references` [EXTRACTED]
+- [[vector_122]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_386

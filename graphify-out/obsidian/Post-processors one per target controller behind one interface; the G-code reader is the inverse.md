@@ -14,18 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
-> - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
->   a face set whose faces are all planar, so it uses the same leaf.
-> - **Never fail silently** is enforced by construction. An importer has no way to skip an entity
->   without either producing data for it or adding a `Diagnostic`. The census counts every entity
->   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
->   investigation.
-> - Exporters mirror this interface: meshes first (P4 uses one internally to send geometry to the
->   browser), drawings and others in Phase 4. Among the others, since the user's word of 2026-12-10
->   (`DECISIONS.md`, U39): a STEP exporter for faces of exact analytic form (step #22, planned, not
->   built). A post-processor is not an exporter. It has its own
->   interface (section 14).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.4 Project model
+> ```
+> Project        id, name, schema version, units (mm), history
+>   Part         id, name, body (NodeId: the root of its field graph), import record, face table
+>   Assembly     id, name, occurrences: [ id, name, target (part or assembly), transform ]
+>   Resources    immutable blobs by content hash: imported B-rep data, the original file, profiles
+>   Graph        every field node and named parameter
+>   ---------------------------------------------------------------- Phase 2 and later
+>   Stock        id, base shape (NodeId), material name
+>   Setup        id, part or assembly, stock, work coordinate system (a frame), fixture (NodeId), machine
+>   Tool         id, cutting profile (Profile2D), holder profile, flutes, default feeds and speeds
+>   Operation    id, setup, tool, strategy and its parameters, target faces (sets of PatchId)
+>   Toolpath     id, operation, moves in the controller-neutral format, the revision it was made from
+>   Post         id, target controller, options
+> ```
 
 Open in VS Code: [docs/ARCHITECTURE.md:1382](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1382)
 <!-- context:end -->

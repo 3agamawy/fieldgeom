@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 37
 ---
 
 # Community 90
 
-**Members:** 41 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,7 +17,6 @@ Where its members come from:
 - [[dot-__init__()_14]] - code - tools/gen_step_fixtures.py
 - [[A ball in three faces of one sphere below a level circle, between two, and…]] - rationale - tools/gen_step_fixtures.py
 - [[A closed cubic B-spline curve through n points of a closed curve, with the…]] - rationale - tools/gen_step_fixtures.py
-- [[A plate from (0, 0, 0) to `size` with round features on its top, each about an…]] - rationale - tools/gen_step_fixtures.py
 - [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
 - [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
 - [[By the conventions of brepmodel.h. A hyperbola has the parameter tanh(u  2).]] - rationale - tools/gen_step_fixtures.py
@@ -44,17 +43,14 @@ Where its members come from:
 - [[math]] - concept
 - [[mul()]] - code - tools/gen_step_fixtures.py
 - [[norm()_4]] - code - tools/gen_step_fixtures.py
-- [[plate_features_solid()]] - code - tools/gen_step_fixtures.py
 - [[point_line_distance()]] - code - tools/gen_step_fixtures.py
 - [[ring()_2]] - code - tools/gen_step_fixtures.py
-- [[slope()]] - code - tools/gen_step_fixtures.py
 - [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
 - [[spline_point()]] - code - tools/gen_step_fixtures.py
 - [[sub()_1]] - code - tools/gen_step_fixtures.py
 - [[surf_project()]] - code - tools/gen_step_fixtures.py
 - [[tw()]] - code - tools/gen_step_fixtures.py
 - [[unit()_13]] - code - tools/gen_step_fixtures.py
-- [[wall()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,17 +60,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 49 edges to [[_COMMUNITY_Community 23]]
-- 27 edges to [[_COMMUNITY_Community 317]]
-- 13 edges to [[_COMMUNITY_Community 307]]
-- 6 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 377]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 47 edges to [[_COMMUNITY_Community 23]]
+- 30 edges to [[_COMMUNITY_Community 317]]
+- 15 edges to [[_COMMUNITY_Community 307]]
+- 3 edges to [[_COMMUNITY_Community 199]]
+- 3 edges to [[_COMMUNITY_Community 377]]
 - 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
 - [[math]] - degree 24, connects to 6 communities
-- [[check_solid()]] - degree 16, connects to 4 communities
 - [[add()_3]] - degree 24, connects to 3 communities
 - [[sub()_1]] - degree 17, connects to 3 communities
+- [[check_solid()]] - degree 16, connects to 3 communities
 - [[sphere_bands_solid()]] - degree 15, connects to 3 communities

@@ -51,10 +51,10 @@ struct FaceSet::Data {
 - [[PFace]] - `references` [EXTRACTED]
 - [[PVertex]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[boxes]] - `defines` [EXTRACTED]
+- [[boxes_1]] - `defines` [EXTRACTED]
 - [[curves_4]] - `defines` [EXTRACTED]
 - [[edges_11]] - `defines` [EXTRACTED]
-- [[exact_11]] - `defines` [EXTRACTED]
+- [[exact_12]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[faces_23]] - `defines` [EXTRACTED]
 - [[flip_1]] - `defines` [EXTRACTED]
@@ -64,8 +64,8 @@ struct FaceSet::Data {
 - [[order_1]] - `defines` [EXTRACTED]
 - [[reach_13]] - `defines` [EXTRACTED]
 - [[slack_7]] - `defines` [EXTRACTED]
-- [[uint32_t_110]] - `references` [EXTRACTED]
-- [[vector_150]] - `references` [EXTRACTED]
+- [[uint32_t_113]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
 - [[vertices_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

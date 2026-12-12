@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[WitnessOptions]] - `references` [EXTRACTED]
+- [[Plain_1]] - `references` [EXTRACTED]
+- [[SweptSample]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

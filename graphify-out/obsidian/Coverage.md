@@ -34,11 +34,11 @@ struct Coverage {
 - [[covered_3]] - `defines` [EXTRACTED]
 - [[faces_16]] - `defines` [EXTRACTED]
 - [[flagged]] - `defines` [EXTRACTED]
-- [[note_6]] - `defines` [EXTRACTED]
-- [[points_22]] - `defines` [EXTRACTED]
-- [[reach_8]] - `defines` [EXTRACTED]
+- [[note_7]] - `defines` [EXTRACTED]
+- [[points_21]] - `defines` [EXTRACTED]
+- [[reach_7]] - `defines` [EXTRACTED]
 - [[string_100]] - `references` [EXTRACTED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[uint64_t_47]] - `references` [EXTRACTED]
+- [[vector_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_359

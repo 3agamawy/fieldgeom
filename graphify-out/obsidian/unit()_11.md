@@ -1,12 +1,12 @@
 ---
-source_file: "src/query/curvature.cpp"
+source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L25"
+community: "Community 37"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_37
 ---
 
 # unit()
@@ -14,22 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[querycurvature.cpp]] · [src/query/curvature.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/curvature.cpp:25)
+in [[interval_test.cpp]] · [tests/interval_test.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:21)
 
 ```cpp
-Vec3 unit(const Vec3& v) {
-  const double l = norm(v);
-  return l > 0.0 && std::isfinite(l) ? v / l : v;
+double unit(std::mt19937_64& rng) {
+  // 53 random bits: the same sequence on every compiler, unlike the standard distributions.
+  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-way()_1]] - `calls` [EXTRACTED]
-- [[dot-way_back()]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[curvature()_2]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[querycurvature.cpp]] - `contains` [EXTRACTED]
+- [[interval_test.cpp]] - `contains` [EXTRACTED]
+- [[mt19937_64_12]] - `references` [EXTRACTED]
+- [[pick()]] - `calls` [EXTRACTED]
+- [[random_value()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_37

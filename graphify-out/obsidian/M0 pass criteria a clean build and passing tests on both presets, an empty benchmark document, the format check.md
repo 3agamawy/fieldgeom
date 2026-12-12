@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "concept"
-community: "Community 344"
+community: "Community 184"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_344
+  - community/Community_184
 ---
 
 # M0 pass criteria: a clean build and passing tests on both presets, an empty benchmark document, the format check
@@ -34,4 +34,4 @@ Open in VS Code: [docs/specs/M0.md:48](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[smoke_test.cpp]] - `implements` [INFERRED]
 - [[specsM0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_344
+#graphify/concept #graphify/INFERRED #community/Community_184

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/feature_test.cpp"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 13"
-location: "L110"
+community: "Community 130"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_130
 ---
 
 # text_of()
@@ -14,20 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature_test.cpp]] · [tests/feature_test.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:110)
+in [[probe.cpp]] · [apps/fg/probe.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:47)
 
 ```cpp
-std::string text_of(const fg::feature::Status& s) {
-  return std::string(fg::feature::state_name(s.state)) + ": " + s.what + " [" + s.where + "] " +
-         s.remedy;
+// The shortest text that reads back as the same number.
+std::string text_of(double v) {
+  if (std::isnan(v)) return "not a number";
+  if (std::isinf(v)) return v > 0 ? "infinite" : "-infinite";
+  if (v == 0.0) return "0";  // also for the zero that carries a minus sign
+  char buffer[40];
+  const auto end = std::to_chars(buffer, buffer + sizeof buffer, v).ptr;
+  return std::string(buffer, end);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status_3]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
-- [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[probe.cpp]] - `contains` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
+- [[text_of()_1]] - `calls` [EXTRACTED]
+- [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_130

@@ -1206,7 +1206,7 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[fine_of()]] - `contains` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
-- [[grow()_1]] - `contains` [EXTRACTED]
+- [[grow()_2]] - `contains` [EXTRACTED]
 - [[half_of()]] - `contains` [EXTRACTED]
 - [[lay_out()]] - `contains` [EXTRACTED]
 - [[low()]] - `contains` [EXTRACTED]
@@ -1217,6 +1217,6 @@ Opening comment:
 - [[simulator.cpp]] - `imports` [EXTRACTED]
 - [[u32]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

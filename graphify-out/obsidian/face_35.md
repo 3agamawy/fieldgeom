@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 433"
-location: "L95"
+community: "Community 45"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_433
+  - community/Community_45
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:95)
+in [[probe.cpp]] · [apps/fg/probe.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:108)
 
 ```cpp
-  PatchId face;
+  const brep::Face* face = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ThinWall]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_433
+#graphify/code #graphify/EXTRACTED #community/Community_45

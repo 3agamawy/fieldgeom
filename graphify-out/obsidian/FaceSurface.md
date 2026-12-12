@@ -35,14 +35,14 @@ struct FaceSurface {
 - [[curvature()_1]] - `references` [EXTRACTED]
 - [[curved()]] - `references` [EXTRACTED]
 - [[foot_on()_1]] - `references` [EXTRACTED]
-- [[found_11]] - `defines` [EXTRACTED]
+- [[found_13]] - `defines` [EXTRACTED]
 - [[free_1]] - `defines` [EXTRACTED]
-- [[g_7]] - `defines` [EXTRACTED]
+- [[g_9]] - `defines` [EXTRACTED]
 - [[no_surface()]] - `references` [EXTRACTED]
 - [[plane()_1]] - `references` [EXTRACTED]
-- [[shared_ptr_49]] - `references` [EXTRACTED]
+- [[shared_ptr_53]] - `references` [EXTRACTED]
 - [[surface_of()]] - `references` [EXTRACTED]
 - [[surface_of()_1]] - `references` [EXTRACTED]
-- [[why_10]] - `defines` [EXTRACTED]
+- [[why_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

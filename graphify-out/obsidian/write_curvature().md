@@ -43,6 +43,6 @@ void write_curvature(const query::Curvature& c, std::string& out) {
 - [[Curvature_2]] - `references` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

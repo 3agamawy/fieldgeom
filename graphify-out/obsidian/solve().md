@@ -30,10 +30,10 @@ bool solve(const Vec3& a, const Vec3& b, const Vec3& c, const Vec3& rhs, Vec3& x
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[common_point()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[meet()]] - `calls` [EXTRACTED]
+- [[meet()_1]] - `calls` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
 - [[touching_point()]] - `calls` [EXTRACTED]
 

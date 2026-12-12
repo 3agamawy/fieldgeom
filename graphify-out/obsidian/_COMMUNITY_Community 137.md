@@ -33,7 +33,7 @@ Where its members come from:
 - [[solids_]] - code - src/api/simulator.h
 - [[standing_]] - code - src/api/simulator.h
 - [[unique_ptr_1]] - code
-- [[vector_16]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,7 +46,7 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 309]]
 - 4 edges to [[_COMMUNITY_Community 431]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes

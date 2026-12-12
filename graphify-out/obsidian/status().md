@@ -111,9 +111,9 @@ RoundStatus status(const graph::Shape& shape, const EditBook& book, std::size_t 
 - [[Shape_7]] - `references` [EXTRACTED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[ring_places()]] - `calls` [EXTRACTED]
-- [[size_t_18]] - `references` [EXTRACTED]
+- [[size_t_22]] - `references` [EXTRACTED]
 - [[touch()_1]] - `calls` [EXTRACTED]
 - [[what_of()]] - `calls` [EXTRACTED]
 

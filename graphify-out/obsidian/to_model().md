@@ -58,7 +58,7 @@ ToModel to_model(const api::Scene& scene, const eval::PatchId& p) {
 - [[dot-instance()]] - `calls` [INFERRED]
 - [[dot-node()_1]] - `calls` [INFERRED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_35]] - `references` [EXTRACTED]
+- [[Scene_36]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[face_json()]] - `calls` [EXTRACTED]

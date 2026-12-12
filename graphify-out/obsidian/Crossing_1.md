@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 298"
+community: "Community 179"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/Community_179
 ---
 
 # Crossing
@@ -31,12 +31,12 @@ struct Crossing {
 - [[Builder]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[array_10]] - `references` [EXTRACTED]
-- [[cells_4]] - `defines` [EXTRACTED]
-- [[n_4]] - `defines` [EXTRACTED]
-- [[p_7]] - `defines` [EXTRACTED]
+- [[array_6]] - `references` [EXTRACTED]
+- [[cells_3]] - `defines` [EXTRACTED]
+- [[n_1]] - `defines` [EXTRACTED]
+- [[p_2]] - `defines` [EXTRACTED]
 - [[patch_6]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_76]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/Community_179

@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Radial]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[m_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[r_6]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[m_5]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[r_7]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[rho_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[up_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[up_4]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -26,7 +26,7 @@ const char* side_of(const eval::Sample& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_7]] - `references` [EXTRACTED]
+- [[Sample_10]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[sample_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]

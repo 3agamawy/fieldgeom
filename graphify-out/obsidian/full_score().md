@@ -37,10 +37,10 @@ inline PoseScore full_score(const Placed* solids, std::uint32_t count,
 
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
-- [[Placed_3]] - `references` [EXTRACTED]
+- [[Placed_4]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
-- [[TEST()_40]] - `calls` [INFERRED]
+- [[TEST()_44]] - `calls` [INFERRED]
 - [[View_4]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check()_4]] - `calls` [INFERRED]

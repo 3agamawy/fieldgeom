@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # WitnessOptions
@@ -35,17 +35,17 @@ struct WitnessOptions {
 ## Connections
 - [[WitnessRequest]] - `references` [EXTRACTED]
 - [[cell_options()]] - `references` [EXTRACTED]
-- [[levels]] - `defines` [EXTRACTED]
-- [[most]] - `defines` [EXTRACTED]
-- [[pieces_4]] - `defines` [EXTRACTED]
-- [[refill()]] - `references` [EXTRACTED]
-- [[spacing]] - `defines` [EXTRACTED]
-- [[tolerance_2]] - `defines` [EXTRACTED]
+- [[levels_2]] - `defines` [EXTRACTED]
+- [[most_2]] - `defines` [EXTRACTED]
+- [[pieces_7]] - `defines` [EXTRACTED]
+- [[refill()_1]] - `references` [EXTRACTED]
+- [[spacing_1]] - `defines` [EXTRACTED]
+- [[tolerance_3]] - `defines` [EXTRACTED]
 - [[tolerance_of()]] - `references` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[uint64_t_46]] - `references` [EXTRACTED]
-- [[within_mm_1]] - `defines` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[uint64_t_49]] - `references` [EXTRACTED]
+- [[within_mm_2]] - `defines` [EXTRACTED]
 - [[witness.h]] - `contains` [EXTRACTED]
 - [[witnesses()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

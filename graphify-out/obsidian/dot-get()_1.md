@@ -60,15 +60,15 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 ## Connections
 - [[dot-create()_2]] - `calls` [EXTRACTED]
 - [[dot-eval()]] - `calls` [INFERRED]
-- [[dot-field()_1]] - `calls` [INFERRED]
+- [[dot-field()_2]] - `calls` [INFERRED]
 - [[dot-share()]] - `calls` [INFERRED]
 - [[dot-take()_1]] - `calls` [INFERRED]
 - [[DesignBricks]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[megabytes()]] - `calls` [EXTRACTED]
-- [[shared_ptr_19]] - `references` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
-- [[use_3]] - `calls` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[string_54]] - `references` [EXTRACTED]
+- [[use_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

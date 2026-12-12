@@ -70,7 +70,7 @@ ToolBalls balls(const BallNoseTool& tool) {
 - [[ToolBalls]] - `references` [EXTRACTED]
 - [[fill()]] - `calls` [EXTRACTED]
 - [[hypot2()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

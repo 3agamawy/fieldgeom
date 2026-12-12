@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 188"
+community: "Community 32"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_32
 ---
 
 # _doubles()
@@ -26,10 +26,10 @@ def _doubles(values, *shape) -> np.ndarray:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_1]] - `calls` [EXTRACTED]
+- [[dot-__init__()_8]] - `calls` [EXTRACTED]
 - [[dot-distances()]] - `calls` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 - [[ndarray]] - `references` [EXTRACTED]
 - [[numpy]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_32

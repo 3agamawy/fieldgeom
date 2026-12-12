@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 96"
-location: "L31"
+community: "Community 66"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_66
 ---
 
 # far_error
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:31)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:35)
 
 ```cpp
-  // Where the surface is far away a cell may have this error per mm of distance instead, if that is
-  // more. Float32 cannot keep 0.001 mm at any distance. 0: it has to.
-  double far_error = 0.0;
+  double far_error;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickOptions]] - `defines` [EXTRACTED]
+- [[Plan]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_66

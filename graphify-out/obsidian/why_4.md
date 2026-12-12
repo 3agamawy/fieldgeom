@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "include/fieldgeom/query/curvature.h"
 type: "code"
-community: "Community 194"
-location: "L70"
+community: "Community 299"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_299
 ---
 
 # why
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:70)
+in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:63)
 
 ```cpp
-  std::string device;        // empty: the processor did it
-  std::string why;           // and why
+  std::string why;  // not found: why
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SimulationResult]] - `defines` [EXTRACTED]
+- [[Curvature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_299

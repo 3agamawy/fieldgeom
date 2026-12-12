@@ -227,7 +227,7 @@ Recent commits:
 ## Connections
 - [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any_place()_1]] - `contains` [EXTRACTED]
+- [[any_place()]] - `contains` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[check_7]] - `imports` [EXTRACTED]
 - [[check()_1]] - `contains` [EXTRACTED]
@@ -236,7 +236,7 @@ Recent commits:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
-- [[fingerprint()_1]] - `contains` [EXTRACTED]
+- [[fingerprint()_2]] - `contains` [EXTRACTED]
 - [[fingerprint_lines()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]

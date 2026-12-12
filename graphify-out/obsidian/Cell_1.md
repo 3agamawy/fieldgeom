@@ -32,7 +32,7 @@ struct Cell {
 - [[SurfaceCells]] - `references` [EXTRACTED]
 - [[cells.h]] - `contains` [EXTRACTED]
 - [[i]] - `defines` [EXTRACTED]
-- [[int32_t_1]] - `references` [EXTRACTED]
+- [[int32_t_2]] - `references` [EXTRACTED]
 - [[j]] - `defines` [EXTRACTED]
 - [[k_3]] - `defines` [EXTRACTED]
 

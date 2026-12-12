@@ -31,7 +31,7 @@ FG_HD Answer second_look(const View& view, double px, double py, double pz) {
 
 ## Connections
 - [[FG_HD_3]] - `references` [EXTRACTED]
-- [[View_8]] - `references` [EXTRACTED]
+- [[View_9]] - `references` [EXTRACTED]
 - [[brick_fine.h]] - `contains` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [INFERRED]
 - [[lookup()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/mesh/export.h"
 type: "code"
-community: "Community 242"
-location: "L1375"
+community: "Community 394"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_394
 ---
 
 # angle
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1375](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1375)
+in [[export.h]] · [include/fieldgeom/mesh/export.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:112)
 
 ```cpp
-  Vec3 base;      // the centre of the base
-  Vec3 axis;      // unit, from the base to the top
-  double angle;   // half angle, radians
+  double angle = 0.0;  // degrees between the two outward normals: 0 smooth, 90 a square edge
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frustum]] - `defines` [EXTRACTED]
+- [[CreasePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_242
+#graphify/code #graphify/EXTRACTED #community/Community_394

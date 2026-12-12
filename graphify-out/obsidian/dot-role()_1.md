@@ -25,6 +25,8 @@ tags:
 
 ## Connections
 - [[PatchId]] - `method` [EXTRACTED]
+- [[Stockmove_of()]] - `calls` [INFERRED]
+- [[Stockzone_of()]] - `calls` [INFERRED]
 - [[SurfaceRole]] - `references` [EXTRACTED]
 - [[compare()_3]] - `calls` [INFERRED]
 - [[design_face_json()]] - `calls` [INFERRED]

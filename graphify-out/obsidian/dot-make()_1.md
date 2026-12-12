@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 65"
-location: "L659"
+community: "Community 40"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_40
 ---
 
 # .make()
@@ -14,34 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::make` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:659](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:659)
+`fg::sweep::Swept::make` · in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:88)
 
-```text
-  bool make(const brep::brick::Tables& tables, double& seconds) {
-    run_.check(cudaDeviceSynchronize());
-    const Clock::time_point start = Clock::now();
-    run_.in_portions = !tables.pieces.empty();
-    build_all(run_, tables, patches(tables), tree_, view_);
-    run_.in_portions = false;
-    run_.check(cudaDeviceSynchronize());
-    seconds = since(start);
-    keep(tables);
-    run_.empty();
-    return ready();
-  }
+```cpp
+  // Null, with `why` filled in, when the tool or a move cannot be used: see problem_of(), and
+  // every move must have finite ends. At least one move.
+  static std::shared_ptr<const Swept> make(Profile tool, std::vector<Move> moves,
+                                           std::string* why = nullptr);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check()]] - `calls` [INFERRED]
-- [[dot-empty()_1]] - `calls` [INFERRED]
-- [[dot-keep()_3]] - `calls` [EXTRACTED]
-- [[dot-patches()_1]] - `calls` [EXTRACTED]
-- [[dot-ready()]] - `calls` [EXTRACTED]
-- [[BrickEnginebuild()_1]] - `calls` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
-- [[Tables_5]] - `references` [EXTRACTED]
-- [[build_all()]] - `calls` [INFERRED]
-- [[since()_7]] - `calls` [EXTRACTED]
+- [[Swept]] - `method` [EXTRACTED]
+- [[Sweptfirst()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_40

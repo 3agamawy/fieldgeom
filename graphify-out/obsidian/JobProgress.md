@@ -32,8 +32,8 @@ struct JobProgress {
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `implements` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[fraction]] - `defines` [EXTRACTED]
-- [[stage]] - `defines` [EXTRACTED]
-- [[state_14]] - `defines` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[stage_3]] - `defines` [EXTRACTED]
+- [[state_16]] - `defines` [EXTRACTED]
+- [[string_120]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

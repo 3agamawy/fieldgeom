@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-find()_5]] - `references` [EXTRACTED]
+- [[dot-find()_6]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
 

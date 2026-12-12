@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 36"
+community: "Community 24"
 location: "L91"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_24
 ---
 
 # Legal and licensing rules (brief section 7)
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:92](vscode://file/C:/Users/3agamawy/fiel
 - [[Verify the licence of sample STEP files and keep them out of git]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_24

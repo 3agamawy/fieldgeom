@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 155"
+community: "Community 116"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_116
 ---
 
 # PatchFace
@@ -106,13 +106,13 @@ class PatchFace {
 - [[dot-PatchRay()]] - `references` [EXTRACTED]
 - [[dot-PatchSolver()]] - `references` [EXTRACTED]
 - [[dot-PatchTracer()]] - `references` [EXTRACTED]
-- [[dot-add()_14]] - `references` [EXTRACTED]
+- [[dot-add()_16]] - `references` [EXTRACTED]
 - [[dot-box()_4]] - `method` [EXTRACTED]
 - [[dot-boxes()]] - `method` [EXTRACTED]
 - [[dot-build()_1]] - `method` [EXTRACTED]
 - [[dot-crossings()]] - `method` [EXTRACTED]
-- [[dot-cut()]] - `references` [EXTRACTED]
-- [[dot-cut()_1]] - `references` [INFERRED]
+- [[dot-cut()_1]] - `references` [EXTRACTED]
+- [[dot-cut()_2]] - `references` [INFERRED]
 - [[dot-cut_into_leaves()]] - `method` [EXTRACTED]
 - [[dot-finish()_1]] - `method` [EXTRACTED]
 - [[dot-follow()_1]] - `references` [INFERRED]
@@ -168,18 +168,18 @@ class PatchFace {
 - [[follow_ray()]] - `references` [INFERRED]
 - [[foot_on()_1]] - `references` [INFERRED]
 - [[hit_face()]] - `references` [INFERRED]
-- [[measure()]] - `references` [EXTRACTED]
+- [[measure()_1]] - `references` [EXTRACTED]
 - [[nearest()_3]] - `references` [EXTRACTED]
 - [[nodes_]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[points__1]] - `defines` [EXTRACTED]
+- [[points_]] - `defines` [EXTRACTED]
 - [[reach_]] - `defines` [EXTRACTED]
 - [[scale_]] - `defines` [EXTRACTED]
 - [[side_nodes_]] - `defines` [EXTRACTED]
 - [[side_order_]] - `defines` [EXTRACTED]
 - [[sides_]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[uint32_t_114]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_116

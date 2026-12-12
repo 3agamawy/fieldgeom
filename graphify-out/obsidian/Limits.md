@@ -1,12 +1,12 @@
 ---
-source_file: "docs/reports/STEP4.md"
-type: "document"
-community: "Community 280"
-location: "L49"
+source_file: "include/fieldgeom/eval/budget.h"
+type: "code"
+community: "Community 201"
+location: "L25"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_201
 ---
 
 # Limits
@@ -14,24 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[reportsSTEP4|docs/reports/STEP4.md]] › Step 4: the GPU speed check
-> **Limits**
->
-> - 34 faces of `nist_ctc_02_asme1_rc` are not evaluated yet (P5), and 9% of its points are unknown.
-> - Memory and build time are high on two parts, and the bricks are built on the processor.
-> - The processor code is not hand-vectorised. If it were, the card's lead would shrink.
-> - The constants of the error bound were derived by hand and are checked by tests, not proven by a
->   tool.
-> - Near the axis of a cylinder, cone or torus points still go back. On small parts that share can
->   be large: 24.5% on the fixture `wedge`.
-> - One card, of 2016. Nothing here says what a newer one does.
->
-> How it is built: `DECISIONS.md`, G1 to G9.
+`fg::eval::Limits` · in [[budget.h]] · [include/fieldgeom/eval/budget.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/budget.h:25)
 
-Open in VS Code: [docs/reports/STEP4.md:49](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP4.md:49)
+```cpp
+struct Limits {
+  std::uint64_t memory = 0;  // bytes the fast evaluator may take at once. 0: no limit
+  double seconds = 0.0;      // for the whole batch. 0: no limit
+  // Of every tile the fast evaluator answered, this many points are asked of the reference as
+  // well. A pair of one status that is farther apart than its bounds allow is a fault. 0: no
+  // such check.
+  std::uint32_t recheck = 0;
+  // The reference answers this many points between two looks at the clock.
+  std::uint32_t reference_tile = 1024;
+};
+```
 <!-- context:end -->
 
 ## Connections
-- [[Step 4 the GPU speed check_1]] - `contains` [EXTRACTED]
+- [[budget.h]] - `contains` [EXTRACTED]
+- [[compile.cpp]] - `imports` [EXTRACTED]
+- [[evaluate_within()]] - `references` [EXTRACTED]
+- [[graph.cpp]] - `imports` [EXTRACTED]
+- [[memory_5]] - `defines` [EXTRACTED]
+- [[query.cpp]] - `imports` [EXTRACTED]
+- [[recheck]] - `defines` [EXTRACTED]
+- [[reference_tile]] - `defines` [EXTRACTED]
+- [[seconds_1]] - `defines` [EXTRACTED]
+- [[sweep.cpp]] - `imports` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/code #graphify/EXTRACTED #community/Community_201

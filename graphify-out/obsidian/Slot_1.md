@@ -32,10 +32,11 @@ struct Slot {
 - [[dot-negate()]] - `references` [EXTRACTED]
 - [[dot-primitive()]] - `references` [EXTRACTED]
 - [[dot-push()_2]] - `references` [EXTRACTED]
+- [[dot-sweep()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[at_20]] - `defines` [EXTRACTED]
-- [[box_14]] - `defines` [EXTRACTED]
+- [[box_12]] - `defines` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_60]] - `references` [EXTRACTED]
+- [[uint32_t_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

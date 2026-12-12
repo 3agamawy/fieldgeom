@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # hair_of()
@@ -23,8 +23,8 @@ double hair_of(double tolerance) { return 4.0 * tolerance; }
 <!-- context:end -->
 
 ## Connections
-- [[refill()]] - `calls` [EXTRACTED]
+- [[refill()_1]] - `calls` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 - [[witnesses()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

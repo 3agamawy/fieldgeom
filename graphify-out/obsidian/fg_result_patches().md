@@ -29,6 +29,6 @@ FG_OUT void fg_result_patches(void* result, std::uint64_t* patches) {
 ## Connections
 - [[FG_OUT]] - `references` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_70]] - `references` [EXTRACTED]
+- [[uint64_t_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

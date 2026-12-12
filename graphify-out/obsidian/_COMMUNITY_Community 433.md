@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[ThinWall]] - code - include/fieldgeom/dfm/dfm.h
-- [[at_32]] - code - include/fieldgeom/dfm/dfm.h
+- [[at_34]] - code - include/fieldgeom/dfm/dfm.h
 - [[bound_5]] - code - include/fieldgeom/dfm/dfm.h
-- [[face_35]] - code - include/fieldgeom/dfm/dfm.h
-- [[least_2]] - code - include/fieldgeom/dfm/dfm.h
+- [[face_32]] - code - include/fieldgeom/dfm/dfm.h
+- [[least_3]] - code - include/fieldgeom/dfm/dfm.h
 - [[opposite_1]] - code - include/fieldgeom/dfm/dfm.h
 - [[points_29]] - code - include/fieldgeom/dfm/dfm.h
 

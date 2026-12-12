@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/export.cpp"
+source_file: "include/fieldgeom/brep/curvature.h"
 type: "code"
-community: "Community 57"
-location: "L101"
+community: "Community 56"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_56
 ---
 
 # normal
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[export.cpp]] · [src/mesh/export.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/export.cpp:101)
+in [[brepcurvature.h]] · [include/fieldgeom/brep/curvature.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/curvature.h:58)
 
 ```cpp
-  Vec3 normal;  // the field's gradient: out of the material
+  Vec3 normal;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Crossing_2]] - `defines` [EXTRACTED]
+- [[SurfaceFoot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_56

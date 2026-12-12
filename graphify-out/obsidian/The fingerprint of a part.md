@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FINGERPRINT.md`
+> [!quote] [[FINGERPRINT_4|docs/reports/FINGERPRINT.md]]
 > **The fingerprint of a part**
 >
 > Built 2026-12-07 (`DECISIONS.md`, U30, U31 and G21 to G24). Every solid of a STEP file gives two
@@ -85,6 +85,6 @@ Open in VS Code: [docs/reports/FINGERPRINT.md:1](vscode://file/C:/Users/3agamawy
 - [[FINGERPRINT_4]] - `contains` [EXTRACTED]
 - [[Parts designed here one formula]] - `contains` [EXTRACTED]
 - [[The four marks]] - `contains` [EXTRACTED]
-- [[What it does not do_1]] - `contains` [EXTRACTED]
+- [[What it does not do_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_84

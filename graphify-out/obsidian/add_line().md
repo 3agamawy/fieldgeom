@@ -50,15 +50,15 @@ void add_line(const Vec3& p, const Vec3& direction, const Box3& where, std::vect
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[Curve_10]] - `references` [EXTRACTED]
+- [[Curve_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
 - [[frame_about()]] - `calls` [EXTRACTED]
-- [[grown()_3]] - `calls` [EXTRACTED]
-- [[meet()]] - `calls` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
+- [[meet()_1]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 144"
+community: "Community 76"
 location: "L162"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_76
 ---
 
 # F18: the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess
@@ -14,7 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions
+> **Reader, report and view, as built in P1**
+>
 > | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | R1 | **Who reports a fault: the instance where it is found. What depends on it reports `step.unusable`.** Error: something in a returned solid is wrong or missing, or the file is damaged. Warning: shape-like content that is not converted, or something suspicious. Info: a skip that is by design | One fault gives one message at the place to look, and the severity says whether the solid can be trus …
@@ -26,8 +28,9 @@ tags:
 > | R7 | **An import job runs on its own thread, polls for cancel, and publishes its result only if it succeeds** | `ARCHITECTURE.md` section 12. A thread pool can replace the threads behind the same interface | Cheap |
 > | R8 | **`fg view` writes one page that holds its data as JSON in inert script blocks, with every "<" escaped, and builds all text with `textContent`** | A name inside an uploaded file must not be able to run as script in the page. Tested with a hostile name | Cheap |
 > | R9 | **The reader stops after a fixed amount of work per file and says so** | A small hostile file can otherwise ask for unbounded work (one face repeated a million times) | Cheap |
+>
 
-Open in VS Code: [docs/DECISIONS.md:162](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:162)
+Open in VS Code: [docs/DECISIONS.md:163](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:163)
 <!-- context:end -->
 
 ## Connections
@@ -35,4 +38,4 @@ Open in VS Code: [docs/DECISIONS.md:162](vscode://file/C:/Users/3agamawy/fieldge
 - [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - `references` [EXTRACTED]
 - [[view_page()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_144
+#graphify/rationale #graphify/EXTRACTED #community/Community_76

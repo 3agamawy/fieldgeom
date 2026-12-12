@@ -1,12 +1,12 @@
 ---
-source_file: "tests/view_test.cpp"
+source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 414"
-location: "L160"
+community: "Community 35"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_414
+  - community/Community_35
 ---
 
 # TEST()
@@ -14,43 +14,41 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_test.cpp]] · [tests/view_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:160)
+in [[graph_test.cpp]] · [tests/graph_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`DirectView.MissesNoWallAndCertifiesOnlyWhatIsProven`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:160)
-- [`DirectView.AThinPlateInACoarseCellIsNeverSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:205)
-- [`DirectView.WithACutStartsEveryRayAtThePlaneAndShowsTheCut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:303): Mark 144: plan A with a cut.
-- [`Witnesses.APieceEndsWhereItsFaceEnds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:444)
-- [`Witnesses.LieOnTheSurfaceWithTheReferencesRecordAndCoverIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:490)
-- [`Witnesses.ARefillAfterADragEqualsACacheMadeFromNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:611)
-- [`Witnesses.AChangeOfHowThePiecesAreCombinedMakesEverythingDirty`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:649)
-- [`Witnesses.APieceJoinedOnOrCutAwayDirtiesItsOwnBoxOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:667): What an edit of an imported part does: a plug is joined on and a cutter taken away. Each can change the shape in its own box only. A piece the shape is cut down to changes it everywhere.
+- [`Graph.IdsGoUpAndAreNeverReused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
+- [`Graph.AnEditGivesANewGraphAndLeavesTheOldOneAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:68)
+- [`Graph.PrimitivesAndExactImportedSolidsAreExactOnBothSides`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:93)
+- [`Graph.ClassesFollowTheTable`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:109)
+- [`Graph.AnOffsetOfASideThatIsOnlyABoundIsRejected`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:152)
+- [`Graph.AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:175)
+- [`Graph.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:191)
+- [`Graph.ValidateNamesWhatCannotBeBuilt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:221)
+- [`Graph.ACycleIsFoundAndNotFollowedForever`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:255)
+- [`Graph.ASharedInputIsCheckedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:267)
 <!-- context:end -->
 
 ## Connections
-- [[AChangeOfHowThePiecesAreCombinedMakesEverythingDirty]] - `references` [EXTRACTED]
-- [[APieceEndsWhereItsFaceEnds]] - `references` [EXTRACTED]
-- [[APieceJoinedOnOrCutAwayDirtiesItsOwnBoxOnly]] - `references` [EXTRACTED]
-- [[ARefillAfterADragEqualsACacheMadeFromNothing]] - `references` [EXTRACTED]
-- [[AThinPlateInACoarseCellIsNeverSkipped]] - `references` [EXTRACTED]
-- [[DirectView]] - `references` [EXTRACTED]
-- [[LieOnTheSurfaceWithTheReferencesRecordAndCoverIt]] - `references` [EXTRACTED]
-- [[MissesNoWallAndCertifiesOnlyWhatIsProven]] - `references` [EXTRACTED]
-- [[WithACutStartsEveryRayAtThePlaneAndShowsTheCut]] - `references` [EXTRACTED]
-- [[Witnesses_1]] - `references` [EXTRACTED]
-- [[block()]] - `calls` [EXTRACTED]
-- [[by_cell()]] - `calls` [EXTRACTED]
-- [[cameras()]] - `calls` [EXTRACTED]
-- [[dot()_5]] - `calls` [INFERRED]
-- [[from_file()]] - `calls` [EXTRACTED]
-- [[judge()]] - `calls` [EXTRACTED]
-- [[judge_ends()]] - `calls` [EXTRACTED]
-- [[made()_4]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[plate()]] - `calls` [EXTRACTED]
-- [[ring()_1]] - `calls` [EXTRACTED]
-- [[view_test.cpp]] - `contains` [EXTRACTED]
-- [[witnesses_2]] - `calls` [EXTRACTED]
+- [[ACycleIsFoundAndNotFollowedForever]] - `references` [EXTRACTED]
+- [[ASharedInputIsCheckedOnce]] - `references` [EXTRACTED]
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - `references` [EXTRACTED]
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - `references` [EXTRACTED]
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - `references` [EXTRACTED]
+- [[ClassesFollowTheTable]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[IdsGoUpAndAreNeverReused]] - `references` [EXTRACTED]
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
+- [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
+- [[box()_1]] - `calls` [EXTRACTED]
+- [[codes()_1]] - `calls` [EXTRACTED]
+- [[graph_test.cpp]] - `contains` [EXTRACTED]
+- [[has()_3]] - `calls` [EXTRACTED]
+- [[kinds()]] - `calls` [EXTRACTED]
+- [[sides()]] - `calls` [EXTRACTED]
+- [[sphere()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_414
+#graphify/code #graphify/EXTRACTED #community/Community_35

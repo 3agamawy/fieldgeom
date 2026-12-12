@@ -638,9 +638,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_12]] - `contains` [EXTRACTED]
+- [[Clock_14]] - `contains` [EXTRACTED]
 - [[Foot_3]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
 - [[Settings_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -653,9 +653,9 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[freeform_trial.h]] - `imports` [EXTRACTED]
-- [[limits_1]] - `imports` [EXTRACTED]
+- [[limits_2]] - `imports` [EXTRACTED]
 - [[main()_17]] - `contains` [EXTRACTED]
-- [[measure()]] - `contains` [EXTRACTED]
+- [[measure()_1]] - `contains` [EXTRACTED]
 - [[nearest()_3]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
@@ -663,10 +663,10 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[run()_8]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[timed()_1]] - `contains` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

@@ -30,7 +30,7 @@ void put_index(JsonWriter& w, std::size_t index) {
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[apichecks.cpp]] - `contains` [EXTRACTED]
-- [[size_t_51]] - `references` [EXTRACTED]
+- [[size_t_52]] - `references` [EXTRACTED]
 - [[write_json()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_390

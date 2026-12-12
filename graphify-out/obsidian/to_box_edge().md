@@ -1,12 +1,12 @@
 ---
 source_file: "tests/export_test.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 211"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_211
 ---
 
 # to_box_edge()
@@ -35,8 +35,8 @@ double to_box_edge(const Vec3& q, const Vec3& c, const Vec3& h) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[export_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_211

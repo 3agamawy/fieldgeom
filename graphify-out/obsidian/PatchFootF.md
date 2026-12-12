@@ -32,7 +32,7 @@ struct PatchFootF {
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[far_1]] - `defines` [EXTRACTED]
 - [[low]] - `defines` [EXTRACTED]
-- [[n_6]] - `defines` [EXTRACTED]
+- [[n_7]] - `defines` [EXTRACTED]
 - [[told_2]] - `defines` [EXTRACTED]
 - [[y_17]] - `defines` [EXTRACTED]
 

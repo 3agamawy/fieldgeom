@@ -44,7 +44,7 @@ std::string_view round_end_name(RoundEnd e) {
 ## Connections
 - [[RoundEnd]] - `references` [EXTRACTED]
 - [[recognise.cpp]] - `contains` [EXTRACTED]
-- [[string_view_27]] - `references` [EXTRACTED]
+- [[string_view_26]] - `references` [EXTRACTED]
 - [[write_members()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_306

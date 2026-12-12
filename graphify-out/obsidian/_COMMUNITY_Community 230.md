@@ -22,13 +22,13 @@ Where its members come from:
 - [[MorePlacementsThanTheRecordCanHoldAreRefused]] - code
 - [[PackingAndUnpackingGiveTheTupleBack]] - code
 - [[RecordsSortByRoleThenOperationThenParents]] - code
-- [[TEST()_17]] - code - tests/patch_id_test.cpp
+- [[TEST()_21]] - code - tests/patch_id_test.cpp
 - [[TheLayoutIsPinned]] - code
 - [[WhatDoesNotFitIsRefusedAndNeverCutShort]] - code
 - [[compile_text()]] - code - tests/patch_id_test.cpp
 - [[has()_1]] - code - tests/patch_id_test.cpp
-- [[string_60]] - code
-- [[vector_64]] - code
+- [[string_62]] - code
+- [[vector_70]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,13 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 185]]
 - 2 edges to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 
 ## Top bridge nodes
-- [[TEST()_17]] - degree 16, connects to 4 communities
+- [[TEST()_21]] - degree 16, connects to 4 communities
 - [[compile_text()]] - degree 5, connects to 2 communities
 - [[has()_1]] - degree 5, connects to 2 communities

@@ -32,7 +32,7 @@ FG_HOT Point moved(const Point& p, V d) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]

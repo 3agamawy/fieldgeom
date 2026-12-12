@@ -37,7 +37,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 414]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 412]]
+- 1 edge to [[_COMMUNITY_Community 419]]
 
 ## Top bridge nodes
 - [[judge_ends()]] - degree 5, connects to 4 communities

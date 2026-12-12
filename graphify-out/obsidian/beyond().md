@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/witness.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 14"
-location: "L242"
+community: "Community 147"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_147
 ---
 
 # beyond()
@@ -14,30 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.cpp]] · [src/view/witness.cpp:242](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:242)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:201](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:201)
 
 ```cpp
-// True when the field's answer at a place in the plane of a disc is not of the witness's piece:
-// it names another face, or the surface nearest to the place faces another way by more than 60
-// degrees (beyond a sharp edge the nearest face can still be the witness's own).
-bool beyond(const Witness& w, const Vec3& normal, const eval::Sample& s) {
-  if (s.status == eval::Status::Unknown || !std::isfinite(s.value)) return false;
-  const double length = norm(s.gradient);
-  if (!(length > 0.5) || !(norm(w.normal) > 0.5)) return false;
-  if (!s.patch.none() && s.patch != w.patch) return true;
-  return dot(s.gradient, normal) < 0.5 * length;
+// How far x is beyond one end of -k to k, unless that end is open. `face`: the number of the end.
+FG_HOT float beyond(const Step& l, float x, float k, std::uint32_t face) {
+  return ((l.open >> face) & 1U) != 0U ? -kFar : x - k;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-none()]] - `calls` [INFERRED]
-- [[Sample_8]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[Witness_1]] - `references` [EXTRACTED]
-- [[dot()_5]] - `calls` [INFERRED]
-- [[find_ends()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[witness.cpp]] - `contains` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
+- [[Step]] - `references` [EXTRACTED]
+- [[around_low_end()]] - `calls` [EXTRACTED]
+- [[beside()]] - `calls` [EXTRACTED]
+- [[distance()]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
+- [[foot_on()]] - `calls` [INFERRED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[within()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_147

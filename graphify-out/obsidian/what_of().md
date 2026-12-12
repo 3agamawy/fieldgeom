@@ -26,6 +26,6 @@ std::string what_of(const RoundFeature& f) { return std::string(f.material ? "bo
 - [[edit.cpp]] - `contains` [EXTRACTED]
 - [[plan_edit()]] - `calls` [EXTRACTED]
 - [[status()]] - `calls` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

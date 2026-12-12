@@ -42,7 +42,7 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:156](vscode://file/C:/
 - [[dot-gather()]] - `calls` [EXTRACTED]
 - [[dot-leaf()]] - `calls` [EXTRACTED]
 - [[Counter_1]] - `method` [EXTRACTED]
-- [[Numbers_1]] - `references` [EXTRACTED]
+- [[Numbers_2]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_224

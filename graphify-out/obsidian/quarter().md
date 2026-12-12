@@ -31,7 +31,7 @@ BSplineCurve quarter(Vec3 centre, Vec3 x, Vec3 y, double r) {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_46]] - `calls` [EXTRACTED]
+- [[TEST()_50]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 

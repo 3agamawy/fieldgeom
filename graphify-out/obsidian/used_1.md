@@ -1,12 +1,12 @@
 ---
-source_file: "bench/census.cpp"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 176"
-location: "L33"
+community: "Community 25"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_25
 ---
 
 # used
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[census.cpp]] · [bench/census.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:33)
+in [[formula.cpp]] · [src/compile/formula.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:79)
 
 ```cpp
-  std::uint64_t files = 0, count = 0, used = 0, ignored = 0, reported = 0;
+  bool used = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind]] - `defines` [EXTRACTED]
+- [[Group_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_25

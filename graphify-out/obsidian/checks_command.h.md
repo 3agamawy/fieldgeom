@@ -62,7 +62,7 @@ Opening comment:
 ## Connections
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[fgchecks.cpp]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_344

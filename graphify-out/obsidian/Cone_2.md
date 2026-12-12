@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/recognise.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 275"
-location: "L48"
+community: "Community 215"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_215
 ---
 
 # Cone
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise.h]] · [include/fieldgeom/feature/recognise.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/recognise.h:48)
+in [[program.h]] · [include/fieldgeom/compile/program.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:37)
 
 ```cpp
-  Seat,         // a cone between a wider and a narrower hole on one axis
-  Boss,         // a cylinder with the material inside, all the way round: a boss, pin or spigot
-  Cone,         // any other conical wall
+  Cone,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoundKind]] - `case_of` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_275
+#graphify/code #graphify/EXTRACTED #community/Community_215

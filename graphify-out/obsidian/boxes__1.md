@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 26"
-location: "L526"
+community: "Community 221"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_221
 ---
 
 # boxes_
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:526](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:526)
+in [[engine.cpp]] · [src/api/engine.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:123)
 
 ```cpp
-  std::size_t first_;                 // its first piece
-  std::vector<Box3> boxes_;           // of its pieces
+  bool boxes_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchExport]] - `defines` [EXTRACTED]
+- [[DesignEvaluator]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_221

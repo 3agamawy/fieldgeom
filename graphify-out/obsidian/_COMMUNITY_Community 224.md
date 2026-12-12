@@ -24,25 +24,25 @@ Where its members come from:
 - [[Max_1]] - code - src/graph/fingerprint.cpp
 - [[Min_1]] - code - src/graph/fingerprint.cpp
 - [[Negate]] - code - src/graph/fingerprint.cpp
-- [[Numbers_1]] - code - src/graph/fingerprint.cpp
+- [[Numbers_2]] - code - src/graph/fingerprint.cpp
 - [[Op]] - code - src/graph/fingerprint.cpp
 - [[Term]] - code - src/graph/fingerprint.cpp
-- [[array_8]] - code
-- [[at_18]] - code - src/graph/fingerprint.cpp
+- [[array_11]] - code
+- [[at_16]] - code - src/graph/fingerprint.cpp
 - [[by_2]] - code - src/graph/fingerprint.cpp
 - [[collect()_1]] - code - src/graph/fingerprint.cpp
-- [[frame_3]] - code - src/graph/fingerprint.cpp
+- [[frame_4]] - code - src/graph/fingerprint.cpp
 - [[in_5]] - code - src/graph/fingerprint.cpp
-- [[int64_t_2]] - code
+- [[int64_t_4]] - code
 - [[kind_17]] - code - src/graph/fingerprint.cpp
-- [[name_23]] - code - src/graph/fingerprint.cpp
+- [[name_26]] - code - src/graph/fingerprint.cpp
 - [[op_5]] - code - src/graph/fingerprint.cpp
 - [[points_of()]] - code - src/graph/fingerprint.cpp
-- [[reach_4]] - code - src/graph/fingerprint.cpp
-- [[size_4]] - code - src/graph/fingerprint.cpp
-- [[solid_6]] - code - src/graph/fingerprint.cpp
+- [[reach_5]] - code - src/graph/fingerprint.cpp
+- [[size_5]] - code - src/graph/fingerprint.cpp
+- [[solid_5]] - code - src/graph/fingerprint.cpp
 - [[steps()_1]] - code - src/graph/fingerprint.cpp
-- [[vector_62]] - code
+- [[vector_68]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,11 +52,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 279]]
+- 12 edges to [[_COMMUNITY_Community 131]]
+- 3 edges to [[_COMMUNITY_Community 279]]
 - 2 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes

@@ -37,7 +37,7 @@ std::unique_ptr<WitnessJob> Engine::witnesses(std::shared_ptr<const Scene> scene
 - [[WitnessJob]] - `references` [EXTRACTED]
 - [[WitnessRequest]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[shared_ptr_57]] - `references` [EXTRACTED]
 - [[unique_ptr_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

@@ -52,7 +52,7 @@ std::vector<Box3> PatchFace::boxes(std::size_t most) const {
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[size_t_15]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "concept"
-community: "Community 9"
+community: "Community 380"
 location: "L38"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_9
+  - community/Community_380
 ---
 
 # Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE
@@ -25,4 +25,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v2_step_first_draft.md:38](vscode:/
 - [[U9 the platform is a web application]] - `conceptually_related_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_9
+#graphify/concept #graphify/INFERRED #community/Community_380

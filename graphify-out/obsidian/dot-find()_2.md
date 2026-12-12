@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 149"
-location: "L135"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::find` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:135)
+`fg::graph::Graph::find` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:139)
 
 ```cpp
   const Node* find(NodeId id) const;  // null when there is no such node

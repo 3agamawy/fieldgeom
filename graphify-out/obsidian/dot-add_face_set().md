@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 35"
-location: "L116"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::add_face_set` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:116)
+`fg::graph::Graph::add_face_set` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:118)
 
 ```cpp
   // An imported solid. `exact` records what the importer found: every face is of a kind the kernel

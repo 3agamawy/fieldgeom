@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 224"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_224
 ---
 
 # Numbers
@@ -13,21 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:17)
+
+```cpp
+using Numbers = std::vector<std::int64_t>;
+```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_43]] - `references` [EXTRACTED]
-- [[dfm.cpp]] - `imports` [EXTRACTED]
-- [[edit.cpp]] - `imports` [EXTRACTED]
-- [[export.cpp]] - `imports` [EXTRACTED]
-- [[export_test.cpp]] - `imports` [EXTRACTED]
-- [[face.cpp]] - `imports` [EXTRACTED]
-- [[featurecheck.cpp]] - `imports` [EXTRACTED]
-- [[feature_test.cpp]] - `imports` [EXTRACTED]
-- [[formula_edges.cpp]] - `imports` [EXTRACTED]
-- [[recognise.cpp]] - `imports` [EXTRACTED]
-- [[simulator.cpp]] - `imports` [EXTRACTED]
-- [[witness.cpp]] - `imports` [EXTRACTED]
+- [[dot-count()_2]] - `references` [EXTRACTED]
+- [[dot-gather()]] - `references` [EXTRACTED]
+- [[dot-leaf()]] - `references` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_224

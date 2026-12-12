@@ -40,7 +40,7 @@ struct SurfaceOptions {
 - [[SurfaceJobImpl]] - `references` [EXTRACTED]
 - [[extract()]] - `references` [EXTRACTED]
 - [[first_picture]] - `defines` [EXTRACTED]
-- [[function_6]] - `references` [EXTRACTED]
+- [[function_5]] - `references` [EXTRACTED]
 - [[max_cells]] - `defines` [EXTRACTED]
 - [[on_round]] - `defines` [EXTRACTED]
 - [[picture_every]] - `defines` [EXTRACTED]

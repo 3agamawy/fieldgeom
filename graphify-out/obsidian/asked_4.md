@@ -1,12 +1,12 @@
 ---
-source_file: "tests/boundary_test.cpp"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 195"
-location: "L53"
+community: "Community 246"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_246
 ---
 
 # asked
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:53)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:58)
 
 ```cpp
-  std::size_t asked = 0;
+  std::vector<Cell> cells;         // sorted. The surface passes through no cell that is not here
+  std::vector<std::uint8_t> open;  // one per cell. 1: the field has no bound there
+  std::uint64_t asked = 0;         // points the field was asked about
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Quick]] - `defines` [EXTRACTED]
+- [[SurfaceCells]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_246

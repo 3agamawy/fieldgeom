@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/direct.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 211"
-location: "L133"
+community: "Community 279"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_279
 ---
 
 # inside()
@@ -14,16 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[direct.cpp]] · [src/view/direct.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/direct.cpp:133)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:39)
 
 ```cpp
-bool inside(const eval::Sample& s) { return s.value < -s.error_bound; }
+Frame3 inside(const Frame3& outer, double scale, const Frame3& f) {
+  return {to_world(outer, scale * f.origin), turned(outer, f.x), turned(outer, f.y),
+          turned(outer, f.z)};
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_19]] - `references` [EXTRACTED]
-- [[direct.cpp]] - `contains` [EXTRACTED]
-- [[direct_view()]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[to_world()]] - `calls` [INFERRED]
+- [[turned()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_279

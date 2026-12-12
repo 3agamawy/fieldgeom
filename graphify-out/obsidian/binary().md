@@ -39,9 +39,9 @@ std::string binary(const TriangleMesh& m, const char* title = "solid by a progra
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_37]] - `calls` [EXTRACTED]
+- [[TEST()_42]] - `calls` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
 - [[stl_test.cpp]] - `contains` [EXTRACTED]
-- [[string_111]] - `references` [EXTRACTED]
+- [[string_114]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_421

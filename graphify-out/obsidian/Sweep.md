@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 322"
+community: "Community 136"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_136
 ---
 
 # Sweep
@@ -23,11 +23,16 @@ enum class Sweep : std::uint8_t { Minor, Half, Major, Full };  // less than half
 <!-- context:end -->
 
 ## Connections
+- [[C1. The cusp]] - `references` [INFERRED]
+- [[C1. The cusp, and the tests that belong to sweeps]] - `references` [INFERRED]
+- [[Every file changed or added in this milestone]] - `references` [INFERRED]
 - [[Full]] - `case_of` [EXTRACTED]
 - [[Half_1]] - `case_of` [EXTRACTED]
 - [[Major]] - `case_of` [EXTRACTED]
 - [[Minor]] - `case_of` [EXTRACTED]
+- [[Not in this milestone]] - `references` [INFERRED]
 - [[Stretch]] - `references` [EXTRACTED]
+- [[What is not built]] - `references` [INFERRED]
 - [[kernel.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_136

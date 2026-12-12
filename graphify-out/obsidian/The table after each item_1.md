@@ -1,12 +1,12 @@
 ---
 source_file: "docs/plans/VIEWER_FIXES.md"
 type: "document"
-community: "Community 72"
+community: "Community 447"
 location: "L62"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_447
 ---
 
 # The table after each item
@@ -29,4 +29,4 @@ Open in VS Code: [docs/plans/VIEWER_FIXES.md:62](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Rules for the run_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_72
+#graphify/document #graphify/EXTRACTED #community/Community_447

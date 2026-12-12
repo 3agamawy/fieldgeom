@@ -41,6 +41,6 @@ double bend(const SurfaceGeom& g, const Vec3& x, double L) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `calls` [EXTRACTED]
 - [[hypot2()]] - `calls` [INFERRED]
-- [[to_local_1]] - `calls` [INFERRED]
+- [[to_local]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

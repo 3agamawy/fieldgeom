@@ -1,12 +1,12 @@
 ---
 source_file: "python/test_shapes.py"
 type: "rationale"
-community: "Community 32"
+community: "Community 293"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_293
 ---
 
 # Run by ctest: python test_shapes.py <tests/data>. Shapes written in Python,…
@@ -24,4 +24,4 @@ From [[test_shapes.py|python/test_shapes.py]] · [python/test_shapes.py:1](vscod
 ## Connections
 - [[test_shapes.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 214"
-location: "L76"
+community: "Community 246"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_246
 ---
 
 # open
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:76)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:57)
 
 ```cpp
-  // Faces of a cut that are beyond the whole part, a bit for each: there the cut goes on without
-  // end.
-  std::uint32_t open;
+  std::uint32_t levels = 0;        // the search started from cells 2^levels cells wide
+  std::vector<Cell> cells;         // sorted. The surface passes through no cell that is not here
+  std::vector<std::uint8_t> open;  // one per cell. 1: the field has no bound there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[SurfaceCells]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_246

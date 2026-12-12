@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 250"
-location: "L343"
+community: "Community 138"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_138
 ---
 
 # options
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:343](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:343)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:260](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:260)
 
 ```cpp
-  mesh::SurfaceOptions options;
+  io::TriangleMesh mesh;      // the scan as it is compared. The caller refines it if it wants to
+  eval::EvalOptions options;  // within_mm above 0 lets the GPU answer
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
+- [[ScanRequest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_250
+#graphify/code #graphify/EXTRACTED #community/Community_138

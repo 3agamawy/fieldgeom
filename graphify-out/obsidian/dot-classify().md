@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 35"
-location: "L147"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::classify` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:147)
+`fg::graph::Graph::classify` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:151)
 
 ```cpp
   // What the field under `id` promises, by the rules of docs/ARCHITECTURE.md, section 3.2.

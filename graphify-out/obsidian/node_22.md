@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 45"
-location: "L39"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:39)
+in [[probe.cpp]] · [apps/fg/probe.cpp:111](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:111)
 
 ```cpp
-  NodeId node;
+  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceOrigin]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

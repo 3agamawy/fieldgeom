@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 248"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_248
 ---
 
 # Spot
@@ -30,8 +30,8 @@ interface Spot {
 - [[Curvature_1]] - `references` [EXTRACTED]
 - [[FaceNumbers]] - `references` [EXTRACTED]
 - [[FaceRecord]] - `references` [EXTRACTED]
-- [[Sample_3]] - `references` [EXTRACTED]
+- [[Sample_4]] - `references` [EXTRACTED]
 - [[Vec]] - `references` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_248

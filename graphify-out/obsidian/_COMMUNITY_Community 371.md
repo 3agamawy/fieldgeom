@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[Place]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[at_25]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[box_18]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[at_26]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[box_15]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[solid_10]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[uint32_t_78]] - code
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 279]]
 - 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[Place]] - degree 7, connects to 3 communities

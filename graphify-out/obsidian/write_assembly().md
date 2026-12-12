@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 317"
+community: "Community 199"
 location: "L1915"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_199
 ---
 
 # write_assembly()
@@ -112,9 +112,9 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 - [[expand()]] - `contains` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_8]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[place()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_199

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 270"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_270
 ---
 
 # workspace.tsx
@@ -744,7 +744,7 @@ Opening comment:
 - [[Fold()_1]] - `contains` [EXTRACTED]
 - [[GpuUse_1]] - `imports` [EXTRACTED]
 - [[Hidden]] - `imports` [EXTRACTED]
-- [[INSIDE_3]] - `imports` [EXTRACTED]
+- [[INSIDE_2]] - `imports` [EXTRACTED]
 - [[JobStatus]] - `imports` [EXTRACTED]
 - [[Kept_2]] - `contains` [EXTRACTED]
 - [[LAYER_NAMES]] - `contains` [EXTRACTED]
@@ -764,7 +764,7 @@ Opening comment:
 - [[SHOWN_6]] - `imports` [EXTRACTED]
 - [[STALE]] - `imports` [EXTRACTED]
 - [[STATUS_10]] - `imports` [EXTRACTED]
-- [[Sample_3]] - `imports` [EXTRACTED]
+- [[Sample_4]] - `imports` [EXTRACTED]
 - [[Scale()]] - `contains` [EXTRACTED]
 - [[ScanReadOut]] - `imports` [EXTRACTED]
 - [[Seen_3]] - `imports` [EXTRACTED]
@@ -782,7 +782,7 @@ Opening comment:
 - [[api]] - `imports` [EXTRACTED]
 - [[app.tsx]] - `imports_from` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
-- [[closed_7]] - `contains` [EXTRACTED]
+- [[closed_6]] - `contains` [EXTRACTED]
 - [[css()]] - `imports` [EXTRACTED]
 - [[curvatureLines()]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
@@ -801,7 +801,7 @@ Opening comment:
 - [[groupsOf()]] - `imports` [EXTRACTED]
 - [[hidden()]] - `imports` [EXTRACTED]
 - [[isStale()]] - `imports` [EXTRACTED]
-- [[kept_7]] - `contains` [EXTRACTED]
+- [[kept_6]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `imports` [EXTRACTED]
@@ -809,7 +809,7 @@ Opening comment:
 - [[panels.tsx]] - `imports_from` [EXTRACTED]
 - [[pathOfAddress()]] - `imports` [EXTRACTED]
 - [[plane()]] - `imports` [EXTRACTED]
-- [[point()_2]] - `imports` [EXTRACTED]
+- [[point()_1]] - `imports` [EXTRACTED]
 - [[pointsLine()]] - `imports` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
 - [[readOutLines()]] - `imports` [EXTRACTED]
@@ -824,4 +824,4 @@ Opening comment:
 - [[timings_1]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_270

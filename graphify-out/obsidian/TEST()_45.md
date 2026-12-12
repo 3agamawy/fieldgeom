@@ -1,12 +1,12 @@
 ---
-source_file: "tests/far_from_origin_test.cpp"
+source_file: "tests/compile_test.cpp"
 type: "code"
-community: "Community 67"
-location: "L282"
+community: "Community 58"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_58
 ---
 
 # TEST()
@@ -14,31 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:282](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:282)
+in [[compile_test.cpp]] · [tests/compile_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FarFromOrigin.ASolidWrittenThereAnswersAsAtTheOrigin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:282)
-- [`FarFromOrigin.ASolidOrAnAssemblyPlacedThereAnswersAsAtTheOrigin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:304)
-- [`FarFromOrigin.ADesignPlacedThereAnswersAsAtTheOrigin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:322)
-- [`FarFromOrigin.TwoPointsThatFloat32CannotTellApartGetTwoAnswers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:344): Mark 69. Two points 0.0001 mm apart, on the two sides of one float32 number near 2,000 mm: as float32 they are one point. The answers differ by what the reference of the unmoved part says.
-- [`FarFromOrigin.PointsRoundedToFloat32OnTheWayInAreSeen`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:413): The check has to be able to fail. Here the far points are rounded to float32 before the GPU sees them, which is the fault the step guards against: they move by up to 0.00006 mm along each axis, and many answers leave their bound.
+- [`Compile.TheBlockWithAHoleBecomesTwoLeavesAndAShortTape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
+- [`Compile.RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:89)
+- [`Compile.RefusesAFrameThatIsNotRigid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:118)
+- [`Compile.AMovedSphereAnswersInWorldCoordinates`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:132)
+- [`Compile.LeavesUnderTheSameTransformsShareAnInstance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:150)
+- [`Compile.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:169)
+- [`Compile.AScaleAboveAnOffsetScalesItsDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:182)
+- [`Compile.PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:198): One randomly placed and scaled part per scene, so that leaf 0 is the whole shape.
+- [`Compile.LeafRangesContainEveryValueAndNarrowWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:235)
 <!-- context:end -->
 
 ## Connections
-- [[ADesignPlacedThereAnswersAsAtTheOrigin]] - `references` [EXTRACTED]
-- [[ASolidOrAnAssemblyPlacedThereAnswersAsAtTheOrigin]] - `references` [EXTRACTED]
-- [[ASolidWrittenThereAnswersAsAtTheOrigin]] - `references` [EXTRACTED]
-- [[FarFromOrigin]] - `references` [EXTRACTED]
-- [[PointsRoundedToFloat32OnTheWayInAreSeen]] - `references` [EXTRACTED]
-- [[TwoPointsThatFloat32CannotTellApartGetTwoAnswers]] - `references` [EXTRACTED]
-- [[compare()_3]] - `calls` [EXTRACTED]
-- [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
-- [[gpu_2]] - `calls` [EXTRACTED]
-- [[loaded()_3]] - `calls` [EXTRACTED]
-- [[placed()_5]] - `calls` [EXTRACTED]
-- [[placed_shape()]] - `calls` [EXTRACTED]
-- [[read()_6]] - `calls` [EXTRACTED]
-- [[written_there()]] - `calls` [EXTRACTED]
+- [[AMovedSphereAnswersInWorldCoordinates]] - `references` [EXTRACTED]
+- [[AScaleAboveAnOffsetScalesItsDistance]] - `references` [EXTRACTED]
+- [[Compile]] - `references` [EXTRACTED]
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - `references` [EXTRACTED]
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - `references` [EXTRACTED]
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
+- [[RefusesAFrameThatIsNotRigid]] - `references` [EXTRACTED]
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - `references` [EXTRACTED]
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[codes()]] - `calls` [EXTRACTED]
+- [[compile()]] - `calls` [INFERRED]
+- [[compile_test.cpp]] - `contains` [EXTRACTED]
+- [[ops()]] - `calls` [EXTRACTED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_part()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_58

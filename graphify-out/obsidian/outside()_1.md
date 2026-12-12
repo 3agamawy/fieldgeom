@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 211"
+community: "Community 345"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_345
 ---
 
 # outside()
@@ -22,8 +22,8 @@ bool outside(const eval::Sample& s) { return s.value > s.error_bound; }
 <!-- context:end -->
 
 ## Connections
-- [[Sample_19]] - `references` [EXTRACTED]
+- [[Sample_30]] - `references` [EXTRACTED]
 - [[direct.cpp]] - `contains` [EXTRACTED]
 - [[direct_view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_345

@@ -22,7 +22,7 @@ tags:
 > because the B-rep kernel stays ruled out. Recorded here so it is a choice and not a surprise. No
 > action needed now.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:469](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:469)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:518](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:518)
 <!-- context:end -->
 
 ## Connections

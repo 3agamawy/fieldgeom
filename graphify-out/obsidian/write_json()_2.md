@@ -66,6 +66,6 @@ void write_json(const query::Curvature& c, JsonWriter& w) {
 - [[put()_6]] - `calls` [EXTRACTED]
 - [[put_index()]] - `calls` [EXTRACTED]
 - [[status_name()]] - `calls` [EXTRACTED]
-- [[to_string()_5]] - `calls` [EXTRACTED]
+- [[to_string()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_390

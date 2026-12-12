@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/recognise.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 258"
-location: "L80"
+community: "Community 336"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_336
 ---
 
 # from
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise.h]] · [include/fieldgeom/feature/recognise.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/recognise.h:80)
+in [[program.h]] · [include/fieldgeom/compile/program.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:73)
 
 ```cpp
-  // The wall runs from `from` to `to`, both on its axis, with radius `radius` at `from` and
-  // `radius_to` at `to`. For a hole with one open end, `to` is the open end. For a cone, `from`
-  // is the narrow end.
-  Vec3 from;
+  // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
+  std::shared_ptr<const std::vector<FaceFrom>> from;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoundFeature]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_336

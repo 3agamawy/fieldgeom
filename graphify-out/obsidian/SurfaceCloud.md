@@ -32,12 +32,12 @@ struct SurfaceCloud {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cover_1]] - `defines` [EXTRACTED]
+- [[cover]] - `defines` [EXTRACTED]
 - [[grown]] - `defines` [EXTRACTED]
-- [[nearest()_1]] - `references` [EXTRACTED]
-- [[points_13]] - `defines` [EXTRACTED]
+- [[nearest()]] - `references` [EXTRACTED]
+- [[points_12]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

@@ -63,10 +63,10 @@ bool touching_point(const Carrier& a, const Carrier& b, Vec3& p) {
 ## Connections
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[follow()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[follow()_1]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]

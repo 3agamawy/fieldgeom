@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 153"
+community: "Community 151"
 location: "L1465"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_153
+  - community/Community_151
 ---
 
 # .one_side()
@@ -61,7 +61,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1465](vscode://file/C:
 - [[dot-look()]] - `calls` [EXTRACTED]
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_153
+#graphify/code #graphify/INFERRED #community/Community_151

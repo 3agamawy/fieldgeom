@@ -1,12 +1,12 @@
 ---
 source_file: "speedtest/README.md"
 type: "document"
-community: "Community 280"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_84
 ---
 
 # speedtest/README.md
@@ -71,4 +71,4 @@ The parts whose names start with a number are from SolidCraft (`tests/data/oracl
 - [[README]] - `references` [EXTRACTED]
 - [[Speed test your GPU against the GTX 1080, old method against new]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_84

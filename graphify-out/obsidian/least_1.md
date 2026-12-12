@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 409"
-location: "L64"
+community: "Community 111"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_409
+  - community/Community_111
 ---
 
 # least
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:64)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:211](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:211)
 
 ```cpp
-  // least <= the true least distance between the two bodies <= most. Apart and Touching only.
-  double least = 0.0;
+  float least[kMost] = {};  // their clearance is no less
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Clearance]] - `defines` [EXTRACTED]
+- [[Later]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_409
+#graphify/code #graphify/EXTRACTED #community/Community_111

@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # .operator()()
@@ -29,7 +29,7 @@ in [[witness.cpp]] · [src/view/witness.cpp:182](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[BlockHash]] - `method` [EXTRACTED]
-- [[Cell_5]] - `references` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
+- [[Cell_6]] - `references` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

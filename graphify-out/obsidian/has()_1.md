@@ -28,9 +28,9 @@ bool has(const std::vector<fg::Diagnostic>& found, const std::string& code) {
 
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[patch_id_test.cpp]] - `contains` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

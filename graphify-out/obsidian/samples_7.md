@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/scan/compare.h"
 type: "code"
-community: "Community 99"
-location: "L297"
+community: "Community 395"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_395
 ---
 
 # samples
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:297)
+in [[compare.h]] · [include/fieldgeom/scan/compare.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/scan/compare.h:31)
 
 ```cpp
-  std::vector<eval::Sample> samples;
+  std::uint64_t samples = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[ReadOut]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_395

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 415"
-location: "L89"
+community: "Community 467"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_415
+  - community/Community_467
 ---
 
 # why
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:89)
+in [[curves.h]] · [src/boundary/curves.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:25)
 
 ```cpp
-  std::string why;  // not found: why
+  std::string why;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Wall]] - `defines` [EXTRACTED]
+- [[Refused]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_415
+#graphify/code #graphify/EXTRACTED #community/Community_467

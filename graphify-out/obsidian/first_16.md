@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 97"
-location: "L39"
+community: "Community 96"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_96
 ---
 
 # first
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:39)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:164](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:164)
 
 ```cpp
-  std::string first;  // the name
+    std::uint32_t first = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonMember]] - `defines` [EXTRACTED]
+- [[Node2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_96

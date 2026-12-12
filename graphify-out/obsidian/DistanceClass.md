@@ -28,6 +28,7 @@ struct DistanceClass {
 <!-- context:end -->
 
 ## Connections
+- [[dot-distance_class()_1]] - `references` [EXTRACTED]
 - [[dot-input()]] - `references` [EXTRACTED]
 - [[dot-of()]] - `references` [EXTRACTED]
 - [[dot-offset()_1]] - `references` [EXTRACTED]
@@ -38,9 +39,9 @@ struct DistanceClass {
 - [[DistanceKind]] - `references` [EXTRACTED]
 - [[Graphclassify()]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[complete_6]] - `defines` [EXTRACTED]
+- [[complete_7]] - `defines` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
-- [[inside_4]] - `defines` [EXTRACTED]
+- [[inside_3]] - `defines` [EXTRACTED]
 - [[lipschitz]] - `defines` [EXTRACTED]
 - [[no_promise()]] - `references` [EXTRACTED]
 - [[outside_6]] - `defines` [EXTRACTED]

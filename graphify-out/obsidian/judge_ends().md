@@ -74,7 +74,7 @@ EndCounts judge_ends(const view::WitnessCache& cache, const Vec3& half, double h
 
 ## Connections
 - [[EndCounts]] - `references` [EXTRACTED]
-- [[TEST()_35]] - `calls` [EXTRACTED]
+- [[TEST()_40]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[WitnessCache]] - `references` [EXTRACTED]
 - [[view_test.cpp]] - `contains` [EXTRACTED]

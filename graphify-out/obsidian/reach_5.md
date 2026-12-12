@@ -1,12 +1,12 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 279"
-location: "L112"
+community: "Community 224"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_224
 ---
 
 # reach
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:112)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:152)
 
 ```cpp
-  double reach;  // points are asked this far from its middle, in mm
+  double reach = 1.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Primitive]] - `defines` [EXTRACTED]
+- [[Counter_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_224

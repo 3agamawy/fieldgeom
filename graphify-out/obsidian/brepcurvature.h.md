@@ -104,7 +104,7 @@ Opening comment:
 
 ## Connections
 - [[FaceSurface]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[SurfaceCurvature]] - `contains` [EXTRACTED]
 - [[SurfaceFoot]] - `contains` [EXTRACTED]
 - [[brepcurvature.cpp]] - `imports` [EXTRACTED]

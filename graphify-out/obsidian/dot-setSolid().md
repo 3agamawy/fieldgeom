@@ -50,7 +50,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:168](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_22]] - `calls` [EXTRACTED]
+- [[dot-add()_24]] - `calls` [EXTRACTED]
 - [[dot-material()]] - `calls` [EXTRACTED]
 - [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-remove()]] - `calls` [EXTRACTED]

@@ -18,14 +18,14 @@ Where its members come from:
 - [[bound_only_2]] - code - include/fieldgeom/feature/check.h
 - [[checked]] - code - include/fieldgeom/feature/check.h
 - [[covered]] - code - include/fieldgeom/feature/check.h
-- [[expect_2]] - code - include/fieldgeom/feature/check.h
-- [[name_22]] - code - include/fieldgeom/feature/check.h
+- [[expect_1]] - code - include/fieldgeom/feature/check.h
+- [[name_25]] - code - include/fieldgeom/feature/check.h
 - [[resolved_1]] - code - include/fieldgeom/feature/check.h
-- [[samples_1]] - code - include/fieldgeom/feature/check.h
+- [[samples_3]] - code - include/fieldgeom/feature/check.h
 - [[sectors]] - code - include/fieldgeom/feature/check.h
 - [[sectors_shown]] - code - include/fieldgeom/feature/check.h
 - [[shown_2]] - code - include/fieldgeom/feature/check.h
-- [[unknown_4]] - code - include/fieldgeom/feature/check.h
+- [[unknown_3]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +40,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[FaceCheck]] - degree 18, connects to 6 communities

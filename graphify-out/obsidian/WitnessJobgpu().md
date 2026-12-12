@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 99"
+community: "Community 384"
 location: "L580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_384
 ---
 
 # WitnessJob::gpu()
@@ -26,4 +26,4 @@ const GpuUse& WitnessJob::gpu() const { return static_cast<const Impl&>(*core_).
 - [[WitnessJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_384

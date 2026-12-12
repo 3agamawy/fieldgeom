@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_math_test.cpp"
+source_file: "tests/far_from_origin_test.cpp"
 type: "code"
-community: "Community 95"
-location: "L316"
+community: "Community 67"
+location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_67
 ---
 
 # TEST()
@@ -14,32 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_math_test.cpp]] · [tests/interval_math_test.cpp:316](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:316)
+in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:282](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:282)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`IntervalMath.TheFallbackHoldsTheExactResultWithinOneFloatInFloat64`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:316)
-- [`IntervalMath.TheFallbackHoldsTheExactResultWithinOneFloatInFloat32`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:319)
-- [`IntervalMath.TheGpuRoundsEachEndCorrectlyInFloat64`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:322)
-- [`IntervalMath.TheGpuRoundsEachEndCorrectlyInFloat32`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:323)
-- [`IntervalMath.SpecialValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:374)
-- [`IntervalMath.TheEnginesIntervalIsTheFallbackInFloat64`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:380): The interval type of the engine goes through the same place and gives what it gave before.
+- [`FarFromOrigin.ASolidWrittenThereAnswersAsAtTheOrigin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:282)
+- [`FarFromOrigin.ASolidOrAnAssemblyPlacedThereAnswersAsAtTheOrigin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:304)
+- [`FarFromOrigin.ADesignPlacedThereAnswersAsAtTheOrigin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:322)
+- [`FarFromOrigin.TwoPointsThatFloat32CannotTellApartGetTwoAnswers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:344): Mark 69. Two points 0.0001 mm apart, on the two sides of one float32 number near 2,000 mm: as float32 they are one point. The answers differ by what the reference of the unmoved part says.
+- [`FarFromOrigin.PointsRoundedToFloat32OnTheWayInAreSeen`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:413): The check has to be able to fail. Here the far points are rounded to float32 before the GPU sees them, which is the fault the step guards against: they move by up to 0.00006 mm along each axis, and many answers leave their bound.
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[IntervalMath]] - `references` [EXTRACTED]
-- [[SpecialValues]] - `references` [EXTRACTED]
-- [[TheEnginesIntervalIsTheFallbackInFloat64]] - `references` [EXTRACTED]
-- [[TheFallbackHoldsTheExactResultWithinOneFloatInFloat32]] - `references` [EXTRACTED]
-- [[TheFallbackHoldsTheExactResultWithinOneFloatInFloat64]] - `references` [EXTRACTED]
-- [[TheGpuRoundsEachEndCorrectlyInFloat32]] - `references` [EXTRACTED]
-- [[TheGpuRoundsEachEndCorrectlyInFloat64]] - `references` [EXTRACTED]
-- [[fallback_is_right()]] - `calls` [EXTRACTED]
-- [[gpu_is_right()]] - `calls` [EXTRACTED]
-- [[interval_math_test.cpp]] - `contains` [EXTRACTED]
-- [[operands()]] - `calls` [EXTRACTED]
-- [[special_values()]] - `calls` [EXTRACTED]
+- [[ADesignPlacedThereAnswersAsAtTheOrigin]] - `references` [EXTRACTED]
+- [[ASolidOrAnAssemblyPlacedThereAnswersAsAtTheOrigin]] - `references` [EXTRACTED]
+- [[ASolidWrittenThereAnswersAsAtTheOrigin]] - `references` [EXTRACTED]
+- [[FarFromOrigin]] - `references` [EXTRACTED]
+- [[PointsRoundedToFloat32OnTheWayInAreSeen]] - `references` [EXTRACTED]
+- [[TwoPointsThatFloat32CannotTellApartGetTwoAnswers]] - `references` [EXTRACTED]
+- [[compare()_3]] - `calls` [EXTRACTED]
+- [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
+- [[gpu_2]] - `calls` [EXTRACTED]
+- [[loaded()_4]] - `calls` [EXTRACTED]
+- [[placed()_6]] - `calls` [EXTRACTED]
+- [[placed_shape()]] - `calls` [EXTRACTED]
+- [[read()_6]] - `calls` [EXTRACTED]
+- [[written_there()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_67

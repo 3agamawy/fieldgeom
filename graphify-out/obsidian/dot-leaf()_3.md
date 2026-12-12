@@ -109,7 +109,7 @@ tags:
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchRay]] - `method` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[vector_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

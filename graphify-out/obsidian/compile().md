@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 51"
-location: "L485"
+community: "Community 35"
+location: "L539"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_35
 ---
 
 # compile()
@@ -14,18 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:485](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:485)
+in [[compile.cpp]] · [src/compile/compile.cpp:539](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:539)
 
 ```cpp
 Compiled compile(const Graph& graph, NodeId root, const Resources& resources,
-                 std::span<const InstanceInfo> placements) {
+                 std::span<const InstanceInfo> placements, const Sweeps& sweeps) {
   Compiled result;
   result.diagnostics = graph.validate(root);
   if (!result.diagnostics.empty()) {
     return result;
   }
   auto program = std::make_shared<Program>();
-  Lowering lowering(graph, resources, *program, result.diagnostics);
+  Lowering lowering(graph, resources, sweeps, *program, result.diagnostics);
   lowering.keep(placements);
   const Slot top = lowering.lower(root, Context{});
   if (!result.diagnostics.empty()) {
@@ -49,10 +49,11 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources,
 - [[InstanceInfo]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Resources]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
+- [[Sweeps_1]] - `references` [EXTRACTED]
+- [[TEST()_45]] - `calls` [INFERRED]
 - [[build()]] - `calls` [INFERRED]
 - [[check_identity()]] - `calls` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[span_27]] - `references` [EXTRACTED]
+- [[span_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_35

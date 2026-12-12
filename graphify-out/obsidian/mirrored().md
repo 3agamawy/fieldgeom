@@ -54,7 +54,7 @@ Model mirrored(Model m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_8]] - `references` [EXTRACTED]
+- [[Model_11]] - `references` [EXTRACTED]
 - [[TEST()_8]] - `calls` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 

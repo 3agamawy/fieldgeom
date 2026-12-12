@@ -26,7 +26,7 @@ std::string point_text(const Vec3& p) {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
 - [[text_of()_5]] - `calls` [EXTRACTED]
 - [[write_round()]] - `calls` [EXTRACTED]
 

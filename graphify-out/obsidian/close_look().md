@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 159"
 location: "L849"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_159
 ---
 
 # close_look()
@@ -103,7 +103,7 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 
 ## Connections
 - [[Answer_1]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -116,7 +116,7 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 - [[from_afar()]] - `calls` [INFERRED]
 - [[from_edge()]] - `calls` [INFERRED]
 - [[in_space()]] - `calls` [EXTRACTED]
-- [[inside()_1]] - `calls` [EXTRACTED]
+- [[inside()]] - `calls` [EXTRACTED]
 - [[into()]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[max_of()]] - `calls` [EXTRACTED]
@@ -134,4 +134,4 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 - [[times()_3]] - `calls` [EXTRACTED]
 - [[to_edge()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_159

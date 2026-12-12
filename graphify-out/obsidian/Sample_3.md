@@ -1,8 +1,8 @@
 ---
-source_file: "apps/web/src/data.ts"
+source_file: "src/sweep/sweep.cpp"
 type: "code"
 community: "Community 4"
-location: "L77"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,30 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:77](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:77)
+in [[sweep.cpp]] · [src/sweep/sweep.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/src/sweep/sweep.cpp:106)
 
-```text
-export interface Sample {
-  point: Vec;
-  value: number | null;
-  error_bound: number | null;  // null: there is none
-  status: 'certified' | 'bound-only' | 'unknown';
-  side: string;
-  gradient: (number | null)[];
-  part?: string;
-  part_index?: number;
-  occurrence?: string;
-  face?: { index: number; entity: number; type: string; surface: string; name: string };
-  node?: { id: number; kind: string; name: string; face: number };
-  feature?: { name: string; kind: string; role: string };
-  closest?: Vec;
-}
+```cpp
+  struct Sample {
+    double t = 0.0;
+    Interval g;
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Spot_1]] - `references` [EXTRACTED]
-- [[data.ts]] - `contains` [EXTRACTED]
-- [[workspace.tsx]] - `imports` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[LinearMoveSweep]] - `contains` [EXTRACTED]
+- [[Samples]] - `references` [EXTRACTED]
+- [[g_8]] - `defines` [EXTRACTED]
+- [[t_12]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_4

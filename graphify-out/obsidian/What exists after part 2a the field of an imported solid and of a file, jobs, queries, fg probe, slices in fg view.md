@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 229"
+community: "Community 84"
 location: "L13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/Community_84
 ---
 
 # What exists after part 2a: the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view
@@ -36,4 +36,4 @@ Open in VS Code: [docs/reports/P2.md:13](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[reportsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_229
+#graphify/concept #graphify/EXTRACTED #community/Community_84

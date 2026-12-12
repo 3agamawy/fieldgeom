@@ -34,7 +34,7 @@ struct RoundFeatures {
 - [[Documentrecognised()]] - `references` [EXTRACTED]
 - [[Read]] - `references` [EXTRACTED]
 - [[RoundFeature]] - `references` [EXTRACTED]
-- [[ambiguous]] - `defines` [EXTRACTED]
+- [[ambiguous_1]] - `defines` [EXTRACTED]
 - [[asked_6]] - `defines` [EXTRACTED]
 - [[list_2]] - `defines` [EXTRACTED]
 - [[plan_edit()]] - `references` [EXTRACTED]
@@ -44,7 +44,7 @@ struct RoundFeatures {
 - [[uint32_t_54]] - `references` [EXTRACTED]
 - [[uint64_t_36]] - `references` [EXTRACTED]
 - [[unsupported_1]] - `defines` [EXTRACTED]
-- [[vector_79]] - `references` [EXTRACTED]
+- [[vector_86]] - `references` [EXTRACTED]
 - [[write_json()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

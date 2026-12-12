@@ -1,12 +1,12 @@
 ---
 source_file: "src/scan/compare.cpp"
 type: "code"
-community: "Community 454"
+community: "Community 395"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_454
+  - community/Community_395
 ---
 
 # coverage()
@@ -68,6 +68,6 @@ Coverage coverage(std::span<const Vec3> points, std::span<const PatchId> faces,
 - [[TriangleMesh]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[compare.cpp]] - `contains` [EXTRACTED]
-- [[span_38]] - `references` [EXTRACTED]
+- [[span_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_454
+#graphify/code #graphify/EXTRACTED #community/Community_395

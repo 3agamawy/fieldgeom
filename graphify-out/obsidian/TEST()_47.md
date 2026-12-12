@@ -1,12 +1,12 @@
 ---
-source_file: "tests/core_test.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 71"
-location: "L36"
+community: "Community 59"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_59
 ---
 
 # TEST()
@@ -14,62 +14,74 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[core_test.cpp]] · [tests/core_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Vec3.Arithmetic`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
-- [`Vec3.CrossIsRightHanded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:49)
-- [`IVec3.CrossEnclosesTheCrossOfEveryPairOfPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:55)
-- [`Vec3.IsFinite`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:83)
-- [`Frame3.DefaultIsIdentity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:89)
-- [`Frame3.MakeFrameIsOrthonormalAndKeepsTheAxis`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:97)
-- [`Frame3.MakeFrameKeepsAnExactlyPerpendicularReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:120)
-- [`Frame3.MakeFrameRejectsBadInput`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:130)
-- [`Frame3.ComposeAndInverse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:145)
-- [`Frame3.AnyPerpendicular`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:172)
-- [`Diagnostics.KeepsOrderCountsAndCaps`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:191)
-- [`Diagnostics.SeverityNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:225)
-- [`JobContext.NullContextNeverCancels`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:231)
-- [`ByteSource.MemorySource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:237)
-- [`ByteSource.FileSource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:253)
-- [`ByteSource.BaseName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:289)
-- [`BrepModel.KindNamesAndExactness`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:296)
-- [`Sha256.StandardExamples`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:351)
-- [`Sha256.EveryLengthAroundABlockAndEveryWayOfFeedingIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:363)
+- [`Part21.MinimalFileAndHeader`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
+- [`Part21.EveryParameterKind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:117)
+- [`Part21.Strings`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:162)
+- [`Part21.ComplexInstances`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:210)
+- [`Part21.ReferencesForwardBackwardAndUndefined`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:234)
+- [`Part21.CommentsAnywhereBetweenTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:252)
+- [`Part21.LineBreaksAreNotSignificantEvenInsideTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:265)
+- [`Part21.LineNumbersWithEveryLineEnding`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:278)
+- [`Part21.SeveralDataSectionsAndTheParameterForm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:298)
+- [`Part21.SectionsOfTheThirdEditionAreSkippedAndReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:307)
+- [`Part21.SignatureSections`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:327)
+- [`Part21.UserDefinedKeyword`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:358)
+- [`Part21.NonStandardFormsAreAcceptedAndCounted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:364)
+- [`Part21.ByteOrderMark`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:378)
+- [`Part21.Numbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:385)
+- [`Part21.TextFormIsAFixedPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:430)
+- [`Part21.DamagedInstancesAreReportedAndTheRestIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:456)
+- [`Part21.TheEffectNamesTheLinesThatWereSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:515)
+- [`Part21.TruncatedFiles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:522)
+- [`Part21.NotAStepFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:554)
+- [`Part21.DuplicateInstanceNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:566)
+- [`Part21.NestingIsLimited`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:582)
+- [`Part21.DamagedStructure`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:615)
+- [`Part21.ManyErrorsAreCountedAndCapped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:681)
+- [`Part21.ProgressIsReportedAndCancellationStopsTheWork`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:720)
+- [`Part21.LargeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:747)
 <!-- context:end -->
 
 ## Connections
-- [[AnyPerpendicular]] - `references` [EXTRACTED]
-- [[Arithmetic]] - `references` [EXTRACTED]
-- [[BaseName]] - `references` [EXTRACTED]
-- [[BrepModel]] - `references` [EXTRACTED]
-- [[ByteSource]] - `references` [EXTRACTED]
-- [[ComposeAndInverse]] - `references` [EXTRACTED]
-- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - `references` [EXTRACTED]
-- [[CrossIsRightHanded]] - `references` [EXTRACTED]
-- [[DefaultIsIdentity]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
-- [[Frame3]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[IsFinite]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[KeepsOrderCountsAndCaps]] - `references` [EXTRACTED]
-- [[KindNamesAndExactness]] - `references` [EXTRACTED]
-- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - `references` [EXTRACTED]
-- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - `references` [EXTRACTED]
-- [[MakeFrameRejectsBadInput]] - `references` [EXTRACTED]
-- [[MemorySource]] - `references` [EXTRACTED]
-- [[NullContextNeverCancels]] - `references` [EXTRACTED]
-- [[SeverityNames]] - `references` [EXTRACTED]
-- [[Sha256]] - `references` [EXTRACTED]
-- [[StandardExamples]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bytes_of()]] - `calls` [EXTRACTED]
-- [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[random_vec()]] - `calls` [EXTRACTED]
-- [[uniform()_1]] - `calls` [EXTRACTED]
+- [[dot-items()]] - `calls` [INFERRED]
+- [[ByteOrderMark]] - `references` [EXTRACTED]
+- [[CommentsAnywhereBetweenTokens]] - `references` [EXTRACTED]
+- [[ComplexInstances]] - `references` [EXTRACTED]
+- [[DamagedInstancesAreReportedAndTheRestIsRead]] - `references` [EXTRACTED]
+- [[DamagedStructure]] - `references` [EXTRACTED]
+- [[DuplicateInstanceNames]] - `references` [EXTRACTED]
+- [[EveryParameterKind]] - `references` [EXTRACTED]
+- [[LargeFile]] - `references` [EXTRACTED]
+- [[LineBreaksAreNotSignificantEvenInsideTokens]] - `references` [EXTRACTED]
+- [[LineNumbersWithEveryLineEnding]] - `references` [EXTRACTED]
+- [[ManyErrorsAreCountedAndCapped]] - `references` [EXTRACTED]
+- [[MinimalFileAndHeader]] - `references` [EXTRACTED]
+- [[NestingIsLimited]] - `references` [EXTRACTED]
+- [[NonStandardFormsAreAcceptedAndCounted]] - `references` [EXTRACTED]
+- [[NotAStepFile]] - `references` [EXTRACTED]
+- [[Numbers_3]] - `references` [EXTRACTED]
+- [[Part21]] - `references` [EXTRACTED]
+- [[ProgressIsReportedAndCancellationStopsTheWork]] - `references` [EXTRACTED]
+- [[ReferencesForwardBackwardAndUndefined]] - `references` [EXTRACTED]
+- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - `references` [EXTRACTED]
+- [[SeveralDataSectionsAndTheParameterForm]] - `references` [EXTRACTED]
+- [[SignatureSections]] - `references` [EXTRACTED]
+- [[Strings]] - `references` [EXTRACTED]
+- [[TextFormIsAFixedPoint]] - `references` [EXTRACTED]
+- [[TheEffectNamesTheLinesThatWereSkipped]] - `references` [EXTRACTED]
+- [[TruncatedFiles]] - `references` [EXTRACTED]
+- [[UserDefinedKeyword]] - `references` [EXTRACTED]
+- [[all_messages()]] - `calls` [EXTRACTED]
+- [[codes()_2]] - `calls` [EXTRACTED]
+- [[dump()_1]] - `calls` [EXTRACTED]
+- [[first()]] - `calls` [EXTRACTED]
+- [[many_instances()]] - `calls` [EXTRACTED]
+- [[parse()_1]] - `calls` [EXTRACTED]
+- [[part21_test.cpp]] - `contains` [EXTRACTED]
+- [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_59

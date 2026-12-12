@@ -17,10 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[PatchFacemiddle()]] - `references` [EXTRACTED]
-- [[PatchSolver]] - `references` [EXTRACTED]
-- [[cuts_of()]] - `references` [EXTRACTED]
-- [[sound()]] - `references` [EXTRACTED]
-- [[to_pieces()]] - `references` [EXTRACTED]
+- [[dot-leaves()]] - `references` [EXTRACTED]
+- [[dot-patches()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

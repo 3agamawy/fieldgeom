@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "Community 9"
+community: "Community 84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_84
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 602 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 651 lines
 
 Recent commits:
 
+- 2026-12-11 · `936a3bb5d` · Documents: the report of the first milestone of Phase 2, the specs of the next two, and the owner's answers
 - 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
 - 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-10 · `7d8a50b7c` · bench: fg_face_work counts the work of a drawing by kind of face; open question A11
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
-- 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
-- and 28 earlier
+- and 29 earlier
 
 ### Full text
 
@@ -326,8 +326,12 @@ Tolerances, surface finish, material and thread data. The shape file holds names
 is versioned, so they can be added later with a migration; leaving room for them earlier makes
 that migration trivial.
 
-**B10. What the toolpath format keeps. Due before C3, which defines it. You asked on 2026-12-06 to
-be reminded then.** G-code is to be one output of the toolpath and not its form, so the format has
+**B10. What the toolpath format keeps. Answered on 2026-12-11 (`DECISIONS.md`, U59): arcs as arcs,
+the tool axis as a direction, smooth curves as curves, and the surface each stretch belongs to.
+G-code comes first, and nothing in the format may assume it (C6). The speed along a curve, which
+the proposal below also names, was not in the list you said yes to: it is process data and is
+carried beside the geometry, in `motion`, unless you say otherwise. The reminder you asked for on
+2026-12-06 was given.** G-code is to be one output of the toolpath and not its form, so the format has
 to keep what G-code loses. The plan already keeps arcs as arcs and the tool axis as a direction
 (`PRODUCT_ROADMAP.md`, section 3). Proposal: also keep smooth curves as curves, the speed along
 them, and which surface of the field each stretch belongs to, with G-code written from that. See
@@ -401,15 +405,51 @@ close that.
 you.** They are steps #1 to #22 of `ROADMAP.md` (`DECISIONS.md`, U34 and U38). Steps #1 to #7 and
 the first part of #20 were built on 2026-12-10 (`reports/STEPS_1_TO_7.md`). Steps #8 to #12 and
 #23 to #27, all of Phase 1.5, were built on 2026-12-11 on your order (`reports/PHASE_1_5.md`).
-None of the others is started. Before any of them starts, its pass marks are explained and confirmed with you, as for every step
+Phase 2 was ordered by you on 2026-12-11 (U57), and its first milestone, #31, #32, #33 and C1, was
+built that day (`reports/PHASE_2_M1.md`). None of the others is started. Before any of them starts, its pass marks are explained and confirmed with you, as for every step
 of the plan. What is open now:
+
+- **Your order of 2026-12-11 for Phase 2, and how I read it** (`DECISIONS.md`, U57). **The
+  message reached me from its item 4 on. Items 1 to 3 did not arrive, and I do not know what
+  they say.** My readings were confirmed by you on 2026-12-11 (U59): the order of the steps in four
+  milestones; #17, which your plan does not name, after #14; a stop and a report after each
+  milestone; and pass marks written by me before each step and reviewed by you at the stop, as
+  for Phase 1.5. You accepted marks 146 to 167 of milestone 1 as written (`specs/PHASE_2_M1.md`),
+  and it was committed and pushed on your word. **Still open: items 1 to 3.** Your "yes" came
+  without their text. I carry on without them and take them in when they come.
+- **Before milestone 2 (C2): answered on 2026-12-11 (U59).** The draft marks of `specs/C2.md`
+  are accepted and are marks 168 to 175. The workload is a shallow dome. 10,000 points are
+  checked with every move asked. Times are reported for the GTX 1080 here, and for the RTX 5070
+  when the second computer runs the benchmark. No target for time is set.
+- **Before milestone 3 (C3)**, from `specs/C3.md`. Answered on 2026-12-11 (U59): B10; the first
+  G-code is that of the Mazatrol 640M control of your Variaxis; no number for a gouge is fixed in
+  the engine, every overcut is reported and the limit is an input of each job. **Still open:**
+  whether work offsets and a tool table are read in C3, and where the tools of a program come
+  from until #13 (my proposal: a nominal tool for each tool number, given beside the program).
+- **The four steps for design with AI, added by you on 2026-12-11** (`DECISIONS.md`, U58): #34,
+  the first part of #21, #35 and the second part of #20, at the start of milestone 3. Planned
+  only. Answered on 2026-12-11 (U59): requirements are written in a file of their own beside the
+  shape file; which kinds come first is not decided now, because their limits vary with
+  material, tooling and conditions, so the engine fixes no limit and it is asked again when #34
+  starts; the baseline for the first-draft measurement is whichever other system is fastest, so
+  more than one is measured where I can reach it (a link to a commercial CAD system would be
+  yours to set up). My reading that I report when the four are built, before C3 starts, stands
+  with the order you confirmed.
+- **Step #32, frames:** the travel of your machine and its rotary axes. **Still open.** You
+  pointed me to the documents of the machine on 2026-12-11 (U59). They name it, a Variaxis 630-5X
+  with an M640M 5X control, and hold no figure for the travel. It is to be read from the stroke
+  limits stored in the control, or taken from the maker's public data sheet, and shown to you
+  before C3. The marks of milestone 1 reach 1,000,000 mm from machine zero, to show how the
+  bound grows.
+- **Step #33, limits:** how much memory and how long a job may take, for each kind of job. Not
+  answered, so they stay numbers a caller gives. The layer is not in the service.
 
 - **Your order of 2026-12-11 for Phase 1.5, and how I read it** (`DECISIONS.md`, U51). Three
   readings, each told to you and not answered yet: that GATE 1 is passed; that the pass marks, 94
   to 141, are written by me before each step and reviewed by you afterwards
   (`specs/PHASE_1_5.md`); and that "read and fix it" covers the pushes the Linux fix needed.
-  Nothing of Phase 1.5 is committed or pushed. If a reading is wrong, say which, and I change
-  what follows from it.
+  Phase 1.5 was pushed on your word on 2026-12-11, and the Linux run on GitHub for it ended in
+  success. If a reading is wrong, say which, and I change what follows from it.
 
 - **When steps #1 to #7 run. Answered on 2026-12-10: in Phase 1, before the gate** (`DECISIONS.md`,
   U36). I had recommended the Gate 1 review first. Within the seven, my proposal is #1 and #5
@@ -421,7 +461,9 @@ of the plan. What is open now:
   #31, #32, C1, C2, #33, C3, #13, #14, C4, #15, #16, #17, #29, #30 in Phase 2 (#29 to #33 were
   added on 2026-12-11, `DECISIONS.md`, U55 and U56); M4, #18, #19, M5, M6, M7, the rest of #20 in Phase 3; Q1
   to Q5, #21, #22 in Phase 4. This is a proposal. It costs nothing to change until a phase starts,
-  and it is confirmed with you then.
+  and it is confirmed with you then. **Answered for Phase 2 on 2026-12-11 (U57):** you gave the
+  order with the start of the phase: #31, #32, #33, C1, then C2, then C3, C4, #15, #16, #29, #30,
+  then a stop before Gate G1, #13 and #14. #17 is not in your order, and I left it after #14.
 - **Steps #23 and #24, added by you on 2026-12-11** (`DECISIONS.md`, U47): round features
   recognised on an imported part, and edits of them as field operations with undo, both in Phase
   1.5. Built on 2026-12-11 (`reports/PHASE_1_5.md`, marks 122 to 130). Still open: where the true
@@ -439,12 +481,19 @@ of the plan. What is open now:
 - **Gate G1.** The brief places the thesis check right after C4. I have listed it at the end of
   Phase 2, after #13 to #17, by your rule for Phase 1 that the steps of a phase run before its
   gate (U36). If it should run right after C4, so that the check comes before the work of #15 to
-  #17, say so and I move it.
+  #17, say so and I move it. **Answered on 2026-12-11 (U57):** the work stops and reports after
+  milestone 3 (C3, C4, #15, #16, #29, #30), before #13 and #14, and you confirm the gate there.
 - **Step #1, the provenance record: built. The widths: answered on 2026-12-11, 64 bits stay for
   now** (`DECISIONS.md`, U43 and U46). You asked for 16 bytes only if nothing but the size
   changed, and more would: Python would hold a pair in place of one number, the text form would
   double, and your instruction for the step names 64 bits. It comes back when the record of a
-  swept cut is designed (C1 to C3), where 20 bits may not hold every move of a toolpath. One
+  swept cut is designed (C1 to C3), where 20 bits may not hold every move of a toolpath.
+  **It is back, 2026-12-11: the record of a swept cut is designed, and it fits the 64 bits**
+  (`DECISIONS.md`, G90). Role "swept cut", then the move in 20 bits, the stage of the tool and
+  the cut in 18 bits each: 1,048,576 moves of one cut, 262,144 cuts, and 4,096 stages of one
+  tool (a face number of 32 bits holds move and stage). A program with more moves fits as
+  several cuts, and more than that is refused by name. The 500,000 cutter locations of C2 fit in
+  one cut. **Say if 64 bits stay.** One
   record of 64 bits: role 8, operation 20, and two parents of 18 bits
   each. So a node id goes up to 1,048,575, a face number to 262,142, and there are at most 262,143
   placements. A record of 16 bytes would lift all three, at twice the size. It is cheap to change
@@ -655,8 +704,8 @@ theirs was run.
 - [[D3 the review of libfive and nTop is still owed before M7]] - `references` [EXTRACTED]
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
-- [[REFERENCES]] - `references` [EXTRACTED]
+- [[REFERENCES_1]] - `references` [EXTRACTED]
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_84

@@ -23,6 +23,6 @@ in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:28](vscode://file/
 <!-- context:end -->
 
 ## Connections
-- [[Placed_2]] - `defines` [EXTRACTED]
+- [[Placed_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

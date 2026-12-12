@@ -39,7 +39,7 @@ struct EditBook {
 - [[plan_edit()]] - `references` [EXTRACTED]
 - [[status()]] - `references` [EXTRACTED]
 - [[top]] - `defines` [EXTRACTED]
-- [[uint64_t_12]] - `references` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

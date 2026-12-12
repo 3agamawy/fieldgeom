@@ -14,8 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Certified_6]] - code - include/fieldgeom/view/direct.h
-- [[Cut_5]] - code - include/fieldgeom/view/direct.h
+- [[Certified_7]] - code - include/fieldgeom/view/direct.h
+- [[Cut_6]] - code - include/fieldgeom/view/direct.h
 - [[Hit_1]] - code - include/fieldgeom/view/direct.h
 - [[None_5]] - code - include/fieldgeom/view/direct.h
 - [[NotProven]] - code - include/fieldgeom/view/direct.h

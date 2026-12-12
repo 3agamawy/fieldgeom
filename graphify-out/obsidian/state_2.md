@@ -31,7 +31,7 @@ enum class State : std::uint8_t {
 ## Connections
 - [[Broken]] - `case_of` [EXTRACTED]
 - [[Changed]] - `case_of` [EXTRACTED]
-- [[Missing]] - `case_of` [EXTRACTED]
+- [[Missing_1]] - `case_of` [EXTRACTED]
 - [[NotChecked]] - `case_of` [EXTRACTED]
 - [[Ok]] - `case_of` [EXTRACTED]
 - [[Status]] - `references` [EXTRACTED]

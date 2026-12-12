@@ -47,7 +47,7 @@ struct DfmReport {
 - [[note_8]] - `defines` [EXTRACTED]
 - [[reach_9]] - `defines` [EXTRACTED]
 - [[spacing_3]] - `defines` [EXTRACTED]
-- [[string_104]] - `references` [EXTRACTED]
+- [[string_106]] - `references` [EXTRACTED]
 - [[walls_2]] - `defines` [EXTRACTED]
 - [[write_json()_2]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `references` [EXTRACTED]

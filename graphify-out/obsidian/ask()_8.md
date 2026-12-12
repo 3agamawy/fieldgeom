@@ -45,9 +45,9 @@ __global__ void ask(Solids solids, const double* points, Answer* out, Again agai
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_17]] - `calls` [INFERRED]
+- [[dot-add()_19]] - `calls` [INFERRED]
 - [[Again]] - `references` [EXTRACTED]
-- [[Answer_4]] - `references` [EXTRACTED]
+- [[Answer_13]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[may_look_again()]] - `calls` [INFERRED]

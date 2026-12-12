@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 136"
+community: "Community 132"
 location: "L778"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_132
 ---
 
 # .device()
@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[Engine]] - `method` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_132

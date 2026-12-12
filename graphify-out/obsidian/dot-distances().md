@@ -50,7 +50,7 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:337](vscode://file/C:/Users/
 
 ## Connections
 - [[Engine_2]] - `method` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
+- [[Scene_3]] - `references` [EXTRACTED]
 - [[The distances at points (n, 3), how far off each can be, and which are exact.…]] - `rationale_for` [EXTRACTED]
 - [[_doubles()]] - `calls` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]

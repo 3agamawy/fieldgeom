@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 211"
+community: "Community 345"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_345
 ---
 
 # direct_view()
@@ -108,7 +108,7 @@ DirectView direct_view(const compile::Program& program, const eval::Evaluator& e
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[dot-none()]] - `calls` [INFERRED]
 - [[dot-report()]] - `calls` [INFERRED]
-- [[Camera_2]] - `references` [EXTRACTED]
+- [[Camera_4]] - `references` [EXTRACTED]
 - [[DirectOptions]] - `references` [EXTRACTED]
 - [[DirectView]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
@@ -116,13 +116,13 @@ DirectView direct_view(const compile::Program& program, const eval::Evaluator& e
 - [[Program]] - `references` [EXTRACTED]
 - [[direct.cpp]] - `contains` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[inside()_2]] - `calls` [EXTRACTED]
+- [[inside()_3]] - `calls` [EXTRACTED]
 - [[next_run()]] - `calls` [EXTRACTED]
 - [[no_bound()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[occupancy()]] - `references` [EXTRACTED]
 - [[outside()_1]] - `calls` [EXTRACTED]
-- [[ray_2]] - `calls` [EXTRACTED]
+- [[ray_5]] - `calls` [EXTRACTED]
 - [[valid()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_345

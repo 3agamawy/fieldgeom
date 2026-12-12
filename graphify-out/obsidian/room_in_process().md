@@ -58,7 +58,7 @@ std::uint64_t room_in_process(std::string& from) {
 ## Connections
 - [[CardBudgetCardBudget()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[string_54]] - `references` [EXTRACTED]
+- [[uint64_t_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

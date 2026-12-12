@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 263"
+community: "Community 179"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/Community_179
 ---
 
 # .upper()
@@ -75,8 +75,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:114](vscode://file/C:/Users/3agamawy
 - [[dot-ask()]] - `calls` [EXTRACTED]
 - [[Field]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[span_25]] - `references` [EXTRACTED]
-- [[vector_107]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[span_12]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_263
+#graphify/code #graphify/EXTRACTED #community/Community_179

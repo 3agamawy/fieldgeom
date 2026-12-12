@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 280"
+community: "Community 380"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_280
+  - community/Community_380
 ---
 
 # R3: a saved view (draughting model) places nothing
@@ -16,7 +16,9 @@ tags:
 
 **Why:** Two public NIST files read with phantom components before
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions
+> **Numerics**
+>
 > | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | N1 | **Distance class is tracked per side (outside, inside), with a Lipschitz bound** | One class per node hides the most useful fact about stock: its material side is exact. It is also needed to reject offsets that would give the wrong shape | Expensive after M1 |
@@ -33,8 +35,9 @@ tags:
 > | N12 | **A face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume. Results that could depend on it report status unknown** | Real files load and are exact where they can be. Nothing is dropped or guessed | Moderate |
 > | N13 | **The in-trim test is three-valued (inside, outside, undecided), computed on intervals** | No decision near a face boundary is ever forced, and the cost of an undecided one is a known, tiny addition to the error bound | Cheap |
 > | N14 | **On the GPU, ranges may be formed from the value at the cell centre and the rate bound alone (Barbier 2025). Replacing far parts of a tree by a constant may classify cells but never answers a certified query** | Cheaper than interval kernels on the GPU with about the same pruning. The second half keeps certified results exact | Cheap, decided again with measurements in P3 |
+>
 
-Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:129)
+Open in VS Code: [docs/DECISIONS.md:130](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:130)
 <!-- context:end -->
 
 ## Connections
@@ -42,4 +45,4 @@ Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader]] - `rationale_for` [INFERRED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_280
+#graphify/rationale #graphify/INFERRED #community/Community_380

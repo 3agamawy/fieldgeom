@@ -31,8 +31,9 @@ void Context::metric(std::string_view name, double value, std::string_view unit)
 
 ## Connections
 - [[Context]] - `method` [EXTRACTED]
+- [[cusp()]] - `calls` [INFERRED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[probe_model()]] - `calls` [INFERRED]
-- [[string_view_25]] - `references` [EXTRACTED]
+- [[string_view_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_304

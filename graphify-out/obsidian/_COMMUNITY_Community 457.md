@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 457
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-points()_1]] - code - tests/dfm_test.cpp
-- [[Witness_6]] - code
-- [[vector_125]] - code
+- [[LeafRange]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok_4]] - code - include/fieldgeom/compile/program.h
+- [[upper_ok_4]] - code - include/fieldgeom/compile/program.h
+- [[value_16]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 332]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[dot-points()_1]] - degree 3, connects to 1 community
+- [[LeafRange]] - degree 6, connects to 3 communities

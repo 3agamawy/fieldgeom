@@ -31,9 +31,9 @@ struct ValueSpan {
 <!-- context:end -->
 
 ## Connections
-- [[count_8]] - `defines` [EXTRACTED]
-- [[first_9]] - `defines` [EXTRACTED]
+- [[count_7]] - `defines` [EXTRACTED]
+- [[first_7]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

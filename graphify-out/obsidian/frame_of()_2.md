@@ -38,7 +38,7 @@ bool frame_of(const compile::Placement& place, Frame3& out) {
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-place()]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Placement_6]] - `references` [EXTRACTED]
+- [[Placement_4]] - `references` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_309

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 151"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_151
 ---
 
 # face_set_build.cpp
@@ -1729,10 +1729,10 @@ Opening comment:
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[grow()]] - `contains` [EXTRACTED]
-- [[grown()_1]] - `contains` [EXTRACTED]
-- [[limits_1]] - `imports` [EXTRACTED]
-- [[make_stretch()_1]] - `contains` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[grown()]] - `contains` [EXTRACTED]
+- [[limits_2]] - `imports` [EXTRACTED]
+- [[make_stretch()]] - `contains` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
@@ -1740,10 +1740,10 @@ Opening comment:
 - [[ref()_1]] - `contains` [EXTRACTED]
 - [[round_edges()]] - `contains` [EXTRACTED]
 - [[side_by_nearest()]] - `contains` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[string_view_44]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[string_view_45]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_151

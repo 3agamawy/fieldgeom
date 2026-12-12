@@ -24,7 +24,7 @@ tags:
 ## Connections
 - [[PatchId]] - `method` [EXTRACTED]
 - [[add()_2]] - `calls` [INFERRED]
-- [[beyond()]] - `calls` [INFERRED]
+- [[beyond()_1]] - `calls` [INFERRED]
 - [[curvature()_2]] - `calls` [INFERRED]
 - [[direct_view()]] - `calls` [INFERRED]
 - [[face_geometry()]] - `calls` [INFERRED]

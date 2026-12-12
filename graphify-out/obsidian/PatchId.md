@@ -80,6 +80,7 @@ struct PatchId {
 - [[dot-parent_a()]] - `method` [EXTRACTED]
 - [[dot-parent_b()]] - `method` [EXTRACTED]
 - [[dot-role()_1]] - `method` [EXTRACTED]
+- [[Closest]] - `references` [EXTRACTED]
 - [[Corner]] - `references` [EXTRACTED]
 - [[Crease]] - `references` [EXTRACTED]
 - [[CreasePoint]] - `references` [EXTRACTED]
@@ -96,7 +97,9 @@ struct PatchId {
 - [[RoundStatus]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
 - [[Sheet]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `references` [EXTRACTED]
+- [[Stockmove_of()]] - `references` [EXTRACTED]
+- [[Stockzone_of()]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `references` [EXTRACTED]
 - [[ThinWall]] - `references` [EXTRACTED]
 - [[Wall]] - `references` [EXTRACTED]
 - [[Watch]] - `references` [EXTRACTED]
@@ -130,7 +133,7 @@ struct PatchId {
 - [[to_model()]] - `references` [EXTRACTED]
 - [[to_text()_1]] - `references` [EXTRACTED]
 - [[touch()_1]] - `references` [EXTRACTED]
-- [[uint32_t_100]] - `references` [EXTRACTED]
-- [[uint64_t_63]] - `references` [EXTRACTED]
+- [[uint32_t_101]] - `references` [EXTRACTED]
+- [[uint64_t_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

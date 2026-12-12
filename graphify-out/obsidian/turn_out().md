@@ -33,7 +33,7 @@ FG_HD void turn_out(const Placed& s, float& x, float& y, float& z) {
 
 ## Connections
 - [[FG_HD_4]] - `references` [EXTRACTED]
-- [[Placed_2]] - `references` [EXTRACTED]
+- [[Placed_3]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[score_solid()]] - `calls` [INFERRED]

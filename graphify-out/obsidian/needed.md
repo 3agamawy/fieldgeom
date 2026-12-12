@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/eval/budget.h"
 type: "code"
-community: "Community 241"
-location: "L108"
+community: "Community 263"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Community_263
 ---
 
 # needed
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:108)
+in [[budget.h]] · [include/fieldgeom/eval/budget.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/budget.h:56)
 
 ```cpp
-  // Not used because its bricks did not fit in the memory left for them: the bytes they would
-  // need at least. 0 otherwise.
-  std::uint64_t needed = 0;
+  std::vector<Origin> origin;     // by point: who answered it
+  std::vector<Missing> missing;   // by point: why it has no answer, or Nothing
+  std::uint64_t needed = 0;       // bytes the fast evaluator would take for all points at once
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse]] - `defines` [EXTRACTED]
+- [[Budgeted]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_241
+#graphify/code #graphify/EXTRACTED #community/Community_263

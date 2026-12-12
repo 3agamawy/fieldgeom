@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "include/fieldgeom/mesh/export.h"
 type: "code"
-community: "Community 440"
-location: "L42"
+community: "Community 394"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_440
+  - community/Community_394
 ---
 
 # to_string()
@@ -14,19 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:42)
+in [[export.h]] · [include/fieldgeom/mesh/export.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:94)
 
 ```cpp
-constexpr const char* to_string(Relation r) {
-  switch (r) {
-    case Relation::Unknown:
-      return "unknown";
-    case Relation::Apart:
-      return "apart";
-    case Relation::Touching:
-      return "touching";
-    case Relation::Cutting:
-      return "cutting";
+constexpr const char* to_string(CreaseKind k) {
+  switch (k) {
+    case CreaseKind::Smooth:
+      return "smooth";
+    case CreaseKind::Convex:
+      return "convex";
+    case CreaseKind::Concave:
+      return "concave";
+    case CreaseKind::Mixed:
+      return "mixed";
   }
   return "?";
 }
@@ -34,7 +34,7 @@ constexpr const char* to_string(Relation r) {
 <!-- context:end -->
 
 ## Connections
-- [[Relation_1]] - `references` [EXTRACTED]
-- [[dfm.h]] - `contains` [EXTRACTED]
+- [[CreaseKind]] - `references` [EXTRACTED]
+- [[export.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_440
+#graphify/code #graphify/EXTRACTED #community/Community_394

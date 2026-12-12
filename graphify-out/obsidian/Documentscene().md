@@ -27,8 +27,8 @@ std::shared_ptr<const Scene> Document::scene() const {
 ## Connections
 - [[dot-at()_6]] - `calls` [INFERRED]
 - [[Document]] - `method` [EXTRACTED]
-- [[Scene_27]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
 - [[document.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_35]] - `references` [EXTRACTED]
+- [[shared_ptr_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_378

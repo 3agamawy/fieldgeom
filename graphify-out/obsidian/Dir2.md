@@ -28,7 +28,7 @@ struct Dir2 {
 ## Connections
 - [[Stretch]] - `references` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[c_9]] - `defines` [EXTRACTED]
+- [[c_10]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[s_2]] - `defines` [EXTRACTED]
 

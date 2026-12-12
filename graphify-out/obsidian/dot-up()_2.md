@@ -24,8 +24,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `calls` [EXTRACTED]
-- [[dot-cut()]] - `calls` [EXTRACTED]
+- [[dot-add()_16]] - `calls` [EXTRACTED]
+- [[dot-cut()_1]] - `calls` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

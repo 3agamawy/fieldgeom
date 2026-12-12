@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Crease]] - code - include/fieldgeom/mesh/export.h
-- [[a_13]] - code - include/fieldgeom/mesh/export.h
-- [[at_30]] - code - include/fieldgeom/mesh/export.h
-- [[b_12]] - code - include/fieldgeom/mesh/export.h
-- [[kind_36]] - code - include/fieldgeom/mesh/export.h
+- [[a_11]] - code - include/fieldgeom/mesh/export.h
+- [[at_32]] - code - include/fieldgeom/mesh/export.h
+- [[b_10]] - code - include/fieldgeom/mesh/export.h
+- [[kind_35]] - code - include/fieldgeom/mesh/export.h
 - [[least_angle]] - code - include/fieldgeom/mesh/export.h
 - [[most_angle]] - code - include/fieldgeom/mesh/export.h
 - [[points_28]] - code - include/fieldgeom/mesh/export.h

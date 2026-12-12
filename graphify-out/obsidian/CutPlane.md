@@ -31,7 +31,7 @@ struct CutPlane {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[direct.h]] - `contains` [EXTRACTED]
 - [[judge()]] - `references` [EXTRACTED]
-- [[normal_5]] - `defines` [EXTRACTED]
+- [[normal_7]] - `defines` [EXTRACTED]
 - [[offset_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

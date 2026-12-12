@@ -29,8 +29,8 @@ in [[engine.cpp]] · [src/api/engine.cpp:114](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()_8]] - `calls` [EXTRACTED]
-- [[dot-range()_3]] - `calls` [EXTRACTED]
+- [[dot-eval()_11]] - `calls` [EXTRACTED]
+- [[dot-range()_4]] - `calls` [EXTRACTED]
 - [[DesignEvaluator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_221

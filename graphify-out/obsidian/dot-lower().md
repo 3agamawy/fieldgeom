@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L154"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:154](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:154)
+in [[compile.cpp]] · [src/compile/compile.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:155)
 
 ```cpp
   Slot lower(NodeId id, const Context& ctx) {
@@ -81,9 +81,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:154](vscode://file/C:/Users/3agam
         out_.tape.push_back({Op::Offset, a.at, 0, world});
         return {static_cast<std::uint32_t>(out_.tape.size() - 1), box};
       }
+      case Kind::Sweep:
+        return sweep(n, ctx);
       case Kind::Profile2D:
       case Kind::Revolve:
-      case Kind::Sweep:
         break;  // validate has rejected these
     }
     return {};
@@ -98,6 +99,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:154](vscode://file/C:/Users/3agam
 - [[dot-lower()]] - `calls` [EXTRACTED]
 - [[dot-negate()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [EXTRACTED]
 - [[dot-transform_of()]] - `calls` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]

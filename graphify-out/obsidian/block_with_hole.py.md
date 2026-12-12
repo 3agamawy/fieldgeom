@@ -65,7 +65,7 @@ The file it writes is tests/data/shape/block_with_hole.shape.json, byte for byte
 ## Connections
 - [[A block with a drilled hole, written in Python and saved as a shape file.…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `imports_from` [EXTRACTED]
-- [[build()_1]] - `contains` [EXTRACTED]
+- [[build()_2]] - `contains` [EXTRACTED]
 - [[shapes.py]] - `imports_from` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 

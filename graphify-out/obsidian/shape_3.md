@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 307"
+community: "Community 199"
 location: "L1436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Community_199
 ---
 
 # Shape
@@ -60,7 +60,7 @@ class Shape:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_6]] - `method` [EXTRACTED]
+- [[dot-__init__()_3]] - `method` [EXTRACTED]
 - [[dot-close()_3]] - `method` [EXTRACTED]
 - [[dot-expected_part()]] - `method` [EXTRACTED]
 - [[A product with a shape its representation and what is placed in it.]] - `rationale_for` [EXTRACTED]
@@ -69,4 +69,4 @@ class Shape:
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_307
+#graphify/code #graphify/EXTRACTED #community/Community_199

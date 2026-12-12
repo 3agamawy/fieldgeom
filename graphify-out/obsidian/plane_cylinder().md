@@ -49,15 +49,15 @@ void plane_cylinder(const Carrier& p, const Carrier& c, const Box3& where,
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_10]] - `references` [EXTRACTED]
+- [[Curve_9]] - `references` [EXTRACTED]
 - [[add_line()]] - `calls` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[meet()]] - `calls` [EXTRACTED]
+- [[meet()_1]] - `calls` [EXTRACTED]
 - [[place()_2]] - `calls` [EXTRACTED]
 - [[unit()_3]] - `calls` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

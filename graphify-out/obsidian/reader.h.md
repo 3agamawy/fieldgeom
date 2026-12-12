@@ -90,7 +90,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
@@ -102,6 +102,6 @@ Opening comment:
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_view_44]] - `imports` [EXTRACTED]
+- [[string_view_45]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

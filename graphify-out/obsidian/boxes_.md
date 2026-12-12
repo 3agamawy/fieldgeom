@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 221"
-location: "L123"
+community: "Community 14"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_14
 ---
 
 # boxes_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:123)
+in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:125](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:125)
 
 ```cpp
-  bool boxes_;
+  std::vector<Box3> boxes_;   // by move: a box that contains what the tool sweeps on that move
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DesignEvaluator]] - `defines` [EXTRACTED]
+- [[Swept]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_14

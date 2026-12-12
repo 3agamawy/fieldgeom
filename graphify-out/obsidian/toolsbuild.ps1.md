@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Community 9"
+community: "Community 36"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_36
 ---
 
 # tools/build.ps1
@@ -188,4 +188,4 @@ Recent commits:
 - [[P1 criterion 11 a clean build on MSVC and clang-cl]] - `implements` [INFERRED]
 - [[T8 toolsbuild.ps1 is the entry point on Windows]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_36

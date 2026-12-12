@@ -30,7 +30,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cut()_1]] - `calls` [EXTRACTED]
+- [[dot-cut()_2]] - `calls` [EXTRACTED]
 - [[Cubic_1]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]

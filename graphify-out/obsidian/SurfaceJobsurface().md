@@ -24,7 +24,7 @@ const mesh::Surface& SurfaceJob::surface() const {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_30]] - `references` [EXTRACTED]
+- [[Surface_29]] - `references` [EXTRACTED]
 - [[SurfaceJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 

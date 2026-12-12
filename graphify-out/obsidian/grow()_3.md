@@ -31,9 +31,9 @@ void grow(Extent& e, Vec3 p) {
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `references` [EXTRACTED]
+- [[Extent_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[extent_of()]] - `calls` [EXTRACTED]
+- [[extent_of()_1]] - `calls` [EXTRACTED]
 - [[merge()_1]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 

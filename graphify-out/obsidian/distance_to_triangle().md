@@ -72,6 +72,6 @@ double distance_to_triangle(const Vec3& p, const Vec3& a, const Vec3& b, const V
 - [[Vec3]] - `references` [EXTRACTED]
 - [[compare.cpp]] - `contains` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

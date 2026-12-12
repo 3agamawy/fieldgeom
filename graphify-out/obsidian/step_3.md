@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/witness.cpp"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 14"
-location: "L24"
+community: "Community 159"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_159
 ---
 
 # step
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.cpp]] · [src/view/witness.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:24)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:34)
 
 ```cpp
-  std::size_t cell = 0;  // index into the list of cells that is being filled
-  Step step = Step::Move;
+  std::uint32_t step;  // whose face is meant when the edge is nearest, and its number
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seeker]] - `defines` [EXTRACTED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_159

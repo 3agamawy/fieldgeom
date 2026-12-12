@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 160 lines
+File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 175 lines
 
 Recent commits:
 
+- 2026-12-11 · `203cdb1b1` · Phase 2, first milestone: the first cut, stock states, frames, and limits of memory and time
 - 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
@@ -34,7 +35,7 @@ Opening comment:
 // immutable: an edit of the graph compiles a new one.
 ```
 
-> [!abstract]- Full source (160 lines)
+> [!abstract]- Full source (175 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -58,6 +59,7 @@ Opening comment:
 > #include "fieldgeom/core/vec.h"
 > #include "fieldgeom/graph/graph.h"
 > #include "fieldgeom/prim/primitive.h"
+> #include "fieldgeom/sweep/sweep.h"
 >
 > namespace fg::brep {
 > class FaceSet;
@@ -102,13 +104,19 @@ Opening comment:
 >   LeafKind kind = LeafKind::Sphere;
 >   Placement place;
 >   prim::Params params{};       // primitives: the sizes, in the leaf's own frame
->   std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets
+>   std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets. Sweep: into sweeps
 >   graph::NodeId source;        // the node this leaf came from, for identity
 >   std::uint32_t instance = 0;  // index into Program::instances
 >   Box3 bounds;                 // a world box that contains the leaf's surface
 >   // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
 >   std::shared_ptr<const std::vector<FaceFrom>> from;
 > };
+> // A Sweep leaf numbers its faces by the move and by the stage of the tool that the answer comes
+> // from: face = stage * kSweepMoves + move. A face number has 32 bits, so a tool may have
+> // kSweepStages stages at most. compile() refuses a sweep with more moves or more stages.
+> inline constexpr std::uint32_t kSweepMoves = std::uint32_t{1} << PatchId::kOpBits;
+> inline constexpr std::uint32_t kSweepStages = std::uint32_t{1} << (32 - PatchId::kOpBits);
+>
 > // What face number `face` of the leaf is called in a result.
 > inline FaceFrom named(const Leaf& leaf, std::uint32_t face) {
 >   if (leaf.from != nullptr && face < leaf.from->size()) return (*leaf.from)[face];
@@ -120,6 +128,11 @@ Opening comment:
 > // first (`from`). compile() has refused whatever does not fit the record, so nothing is cut off
 > // here. A leaf that names no face (far from every face of an imported solid) gives kNoFace.
 > inline PatchId patch_of(const Leaf& leaf, std::uint32_t face) {
+>   // A surface that a move of a tool made: the move, the stage of the tool, and which sweep of the
+>   // program it is. The zone of the tool is the role of that stage (sweep::Stage::role).
+>   if (leaf.kind == LeafKind::Sweep) {
+>     return PatchId(SurfaceRole::SweptCut, face % kSweepMoves, face / kSweepMoves, leaf.resource);
+>   }
 >   const bool designed =
 >       leaf.kind != LeafKind::FaceSet || (leaf.from != nullptr && face < leaf.from->size());
 >   const FaceFrom from = named(leaf, face);
@@ -149,6 +162,7 @@ Opening comment:
 >   std::vector<Leaf> leaves;
 >   std::vector<Instr> tape;  // postfix order: the last instruction is the root
 >   std::vector<std::shared_ptr<const brep::FaceSet>> face_sets;
+>   std::vector<std::shared_ptr<const sweep::Swept>> sweeps;  // by Leaf::resource of a Sweep leaf
 >   std::vector<InstanceInfo> instances;
 >   DistanceClass root_class;
 >   Box3 bounds;  // a world box that contains the whole shape, infinite when it has no end
@@ -180,6 +194,8 @@ Opening comment:
 >
 > // Where the imported solids come from: the blob a FaceSet node names by its content hash.
 > using Resources = std::function<std::shared_ptr<const brep::FaceSet>(const graph::ResourceId&)>;
+> // The same for the swept solids that Sweep nodes name.
+> using Sweeps = std::function<std::shared_ptr<const sweep::Swept>(const graph::ResourceId&)>;
 >
 > struct Compiled {
 >   std::shared_ptr<const Program> program;  // null when there are errors
@@ -193,7 +209,7 @@ Opening comment:
 > // a face that an edit did not touch stays the same bit for bit, in every placement of an
 > // assembly. Empty: numbered from nothing, in the order the graph is walked.
 > Compiled compile(const graph::Graph& graph, graph::NodeId root, const Resources& resources = {},
->                  std::span<const InstanceInfo> placements = {});
+>                  std::span<const InstanceInfo> placements = {}, const Sweeps& sweeps = {});
 >
 > }  // namespace fg::compile
 > ```
@@ -209,11 +225,12 @@ Opening comment:
 - [[LeafKind]] - `contains` [EXTRACTED]
 - [[LeafRange]] - `contains` [EXTRACTED]
 - [[LeafSample]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Op_1]] - `contains` [EXTRACTED]
 - [[Placement]] - `contains` [EXTRACTED]
 - [[Program]] - `contains` [EXTRACTED]
 - [[Resources]] - `contains` [EXTRACTED]
+- [[Sweeps_1]] - `contains` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[cells.h]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
@@ -241,6 +258,7 @@ Opening comment:
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[field_apart_test.cpp]] - `imports` [EXTRACTED]
+- [[frames.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
@@ -259,12 +277,16 @@ Opening comment:
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
 - [[spans.h]] - `imports` [EXTRACTED]
+- [[stock.h]] - `imports` [EXTRACTED]
+- [[stock_test.cpp]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
+- [[sweep.h]] - `imports` [EXTRACTED]
+- [[sweep_test.cpp]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[view_test.cpp]] - `imports` [EXTRACTED]
 - [[witness.h]] - `imports` [EXTRACTED]
 

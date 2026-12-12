@@ -29,7 +29,7 @@ std::shared_ptr<Document> open(const std::string& file) {
 ## Connections
 - [[Document]] - `references` [EXTRACTED]
 - [[edit_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_47]] - `references` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[shared_ptr_17]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

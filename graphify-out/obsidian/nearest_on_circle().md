@@ -60,7 +60,7 @@ Nearest nearest_on_circle(const Stretch& st, const IVec3& p) {
 - [[from_frame()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()_1]] - `calls` [EXTRACTED]
-- [[nearest_on()_1]] - `calls` [EXTRACTED]
+- [[nearest_on()]] - `calls` [EXTRACTED]
 - [[offer_ends()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]

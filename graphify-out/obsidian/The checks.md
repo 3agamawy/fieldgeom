@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 280"
+community: "Community 84"
 location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_84
 ---
 
 # The checks
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
+> [!quote] [[FREEFORM_2|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
 > **The checks**
 >
 > - **Sheets against brute force:** 24,000 points on 60 freeform sheets. No answer is more than 1.5e-12
@@ -50,4 +50,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:69](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_84

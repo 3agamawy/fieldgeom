@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 20"
-location: "L113"
+community: "Community 232"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_232
 ---
 
 # face
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:113)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:155](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:155)
 
 ```cpp
-  std::uint32_t face = 0;  // the face of the piece that lies on the surface
+  std::uint32_t part = 0;   // index into ImportResult::parts
+  std::uint32_t solid = 0;  // index into the part's Model::solids
+  std::uint32_t face = 0;   // index into the part's Model::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side_2]] - `defines` [EXTRACTED]
+- [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_232

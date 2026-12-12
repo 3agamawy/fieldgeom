@@ -22,7 +22,7 @@ enum class Recognition : std::uint8_t { Recognized, Ambiguous, Unsupported };
 <!-- context:end -->
 
 ## Connections
-- [[Ambiguous_1]] - `case_of` [EXTRACTED]
+- [[Ambiguous_2]] - `case_of` [EXTRACTED]
 - [[Made_1]] - `references` [EXTRACTED]
 - [[Recognized_2]] - `case_of` [EXTRACTED]
 - [[RoundFeature]] - `references` [EXTRACTED]

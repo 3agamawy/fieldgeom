@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/browser.mjs"
 type: "code"
-community: "Community 444"
+community: "Community 112"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_444
+  - community/Community_112
 ---
 
 # cutDone()
@@ -24,8 +24,8 @@ const cutDone = async () => { await pause(120); await until(`!${has('computing t
 
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
-- [[has()_3]] - `calls` [EXTRACTED]
-- [[pause()_1]] - `calls` [EXTRACTED]
+- [[has()]] - `calls` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
 - [[until()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_444
+#graphify/code #graphify/EXTRACTED #community/Community_112

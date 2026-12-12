@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/mesh/export.h"
 type: "code"
-community: "Community 40"
-location: "L96"
+community: "Community 428"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_428
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:96)
+in [[export.h]] · [include/fieldgeom/mesh/export.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:121)
 
 ```cpp
-  DatumKind kind = DatumKind::Point;
+  CreaseKind kind = CreaseKind::Smooth;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `defines` [EXTRACTED]
+- [[Crease]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_428

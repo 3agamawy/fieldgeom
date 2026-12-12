@@ -244,7 +244,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[basis()_1]] - `contains` [EXTRACTED]
+- [[basis()_2]] - `contains` [EXTRACTED]
 - [[brepcurvature.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[curvature()_1]] - `contains` [EXTRACTED]

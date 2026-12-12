@@ -1,12 +1,12 @@
 ---
-source_file: "bench/surface_paths.cpp"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 387"
-location: "L315"
+community: "Community 364"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_387
+  - community/Community_364
 ---
 
 # print()
@@ -14,23 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:315)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:188](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:188)
 
 ```cpp
-void print(const char* path, const Tally& t) {
-  std::printf(
-      "    %-9s open %llu, closed %llu, astray %llu, through %llu | shown as certain %llu "
-      "(wrong %llu), not proven %llu, nothing claimed %llu\n",
-      path, static_cast<unsigned long long>(t.open), static_cast<unsigned long long>(t.closed),
-      static_cast<unsigned long long>(t.astray), static_cast<unsigned long long>(t.through),
-      static_cast<unsigned long long>(t.shown), static_cast<unsigned long long>(t.shown_wrong),
-      static_cast<unsigned long long>(t.not_proven), static_cast<unsigned long long>(t.no_claim));
+void print(const std::string& name, const Surface& s) {
+  std::cout << "[ surface  ] " << name << ": " << s.triangles.size() / 3 << " triangles, "
+            << s.points.size() << " corners, tolerance " << s.tolerance << " mm, " << s.probed
+            << " points probed, farthest " << s.farthest << " mm, smallest cell " << s.smallest_cell
+            << " mm, suspect " << s.suspect << "\n";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_1]] - `references` [EXTRACTED]
-- [[surface_paths.cpp]] - `contains` [EXTRACTED]
+- [[Surface_25]] - `references` [EXTRACTED]
+- [[mesh_test.cpp]] - `contains` [EXTRACTED]
+- [[string_101]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_387
+#graphify/code #graphify/EXTRACTED #community/Community_364

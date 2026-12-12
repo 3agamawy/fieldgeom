@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/gpu.ts"
 type: "code"
-community: "Community 240"
+community: "Community 248"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_248
 ---
 
 # memoryLine()
@@ -33,4 +33,4 @@ export function memoryLine(m: MemoryUse | undefined): string {
 - [[gpu.ts]] - `contains` [EXTRACTED]
 - [[megabytes()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_248

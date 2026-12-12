@@ -27,11 +27,11 @@ std::string box_text(const brep::Extent& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `references` [EXTRACTED]
+- [[Extent_1]] - `references` [EXTRACTED]
 - [[num()]] - `calls` [EXTRACTED]
 - [[point()_3]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_118]] - `references` [EXTRACTED]
+- [[string_126]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

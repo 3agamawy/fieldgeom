@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp) · 449 lines
+File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp) · 458 lines
 
 Recent commits:
 
+- 2026-12-11 · `203cdb1b1` · Phase 2, first milestone: the first cut, stock states, frames, and limits of memory and time
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
@@ -29,7 +30,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (449 lines)
+> [!abstract]- Full source (458 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/graph/graph.h"
@@ -55,7 +56,7 @@ Opening comment:
 >     {"torus", 0, 0, 2, true},      {"profile2d", 0, 0, 0, false},    {"revolve", 1, 1, 0, false},
 >     {"face_set", 0, 0, 1, true},   {"transform", 1, 1, -1, true},    {"scale", 1, 1, 1, true},
 >     {"union", 1, -1, 0, true},     {"intersection", 1, -1, 0, true}, {"difference", 2, -1, 0, true},
->     {"complement", 1, 1, 0, true}, {"offset", 1, 1, 1, true},        {"sweep", 0, 0, 0, false},
+>     {"complement", 1, 1, 0, true}, {"offset", 1, 1, 1, true},        {"sweep", 0, 0, 0, true},
 > };
 > const KindInfo& info(Kind k) { return kInfo[static_cast<int>(k)]; }
 >
@@ -126,7 +127,7 @@ Opening comment:
 >                           "The shape cannot be built."));
 >     }
 >   }
->   const std::size_t resources = n.kind == Kind::FaceSet ? 1 : 0;
+>   const std::size_t resources = (n.kind == Kind::FaceSet || n.kind == Kind::Sweep) ? 1 : 0;
 >   if (n.resources.size() != resources) {
 >     out.push_back(error(n, "graph.resources",
 >                         who + ": takes " + std::to_string(resources) + " resource(s), but has " +
@@ -196,9 +197,12 @@ Opening comment:
 >       }
 >       case Kind::Offset:
 >         return offset(input(n, 0), g_.value(n.args[0]));
+>       case Kind::Sweep:
+>         // Outside, the least distance over the moves is the distance. Inside it is the depth in
+>         // the tool at one place, which the swept solid may exceed.
+>         return {DistanceKind::Exact, DistanceKind::LowerBound, 1.0, true};
 >       case Kind::Profile2D:
 >       case Kind::Revolve:
->       case Kind::Sweep:
 >         break;
 >     }
 >     return no_promise();
@@ -263,6 +267,12 @@ Opening comment:
 >                   std::initializer_list<Scalar> args, std::string_view name) {
 >   return add(kind, std::span<const NodeId>(inputs.begin(), inputs.size()),
 >              std::span<const Scalar>(args.begin(), args.size()), name);
+> }
+>
+> NodeId Graph::add_sweep(const ResourceId& swept, std::string_view name) {
+>   const NodeId id = add(Kind::Sweep, {}, {}, name);
+>   nodes_.back().resources.push_back(swept);
+>   return id;
 > }
 >
 > NodeId Graph::add_face_set(const ResourceId& solid, bool exact, std::string_view name) {
@@ -489,6 +499,7 @@ Opening comment:
 - [[Graphadd()]] - `contains` [EXTRACTED]
 - [[Graphadd_face_set()]] - `contains` [EXTRACTED]
 - [[Graphadd_param()]] - `contains` [EXTRACTED]
+- [[Graphadd_sweep()]] - `contains` [EXTRACTED]
 - [[Graphcheck_nodes()]] - `contains` [EXTRACTED]
 - [[Graphclassify()]] - `contains` [EXTRACTED]
 - [[Graphfind()]] - `contains` [EXTRACTED]
@@ -500,6 +511,7 @@ Opening comment:
 - [[Graphwith_param()]] - `contains` [EXTRACTED]
 - [[Graphwithout_node()]] - `contains` [EXTRACTED]
 - [[KindInfo]] - `contains` [EXTRACTED]
+- [[Limits]] - `imports` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[check_node()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -509,8 +521,7 @@ Opening comment:
 - [[info()]] - `contains` [EXTRACTED]
 - [[is_boolean()]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `contains` [EXTRACTED]
-- [[limits_1]] - `imports` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[no_promise()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

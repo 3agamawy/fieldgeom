@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 17
 ---
 
 # Community 251
 
-**Members:** 9 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ReaderFuzz]] - code
-- [[TEST()_18]] - code - tests/reader_fuzz_test.cpp
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
-- [[below()]] - code - tests/reader_fuzz_test.cpp
-- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
-- [[mt19937_64_7]] - code
-- [[read_file()_5]] - code - tests/reader_fuzz_test.cpp
-- [[size_t_35]] - code
-- [[string_68]] - code
+- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-linear()_2]] - code - include/fieldgeom/core/ivec.h
+- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[Link]] - code - include/fieldgeom/process/frames.h
+- [[Placement]] - code - include/fieldgeom/compile/program.h
+- [[back]] - code - include/fieldgeom/compile/program.h
+- [[c_6]] - code - include/fieldgeom/core/ivec.h
+- [[g_4]] - code - include/fieldgeom/compile/program.h
+- [[identity]] - code - include/fieldgeom/compile/program.h
+- [[m_3]] - code - include/fieldgeom/core/ivec.h
+- [[map_17]] - code - include/fieldgeom/process/frames.h
+- [[stretch_2]] - code - include/fieldgeom/compile/program.h
+- [[stretch_3]] - code - include/fieldgeom/process/frames.h
+- [[then()]] - code - include/fieldgeom/core/ivec.h
+- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[to_local_1]] - code - include/fieldgeom/compile/program.h
+- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,11 +40,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 129]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 185]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 444]]
+- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 
 ## Top bridge nodes
-- [[TEST()_18]] - degree 6, connects to 2 communities
-- [[corrupt()]] - degree 5, connects to 1 community
-- [[below()]] - degree 4, connects to 1 community
-- [[read_file()_5]] - degree 3, connects to 1 community
+- [[IAffine]] - degree 18, connects to 6 communities
+- [[world_to_frame()]] - degree 7, connects to 5 communities
+- [[dot-apply()_1]] - degree 6, connects to 4 communities
+- [[Placement]] - degree 9, connects to 3 communities
+- [[then()]] - degree 5, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 52"
-location: "L101"
+community: "Community 439"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_439
 ---
 
 # origin
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:101)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:68)
 
 ```cpp
-    Inst map = kNoInst;         // its REPRESENTATION_MAP
-    Inst mapped_rep = kNoInst;  // the representation it places
-    Inst origin = kNoInst;
+  Vec3 origin;  // the middle of pixel (0, 0)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Mapped]] - `defines` [EXTRACTED]
+- [[Plane]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_439

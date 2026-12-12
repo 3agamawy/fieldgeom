@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 25"
 location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_25
 ---
 
 # .deepen()
@@ -63,7 +63,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:259](vscode://file/C:/Users/3agam
 ## Connections
 - [[dot-along()_2]] - `calls` [EXTRACTED]
 - [[dot-face()_1]] - `calls` [EXTRACTED]
-- [[dot-find()_6]] - `calls` [EXTRACTED]
+- [[dot-find()_7]] - `calls` [EXTRACTED]
 - [[dot-is()_1]] - `calls` [EXTRACTED]
 - [[dot-rounded()]] - `calls` [EXTRACTED]
 - [[dot-same()]] - `calls` [EXTRACTED]
@@ -71,6 +71,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:259](vscode://file/C:/Users/3agam
 - [[dot-turned()]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[vector_95]] - `references` [EXTRACTED]
+- [[vector_83]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_25

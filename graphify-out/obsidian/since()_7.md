@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 65"
-location: "L37"
+community: "Community 313"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_313
 ---
 
 # since()
@@ -14,21 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:37)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:52)
 
-```text
-inline double since(Clock::time_point from) {
+```cpp
+double since(Clock::time_point from) {
   return std::chrono::duration<double>(Clock::now() - from).count();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-evaluate()_2]] - `calls` [EXTRACTED]
-- [[dot-make()_1]] - `calls` [EXTRACTED]
-- [[dot-operator=()_5]] - `calls` [EXTRACTED]
-- [[dot-score()_1]] - `calls` [EXTRACTED]
-- [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[dot-compare()]] - `calls` [EXTRACTED]
+- [[Direct]] - `calls` [EXTRACTED]
+- [[Mesh]] - `calls` [EXTRACTED]
+- [[Points_1]] - `calls` [EXTRACTED]
+- [[plate()_1]] - `calls` [EXTRACTED]
+- [[spring()]] - `calls` [EXTRACTED]
+- [[surface_paths.cpp]] - `contains` [EXTRACTED]
 - [[time_point_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_313

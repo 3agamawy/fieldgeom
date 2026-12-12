@@ -30,7 +30,7 @@ struct Golden {
 <!-- context:end -->
 
 ## Connections
-- [[file_1]] - `defines` [EXTRACTED]
+- [[file_2]] - `defines` [EXTRACTED]
 - [[glibc_hash]] - `defines` [EXTRACTED]
 - [[hash_2]] - `defines` [EXTRACTED]
 - [[surface_golden_test.cpp]] - `contains` [EXTRACTED]

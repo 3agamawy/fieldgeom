@@ -42,7 +42,7 @@ bool common_point(const Carrier& a, const Carrier& b, const Carrier& c, Vec3& p)
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
 - [[value()]] - `calls` [EXTRACTED]

@@ -17,20 +17,20 @@ Where its members come from:
 - [[dot-Level()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[Level]] - code - include/fieldgeom/brep/brick_tree.h
 - [[Place_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[block_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[cells_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_26]] - code - include/fieldgeom/brep/brick_tree.h
+- [[block_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[cells_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_24]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[level_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_9]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[use0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_21]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_20]] - code - include/fieldgeom/brep/brick_tree.h
 - [[y_18]] - code - include/fieldgeom/brep/brick_tree.h
-- [[z_20]] - code - include/fieldgeom/brep/brick_tree.h
+- [[z_21]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 66]]
 - 4 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 228]]
 
 ## Top bridge nodes
 - [[Level]] - degree 17, connects to 3 communities

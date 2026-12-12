@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties; since Phase 1.5 the curvature of the one face that wins at a point (`curvature.h`, step #10) | cache |
+> | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties; since Phase 1.5 the curvature of the one face that wins at a point (`curvature.h`, step #10); since Phase 2 the certified height search of C1 (`highest_point`) | cache |
 
 Open in VS Code: [docs/ARCHITECTURE.md:100](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:100)
 <!-- context:end -->

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "include/fieldgeom/mesh/export.h"
 type: "code"
-community: "Community 399"
-location: "L158"
+community: "Community 402"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_399
+  - community/Community_402
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:158](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:158)
+in [[export.h]] · [include/fieldgeom/mesh/export.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:129)
 
 ```cpp
-  std::uint32_t points = 0;
+  std::vector<CreasePoint> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceReach]] - `defines` [EXTRACTED]
+- [[Creases]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_399
+#graphify/code #graphify/EXTRACTED #community/Community_402

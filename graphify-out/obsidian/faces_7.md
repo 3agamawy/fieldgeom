@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 232"
-location: "L102"
+community: "Community 235"
+location: "L1058"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_235
 ---
 
 # faces
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:102)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1058](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1058)
 
 ```cpp
-  // A shape file only. Null for an import.
-  std::shared_ptr<const DesignFaces> faces;
+  std::vector<FaceT<double>> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_235

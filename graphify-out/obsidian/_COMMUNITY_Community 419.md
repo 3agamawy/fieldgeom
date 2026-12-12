@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 419
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -23,6 +23,7 @@ Where its members come from:
 - [[not_cut]] - code - tests/view_test.cpp
 - [[on_cut_1]] - code - tests/view_test.cpp
 - [[pixels_2]] - code - tests/view_test.cpp
+- [[uint64_t_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 412]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 412]]
+- 1 edge to [[_COMMUNITY_Community 413]]
 
 ## Top bridge nodes
-- [[CutCounts]] - degree 11, connects to 3 communities
+- [[CutCounts]] - degree 11, connects to 2 communities
+- [[uint64_t_58]] - degree 3, connects to 2 communities

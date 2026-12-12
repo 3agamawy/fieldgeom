@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/view/spans.cpp"
 type: "code"
-community: "Community 157"
-location: "L307"
+community: "Community 249"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_249
 ---
 
 # .add()
@@ -14,30 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:307](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:307)
+in [[spans.cpp]] · [src/view/spans.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/spans.cpp:23)
 
 ```cpp
-    void add(std::uint32_t vertex, const Vec3& x, const Vec3& normal, std::uint32_t name,
-             std::uint32_t by) {
-      std::vector<std::size_t>& here = at[vertex];
-      auto same = std::find_if(here.begin(), here.end(),
-                               [&](std::size_t i) { return norm(all[i].x - x) < brick::kSame; });
-      if (same == here.end()) {
-        here.push_back(all.size());
-        all.push_back({x, normal, name, {}});
-        same = here.end() - 1;
-      }
-      if (by != kNoIndex) {
-        all[*same].by.push_back(by);
-      }
+  void add(double from, double to) {
+    if (!(from < to)) return;
+    if (n > 0 && from <= b[n - 1]) {
+      b[n - 1] = std::max(b[n - 1], to);
+      return;
     }
+    if (n == kMost) {
+      sure = false;
+      return;
+    }
+    a[n] = from;
+    b[n] = to;
+    ++n;
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Points]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[Set]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_249

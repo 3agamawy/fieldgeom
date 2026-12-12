@@ -47,7 +47,7 @@ class Job {
 - [[dot-job()]] - `references` [EXTRACTED]
 - [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-progress()]] - `method` [EXTRACTED]
-- [[dot-state()_2]] - `references` [INFERRED]
+- [[dot-state()_3]] - `references` [INFERRED]
 - [[dot-wait()]] - `method` [EXTRACTED]
 - [[Core]] - `references` [EXTRACTED]
 - [[DfmJob]] - `inherits` [EXTRACTED]

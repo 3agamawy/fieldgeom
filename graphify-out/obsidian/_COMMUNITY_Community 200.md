@@ -21,12 +21,12 @@ Where its members come from:
 - [[CardEvaluator]] - code - src/api/gpu_evaluator.h
 - [[GpuEvaluatoruse()]] - code - src/api/gpu_evaluator.cpp
 - [[GpuUse_5]] - code
-- [[Scene_17]] - code
 - [[Scene_18]] - code
-- [[shared_ptr_17]] - code
-- [[since()_1]] - code - src/api/formula_evaluator.cpp
+- [[Scene_19]] - code
+- [[shared_ptr_22]] - code
+- [[since()_4]] - code - src/api/formula_evaluator.cpp
 - [[string_51]] - code
-- [[time_point_3]] - code
+- [[time_point_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,12 +38,13 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 352]]
 - 3 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_Community 294]]
 - 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 142]]
 - 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 250]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 207]]
@@ -54,4 +55,4 @@ SORT file.name ASC
 - [[dot-get()_3]] - degree 9, connects to 5 communities
 - [[dot-create()_1]] - degree 9, connects to 4 communities
 - [[dot-load()_1]] - degree 5, connects to 4 communities
-- [[since()_1]] - degree 4, connects to 2 communities
+- [[since()_4]] - degree 4, connects to 2 communities

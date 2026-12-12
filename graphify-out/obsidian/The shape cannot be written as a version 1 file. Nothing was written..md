@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "rationale"
-community: "Community 47"
+community: "Community 377"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # The shape cannot be written as a version 1 file. Nothing was written.
@@ -24,4 +24,4 @@ From [[shapes.py|python/fieldgeom/shapes.py]] · [python/fieldgeom/shapes.py:56]
 ## Connections
 - [[ShapeError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_47
+#graphify/rationale #graphify/EXTRACTED #community/Community_377

@@ -44,10 +44,10 @@ struct DfmJob::Impl final : Job::Core {
 - [[DfmRequest_3]] - `references` [EXTRACTED]
 - [[Scene_40]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[request_3]] - `defines` [EXTRACTED]
-- [[result_8]] - `defines` [EXTRACTED]
+- [[request_2]] - `defines` [EXTRACTED]
+- [[result_7]] - `defines` [EXTRACTED]
 - [[scene_41]] - `defines` [EXTRACTED]
-- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[shared_ptr_57]] - `references` [EXTRACTED]
 - [[threads_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

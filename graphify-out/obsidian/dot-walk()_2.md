@@ -111,7 +111,7 @@ tags:
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchTracer]] - `method` [EXTRACTED]
 - [[Sample_2]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

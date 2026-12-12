@@ -16,28 +16,28 @@ Where its members come from:
 ## Members
 - [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - code
 - [[AlongAFaceAndNonsense]] - code
-- [[Arc_1]] - code - src/brep/trim.cpp
-- [[Formula_9]] - code - tests/ray_test.cpp
+- [[Arc_3]] - code - src/brep/trim.cpp
+- [[Formula_10]] - code - tests/ray_test.cpp
 - [[Kind_1]] - code - src/brep/trim.cpp
 - [[Known]] - code - tests/ray_test.cpp
-- [[Ray_4]] - code - src/brep/trim.cpp
+- [[Ray_3]] - code - src/brep/trim.cpp
 - [[Rim_1]] - code - src/brep/trim.cpp
 - [[Ruling]] - code - src/brep/trim.cpp
-- [[Scene_24]] - code
+- [[Scene_25]] - code
 - [[StartsInsideAndInAHollow]] - code
-- [[TEST()_25]] - code - tests/ray_test.cpp
+- [[TEST()_28]] - code - tests/ray_test.cpp
 - [[Tube_2]] - code - src/brep/trim.cpp
-- [[box()_1]] - code - tests/ray_test.cpp
+- [[box()]] - code - tests/ray_test.cpp
 - [[centre_6]] - code - tests/ray_test.cpp
-- [[file_2]] - code - tests/ray_test.cpp
-- [[formula_10]] - code - tests/ray_test.cpp
+- [[file_3]] - code - tests/ray_test.cpp
+- [[formula_11]] - code - tests/ray_test.cpp
 - [[known()]] - code - tests/ray_test.cpp
 - [[load()_1]] - code - tests/ray_test.cpp
-- [[normal_7]] - code - tests/brep_support.h
-- [[reach_7]] - code - tests/ray_test.cpp
-- [[shared_ptr_26]] - code
-- [[string_90]] - code
-- [[vector_99]] - code
+- [[ray_test.cpp]] - code - tests/ray_test.cpp
+- [[reach_6]] - code - tests/ray_test.cpp
+- [[shared_ptr_32]] - code
+- [[string_89]] - code
+- [[vector_104]] - code
 - [[walk()_1]] - code - tests/ray_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -48,14 +48,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 237]]
+- 3 edges to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 237]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[Known]] - degree 8, connects to 2 communities
-- [[box()_1]] - degree 4, connects to 2 communities
-- [[walk()_1]] - degree 4, connects to 2 communities
-- [[TEST()_25]] - degree 11, connects to 1 community
+- [[ray_test.cpp]] - degree 17, connects to 3 communities
+- [[TEST()_28]] - degree 11, connects to 1 community
+- [[Known]] - degree 8, connects to 1 community
 - [[Kind_1]] - degree 6, connects to 1 community
+- [[box()]] - degree 4, connects to 1 community

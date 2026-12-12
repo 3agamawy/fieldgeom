@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 141"
+community: "Community 278"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_278
 ---
 
 # EditedRound
@@ -48,21 +48,21 @@ struct EditedRound {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[below]] - `defines` [EXTRACTED]
 - [[edit.h]] - `contains` [EXTRACTED]
-- [[feature_2]] - `defines` [EXTRACTED]
-- [[first_1]] - `defines` [EXTRACTED]
+- [[feature_4]] - `defines` [EXTRACTED]
+- [[first_10]] - `defines` [EXTRACTED]
 - [[imported]] - `defines` [EXTRACTED]
-- [[last]] - `defines` [EXTRACTED]
+- [[last_1]] - `defines` [EXTRACTED]
 - [[maker_leaves]] - `defines` [EXTRACTED]
-- [[makers]] - `defines` [EXTRACTED]
+- [[makers_1]] - `defines` [EXTRACTED]
 - [[over]] - `defines` [EXTRACTED]
 - [[pieces()]] - `references` [EXTRACTED]
 - [[plug_leaves]] - `defines` [EXTRACTED]
-- [[plugs]] - `defines` [EXTRACTED]
-- [[radius]] - `defines` [EXTRACTED]
+- [[plugs_1]] - `defines` [EXTRACTED]
+- [[radius_5]] - `defines` [EXTRACTED]
 - [[removed]] - `defines` [EXTRACTED]
 - [[shift]] - `defines` [EXTRACTED]
-- [[solid_4]] - `defines` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
-- [[with]] - `defines` [EXTRACTED]
+- [[solid_8]] - `defines` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
+- [[with_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_278

@@ -35,7 +35,7 @@ std::string_view recognition_name(Recognition r) {
 - [[Recognition]] - `references` [EXTRACTED]
 - [[plan_edit()]] - `calls` [INFERRED]
 - [[recognise.cpp]] - `contains` [EXTRACTED]
-- [[string_view_27]] - `references` [EXTRACTED]
+- [[string_view_26]] - `references` [EXTRACTED]
 - [[write_members()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_306

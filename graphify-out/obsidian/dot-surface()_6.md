@@ -31,7 +31,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_20]] - `calls` [EXTRACTED]
+- [[dot-add()_22]] - `calls` [EXTRACTED]
 - [[dot-begin()_1]] - `calls` [EXTRACTED]
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [INFERRED]
@@ -41,6 +41,6 @@ tags:
 - [[impl_]] - `method` [EXTRACTED]
 - [[number()_2]] - `calls` [EXTRACTED]
 - [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

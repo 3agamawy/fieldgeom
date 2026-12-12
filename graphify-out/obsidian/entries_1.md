@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 66"
-location: "L40"
+community: "Community 235"
+location: "L1066"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_235
 ---
 
 # entries
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:40)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1066](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1066)
 
 ```cpp
-  double eps;  // the rounding of float64 on a solid of this size
-  u32 entries;
+  std::vector<u32> entries;  // the uses that a cell may list
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plan]] - `defines` [EXTRACTED]
+- [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_235

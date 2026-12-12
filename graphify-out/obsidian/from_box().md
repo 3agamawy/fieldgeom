@@ -31,7 +31,7 @@ FG_HD float from_box(const Placed& s, const double* q) {
 
 ## Connections
 - [[FG_HD_4]] - `references` [EXTRACTED]
-- [[Placed_2]] - `references` [EXTRACTED]
+- [[Placed_3]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[score_pose()]] - `calls` [INFERRED]

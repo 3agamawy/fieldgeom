@@ -25,8 +25,8 @@ std::string read(const std::string& folder, const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_45]] - `calls` [EXTRACTED]
+- [[TEST()_49]] - `calls` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
-- [[string_128]] - `references` [EXTRACTED]
+- [[string_134]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

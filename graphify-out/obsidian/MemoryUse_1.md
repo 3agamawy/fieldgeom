@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/gpu.ts"
 type: "code"
-community: "Community 240"
+community: "Community 248"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_248
 ---
 
 # MemoryUse
@@ -28,4 +28,4 @@ export interface MemoryUse { used: number; allowed: number; from: string }
 - [[data.ts]] - `imports` [EXTRACTED]
 - [[gpu.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_248

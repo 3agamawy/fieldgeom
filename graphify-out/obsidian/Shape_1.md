@@ -32,9 +32,9 @@ tags:
 - [[Formula]] - `contains` [EXTRACTED]
 - [[at_19]] - `defines` [EXTRACTED]
 - [[k_4]] - `defines` [EXTRACTED]
-- [[kind_20]] - `defines` [EXTRACTED]
+- [[kind_19]] - `defines` [EXTRACTED]
 - [[round_3]] - `defines` [EXTRACTED]
 - [[turn_5]] - `defines` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

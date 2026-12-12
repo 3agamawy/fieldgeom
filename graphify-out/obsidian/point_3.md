@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 130"
-location: "L30"
+community: "Community 138"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_138
 ---
 
 # point
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:30)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:56)
 
 ```cpp
-  Vec3 point;                // within point_error of a nearest point of the surface
+  Vec3 point;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Closest]] - `defines` [EXTRACTED]
+- [[Witness]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_138

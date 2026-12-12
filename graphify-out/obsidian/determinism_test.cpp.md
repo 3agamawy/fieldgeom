@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 344"
+community: "Community 228"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_228
 ---
 
 # determinism_test.cpp
@@ -291,8 +291,8 @@ Opening comment:
 ## Connections
 - [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - `references` [INFERRED]
 - [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - `rationale_for` [INFERRED]
-- [[Memory_5]] - `imports` [EXTRACTED]
-- [[TEST()_38]] - `contains` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -308,10 +308,10 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
 - [[update_wanted()_1]] - `contains` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_228

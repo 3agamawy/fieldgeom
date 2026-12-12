@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "apps/service/service.h"
 type: "code"
-community: "Community 241"
-location: "L59"
+community: "Community 38"
+location: "L80"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_241
+  - graphify/INFERRED
+  - community/Community_38
 ---
 
 # overlap_check
@@ -14,16 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:59)
+in [[service.h]] · [apps/service/service.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:80)
 
 ```cpp
-  // Which solids of a loaded file are searched for a surface that passes through itself
-  // (face_set.crossing): every solid, or only those with freeform faces, the way before.
+  // Which solids are searched for a surface that passes through itself
+  // (api::EngineConfig::overlap_check).
   brep::OverlapCheck overlap_check = brep::OverlapCheck::All;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EngineConfig]] - `defines` [EXTRACTED]
+- [[Config]] - `defines` [EXTRACTED]
+- [[probe()_1]] - `calls` [INFERRED]
+- [[view()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_241
+#graphify/code #graphify/INFERRED #community/Community_38

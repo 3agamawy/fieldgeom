@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 116"
-location: "L67"
+community: "Community 12"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_12
 ---
 
 # u
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:67)
+in [[trim.cpp]] · [src/brep/trim.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:29)
 
 ```cpp
-  Vec3 u;  // the first and second derivatives
+  IVec3 d;           // Ray, Ruling: the way it runs. The arcs: from the centre to the start
+  IVec3 o;           // Ruling: a point of the axis. The arcs: the centre
+  IVec3 u;           // Ruling: from the axis towards the path. The arcs: from the centre to the end
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfacePoint]] - `defines` [EXTRACTED]
+- [[Path]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_12

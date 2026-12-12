@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 221"
-location: "L108"
+community: "Community 40"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_40
 ---
 
 # .range()
@@ -14,20 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:108)
+`fg::sweep::SweepMethod::range` · in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:52)
 
 ```cpp
-  void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override {
-    (boxes_ && design_->whole() && known() ? faces_ : formula_)->range(boxes, out);
-  }
+  // The same for a box of points: encloses the least of every one of them.
+  virtual Interval range(const Stage& stage, const IVec3& q, const IVec3& m) const = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-known()_2]] - `calls` [EXTRACTED]
-- [[Box3]] - `references` [EXTRACTED]
-- [[DesignEvaluator]] - `method` [EXTRACTED]
-- [[Range_8]] - `references` [EXTRACTED]
-- [[span_20]] - `references` [EXTRACTED]
+- [[SweepMethod]] - `method` [EXTRACTED]
+- [[Sweptplain()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_40

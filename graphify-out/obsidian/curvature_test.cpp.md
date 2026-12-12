@@ -374,8 +374,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
-- [[TEST()_34]] - `contains` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
+- [[TEST()_16]] - `contains` [EXTRACTED]
 - [[Worst]] - `contains` [EXTRACTED]
 - [[brepcurvature.h]] - `imports` [EXTRACTED]
 - [[by_the_field()]] - `contains` [EXTRACTED]
@@ -392,8 +392,8 @@ Opening comment:
 - [[query.h]] - `imports` [EXTRACTED]
 - [[querycurvature.h]] - `imports` [EXTRACTED]
 - [[relative()]] - `contains` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[turned()_3]] - `contains` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[turned()]] - `contains` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

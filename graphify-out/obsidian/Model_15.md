@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 183"
+community: "Community 177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_177
 ---
 
 # Model
@@ -17,6 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[DesignFacesmodel()]] - `references` [EXTRACTED]
+- [[draw_out()]] - `references` [EXTRACTED]
+- [[same()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_177

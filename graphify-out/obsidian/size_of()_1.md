@@ -27,7 +27,7 @@ double size_of(const compile::Program& program) {
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[reach()]] - `calls` [EXTRACTED]
 - [[wall_at()]] - `calls` [EXTRACTED]
 

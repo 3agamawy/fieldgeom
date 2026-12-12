@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/recognise_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L160"
+community: "Community 353"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_353
 ---
 
 # TEST()
@@ -14,47 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160)
+in [[recognise_test.cpp]] · [tests/recognise_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:99)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
-- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:204): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
-- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:268): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
-- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:283): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
-- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:330): One solid used twice is one resource, two leaves and two placements.
-- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:357): ------------------------------------------------------------------- what is refused
-- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:383): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
-- [`SolidLeaf.AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:440): The witness check completes a result only on the side the point is known to be on (ARCHITECTURE 6.2). Next to a face that is not evaluated the side is not known, and a surface point found elsewhere then says only how far the surface is at most. Calling that certified gave answers like "0, give or take 39.5 mm, certified" on a public propeller file (found after part 2d).
-- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:488): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
+- [`Recognise.FindsEveryCleanFeatureOfTheGeneratedPlateAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:99): Marks 122 and 123 on the generated part: every clean feature is found, nothing is found that is not there, and no boss or half of a wall is a hole.
+- [`Recognise.ARecognizedHoleIsEmptyInsideByRaysAndABossIsFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:164): Mark 123, the second check: a recognized hole is empty along its axis and has material round it, by counting crossings along rays, which uses neither the recogniser nor a face's normal.
+- [`Recognise.WallsThatAreCrossedOrPartOfTheWayRoundAreNotRecognized`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:183): Mark 124: what is not a clean feature is never `recognized`, and says why.
+- [`Recognise.TheListIsTheSameEveryTimeAndAsJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:238): The list is written the same way for every client, and reading it twice gives the same list.
 <!-- context:end -->
 
 ## Connections
-- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
-- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
-- [[AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown]] - `references` [EXTRACTED]
-- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
-- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
-- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
-- [[SolidLeaf]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[both()_1]] - `calls` [EXTRACTED]
-- [[code_of()]] - `calls` [INFERRED]
-- [[compare()_2]] - `calls` [EXTRACTED]
-- [[cylinder_at()]] - `calls` [INFERRED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[load()_2]] - `calls` [EXTRACTED]
-- [[moved()_2]] - `calls` [INFERRED]
-- [[only()]] - `calls` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
-- [[placed()_4]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[with_unevaluated_splines()]] - `calls` [INFERRED]
+- [[ARecognizedHoleIsEmptyInsideByRaysAndABossIsFull]] - `references` [EXTRACTED]
+- [[FindsEveryCleanFeatureOfTheGeneratedPlateAndNothingElse]] - `references` [EXTRACTED]
+- [[JsonWriter]] - `references` [INFERRED]
+- [[Recognise]] - `references` [EXTRACTED]
+- [[TheListIsTheSameEveryTimeAndAsJson]] - `references` [EXTRACTED]
+- [[WallsThatAreCrossedOrPartOfTheWayRoundAreNotRecognized]] - `references` [EXTRACTED]
+- [[is()]] - `calls` [EXTRACTED]
+- [[read()_4]] - `calls` [EXTRACTED]
+- [[recognise_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_353

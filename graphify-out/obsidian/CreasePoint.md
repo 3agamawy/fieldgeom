@@ -33,12 +33,12 @@ struct CreasePoint {
 - [[Creases]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[a_11]] - `defines` [EXTRACTED]
+- [[a_9]] - `defines` [EXTRACTED]
 - [[along_3]] - `defines` [EXTRACTED]
-- [[angle_3]] - `defines` [EXTRACTED]
-- [[b_10]] - `defines` [EXTRACTED]
+- [[angle_2]] - `defines` [EXTRACTED]
+- [[b_8]] - `defines` [EXTRACTED]
 - [[export.h]] - `contains` [EXTRACTED]
-- [[kind_34]] - `defines` [EXTRACTED]
+- [[kind_33]] - `defines` [EXTRACTED]
 - [[point_15]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_394

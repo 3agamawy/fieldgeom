@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 15
 ---
 
 # Community 293
 
-**Members:** 24 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-along()_2]] - code - src/compile/formula.cpp
-- [[dot-at()_4]] - code - src/compile/formula.cpp
-- [[dot-corners()_2]] - code - src/compile/formula.cpp
-- [[dot-crossed()]] - code - src/compile/formula.cpp
-- [[dot-deepen()]] - code - src/compile/formula.cpp
-- [[dot-face()_1]] - code - src/compile/formula.cpp
-- [[dot-find()_6]] - code - src/compile/formula.cpp
-- [[dot-find_one()]] - code - src/compile/formula.cpp
-- [[dot-is()_1]] - code - src/compile/formula.cpp
-- [[dot-rounded()]] - code - src/compile/formula.cpp
-- [[dot-same()]] - code - src/compile/formula.cpp
-- [[dot-same_turn()]] - code - src/compile/formula.cpp
-- [[dot-size_of()]] - code - src/compile/formula.cpp
-- [[dot-slot()]] - code - src/compile/formula.cpp
-- [[dot-turned()]] - code - src/compile/formula.cpp
-- [[dot-use()_4]] - code - src/compile/formula.cpp
-- [[Plate]] - code - src/compile/formula.cpp
-- [[Plates]] - code - src/compile/formula.cpp
-- [[Shape_18]] - code
-- [[faces_13]] - code - src/compile/formula.cpp
-- [[kSame]] - code - src/compile/formula.cpp
-- [[shape_19]] - code - src/compile/formula.cpp
-- [[size_t_47]] - code
-- [[vector_95]] - code
+- [[A whole number of the file. -0 keeps its sign, as the engine keeps it.]] - rationale - python/test_shapes.py
+- [[Json]] - code
+- [[Run by ctest python test_shapes.py testsdata. Shapes written in Python,…]] - rationale - python/test_shapes.py
+- [[The file once more, node by node through the functions of the module. None and…]] - rationale - python/test_shapes.py
+- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
+- [[collections]] - concept
+- [[importlib_util]] - concept
+- [[main()_6]] - code - tools/samples_census.py
+- [[module_at()]] - code - python/test_shapes.py
+- [[rebuilt()]] - code - python/test_shapes.py
+- [[samples_census.py]] - code - tools/samples_census.py
+- [[subprocess]] - concept
+- [[test_shapes.py]] - code - python/test_shapes.py
+- [[text_of()_3]] - code - python/test_shapes.py
+- [[whole()]] - code - python/test_shapes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,13 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 342]]
-- 4 edges to [[_COMMUNITY_Community 449]]
-- 2 edges to [[_COMMUNITY_Community 25]]
+- 10 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 377]]
+- 1 edge to [[_COMMUNITY_Community 124]]
 
 ## Top bridge nodes
-- [[Plates]] - degree 22, connects to 2 communities
-- [[Shape_18]] - degree 16, connects to 2 communities
-- [[Plate]] - degree 12, connects to 1 community
-- [[dot-find_one()]] - degree 10, connects to 1 community
-- [[dot-rounded()]] - degree 10, connects to 1 community
+- [[Json]] - degree 9, connects to 4 communities
+- [[test_shapes.py]] - degree 16, connects to 2 communities
+- [[rebuilt()]] - degree 8, connects to 2 communities
+- [[samples_census.py]] - degree 8, connects to 2 communities
+- [[main()_6]] - degree 4, connects to 1 community

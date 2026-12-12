@@ -26,11 +26,11 @@ std::uint64_t bytes_of(const fg::mesh::Surface& s) {
 
 ## Connections
 - [[DirectView]] - `references` [EXTRACTED]
-- [[Surface_22]] - `references` [EXTRACTED]
+- [[Surface_20]] - `references` [EXTRACTED]
 - [[WitnessCache]] - `references` [EXTRACTED]
 - [[plate()_1]] - `calls` [EXTRACTED]
 - [[spring()]] - `calls` [EXTRACTED]
 - [[surface_paths.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_49]] - `references` [EXTRACTED]
+- [[uint64_t_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_398

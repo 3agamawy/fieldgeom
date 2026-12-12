@@ -2,7 +2,7 @@
 source_file: "src/graph/graph.cpp"
 type: "code"
 community: "Community 149"
-location: "L246"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::restore` · in [[graph.cpp]] · [src/graph/graph.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:246)
+`fg::graph::Graph::restore` · in [[graph.cpp]] · [src/graph/graph.cpp:255](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:255)
 
 ```cpp
 bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uint64_t next_node,
@@ -54,10 +54,10 @@ bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uin
 - [[dot-read()_2]] - `calls` [EXTRACTED]
 - [[Graph]] - `method` [EXTRACTED]
 - [[H6 ids are never given out twice, across a save and a load (next_ids)]] - `rationale_for` [INFERRED]
-- [[Node_5]] - `references` [EXTRACTED]
+- [[Node_4]] - `references` [EXTRACTED]
 - [[Param_2]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_68]] - `references` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[uint64_t_75]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

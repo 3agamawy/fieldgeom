@@ -52,8 +52,8 @@ std::vector<Vec3> make_points(const fg::Box3& box, std::size_t n, bool slices) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[near_points()]] - `calls` [EXTRACTED]
 - [[run()_1]] - `calls` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

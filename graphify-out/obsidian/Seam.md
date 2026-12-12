@@ -30,9 +30,9 @@ struct Seam {
 ## Connections
 - [[SolidCheck]] - `references` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
-- [[edge_21]] - `defines` [EXTRACTED]
+- [[edge_20]] - `defines` [EXTRACTED]
 - [[faces_21]] - `defines` [EXTRACTED]
 - [[gap]] - `defines` [EXTRACTED]
-- [[uint32_t_103]] - `references` [EXTRACTED]
+- [[uint32_t_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_61

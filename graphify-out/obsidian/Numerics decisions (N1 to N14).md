@@ -15,10 +15,7 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | Component | Version | Licence | Used by | Shipped with the library |
-> |---|---|---|---|---|
-> | GoogleTest | 1.18.0 (release archive, SHA-256 `6e3191c1...37d8b5`, full value in `tests/CMakeLists.txt`) | BSD-3-Clause | tests only | No |
-> | pypdf | 7.2.0, in the local `.venv` | BSD-3-Clause | reading the reference PDFs | No |
+> Third-party components in use:
 
 Open in VS Code: [docs/DECISIONS.md:90](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:90)
 <!-- context:end -->

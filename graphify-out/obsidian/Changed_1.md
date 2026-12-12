@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 447"
+community: "Community 141"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_447
+  - community/Community_141
 ---
 
 # Changed
@@ -24,4 +24,4 @@ enum class EditState : std::uint8_t { Ok, Changed, Ambiguous, Broken };
 ## Connections
 - [[EditState]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_447
+#graphify/code #graphify/EXTRACTED #community/Community_141

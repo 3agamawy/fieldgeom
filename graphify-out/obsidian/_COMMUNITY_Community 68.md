@@ -65,13 +65,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 293]]
 - 2 edges to [[_COMMUNITY_Community 393]]
+- 2 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[race.py]] - degree 42, connects to 3 communities
+- [[race.py]] - degree 42, connects to 4 communities
 - [[prep()]] - degree 12, connects to 3 communities
-- [[time]] - degree 9, connects to 2 communities
+- [[time]] - degree 9, connects to 3 communities
 - [[worker()]] - degree 6, connects to 1 community

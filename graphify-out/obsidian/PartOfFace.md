@@ -29,8 +29,8 @@ struct PartOfFace {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Pieces]] - `references` [EXTRACTED]
-- [[box_13]] - `defines` [EXTRACTED]
-- [[error_5]] - `defines` [EXTRACTED]
+- [[box_11]] - `defines` [EXTRACTED]
+- [[error_6]] - `defines` [EXTRACTED]
 - [[patch_pieces.h]] - `contains` [EXTRACTED]
 - [[tree_1]] - `defines` [EXTRACTED]
 - [[uint32_t_56]] - `references` [EXTRACTED]

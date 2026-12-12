@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/viewport.ts"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 98"
-location: "L124"
+community: "Community 122"
+location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_122
 ---
 
 # .add()
@@ -14,24 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:124](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:124)
+`fg::service::Service::Impl::add` · in [[service.cpp]] · [apps/service/service.cpp:618](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:618)
 
-```text
-  private add<T extends THREE.Object3D>(x: T): T {
-    x.frustumCulled = false;
-    this.scene.add(x);
-    return x;
+```cpp
+  std::string add(std::shared_ptr<Work> work) {
+    const std::lock_guard<std::mutex> lock(mutex);
+    if (models.find(work->model->id) == models.end()) throw Refused(404, "the model was closed");
+    if (works.size() >= kMostJobs) throw Refused(429, "too many jobs are open");
+    work->id = next++;
+    const std::uint64_t id = work->id;
+    works.emplace(id, std::move(work));
+    return id_json(id);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-setDirect()]] - `calls` [EXTRACTED]
-- [[dot-setMap()]] - `calls` [EXTRACTED]
-- [[dot-setOutline()]] - `calls` [EXTRACTED]
-- [[dot-setPoints()]] - `calls` [EXTRACTED]
-- [[dot-setSlice()]] - `calls` [EXTRACTED]
-- [[dot-setSolid()]] - `calls` [EXTRACTED]
-- [[Viewport]] - `method` [EXTRACTED]
+- [[dot-Refused()]] - `calls` [EXTRACTED]
+- [[dot-deviation()]] - `calls` [EXTRACTED]
+- [[dot-dfm()_1]] - `calls` [EXTRACTED]
+- [[dot-direct()]] - `calls` [EXTRACTED]
+- [[dot-find()_9]] - `calls` [EXTRACTED]
+- [[dot-slice()]] - `calls` [EXTRACTED]
+- [[dot-surface()_6]] - `calls` [EXTRACTED]
+- [[dot-witnesses()_1]] - `calls` [EXTRACTED]
+- [[Work]] - `references` [EXTRACTED]
+- [[id_json()]] - `calls` [EXTRACTED]
+- [[impl_]] - `method` [EXTRACTED]
+- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_122

@@ -37,10 +37,10 @@ bool PatchFace::middle(std::size_t leaf, Vec3& at, Vec3& normal) const {
 - [[dot-inside()]] - `calls` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[point_at()]] - `calls` [EXTRACTED]
-- [[size_t_6]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

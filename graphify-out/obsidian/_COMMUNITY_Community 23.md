@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
 - [[dot-_c()]] - code - tools/gen_step_fixtures.py
 - [[dot-_s()]] - code - tools/gen_step_fixtures.py
 - [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
@@ -44,7 +44,6 @@ Where its members come from:
 - [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
 - [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
 - [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
-- [[box_solid()]] - code - tools/gen_step_fixtures.py
 - [[bracket_solid()]] - code - tools/gen_step_fixtures.py
 - [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
 - [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
@@ -56,6 +55,7 @@ Where its members come from:
 - [[neg()]] - code - tools/gen_step_fixtures.py
 - [[point()]] - code - tools/gen_step_fixtures.py
 - [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[slope()]] - code - tools/gen_step_fixtures.py
 - [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
 - [[sphere_solid()]] - code - tools/gen_step_fixtures.py
 - [[spline_geo()]] - code - tools/gen_step_fixtures.py
@@ -71,18 +71,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 49 edges to [[_COMMUNITY_Community 90]]
-- 23 edges to [[_COMMUNITY_Community 317]]
-- 16 edges to [[_COMMUNITY_Community 307]]
-- 3 edges to [[_COMMUNITY_Community 81]]
+- 47 edges to [[_COMMUNITY_Community 90]]
+- 20 edges to [[_COMMUNITY_Community 317]]
+- 20 edges to [[_COMMUNITY_Community 307]]
+- 4 edges to [[_COMMUNITY_Community 199]]
 - 2 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 393]]
 - 1 edge to [[_COMMUNITY_Community 458]]
-- 1 edge to [[_COMMUNITY_Community 199]]
 
 ## Top bridge nodes
 - [[Solid_3]] - degree 38, connects to 4 communities
+- [[dot-e()]] - degree 22, connects to 4 communities
 - [[cross_hole_solid()]] - degree 16, connects to 4 communities
-- [[box_solid()]] - degree 13, connects to 4 communities
-- [[dot-e()]] - degree 22, connects to 3 communities
-- [[cut_cone_solid()]] - degree 17, connects to 3 communities
+- [[frustum_solid()]] - degree 15, connects to 4 communities
+- [[cylinder_solid()]] - degree 13, connects to 4 communities

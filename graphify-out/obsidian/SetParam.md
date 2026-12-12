@@ -29,7 +29,7 @@ struct SetParam {  // "graph.set_param"
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[ParamId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[id_8]] - `defines` [EXTRACTED]
-- [[value_4]] - `defines` [EXTRACTED]
+- [[id_10]] - `defines` [EXTRACTED]
+- [[value_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

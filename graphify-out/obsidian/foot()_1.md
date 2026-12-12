@@ -102,18 +102,18 @@ FG_HOT Foot foot(const Step& l, V q) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
 - [[along_cone()]] - `calls` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
-- [[beyond()_1]] - `calls` [EXTRACTED]
+- [[beyond()]] - `calls` [EXTRACTED]
 - [[foot_on()]] - `calls` [INFERRED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[near_of()]] - `calls` [EXTRACTED]
 - [[outline()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_2]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/document.cpp"
 type: "code"
-community: "Community 267"
+community: "Community 378"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/Community_378
 ---
 
 # Document::set()
@@ -60,7 +60,7 @@ bool Document::set(std::span<const NewSize> sizes, std::string& why) {
 - [[NewSize]] - `references` [EXTRACTED]
 - [[changed()]] - `calls` [INFERRED]
 - [[document.cpp]] - `contains` [EXTRACTED]
-- [[span_26]] - `references` [EXTRACTED]
-- [[string_74]] - `references` [EXTRACTED]
+- [[span_39]] - `references` [EXTRACTED]
+- [[string_102]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_267
+#graphify/code #graphify/EXTRACTED #community/Community_378

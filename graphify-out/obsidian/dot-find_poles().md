@@ -47,8 +47,8 @@ tags:
 
 ## Connections
 - [[dot-run()_16]] - `calls` [EXTRACTED]
-- [[Leaf_11]] - `references` [EXTRACTED]
+- [[Leaf_13]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

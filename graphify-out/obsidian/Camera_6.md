@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 374"
+community: "Community 410"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_410
 ---
 
 # Camera
@@ -17,12 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-camera()]] - `references` [EXTRACTED]
-- [[dot-compare()]] - `references` [EXTRACTED]
-- [[Direct]] - `references` [EXTRACTED]
-- [[drawn()]] - `references` [EXTRACTED]
-- [[judged()]] - `references` [EXTRACTED]
-- [[plane_of()]] - `references` [EXTRACTED]
-- [[truth_of()]] - `references` [EXTRACTED]
+- [[axes()]] - `references` [EXTRACTED]
+- [[ray()]] - `references` [EXTRACTED]
+- [[valid()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_374
+#graphify/code #graphify/EXTRACTED #community/Community_410

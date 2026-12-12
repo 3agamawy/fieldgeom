@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/direct.h"
+source_file: "include/fieldgeom/query/curvature.h"
 type: "code"
-community: "Community 324"
-location: "L104"
+community: "Community 299"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_299
 ---
 
 # normal
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[direct.h]] · [include/fieldgeom/view/direct.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:104)
+in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:55)
 
 ```cpp
-  std::vector<double> t;             // how far along its ray, mm. Meaningless for Hit::None
-  std::vector<double> within;        // the surface is no farther from the point than this, mm
-  std::vector<Vec3> normal;          // out of the material. Hit::Cut: the normal of the cut
+  Vec3 d1;      // of length 1, along the surface: the direction of k1
+  Vec3 d2;      // and of k2
+  Vec3 normal;  // of length 1, out of the material
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DirectView]] - `defines` [EXTRACTED]
+- [[Curvature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_299

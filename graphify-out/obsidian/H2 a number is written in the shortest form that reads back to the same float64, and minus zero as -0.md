@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | H1 | **A shape file is the graph's own JSON in one fixed form** (`include/fieldgeom/graph/shape.h`): version, units, root, parameters, then the nodes one per line by increasing id. Writing leaves out what is empty | The same shape always gives the same bytes, so two files compare as text and a change shows as changed lines. There is no second format | Medium: files exist once people save them. T …
 
-Open in VS Code: [docs/DECISIONS.md:201](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:201)
+Open in VS Code: [docs/DECISIONS.md:204](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:204)
 <!-- context:end -->
 
 ## Connections

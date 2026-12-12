@@ -1,12 +1,12 @@
 ---
-source_file: "tests/edit_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 173"
-location: "L168"
+community: "Community 48"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_48
 ---
 
 # report()
@@ -14,24 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[edit_test.cpp]] · [tests/edit_test.cpp:168](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:168)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:140)
 
 ```cpp
-void report(const char* what, const Held& h) {
-  std::cout << "[ measured ] " << what << ": " << h.points << " points, " << h.outside_bound
-            << " outside the stated bound, " << h.against_design
-            << " against the same part as a design, " << h.certified
-            << " certified (the farthest from the "
-            << "truth by " << h.worst_certified << " mm), " << h.certified_wrong
-            << " certified and wrong, " << h.bound_only << " with a bound only, " << h.unknown
-            << " unknown\n";
+void report(const std::string& name, const Bricks& b, const Tally& t) {
+  std::cout << "[ measured ] " << name << ": " << b.cells.size() << " cells, "
+            << b.bytes() / 1048576.0 << " MB, " << 100.0 * t.redone / t.points << "% redone, "
+            << 100.0 * t.unknown / t.points << "% unknown, largest error " << t.worst_error
+            << " mm, largest bound " << t.worst_bound << " mm, used " << t.used << "\n";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Held]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
-- [[edit_test.cpp]] - `contains` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
+- [[TEST()_44]] - `calls` [EXTRACTED]
+- [[Tally_4]] - `references` [EXTRACTED]
+- [[bricks_test.cpp]] - `contains` [EXTRACTED]
+- [[string_124]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_48

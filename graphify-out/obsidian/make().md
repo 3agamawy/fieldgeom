@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # make()
@@ -106,15 +106,15 @@ bool make(const std::vector<Cell>& cells, const SurfaceCells& grid,
 - [[dot-cancelled()]] - `calls` [INFERRED]
 - [[dot-eval()_3]] - `calls` [INFERRED]
 - [[dot-middle()_2]] - `calls` [INFERRED]
-- [[Cell_5]] - `references` [EXTRACTED]
+- [[Cell_6]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Made]] - `references` [EXTRACTED]
 - [[SurfaceCells]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[refill()]] - `calls` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[refill()_1]] - `calls` [EXTRACTED]
+- [[vector_79]] - `references` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 - [[witnesses()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

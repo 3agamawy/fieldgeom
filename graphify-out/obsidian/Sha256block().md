@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/sha256.cpp"
 type: "code"
-community: "Community 312"
+community: "Community 196"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_312
+  - community/Community_196
 ---
 
 # Sha256::block()
@@ -61,6 +61,6 @@ void Sha256::block(const std::uint8_t* p) {
 ## Connections
 - [[Sha256]] - `method` [EXTRACTED]
 - [[sha256.cpp]] - `contains` [EXTRACTED]
-- [[uint8_t_10]] - `references` [EXTRACTED]
+- [[uint8_t_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_312
+#graphify/code #graphify/EXTRACTED #community/Community_196

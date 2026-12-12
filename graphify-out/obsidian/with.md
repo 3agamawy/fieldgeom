@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/edit.h"
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 141"
-location: "L59"
+community: "Community 26"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_26
 ---
 
 # with
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[edit.h]] · [include/fieldgeom/feature/edit.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:59)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:137)
 
 ```cpp
-  graph::NodeId solid;             // the node of the imported solid
-  RoundFeature imported;           // the feature as it was recognised
-  std::vector<RoundFeature> with;  // a hole: the countersinks that go with it
+    double with[2] = {0.0, 0.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EditedRound]] - `defines` [EXTRACTED]
+- [[Range_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_26

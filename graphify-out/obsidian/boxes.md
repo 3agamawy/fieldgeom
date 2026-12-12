@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 91"
-location: "L165"
+community: "Community 391"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_391
 ---
 
 # boxes
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:165)
+in [[query.h]] · [include/fieldgeom/query/query.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:87)
 
 ```cpp
-  std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
-  std::vector<std::uint32_t> exact;     // the faces that are evaluated
-  std::vector<std::uint32_t> boxes;     // the faces that are not, with a box
+  std::uint64_t boxes = 0;  // boxes looked at
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[Highest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_391

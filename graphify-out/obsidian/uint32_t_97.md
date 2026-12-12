@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[surface_of()_1]] - `references` [EXTRACTED]
+- [[curvature()_1]] - `references` [EXTRACTED]
+- [[surface_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

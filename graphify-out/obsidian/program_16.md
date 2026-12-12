@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 51"
-location: "L31"
+community: "Community 431"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_431
 ---
 
 # program
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:31)
+in [[simulator.h]] · [src/api/simulator.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:39)
 
 ```cpp
-  const compile::Program* program = nullptr;
+    std::shared_ptr<const compile::Program> program;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Body]] - `defines` [EXTRACTED]
+- [[Stands]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_431

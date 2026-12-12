@@ -35,7 +35,7 @@ RoundEntry entry(const Document& doc, RoundKind kind, double x, double y, double
 - [[Document]] - `references` [EXTRACTED]
 - [[RoundEntry_2]] - `references` [EXTRACTED]
 - [[RoundKind]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[edit_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

@@ -96,7 +96,7 @@ bool next_run(const Occupancy& o, const Ray& ray, double from, double& enter, do
 
 ## Connections
 - [[Occupancy]] - `references` [EXTRACTED]
-- [[Ray_5]] - `references` [EXTRACTED]
+- [[Ray_4]] - `references` [EXTRACTED]
 - [[direct.cpp]] - `contains` [EXTRACTED]
 - [[direct_view()]] - `calls` [EXTRACTED]
 

@@ -1,8 +1,8 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/api/checks.cpp"
 type: "code"
 community: "Community 28"
-location: "L223"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,21 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:223](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:223)
+in [[apichecks.cpp]] · [src/api/checks.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/checks.cpp:35)
 
 ```cpp
-Vec3 unit(const Vec3& v, const Vec3& otherwise) {
-  const double l = norm(v);
-  return l > 0.0 && std::isfinite(l) ? v / l : otherwise;
+Vec3 unit(const Vec3& v) {
+  const double length = norm(v);
+  return length > 0.0 && std::isfinite(length) ? v / length : Vec3{0.0, 0.0, 1.0};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-find_crossings()]] - `calls` [EXTRACTED]
-- [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[surface.cpp]] - `contains` [EXTRACTED]
+- [[apichecks.cpp]] - `contains` [EXTRACTED]
+- [[dfm()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

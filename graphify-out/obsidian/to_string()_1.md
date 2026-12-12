@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/direct.cpp"
+source_file: "include/fieldgeom/process/stock.h"
 type: "code"
-community: "Community 225"
-location: "L138"
+community: "Community 123"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_123
 ---
 
 # to_string()
@@ -14,29 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[direct.cpp]] · [src/view/direct.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/direct.cpp:138)
+in [[stock.h]] · [include/fieldgeom/process/stock.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/stock.h:41)
 
 ```cpp
-const char* to_string(Hit h) noexcept {
-  switch (h) {
-    case Hit::None:
-      return "none";
-    case Hit::Certified:
-      return "certified";
-    case Hit::NotProven:
-      return "not proven";
-    case Hit::Open:
-      return "open";
-    case Hit::Cut:
-      return "cut";
-  }
-  return "?";
+constexpr const char* to_string(Claim c) {
+  return c == Claim::Exact ? "exact" : c == Claim::AtLeast ? "at least" : "cannot say";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit_3]] - `references` [EXTRACTED]
-- [[direct.cpp]] - `contains` [EXTRACTED]
+- [[Claim]] - `references` [EXTRACTED]
+- [[stock.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_123

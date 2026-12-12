@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[Fingerprint_1]] - code - include/fieldgeom/graph/fingerprint.h
-- [[code_2]] - code - include/fieldgeom/graph/fingerprint.h
+- [[code_3]] - code - include/fieldgeom/graph/fingerprint.h
 - [[complete_2]] - code - include/fieldgeom/graph/fingerprint.h
 - [[formula_7]] - code - include/fieldgeom/graph/fingerprint.h
-- [[missing_1]] - code - include/fieldgeom/graph/fingerprint.h
-- [[place_8]] - code - include/fieldgeom/graph/fingerprint.h
-- [[string_61]] - code
+- [[missing_2]] - code - include/fieldgeom/graph/fingerprint.h
+- [[place_7]] - code - include/fieldgeom/graph/fingerprint.h
+- [[string_63]] - code
 
 ## Live Query (requires Dataview plugin)
 

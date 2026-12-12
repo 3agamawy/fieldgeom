@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/doc.ts"
 type: "code"
-community: "Community 4"
+community: "Community 74"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_74
 ---
 
 # share()
@@ -39,4 +39,4 @@ export function share(part: number, whole: number): string {
 - [[readOutLines()]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_74

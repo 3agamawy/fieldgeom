@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-accuracy()]] - code - bench/harness.h
+- [[dot-metrics()]] - code - bench/harness.h
 - [[dot-no_accuracy_reason()]] - code - bench/harness.h
 - [[dot-reported_accuracy()]] - code - bench/harness.h
 - [[Accuracy]] - code - bench/harness.h
@@ -28,13 +28,13 @@ Where its members come from:
 - [[name_32]] - code - bench/harness.h
 - [[name_33]] - code - bench/harness.h
 - [[no_accuracy_reason]] - code - bench/harness.h
-- [[optional_1]] - code
+- [[optional_3]] - code
 - [[repetitions_1]] - code - bench/harness.h
 - [[seconds_median]] - code - bench/harness.h
 - [[seconds_min]] - code - bench/harness.h
-- [[string_88]] - code
+- [[string_87]] - code
 - [[unit]] - code - bench/harness.h
-- [[value_9]] - code - bench/harness.h
+- [[value_11]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +44,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 256]]
-- 4 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 256]]
+- 4 edges to [[_COMMUNITY_Community 185]]
+- 4 edges to [[_COMMUNITY_Community 355]]
 - 2 edges to [[_COMMUNITY_Community 304]]
-- 1 edge to [[_COMMUNITY_Community 355]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 365]]
 - 1 edge to [[_COMMUNITY_Community 266]]
-- 1 edge to [[_COMMUNITY_Community 327]]
 
 ## Top bridge nodes
-- [[Context]] - degree 12, connects to 3 communities
-- [[string_88]] - degree 7, connects to 3 communities
+- [[Context]] - degree 12, connects to 4 communities
+- [[string_87]] - degree 7, connects to 3 communities
 - [[Result]] - degree 13, connects to 2 communities
-- [[Metric]] - degree 8, connects to 2 communities
 - [[Accuracy]] - degree 7, connects to 2 communities
+- [[dot-metrics()]] - degree 4, connects to 2 communities

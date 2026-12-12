@@ -104,12 +104,12 @@ Clearance clearance(const Body& a, const Body& b, const ClearanceOptions& option
 ## Connections
 - [[dot-cancelled()]] - `calls` [INFERRED]
 - [[dot-report()]] - `calls` [INFERRED]
-- [[Body_2]] - `references` [EXTRACTED]
+- [[Body_3]] - `references` [EXTRACTED]
 - [[ClearanceOptions]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[ask()_1]] - `calls` [EXTRACTED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[nearest()_2]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[nearest()_1]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

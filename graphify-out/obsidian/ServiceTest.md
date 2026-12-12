@@ -109,6 +109,6 @@ class ServiceTest : public ::testing::Test {
 - [[service_]] - `defines` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 - [[testingTest]] - `inherits` [EXTRACTED]
-- [[unique_ptr_19]] - `references` [EXTRACTED]
+- [[unique_ptr_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

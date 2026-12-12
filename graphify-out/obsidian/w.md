@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 116"
-location: "L39"
+community: "Community 140"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_140
 ---
 
 # w
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:39)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:163](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:163)
 
 ```cpp
-  double w = 1.0;
+  float dist;  // kFar: the nearest point of the curve is not on the edge
+  float w;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Control]] - `defines` [EXTRACTED]
+- [[Near]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_140

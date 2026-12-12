@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "include/fieldgeom/process/stock.h"
 type: "code"
-community: "Community 212"
-location: "L57"
+community: "Community 376"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_376
 ---
 
 # .probe()
@@ -14,21 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:57)
+`fg::process::Stock::probe` · in [[stock.h]] · [include/fieldgeom/process/stock.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/stock.h:85)
 
 ```cpp
-  fg::io::Probe probe(fg::io::ByteSource& source) const override {
-    char head[10] = {};
-    const std::size_t n = source.read_at(0, head);
-    return {std::string_view(head, n) == "TESTFORMAT", "a test"};
-  }
+  // The stock at points that say their frame, on the given state. A point of another frame is
+  // moved to machine zero, and what the move adds is in its error bound. Empty when the state
+  // cannot be compiled or a frame does not exist.
+  std::vector<StockSample> probe(std::span<const Placed> points, std::uint64_t state) const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-read_at()]] - `calls` [INFERRED]
-- [[ByteSource]] - `references` [EXTRACTED]
-- [[Probe]] - `references` [EXTRACTED]
-- [[TestImporter]] - `method` [EXTRACTED]
+- [[dot-probe()_1]] - `calls` [EXTRACTED]
+- [[Placed_7]] - `references` [EXTRACTED]
+- [[Stock]] - `method` [EXTRACTED]
+- [[StockSample]] - `references` [EXTRACTED]
+- [[span_38]] - `references` [EXTRACTED]
+- [[vector_119]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_376

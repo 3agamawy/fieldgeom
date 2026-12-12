@@ -16,11 +16,11 @@ Where its members come from:
 ## Members
 - [[Engine_9]] - code
 - [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_19]] - code
+- [[Scene_20]] - code
 - [[engine_10]] - code - tests/cli_test.cpp
 - [[load_path()]] - code - tests/cli_test.cpp
-- [[scene_20]] - code - tests/cli_test.cpp
-- [[shared_ptr_21]] - code
+- [[scene_21]] - code - tests/cli_test.cpp
+- [[shared_ptr_27]] - code
 - [[unique_ptr_8]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -38,4 +38,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[load_path()]] - degree 6, connects to 3 communities
 - [[Loaded_1]] - degree 9, connects to 2 communities
-- [[scene_20]] - degree 3, connects to 1 community
+- [[scene_21]] - degree 3, connects to 1 community

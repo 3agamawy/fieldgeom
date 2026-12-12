@@ -35,12 +35,12 @@ in [[recognise.cpp]] · [src/feature/recognise.cpp:94](vscode://file/C:/Users/3a
 
 ## Connections
 - [[dot-end()]] - `calls` [EXTRACTED]
-- [[FaceSet_11]] - `references` [EXTRACTED]
+- [[FaceSet_12]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Model_21]] - `references` [EXTRACTED]
+- [[Model_22]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[recognise()]] - `calls` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_238

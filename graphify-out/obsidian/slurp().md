@@ -28,7 +28,7 @@ std::string slurp(const std::string& path) {
 - [[dot-load_shape()]] - `calls` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[step()_1]] - `calls` [EXTRACTED]
-- [[string_113]] - `references` [EXTRACTED]
+- [[step()]] - `calls` [EXTRACTED]
+- [[string_116]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/document.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 378"
 location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_378
 ---
 
 # Document::round_features_json()
@@ -30,6 +30,6 @@ std::string Document::round_features_json() const {
 - [[Document]] - `method` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[document.cpp]] - `contains` [EXTRACTED]
-- [[string_74]] - `references` [EXTRACTED]
+- [[string_102]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_378

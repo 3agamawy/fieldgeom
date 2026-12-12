@@ -1,12 +1,12 @@
 ---
-source_file: "tests/export_test.cpp"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 28"
-location: "L71"
+community: "Community 254"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_254
 ---
 
 # TEST()
@@ -14,26 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[export_test.cpp]] · [tests/export_test.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:71)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ExportMesh.TheCornersOfABoxLieOnItsEdgesAndCorners`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:71): Mark 118, between planes.
-- [`ExportMesh.TheRimOfAHoleLiesOnItsCircleAndTheFileReadsBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:108): Mark 118, between a plane and a cylinder, and mark 120.
-- [`ExportMesh.ConcaveEdgesAreConcaveAndFiveDegreesStaySharp`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:167): Marks 109 and 119: a pocket with sharp walls has concave edges of 90 degrees, and a crease of 5 degrees between two records stays an edge.
-- [`ExportMesh.ATightRoundOfOneRecordGetsNoEdge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:225): Mark 119: one record, no edge, however tightly the face turns. And two faces of one piece that an offset rounds into each other are smooth.
+- [`ShapeFingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
+- [`ShapeFingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:215)
+- [`ShapeFingerprint.EveryNumberCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:233): Every number of every piece, 0.001 mm larger and smaller.
+- [`ShapeFingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:258)
+- [`ShapeFingerprint.TheFormulaHasTheSurfaceOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:273): The text alone against the engine: which side a point is on, also 0.001 mm from the surface, and never a longer distance than the true one.
+- [`ShapeFingerprint.WhatHasNoFormulaSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:308)
 <!-- context:end -->
 
 ## Connections
-- [[ATightRoundOfOneRecordGetsNoEdge]] - `references` [EXTRACTED]
-- [[ConcaveEdgesAreConcaveAndFiveDegreesStaySharp]] - `references` [EXTRACTED]
-- [[ExportMesh]] - `references` [EXTRACTED]
-- [[TheCornersOfABoxLieOnItsEdgesAndCorners]] - `references` [EXTRACTED]
-- [[TheRimOfAHoleLiesOnItsCircleAndTheFileReadsBack]] - `references` [EXTRACTED]
-- [[export_test.cpp]] - `contains` [EXTRACTED]
-- [[made()_2]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[to_box_corner()]] - `calls` [EXTRACTED]
-- [[to_box_edge()]] - `calls` [EXTRACTED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt_1]] - `references` [EXTRACTED]
+- [[EveryNumberCounts]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[ShapeFingerprint]] - `references` [EXTRACTED]
+- [[TheFormulaHasTheSurfaceOfTheEngine]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter_1]] - `references` [EXTRACTED]
+- [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
+- [[any_place()_2]] - `calls` [EXTRACTED]
+- [[everything()]] - `calls` [EXTRACTED]
+- [[part_of()]] - `calls` [EXTRACTED]
+- [[parts()]] - `calls` [EXTRACTED]
+- [[placed()_3]] - `calls` [EXTRACTED]
+- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_254

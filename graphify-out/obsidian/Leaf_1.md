@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 155"
+community: "Community 96"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_96
 ---
 
 # Leaf
@@ -29,13 +29,13 @@ tags:
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `contains` [EXTRACTED]
-- [[box_6]] - `defines` [EXTRACTED]
-- [[cut_2]] - `defines` [EXTRACTED]
-- [[first_2]] - `defines` [EXTRACTED]
-- [[u0_1]] - `defines` [EXTRACTED]
-- [[u1_1]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
-- [[v0_2]] - `defines` [EXTRACTED]
-- [[v1_2]] - `defines` [EXTRACTED]
+- [[box_22]] - `defines` [EXTRACTED]
+- [[cut_7]] - `defines` [EXTRACTED]
+- [[first_15]] - `defines` [EXTRACTED]
+- [[u0_3]] - `defines` [EXTRACTED]
+- [[u1_2]] - `defines` [EXTRACTED]
+- [[uint32_t_114]] - `references` [EXTRACTED]
+- [[v0_6]] - `defines` [EXTRACTED]
+- [[v1_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_96

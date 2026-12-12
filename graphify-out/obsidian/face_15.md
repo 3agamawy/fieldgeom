@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 237"
-location: "L304"
+community: "Community 25"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Community_25
 ---
 
 # face
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:304](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:304)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:20)
 
 ```cpp
-  Vec3 normal;         // of the surface there
-  std::uint32_t face;  // index into Model::faces
+    std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
+- [[From]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_237
+#graphify/code #graphify/EXTRACTED #community/Community_25

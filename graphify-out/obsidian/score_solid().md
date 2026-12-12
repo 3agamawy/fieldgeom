@@ -97,7 +97,7 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD_1]] - `references` [EXTRACTED]
-- [[Placed_3]] - `references` [EXTRACTED]
+- [[Placed_4]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[may_look_again()]] - `calls` [INFERRED]

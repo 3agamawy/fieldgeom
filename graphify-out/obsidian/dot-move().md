@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/shapes.py"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 47"
-location: "L167"
+community: "Community 78"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_78
 ---
 
 # .move()
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shapes.py]] · [python/fieldgeom/shapes.py:167](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/shapes.py:167)
+`fg::process::Frames::move` · in [[frames.h]] · [include/fieldgeom/process/frames.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:69)
 
-```python
-    def move(self, shape, x, y, z, name="") -> Shape:
-        return self.node("transform", (shape,), (x, y, z), name)
+```cpp
+  // The point in the coordinates of `to`: a box that contains it.
+  bool move(const Placed& point, FrameId to, IVec3& out) const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-node()_2]] - `calls` [EXTRACTED]
-- [[Design_2]] - `method` [EXTRACTED]
-- [[Shape_4]] - `references` [EXTRACTED]
+- [[Frames]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_78

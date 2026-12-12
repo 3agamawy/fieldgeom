@@ -71,13 +71,13 @@ FG_HOT float distance(const Step& l, V q) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
 - [[along_cone()]] - `calls` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
-- [[beyond()_1]] - `calls` [EXTRACTED]
+- [[beyond()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[in_space()]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]

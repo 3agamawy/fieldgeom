@@ -55,14 +55,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `calls` [EXTRACTED]
+- [[dot-add()_18]] - `calls` [EXTRACTED]
 - [[dot-scaled()]] - `calls` [EXTRACTED]
 - [[dot-simplify()]] - `calls` [EXTRACTED]
 - [[dot-straight()]] - `calls` [EXTRACTED]
 - [[dot-stray()]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
 - [[Sample_2]] - `references` [EXTRACTED]
-- [[size_t_15]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

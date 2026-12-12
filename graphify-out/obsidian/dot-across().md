@@ -29,7 +29,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:428](vscode://file/C:
 - [[dot-circle()]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

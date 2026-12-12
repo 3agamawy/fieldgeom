@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/curvature.h"
+source_file: "tests/far_from_origin_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L80"
+community: "Community 67"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_67
 ---
 
 # why
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:80)
+in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:136)
 
 ```cpp
-  const char* why = "";
+  std::string why;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceGeometry]] - `defines` [EXTRACTED]
+- [[Found_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_67

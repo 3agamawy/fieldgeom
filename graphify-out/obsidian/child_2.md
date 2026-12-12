@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 232"
-location: "L54"
+community: "Community 245"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_245
 ---
 
 # child
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:54)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:40)
 
 ```cpp
-  std::uint32_t parent = 0;  // index into Assembly::components: the component that uses
-  std::uint32_t child = 0;   // index into that component's children
+  float lo[2][3], hi[2][3];  // the boxes of its two children, relative to the centre of the part
+  std::uint32_t child[2];    // with the top bit: a piece
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SceneOccurrence]] - `defines` [EXTRACTED]
+- [[Node_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_245

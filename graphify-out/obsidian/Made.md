@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # Made
@@ -26,14 +26,14 @@ struct Made {
 <!-- context:end -->
 
 ## Connections
-- [[Cell_5]] - `references` [EXTRACTED]
-- [[Witness_1]] - `references` [EXTRACTED]
-- [[asked_2]] - `defines` [EXTRACTED]
+- [[Cell_6]] - `references` [EXTRACTED]
+- [[Witness_4]] - `references` [EXTRACTED]
+- [[asked_5]] - `defines` [EXTRACTED]
 - [[make()]] - `references` [EXTRACTED]
-- [[open_5]] - `defines` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
-- [[uint64_t_11]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[open_8]] - `defines` [EXTRACTED]
+- [[points_16]] - `defines` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[vector_79]] - `references` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

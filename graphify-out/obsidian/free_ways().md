@@ -38,17 +38,17 @@ void free_ways(const Body& body, std::span<const Vec3> starts, std::span<const V
 <!-- context:end -->
 
 ## Connections
-- [[Body_2]] - `references` [EXTRACTED]
+- [[Body_3]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[follow()_2]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[reach()]] - `calls` [EXTRACTED]
 - [[size_t_30]] - `references` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
-- [[uint64_t_26]] - `references` [EXTRACTED]
+- [[span_18]] - `references` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
 - [[unit()_4]] - `calls` [EXTRACTED]
-- [[vector_56]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

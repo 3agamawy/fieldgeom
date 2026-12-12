@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 143"
-location: "L70"
+community: "Community 222"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_222
 ---
 
 # bounds
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:70)
+in [[program.h]] · [include/fieldgeom/compile/program.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:129)
 
 ```cpp
-  graph::NodeId source;        // the node this leaf came from, for identity
-  std::uint32_t instance = 0;  // index into Program::instances
-  Box3 bounds;                 // a world box that contains the leaf's surface
+  Box3 bounds;  // a world box that contains the whole shape, infinite when it has no end
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[Program]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_222

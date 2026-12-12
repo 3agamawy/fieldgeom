@@ -50,12 +50,12 @@ int fingerprint_lines(const api::Scene& scene, bool equation, bool checking, std
 <!-- context:end -->
 
 ## Connections
-- [[Scene_14]] - `references` [EXTRACTED]
+- [[Scene_15]] - `references` [EXTRACTED]
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[shape()]] - `calls` [EXTRACTED]
 - [[short_number()]] - `calls` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

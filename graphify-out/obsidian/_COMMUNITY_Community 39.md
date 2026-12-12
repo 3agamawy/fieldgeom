@@ -40,8 +40,8 @@ Where its members come from:
 - [[cell_12]] - code - include/fieldgeom/brep/brick_tree.h
 - [[centre_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[corner_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[exact_9]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_30]] - code - include/fieldgeom/brep/brick_tree.h
+- [[exact_10]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_28]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fate_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[half_of()]] - code - include/fieldgeom/brep/brick_tree.h
@@ -49,7 +49,7 @@ Where its members come from:
 - [[item0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[keep]] - code - include/fieldgeom/brep/brick_tree.h
-- [[left_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[left_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[low()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[new_face]] - code - include/fieldgeom/brep/brick_tree.h
 - [[new_limit]] - code - include/fieldgeom/brep/brick_tree.h
@@ -61,7 +61,7 @@ Where its members come from:
 - [[parent_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parent_block]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parent_upper]] - code - include/fieldgeom/brep/brick_tree.h
-- [[part_20]] - code - include/fieldgeom/brep/brick_tree.h
+- [[part_18]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parts_6]] - code - include/fieldgeom/brep/brick_tree.h
@@ -74,7 +74,7 @@ Where its members come from:
 - [[seg_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[stay]] - code - include/fieldgeom/brep/brick_tree.h
 - [[u32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[use0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0_1]] - code - include/fieldgeom/brep/brick_tree.h

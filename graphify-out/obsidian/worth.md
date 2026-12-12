@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 66"
-location: "L36"
+community: "Community 162"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_162
 ---
 
 # worth
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:36)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:34)
 
 ```cpp
-  double worth;
+  double worth = 3e-5;        // if its share of the cube times its work is more than this
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plan]] - `defines` [EXTRACTED]
+- [[BrickOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_162

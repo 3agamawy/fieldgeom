@@ -253,10 +253,10 @@ Opening comment:
 - [[compare.h]] - `imports` [EXTRACTED]
 - [[coverage()_1]] - `contains` [EXTRACTED]
 - [[distance_to_triangle()]] - `contains` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
-- [[optional_5]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
+- [[optional_6]] - `imports` [EXTRACTED]
 - [[read_out()]] - `contains` [EXTRACTED]
 - [[unordered_map_8]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

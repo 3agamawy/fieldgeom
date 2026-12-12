@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 211"
+community: "Community 246"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_246
 ---
 
 # export_mesh()
@@ -102,7 +102,7 @@ ExportMesh export_mesh(const compile::Program& program, const eval::Evaluator& e
 <!-- context:end -->
 
 ## Connections
-- [[12. Sharp edges in export and utility meshes]] - `references` [INFERRED]
+- [[12. Sharp edges in export and utility meshes_1]] - `references` [INFERRED]
 - [[dot-cancelled()]] - `calls` [INFERRED]
 - [[dot-report()]] - `calls` [INFERRED]
 - [[Evaluator]] - `references` [EXTRACTED]
@@ -111,12 +111,12 @@ ExportMesh export_mesh(const compile::Program& program, const eval::Evaluator& e
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[ask()_2]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[export.cpp]] - `contains` [EXTRACTED]
 - [[is_finite()]] - `calls` [INFERRED]
 - [[key()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[onto()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_246

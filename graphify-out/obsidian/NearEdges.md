@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 347"
+community: "Community 151"
 location: "L451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_347
+  - community/Community_151
 ---
 
 # NearEdges
@@ -26,12 +26,12 @@ struct NearEdges {
 <!-- context:end -->
 
 ## Connections
-- [[Nearest_6]] - `references` [EXTRACTED]
+- [[Nearest_3]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[near_7]] - `defines` [EXTRACTED]
+- [[near_4]] - `defines` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
-- [[ways_1]] - `defines` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
+- [[ways]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_347
+#graphify/code #graphify/EXTRACTED #community/Community_151

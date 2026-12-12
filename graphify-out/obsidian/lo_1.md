@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 136"
+community: "Community 132"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_132
 ---
 
 # lo
@@ -24,4 +24,4 @@ in [[interval_math.h]] · [include/fieldgeom/core/interval_math.h:42](vscode://f
 ## Connections
 - [[Bounds]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_132

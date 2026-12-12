@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 162"
-location: "L347"
+community: "Community 135"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_135
 ---
 
 # check
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:347)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:40)
 
 ```cpp
-  std::size_t check = 1'000'000;
+  double stated_tolerance = -1.0;  // millimetres. Negative: the file states none
+  brep::ModelCheck check;          // topology and measured tolerance of each solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[Part]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_135

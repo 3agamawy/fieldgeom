@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 279"
+community: "Community 301"
 location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_301
 ---
 
 # model_of()
@@ -26,10 +26,10 @@ brep::Model model_of(const std::string& file) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_25]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
-- [[string_78]] - `references` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_301

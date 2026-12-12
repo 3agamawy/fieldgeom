@@ -29,7 +29,7 @@ Vec3 unit(const Vec3& v) {
 - [[corners()]] - `calls` [EXTRACTED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
 - [[free_ways()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[reach()]] - `calls` [EXTRACTED]
 - [[thin_walls()]] - `calls` [EXTRACTED]
 - [[wall_at()]] - `calls` [EXTRACTED]

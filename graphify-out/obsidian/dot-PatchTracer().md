@@ -50,6 +50,6 @@ tags:
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[PatchFacebuild()]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

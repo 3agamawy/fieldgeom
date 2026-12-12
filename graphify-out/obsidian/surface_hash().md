@@ -1,12 +1,12 @@
 ---
 source_file: "tests/surface_golden_test.cpp"
 type: "code"
-community: "Community 57"
+community: "Community 454"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_454
 ---
 
 # surface_hash()
@@ -44,9 +44,9 @@ std::string surface_hash(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_41]] - `calls` [EXTRACTED]
+- [[TEST()_43]] - `calls` [EXTRACTED]
 - [[put_face()]] - `calls` [EXTRACTED]
-- [[string_123]] - `references` [EXTRACTED]
+- [[string_122]] - `references` [EXTRACTED]
 - [[surface_golden_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_454

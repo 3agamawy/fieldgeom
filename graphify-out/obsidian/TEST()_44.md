@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
-location: "L83"
+community: "Community 48"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_48
 ---
 
 # TEST()
@@ -14,85 +14,57 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:83)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:169)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:83)
-- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:92)
-- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:112)
-- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:124)
-- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:133)
-- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:145)
-- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:156)
-- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:177)
-- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:188)
-- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:201)
-- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:225)
-- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:245)
-- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:267)
-- [`Engine.TheOverlapCheckLooksAtEverySolidUnlessToldOtherwise`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:289): EngineConfig::overlap_check (plans/P6.md, item 4): box_overlapping.stp holds two boxes in one shell, with exact faces only. Every solid is searched by default; with the way before, only solids with freeform faces are, and this one is not.
-- [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:307): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
-- [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:363): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
-- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:379)
-- [`Engine.AJobWithoutTheGraphicsCardSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:415): A job that the graphics card did not answer says why, so that the page can say it (plans/VIEWER_FIXES.md, item 3).
-- [`Engine.ACardWithLittleMemoryAnswersInGroupsWithTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:445): A card with too little memory for the bricks of a part takes them a part of the space at a time. The answers stay the same, bit for bit, and the card still gives most of them (plans/VIEWER_FIXES.md, item 4).
-- [`Engine.OpenFilesShareTheMemoryForBricksAndGiveItBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:500): The open files share the memory the engine may give to bricks (plans/P6.md, item 1). A large file takes no more than leaves room for a small one, files keep their bricks while others are asked about, and forgetting a file gives its memory back.
-- [`Engine.AFileThatDoesNotFitSaysWhatItWouldNeed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:566): A file whose bricks do not fit in what is left goes to the processor, and says how much it would need (plans/P6.md, item 1).
-- [`Engine.LearnsHowMuchMemoryItMayGiveToBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:588): Without a limit given, the engine learns one: from the job object it runs in, or else from the memory that is free (plans/P6.md, item 1).
-- [`Engine.ThePointsLeftToTheProcessorAreCountedByReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:606): Every point the card leaves to the processor is counted under one reason (plans/VIEWER_FIXES.md, item 9). A bound tighter than float32 can give leaves the answers it had as "wider than allowed".
-- [`Engine.TheGraphicsCardAnswersWithinTheBoundThatWasAllowed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:652): With a graphics card the answers are the reference's within the bound that was allowed, and name the same faces. Without `within_mm` they are the reference's, bit for bit.
-- [`Engine.ABoundHoldsTheGapsOfThePlaceAndNoOthers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:743): plans/VIEWER_FIXES.md, item 5 (E1, E2): one corner of the box is 0.01 mm off its edges. Near the opposite corner a bound holds no gap at all, on the processor and on the card; near the loose corner it holds twice the gap. The file is read as a client reads it.
-- [`Engine.ADesignedPartRunsOnTheGraphicsCard`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:817): A part that was designed here runs on the GPU as a solid from a file does, and gives the distances of the STEP version of the same part. A pocket with a rounded floor has no such version: there the processor is asked.
-- [`Engine.TwoDesignsAtOnceKeepTheirOwnFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:874): The card holds the formula of one design at a time. Jobs on two designs that run at once must not get each other's.
-- [`Engine.AToolIsCoveredByItsBalls`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:911): The balls of a tool cover it as well as they say, and stick out of it no more than they say.
-- [`Engine.SimulationsKeepTheFixtureAndTryManyVersions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:958): A fixture beside a part with many versions, on the GPU and on the processor. The versions in one call score as each of them does alone, from a fresh start. The fixture is prepared once.
-- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:1096)
-- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:1116): ----------------------------------------------------------------------------- queries
-- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:1147)
+- [`Bricks.EveryAnswerIsWithinItsBoundOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:169)
+- [`Bricks.TheSecondLookIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:184): Where float32 cannot tell whether a foot is inside its face, float64 is asked (brick_fine.h). Only those points, held against the reference.
+- [`Bricks.TheGraphicsCardGivesTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:215): The graphics card runs the same kernel and gives the same bits, answer for answer. Skipped on a computer without one, and in a build without the CUDA toolkit.
+- [`Bricks.APartOfTheCubeAnswersWithTheBitsOfTheWhole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:246): A card that cannot hold all the bricks takes them a part of the cube at a time (plans/VIEWER_FIXES.md, item 4). A part answers its points with the bits of the whole. A point whose walk to a known side leaves the part is left to the whole: never answered otherwise.
+- [`Bricks.TheGraphicsCardBuildsTheSameBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:299): The card also builds the bricks, with the same steps and the same bits.
+- [`Bricks.BuildingOnTheGpuTakesLittleMoreThanTheBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:328): Building takes little more of the GPU's memory than the bricks do in the end: they grow where they are, never the old beside the new (plans/P6.md, item 3).
+- [`Bricks.TheBricksOfTheTestPartsAreTheBitsKept`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:361): The bricks of the test parts stay the same bits when the way they are built changes (plans/P6.md, item 3): their digests are kept in tests/data/bricks/digests.txt. FG_UPDATE_BRICKS=1 writes them anew; the diff must then be read and explained.
+- [`Bricks.SeveralSolidsAreAnsweredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:532): Several solids are answered as one, with the same bits on the card and on the processor, and a certified answer is true of them all: it has their side and no surface of the whole is nearer.
+- [`Bricks.APointTheSolidsDoNotSettleTogetherIsNotCalledOutside`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:598): A point that several solids do not settle together is left with that reason. It is called outside the cube only when it lies outside the cube of every solid.
+- [`Bricks.SeveralSolidsAreScoredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:631): A tool against several solids, a part and its fixture: the least clearance to any of them.
+- [`Bricks.ScoresAreThoseOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:693): The scores against the reference asked about every ball of every pose.
+- [`Bricks.OneCardOrTwoGiveTheSameScores`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:774): The card gives the scores of the processor, bit for bit, also when two engines share the work.
+- [`Bricks.OpenPosesAreSettledByTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:815): Every third pose is left out and put on the open list instead. The reference then has to bring the same scores.
+- [`Bricks.PosesThatMeanNothingAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:852)
 <!-- context:end -->
 
 ## Connections
-- [[dot-import()_2]] - `calls` [EXTRACTED]
-- [[dot-info()_2]] - `calls` [EXTRACTED]
-- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
-- [[ABoundHoldsTheGapsOfThePlaceAndNoOthers]] - `references` [EXTRACTED]
-- [[ACardWithLittleMemoryAnswersInGroupsWithTheSameBits]] - `references` [EXTRACTED]
-- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
-- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
-- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - `references` [EXTRACTED]
-- [[ADesignedPartRunsOnTheGraphicsCard]] - `references` [EXTRACTED]
-- [[AFileThatDoesNotFitSaysWhatItWouldNeed]] - `references` [EXTRACTED]
-- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
-- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
-- [[AJobWithoutTheGraphicsCardSaysWhy]] - `references` [EXTRACTED]
-- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
-- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - `references` [EXTRACTED]
-- [[AToolIsCoveredByItsBalls]] - `references` [EXTRACTED]
-- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
-- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
-- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
-- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
-- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
-- [[Engine_16]] - `references` [EXTRACTED]
-- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
-- [[JobsRunSideBySide]] - `references` [EXTRACTED]
-- [[LearnsHowMuchMemoryItMayGiveToBricks]] - `references` [EXTRACTED]
-- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
-- [[OpenFilesShareTheMemoryForBricksAndGiveItBack]] - `references` [EXTRACTED]
-- [[Query]] - `references` [EXTRACTED]
-- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
-- [[SimulationsKeepTheFixtureAndTryManyVersions]] - `references` [EXTRACTED]
-- [[StatesHaveNames]] - `references` [EXTRACTED]
-- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
-- [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - `references` [EXTRACTED]
-- [[TheOverlapCheckLooksAtEverySolidUnlessToldOtherwise]] - `references` [EXTRACTED]
-- [[ThePointsLeftToTheProcessorAreCountedByReason]] - `references` [EXTRACTED]
-- [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - `references` [EXTRACTED]
-- [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[data()_3]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[report_of()_1]] - `calls` [EXTRACTED]
-- [[some_points()]] - `calls` [EXTRACTED]
+- [[dot-score()_1]] - `calls` [INFERRED]
+- [[APartOfTheCubeAnswersWithTheBitsOfTheWhole]] - `references` [EXTRACTED]
+- [[APointTheSolidsDoNotSettleTogetherIsNotCalledOutside]] - `references` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
+- [[BuildingOnTheGpuTakesLittleMoreThanTheBricks]] - `references` [EXTRACTED]
+- [[EveryAnswerIsWithinItsBoundOfTheReference]] - `references` [EXTRACTED]
+- [[OneCardOrTwoGiveTheSameScores]] - `references` [EXTRACTED]
+- [[OpenPosesAreSettledByTheReference]] - `references` [EXTRACTED]
+- [[PosesThatMeanNothingAreRefused]] - `references` [EXTRACTED]
+- [[ScoresAreThoseOfTheReference]] - `references` [EXTRACTED]
+- [[SeveralSolidsAreAnsweredAsOne]] - `references` [EXTRACTED]
+- [[SeveralSolidsAreScoredAsOne]] - `references` [EXTRACTED]
+- [[TheBricksOfTheTestPartsAreTheBitsKept]] - `references` [EXTRACTED]
+- [[TheGraphicsCardBuildsTheSameBricks]] - `references` [EXTRACTED]
+- [[TheGraphicsCardGivesTheSameBits]] - `references` [EXTRACTED]
+- [[TheSecondLookIsRight]] - `references` [EXTRACTED]
+- [[add_pose()]] - `calls` [INFERRED]
+- [[brick_tables()]] - `calls` [INFERRED]
+- [[bricks_of()_1]] - `calls` [EXTRACTED]
+- [[bricks_test.cpp]] - `contains` [EXTRACTED]
+- [[compare()_2]] - `calls` [EXTRACTED]
+- [[full_score()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[groups()]] - `calls` [EXTRACTED]
+- [[may_look_again()]] - `calls` [INFERRED]
+- [[merge()]] - `calls` [INFERRED]
+- [[motion_of()]] - `calls` [EXTRACTED]
+- [[placed_11]] - `calls` [EXTRACTED]
+- [[points_of()_2]] - `calls` [EXTRACTED]
+- [[report()_2]] - `calls` [EXTRACTED]
+- [[stand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_48

@@ -19,11 +19,11 @@ Where its members come from:
 - [[ExportOptions]] - code - include/fieldgeom/mesh/export.h
 - [[asked_12]] - code - include/fieldgeom/mesh/export.h
 - [[cell_13]] - code - include/fieldgeom/mesh/export.h
-- [[edges_8]] - code - include/fieldgeom/mesh/export.h
+- [[edges_7]] - code - include/fieldgeom/mesh/export.h
 - [[most_4]] - code - include/fieldgeom/mesh/export.h
-- [[points_25]] - code - include/fieldgeom/mesh/export.h
-- [[uint64_t_52]] - code
-- [[vector_119]] - code
+- [[points_24]] - code - include/fieldgeom/mesh/export.h
+- [[uint64_t_55]] - code
+- [[vector_129]] - code
 - [[within_mm_3]] - code - include/fieldgeom/mesh/export.h
 
 ## Live Query (requires Dataview plugin)
@@ -35,15 +35,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 328]]
-- 2 edges to [[_COMMUNITY_Community 211]]
 - 2 edges to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 394]]
 - 1 edge to [[_COMMUNITY_Community 428]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 332]]
 
 ## Top bridge nodes
 - [[Creases]] - degree 10, connects to 4 communities
 - [[ExportOptions]] - degree 6, connects to 2 communities
-- [[uint64_t_52]] - degree 3, connects to 1 community
+- [[uint64_t_55]] - degree 3, connects to 1 community
 - [[dot-creases()]] - degree 2, connects to 1 community
-- [[vector_119]] - degree 2, connects to 1 community
+- [[vector_129]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 453
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Foot_1]] - code - include/fieldgeom/prim/formula.h
-- [[at_33]] - code - include/fieldgeom/prim/formula.h
-- [[face_39]] - code - include/fieldgeom/prim/formula.h
-- [[out_7]] - code - include/fieldgeom/prim/formula.h
+- [[Part_3]] - code - src/brep/patch_ray.cpp
+- [[depth_1]] - code - src/brep/patch_ray.cpp
+- [[s0]] - code - src/brep/patch_ray.cpp
+- [[s1_1]] - code - src/brep/patch_ray.cpp
+- [[t0_6]] - code - src/brep/patch_ray.cpp
+- [[t1_5]] - code - src/brep/patch_ray.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 158]]
 
 ## Top bridge nodes
-- [[Foot_1]] - degree 6, connects to 2 communities
+- [[Part_3]] - degree 6, connects to 1 community

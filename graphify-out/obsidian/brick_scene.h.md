@@ -217,7 +217,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Placed_2]] - `contains` [EXTRACTED]
+- [[Placed_3]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[answer_at()]] - `contains` [EXTRACTED]
 - [[brick_fine.h]] - `imports` [EXTRACTED]
@@ -230,7 +230,7 @@ Opening comment:
 - [[into()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[lookup()]] - `contains` [EXTRACTED]
-- [[placed()_1]] - `contains` [EXTRACTED]
+- [[placed()_2]] - `contains` [EXTRACTED]
 - [[turn_out()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 

@@ -19,9 +19,9 @@ Where its members come from:
 - [[FaceReach]] - code - include/fieldgeom/dfm/dfm.h
 - [[ReachOptions]] - code - include/fieldgeom/dfm/dfm.h
 - [[cone_4]] - code - include/fieldgeom/dfm/dfm.h
-- [[face_31]] - code - include/fieldgeom/dfm/dfm.h
+- [[face_29]] - code - include/fieldgeom/dfm/dfm.h
 - [[lift]] - code - include/fieldgeom/dfm/dfm.h
-- [[points_24]] - code - include/fieldgeom/dfm/dfm.h
+- [[points_23]] - code - include/fieldgeom/dfm/dfm.h
 - [[rays_1]] - code - include/fieldgeom/dfm/dfm.h
 - [[reached]] - code - include/fieldgeom/dfm/dfm.h
 - [[uint32_t_82]] - code

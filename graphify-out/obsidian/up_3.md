@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 446"
-location: "L136"
+community: "Community 444"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_446
+  - community/Community_444
 ---
 
 # up
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:136)
+in [[frames.h]] · [include/fieldgeom/process/frames.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:77)
 
 ```cpp
-  float rho, m, up;
+    IAffine down;  // parent -> this frame
+    IAffine up;    // this frame -> parent
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Radial]] - `defines` [EXTRACTED]
+- [[One_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_446
+#graphify/code #graphify/EXTRACTED #community/Community_444

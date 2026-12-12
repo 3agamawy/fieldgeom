@@ -31,6 +31,6 @@ enum class DfmCheck : std::uint8_t { Walls, Corners, Reach, Clearance };
 - [[Walls_4]] - `case_of` [EXTRACTED]
 - [[checks.h]] - `contains` [EXTRACTED]
 - [[dfm_check()]] - `references` [EXTRACTED]
-- [[to_string()_5]] - `references` [EXTRACTED]
+- [[to_string()_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_423

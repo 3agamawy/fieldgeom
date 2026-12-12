@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/document.cpp"
 type: "code"
-community: "Community 267"
+community: "Community 378"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/Community_378
 ---
 
 # Document::edit()
@@ -73,7 +73,7 @@ bool Document::edit(std::uint32_t solid, std::uint32_t index, const feature::Rou
 - [[RoundEdit_4]] - `references` [EXTRACTED]
 - [[document.cpp]] - `contains` [EXTRACTED]
 - [[edited()_1]] - `calls` [EXTRACTED]
-- [[string_74]] - `references` [EXTRACTED]
-- [[uint32_t_59]] - `references` [EXTRACTED]
+- [[string_102]] - `references` [EXTRACTED]
+- [[uint32_t_79]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_267
+#graphify/code #graphify/EXTRACTED #community/Community_378

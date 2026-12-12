@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 179"
 location: "L625"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_179
 ---
 
 # .place_corners()
@@ -107,9 +107,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:625](vscode://file/C:/Users/3agamawy
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[meet()_1]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[size_8]] - `calls` [EXTRACTED]
-- [[unit()_8]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[size_3]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_179

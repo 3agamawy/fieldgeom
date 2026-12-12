@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/interval_math.h"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 78"
-location: "L66"
+community: "Community 25"
+location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_25
 ---
 
 # .add()
@@ -14,18 +14,56 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::IntervalMath::add` · in [[interval_math.h]] · [include/fieldgeom/core/interval_math.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval_math.h:66)
+in [[formula.cpp]] · [src/compile/formula.cpp:359](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:359)
 
 ```cpp
-  static FG_IM B add(const B& a, const B& b) { return {add_down(a.lo, b.lo), add_up(a.hi, b.hi)}; }
+  // Puts the steps of instruction `i` on the list, its negative with `flip`. `waiting`: how many
+  // values wait below it.
+  bool add(std::uint32_t i, bool flip, int waiting, int level) {
+    if (waiting >= f::kDepth || level > kMostLevels || out_.steps.size() > kMostSteps) {
+      why_ = out_.steps.size() > kMostSteps ? "it has too many shapes" : "it is nested too deeply";
+      return false;
+    }
+    while (program_.tape[i].op == Op::Neg) {
+      i = program_.tape[i].a;
+      flip = !flip;
+    }
+    const Instr& in = program_.tape[i];
+    switch (in.op) {
+      case Op::Leaf: {
+        leaf(shape_of(program_.leaves[in.a]), in.a, flip, f::kLoad);
+        return true;
+      }
+      case Op::Offset: {
+        if (!add(in.a, flip, waiting, level + 1)) return false;
+        f::Step s{};
+        s.op = f::kOffset;
+        s.upright = 1;
+        s.k[0] = static_cast<float>(flip ? -in.c.mid() : in.c.mid());
+        s.k[1] = static_cast<float>(in.c.rad() + 2.0 * kU * std::fabs(in.c.mid()));
+        put(s);
+        return true;
+      }
+      case Op::Min:
+      case Op::Max:
+        return join(i, flip, waiting, level);
+      default:
+        why_ = "it has a step that is not known here";
+        return false;
+    }
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[B_16]] - `references` [EXTRACTED]
-- [[FG_IM]] - `references` [EXTRACTED]
-- [[IntervalMath]] - `method` [EXTRACTED]
-- [[add_down()]] - `calls` [EXTRACTED]
-- [[add_up()]] - `calls` [EXTRACTED]
+- [[dot-add()_12]] - `calls` [EXTRACTED]
+- [[dot-join()_1]] - `calls` [EXTRACTED]
+- [[dot-leaf()_2]] - `calls` [EXTRACTED]
+- [[dot-mid()_1]] - `calls` [INFERRED]
+- [[dot-put()_1]] - `calls` [EXTRACTED]
+- [[dot-rad()]] - `calls` [INFERRED]
+- [[Maker]] - `method` [EXTRACTED]
+- [[shape_of()]] - `calls` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -30,7 +30,7 @@ std::string feature_text(const graph::Features& all, graph::FeatureId id) {
 - [[Features_9]] - `references` [EXTRACTED]
 - [[Features]] - `references` [INFERRED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
 - [[write_text()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

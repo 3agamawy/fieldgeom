@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 151"
-location: "L1216"
+community: "Community 14"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_14
 ---
 
 # .first()
@@ -14,32 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1216](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1216)
+`fg::sweep::Swept::first` · in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:104)
 
 ```cpp
-  // The number given to an item when it was first met. True when this is that first time.
-  bool first(std::vector<std::uint32_t>& numbers, std::uint32_t& next, std::uint32_t index) {
-    if (numbers.size() <= index) {
-      numbers.resize(static_cast<std::size_t>(index) + 1, kNoIndex);
-    }
-    const bool fresh = numbers[index] == kNoIndex;
-    if (fresh) {
-      numbers[index] = next++;
-    }
-    u32(numbers[index]);
-    flag(fresh);
-    return fresh;
-  }
+  // The same tool along the first `count` moves only. Null when count is 0 or too large.
+  std::shared_ptr<const Swept> first(std::size_t count) const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_1]] - `calls` [EXTRACTED]
-- [[dot-flag()_2]] - `calls` [EXTRACTED]
-- [[dot-u32()]] - `calls` [EXTRACTED]
-- [[dot-vertex()_1]] - `calls` [EXTRACTED]
-- [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[Swept]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_14

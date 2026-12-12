@@ -27,8 +27,8 @@ void put(JsonWriter& w, const Vec3& p) {
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[recognise.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[vector_74]] - `references` [EXTRACTED]
 - [[write_members()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_306

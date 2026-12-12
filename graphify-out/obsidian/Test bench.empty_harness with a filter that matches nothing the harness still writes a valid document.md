@@ -1,12 +1,12 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "concept"
-community: "Community 344"
+community: "Community 184"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_344
+  - community/Community_184
 ---
 
 # Test bench.empty_harness: with a filter that matches nothing the harness still writes a valid document
@@ -29,4 +29,4 @@ fg_set_compiler_flags(fg_speed_check)
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[benchmain.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_344
+#graphify/concept #graphify/INFERRED #community/Community_184

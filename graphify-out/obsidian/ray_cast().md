@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 322"
-location: "L30"
+community: "Community 4"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_4
 ---
 
 # ray_cast()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.cpp]] · [src/query/query.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/query.cpp:30)
+in [[query.cpp]] · [src/query/query.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/query.cpp:32)
 
 ```cpp
 RayHit ray_cast(const compile::Program& program, const Vec3& origin, const Vec3& way,
@@ -93,7 +93,7 @@ RayHit ray_cast(const compile::Program& program, const Vec3& origin, const Vec3&
 <!-- context:end -->
 
 ## Connections
-- [[8. Three ways to form the surface, side by side]] - `references` [INFERRED]
+- [[8. Three ways to form the surface, side by side_1]] - `references` [INFERRED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Marks 101 and 102 the three paths on the same parts]] - `references` [INFERRED]
@@ -102,4 +102,4 @@ RayHit ray_cast(const compile::Program& program, const Vec3& origin, const Vec3&
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_4

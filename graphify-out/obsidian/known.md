@@ -27,13 +27,13 @@ struct Known {
 <!-- context:end -->
 
 ## Connections
-- [[Formula_9]] - `references` [EXTRACTED]
+- [[Formula_10]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[centre_6]] - `defines` [EXTRACTED]
-- [[file_2]] - `defines` [EXTRACTED]
-- [[formula_10]] - `defines` [EXTRACTED]
+- [[file_3]] - `defines` [EXTRACTED]
+- [[formula_11]] - `defines` [EXTRACTED]
 - [[known()]] - `references` [EXTRACTED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
-- [[reach_7]] - `defines` [EXTRACTED]
+- [[reach_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_315

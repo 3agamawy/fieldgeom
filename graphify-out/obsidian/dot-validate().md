@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 35"
-location: "L150"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::validate` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:150)
+`fg::graph::Graph::validate` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:154](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:154)
 
 ```cpp
   // Everything wrong with the graph under `root`. Empty when it can be compiled. Sizes of

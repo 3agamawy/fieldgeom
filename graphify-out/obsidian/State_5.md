@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 240"
+community: "Community 248"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_248
 ---
 
 # State
@@ -26,4 +26,4 @@ export interface State { models: ModelState[]; jobs: JobStatus[]; memory?: Memor
 - [[MemoryUse_1]] - `references` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_248

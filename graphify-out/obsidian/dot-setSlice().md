@@ -97,7 +97,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:397](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_22]] - `calls` [EXTRACTED]
+- [[dot-add()_24]] - `calls` [EXTRACTED]
 - [[dot-draw()_1]] - `calls` [EXTRACTED]
 - [[dot-mask()]] - `calls` [EXTRACTED]
 - [[dot-material()]] - `calls` [EXTRACTED]

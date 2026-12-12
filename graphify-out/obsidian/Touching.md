@@ -26,11 +26,11 @@ struct Touching {
 <!-- context:end -->
 
 ## Connections
-- [[Profile]] - `references` [EXTRACTED]
+- [[Profile_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_14]] - `defines` [EXTRACTED]
-- [[name_15]] - `defines` [EXTRACTED]
-- [[profile_3]] - `defines` [EXTRACTED]
+- [[name_18]] - `defines` [EXTRACTED]
+- [[profile_6]] - `defines` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[touching()]] - `references` [EXTRACTED]
 

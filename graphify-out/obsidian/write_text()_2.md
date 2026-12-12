@@ -107,10 +107,10 @@ void write_text(const Report& r, std::string& out) {
 - [[features()]] - `calls` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[finding()]] - `calls` [EXTRACTED]
-- [[label()_1]] - `calls` [EXTRACTED]
+- [[label()]] - `calls` [EXTRACTED]
 - [[node_text()_1]] - `calls` [EXTRACTED]
 - [[spaced()]] - `calls` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
 - [[text_of()_5]] - `calls` [EXTRACTED]
 - [[write_round()]] - `calls` [EXTRACTED]
 

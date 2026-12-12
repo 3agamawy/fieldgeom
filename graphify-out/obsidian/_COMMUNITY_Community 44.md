@@ -1,11 +1,11 @@
 ---
 type: community
-members: 40
+members: 66
 ---
 
 # Community 44
 
-**Members:** 40 nodes
+**Members:** 66 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,44 +14,70 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Array()_2]] - code - src/brep/bricks_build.cpp
+- [[dot-OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[dot-all()]] - code - src/brep/bricks_build.cpp
 - [[dot-bytes()]] - code - include/fieldgeom/brep/bricks.h
-- [[dot-data()]] - code - src/brep/bricks_build.cpp
+- [[dot-copy()_2]] - code - src/brep/bricks_build.cpp
+- [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
+- [[dot-grow()_2]] - code - src/brep/bricks_build.cpp
+- [[dot-ok()]] - code - src/brep/bricks_build.cpp
+- [[dot-operator=()]] - code - src/brep/bricks_build.cpp
+- [[dot-put()_2]] - code - src/brep/bricks_build.cpp
+- [[dot-read()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-resize()]] - code - src/brep/bricks_build.cpp
 - [[dot-view()_1]] - code - include/fieldgeom/brep/bricks.h
-- [[Answer_11]] - code
+- [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
+- [[dot-~OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[Answer_12]] - code
+- [[Array_1]] - code - src/brep/bricks_build.cpp
 - [[Bricks]] - code - include/fieldgeom/brep/bricks.h
 - [[Bricksbytes()]] - code - src/brep/bricks_build.cpp
-- [[Bricksview()]] - code - src/brep/bricks_build.cpp
 - [[Cell_14]] - code
-- [[Corner_2]] - code - src/brep/bricks_build.cpp
-- [[FaceSet_23]] - code
+- [[FaceSet_22]] - code
 - [[Fine_6]] - code
-- [[Placed_5]] - code
+- [[OnThreads]] - code - src/brep/bricks_build.cpp
+- [[Placed_8]] - code
 - [[Tables_1]] - code - include/fieldgeom/brep/bricks.h
-- [[View_15]] - code
 - [[View_16]] - code
-- [[bricks_build.cpp]] - code - src/brep/bricks_build.cpp
+- [[busy_]] - code - src/brep/bricks_build.cpp
 - [[can_split()]] - code - src/brep/bricks_build.cpp
-- [[cells_8]] - code - include/fieldgeom/brep/bricks.h
-- [[condition_variable_1]] - concept
+- [[cells_9]] - code - include/fieldgeom/brep/bricks.h
+- [[condition_variable]] - code
+- [[done_]] - code - src/brep/bricks_build.cpp
 - [[entry_of()]] - code - src/brep/bricks_build.cpp
 - [[evaluate()_3]] - code - src/brep/bricks_build.cpp
 - [[fine_5]] - code - include/fieldgeom/brep/bricks.h
+- [[function_9]] - code
 - [[grid_2]] - code - include/fieldgeom/brep/bricks.h
-- [[int64_t_8]] - code
-- [[left_4]] - code - src/brep/bricks_build.cpp
+- [[int64_t_9]] - code
+- [[job_]] - code - src/brep/bricks_build.cpp
+- [[kFaces]] - code - src/brep/bricks_build.cpp
+- [[mutex_9]] - code
+- [[mutex__8]] - code - src/brep/bricks_build.cpp
 - [[nodes_5]] - code - include/fieldgeom/brep/bricks.h
 - [[part_bricks()]] - code - src/brep/bricks_build.cpp
 - [[part_bytes()]] - code - src/brep/bricks_build.cpp
 - [[part_of()_1]] - code - src/brep/bricks_build.cpp
+- [[pool_]] - code - src/brep/bricks_build.cpp
+- [[round__1]] - code - src/brep/bricks_build.cpp
 - [[set_11]] - code - include/fieldgeom/brep/bricks.h
-- [[shape_24]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_42]] - code
-- [[size_t_55]] - code
+- [[shape_23]] - code - include/fieldgeom/brep/bricks.h
+- [[shared_ptr_50]] - code
+- [[size_t_57]] - code
 - [[slack_4]] - code - include/fieldgeom/brep/bricks.h
-- [[span_37]] - code
+- [[span_44]] - code
 - [[split_bricks()]] - code - src/brep/bricks_build.cpp
-- [[tables_4]] - code - include/fieldgeom/brep/bricks.h
-- [[vector_124]] - code
+- [[start_]] - code - src/brep/bricks_build.cpp
+- [[stop_]] - code - src/brep/bricks_build.cpp
+- [[string_118]] - code
+- [[tables_6]] - code - include/fieldgeom/brep/bricks.h
+- [[thread_1]] - code
+- [[uint64_t_60]] - code
+- [[v_]] - code - src/brep/bricks_build.cpp
+- [[vector_135]] - code
+- [[vector_136]] - code
+- [[why__2]] - code - src/brep/bricks_build.cpp
 - [[word_ends()]] - code - src/brep/bricks_build.cpp
 - [[words_2]] - code - include/fieldgeom/brep/bricks.h
 
@@ -63,35 +89,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 157]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 96]]
-- 5 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 162]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 294]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 185]]
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 10 edges to [[_COMMUNITY_Community 157]]
+- 10 edges to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 162]]
+- 7 edges to [[_COMMUNITY_Community 48]]
+- 6 edges to [[_COMMUNITY_Community 132]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 325]]
 - 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 136]]
 - 1 edge to [[_COMMUNITY_Community 202]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 350]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[bricks_build.cpp]] - degree 39, connects to 13 communities
-- [[Bricks]] - degree 51, connects to 12 communities
-- [[Placed_5]] - degree 5, connects to 4 communities
-- [[size_t_55]] - degree 9, connects to 2 communities
+- [[Bricks]] - degree 51, connects to 9 communities
+- [[Placed_8]] - degree 5, connects to 3 communities
+- [[evaluate()_3]] - degree 8, connects to 2 communities
 - [[word_ends()]] - degree 7, connects to 2 communities
+- [[entry_of()]] - degree 6, connects to 2 communities

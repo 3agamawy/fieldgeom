@@ -41,13 +41,13 @@ void add_samples(Pack& pack, std::span<const eval::Sample> samples, Model& model
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_19]] - `calls` [INFERRED]
+- [[dot-add()_21]] - `calls` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Pack]] - `references` [EXTRACTED]
-- [[Sample_11]] - `references` [EXTRACTED]
+- [[Sample_14]] - `references` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]
-- [[span_8]] - `references` [EXTRACTED]
+- [[span_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

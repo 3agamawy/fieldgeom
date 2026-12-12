@@ -28,7 +28,7 @@ bool weights_ok(const std::vector<double>& w, std::size_t n) {
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_bspline()]] - `calls` [EXTRACTED]
 - [[read_spline()]] - `calls` [EXTRACTED]
-- [[size_t_31]] - `references` [EXTRACTED]
-- [[vector_70]] - `references` [EXTRACTED]
+- [[size_t_33]] - `references` [EXTRACTED]
+- [[vector_75]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

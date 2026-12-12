@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 298"
-location: "L220"
+community: "Community 246"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/Community_246
 ---
 
 # cells
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:220](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:220)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:56)
 
 ```cpp
-  std::array<std::uint32_t, 4> cells{};  // around the edge, counter-clockwise seen from outside
+  double size = 0.0;               // the side of a cell, mm
+  std::uint32_t levels = 0;        // the search started from cells 2^levels cells wide
+  std::vector<Cell> cells;         // sorted. The surface passes through no cell that is not here
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Crossing_1]] - `defines` [EXTRACTED]
+- [[SurfaceCells]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/Community_246

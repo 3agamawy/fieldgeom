@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/edit.h"
+source_file: "src/feature/edit.cpp"
 type: "code"
-community: "Community 141"
-location: "L66"
+community: "Community 172"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_172
 ---
 
 # makers
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[edit.h]] · [include/fieldgeom/feature/edit.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:66)
+in [[edit.cpp]] · [src/feature/edit.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/edit.cpp:82)
 
 ```cpp
-  double over = 0.0;                        // how far a plug reaches into the material, mm
-  std::vector<graph::NodeId> plugs;         // placed nodes that take the imported feature away
-  std::vector<graph::NodeId> makers;        // placed nodes that make it again
+  std::vector<Piece> makers;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EditedRound]] - `defines` [EXTRACTED]
+- [[Pieces_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_172

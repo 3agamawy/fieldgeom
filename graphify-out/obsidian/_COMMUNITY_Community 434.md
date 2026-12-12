@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[EdgePoint]] - code - include/fieldgeom/mesh/export.h
-- [[a_14]] - code - include/fieldgeom/mesh/export.h
-- [[b_13]] - code - include/fieldgeom/mesh/export.h
+- [[a_12]] - code - include/fieldgeom/mesh/export.h
+- [[b_11]] - code - include/fieldgeom/mesh/export.h
 - [[normal_a]] - code - include/fieldgeom/mesh/export.h
 - [[normal_b]] - code - include/fieldgeom/mesh/export.h
 - [[point_17]] - code - include/fieldgeom/mesh/export.h

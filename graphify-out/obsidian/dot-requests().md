@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 38"
+community: "Community 122"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_122
 ---
 
 # .requests()
@@ -31,7 +31,7 @@ const std::vector<std::string>& Service::requests() const { return impl_->listed
 ## Connections
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[vector_111]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_122

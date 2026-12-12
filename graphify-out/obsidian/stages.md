@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "include/fieldgeom/sweep/profile.h"
 type: "code"
-community: "Community 59"
-location: "L702"
+community: "Community 4"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_4
 ---
 
 # stages
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:702](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:702)
+in [[profile.h]] · [include/fieldgeom/sweep/profile.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/profile.h:38)
 
 ```cpp
-  std::vector<std::string> stages;
+  std::vector<Stage> stages;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RecordingJob]] - `defines` [EXTRACTED]
+- [[Profile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_4

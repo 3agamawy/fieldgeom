@@ -41,13 +41,13 @@ struct PatchFoot {
 - [[PatchFacenearest()]] - `references` [EXTRACTED]
 - [[PatchFacenearest_untrimmed()]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_7]] - `defines` [EXTRACTED]
-- [[hi_3]] - `defines` [EXTRACTED]
-- [[lo_3]] - `defines` [EXTRACTED]
+- [[at_6]] - `defines` [EXTRACTED]
+- [[hi_2]] - `defines` [EXTRACTED]
+- [[lo_2]] - `defines` [EXTRACTED]
 - [[normal_1]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[side_8]] - `defines` [EXTRACTED]
-- [[u_3]] - `defines` [EXTRACTED]
-- [[v_6]] - `defines` [EXTRACTED]
+- [[u_1]] - `defines` [EXTRACTED]
+- [[v_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

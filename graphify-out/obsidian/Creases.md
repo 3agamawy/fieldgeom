@@ -31,10 +31,10 @@ struct Creases {
 - [[CreasePoint]] - `references` [EXTRACTED]
 - [[asked_12]] - `defines` [EXTRACTED]
 - [[corners()]] - `references` [EXTRACTED]
-- [[edges_8]] - `defines` [EXTRACTED]
+- [[edges_7]] - `defines` [EXTRACTED]
 - [[export.h]] - `contains` [EXTRACTED]
-- [[points_25]] - `defines` [EXTRACTED]
-- [[uint64_t_52]] - `references` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
+- [[points_24]] - `defines` [EXTRACTED]
+- [[uint64_t_55]] - `references` [EXTRACTED]
+- [[vector_129]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_402

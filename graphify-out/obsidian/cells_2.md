@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/cells.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 246"
-location: "L56"
+community: "Community 162"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_162
 ---
 
 # cells
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cells.h]] · [include/fieldgeom/view/cells.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:56)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:36)
 
 ```cpp
-  double size = 0.0;               // the side of a cell, mm
-  std::uint32_t levels = 0;        // the search started from cells 2^levels cells wide
-  std::vector<Cell> cells;         // sorted. The surface passes through no cell that is not here
+  double worth = 3e-5;        // if its share of the cube times its work is more than this
+  int deepest = 12;           // how often the cube may be halved, at most brick::kLevels
+  std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceCells]] - `defines` [EXTRACTED]
+- [[BrickOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_162

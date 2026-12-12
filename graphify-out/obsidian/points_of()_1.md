@@ -37,9 +37,9 @@ void points_of(const Part& part, double spacing, std::vector<Vec3>& points,
 ## Connections
 - [[Part_5]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [EXTRACTED]
+- [[TEST()_38]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[scan_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_108]] - `references` [EXTRACTED]
+- [[vector_115]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_366

@@ -16,16 +16,16 @@ Where its members come from:
 ## Members
 - [[Part_7]] - code - tests/view_test.cpp
 - [[block()]] - code - tests/view_test.cpp
-- [[evaluator_5]] - code - tests/view_test.cpp
+- [[evaluator_6]] - code - tests/view_test.cpp
 - [[from_file()]] - code - tests/view_test.cpp
 - [[made()_4]] - code - tests/view_test.cpp
 - [[name_37]] - code - tests/view_test.cpp
 - [[plate()]] - code - tests/view_test.cpp
-- [[program_11]] - code - tests/view_test.cpp
+- [[program_14]] - code - tests/view_test.cpp
 - [[ring()_1]] - code - tests/view_test.cpp
-- [[shared_ptr_37]] - code
-- [[string_105]] - code
-- [[unique_ptr_17]] - code
+- [[shared_ptr_44]] - code
+- [[string_107]] - code
+- [[unique_ptr_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,8 +38,8 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 185]]
 - 5 edges to [[_COMMUNITY_Community 414]]
 - 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes

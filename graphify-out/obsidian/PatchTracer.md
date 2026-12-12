@@ -103,7 +103,7 @@ class PatchTracer {
 
 ## Connections
 - [[dot-PatchTracer()]] - `method` [EXTRACTED]
-- [[dot-add()_16]] - `method` [EXTRACTED]
+- [[dot-add()_18]] - `method` [EXTRACTED]
 - [[dot-at_side()]] - `method` [EXTRACTED]
 - [[dot-follow()_1]] - `method` [EXTRACTED]
 - [[dot-join()_3]] - `method` [EXTRACTED]
@@ -127,7 +127,7 @@ class PatchTracer {
 - [[point_]] - `defines` [EXTRACTED]
 - [[samples_]] - `defines` [EXTRACTED]
 - [[sense_]] - `defines` [EXTRACTED]
-- [[size_t_15]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

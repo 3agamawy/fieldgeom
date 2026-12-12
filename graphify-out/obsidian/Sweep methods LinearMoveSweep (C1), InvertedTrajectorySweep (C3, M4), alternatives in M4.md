@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
-> | Layer | Module | Namespace | Contents | Depends on |
-> |---|---|---|---|---|
-> | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 8. Sweeps (Phase 2)
+> | Method | Plan item | How the minimum is found | Guarantee |
+> |---|---|---|---|
+> | `LinearMoveSweep` | C1 | A convex tool moved along a line gives a convex function of `t`. Bracketing shrinks an interval that must contain the minimum | The value error is at most the bracket width times the move length, reported in `error_bound` |
 
-Open in VS Code: [docs/ARCHITECTURE.md:94](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:94)
+Open in VS Code: [docs/ARCHITECTURE.md:1071](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1071)
 <!-- context:end -->
 
 ## Connections

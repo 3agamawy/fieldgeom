@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 101"
-location: "L82"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:82)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:84)
 
 ```cpp
   Sweep,

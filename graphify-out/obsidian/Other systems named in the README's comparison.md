@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/REFERENCES.md` › References: prior art, what fieldgeom takes from it, and where it differs
+> [!quote] [[REFERENCES_1|docs/REFERENCES.md]] › References: prior art, what fieldgeom takes from it, and where it differs
 > **Other systems named in the README's comparison**
 >
 > Only Open CASCADE was run here. The rest is from public material, and the review that the brief

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 408"
-location: "L100"
+community: "Community 91"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_408
+  - community/Community_91
 ---
 
 # box
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:100)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:175](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:175)
 
 ```cpp
-  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
-  Box3 box;   // contains the part
+    double gap;          // in mm, at most info.tolerance
+    Box3 box;            // holds the face, or everything when it has no box
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[Loose]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_408
+#graphify/code #graphify/EXTRACTED #community/Community_91

@@ -32,7 +32,7 @@ enum class Ent : std::uint16_t {
 ## Connections
 - [[dot-attr()]] - `references` [EXTRACTED]
 - [[dot-ent()]] - `references` [EXTRACTED]
-- [[dot-find()_4]] - `references` [EXTRACTED]
+- [[dot-find()_5]] - `references` [EXTRACTED]
 - [[dot-is_a()]] - `references` [EXTRACTED]
 - [[dot-offset()]] - `references` [EXTRACTED]
 - [[dot-principal()]] - `references` [EXTRACTED]

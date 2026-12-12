@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/view/camera.h"
 type: "code"
-community: "Community 45"
-location: "L51"
+community: "Community 28"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_28
 ---
 
 # origin
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:51)
+in [[camera.h]] · [include/fieldgeom/view/camera.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/camera.h:27)
 
 ```cpp
-  FaceOrigin origin;
+  Vec3 origin;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceName]] - `defines` [EXTRACTED]
+- [[Ray]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_28

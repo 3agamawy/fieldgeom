@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 342"
-location: "L359"
+community: "Community 157"
+location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_157
 ---
 
 # .add()
@@ -14,56 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:359](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:359)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:307](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:307)
 
 ```cpp
-  // Puts the steps of instruction `i` on the list, its negative with `flip`. `waiting`: how many
-  // values wait below it.
-  bool add(std::uint32_t i, bool flip, int waiting, int level) {
-    if (waiting >= f::kDepth || level > kMostLevels || out_.steps.size() > kMostSteps) {
-      why_ = out_.steps.size() > kMostSteps ? "it has too many shapes" : "it is nested too deeply";
-      return false;
-    }
-    while (program_.tape[i].op == Op::Neg) {
-      i = program_.tape[i].a;
-      flip = !flip;
-    }
-    const Instr& in = program_.tape[i];
-    switch (in.op) {
-      case Op::Leaf: {
-        leaf(shape_of(program_.leaves[in.a]), in.a, flip, f::kLoad);
-        return true;
+    void add(std::uint32_t vertex, const Vec3& x, const Vec3& normal, std::uint32_t name,
+             std::uint32_t by) {
+      std::vector<std::size_t>& here = at[vertex];
+      auto same = std::find_if(here.begin(), here.end(),
+                               [&](std::size_t i) { return norm(all[i].x - x) < brick::kSame; });
+      if (same == here.end()) {
+        here.push_back(all.size());
+        all.push_back({x, normal, name, {}});
+        same = here.end() - 1;
       }
-      case Op::Offset: {
-        if (!add(in.a, flip, waiting, level + 1)) return false;
-        f::Step s{};
-        s.op = f::kOffset;
-        s.upright = 1;
-        s.k[0] = static_cast<float>(flip ? -in.c.mid() : in.c.mid());
-        s.k[1] = static_cast<float>(in.c.rad() + 2.0 * kU * std::fabs(in.c.mid()));
-        put(s);
-        return true;
+      if (by != kNoIndex) {
+        all[*same].by.push_back(by);
       }
-      case Op::Min:
-      case Op::Max:
-        return join(i, flip, waiting, level);
-      default:
-        why_ = "it has a step that is not known here";
-        return false;
     }
-  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_10]] - `calls` [EXTRACTED]
-- [[dot-join()_1]] - `calls` [EXTRACTED]
-- [[dot-leaf()_2]] - `calls` [EXTRACTED]
-- [[dot-mid()_1]] - `calls` [INFERRED]
-- [[dot-put()_1]] - `calls` [EXTRACTED]
-- [[dot-rad()]] - `calls` [INFERRED]
-- [[Maker]] - `method` [EXTRACTED]
-- [[shape_of()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[Points]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/Community_157

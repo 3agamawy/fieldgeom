@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 175"
-location: "L54"
+community: "Community 246"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_246
 ---
 
 # tolerance
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:54)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:85)
 
 ```cpp
-  double tolerance = 0.0;
+  double spacing = 0.0;            // the side of a cell, mm. 0: as CellOptions::size
+  double tolerance = 0.0;          // how far a witness may be from the surface, mm. 0: spacing / 64
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[WitnessOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_246

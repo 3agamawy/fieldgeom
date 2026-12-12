@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/witness.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 384"
-location: "L120"
+community: "Community 349"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_384
+  - community/Community_349
 ---
 
 # cells
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.h]] · [include/fieldgeom/view/witness.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:120)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:97)
 
 ```cpp
-  bool done = false;          // false: cancelled or too many cells. The cache is as it was
-  std::uint64_t cells = 0;    // cells that were filled again
+  u32 cells = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Refilled]] - `defines` [EXTRACTED]
+- [[Level]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_384
+#graphify/code #graphify/EXTRACTED #community/Community_349

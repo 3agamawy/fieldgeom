@@ -22,7 +22,7 @@ enum class EditOp : std::uint8_t { Resize, Move, Remove };
 <!-- context:end -->
 
 ## Connections
-- [[Move_2]] - `case_of` [EXTRACTED]
+- [[Move_10]] - `case_of` [EXTRACTED]
 - [[Remove]] - `case_of` [EXTRACTED]
 - [[Resize]] - `case_of` [EXTRACTED]
 - [[RoundEdit]] - `references` [EXTRACTED]

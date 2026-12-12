@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 367"
+community: "Community 280"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/Community_280
 ---
 
 # Viewed
@@ -31,21 +31,21 @@ struct Viewed {
 
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[edges_7]] - `defines` [EXTRACTED]
+- [[edges_4]] - `defines` [EXTRACTED]
 - [[errors]] - `defines` [EXTRACTED]
-- [[faces_17]] - `defines` [EXTRACTED]
-- [[faces_not_exact_1]] - `defines` [EXTRACTED]
-- [[file_3]] - `defines` [EXTRACTED]
+- [[faces_13]] - `defines` [EXTRACTED]
+- [[faces_not_exact]] - `defines` [EXTRACTED]
+- [[file_1]] - `defines` [EXTRACTED]
 - [[index_page()]] - `references` [EXTRACTED]
 - [[not_drawn]] - `defines` [EXTRACTED]
-- [[note_7]] - `defines` [EXTRACTED]
+- [[note_4]] - `defines` [EXTRACTED]
 - [[page]] - `defines` [EXTRACTED]
-- [[parts_5]] - `defines` [EXTRACTED]
-- [[solids_7]] - `defines` [EXTRACTED]
+- [[parts_4]] - `defines` [EXTRACTED]
+- [[solids_6]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
-- [[status_14]] - `defines` [EXTRACTED]
-- [[string_79]] - `references` [EXTRACTED]
-- [[uint64_t_44]] - `references` [EXTRACTED]
+- [[status_11]] - `defines` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
+- [[uint64_t_37]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_367
+#graphify/code #graphify/EXTRACTED #community/Community_280

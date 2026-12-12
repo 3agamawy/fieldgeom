@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 57"
+community: "Community 462"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_462
 ---
 
 # patch
@@ -25,4 +25,4 @@ in [[export.cpp]] · [src/mesh/export.cpp:102](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Crossing_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_462

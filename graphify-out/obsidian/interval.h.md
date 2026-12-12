@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_4
 ---
 
 # interval.h
@@ -233,24 +233,27 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
+- [[frames.h]] - `imports` [EXTRACTED]
 - [[from()]] - `contains` [EXTRACTED]
 - [[hull()_1]] - `contains` [EXTRACTED]
 - [[interval_math.h]] - `imports` [EXTRACTED]
 - [[interval_math_test.cpp]] - `imports` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
-- [[is()]] - `contains` [EXTRACTED]
+- [[is()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
-- [[limits_1]] - `imports` [EXTRACTED]
+- [[limits_2]] - `imports` [EXTRACTED]
 - [[max()]] - `contains` [EXTRACTED]
 - [[min()]] - `contains` [EXTRACTED]
 - [[operator-()_1]] - `contains` [EXTRACTED]
 - [[possibly_less()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
+- [[profile.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sqr()]] - `contains` [EXTRACTED]
 - [[sqrt()]] - `contains` [EXTRACTED]
+- [[sweep.h]] - `imports` [EXTRACTED]
 - [[up()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_4

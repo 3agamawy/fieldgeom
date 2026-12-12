@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/look.ts"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 4"
-location: "L64"
+community: "Community 288"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_288
 ---
 
 # point()
@@ -14,20 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:64](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:64)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:149)
 
-```text
-export const point = (p: Vec, digits = 6) => p.map((x) => mm(Math.abs(x) < 5e-13 ? 0 : x, digits)).join(',  ');
+```cpp
+FG_HOT Point point(const View& v, double x, double y, double z) {
+  const double d[3] = {x - v.centre[0], y - v.centre[1], z - v.centre[2]};
+  Point p;
+  p.hi = {static_cast<float>(d[0]), static_cast<float>(d[1]), static_cast<float>(d[2])};
+  p.lo = {static_cast<float>(d[0] - static_cast<double>(p.hi.x)),
+          static_cast<float>(d[1] - static_cast<double>(p.hi.y)),
+          static_cast<float>(d[2] - static_cast<double>(p.hi.z))};
+  return p;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Readout()_1]] - `calls` [EXTRACTED]
-- [[Workspace()]] - `calls` [EXTRACTED]
-- [[faceLines()]] - `calls` [EXTRACTED]
-- [[look.test.ts]] - `imports` [EXTRACTED]
-- [[look.ts]] - `contains` [EXTRACTED]
-- [[mm()_1]] - `calls` [EXTRACTED]
-- [[workspace.tsx]] - `imports` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
+- [[View_1]] - `references` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_288

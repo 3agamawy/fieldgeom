@@ -22,6 +22,6 @@ From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.
 <!-- context:end -->
 
 ## Connections
-- [[Scene_2]] - `rationale_for` [EXTRACTED]
+- [[Scene_3]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_188

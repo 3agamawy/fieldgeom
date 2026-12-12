@@ -1,8 +1,8 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/brep/patch_math.h"
 type: "code"
 community: "Community 153"
-location: "L671"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:671](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:671)
+in [[patch_math.h]] · [src/brep/patch_math.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:39)
 
 ```cpp
-    Vec3 at;
+  Control at, u, v, uu, uv, vv;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
-- [[extent_of()]] - `calls` [INFERRED]
+- [[Jet]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

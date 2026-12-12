@@ -103,7 +103,7 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 
 ## Connections
 - [[dot-entire()]] - `calls` [EXTRACTED]
-- [[dot-eval()_5]] - `calls` [EXTRACTED]
+- [[dot-eval()_7]] - `calls` [EXTRACTED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[Detail]] - `references` [EXTRACTED]

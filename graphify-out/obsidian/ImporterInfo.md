@@ -31,9 +31,9 @@ struct ImporterInfo {
 - [[ImporterRegistrylist()]] - `references` [EXTRACTED]
 - [[extensions]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[name_9]] - `defines` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[name_12]] - `defines` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 - [[version_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

@@ -38,7 +38,7 @@ std::uint64_t CardBudget::share() const {
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[CardBudget]] - `method` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
-- [[use_3]] - `calls` [EXTRACTED]
+- [[uint64_t_26]] - `references` [EXTRACTED]
+- [[use_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

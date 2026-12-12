@@ -30,9 +30,9 @@ tags:
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `defines` [EXTRACTED]
-- [[box_22]] - `defines` [EXTRACTED]
-- [[face_44]] - `defines` [EXTRACTED]
+- [[box_19]] - `defines` [EXTRACTED]
+- [[face_43]] - `defines` [EXTRACTED]
 - [[gap_1]] - `defines` [EXTRACTED]
-- [[uint32_t_110]] - `references` [EXTRACTED]
+- [[uint32_t_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

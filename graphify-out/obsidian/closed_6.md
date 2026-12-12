@@ -1,12 +1,12 @@
 ---
-source_file: "bench/surface_paths.cpp"
+source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 387"
-location: "L208"
+community: "Community 270"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_387
+  - community/Community_270
 ---
 
 # closed
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:208](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:208)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:41](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:41)
 
-```cpp
-  std::uint64_t closed = 0;
+```text
+// Models being closed: their jobs go with them.
+const closed = new Set<number>();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_1]] - `defines` [EXTRACTED]
+- [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_387
+#graphify/code #graphify/EXTRACTED #community/Community_270

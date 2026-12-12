@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 2"
+community: "Community 33"
 location: "L756"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_33
 ---
 
 # Bank, Bugdayci 2026: FusionCut, B-rep cutter-workpiece engagement
@@ -44,4 +44,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:757](vscode://file/C:/Users/3agamawy
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_2
+#graphify/paper #graphify/EXTRACTED #community/Community_33

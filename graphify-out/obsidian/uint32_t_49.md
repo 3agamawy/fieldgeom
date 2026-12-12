@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[CellOptions]] - `references` [EXTRACTED]
-- [[SurfaceCells]] - `references` [EXTRACTED]
+- [[WitnessOptions]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

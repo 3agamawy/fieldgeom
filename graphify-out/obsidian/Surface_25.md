@@ -19,7 +19,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[Drawn]] - `references` [EXTRACTED]
 - [[open_sides()_1]] - `references` [EXTRACTED]
-- [[print()_2]] - `references` [EXTRACTED]
+- [[print()_1]] - `references` [EXTRACTED]
 - [[triangle()_1]] - `references` [EXTRACTED]
 - [[volume()]] - `references` [EXTRACTED]
 

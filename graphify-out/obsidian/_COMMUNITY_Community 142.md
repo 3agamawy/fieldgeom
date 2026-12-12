@@ -38,8 +38,8 @@ Where its members come from:
 - [[next_1]] - code - src/api/gpu_evaluator.h
 - [[pair_2]] - code
 - [[taken_]] - code - src/api/gpu_evaluator.h
-- [[uint64_t_13]] - code
-- [[vector_21]] - code
+- [[uint64_t_12]] - code
+- [[vector_28]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,10 +50,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 169]]
-- 6 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 185]]
+- 3 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 207]]
 - 2 edges to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 88]]

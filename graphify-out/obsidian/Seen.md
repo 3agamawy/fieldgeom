@@ -32,9 +32,9 @@ struct Seen {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[distance_6]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
-- [[normal_10]] - `defines` [EXTRACTED]
+- [[normal_11]] - `defines` [EXTRACTED]
 - [[point_14]] - `defines` [EXTRACTED]
-- [[radius_9]] - `defines` [EXTRACTED]
+- [[radius_8]] - `defines` [EXTRACTED]
 - [[toward]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_373

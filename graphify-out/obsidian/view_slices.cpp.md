@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 144"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_144
 ---
 
 # view_slices.cpp
@@ -357,7 +357,7 @@ Opening comment:
 
 ## Connections
 - [[Fingerprint_3]] - `imports` [EXTRACTED]
-- [[Model_16]] - `imports` [EXTRACTED]
+- [[Model_20]] - `imports` [EXTRACTED]
 - [[PatchTableindex()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[base64()]] - `contains` [EXTRACTED]
@@ -366,7 +366,7 @@ Opening comment:
 - [[evaluate_slices()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
-- [[limits_1]] - `imports` [EXTRACTED]
+- [[limits_2]] - `imports` [EXTRACTED]
 - [[patch_json()]] - `contains` [EXTRACTED]
 - [[plan_slices()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
@@ -378,4 +378,4 @@ Opening comment:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_slices_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_144

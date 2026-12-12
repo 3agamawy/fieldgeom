@@ -1,12 +1,12 @@
 ---
-source_file: "bench/surface_paths.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 313"
-location: "L343"
+community: "Community 21"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_313
+  - community/Community_21
 ---
 
 # rows
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:343](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:343)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:103)
 
 ```cpp
-  std::uint32_t rows = 120;
+  std::uint32_t rows = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bench]] - `defines` [EXTRACTED]
+- [[BSplineSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_313
+#graphify/code #graphify/EXTRACTED #community/Community_21

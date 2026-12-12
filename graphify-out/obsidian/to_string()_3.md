@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/export.h"
+source_file: "include/fieldgeom/query/curvature.h"
 type: "code"
-community: "Community 394"
-location: "L94"
+community: "Community 299"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_394
+  - community/Community_299
 ---
 
 # to_string()
@@ -14,19 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[export.h]] · [include/fieldgeom/mesh/export.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:94)
+in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:34)
 
 ```cpp
-constexpr const char* to_string(CreaseKind k) {
-  switch (k) {
-    case CreaseKind::Smooth:
-      return "smooth";
-    case CreaseKind::Convex:
-      return "convex";
-    case CreaseKind::Concave:
-      return "concave";
-    case CreaseKind::Mixed:
-      return "mixed";
+constexpr const char* to_string(CurvatureBy by) {
+  switch (by) {
+    case CurvatureBy::None:
+      return "none";
+    case CurvatureBy::ClosedForm:
+      return "closed form";
+    case CurvatureBy::SecondDerivatives:
+      return "second derivatives";
+    case CurvatureBy::Differences:
+      return "differences";
   }
   return "?";
 }
@@ -34,7 +34,7 @@ constexpr const char* to_string(CreaseKind k) {
 <!-- context:end -->
 
 ## Connections
-- [[CreaseKind]] - `references` [EXTRACTED]
-- [[export.h]] - `contains` [EXTRACTED]
+- [[CurvatureBy]] - `references` [EXTRACTED]
+- [[querycurvature.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_394
+#graphify/code #graphify/EXTRACTED #community/Community_299

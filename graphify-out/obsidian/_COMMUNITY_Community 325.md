@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_15]] - code
+- [[FaceSet_16]] - code
 - [[alone]] - code - src/api/gpu_evaluator.cpp
 - [[alone_at]] - code - src/api/gpu_evaluator.cpp
 - [[card_2]] - code - src/api/gpu_evaluator.cpp
 - [[impl__1]] - code - src/api/gpu_evaluator.h
-- [[leaf_13]] - code - src/api/gpu_evaluator.cpp
+- [[leaf_15]] - code - src/api/gpu_evaluator.cpp
 - [[level_3]] - code - src/api/gpu_evaluator.cpp
 - [[limit_1]] - code - src/api/gpu_evaluator.cpp
-- [[mutex_9]] - code
+- [[mutex_8]] - code
 - [[mutex_15]] - code - src/api/gpu_evaluator.cpp
-- [[parts_4]] - code - src/api/gpu_evaluator.cpp
-- [[program_6]] - code - src/api/gpu_evaluator.cpp
-- [[reference_2]] - code - src/api/gpu_evaluator.cpp
+- [[parts_5]] - code - src/api/gpu_evaluator.cpp
+- [[program_8]] - code - src/api/gpu_evaluator.cpp
+- [[reference_3]] - code - src/api/gpu_evaluator.cpp
 - [[shown_3]] - code - src/api/gpu_evaluator.cpp
 - [[slack_3]] - code - src/api/gpu_evaluator.cpp
-- [[threads_5]] - code - src/api/gpu_evaluator.cpp
+- [[threads_4]] - code - src/api/gpu_evaluator.cpp
 - [[uint32_t_69]] - code
 - [[unique_ptr_10]] - code
-- [[vector_101]] - code
-- [[whole]] - code - src/api/gpu_evaluator.cpp
+- [[vector_105]] - code
+- [[whole_1]] - code - src/api/gpu_evaluator.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,13 +44,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 352]]
 - 1 edge to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 200]]
 
 ## Top bridge nodes

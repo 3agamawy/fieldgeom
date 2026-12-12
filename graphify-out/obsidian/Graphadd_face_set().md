@@ -2,7 +2,7 @@
 source_file: "src/graph/graph.cpp"
 type: "code"
 community: "Community 149"
-location: "L235"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::add_face_set` · in [[graph.cpp]] · [src/graph/graph.cpp:235](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:235)
+`fg::graph::Graph::add_face_set` · in [[graph.cpp]] · [src/graph/graph.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:244)
 
 ```cpp
 NodeId Graph::add_face_set(const ResourceId& solid, bool exact, std::string_view name) {
@@ -31,6 +31,6 @@ NodeId Graph::add_face_set(const ResourceId& solid, bool exact, std::string_view
 - [[NodeId]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[string_view_8]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

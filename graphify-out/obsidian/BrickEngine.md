@@ -99,7 +99,7 @@ class BrickEngine {
 - [[load()_3]] - `references` [EXTRACTED]
 - [[on_gpu()]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
-- [[steady()]] - `references` [EXTRACTED]
+- [[steady()_1]] - `references` [EXTRACTED]
 - [[versions()]] - `references` [EXTRACTED]
 - [[whole()_1]] - `references` [EXTRACTED]
 

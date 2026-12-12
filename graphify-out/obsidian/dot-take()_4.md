@@ -1,12 +1,12 @@
 ---
 source_file: "tests/curvature_test.cpp"
 type: "code"
-community: "Community 391"
+community: "Community 211"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_391
+  - community/Community_211
 ---
 
 # .take()
@@ -40,7 +40,7 @@ in [[curvature_test.cpp]] · [tests/curvature_test.cpp:45](vscode://file/C:/User
 - [[Curvature_3]] - `references` [EXTRACTED]
 - [[Worst]] - `method` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[relative()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_391
+#graphify/code #graphify/EXTRACTED #community/Community_211

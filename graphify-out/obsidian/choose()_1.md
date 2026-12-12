@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # choose()
@@ -65,10 +65,10 @@ void choose(Witness& w, const std::vector<End>& found, const std::vector<Vec3>& 
 ## Connections
 - [[End]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[Witness_1]] - `references` [EXTRACTED]
+- [[Witness_4]] - `references` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[find_ends()]] - `calls` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_79]] - `references` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

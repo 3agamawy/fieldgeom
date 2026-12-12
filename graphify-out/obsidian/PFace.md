@@ -67,11 +67,11 @@ struct PFace {
 - [[apex]] - `defines` [EXTRACTED]
 - [[apex_clear]] - `defines` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_5]] - `defines` [EXTRACTED]
+- [[box_4]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
-- [[exact_2]] - `defines` [EXTRACTED]
+- [[exact_3]] - `defines` [EXTRACTED]
 - [[face_normal()]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
@@ -101,7 +101,7 @@ struct PFace {
 - [[trim]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_110]] - `references` [EXTRACTED]
-- [[vector_150]] - `references` [EXTRACTED]
+- [[uint32_t_113]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

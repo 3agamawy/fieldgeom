@@ -34,20 +34,20 @@ struct RayHit {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_12]] - `references` [EXTRACTED]
+- [[Sample_16]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[certain]] - `defines` [EXTRACTED]
 - [[hit_2]] - `defines` [EXTRACTED]
 - [[judged()]] - `references` [EXTRACTED]
-- [[point_7]] - `defines` [EXTRACTED]
+- [[point_5]] - `defines` [EXTRACTED]
 - [[query.h]] - `contains` [EXTRACTED]
 - [[ray_cast()]] - `references` [EXTRACTED]
-- [[sample_13]] - `defines` [EXTRACTED]
+- [[sample_17]] - `defines` [EXTRACTED]
 - [[started_inside]] - `defines` [EXTRACTED]
 - [[steps_1]] - `defines` [EXTRACTED]
-- [[t_2]] - `defines` [EXTRACTED]
+- [[t_3]] - `defines` [EXTRACTED]
 - [[truth_of()]] - `references` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 - [[within]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_180

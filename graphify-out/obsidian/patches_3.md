@@ -1,12 +1,12 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 211"
-location: "L38"
+community: "Community 133"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_133
 ---
 
 # patches
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:38)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:129)
 
 ```cpp
-  mutable std::vector<fg::eval::PatchId> patches;
+  float slack;       // how far off the file's own gaps may make a distance, in mm
+  const Fine* fine;  // for a second look in float64. Null: there is none
+  Patches patches;   // the pieces of the freeform faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Watch]] - `defines` [EXTRACTED]
+- [[View]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_133

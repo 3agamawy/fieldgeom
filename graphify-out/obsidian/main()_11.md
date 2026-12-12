@@ -1,12 +1,12 @@
 ---
-source_file: "bench/surface_paths.cpp"
+source_file: "tools/extract_ref_text.py"
 type: "code"
-community: "Community 398"
-location: "L690"
+community: "Community 393"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_398
+  - community/Community_393
 ---
 
 # main()
@@ -14,49 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:690](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:690)
+in [[extract_ref_text.py]] · [tools/extract_ref_text.py:22](vscode://file/C:/Users/3agamawy/fieldgeom/tools/extract_ref_text.py:22)
 
-```cpp
-int main(int argc, char** argv) {
-  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
-  api::EngineConfig config;
-  config.threads = std::min(4U, all > 4 ? all - 4 : 1U);
-  config.gpu = true;
-  Bench b;
-  std::string spring_file;
-  for (int i = 1; i < argc; ++i) {
-    const std::string arg = argv[i];
-    if (arg == "--threads" && i + 1 < argc) {
-      config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[++i])));
-    } else if (arg == "--no-gpu") {
-      config.gpu = false;
-    } else if (arg == "--rows" && i + 1 < argc) {
-      b.rows = static_cast<std::uint32_t>(std::clamp(std::atoi(argv[++i]), 12, 720));
-    } else if (arg == "--spring" && i + 1 < argc) {
-      spring_file = argv[++i];
-    } else if (arg == "--no-plate") {
-      b.with_plate = false;
-    } else {
-      std::fputs(
-          "fg_surface_paths [--threads n] [--no-gpu] [--rows n] [--no-plate] [--spring <file>]\n",
-          stderr);
-      return 1;
-    }
-  }
-  b.threads = config.threads;
-  b.engine = api::Engine::create(config);
-  std::printf("fg_surface_paths: %u threads, GPU %s, pictures of %u x %u\n", config.threads,
-              config.gpu ? "asked for" : "not asked for", b.rows * 4 / 3, b.rows);
-  if (b.with_plate) plate(b);
-  if (!spring_file.empty()) spring(b, spring_file);
-  return b.failed ? 1 : 0;
-}
+```python
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="")
+    args = ap.parse_args()
+    OUT.mkdir(parents=True, exist_ok=True)
+    for pdf in sorted(REFS.glob("*.pdf")):
+        if args.only and args.only.lower() not in pdf.name.lower():
+            continue
+        dest = OUT / (pdf.stem + ".txt")
+        if dest.exists() and dest.stat().st_mtime >= pdf.stat().st_mtime:
+            continue
+        try:
+            reader = PdfReader(str(pdf))
+            parts = []
+            for i, page in enumerate(reader.pages, start=1):
+                try:
+                    text = page.extract_text() or ""
+                except Exception as e:  # noqa: BLE001
+                    text = f"[page {i}: extraction failed: {e}]"
+                parts.append(f"\n===== page {i} =====\n{text}")
+            body = "".join(parts)
+            dest.write_text(body, encoding="utf-8", errors="replace")
+            title = (reader.metadata.title if reader.metadata else None) or ""
+            print(f"{pdf.name}: {len(reader.pages)} pages, {len(body)} chars, title={title!r}")
+        except Exception as e:  # noqa: BLE001
+            print(f"{pdf.name}: FAILED {type(e).__name__}: {e}")
+    return 0
 ```
 <!-- context:end -->
 
 ## Connections
-- [[plate()_1]] - `calls` [EXTRACTED]
-- [[spring()]] - `calls` [EXTRACTED]
-- [[surface_paths.cpp]] - `contains` [EXTRACTED]
+- [[dot-e()]] - `indirect_call` [INFERRED]
+- [[argparse]] - `calls` [EXTRACTED]
+- [[extract_ref_text.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_398
+#graphify/code #graphify/EXTRACTED #community/Community_393

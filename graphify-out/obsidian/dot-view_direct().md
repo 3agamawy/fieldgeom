@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 314"
+community: "Community 212"
 location: "L346"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_314
+  - community/Community_212
 ---
 
 # .view_direct()
@@ -25,7 +25,7 @@ tags:
 
 ## Connections
 - [[8. Three surface paths side by side today's triangles, Plan A and Plan B]] - `references` [INFERRED]
-- [[8. Three ways to form the surface, side by side_1]] - `references` [INFERRED]
+- [[8. Three ways to form the surface, side by side]] - `references` [INFERRED]
 - [[Engine_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_314
+#graphify/code #graphify/INFERRED #community/Community_212

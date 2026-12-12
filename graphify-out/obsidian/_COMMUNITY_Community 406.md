@@ -16,14 +16,14 @@ Where its members come from:
 ## Members
 - [[RoundEntry]] - code - include/fieldgeom/api/document.h
 - [[edited]] - code - include/fieldgeom/api/document.h
-- [[feature_6]] - code - include/fieldgeom/api/document.h
-- [[index_2]] - code - include/fieldgeom/api/document.h
+- [[feature_5]] - code - include/fieldgeom/api/document.h
+- [[index_1]] - code - include/fieldgeom/api/document.h
 - [[radius_10]] - code - include/fieldgeom/api/document.h
 - [[removed_1]] - code - include/fieldgeom/api/document.h
 - [[shift_1]] - code - include/fieldgeom/api/document.h
 - [[solid_11]] - code - include/fieldgeom/api/document.h
 - [[status_16]] - code - include/fieldgeom/api/document.h
-- [[uint32_t_84]] - code
+- [[uint32_t_85]] - code
 
 ## Live Query (requires Dataview plugin)
 

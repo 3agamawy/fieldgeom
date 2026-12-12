@@ -28,11 +28,11 @@ void features_json(const std::shared_ptr<const api::Scene>& scene,
 
 ## Connections
 - [[Document]] - `references` [EXTRACTED]
-- [[Scene_34]] - `references` [EXTRACTED]
+- [[Scene_35]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[report_of()]] - `calls` [EXTRACTED]
-- [[shared_ptr_48]] - `references` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
 - [[write_json()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

@@ -80,7 +80,7 @@ has an entry in `READING_LIST.md`. The other is still open and is not in `READIN
 - [[Barill et al. 2018 Fast Winding Numbers for Soups and Clouds]] - `references` [EXTRACTED]
 - [[Download rules open sources only, no paywall bypass, no shadow libraries]] - `references` [EXTRACTED]
 - [[Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision]] - `references` [EXTRACTED]
-- [[REFERENCES]] - `references` [EXTRACTED]
+- [[REFERENCES_1]] - `references` [EXTRACTED]
 - [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - `references` [EXTRACTED]
 - [[Three of the four are free to read and refuse only automated clients; Dekkers is paywalled]] - `references` [EXTRACTED]
 - [[referencesREADME]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/dfm/dfm.h"
 type: "code"
-community: "Community 54"
-location: "L21"
+community: "Community 440"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_440
 ---
 
 # to_string()
@@ -14,32 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:21)
+in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:42)
 
 ```cpp
-const char* to_string(JobState s) noexcept {
-  switch (s) {
-    case JobState::Queued:
-      return "queued";
-    case JobState::Running:
-      return "running";
-    case JobState::Succeeded:
-      return "succeeded";
-    case JobState::Failed:
-      return "failed";
-    case JobState::Cancelled:
-      return "cancelled";
+constexpr const char* to_string(Relation r) {
+  switch (r) {
+    case Relation::Unknown:
+      return "unknown";
+    case Relation::Apart:
+      return "apart";
+    case Relation::Touching:
+      return "touching";
+    case Relation::Cutting:
+      return "cutting";
   }
-  return "unknown";
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[SurfacePath_2]] - `references` [EXTRACTED]
-- [[engine.cpp]] - `contains` [EXTRACTED]
-- [[surface_path()]] - `calls` [EXTRACTED]
+- [[Relation_1]] - `references` [EXTRACTED]
+- [[dfm.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_440

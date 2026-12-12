@@ -712,14 +712,14 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Numbers_2]] - `imports` [EXTRACTED]
+- [[Numbers_3]] - `imports` [EXTRACTED]
 - [[Reader_1]] - `contains` [EXTRACTED]
 - [[Rim]] - `contains` [EXTRACTED]
 - [[Round]] - `contains` [EXTRACTED]
 - [[Wall_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[put()_5]] - `contains` [EXTRACTED]
 - [[recognise()]] - `contains` [EXTRACTED]
 - [[recognise.h]] - `imports` [EXTRACTED]

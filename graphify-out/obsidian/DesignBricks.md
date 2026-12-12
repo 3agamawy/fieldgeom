@@ -62,11 +62,11 @@ class DesignBricks {
 - [[mutex_1]] - `references` [EXTRACTED]
 - [[mutex__4]] - `defines` [EXTRACTED]
 - [[scene__1]] - `defines` [EXTRACTED]
-- [[shared_ptr_12]] - `references` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[shared_ptr_15]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 - [[threads__1]] - `defines` [EXTRACTED]
 - [[tried_]] - `defines` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
 - [[why_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_169

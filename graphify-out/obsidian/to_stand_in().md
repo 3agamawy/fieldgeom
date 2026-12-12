@@ -37,7 +37,7 @@ double to_stand_in(const fg::brep::ShortArc& arc, const Vec3& p) {
 
 ## Connections
 - [[ShortArc]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[to_segment()]] - `calls` [EXTRACTED]

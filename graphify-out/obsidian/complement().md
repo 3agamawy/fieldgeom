@@ -33,7 +33,7 @@ Set complement(const Set& x) {
 
 ## Connections
 - [[Set]] - `references` [EXTRACTED]
-- [[follow()_2]] - `calls` [EXTRACTED]
+- [[follow()_3]] - `calls` [EXTRACTED]
 - [[spans.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

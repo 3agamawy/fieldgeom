@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/sweep/profile.h"
 type: "code"
-community: "Community 373"
-location: "L42"
+community: "Community 4"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/Community_4
 ---
 
 # radius
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:42)
+in [[profile.h]] · [include/fieldgeom/sweep/profile.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/profile.h:28)
 
 ```cpp
-  Vec3 toward;            // unit vector from the seeing point to it
-  Vec3 normal;            // unit vector out of the material there
-  double radius = 0.0;    // the smallest radius of curvature there. Infinite for a flat piece
+  Interval radius{0.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen]] - `defines` [EXTRACTED]
+- [[Stage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/EXTRACTED #community/Community_4

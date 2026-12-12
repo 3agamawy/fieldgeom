@@ -26,14 +26,14 @@ in [[surface_paths.cpp]] · [bench/surface_paths.cpp:374](vscode://file/C:/Users
 
 ## Connections
 - [[Bench]] - `method` [EXTRACTED]
-- [[Camera_6]] - `references` [EXTRACTED]
+- [[Camera_5]] - `references` [EXTRACTED]
 - [[DirectJob]] - `references` [EXTRACTED]
 - [[Occupancy]] - `references` [EXTRACTED]
-- [[Scene_23]] - `references` [EXTRACTED]
+- [[Scene_24]] - `references` [EXTRACTED]
 - [[job_1]] - `defines` [EXTRACTED]
-- [[seconds_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[since()_5]] - `calls` [EXTRACTED]
+- [[seconds_4]] - `defines` [EXTRACTED]
+- [[shared_ptr_31]] - `references` [EXTRACTED]
+- [[since()_7]] - `calls` [EXTRACTED]
 - [[unique_ptr_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_313

@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/witness.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 14"
-location: "L33"
+community: "Community 214"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_214
 ---
 
 # open
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.cpp]] · [src/view/witness.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:33)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:76)
 
 ```cpp
-  std::vector<Cell> open;
+  // Faces of a cut that are beyond the whole part, a bit for each: there the cut goes on without
+  // end.
+  std::uint32_t open;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Made]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_214

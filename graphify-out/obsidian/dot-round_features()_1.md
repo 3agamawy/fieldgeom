@@ -35,7 +35,7 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:145](vscode://file/C:/Users/
 
 ## Connections
 - [[23. Round features recognised on an imported part]] - `references` [INFERRED]
-- [[Scene_2]] - `method` [EXTRACTED]
+- [[Scene_3]] - `method` [EXTRACTED]
 - [[The round features of an imported part holes, countersinks, seats, bosses,…]] - `rationale_for` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]
 

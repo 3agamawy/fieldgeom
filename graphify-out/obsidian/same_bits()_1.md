@@ -27,8 +27,8 @@ bool same_bits(const fg::eval::Sample& a, const fg::eval::Sample& b) {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_6]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[Sample_9]] - `references` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

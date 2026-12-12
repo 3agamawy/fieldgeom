@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 121"
-location: "L62"
+community: "Community 118"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_118
 ---
 
 # patches
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:62)
+in [[face_work.cpp]] · [bench/face_work.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:38)
 
 ```cpp
-  std::vector<Vec3> normals;             // unit vectors, out of the material
-  std::vector<std::uint32_t> patch;      // an index into `patches`
-  std::vector<eval::PatchId> patches;    // the surfaces that are drawn, each once
+  mutable std::vector<fg::eval::PatchId> patches;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_2]] - `defines` [EXTRACTED]
+- [[Watch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_118

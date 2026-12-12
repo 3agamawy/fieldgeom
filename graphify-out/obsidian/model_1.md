@@ -29,8 +29,8 @@ struct Model {
 - [[edits_1]] - `defines` [EXTRACTED]
 - [[fgmodel.h]] - `contains` [EXTRACTED]
 - [[scene_10]] - `defines` [EXTRACTED]
-- [[shared_ptr_11]] - `references` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[shared_ptr_14]] - `references` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_166

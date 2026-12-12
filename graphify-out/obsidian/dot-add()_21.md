@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "apps/service/pack.h"
 type: "code"
-community: "Community 199"
-location: "L1129"
+community: "Community 171"
+location: "L35"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_199
+  - graphify/INFERRED
+  - community/Community_171
 ---
 
 # .add()
@@ -14,24 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1129](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1129)
+`fg::service::Pack::add` · in [[pack.h]] · [apps/service/pack.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/pack.h:35)
 
-```python
-    def add(self, text):
-        self.items.append([self.next, text])
-        self.next += 1
-        return self.next - 1
+```cpp
+  template <typename T>
+  void add(std::string_view name, std::string_view type, std::span<const T> values) {
+    arrays_.key(name).begin_object(true);
+    arrays_.key("type").text(type);
+    arrays_.key("offset").count(data_.size());
+    arrays_.key("count").count(values.size());
+    arrays_.end_object();
+    if (!values.empty()) {
+      data_.append(reinterpret_cast<const char*>(values.data()), values.size_bytes());
+    }
+    data_.resize((data_.size() + 7) / 8 * 8);
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `calls` [EXTRACTED]
-- [[dot-context()]] - `calls` [EXTRACTED]
-- [[dot-direction()_1]] - `calls` [EXTRACTED]
-- [[dot-placement()]] - `calls` [EXTRACTED]
-- [[dot-point()_4]] - `calls` [EXTRACTED]
-- [[dot-product()_4]] - `calls` [EXTRACTED]
-- [[dot-reserve()]] - `calls` [EXTRACTED]
-- [[Writer_1]] - `method` [EXTRACTED]
+- [[JsonWriter]] - `references` [INFERRED]
+- [[Pack]] - `method` [EXTRACTED]
+- [[add_samples()]] - `calls` [INFERRED]
+- [[dfm_pack()]] - `calls` [INFERRED]
+- [[direct_pack()]] - `calls` [INFERRED]
+- [[map_pack()]] - `calls` [INFERRED]
+- [[span_10]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
+- [[surface_pack()]] - `calls` [INFERRED]
+- [[witness_pack()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/INFERRED #community/Community_171

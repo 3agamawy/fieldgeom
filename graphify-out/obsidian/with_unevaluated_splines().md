@@ -32,10 +32,10 @@ inline fg::brep::Model with_unevaluated_splines(fg::brep::Model m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_20]] - `references` [EXTRACTED]
-- [[TEST()_48]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
-- [[TEST()_36]] - `calls` [INFERRED]
+- [[Model_21]] - `references` [EXTRACTED]
+- [[TEST()_52]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_41]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Diagnostics_Counts

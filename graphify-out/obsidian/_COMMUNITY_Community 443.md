@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 443
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally_3]] - code - tests/solid_leaf_test.cpp
-- [[certified_7]] - code - tests/solid_leaf_test.cpp
-- [[failures]] - code - tests/solid_leaf_test.cpp
-- [[points_30]] - code - tests/solid_leaf_test.cpp
-- [[twin_certified]] - code - tests/solid_leaf_test.cpp
-- [[widest_1]] - code - tests/solid_leaf_test.cpp
+- [[BallNoseTool]] - code - include/fieldgeom/api/simulate.h
+- [[holder_length]] - code - include/fieldgeom/api/simulate.h
+- [[holder_miss]] - code - include/fieldgeom/api/simulate.h
+- [[holder_radius]] - code - include/fieldgeom/api/simulate.h
+- [[length_1]] - code - include/fieldgeom/api/simulate.h
+- [[miss_2]] - code - include/fieldgeom/api/simulate.h
+- [[radius_14]] - code - include/fieldgeom/api/simulate.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[Tally_3]] - degree 7, connects to 2 communities
+- [[BallNoseTool]] - degree 8, connects to 2 communities

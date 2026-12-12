@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 310"
+community: "Community 22"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_22
 ---
 
 # .accuracy()
@@ -31,6 +31,7 @@ void Context::accuracy(double error_mm, double bound_mm) {
 
 ## Connections
 - [[Context]] - `method` [EXTRACTED]
+- [[cusp()]] - `calls` [INFERRED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_22

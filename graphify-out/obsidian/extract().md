@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 211"
+community: "Community 179"
 location: "L958"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_179
 ---
 
 # extract()
@@ -35,17 +35,17 @@ Surface extract(const compile::Program& program, const eval::Evaluator& evaluato
 <!-- context:end -->
 
 ## Connections
-- [[8. Three ways to form the surface, side by side]] - `references` [INFERRED]
+- [[8. Three ways to form the surface, side by side_1]] - `references` [INFERRED]
 - [[dot-Builder()_2]] - `calls` [EXTRACTED]
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Surface_21]] - `references` [EXTRACTED]
+- [[Surface_11]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[cut_at_faces()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[since()_4]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[since()_3]] - `calls` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_179

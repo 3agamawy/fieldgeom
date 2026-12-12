@@ -32,8 +32,8 @@ enum class Relation : std::uint8_t {
 - [[Clearance]] - `references` [EXTRACTED]
 - [[Cutting]] - `case_of` [EXTRACTED]
 - [[Touching_1]] - `case_of` [EXTRACTED]
-- [[Unknown_8]] - `case_of` [EXTRACTED]
+- [[Unknown_7]] - `case_of` [EXTRACTED]
 - [[dfm.h]] - `contains` [EXTRACTED]
-- [[to_string()_6]] - `references` [EXTRACTED]
+- [[to_string()_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_440

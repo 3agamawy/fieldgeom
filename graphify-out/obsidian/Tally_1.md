@@ -51,7 +51,7 @@ struct Tally {
 ## Connections
 - [[dot-operator+=()_1]] - `method` [EXTRACTED]
 - [[astray]] - `defines` [EXTRACTED]
-- [[closed_6]] - `defines` [EXTRACTED]
+- [[closed_7]] - `defines` [EXTRACTED]
 - [[judged]] - `defines` [EXTRACTED]
 - [[judged()]] - `references` [EXTRACTED]
 - [[meets_2]] - `defines` [EXTRACTED]
@@ -59,11 +59,11 @@ struct Tally {
 - [[not_proven]] - `defines` [EXTRACTED]
 - [[open_12]] - `defines` [EXTRACTED]
 - [[pixels]] - `defines` [EXTRACTED]
-- [[print()_1]] - `references` [EXTRACTED]
+- [[print()_2]] - `references` [EXTRACTED]
 - [[shown_5]] - `defines` [EXTRACTED]
 - [[shown_wrong]] - `defines` [EXTRACTED]
 - [[surface_paths.cpp]] - `contains` [EXTRACTED]
 - [[through_3]] - `defines` [EXTRACTED]
-- [[uint64_t_49]] - `references` [EXTRACTED]
+- [[uint64_t_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_387

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 278"
-location: "L87"
+community: "Community 101"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_101
 ---
 
 # Node
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Node` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:87)
+`fg::graph::Node` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:89)
 
 ```cpp
 struct Node {
@@ -39,15 +39,15 @@ struct Node {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
-- [[args_1]] - `defines` [EXTRACTED]
+- [[args]] - `defines` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
-- [[id_10]] - `defines` [EXTRACTED]
+- [[id]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
-- [[kind_27]] - `defines` [EXTRACTED]
-- [[name_28]] - `defines` [EXTRACTED]
+- [[kind_7]] - `defines` [EXTRACTED]
+- [[name_3]] - `defines` [EXTRACTED]
 - [[resources_1]] - `defines` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
-- [[suppressed_1]] - `defines` [EXTRACTED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
+- [[suppressed]] - `defines` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Community_101

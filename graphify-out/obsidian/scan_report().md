@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/checks.cpp"
 type: "code"
-community: "Community 295"
+community: "Community 54"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_295
+  - community/Community_54
 ---
 
 # scan_report()
@@ -44,12 +44,12 @@ ScanReport scan_report(std::span<const eval::Sample> samples, const io::Triangle
 
 ## Connections
 - [[dot-run()_12]] - `calls` [INFERRED]
-- [[Sample_25]] - `references` [EXTRACTED]
+- [[Sample_39]] - `references` [EXTRACTED]
 - [[ScanOptions]] - `references` [EXTRACTED]
 - [[ScanReport]] - `references` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
 - [[WitnessCache]] - `references` [EXTRACTED]
 - [[apichecks.cpp]] - `contains` [EXTRACTED]
-- [[span_32]] - `references` [EXTRACTED]
+- [[span_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_295
+#graphify/code #graphify/EXTRACTED #community/Community_54

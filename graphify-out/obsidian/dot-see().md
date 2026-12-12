@@ -112,12 +112,12 @@ Seen Elements::see(std::uint32_t index, const Vec3& from) const {
 - [[Elements]] - `method` [EXTRACTED]
 - [[Seen_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[elements.cpp]] - `contains` [EXTRACTED]
 - [[hypot2()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
-- [[unit()_7]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[unit()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

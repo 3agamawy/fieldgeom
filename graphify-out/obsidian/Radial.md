@@ -29,10 +29,10 @@ struct Radial {
 ## Connections
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[m_4]] - `defines` [EXTRACTED]
-- [[r_6]] - `defines` [EXTRACTED]
+- [[m_5]] - `defines` [EXTRACTED]
+- [[r_7]] - `defines` [EXTRACTED]
 - [[rho_2]] - `defines` [EXTRACTED]
 - [[unit_of()]] - `references` [EXTRACTED]
-- [[up_3]] - `defines` [EXTRACTED]
+- [[up_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_446

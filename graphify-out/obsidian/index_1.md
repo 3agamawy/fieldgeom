@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 263"
-location: "L174"
+community: "Community 406"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/Community_406
 ---
 
 # index
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:174](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:174)
+in [[document.h]] · [include/fieldgeom/api/document.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:47)
 
 ```cpp
-    std::unordered_map<Vec3, std::uint32_t, Hash> index;
+  std::uint32_t solid = 0;  // index into Scene::solids
+  std::uint32_t index = 0;  // its number among that solid's features
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Memory_3]] - `defines` [EXTRACTED]
+- [[RoundEntry]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_263
+#graphify/code #graphify/EXTRACTED #community/Community_406

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "tests/view_test.cpp"
 type: "code"
-community: "Community 51"
-location: "L32"
+community: "Community 397"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_397
 ---
 
 # evaluator
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:32)
+in [[view_test.cpp]] · [tests/view_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:35)
 
 ```cpp
-  const eval::Evaluator* evaluator = nullptr;
+  std::unique_ptr<fg::eval::Evaluator> evaluator;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Body]] - `defines` [EXTRACTED]
+- [[Part_7]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_397

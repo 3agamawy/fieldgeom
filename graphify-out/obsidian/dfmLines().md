@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/doc.ts"
 type: "code"
-community: "Community 4"
+community: "Community 74"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_74
 ---
 
 # dfmLines()
@@ -73,4 +73,4 @@ export function dfmLines(a: DfmAnswer, faces: ArrayLike<number> = []): DfmLine[]
 - [[share()]] - `calls` [EXTRACTED]
 - [[take()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_74

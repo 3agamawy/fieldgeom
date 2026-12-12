@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 51"
+community: "Community 20"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_20
 ---
 
 # .Builder()
@@ -24,8 +24,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:146](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Impl_3]] - `references` [EXTRACTED]
+- [[Impl]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[build()_3]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_20

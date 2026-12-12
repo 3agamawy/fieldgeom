@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 75"
-location: "L84"
+community: "Community 82"
+location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_82
 ---
 
 # nearest
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:84)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:485](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:485)
 
-```cpp
-  double value = 0.0;       // the smallest part distance
-  double second = 0.0;      // the next smallest
-  std::size_t nearest = 0;  // the placed part that gives the smallest
+```text
+  Score* nearest;  // what the nearest pose says
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_28]] - `calls` [INFERRED]
-- [[Truth]] - `defines` [EXTRACTED]
+- [[Board]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_82

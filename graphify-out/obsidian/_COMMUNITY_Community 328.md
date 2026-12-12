@@ -20,7 +20,7 @@ Where its members come from:
 - [[edges_6]] - code - include/fieldgeom/mesh/export.h
 - [[meets_1]] - code - include/fieldgeom/mesh/export.h
 - [[not_refined]] - code - include/fieldgeom/mesh/export.h
-- [[note_5]] - code - include/fieldgeom/mesh/export.h
+- [[note_6]] - code - include/fieldgeom/mesh/export.h
 - [[on_corners]] - code - include/fieldgeom/mesh/export.h
 - [[on_edges]] - code - include/fieldgeom/mesh/export.h
 - [[on_faces]] - code - include/fieldgeom/mesh/export.h
@@ -43,16 +43,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 211]]
 - 2 edges to [[_COMMUNITY_Community 434]]
 - 2 edges to [[_COMMUNITY_Community 402]]
-- 2 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 404]]
-- 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[ExportMesh]] - degree 31, connects to 8 communities
+- [[ExportMesh]] - degree 31, connects to 9 communities
 - [[records_text()]] - degree 3, connects to 1 community
 - [[string_94]] - degree 2, connects to 1 community

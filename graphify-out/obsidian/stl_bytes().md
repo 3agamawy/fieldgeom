@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 211"
 location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_211
 ---
 
 # stl_bytes()
@@ -49,9 +49,9 @@ std::string stl_bytes(const ExportMesh& mesh) {
 
 ## Connections
 - [[ExportMesh]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[export.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[string_94]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_211

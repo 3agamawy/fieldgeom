@@ -24,7 +24,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:45](vscode://file/C:/Use
 
 ## Connections
 - [[Counter]] - `method` [EXTRACTED]
-- [[Model_31]] - `references` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
+- [[vector_132]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

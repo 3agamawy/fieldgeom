@@ -28,10 +28,10 @@ Plane plane_of(const view::Camera& c) {
 
 ## Connections
 - [[dot-compare()]] - `calls` [EXTRACTED]
-- [[Camera_6]] - `references` [EXTRACTED]
+- [[Camera_5]] - `references` [EXTRACTED]
 - [[Plane]] - `references` [EXTRACTED]
 - [[drawn()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[plate()_1]] - `calls` [EXTRACTED]
 - [[spring()]] - `calls` [EXTRACTED]
 - [[surface_paths.cpp]] - `contains` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 37
 ---
 
 # Community 24
 
-**Members:** 32 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Array()_2]] - code - src/brep/bricks_build.cpp
-- [[dot-OnThreads()]] - code - src/brep/bricks_build.cpp
-- [[dot-all()]] - code - src/brep/bricks_build.cpp
-- [[dot-copy()_2]] - code - src/brep/bricks_build.cpp
-- [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
-- [[dot-grow()_2]] - code - src/brep/bricks_build.cpp
-- [[dot-ok()]] - code - src/brep/bricks_build.cpp
-- [[dot-put()_2]] - code - src/brep/bricks_build.cpp
-- [[dot-read()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-resize()]] - code - src/brep/bricks_build.cpp
-- [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
-- [[dot-~OnThreads()]] - code - src/brep/bricks_build.cpp
-- [[Array_1]] - code - src/brep/bricks_build.cpp
-- [[OnThreads]] - code - src/brep/bricks_build.cpp
-- [[busy_]] - code - src/brep/bricks_build.cpp
-- [[condition_variable]] - code
-- [[done_]] - code - src/brep/bricks_build.cpp
-- [[function_5]] - code
-- [[job_]] - code - src/brep/bricks_build.cpp
-- [[kFaces]] - code - src/brep/bricks_build.cpp
-- [[mutex_8]] - code
-- [[mutex__8]] - code - src/brep/bricks_build.cpp
-- [[pool_]] - code - src/brep/bricks_build.cpp
-- [[round__1]] - code - src/brep/bricks_build.cpp
-- [[start_]] - code - src/brep/bricks_build.cpp
-- [[stop_]] - code - src/brep/bricks_build.cpp
-- [[string_63]] - code
-- [[thread_1]] - code
-- [[uint64_t_30]] - code
-- [[v_]] - code - src/brep/bricks_build.cpp
-- [[vector_69]] - code
-- [[why__2]] - code - src/brep/bricks_build.cpp
+- [[1,478 faces (18.5%) are not exact yet on a B-spline surface or bounded by a B-spline edge]] - concept - docs/reports/P1.md
+- [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
+- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - concept - docs/OPEN_QUESTIONS.md
+- [[Faces 46.8% cylinder, 30.3% plane, 11.6% cone, 4.6% torus, 3.9% sphere, 2.9% B-spline. Edges 50.9% line, 38.7% circle, 9.2% B-spline]] - concept - docs/reports/P1.md
+- [[Koch et al. 2019 ABC, a big CAD model dataset]] - paper - docs/refs/READING_LIST.md
+- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
+- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - concept - docs/specs/P1.md
+- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - concept - docs/specs/P1.md
+- [[Legal and licensing rules (brief section 7)]] - concept - docs/PROJECT_BRIEF.md
+- [[Legal and patent concerns do not steer design and stay out of the repo]] - rationale - docs/PROJECT_BRIEF.md
+- [[Measured in December 2026 184 tests pass on both compilers; 37 public files load with 0 errors and 2,606 warnings]] - concept - README.md
+- [[Measured on the 37 public files 9.2% of the edges are B-splines and 1,478 of 7,987 faces (18.5%) are not exact yet]] - concept - docs/OPEN_QUESTIONS.md
+- [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - concept - docs/ARCHITECTURE.md
+- [[Not in P1 distance, sign, B-spline evaluation, display, face matching, writing STEP]] - concept - docs/specs/P1.md
+- [[P1 goal read a STEP file into neutral B-rep data, check it, and say exactly what is in it]] - concept - docs/specs/P1.md
+- [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - concept - docs/reports/P1.md
+- [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
+- [[Process P2 the git author identity is set for this repository only]] - rationale - docs/DECISIONS.md
+- [[Process P3 legal and patent observations are reported in chat only]] - rationale - docs/DECISIONS.md
+- [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - rationale - docs/DECISIONS.md
+- [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - rationale - docs/DECISIONS.md
+- [[Process P7 the exchange-file syntax follows a publicly hosted committee draft of the format's third edition]] - rationale - docs/DECISIONS.md
+- [[Process P8 assembly placement follows the PDM Schema Usage Guide, release 4.3]] - rationale - docs/DECISIONS.md
+- [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - rationale - docs/DECISIONS.md
+- [[Process decisions (P1 to P9)]] - concept - docs/DECISIONS.md
+- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
+- [[Rule 6 generated STEP files are committed; files from elsewhere stay in samples and their tests are skipped when absent]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - rationale - docs/specs/TEST_PLAN.md
+- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - concept - docs/specs/P1.md
+- [[T10 test STEP files are generated by our own Python script and committed under testsdatastep]] - rationale - docs/DECISIONS.md
+- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
+- [[The ISO STEP standards are paywalled do not copy their text]] - rationale - docs/PROJECT_BRIEF.md
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
+- [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - concept - docs/reports/P1.md
+- [[Verify the licence of sample STEP files and keep them out of git]] - rationale - docs/PROJECT_BRIEF.md
+- [[entity_table.inc]] - code - src/step/entity_table.inc
+- [[specsP1]] - document - docs/specs/P1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,13 +60,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 44]]
-- 6 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Community 168]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 280]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 380]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 317]]
+- 2 edges to [[_COMMUNITY_Community 389]]
+- 2 edges to [[_COMMUNITY_Community 213]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 239]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[vector_69]] - degree 13, connects to 3 communities
-- [[OnThreads]] - degree 30, connects to 2 communities
-- [[dot-resize()]] - degree 4, connects to 2 communities
-- [[Array_1]] - degree 9, connects to 1 community
-- [[dot-grow()_2]] - degree 3, connects to 1 community
+- [[specsP1]] - degree 14, connects to 6 communities
+- [[Process decisions (P1 to P9)]] - degree 10, connects to 3 communities
+- [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - degree 4, connects to 3 communities
+- [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - degree 4, connects to 3 communities
+- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - degree 4, connects to 3 communities

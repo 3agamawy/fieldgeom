@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: ".github/workflows/linux.yml"
 type: "code"
-community: "Community 21"
-location: "L185"
+community: "Community 189"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_189
 ---
 
 # name
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:185](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:185)
+in [[linux.yml]] · [.github/workflows/linux.yml:23](vscode://file/C:/Users/3agamawy/fieldgeom/.github/workflows/linux.yml:23)
 
-```cpp
-  std::vector<Shell> shells;  // the outer shell first
-  std::string name;
+```yaml
+      - name: Tools
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid]] - `defines` [EXTRACTED]
+- [[steps_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_189

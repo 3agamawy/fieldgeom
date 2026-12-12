@@ -108,11 +108,11 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Sample_27]] - `references` [EXTRACTED]
+- [[Sample_32]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[count_left()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_35]] - `references` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
+- [[span_36]] - `references` [EXTRACTED]
+- [[to_local]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_352

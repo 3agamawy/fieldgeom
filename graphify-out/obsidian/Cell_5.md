@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 14"
+community: "Community 246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # Cell
@@ -17,9 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_3]] - `references` [EXTRACTED]
-- [[Made]] - `references` [EXTRACTED]
-- [[block_of()]] - `references` [EXTRACTED]
-- [[make()]] - `references` [EXTRACTED]
+- [[Found_1]] - `references` [EXTRACTED]
+- [[box_of()_1]] - `references` [EXTRACTED]
+- [[refill()]] - `references` [EXTRACTED]
+- [[sort_together()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

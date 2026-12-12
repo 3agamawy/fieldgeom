@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | E3 | **A B-spline curve is evaluated up to degree 16** (`kMaxCurveDegree`). Above it, and when a weight is not positive, a knot decreases or the data is missing, the edge is refused with its own reason | The intervals widen with the degree, and the kernel is tested up to degree 11 (criterion 30). A curve that is refused is said, never guessed | Cheap: one constant, and the test's range with it |
 
-Open in VS Code: [docs/DECISIONS.md:238](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:238)
+Open in VS Code: [docs/DECISIONS.md:241](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:241)
 <!-- context:end -->
 
 ## Connections

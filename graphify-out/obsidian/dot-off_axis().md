@@ -28,6 +28,6 @@ in [[recognise.cpp]] · [src/feature/recognise.cpp:31](vscode://file/C:/Users/3a
 - [[Round]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

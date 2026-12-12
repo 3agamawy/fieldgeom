@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/eval/budget.h"
 type: "code"
-community: "Community 115"
-location: "L36"
+community: "Community 369"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_369
 ---
 
 # Missing
@@ -14,16 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:36)
+`fg::eval::Missing` · in [[budget.h]] · [include/fieldgeom/eval/budget.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/budget.h:44)
 
 ```cpp
-  NotChecked,  // nothing wrong was found, but not every rule could be checked
-  Waiting,     // its maker is suppressed
-  Missing,     // its maker was deleted
+enum class Missing : std::uint8_t { Nothing, OutOfTime, Cancelled };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[State_2]] - `case_of` [EXTRACTED]
+- [[Budgeted]] - `references` [EXTRACTED]
+- [[Cancelled_2]] - `case_of` [EXTRACTED]
+- [[Nothing_2]] - `case_of` [EXTRACTED]
+- [[OutOfTime]] - `case_of` [EXTRACTED]
+- [[budget.h]] - `contains` [EXTRACTED]
+- [[to_string()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_369

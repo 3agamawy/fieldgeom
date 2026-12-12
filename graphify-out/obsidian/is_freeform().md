@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 41"
+community: "Community 452"
 location: "L49"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_41
+  - community/Community_452
 ---
 
 # is_freeform()
@@ -46,4 +46,4 @@ bool is_freeform(const Model& m, const Surface& s) noexcept {
 - [[pointers_of()]] - `calls` [INFERRED]
 - [[surface_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_41
+#graphify/code #graphify/INFERRED #community/Community_452

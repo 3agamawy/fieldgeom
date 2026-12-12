@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 22"
-location: "L18"
+community: "Community 246"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_246
 ---
 
 # point
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:18)
+in [[witness.cpp]] · [src/view/witness.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:26)
 
 ```cpp
-  IVec3 point;
+  Vec3 at;           // where the field is asked next
+  Vec3 point;        // the candidate
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_2]] - `defines` [EXTRACTED]
+- [[Seeker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_246

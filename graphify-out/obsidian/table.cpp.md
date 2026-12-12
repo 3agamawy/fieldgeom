@@ -1066,7 +1066,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_14]] - `imports` [EXTRACTED]
+- [[Array_15]] - `imports` [EXTRACTED]
 - [[Builder_1]] - `contains` [EXTRACTED]
 - [[Corner_1]] - `contains` [EXTRACTED]
 - [[Edge_3]] - `contains` [EXTRACTED]
@@ -1080,14 +1080,14 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
-- [[build()_3]] - `contains` [EXTRACTED]
+- [[build()_1]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
-- [[grown()_4]] - `contains` [EXTRACTED]
+- [[grown()_2]] - `contains` [EXTRACTED]
 - [[holds()_1]] - `contains` [EXTRACTED]
 - [[key_of()]] - `contains` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[mutex_17]] - `imports` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[overlap()]] - `contains` [EXTRACTED]

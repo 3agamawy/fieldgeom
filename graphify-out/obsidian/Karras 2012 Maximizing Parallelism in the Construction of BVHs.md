@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 168"
+community: "Community 9"
 location: "L1300"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_9
 ---
 
 # Karras 2012: Maximizing Parallelism in the Construction of BVHs
@@ -39,4 +39,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1301](vscode://file/C:/Users/3agamaw
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
 - [[P3 GPU evaluation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_168
+#graphify/paper #graphify/EXTRACTED #community/Community_9

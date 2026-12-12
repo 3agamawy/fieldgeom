@@ -1,12 +1,11 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: ""
 type: "code"
-community: "Community 41"
-location: "L18"
+community: "Community 225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_225
 ---
 
 # Numbers
@@ -14,16 +13,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:18)
-
-```cpp
-using Numbers = std::vector<std::int64_t>;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_4]] - `references` [EXTRACTED]
-- [[Counter]] - `references` [EXTRACTED]
-- [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[TEST()_47]] - `references` [EXTRACTED]
+- [[dfm.cpp]] - `imports` [EXTRACTED]
+- [[edit.cpp]] - `imports` [EXTRACTED]
+- [[export.cpp]] - `imports` [EXTRACTED]
+- [[export_test.cpp]] - `imports` [EXTRACTED]
+- [[face.cpp]] - `imports` [EXTRACTED]
+- [[featurecheck.cpp]] - `imports` [EXTRACTED]
+- [[feature_test.cpp]] - `imports` [EXTRACTED]
+- [[formula_edges.cpp]] - `imports` [EXTRACTED]
+- [[recognise.cpp]] - `imports` [EXTRACTED]
+- [[simulator.cpp]] - `imports` [EXTRACTED]
+- [[witness.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_225

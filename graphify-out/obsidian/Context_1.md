@@ -32,14 +32,15 @@ struct Context {
 - [[dot-face_set()]] - `references` [EXTRACTED]
 - [[dot-lower()]] - `references` [EXTRACTED]
 - [[dot-primitive()]] - `references` [EXTRACTED]
+- [[dot-sweep()]] - `references` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[identity_1]] - `defines` [EXTRACTED]
-- [[path_8]] - `defines` [EXTRACTED]
+- [[path_9]] - `defines` [EXTRACTED]
 - [[scale_3]] - `defines` [EXTRACTED]
-- [[to_local_1]] - `defines` [EXTRACTED]
-- [[vector_84]] - `references` [EXTRACTED]
+- [[to_local]] - `defines` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

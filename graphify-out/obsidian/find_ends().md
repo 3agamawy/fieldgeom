@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # find_ends()
@@ -104,22 +104,22 @@ bool find_ends(std::vector<Witness>& points, const std::vector<std::size_t>& whi
 ## Connections
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Witness_1]] - `references` [EXTRACTED]
-- [[beyond()]] - `calls` [EXTRACTED]
+- [[Witness_4]] - `references` [EXTRACTED]
+- [[beyond()_1]] - `calls` [EXTRACTED]
 - [[choose()_1]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[end_of()]] - `calls` [EXTRACTED]
 - [[find_ends()]] - `calls` [EXTRACTED]
 - [[near_another_face()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[refill()]] - `calls` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
-- [[uint64_t_11]] - `references` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[refill()_1]] - `calls` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[unit()_6]] - `calls` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_79]] - `references` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 - [[witnesses()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

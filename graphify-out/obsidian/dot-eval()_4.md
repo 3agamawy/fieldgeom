@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/faces.cpp"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 145"
-location: "L128"
+community: "Community 40"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_40
 ---
 
 # .eval()
@@ -14,28 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[faces.cpp]] · [src/mesh/faces.cpp:128](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:128)
+`fg::sweep::SweepMethod::eval` · in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:50)
 
 ```cpp
-  std::vector<eval::Sample> eval(const std::vector<Vec3>& points) const {
-    std::vector<eval::Sample> out(points.size());
-    eval::EvalOptions options;
-    options.within_mm = s_.tolerance;
-    const std::size_t batch = std::max<std::size_t>(evaluator_.batch(), 1);
-    for (std::size_t i = 0; i < points.size() && !job_.cancelled(); i += batch) {
-      const std::size_t n = std::min(batch, points.size() - i);
-      evaluator_.eval(std::span(points).subspan(i, n), options, std::span(out).subspan(i, n));
-    }
-    return out;
-  }
+  // `q` is the point as seen from the start of the move (the point minus Move::from) and `m` the
+  // move (to minus from). Encloses the least, over t in [0, 1], of stage_distance at q - t m.
+  virtual Least eval(const Stage& stage, const IVec3& q, const IVec3& m) const = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_8]] - `calls` [EXTRACTED]
-- [[Cutter]] - `method` [EXTRACTED]
-- [[Sample_10]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[SweepMethod]] - `method` [EXTRACTED]
+- [[Sweptplain()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_40

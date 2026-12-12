@@ -21,7 +21,7 @@ Where its members come from:
 - [[AThinPlateInACoarseCellIsNeverSkipped]] - code
 - [[LieOnTheSurfaceWithTheReferencesRecordAndCoverIt]] - code
 - [[MissesNoWallAndCertifiesOnlyWhatIsProven]] - code
-- [[TEST()_35]] - code - tests/view_test.cpp
+- [[TEST()_40]] - code - tests/view_test.cpp
 - [[WithACutStartsEveryRayAtThePlaneAndShowsTheCut]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -33,12 +33,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 397]]
-- 4 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 413]]
 - 1 edge to [[_COMMUNITY_Community 324]]
+- 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 314]]
+- 1 edge to [[_COMMUNITY_Community 464]]
 - 1 edge to [[_COMMUNITY_Community 455]]
 
 ## Top bridge nodes
-- [[TEST()_35]] - degree 23, connects to 7 communities
+- [[TEST()_40]] - degree 23, connects to 9 communities

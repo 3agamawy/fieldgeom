@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 415"
-location: "L86"
+community: "Community 408"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_415
+  - community/Community_408
 ---
 
 # to
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:86)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:92)
 
 ```cpp
-  double bound = 0.0;      // the true way through is within this of `thickness`
-  Vec3 from;               // the point of the surface asked about
-  Vec3 to;                 // where the line leaves the material
+  Vec3 from;  // the ends of the part, and of what stands in for it
+  Vec3 to;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Wall]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_415
+#graphify/code #graphify/EXTRACTED #community/Community_408

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 447
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ambiguous_2]] - code - include/fieldgeom/feature/edit.h
-- [[Broken_1]] - code - include/fieldgeom/feature/edit.h
-- [[Changed_1]] - code - include/fieldgeom/feature/edit.h
-- [[EditState]] - code - include/fieldgeom/feature/edit.h
-- [[Ok_6]] - code - include/fieldgeom/feature/edit.h
+- [[Commands_1]] - document - docs/plans/VIEWER_FIXES.md
+- [[Plan the eleven fixes from the test of the web viewer]] - document - docs/plans/VIEWER_FIXES.md
+- [[Rules for the run_1]] - document - docs/plans/VIEWER_FIXES.md
+- [[The table after each item_1]] - document - docs/plans/VIEWER_FIXES.md
+- [[What to leave for the owner in the morning]] - document - docs/plans/VIEWER_FIXES.md
+- [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[EditState]] - degree 7, connects to 3 communities
+- [[Plan the eleven fixes from the test of the web viewer]] - degree 4, connects to 1 community

@@ -28,7 +28,7 @@ bool same_face(const fg::PatchId& a, const fg::PatchId& b) {
 - [[dot-node()_1]] - `calls` [INFERRED]
 - [[dot-role()_1]] - `calls` [INFERRED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

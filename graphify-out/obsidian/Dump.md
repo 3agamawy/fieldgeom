@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 113"
 location: "L1138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_113
 ---
 
 # Dump
@@ -107,7 +107,7 @@ class Dump {
 - [[dot-edge()_1]] - `method` [EXTRACTED]
 - [[dot-f64()]] - `method` [EXTRACTED]
 - [[dot-finish()_3]] - `method` [EXTRACTED]
-- [[dot-first()]] - `method` [EXTRACTED]
+- [[dot-first()_1]] - `method` [EXTRACTED]
 - [[dot-flag()_2]] - `method` [EXTRACTED]
 - [[dot-flush()]] - `method` [EXTRACTED]
 - [[dot-frame()_1]] - `method` [EXTRACTED]
@@ -118,7 +118,7 @@ class Dump {
 - [[dot-u8()]] - `method` [EXTRACTED]
 - [[dot-vec()]] - `method` [EXTRACTED]
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_9]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
 - [[bytes_]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
@@ -126,9 +126,9 @@ class Dump {
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[uint8_t_5]] - `references` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_113

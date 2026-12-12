@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 232"
+community: "Community 215"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_215
 ---
 
 # FaceSet
@@ -13,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[program.h]] · [include/fieldgeom/compile/program.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:40)
+
+```cpp
+  FaceSet,
+```
 <!-- context:end -->
 
 ## Connections
-- [[SceneSolid]] - `references` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_215

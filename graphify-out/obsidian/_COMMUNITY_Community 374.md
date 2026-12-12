@@ -16,19 +16,19 @@ Where its members come from:
 ## Members
 - [[dot-Picture()_1]] - code - bench/surface_paths.cpp
 - [[dot-compare()]] - code - bench/surface_paths.cpp
-- [[Camera_6]] - code
+- [[Camera_5]] - code
 - [[Picture]] - code - bench/surface_paths.cpp
-- [[Surface_22]] - code
+- [[Surface_20]] - code
 - [[drawn()]] - code - bench/surface_paths.cpp
 - [[judged()]] - code - bench/surface_paths.cpp
 - [[label_3]] - code - bench/surface_paths.cpp
 - [[plane_of()]] - code - bench/surface_paths.cpp
-- [[size_t_49]] - code
-- [[stated_3]] - code - bench/surface_paths.cpp
+- [[size_t_50]] - code
+- [[stated_2]] - code - bench/surface_paths.cpp
 - [[t_11]] - code - bench/surface_paths.cpp
 - [[truth_of()]] - code - bench/surface_paths.cpp
-- [[uint8_t_16]] - code
-- [[vector_109]] - code
+- [[uint8_t_17]] - code
+- [[vector_117]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,22 +38,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 398]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 313]]
+- 5 edges to [[_COMMUNITY_Community 185]]
+- 4 edges to [[_COMMUNITY_Community 313]]
+- 3 edges to [[_COMMUNITY_Community 398]]
 - 2 edges to [[_COMMUNITY_Community 138]]
 - 2 edges to [[_COMMUNITY_Community 324]]
-- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 222]]
 - 2 edges to [[_COMMUNITY_Community 180]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 439]]
 - 1 edge to [[_COMMUNITY_Community 387]]
 - 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
 - [[judged()]] - degree 9, connects to 5 communities
-- [[dot-compare()]] - degree 11, connects to 4 communities
 - [[drawn()]] - degree 10, connects to 4 communities
 - [[plane_of()]] - degree 8, connects to 4 communities
 - [[truth_of()]] - degree 7, connects to 4 communities
+- [[dot-compare()]] - degree 11, connects to 3 communities

@@ -26,7 +26,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:303](vscode://file/C:
 ## Connections
 - [[dot-walk()_1]] - `references` [EXTRACTED]
 - [[Finder]] - `contains` [EXTRACTED]
-- [[from_8]] - `defines` [EXTRACTED]
-- [[to_5]] - `defines` [EXTRACTED]
+- [[from_6]] - `defines` [EXTRACTED]
+- [[to_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

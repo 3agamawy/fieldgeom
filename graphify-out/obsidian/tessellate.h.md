@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 185"
+community: "Community 80"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_80
 ---
 
 # tessellate.h
@@ -113,7 +113,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `contains` [EXTRACTED]
+- [[Extent_1]] - `contains` [EXTRACTED]
 - [[Reach]] - `contains` [EXTRACTED]
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
@@ -130,7 +130,7 @@ Opening comment:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[tessellate.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_80

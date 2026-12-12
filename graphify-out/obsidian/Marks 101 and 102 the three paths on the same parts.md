@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/PHASE_1_5.md"
 type: "document"
-community: "Community 314"
+community: "Community 4"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Community_4
 ---
 
 # Marks 101 and 102: the three paths on the same parts
@@ -82,7 +82,7 @@ Open in VS Code: [docs/reports/PHASE_1_5.md:55](vscode://file/C:/Users/3agamawy/
 <!-- context:end -->
 
 ## Connections
-- [[8. Three ways to form the surface, side by side_1]] - `contains` [EXTRACTED]
+- [[8. Three ways to form the surface, side by side]] - `contains` [EXTRACTED]
 - [[ray_cast()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_314
+#graphify/document #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/direct.h"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 324"
-location: "L99"
+community: "Community 313"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_313
 ---
 
 # rows
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[direct.h]] · [include/fieldgeom/view/direct.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:99)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:343](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:343)
 
 ```cpp
-  std::uint32_t rows = 0;
+  std::uint32_t rows = 120;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DirectView]] - `defines` [EXTRACTED]
+- [[Bench]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_313

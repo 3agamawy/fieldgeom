@@ -25,7 +25,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cut()_1]] - `calls` [EXTRACTED]
+- [[dot-cut()_2]] - `calls` [EXTRACTED]
 - [[dot-trim()]] - `calls` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 

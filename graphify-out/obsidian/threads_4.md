@@ -1,12 +1,12 @@
 ---
-source_file: "bench/surface_paths.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 313"
-location: "L342"
+community: "Community 325"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_313
+  - community/Community_325
 ---
 
 # threads
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:342](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:342)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:65)
 
 ```cpp
   unsigned threads = 1;
@@ -22,6 +22,6 @@ in [[surface_paths.cpp]] · [bench/surface_paths.cpp:342](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Bench]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_313
+#graphify/code #graphify/EXTRACTED #community/Community_325

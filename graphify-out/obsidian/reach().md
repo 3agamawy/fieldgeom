@@ -103,20 +103,20 @@ Reach reach(const Body& part, const Body& fixture, std::span<const view::Witness
 
 ## Connections
 - [[dot-cancelled()]] - `calls` [INFERRED]
-- [[Body_2]] - `references` [EXTRACTED]
+- [[Body_3]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[ReachOptions]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[Witness_3]] - `references` [EXTRACTED]
 - [[ask()_1]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `calls` [EXTRACTED]
+- [[follow()_2]] - `calls` [EXTRACTED]
 - [[free_ways()]] - `calls` [EXTRACTED]
 - [[leaves()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[size_of()_1]] - `calls` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
+- [[span_18]] - `references` [EXTRACTED]
 - [[unit()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

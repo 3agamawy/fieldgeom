@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/curvature.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 299"
-location: "L57"
+community: "Community 179"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_179
 ---
 
 # patch
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:57)
+in [[surface.cpp]] · [src/mesh/surface.cpp:210](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:210)
 
 ```cpp
-  Vec3 normal;  // of length 1, out of the material
-  Vec3 point;   // the point of the surface the answer is for
-  PatchId patch;
+  eval::PatchId patch;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curvature]] - `defines` [EXTRACTED]
+- [[Sheet]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_179

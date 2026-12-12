@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/recognise.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 343"
-location: "L75"
+community: "Community 264"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_343
+  - community/Community_264
 ---
 
 # exact
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise.cpp]] · [src/feature/recognise.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/recognise.cpp:75)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:30)
 
 ```cpp
-  bool exact = true;
+  std::uint32_t faces = 0;        // faces of the solid
+  std::uint32_t model_faces = 0;  // faces of the whole model: an answer's face number is below this
+  std::uint32_t exact = 0;        // evaluated
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Wall_1]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_343
+#graphify/code #graphify/EXTRACTED #community/Community_264

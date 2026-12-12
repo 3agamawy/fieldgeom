@@ -170,11 +170,11 @@ class Parser {
 - [[pending_word_]] - `defines` [EXTRACTED]
 - [[prev_line_]] - `defines` [EXTRACTED]
 - [[stack_]] - `defines` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 - [[token_]] - `defines` [EXTRACTED]
 - [[truncation_reported_]] - `defines` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_31]] - `references` [EXTRACTED]
 - [[unordered_map]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[vector]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

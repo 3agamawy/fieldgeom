@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/app.tsx"
 type: "code"
-community: "Community 240"
+community: "Community 248"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_248
 ---
 
 # close()
@@ -31,4 +31,4 @@ in [[app.tsx]] · [apps/web/src/app.tsx:68](vscode://file/C:/Users/3agamawy/fiel
 - [[App()]] - `contains` [EXTRACTED]
 - [[forget()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_248

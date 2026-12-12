@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 122"
-location: "L951"
+community: "Community 43"
+location: "L810"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_43
 ---
 
 # .probe()
@@ -14,47 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::probe` · in [[service.cpp]] · [apps/service/service.cpp:951](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:951)
+in [[service_test.cpp]] · [tests/service_test.cpp:810](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:810)
 
 ```cpp
-  std::string probe(Model& m, const Request& q) {
-    const std::shared_ptr<const api::Scene> scene = m.solid();
-    const JsonValue in = body_of(q);
-    const JsonValue* list = in.get("points");
-    if (list == nullptr || list->type != JsonValue::Type::Array || list->items.empty() ||
-        list->items.size() > kMostProbes) {
-      throw Refused(400, "points is not a list of 1 to 100000 points");
-    }
-    std::vector<Vec3> points;
-    for (const JsonValue& p : list->items) points.push_back(vec(&p, "a point"));
-    const auto job = engine->evaluate(scene, points);
-    if (job->wait() != api::JobState::Succeeded) throw Refused(500, job->failure());
-    std::optional<query::Closest> closest;
-    if (points.size() == 1) closest = query::closest_point(*scene->field(), points[0]);
-    JsonWriter w;
-    w.begin_object();
-    w.key("points").begin_array();
-    for (std::size_t i = 0; i < points.size(); ++i) {
-      cli::sample_json(*scene, points[i], job->samples()[i], closest, w);
-    }
-    w.end_array();
-    w.end_object();
-    return w.take();
+  // The service's answers at these points.
+  std::vector<JsonValue> probe(const std::string& model, const std::vector<Vec3>& points) {
+    fg::JsonWriter w;
+    w.begin_object().key("points").begin_array();
+    for (const Vec3& p : points) w.begin_array(true).exact(p.x).exact(p.y).exact(p.z).end_array();
+    w.end_array().end_object();
+    return parse(post("/models/" + model + "/probe", w.take())).get("points")->items;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-field()_1]] - `calls` [INFERRED]
-- [[dot-routes()]] - `calls` [EXTRACTED]
-- [[JsonValue]] - `references` [INFERRED]
+- [[dot-post()]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Model_2]] - `references` [EXTRACTED]
-- [[Request]] - `references` [EXTRACTED]
-- [[body_of()]] - `calls` [EXTRACTED]
-- [[impl_]] - `method` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[vec()]] - `calls` [EXTRACTED]
+- [[ServiceDocumentTest]] - `method` [EXTRACTED]
+- [[TEST_F()]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[parse()]] - `calls` [EXTRACTED]
+- [[string_116]] - `references` [EXTRACTED]
+- [[vector_134]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_43

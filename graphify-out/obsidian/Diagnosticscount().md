@@ -28,6 +28,6 @@ std::uint64_t Diagnostics::count(std::string_view code) const {
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
 - [[string_view_6]] - `references` [EXTRACTED]
-- [[uint64_t_10]] - `references` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_129

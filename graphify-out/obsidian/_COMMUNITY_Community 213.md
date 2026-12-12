@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 213
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Line()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-done()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-fail()_4]] - code - src/brep/fingerprint_text.cpp
-- [[dot-frame()_3]] - code - src/brep/fingerprint_text.cpp
-- [[dot-good()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-index()_1]] - code - src/brep/fingerprint_text.cpp
-- [[dot-list()_2]] - code - src/brep/fingerprint_text.cpp
-- [[dot-need()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-number()_2]] - code - src/brep/fingerprint_text.cpp
-- [[dot-read()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-skip()]] - code - src/brep/fingerprint_text.cpp
-- [[dot-take()_3]] - code - src/brep/fingerprint_text.cpp
-- [[dot-vector()]] - code - src/brep/fingerprint_text.cpp
-- [[Line]] - code - src/brep/fingerprint_text.cpp
-- [[s_]] - code - src/brep/fingerprint_text.cpp
-- [[size_t_31]] - code
-- [[string_view_17]] - code
-- [[uint32_t_39]] - code
+- [[E14 the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file]] - rationale - docs/DECISIONS.md
+- [[GeneratedFile]] - code - tests/reader_test.cpp
+- [[P1 criterion 10 determinism across runs, thread counts and compilers]] - concept - docs/specs/P1.md
+- [[P1 criterion 1 exchange-file parsing]] - concept - docs/specs/P1.md
+- [[P1 criterion 3 geometry within one unit in the last place]] - concept - docs/specs/P1.md
+- [[P1 criterion 4 units (the mm, inch and metre models agree)]] - concept - docs/specs/P1.md
+- [[P1 criterion 5 topology checks (closed, oriented, genus; damaged models report their defect)]] - concept - docs/specs/P1.md
+- [[P1 criterion 6 assemblies (tree and transforms, both mechanisms)]] - concept - docs/specs/P1.md
+- [[P1 pass criteria (twelve checks)]] - concept - docs/specs/P1.md
+- [[ReadsAsWritten]] - code
+- [[TEST_P()_1]] - code - tests/reader_test.cpp
+- [[expect_accounting()]] - code - tests/reader_test.cpp
+- [[expect_assembly()]] - code - tests/reader_test.cpp
+- [[expect_diagnostics()]] - code - tests/reader_test.cpp
+- [[expected_models.inc]] - code - tests/data/step/expected_models.inc
+- [[reader_test.cpp]] - code - tests/reader_test.cpp
+- [[testingTestWithParamstdsize_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,13 +40,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 243]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 279]]
+- 10 edges to [[_COMMUNITY_Community 287]]
+- 9 edges to [[_COMMUNITY_Community 80]]
+- 9 edges to [[_COMMUNITY_Community 225]]
+- 8 edges to [[_COMMUNITY_Community 128]]
+- 7 edges to [[_COMMUNITY_Community 197]]
+- 4 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 300]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 168]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 351]]
+- 1 edge to [[_COMMUNITY_Community 372]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 338]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[dot-frame()_3]] - degree 7, connects to 3 communities
-- [[Line]] - degree 22, connects to 1 community
-- [[string_view_17]] - degree 9, connects to 1 community
-- [[dot-number()_2]] - degree 8, connects to 1 community
-- [[dot-list()_2]] - degree 6, connects to 1 community
+- [[reader_test.cpp]] - degree 64, connects to 18 communities
+- [[P1 pass criteria (twelve checks)]] - degree 15, connects to 7 communities
+- [[expect_diagnostics()]] - degree 6, connects to 4 communities
+- [[TEST_P()_1]] - degree 9, connects to 3 communities
+- [[expect_accounting()]] - degree 4, connects to 2 communities

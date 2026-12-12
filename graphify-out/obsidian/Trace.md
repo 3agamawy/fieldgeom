@@ -36,9 +36,9 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:607](vscode://file/C:
 - [[dr]] - `defines` [EXTRACTED]
 - [[dz_1]] - `defines` [EXTRACTED]
 - [[hypot2()]] - `calls` [INFERRED]
-- [[r_3]] - `defines` [EXTRACTED]
-- [[radius_7]] - `defines` [EXTRACTED]
+- [[r_4]] - `defines` [EXTRACTED]
+- [[radius_6]] - `defines` [EXTRACTED]
 - [[round_5]] - `defines` [EXTRACTED]
-- [[z_14]] - `defines` [EXTRACTED]
+- [[z_16]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

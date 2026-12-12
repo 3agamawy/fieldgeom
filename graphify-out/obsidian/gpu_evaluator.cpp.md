@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 294"
+community: "Community 184"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_184
 ---
 
 # gpu_evaluator.cpp
@@ -665,7 +665,7 @@ Opening comment:
 - [[dot-take()_1]] - `contains` [EXTRACTED]
 - [[dot-use()]] - `contains` [EXTRACTED]
 - [[CardBudgetCardBudget()]] - `contains` [EXTRACTED]
-- [[Clock_7]] - `contains` [EXTRACTED]
+- [[Clock]] - `contains` [EXTRACTED]
 - [[DesignBricks~DesignBricks()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
@@ -690,7 +690,7 @@ Opening comment:
 - [[table_bytes()]] - `contains` [EXTRACTED]
 - [[unistd]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_184

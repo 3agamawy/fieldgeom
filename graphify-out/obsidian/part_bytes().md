@@ -52,8 +52,8 @@ std::vector<std::size_t> part_bytes(const Bricks& whole, int level) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[can_split()]] - `calls` [EXTRACTED]
 - [[entry_of()]] - `calls` [EXTRACTED]
-- [[size_t_55]] - `references` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
+- [[vector_136]] - `references` [EXTRACTED]
 - [[word_ends()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

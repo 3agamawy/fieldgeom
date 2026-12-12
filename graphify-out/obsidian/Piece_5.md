@@ -32,10 +32,10 @@ struct Piece {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
 - [[from_3]] - `defines` [EXTRACTED]
-- [[placed()]] - `references` [EXTRACTED]
+- [[placed()_1]] - `references` [EXTRACTED]
 - [[primitive()]] - `references` [EXTRACTED]
 - [[r_from]] - `defines` [EXTRACTED]
 - [[r_to]] - `defines` [EXTRACTED]
-- [[to_1]] - `defines` [EXTRACTED]
+- [[to_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

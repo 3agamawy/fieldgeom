@@ -479,7 +479,7 @@ Recent commits:
 - [[cut()]] - `contains` [EXTRACTED]
 - [[distance_to_chord()]] - `contains` [EXTRACTED]
 - [[edge_polyline()]] - `contains` [EXTRACTED]
-- [[extent_of()]] - `contains` [EXTRACTED]
+- [[extent_of()_1]] - `contains` [EXTRACTED]
 - [[grow()_3]] - `contains` [EXTRACTED]
 - [[high()]] - `contains` [EXTRACTED]
 - [[holds_apex()]] - `contains` [EXTRACTED]

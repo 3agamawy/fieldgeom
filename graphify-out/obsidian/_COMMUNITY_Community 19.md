@@ -58,12 +58,12 @@ Where its members come from:
 - [[levels_]] - code - include/fieldgeom/core/json.h
 - [[one_line]] - code - include/fieldgeom/core/json.h
 - [[out__1]] - code - include/fieldgeom/core/json.h
-- [[size_t_21]] - code
-- [[string_46]] - code
+- [[size_t_24]] - code
 - [[string_47]] - code
-- [[string_view_12]] - code
+- [[string_48]] - code
+- [[string_view_14]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_47]] - code
+- [[vector_53]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,28 +76,30 @@ SORT file.name ASC
 - 13 edges to [[_COMMUNITY_Community 50]]
 - 12 edges to [[_COMMUNITY_Community 171]]
 - 12 edges to [[_COMMUNITY_Community 122]]
-- 5 edges to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 57]]
 - 4 edges to [[_COMMUNITY_Community 290]]
 - 3 edges to [[_COMMUNITY_Community 390]]
 - 3 edges to [[_COMMUNITY_Community 306]]
 - 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 144]]
-- 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 190]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 405]]
+- 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 172]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 378]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 353]]
 - 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[JsonWriter]] - degree 112, connects to 21 communities
-- [[json.cpp]] - degree 24, connects to 3 communities
+- [[JsonWriter]] - degree 112, connects to 22 communities
+- [[json.cpp]] - degree 24, connects to 4 communities
 - [[json_string()]] - degree 5, connects to 1 community

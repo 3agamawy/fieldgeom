@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 153"
+community: "Community 116"
 location: "L893"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_116
 ---
 
 # PatchFace::nearest()
@@ -30,4 +30,4 @@ PatchFoot PatchFace::nearest(const Vec3& p, double limit) const {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_116

@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/spans.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 249"
-location: "L20"
+community: "Community 300"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_300
 ---
 
 # params
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spans.h]] · [src/view/spans.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/spans.h:20)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:45)
 
 ```cpp
-  prim::Params params{};
+  std::array<double, 2> params;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_3]] - `defines` [EXTRACTED]
+- [[XGeo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_300

@@ -32,9 +32,9 @@ void basis(const Vec3& n, Vec3& a, Vec3& b) {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[curvature()_2]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[plane()_1]] - `calls` [EXTRACTED]
 - [[querycurvature.cpp]] - `contains` [EXTRACTED]
 

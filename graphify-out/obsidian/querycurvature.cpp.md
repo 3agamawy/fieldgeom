@@ -354,7 +354,7 @@ Opening comment:
 - [[curvature()_2]] - `contains` [EXTRACTED]
 - [[curved()]] - `contains` [EXTRACTED]
 - [[face_geometry()]] - `contains` [EXTRACTED]
-- [[foot()_4]] - `contains` [EXTRACTED]
+- [[foot()_3]] - `contains` [EXTRACTED]
 - [[model_37]] - `imports` [EXTRACTED]
 - [[no_surface()]] - `contains` [EXTRACTED]
 - [[plane()_1]] - `contains` [EXTRACTED]
@@ -362,7 +362,7 @@ Opening comment:
 - [[querycurvature.h]] - `imports` [EXTRACTED]
 - [[refuse()_1]] - `contains` [EXTRACTED]
 - [[surface_of()_1]] - `contains` [EXTRACTED]
-- [[unit()_11]] - `contains` [EXTRACTED]
+- [[unit()_10]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

@@ -84,9 +84,9 @@ Set piece_spans(const Piece& p, const Ray& ray) {
 
 ## Connections
 - [[Piece_9]] - `references` [EXTRACTED]
-- [[Ray_3]] - `references` [EXTRACTED]
+- [[Ray_2]] - `references` [EXTRACTED]
 - [[Set]] - `references` [EXTRACTED]
-- [[follow()_2]] - `calls` [EXTRACTED]
+- [[follow()_3]] - `calls` [EXTRACTED]
 - [[intersect()]] - `calls` [EXTRACTED]
 - [[quadratic()]] - `calls` [EXTRACTED]
 - [[slab()]] - `calls` [EXTRACTED]

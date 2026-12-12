@@ -33,7 +33,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1200](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_21]] - `calls` [EXTRACTED]
+- [[dot-add()_23]] - `calls` [EXTRACTED]
 - [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - `rationale_for` [EXTRACTED]
 - [[Writer_1]] - `method` [EXTRACTED]
 

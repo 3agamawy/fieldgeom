@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/gpu.test.ts"
 type: "code"
-community: "Community 240"
+community: "Community 248"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_248
 ---
 
 # gpu.test.ts
@@ -73,4 +73,4 @@ Recent commits:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[shares()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_248

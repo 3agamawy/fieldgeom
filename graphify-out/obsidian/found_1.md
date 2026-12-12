@@ -25,12 +25,12 @@ struct Found {
 <!-- context:end -->
 
 ## Connections
-- [[Cell_7]] - `references` [EXTRACTED]
-- [[cells_3]] - `defines` [EXTRACTED]
+- [[Cell_5]] - `references` [EXTRACTED]
+- [[cells_5]] - `defines` [EXTRACTED]
 - [[cells.cpp]] - `contains` [EXTRACTED]
 - [[descend()]] - `references` [EXTRACTED]
-- [[open_8]] - `defines` [EXTRACTED]
-- [[uint8_t_8]] - `references` [EXTRACTED]
-- [[vector_73]] - `references` [EXTRACTED]
+- [[open_7]] - `defines` [EXTRACTED]
+- [[uint8_t_11]] - `references` [EXTRACTED]
+- [[vector_78]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

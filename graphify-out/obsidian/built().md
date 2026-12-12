@@ -32,8 +32,8 @@ Built built(brep::Model m) {
 
 ## Connections
 - [[Built]] - `references` [EXTRACTED]
-- [[Model_25]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_301

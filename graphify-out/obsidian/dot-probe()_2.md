@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader.cpp"
+source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 212"
-location: "L621"
+community: "Community 64"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_64
 ---
 
 # .probe()
@@ -14,19 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:621](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:621)
+in [[api_test.cpp]] · [tests/api_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:57)
 
 ```cpp
-  io::Probe probe(io::ByteSource& source) const override {
-    char head[64];
+  fg::io::Probe probe(fg::io::ByteSource& source) const override {
+    char head[10] = {};
     const std::size_t n = source.read_at(0, head);
-    std::string_view text(head, n);
-    if (text.starts_with("\xEF\xBB\xBF")) text.remove_prefix(3);
-    while (!text.empty() && static_cast<unsigned char>(text.front()) <= ' ') text.remove_prefix(1);
-    io::Probe p;
-    p.recognized = text.starts_with("ISO-10303-21");
-    if (p.recognized) p.detail = "an ISO 10303-21 exchange file";
-    return p;
+    return {std::string_view(head, n) == "TESTFORMAT", "a test"};
   }
 ```
 <!-- context:end -->
@@ -35,6 +29,6 @@ in [[reader.cpp]] · [src/step/reader.cpp:621](vscode://file/C:/Users/3agamawy/f
 - [[dot-read_at()]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]
 - [[Probe]] - `references` [EXTRACTED]
-- [[StepImporter]] - `method` [EXTRACTED]
+- [[TestImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_64

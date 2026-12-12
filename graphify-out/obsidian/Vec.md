@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 270"
+community: "Community 98"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_270
+  - community/Community_98
 ---
 
 # Vec
@@ -26,7 +26,7 @@ export type Vec = [number, number, number];
 - [[dot-look()_3]] - `references` [EXTRACTED]
 - [[dot-setBox()]] - `references` [EXTRACTED]
 - [[dot-setMark()]] - `references` [EXTRACTED]
-- [[Cut]] - `references` [EXTRACTED]
+- [[Cut_1]] - `references` [EXTRACTED]
 - [[DfmLine]] - `references` [EXTRACTED]
 - [[Seen_3]] - `references` [EXTRACTED]
 - [[Spot_1]] - `references` [EXTRACTED]
@@ -38,4 +38,4 @@ export type Vec = [number, number, number];
 - [[viewport.ts]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_270
+#graphify/code #graphify/EXTRACTED #community/Community_98

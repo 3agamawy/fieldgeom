@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 232"
+community: "Community 183"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_183
 ---
 
 # Scene
@@ -54,7 +54,7 @@ struct Scene {
 
 ## Connections
 - [[dot-exact()_1]] - `method` [EXTRACTED]
-- [[dot-field()_1]] - `method` [EXTRACTED]
+- [[dot-field()_2]] - `method` [EXTRACTED]
 - [[dot-no_faces()]] - `method` [EXTRACTED]
 - [[As built in step 2 an import becomes one field, apiScene]] - `implements` [INFERRED]
 - [[DesignFaces]] - `references` [EXTRACTED]
@@ -70,18 +70,18 @@ struct Scene {
 - [[SceneSolid]] - `references` [EXTRACTED]
 - [[components_1]] - `defines` [EXTRACTED]
 - [[diagnostics_2]] - `defines` [EXTRACTED]
-- [[faces_7]] - `defines` [EXTRACTED]
+- [[faces_5]] - `defines` [EXTRACTED]
 - [[features_4]] - `defines` [EXTRACTED]
-- [[graph_1]] - `defines` [EXTRACTED]
+- [[graph_2]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
-- [[occurrences_1]] - `defines` [EXTRACTED]
+- [[occurrences]] - `defines` [EXTRACTED]
 - [[probe()_1]] - `references` [INFERRED]
 - [[program_4]] - `defines` [EXTRACTED]
 - [[root_3]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
-- [[solids_6]] - `defines` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[solids_3]] - `defines` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_183

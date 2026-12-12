@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_fuzz_test.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 251"
-location: "L28"
+community: "Community 234"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_234
 ---
 
 # read_file()
@@ -14,21 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:28)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:45)
 
 ```cpp
-std::string read_file(const std::string& name) {
-  std::ifstream in(std::string(FG_TEST_DATA_DIR) + "/step/" + name, std::ios::binary);
-  std::ostringstream s;
-  s << in.rdbuf();
-  return s.str();
+std::string read_file(const fs::path& path) {
+  std::ifstream in(path, std::ios::binary);
+  std::ostringstream all;
+  all << in.rdbuf();
+  return all.str();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_18]] - `calls` [EXTRACTED]
-- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
-- [[string_68]] - `references` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[path_8]] - `references` [EXTRACTED]
+- [[string_64]] - `references` [EXTRACTED]
+- [[without_a_box()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_234

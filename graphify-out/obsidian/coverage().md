@@ -62,7 +62,7 @@ Coverage coverage(const graph::Shape& shape, const compile::Program& program) {
 
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_22]] - `references` [EXTRACTED]
+- [[Shape_21]] - `references` [EXTRACTED]
 - [[face_count()_1]] - `calls` [EXTRACTED]
 - [[face_exists()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]

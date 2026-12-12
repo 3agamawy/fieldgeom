@@ -53,9 +53,9 @@ struct Witness {
 - [[normal]] - `defines` [EXTRACTED]
 - [[on_piece()]] - `references` [EXTRACTED]
 - [[patch_5]] - `defines` [EXTRACTED]
-- [[point_4]] - `defines` [EXTRACTED]
+- [[point_3]] - `defines` [EXTRACTED]
 - [[status_7]] - `defines` [EXTRACTED]
-- [[uint8_t_4]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
 - [[witness.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

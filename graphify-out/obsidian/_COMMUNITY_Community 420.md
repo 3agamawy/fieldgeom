@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Foot_3]] - code - bench/freeform_trial.cpp
-- [[Query]] - code - bench/freeform_trial.h
-- [[at_28]] - code - bench/freeform_trial.h
-- [[edge_18]] - code - bench/freeform_trial.h
-- [[hi_26]] - code - bench/freeform_trial.cpp
-- [[lo_27]] - code - bench/freeform_trial.cpp
-- [[nearest()_3]] - code - bench/freeform_trial.cpp
-- [[side_20]] - code - bench/freeform_trial.cpp
+- [[Item 1. The viewer shares its memory, and says how much it has]] - document - docs/reports/P6.md
+- [[Item 2. Freeform points left to the processor]] - document - docs/reports/P6.md
+- [[Item 3. Large parts reach the GPU]] - document - docs/reports/P6.md
+- [[Item 4. The overlap check on every solid]] - document - docs/reports/P6.md
+- [[Item 6. Larger assemblies]] - document - docs/reports/P6.md
+- [[Item 7. Loose ends]] - document - docs/reports/P6.md
+- [[P6 report hardening on real files]] - document - docs/reports/P6.md
+- [[reportsP6]] - document - docs/reports/P6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 210]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 286]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[Query]] - degree 8, connects to 5 communities
-- [[nearest()_3]] - degree 9, connects to 3 communities
-- [[Foot_3]] - degree 6, connects to 1 community
+- [[P6 report hardening on real files]] - degree 8, connects to 1 community
+- [[reportsP6]] - degree 2, connects to 1 community

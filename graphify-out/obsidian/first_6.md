@@ -1,12 +1,12 @@
 ---
-source_file: "src/dfm/dfm.cpp"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 211"
-location: "L52"
+community: "Community 239"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_239
 ---
 
 # first
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.cpp]] · [src/dfm/dfm.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/dfm/dfm.cpp:52)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:65)
 
 ```cpp
-  bool met = false;     // the surface is within `hit` of the place at t, or was passed there
-  bool unsure = false;  // too many steps, or the field had no answer: counted as met
-  double first = 0.0;   // how far the line's first place is from the surface, on the side asked
+  std::uint32_t type = 0;   // index into ExchangeFile::names
+  std::uint32_t first = 0;  // its parameters are values[first .. first + count)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stop]] - `defines` [EXTRACTED]
+- [[Record]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_239

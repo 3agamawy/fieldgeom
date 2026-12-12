@@ -31,12 +31,12 @@ struct Refilled {
 - [[WitnessJobImpl]] - `references` [EXTRACTED]
 - [[WitnessJobrefilled()]] - `references` [EXTRACTED]
 - [[asked_10]] - `defines` [EXTRACTED]
-- [[cells_6]] - `defines` [EXTRACTED]
+- [[cells_7]] - `defines` [EXTRACTED]
 - [[done_1]] - `defines` [EXTRACTED]
 - [[dropped_1]] - `defines` [EXTRACTED]
 - [[made_2]] - `defines` [EXTRACTED]
-- [[refill()]] - `references` [EXTRACTED]
-- [[uint64_t_46]] - `references` [EXTRACTED]
+- [[refill()_1]] - `references` [EXTRACTED]
+- [[uint64_t_49]] - `references` [EXTRACTED]
 - [[witness.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_384

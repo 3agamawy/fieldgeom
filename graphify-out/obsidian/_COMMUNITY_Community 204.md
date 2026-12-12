@@ -16,17 +16,17 @@ Where its members come from:
 ## Members
 - [[Edge_3]] - code - src/boundary/table.cpp
 - [[Use]] - code - src/boundary/table.cpp
-- [[array_6]] - code
+- [[array_9]] - code
 - [[c0]] - code - src/boundary/table.cpp
 - [[c1]] - code - src/boundary/table.cpp
 - [[carrier_3]] - code - src/boundary/table.cpp
-- [[curve_12]] - code - src/boundary/table.cpp
+- [[curve_11]] - code - src/boundary/table.cpp
 - [[forward_1]] - code - src/boundary/table.cpp
 - [[out_5]] - code - src/boundary/table.cpp
 - [[probe_2]] - code - src/boundary/table.cpp
-- [[t0_2]] - code - src/boundary/table.cpp
-- [[t1_2]] - code - src/boundary/table.cpp
-- [[use_2]] - code - src/boundary/table.cpp
+- [[t0_1]] - code - src/boundary/table.cpp
+- [[t1_1]] - code - src/boundary/table.cpp
+- [[use_1]] - code - src/boundary/table.cpp
 
 ## Live Query (requires Dataview plugin)
 

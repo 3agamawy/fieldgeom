@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 444
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[cutDone()]] - code - apps/web/test/browser.mjs
-- [[has()_3]] - code - apps/web/test/browser.mjs
-- [[pause()_1]] - code - apps/web/test/browser.mjs
-- [[picture()]] - code - apps/web/test/browser.mjs
-- [[until()]] - code - apps/web/test/browser.mjs
+- [[One_1]] - code - include/fieldgeom/process/frames.h
+- [[down_1]] - code - include/fieldgeom/process/frames.h
+- [[name_39]] - code - include/fieldgeom/process/frames.h
+- [[parent_3]] - code - include/fieldgeom/process/frames.h
+- [[placed_9]] - code - include/fieldgeom/process/frames.h
+- [[string_119]] - code
+- [[up_3]] - code - include/fieldgeom/process/frames.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 251]]
+- 1 edge to [[_COMMUNITY_Community 279]]
 
 ## Top bridge nodes
-- [[until()]] - degree 5, connects to 1 community
-- [[cutDone()]] - degree 4, connects to 1 community
-- [[pause()_1]] - degree 4, connects to 1 community
-- [[picture()]] - degree 4, connects to 1 community
-- [[has()_3]] - degree 2, connects to 1 community
+- [[One_1]] - degree 10, connects to 3 communities

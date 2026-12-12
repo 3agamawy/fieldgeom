@@ -36,6 +36,6 @@ std::string_view cookie(std::string_view header, std::string_view name) {
 ## Connections
 - [[dot-guard()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_view_26]] - `references` [EXTRACTED]
+- [[string_view_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_305

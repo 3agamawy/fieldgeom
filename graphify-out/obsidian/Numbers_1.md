@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 224"
-location: "L17"
+community: "Community 248"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_248
 ---
 
 # Numbers
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:17)
+in [[data.ts]] · [apps/web/src/data.ts:193](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:193)
 
-```cpp
-using Numbers = std::vector<std::int64_t>;
+```text
+// ---------------------------------------------------------------------------- binary results
+type Numbers = Float64Array | Float32Array | Uint32Array | Uint8Array | Int8Array;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-count()_2]] - `references` [EXTRACTED]
-- [[dot-gather()]] - `references` [EXTRACTED]
-- [[dot-leaf()]] - `references` [EXTRACTED]
-- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_248

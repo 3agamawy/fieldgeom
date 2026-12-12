@@ -30,7 +30,7 @@ constexpr Frame3 compose(const Frame3& a, const Frame3& b) {
 - [[Readerplacement_from_mapped_item()]] - `calls` [INFERRED]
 - [[Readerplacement_from_relationship()]] - `calls` [INFERRED]
 - [[design()_1]] - `calls` [INFERRED]
-- [[extent_of()]] - `calls` [INFERRED]
+- [[extent_of()_1]] - `calls` [INFERRED]
 - [[rotate()]] - `calls` [EXTRACTED]
 - [[to_world()_1]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]

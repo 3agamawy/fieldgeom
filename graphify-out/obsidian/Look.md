@@ -23,7 +23,7 @@ in [[patch_ray.cpp]] · [src/brep/patch_ray.cpp:84](vscode://file/C:/Users/3agam
 
 ## Connections
 - [[Control]] - `references` [EXTRACTED]
-- [[Cut_3]] - `case_of` [EXTRACTED]
+- [[Cut_4]] - `case_of` [EXTRACTED]
 - [[Found_6]] - `case_of` [EXTRACTED]
 - [[Nothing]] - `case_of` [EXTRACTED]
 - [[PatchCrossing]] - `references` [EXTRACTED]

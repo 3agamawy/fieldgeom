@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 65"
+community: "Community 132"
 location: "L240"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_65
+  - community/Community_132
 ---
 
 # .why()
@@ -30,6 +30,6 @@ tags:
 - [[dot-swap()_1]] - `calls` [INFERRED]
 - [[dot-why()]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_65
+#graphify/code #graphify/INFERRED #community/Community_132

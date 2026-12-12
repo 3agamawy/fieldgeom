@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curvature_test.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 391"
-location: "L43"
+community: "Community 323"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_391
+  - community/Community_323
 ---
 
 # error
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curvature_test.cpp]] · [tests/curvature_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curvature_test.cpp:43)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:145)
 
 ```cpp
-  double error = 0.0;
+  float error;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Worst]] - `defines` [EXTRACTED]
+- [[Fate]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_391
+#graphify/code #graphify/EXTRACTED #community/Community_323

@@ -42,10 +42,10 @@ struct Found {
 - [[other_6]] - `defines` [EXTRACTED]
 - [[outside_5]] - `defines` [EXTRACTED]
 - [[points_33]] - `defines` [EXTRACTED]
-- [[size_t_60]] - `references` [EXTRACTED]
-- [[string_128]] - `references` [EXTRACTED]
+- [[size_t_62]] - `references` [EXTRACTED]
+- [[string_134]] - `references` [EXTRACTED]
 - [[unlike_1]] - `defines` [EXTRACTED]
-- [[why_13]] - `defines` [EXTRACTED]
+- [[why_12]] - `defines` [EXTRACTED]
 - [[widest_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

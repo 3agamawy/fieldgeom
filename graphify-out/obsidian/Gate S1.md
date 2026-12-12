@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 165"
-location: "L146"
+location: "L161"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -21,7 +21,7 @@ tags:
 > started. It was opened on 2026-12-05 ([[docsDECISIONS|DECISIONS.md]], U18 to U20).
 >
 
-Open in VS Code: [docs/ROADMAP.md:146](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:146)
+Open in VS Code: [docs/ROADMAP.md:161](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:161)
 <!-- context:end -->
 
 ## Connections

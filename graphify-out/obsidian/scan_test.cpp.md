@@ -234,9 +234,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Part_5]] - `contains` [EXTRACTED]
-- [[TEST()_32]] - `contains` [EXTRACTED]
+- [[TEST()_38]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compare.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -250,8 +250,8 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scan_of()]] - `contains` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[witness.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

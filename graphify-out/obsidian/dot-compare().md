@@ -46,15 +46,15 @@ in [[surface_paths.cpp]] · [bench/surface_paths.cpp:413](vscode://file/C:/Users
 
 ## Connections
 - [[Bench]] - `method` [EXTRACTED]
-- [[Camera_6]] - `references` [EXTRACTED]
+- [[Camera_5]] - `references` [EXTRACTED]
 - [[DirectView]] - `references` [EXTRACTED]
-- [[Scene_23]] - `references` [EXTRACTED]
-- [[Surface_22]] - `references` [EXTRACTED]
+- [[Scene_24]] - `references` [EXTRACTED]
+- [[Surface_20]] - `references` [EXTRACTED]
 - [[WitnessCache]] - `references` [EXTRACTED]
 - [[drawn()]] - `calls` [EXTRACTED]
 - [[judged()]] - `calls` [EXTRACTED]
 - [[plane_of()]] - `calls` [EXTRACTED]
-- [[since()_5]] - `calls` [EXTRACTED]
+- [[since()_7]] - `calls` [EXTRACTED]
 - [[truth_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_374

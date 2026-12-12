@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 89"
-location: "L67"
+community: "Community 52"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_52
 ---
 
 # map
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:67)
+in [[reader_impl.h]] · [src/step/reader_impl.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:99)
 
-```text
-  decltype(&cuMemMap) map = nullptr;
+```cpp
+    Inst rep = kNoInst;         // the first representation that lists it
+    Inst map = kNoInst;         // its REPRESENTATION_MAP
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Driver]] - `defines` [EXTRACTED]
+- [[Mapped]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_52

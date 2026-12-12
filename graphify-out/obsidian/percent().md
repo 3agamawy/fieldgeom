@@ -27,7 +27,7 @@ std::string percent(double share) {
 
 ## Connections
 - [[fgchecks.cpp]] - `contains` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
+- [[string_111]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_405

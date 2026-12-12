@@ -152,8 +152,8 @@ Opening comment:
 - [[patch_id.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[querycurvature.cpp]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[to_string()_2]] - `contains` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[to_string()_3]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

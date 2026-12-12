@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[Seen]] - code - src/mesh/elements.h
 - [[distance_6]] - code - src/mesh/elements.h
-- [[normal_10]] - code - src/mesh/elements.h
+- [[normal_11]] - code - src/mesh/elements.h
 - [[point_14]] - code - src/mesh/elements.h
-- [[radius_9]] - code - src/mesh/elements.h
+- [[radius_8]] - code - src/mesh/elements.h
 - [[toward]] - code - src/mesh/elements.h
 
 ## Live Query (requires Dataview plugin)

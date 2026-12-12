@@ -63,7 +63,7 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:230](vscode://file/C:/Users/3aga
 - [[dot-cylinder()]] - `calls` [EXTRACTED]
 - [[dot-difference()]] - `calls` [EXTRACTED]
 - [[dot-intersection()]] - `calls` [EXTRACTED]
-- [[dot-move()]] - `calls` [EXTRACTED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
 - [[dot-offset()_2]] - `calls` [EXTRACTED]
 - [[dot-place()_3]] - `calls` [EXTRACTED]
 - [[dot-plane()]] - `calls` [EXTRACTED]
@@ -76,7 +76,7 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:230](vscode://file/C:/Users/3aga
 - [[Shape_4]] - `calls` [EXTRACTED]
 - [[ShapeError]] - `calls` [EXTRACTED]
 - [[_plain()]] - `calls` [EXTRACTED]
-- [[build()_2]] - `calls` [INFERRED]
+- [[build()_3]] - `calls` [INFERRED]
 - [[rebuilt()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

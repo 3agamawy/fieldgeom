@@ -35,10 +35,10 @@ void same_face_or_as_near(bool same, const Vec3& nearest, IsNamed&& is_named, Ta
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[compare()_1]] - `calls` [EXTRACTED]
+- [[compare()]] - `calls` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_301

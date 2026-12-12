@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 344"
+community: "Community 185"
 location: "L968"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_185
 ---
 
 # Features as built in step 2c: Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fg::graph, stored in the shape file; owner_of and resolve by name only; not built: recognition, datums from faces, names for split faces, the feature tree in the view
@@ -14,26 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache
-> **7.5 GPU bricks and local frames (P3)**
->
-> Each leaf cell (brick) has an origin kept in float64 on the CPU. Before upload, everything the
-> brick needs is re-expressed relative to that origin in float64 and then rounded to FP32: primitive
-> parameters, and for a face set the surface frames, edge curves and vertex data of the faces on the
-> brick's list. Where a formula would subtract two large nearly equal numbers (for example a point's
-> distance from the axis of a large cylinder minus its radius), the item is uploaded in a rearranged
-> form whose large constant part was cancelled in float64. Each brick carries an error budget,
-> computed in float64 when the brick is built, which the GPU adds to every `error_bound` it returns.
->
-> The P3 pass criterion is that every GPU result lies within the stated bound of the CPU reference
-> result for the same point. What bound FP32 can hold on real parts is a P3 measurement, not a claim.
->
-> Built in step 4 for one solid (`brep/bricks.h`, `gpu/brick_engine.h`): measured on five public
-> parts, every stated bound is below 0.001 mm (`reports/STEP4.md`; `DECISIONS.md`, G1 to G9).
->
-> Across several bodies, from machine zero over fixture and stock to the tool, the transforms and
-> the precision rules are step #32 of the plan (`ROADMAP.md`; `DECISIONS.md`, U56). Not built.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.4 Stock update and provenance (Phase 2)
+> **As built in Phase 2, milestone 1 (2026-12-11, `specs/PHASE_2_M1.md`, `DECISIONS.md`, G89 to
+> G91 and G93).** The stock is held without a cache: a graph of the starting shape minus one
+> `Sweep` leaf for every cut, where a cut is one tool along a row of moves (`process::Stock`). The
+> stock after move `i` is state `i`, and a state is compiled from the cuts up to that move. Every
+> move has a box, and a move whose box is certainly farther than the best answer so far is not
+> asked, which changes no bit. The first move to cut at a point is not recorded: the record of the
+> surface names the move the answer comes from. The cells, their pruned lists and
+> `first_cut_move` of the paragraphs above are C2. The limits of memory and time (#33) are a layer
+> over any evaluator (`eval::evaluate_within`): it is tested with a stand-in and is not under the
+> GPU or in the service yet.
 
 Open in VS Code: [docs/ARCHITECTURE.md:968](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:968)
 <!-- context:end -->
@@ -42,4 +33,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:968](vscode://file/C:/Users/3agamawy/fiel
 - [[L1 features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1]] - `references` [EXTRACTED]
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_344
+#graphify/concept #graphify/EXTRACTED #community/Community_185

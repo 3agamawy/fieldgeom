@@ -20,13 +20,13 @@ Where its members come from:
 - [[CreasePoint]] - code - include/fieldgeom/mesh/export.h
 - [[Mixed]] - code - include/fieldgeom/mesh/export.h
 - [[Smooth]] - code - include/fieldgeom/mesh/export.h
-- [[a_11]] - code - include/fieldgeom/mesh/export.h
+- [[a_9]] - code - include/fieldgeom/mesh/export.h
 - [[along_3]] - code - include/fieldgeom/mesh/export.h
-- [[angle_3]] - code - include/fieldgeom/mesh/export.h
-- [[b_10]] - code - include/fieldgeom/mesh/export.h
-- [[kind_34]] - code - include/fieldgeom/mesh/export.h
+- [[angle_2]] - code - include/fieldgeom/mesh/export.h
+- [[b_8]] - code - include/fieldgeom/mesh/export.h
+- [[kind_33]] - code - include/fieldgeom/mesh/export.h
 - [[point_15]] - code - include/fieldgeom/mesh/export.h
-- [[to_string()_3]] - code - include/fieldgeom/mesh/export.h
+- [[to_string()_6]] - code - include/fieldgeom/mesh/export.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,4 +45,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[CreasePoint]] - degree 11, connects to 4 communities
 - [[CreaseKind]] - degree 8, connects to 2 communities
-- [[to_string()_3]] - degree 2, connects to 1 community
+- [[to_string()_6]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/face_work.cpp"
 type: "code"
-community: "Community 211"
+community: "Community 118"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_118
 ---
 
 # .batch()
@@ -24,6 +24,6 @@ in [[face_work.cpp]] · [bench/face_work.cpp:54](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-batch()_4]] - `calls` [INFERRED]
 - [[Watch]] - `method` [EXTRACTED]
-- [[size_t_28]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_118

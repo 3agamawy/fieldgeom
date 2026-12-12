@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/witness.h"
+source_file: "include/fieldgeom/api/checks.h"
 type: "code"
-community: "Community 14"
-location: "L84"
+community: "Community 138"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_138
 ---
 
 # spacing
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.h]] · [include/fieldgeom/view/witness.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:84)
+in [[checks.h]] · [include/fieldgeom/api/checks.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/checks.h:40)
 
 ```cpp
-  double spacing = 0.0;            // the side of a cell, mm. 0: as CellOptions::size
+  double spacing = 0.0;  // of the points of the part the coverage is counted on. 0: chosen
 ```
 <!-- context:end -->
 
 ## Connections
-- [[WitnessOptions]] - `defines` [EXTRACTED]
+- [[ScanOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_138

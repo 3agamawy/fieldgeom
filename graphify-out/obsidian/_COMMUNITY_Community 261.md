@@ -15,17 +15,17 @@ Where its members come from:
 
 ## Members
 - [[Curve]] - code - src/boundary/curves.h
-- [[a_6]] - code - src/boundary/curves.h
-- [[b_6]] - code - src/boundary/curves.h
+- [[a_5]] - code - src/boundary/curves.h
+- [[b_5]] - code - src/boundary/curves.h
 - [[bezier_1]] - code - src/boundary/curves.h
 - [[closed_4]] - code - src/boundary/curves.h
 - [[f_3]] - code - src/boundary/curves.h
-- [[hi_17]] - code - src/boundary/curves.h
-- [[kind_23]] - code - src/boundary/curves.h
-- [[lo_18]] - code - src/boundary/curves.h
+- [[hi_14]] - code - src/boundary/curves.h
+- [[kind_22]] - code - src/boundary/curves.h
+- [[lo_15]] - code - src/boundary/curves.h
 - [[on_3]] - code - src/boundary/curves.h
 - [[uint32_t_57]] - code
-- [[vector_82]] - code
+- [[vector_89]] - code
 
 ## Live Query (requires Dataview plugin)
 

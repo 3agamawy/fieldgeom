@@ -799,11 +799,11 @@ Opening comment:
 - [[follow_ray()]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `contains` [EXTRACTED]
 - [[interval_math.h]] - `imports` [EXTRACTED]
-- [[near_of()]] - `contains` [EXTRACTED]
+- [[near_of()_1]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
 - [[sign_of()]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

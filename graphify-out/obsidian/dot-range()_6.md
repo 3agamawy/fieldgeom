@@ -1,12 +1,12 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "tests/budget_test.cpp"
 type: "code"
-community: "Community 211"
-location: "L51"
+community: "Community 330"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_330
 ---
 
 # .range()
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:51)
+in [[budget_test.cpp]] · [tests/budget_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/budget_test.cpp:36)
 
 ```cpp
-  void range(std::span<const fg::Box3> boxes, std::span<fg::eval::Range> out) const override {
-    within.range(boxes, out);
+  void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override {
+    inner_->range(boxes, out);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-range()_2]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Range_5]] - `references` [EXTRACTED]
-- [[Watch]] - `method` [EXTRACTED]
-- [[span_14]] - `references` [EXTRACTED]
+- [[Planted]] - `method` [EXTRACTED]
+- [[Range_8]] - `references` [EXTRACTED]
+- [[span_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_330

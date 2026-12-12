@@ -67,9 +67,9 @@ const char* profile_of(const Model& m, const Curve& c, double t0, double t1, Pro
 <!-- context:end -->
 
 ## Connections
-- [[Curve_5]] - `references` [EXTRACTED]
+- [[Curve_6]] - `references` [EXTRACTED]
 - [[Model_3]] - `references` [EXTRACTED]
-- [[Profile_1]] - `references` [EXTRACTED]
+- [[Profile_2]] - `references` [EXTRACTED]
 - [[cuts_of()]] - `calls` [EXTRACTED]
 - [[ellipse()]] - `calls` [EXTRACTED]
 - [[from_extrusion()]] - `calls` [EXTRACTED]

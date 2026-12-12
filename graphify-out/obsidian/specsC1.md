@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "document"
-community: "Community 16"
+community: "Community 84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_84
 ---
 
 # specs/C1.md
@@ -13,17 +13,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/specs/C1.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C1.md) · 129 lines
+File [docs/specs/C1.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C1.md) · 150 lines
 
 Recent commits:
 
+- 2026-12-11 · `936a3bb5d` · Documents: the report of the first milestone of Phase 2, the specs of the next two, and the owner's answers
 - 2026-12-03 · `22a93d703` · Add the P1 and P2 specs and keep the M1 spec as C1
 
 ### Full text
 
 #### C1 specification (formerly M1): closed-form cusp test and property tests
 
-**Status: proposal. Not approved, and not due until Phase 2.** Nothing here is implemented.
+**Status: built on 2026-12-11, in the first milestone of Phase 2.** The owner ordered Phase 2 that
+day (`DECISIONS.md`, U57). The marks C1 was built to are marks 146 to 152 of
+[[specsPHASE_2_M1|PHASE_2_M1.md]], and what was measured is in
+[[reportsPHASE_2_M1|reports/PHASE_2_M1.md]]. The marks were written by the writer, and the
+owner accepted them as written on 2026-12-11 (`DECISIONS.md`, U59).
+
+**Note added on 2026-12-11, when it was built.** The text below is kept as it was written. What
+was built differs from it in these places:
+
+- **The tool** is a stack of round stages in `(r, z)` whose numbers are intervals, each with the
+  zone of the tool it is, and not a revolved 2D profile of lines and arcs. That is the owner's
+  item 4: a nominal tool now, shaped so that a tool measured on a presetter plugs in later.
+- **The pass criteria.** Criteria 1 and 2 are mark 146: the half-width asked is 1 nm. Criterion
+  6, the same bits from MSVC and clang-cl, is mark 151. Criteria 3 to 5 were built and are
+  measured in P2, without sweeps; their sweep rows are marks 149, 150 and 152. Criterion 7 is the
+  rule of every milestone.
+- **The 50 nm figure for the float32 path on the GPU** is not part of this milestone. No sweep
+  runs on the GPU yet: that comes with C2, and the mark is set there ([[C2|C2.md]]).
+- **"Distance class of the stock: EXACT inside, LOWER BOUND outside"** is checked, and step #31
+  goes further: an answer in the air is called exact where a point of the surface was found that
+  near, and only there (marks 154, 155 and 157).
+- **The benchmark** is `c1.cusp` in `fg_bench`, not `m1_cusp`.
 
 **Note added for brief version 2.** This is the M1 specification of the first brief, kept as it was
 written. In the current plan it is item C1, the first item of Phase 2, which starts only after you
@@ -162,5 +184,7 @@ number of boxes, the scene and point counts, and the seeds.
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `references` [EXTRACTED]
 - [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - `references` [EXTRACTED]
+- [[reportsPHASE_2_M1]] - `references` [EXTRACTED]
+- [[specsPHASE_2_M1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_16
+#graphify/document #graphify/EXTRACTED #community/Community_84

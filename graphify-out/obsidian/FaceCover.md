@@ -36,8 +36,8 @@ struct FaceCover {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[compare.h]] - `contains` [EXTRACTED]
 - [[covered_4]] - `defines` [EXTRACTED]
-- [[face_28]] - `defines` [EXTRACTED]
-- [[points_23]] - `defines` [EXTRACTED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
+- [[face_26]] - `defines` [EXTRACTED]
+- [[points_22]] - `defines` [EXTRACTED]
+- [[uint64_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_359

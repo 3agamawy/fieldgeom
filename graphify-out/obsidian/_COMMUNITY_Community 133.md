@@ -26,7 +26,7 @@ Where its members come from:
 - [[grid_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[grid_level]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[nodes_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[patches_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[patches_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[scale_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[side_6]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[slack]] - code - include/fieldgeom/brep/brick_kernel.h

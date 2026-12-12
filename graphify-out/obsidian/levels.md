@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/witness.h"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 14"
-location: "L88"
+community: "Community 246"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # levels
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.h]] · [include/fieldgeom/view/witness.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:88)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:50)
 
 ```cpp
-  double within_mm = 0.0;          // eval::EvalOptions::within_mm
-  std::uint64_t most = 4'000'000;  // cells
-  std::uint32_t levels = 0;        // CellOptions::levels
+  // The coarsest cells the search starts from are 2^levels cells wide. 0: as many as the shape's
+  // box needs. A field that only gives bounds can clear a cell at one width and not at another,
+  // so two grids are compared only when they were made with the same number.
+  std::uint32_t levels = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[WitnessOptions]] - `defines` [EXTRACTED]
+- [[CellOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

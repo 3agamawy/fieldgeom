@@ -32,11 +32,11 @@ struct DirectOptions {
 ## Connections
 - [[CutPlane]] - `references` [EXTRACTED]
 - [[DirectRequest]] - `references` [EXTRACTED]
-- [[cut_4]] - `defines` [EXTRACTED]
+- [[cut_5]] - `defines` [EXTRACTED]
 - [[direct.h]] - `contains` [EXTRACTED]
 - [[direct_view()]] - `references` [EXTRACTED]
 - [[most_steps]] - `defines` [EXTRACTED]
-- [[optional_2]] - `references` [EXTRACTED]
+- [[optional_5]] - `references` [EXTRACTED]
 - [[spans_1]] - `defines` [EXTRACTED]
 - [[tolerance_10]] - `defines` [EXTRACTED]
 - [[uint32_t_88]] - `references` [EXTRACTED]

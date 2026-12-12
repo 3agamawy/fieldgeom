@@ -1,11 +1,11 @@
 ---
 type: community
-members: 58
+members: 46
 ---
 
 # Community 31
 
-**Members:** 58 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,6 @@ Where its members come from:
 
 ## Members
 - [[A narrow break-out can be missed holes of 30.01 and 30.05 mm in the 30 mm block are called ok, 30.2 mm is reported as changed]] - concept - docs/reports/P2.md
-- [[Case_3]] - code - tests/oracle_test.cpp
 - [[Commands as built in step 2c eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4)]] - concept - docs/ARCHITECTURE.md
 - [[Criterion 23 passes the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused]] - concept - docs/reports/P2.md
 - [[Criterion 24 passes 9,348 and 7,503 slice samples of the two example shapes equal their probes in every bit]] - concept - docs/reports/P2.md
@@ -39,7 +38,6 @@ Where its members come from:
 - [[Later, as their own steps commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads]] - concept - docs/COST_PLAN.md
 - [[NOTICE]] - document - tests/data/oracle/NOTICE.md
 - [[Not taken from SolidCraft its recipe format, its code and its other data; the shape files are written by fieldgeom from parts built again out of its own primitives]] - concept - tests/data/oracle/NOTICE.md
-- [[OutsideCheck]] - code
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - concept - docs/specs/P2.md
 - [[P2 criterion 24 every sampled slice value equals the probe at the same point, bit for bit]] - concept - docs/specs/P2.md
 - [[P2 criterion 25, the hole test a 40 x 30 x 12 block minus a 10 mm through hole; the feature layer survives an edit]] - concept - docs/specs/P2.md
@@ -54,24 +52,14 @@ Where its members come from:
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - concept - docs/specs/P2.md
 - [[Sign on two public cone-band STEP files (local) 102.881 mm3 against the known 102.625, 1.14 standard errors off, every answer certified]] - concept - docs/reports/P2.md
 - [[SolidCraft is licensed MIT OR Apache-2.0 and is used here under the MIT licence; its name and artwork are not covered]] - concept - tests/data/oracle/NOTICE.md
-- [[TEST()_24]] - code - tests/oracle_test.cpp
 - [[The feature catalogue holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more]] - concept - docs/specs/P2.md
 - [[The outside check is coarse a defect that moves a volume by less than 0.1 to 0.5 % could pass]] - concept - docs/reports/P2.md
 - [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - concept - tests/data/oracle/NOTICE.md
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
 - [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - rationale - docs/DECISIONS.md
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
 - [[What exists after part 2c features and datums in the shape file, eleven commands with undo, a state for every feature, coverage, fg features and --set]] - concept - docs/reports/P2.md
 - [[Where these reference parts come from]] - document - tests/data/oracle/NOTICE.md
-- [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi_21]] - code - tests/oracle_test.cpp
-- [[id_13]] - code - tests/oracle_test.cpp
-- [[lo_22]] - code - tests/oracle_test.cpp
-- [[oracle_test.cpp]] - code - tests/oracle_test.cpp
-- [[path_1]] - code
-- [[read_file()_6]] - code - tests/oracle_test.cpp
-- [[string_87]] - code
-- [[volume]] - code - tests/oracle_test.cpp
+- [[history.h]] - code - include/fieldgeom/graph/history.h
+- [[variant]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,19 +69,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 225]]
-- 13 edges to [[_COMMUNITY_Community 344]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 18 edges to [[_COMMUNITY_Community 225]]
+- 11 edges to [[_COMMUNITY_Community 255]]
+- 8 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 334]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 267]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 347]]
 
 ## Top bridge nodes
-- [[oracle_test.cpp]] - degree 27, connects to 6 communities
-- [[Commands as built in step 2c eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4)]] - degree 3, connects to 2 communities
+- [[history.h]] - degree 32, connects to 8 communities
+- [[variant]] - degree 3, connects to 2 communities
 - [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - degree 7, connects to 1 community
-- [[P2 criterion 23 a saved shape reads back as the same shape]] - degree 4, connects to 1 community
-- [[Criterion 25 passes on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte]] - degree 3, connects to 1 community
+- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - degree 5, connects to 1 community
+- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - degree 5, connects to 1 community

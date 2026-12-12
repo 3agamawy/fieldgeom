@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 229"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/Community_84
 ---
 
 # reports/P2.md
@@ -566,9 +566,9 @@ of 366 tests.
 - [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - `references` [EXTRACTED]
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
-- [[REFERENCES]] - `references` [EXTRACTED]
+- [[REFERENCES_1]] - `references` [EXTRACTED]
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - `references` [EXTRACTED]
 - [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_229
+#graphify/document #graphify/EXTRACTED #community/Community_84

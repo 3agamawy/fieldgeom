@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 264"
-location: "L62"
+community: "Community 14"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_14
 ---
 
 # value
@@ -14,19 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:62)
+in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:79)
 
 ```cpp
-  // With d the true signed distance to the solid: d >= value.lo() when lower_ok, and
-  // d <= value.hi() when upper_ok. Both are set unless a face that is not evaluated may be the
-  // nearest one, or the solid is not closed. Where the surface passes through itself one of them
-  // may be set alone: the nearest piece of the surface can lie inside the material, and the
-  // boundary is then farther away than that piece.
-  Interval value;
+  Interval value;  // encloses the field at every point of the box
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[SweptRange]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_14

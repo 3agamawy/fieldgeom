@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 82"
-location: "L208"
+community: "Community 48"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_48
 ---
 
 # body
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:208](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:208)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:408)
 
 ```cpp
   std::vector<brick::Ball> body;
@@ -22,6 +22,6 @@ in [[speed_check.cpp]] · [bench/speed_check.cpp:208](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Runs]] - `defines` [EXTRACTED]
+- [[Motion]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_48

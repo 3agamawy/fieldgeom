@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/camera.h"
+source_file: "include/fieldgeom/eval/budget.h"
 type: "code"
-community: "Community 28"
-location: "L27"
+community: "Community 263"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_263
 ---
 
 # origin
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[camera.h]] · [include/fieldgeom/view/camera.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/camera.h:27)
+in [[budget.h]] · [include/fieldgeom/eval/budget.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/budget.h:54)
 
 ```cpp
-  Vec3 origin;
+  std::vector<Sample> samples;    // by point. Status Unknown where the point was not done
+  std::vector<Origin> origin;     // by point: who answered it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ray]] - `defines` [EXTRACTED]
+- [[Budgeted]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_263

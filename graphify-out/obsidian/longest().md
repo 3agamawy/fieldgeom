@@ -31,7 +31,7 @@ FG_HOT V longest(V to, V from, bool box) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]

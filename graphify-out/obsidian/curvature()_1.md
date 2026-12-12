@@ -81,22 +81,22 @@ SurfaceCurvature curvature(const SurfaceGeom& g, const Vec3& p, const Vec3& out)
 
 ## Connections
 - [[dot-surface()_5]] - `calls` [INFERRED]
-- [[FaceSet_24]] - `references` [EXTRACTED]
+- [[FaceSet_23]] - `references` [EXTRACTED]
 - [[FaceSurface]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[SurfaceCurvature]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[basis()_1]] - `calls` [EXTRACTED]
+- [[basis()_2]] - `calls` [EXTRACTED]
 - [[brepcurvature.cpp]] - `contains` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[curvature()_1]] - `calls` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[finish()_1]] - `calls` [EXTRACTED]
 - [[none()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[surface_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_96]] - `references` [EXTRACTED]
+- [[uint32_t_97]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

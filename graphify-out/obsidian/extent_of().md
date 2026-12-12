@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/tessellate.cpp"
+source_file: "src/sweep/profile.cpp"
 type: "code"
-community: "Community 83"
-location: "L398"
+community: "Community 40"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_40
 ---
 
 # extent_of()
@@ -14,52 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:398](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:398)
+in [[profile.cpp]] · [src/sweep/profile.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/sweep/profile.cpp:119)
 
 ```cpp
-Extent extent_of(const Reach& r, const Transform& placement) {
-  Extent out;
-  out.faces_beyond_edges = r.faces_beyond_edges;
-  out.edges_not_measured = r.edges_not_measured;
-  for (const Vec3& p : r.points) grow(out, to_world(placement, p));
-  for (const Reach::Arc& arc : r.arcs) {
-    const Frame3 f = compose(placement, arc.frame);
-    const auto at = [&](double t) {
-      return f.origin + (arc.a * std::cos(t)) * f.x + (arc.b * std::sin(t)) * f.y;
-    };
-    grow(out, at(arc.t0));
-    grow(out, at(arc.t1));
-    // Along each coordinate the curve is furthest out where its derivative there is zero, at
-    // one parameter and half a turn on. Those that the edge covers count.
-    const double lo = std::min(arc.t0, arc.t1);
-    const double hi = std::max(arc.t0, arc.t1);
-    const double along_x[3] = {f.x.x, f.x.y, f.x.z};
-    const double along_y[3] = {f.y.x, f.y.y, f.y.z};
-    for (int axis = 0; axis < 3; ++axis) {
-      const double peak = std::atan2(arc.b * along_y[axis], arc.a * along_x[axis]);
-      for (const double t : {peak, peak + kPi}) {
-        const double inside = t - 2.0 * kPi * std::floor((t - lo) / (2.0 * kPi));
-        if (inside <= hi) grow(out, at(inside));
-      }
-    }
+Extent extent_of(const Profile& tool) {
+  Extent e;
+  for (std::size_t i = 0; i < tool.stages.size(); ++i) {
+    const Stage& s = tool.stages[i];
+    e.radius = i == 0 ? s.radius.hi() : std::max(e.radius, s.radius.hi());
+    e.bottom = i == 0 ? s.bottom.lo() : std::min(e.bottom, s.bottom.lo());
+    e.top = i == 0 ? s.top.hi() : std::max(e.top, s.top.hi());
   }
-  return out;
+  return e;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `references` [EXTRACTED]
-- [[Model_36]] - `references` [EXTRACTED]
-- [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `rationale_for` [INFERRED]
-- [[Reach]] - `references` [EXTRACTED]
-- [[Solid_16]] - `references` [EXTRACTED]
-- [[Transform_6]] - `references` [EXTRACTED]
-- [[at_8]] - `calls` [INFERRED]
-- [[compose()]] - `calls` [INFERRED]
-- [[extent_of()]] - `calls` [EXTRACTED]
-- [[grow()_3]] - `calls` [EXTRACTED]
-- [[reach_of()_1]] - `calls` [EXTRACTED]
-- [[tessellate.cpp]] - `contains` [EXTRACTED]
+- [[dot-hi()]] - `calls` [INFERRED]
+- [[dot-lo()]] - `calls` [INFERRED]
+- [[Extent_2]] - `references` [EXTRACTED]
+- [[Profile_7]] - `references` [EXTRACTED]
+- [[Sweptmake()]] - `calls` [INFERRED]
+- [[profile.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_40

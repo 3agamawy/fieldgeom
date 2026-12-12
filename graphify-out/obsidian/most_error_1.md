@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 96"
-location: "L28"
+community: "Community 66"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_66
 ---
 
 # most_error
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:28)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:34)
 
 ```cpp
-  // No answer's bound is more than most_error + 3 allow: below 0.001 mm, the pass mark of step 4.
-  double most_error = 6.5e-4;  // the largest arithmetic error a cell may have, in mm
+  P<double> mid;  // the centre of the cube, in the world
+  double half;    // half its side
+  double most_error;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickOptions]] - `defines` [EXTRACTED]
+- [[Plan]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_66

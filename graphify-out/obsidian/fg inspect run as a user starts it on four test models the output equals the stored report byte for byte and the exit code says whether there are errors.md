@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 380"
+community: "Community 344"
 location: "L51"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_380
+  - community/Community_344
 ---
 
 # fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors
@@ -30,6 +30,10 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:51-75
   recognise_test.cpp
   edit_test.cpp
   oracle_test.cpp
+  sweep_test.cpp
+  stock_test.cpp
+  frames_test.cpp
+  budget_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data ${PROJECT_SOURCE_DIR}/src/brep)
@@ -38,10 +42,6 @@ target_compile_definitions(
   PRIVATE FG_EXPECTED_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
           FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
           FG_EXPECTED_VERSION_PATCH=${PROJECT_VERSION_PATCH}
-          FG_EXPECTED_VERSION_STRING="${PROJECT_VERSION}"
-          FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples"
-          FG_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
-fg_set_compiler_flags(fg_tests)
 ```
 
 Groups it belongs to:
@@ -56,4 +56,4 @@ Groups it belongs to:
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_380
+#graphify/concept #graphify/INFERRED #community/Community_344

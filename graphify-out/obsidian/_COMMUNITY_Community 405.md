@@ -19,10 +19,10 @@ Where its members come from:
 - [[number()_8]] - code - apps/fg/checks.cpp
 - [[percent()]] - code - apps/fg/checks.cpp
 - [[point_text()]] - code - apps/fg/checks.cpp
-- [[string_107]] - code
-- [[string_view_29]] - code
+- [[string_111]] - code
+- [[string_view_30]] - code
 - [[text_of()_4]] - code - apps/fg/checks.cpp
-- [[vector_120]] - code
+- [[vector_131]] - code
 - [[write_text()_1]] - code - apps/fg/checks.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -33,13 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 344]]
+- 7 edges to [[_COMMUNITY_Community 185]]
 - 2 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Community 392]]
-- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 150]]
 - 2 edges to [[_COMMUNITY_Community 280]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
 - [[dfm()_1]] - degree 12, connects to 6 communities

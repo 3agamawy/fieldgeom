@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 398
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-memory()_1]] - code - bench/surface_paths.cpp
 - [[GpuUse_6]] - code
 - [[bytes_of()_1]] - code - bench/surface_paths.cpp
 - [[gpu_line()]] - code - bench/surface_paths.cpp
-- [[main()_11]] - code - bench/surface_paths.cpp
+- [[main()_13]] - code - bench/surface_paths.cpp
 - [[megabytes()_2]] - code - bench/surface_paths.cpp
 - [[plate()_1]] - code - bench/surface_paths.cpp
-- [[since()_5]] - code - bench/surface_paths.cpp
 - [[spring()]] - code - bench/surface_paths.cpp
-- [[string_106]] - code
-- [[time_point_7]] - code
-- [[uint64_t_49]] - code
+- [[string_108]] - code
+- [[uint64_t_53]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 313]]
-- 4 edges to [[_COMMUNITY_Community 374]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 185]]
+- 5 edges to [[_COMMUNITY_Community 313]]
+- 3 edges to [[_COMMUNITY_Community 374]]
+- 2 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 324]]
 - 1 edge to [[_COMMUNITY_Community 387]]
@@ -46,5 +45,5 @@ SORT file.name ASC
 - [[spring()]] - degree 10, connects to 4 communities
 - [[plate()_1]] - degree 9, connects to 4 communities
 - [[bytes_of()_1]] - degree 7, connects to 4 communities
-- [[since()_5]] - degree 8, connects to 3 communities
-- [[megabytes()_2]] - degree 6, connects to 2 communities
+- [[megabytes()_2]] - degree 6, connects to 1 community
+- [[gpu_line()]] - degree 5, connects to 1 community

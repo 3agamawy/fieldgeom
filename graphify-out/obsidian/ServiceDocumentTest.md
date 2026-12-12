@@ -97,7 +97,7 @@ class ServiceDocumentTest : public ServiceTest {
 - [[dot-listed()]] - `method` [EXTRACTED]
 - [[dot-load_shape()]] - `method` [EXTRACTED]
 - [[dot-load_text()]] - `method` [EXTRACTED]
-- [[dot-probe()_3]] - `method` [EXTRACTED]
+- [[dot-probe()_4]] - `method` [EXTRACTED]
 - [[dot-round_at()]] - `method` [EXTRACTED]
 - [[dot-same()_1]] - `method` [EXTRACTED]
 - [[dot-scattered()]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 184"
+community: "Community 456"
 location: "L44"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_184
+  - community/Community_456
 ---
 
 # Project version 0.0.1, passed to the library as definitions
@@ -23,10 +23,13 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/brep/face_set.cpp
   src/brep/bricks_build.cpp
   src/brep/bricks_score.cpp
+  src/sweep/profile.cpp
+  src/sweep/sweep.cpp
   src/compile/compile.cpp
   src/compile/formula.cpp
   src/compile/formula_edges.cpp
   src/eval/reference.cpp
+  src/eval/budget.cpp
   src/query/query.cpp
   src/query/curvature.cpp
   src/view/camera.cpp
@@ -39,9 +42,6 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/feature/edit.cpp
   src/mesh/elements.cpp
   src/mesh/faces.cpp
-  src/mesh/surface.cpp
-  src/mesh/export.cpp
-  src/scan/compare.cpp
 ```
 <!-- context:end -->
 
@@ -50,4 +50,4 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
 - [[version.cpp]] - `references` [INFERRED]
 - [[version.h]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_184
+#graphify/concept #graphify/INFERRED #community/Community_456

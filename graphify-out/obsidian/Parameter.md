@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 74"
+community: "Community 248"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_248
 ---
 
 # Parameter
@@ -27,4 +27,4 @@ export interface Parameter { id: number; name: string; value: number }
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[document.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_248

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 280"
+community: "Community 347"
 location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_347
 ---
 
 # Changed on 2026-12-05: GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate
@@ -26,4 +26,4 @@ Open in VS Code: [docs/COST_PLAN.md:27](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Step 2 P2 slimmed, with slices (fg probe)]] - `references` [EXTRACTED]
 - [[U18 step 2 started on 2026-12-05, which opens GATE S1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_280
+#graphify/concept #graphify/EXTRACTED #community/Community_347

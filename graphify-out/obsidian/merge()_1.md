@@ -29,7 +29,7 @@ void merge(Extent& into, const Extent& other) {
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `references` [EXTRACTED]
+- [[Extent_1]] - `references` [EXTRACTED]
 - [[grow()_3]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 

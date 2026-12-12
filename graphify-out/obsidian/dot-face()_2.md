@@ -106,7 +106,7 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:299](vscode://file/C:/Users/3a
 - [[dot-sampled_leaf()]] - `calls` [EXTRACTED]
 - [[Checker]] - `method` [EXTRACTED]
 - [[FaceCheck]] - `references` [EXTRACTED]
-- [[Status_13]] - `references` [EXTRACTED]
+- [[Status_14]] - `references` [EXTRACTED]
 - [[face_count()_1]] - `calls` [EXTRACTED]
 - [[face_exists()]] - `calls` [EXTRACTED]
 - [[face_text()]] - `calls` [EXTRACTED]

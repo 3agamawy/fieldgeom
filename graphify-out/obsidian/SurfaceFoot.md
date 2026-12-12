@@ -30,8 +30,8 @@ struct SurfaceFoot {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcurvature.h]] - `contains` [EXTRACTED]
 - [[foot_on()_1]] - `references` [EXTRACTED]
-- [[found_13]] - `defines` [EXTRACTED]
-- [[normal_12]] - `defines` [EXTRACTED]
-- [[point_19]] - `defines` [EXTRACTED]
+- [[found_15]] - `defines` [EXTRACTED]
+- [[normal_14]] - `defines` [EXTRACTED]
+- [[point_20]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

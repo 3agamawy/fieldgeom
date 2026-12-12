@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[EditOp]] - code - include/fieldgeom/feature/edit.h
-- [[Move_2]] - code - include/fieldgeom/feature/edit.h
+- [[Move_10]] - code - include/fieldgeom/feature/edit.h
 - [[Remove]] - code - include/fieldgeom/feature/edit.h
 - [[Resize]] - code - include/fieldgeom/feature/edit.h
 - [[RoundEdit]] - code - include/fieldgeom/feature/edit.h
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 172]]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 312
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
-- [[Digest]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256Sha256()]] - code - src/core/sha256.cpp
-- [[Sha256block()]] - code - src/core/sha256.cpp
-- [[Sha256finish()]] - code - src/core/sha256.cpp
-- [[Sha256update()]] - code - src/core/sha256.cpp
-- [[sha256()]] - code - src/core/sha256.cpp
-- [[sha256.cpp]] - code - src/core/sha256.cpp
-- [[span_33]] - code
-- [[string_89]] - code
-- [[to_hex()]] - code - src/core/sha256.cpp
-- [[uint8_t_10]] - code
+- [[dot-Formula()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-at()_3]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-atom()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-now()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-power()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-product()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-sum()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-take()_2]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-word()]] - code - tests/shape_fingerprint_test.cpp
+- [[Formula_1]] - code - tests/shape_fingerprint_test.cpp
+- [[i_]] - code - tests/shape_fingerprint_test.cpp
+- [[p__3]] - code - tests/shape_fingerprint_test.cpp
+- [[size_t_46]] - code
+- [[string_88]] - code
+- [[text__1]] - code - tests/shape_fingerprint_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 196]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 254]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[Digest]] - degree 6, connects to 3 communities
-- [[sha256.cpp]] - degree 9, connects to 2 communities
-- [[to_hex()]] - degree 5, connects to 2 communities
-- [[Sha256update()]] - degree 5, connects to 1 community
-- [[sha256()]] - degree 5, connects to 1 community
+- [[Formula_1]] - degree 16, connects to 2 communities
+- [[string_88]] - degree 5, connects to 1 community
+- [[dot-now()]] - degree 3, connects to 1 community
+- [[dot-at()_3]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/graph_test.cpp"
+source_file: "apps/web/test/browser.mjs"
 type: "code"
-community: "Community 146"
-location: "L49"
+community: "Community 112"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_112
 ---
 
 # has()
@@ -14,19 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph_test.cpp]] · [tests/graph_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:49)
+in [[browser.mjs]] · [apps/web/test/browser.mjs:79](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:79)
 
-```cpp
-bool has(const std::vector<std::string>& list, const std::string& code) {
-  return std::find(list.begin(), list.end(), code) != list.end();
-}
+```text
+const has = (text, where = 'body') => `document.querySelector('${where}')?.innerText.includes(${JSON.stringify(text)})`;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_5]] - `calls` [EXTRACTED]
-- [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[browser.mjs]] - `contains` [EXTRACTED]
+- [[cutDone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_112

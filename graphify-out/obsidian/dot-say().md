@@ -28,6 +28,6 @@ in [[native.cpp]] · [python/native.cpp:39](vscode://file/C:/Users/3agamawy/fiel
 
 ## Connections
 - [[Text]] - `method` [EXTRACTED]
-- [[string_view_43]] - `references` [EXTRACTED]
+- [[string_view_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

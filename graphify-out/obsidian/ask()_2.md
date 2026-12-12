@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 211"
+community: "Community 246"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_246
 ---
 
 # ask()
@@ -37,13 +37,13 @@ void ask(const eval::Evaluator& evaluator, std::span<const Vec3> points, bool gr
 - [[dot-batch()_4]] - `calls` [INFERRED]
 - [[dot-eval()_3]] - `calls` [INFERRED]
 - [[Evaluator]] - `references` [EXTRACTED]
-- [[Sample_18]] - `references` [EXTRACTED]
+- [[Sample_25]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[creases()]] - `calls` [EXTRACTED]
 - [[export.cpp]] - `contains` [EXTRACTED]
 - [[export_mesh()]] - `calls` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
-- [[uint64_t_53]] - `references` [EXTRACTED]
-- [[vector_57]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
+- [[uint64_t_56]] - `references` [EXTRACTED]
+- [[vector_130]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_246

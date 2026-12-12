@@ -1,11 +1,11 @@
 ---
 type: community
-members: 53
+members: 51
 ---
 
 # Community 74
 
-**Members:** 53 nodes
+**Members:** 51 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,10 +17,8 @@ Where its members come from:
 - [[Act]] - code - apps/web/src/document.tsx
 - [[Check]] - code - apps/web/src/document.tsx
 - [[ChecksPanel()]] - code - apps/web/src/document.tsx
-- [[Curvature_1]] - code - apps/web/src/data.ts
 - [[DfmAnswer]] - code - apps/web/src/data.ts
-- [[DfmRequest_1]] - code - apps/web/src/data.ts
-- [[Doc]] - code - apps/web/src/data.ts
+- [[DfmLine]] - code - apps/web/src/doc.ts
 - [[DocumentPanel()]] - code - apps/web/src/document.tsx
 - [[FIRST_PATH]] - code - apps/web/src/doc.ts
 - [[GLINT]] - code - apps/web/src/doc.ts
@@ -28,8 +26,6 @@ Where its members come from:
 - [[KINDS]] - code - apps/web/src/doc.ts
 - [[LAMP]] - code - apps/web/src/doc.ts
 - [[PATHS]] - code - apps/web/src/doc.ts
-- [[Parameter]] - code - apps/web/src/data.ts
-- [[PrintCheck]] - code - apps/web/src/data.ts
 - [[Round()]] - code - apps/web/src/document.tsx
 - [[RoundEdit_1]] - code - apps/web/src/data.ts
 - [[RoundEntry_1]] - code - apps/web/src/data.ts
@@ -37,11 +33,11 @@ Where its members come from:
 - [[STALE]] - code - apps/web/src/doc.ts
 - [[ScanReadOut]] - code - apps/web/src/data.ts
 - [[Size()_1]] - code - apps/web/src/document.tsx
-- [[Step_2]] - code - apps/web/src/data.ts
 - [[Tone]] - code - apps/web/src/doc.ts
 - [[WAYS_2]] - code - apps/web/src/document.tsx
 - [[ask()_7]] - code - apps/web/src/document.tsx
 - [[cross()_5]] - code - apps/web/src/doc.ts
+- [[dfmLines()]] - code - apps/web/src/doc.ts
 - [[directCamera()]] - code - apps/web/src/doc.ts
 - [[directCut()]] - code - apps/web/src/doc.ts
 - [[directImage()]] - code - apps/web/src/doc.ts
@@ -65,7 +61,9 @@ Where its members come from:
 - [[roundNow()]] - code - apps/web/src/doc.ts
 - [[scan_2]] - code - apps/web/test/doc.test.ts
 - [[seconds()_1]] - code - apps/web/src/doc.ts
+- [[share()]] - code - apps/web/src/doc.ts
 - [[sub()]] - code - apps/web/src/doc.ts
+- [[take()]] - code - apps/web/src/doc.ts
 - [[unit()_12]] - code - apps/web/src/doc.ts
 
 ## Live Query (requires Dataview plugin)
@@ -76,17 +74,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_Community 4]]
-- 21 edges to [[_COMMUNITY_Community 270]]
-- 16 edges to [[_COMMUNITY_Community 248]]
-- 7 edges to [[_COMMUNITY_Community 252]]
-- 6 edges to [[_COMMUNITY_Community 98]]
-- 4 edges to [[_COMMUNITY_Community 240]]
+- 36 edges to [[_COMMUNITY_Community 270]]
+- 23 edges to [[_COMMUNITY_Community 252]]
+- 19 edges to [[_COMMUNITY_Community 248]]
+- 8 edges to [[_COMMUNITY_Community 98]]
 - 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 240]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
 - [[doc.ts]] - degree 61, connects to 5 communities
 - [[doc.test.ts]] - degree 36, connects to 5 communities
-- [[document.tsx]] - degree 34, connects to 4 communities
+- [[document.tsx]] - degree 34, connects to 5 communities
 - [[directImage()]] - degree 8, connects to 2 communities
 - [[frame()_1]] - degree 8, connects to 2 communities

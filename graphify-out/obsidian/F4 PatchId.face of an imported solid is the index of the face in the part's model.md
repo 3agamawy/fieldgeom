@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F3 | **A solid names itself by a content id: the SHA-256 of a canonical dump of everything its answers depend on, the measured tolerance included.** The `FaceSet` node refers to the solid by it | S9. The same solid is the same resource wherever it comes from, and a change of the geometry is a change of the id | Moderate: saved projects will hold these ids |
 
-Open in VS Code: [docs/DECISIONS.md:180](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:180)
+Open in VS Code: [docs/DECISIONS.md:183](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:183)
 <!-- context:end -->
 
 ## Connections

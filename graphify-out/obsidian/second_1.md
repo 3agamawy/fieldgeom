@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 97"
-location: "L40"
+community: "Community 75"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_75
 ---
 
 # second
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:40)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:83)
 
 ```cpp
-  std::string first;  // the name
-  JsonValue second;   // the value
+  double value = 0.0;       // the smallest part distance
+  double second = 0.0;      // the next smallest
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonMember]] - `defines` [EXTRACTED]
+- [[Truth]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_75

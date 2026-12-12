@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/curvature.h"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 56"
-location: "L30"
+community: "Community 373"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_373
 ---
 
 # normal
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcurvature.h]] · [include/fieldgeom/brep/curvature.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/curvature.h:30)
+in [[elements.h]] · [src/mesh/elements.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:41)
 
 ```cpp
-  Vec3 d1;               // of length 1, along the surface: the direction of k1
-  Vec3 d2;               // and of k2, square to d1
-  Vec3 normal;           // of length 1, square to the surface, on the side of `out`
+  Vec3 point;             // the nearest point of the element
+  Vec3 toward;            // unit vector from the seeing point to it
+  Vec3 normal;            // unit vector out of the material there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceCurvature]] - `defines` [EXTRACTED]
+- [[Seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_373

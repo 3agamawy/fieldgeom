@@ -33,13 +33,13 @@ struct FaceGeometry {
 - [[FaceSurface]] - `references` [EXTRACTED]
 - [[face_40]] - `defines` [EXTRACTED]
 - [[face_geometry()]] - `references` [EXTRACTED]
-- [[foot()_4]] - `references` [EXTRACTED]
-- [[found_15]] - `defines` [EXTRACTED]
+- [[foot()_3]] - `references` [EXTRACTED]
+- [[found_16]] - `defines` [EXTRACTED]
 - [[leaf_21]] - `defines` [EXTRACTED]
 - [[piece_13]] - `defines` [EXTRACTED]
 - [[querycurvature.h]] - `contains` [EXTRACTED]
 - [[surface_27]] - `defines` [EXTRACTED]
-- [[uint32_t_95]] - `references` [EXTRACTED]
-- [[why_12]] - `defines` [EXTRACTED]
+- [[uint32_t_96]] - `references` [EXTRACTED]
+- [[why_11]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

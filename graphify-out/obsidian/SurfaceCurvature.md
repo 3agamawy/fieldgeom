@@ -38,11 +38,11 @@ struct SurfaceCurvature {
 - [[d1_2]] - `defines` [EXTRACTED]
 - [[d2_1]] - `defines` [EXTRACTED]
 - [[finish()_1]] - `references` [EXTRACTED]
-- [[found_12]] - `defines` [EXTRACTED]
+- [[found_14]] - `defines` [EXTRACTED]
 - [[k1_1]] - `defines` [EXTRACTED]
 - [[k2_1]] - `defines` [EXTRACTED]
 - [[none()]] - `references` [EXTRACTED]
-- [[normal_11]] - `defines` [EXTRACTED]
-- [[why_11]] - `defines` [EXTRACTED]
+- [[normal_13]] - `defines` [EXTRACTED]
+- [[why_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

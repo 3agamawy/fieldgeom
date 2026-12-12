@@ -23,7 +23,7 @@ Where its members come from:
 - [[OperationsThatAreExactByNatureAddNoWidth]] - code
 - [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
 - [[RoundsToNearestWithoutContractionOrReassociation]] - code
-- [[TEST()_33]] - code - tests/interval_test.cpp
+- [[TEST()_39]] - code - tests/interval_test.cpp
 - [[ZeroAndInfinity]] - code
 - [[cfenv]] - concept
 - [[encloses()]] - code - tests/interval_test.cpp
@@ -40,7 +40,7 @@ Where its members come from:
 - [[random_value()]] - code - tests/interval_test.cpp
 - [[rounded_1]] - code - tests/interval_test.cpp
 - [[sign()]] - code - tests/interval_test.cpp
-- [[unit()_9]] - code - tests/interval_test.cpp
+- [[unit()_11]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,14 +50,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 322]]
+- 8 edges to [[_COMMUNITY_Community 4]]
 - 3 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
 - [[interval_test.cpp]] - degree 20, connects to 4 communities
-- [[TEST()_33]] - degree 24, connects to 1 community
+- [[TEST()_39]] - degree 24, connects to 2 communities
 - [[pick()]] - degree 5, connects to 1 community
 - [[random_interval()]] - degree 5, connects to 1 community
 - [[encloses()]] - degree 4, connects to 1 community

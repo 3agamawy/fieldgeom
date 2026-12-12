@@ -97,15 +97,15 @@ Walls thin_walls(const Body& body, std::span<const view::Witness> points, double
 
 ## Connections
 - [[dot-cancelled()]] - `calls` [INFERRED]
-- [[Body_2]] - `references` [EXTRACTED]
+- [[Body_3]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Walls_1]] - `references` [EXTRACTED]
 - [[Witness_3]] - `references` [EXTRACTED]
 - [[ask()_1]] - `calls` [EXTRACTED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[span_16]] - `references` [EXTRACTED]
+- [[follow()_2]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[span_18]] - `references` [EXTRACTED]
 - [[unit()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

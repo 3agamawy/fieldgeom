@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "tests/stock_test.cpp"
 type: "code"
-community: "Community 75"
-location: "L83"
+community: "Community 170"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_170
 ---
 
 # second
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:83)
+in [[stock_test.cpp]] · [tests/stock_test.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:25)
 
 ```cpp
-  double value = 0.0;       // the smallest part distance
-  double second = 0.0;      // the next smallest
+  std::vector<sweep::Move> second;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Truth]] - `defines` [EXTRACTED]
+- [[Scene_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_170

@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 246"
+community: "Community 345"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_345
 ---
 
 # floor_div()
@@ -26,7 +26,7 @@ std::int32_t floor_div(std::int32_t v, std::int32_t by) {
 
 ## Connections
 - [[direct.cpp]] - `contains` [EXTRACTED]
-- [[int32_t_2]] - `references` [EXTRACTED]
+- [[int32_t_3]] - `references` [EXTRACTED]
 - [[occupancy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_345

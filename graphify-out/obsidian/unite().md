@@ -38,7 +38,7 @@ Set unite(const Set& x, const Set& y) {
 
 ## Connections
 - [[Set]] - `references` [EXTRACTED]
-- [[follow()_2]] - `calls` [EXTRACTED]
+- [[follow()_3]] - `calls` [EXTRACTED]
 - [[piece_spans()]] - `calls` [EXTRACTED]
 - [[spans.cpp]] - `contains` [EXTRACTED]
 

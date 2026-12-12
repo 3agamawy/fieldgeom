@@ -40,7 +40,7 @@ struct PartsT {
 - [[ends_2]] - `defines` [EXTRACTED]
 - [[faces]] - `defines` [EXTRACTED]
 - [[fine_of()]] - `references` [EXTRACTED]
-- [[grow()_1]] - `references` [EXTRACTED]
+- [[grow()_2]] - `references` [EXTRACTED]
 - [[uint32_t_2]] - `references` [EXTRACTED]
 - [[uses]] - `defines` [EXTRACTED]
 

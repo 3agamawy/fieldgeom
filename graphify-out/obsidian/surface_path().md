@@ -32,7 +32,7 @@ bool surface_path(std::string_view text, SurfacePath& out) {
 ## Connections
 - [[SurfacePath_2]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_view_35]] - `references` [EXTRACTED]
-- [[to_string()_8]] - `calls` [EXTRACTED]
+- [[string_view_36]] - `references` [EXTRACTED]
+- [[to_string()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

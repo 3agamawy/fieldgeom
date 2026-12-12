@@ -24,10 +24,10 @@ std::uint64_t line_of(const brep::Model& m, std::uint32_t face) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_25]] - `references` [EXTRACTED]
-- [[compare()_1]] - `calls` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
+- [[compare()]] - `calls` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_66]] - `references` [EXTRACTED]
-- [[uint64_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_65]] - `references` [EXTRACTED]
+- [[uint64_t_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_301

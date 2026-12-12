@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 165 lines
+File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 169 lines
 
 Recent commits:
 
+- 2026-12-11 · `203cdb1b1` · Phase 2, first milestone: the first cut, stock states, frames, and limits of memory and time
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
@@ -54,10 +55,11 @@ Opening comment:
 //   Complement    1       none. Inside and outside swapped
 //   Offset        1       distance. Above 0 grows the shape, below 0 shrinks it
 //
-// Profile2D, Revolve and Sweep are reserved and not accepted yet.
+//   Sweep         0       none, and one resource: the solid a tool sweeps along its moves
+// Profile2D and Revolve are reserved and not accepted yet. A Sweep is accepted in a graph, and in
 ```
 
-> [!abstract]- Full source (165 lines)
+> [!abstract]- Full source (169 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -87,7 +89,9 @@ Opening comment:
 > //   Complement    1       none. Inside and outside swapped
 > //   Offset        1       distance. Above 0 grows the shape, below 0 shrinks it
 > //
-> // Profile2D, Revolve and Sweep are reserved and not accepted yet.
+> //   Sweep         0       none, and one resource: the solid a tool sweeps along its moves
+> // Profile2D and Revolve are reserved and not accepted yet. A Sweep is accepted in a graph, and in
+> // no shape file yet (graph/shape.h).
 > #pragma once
 >
 > #include <array>
@@ -175,6 +179,8 @@ Opening comment:
 >   // An imported solid. `exact` records what the importer found: every face is of a kind the kernel
 >   // evaluates exactly and the shell is closed and consistent.
 >   NodeId add_face_set(const ResourceId& solid, bool exact, std::string_view name = {});
+>   // The solid that a tool sweeps along its moves (fieldgeom/sweep/sweep.h), named by its hash.
+>   NodeId add_sweep(const ResourceId& swept, std::string_view name = {});
 >   ParamId add_param(std::string_view name, double value);
 >
 >   // Edits. Each returns the edited graph; this one is unchanged. An id that does not exist gives
@@ -228,7 +234,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_14]] - `imports` [EXTRACTED]
+- [[Array_15]] - `imports` [EXTRACTED]
 - [[Graph]] - `contains` [EXTRACTED]
 - [[Kind_4]] - `contains` [EXTRACTED]
 - [[Node]] - `contains` [EXTRACTED]
@@ -237,9 +243,11 @@ Opening comment:
 - [[ParamId]] - `contains` [EXTRACTED]
 - [[ResourceId]] - `contains` [EXTRACTED]
 - [[Scalar]] - `contains` [EXTRACTED]
+- [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[compare]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curvature_test.cpp]] - `imports` [EXTRACTED]
+- [[cut_support.h]] - `imports` [EXTRACTED]
 - [[dfm_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[distance_class.h]] - `imports` [EXTRACTED]
@@ -261,11 +269,12 @@ Opening comment:
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
-- [[string_view_44]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
+- [[stock.h]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
+- [[string_view_45]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 - [[view_test.cpp]] - `imports` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 178"
-location: "L97"
+community: "Community 466"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_466
 ---
 
 # Placed
@@ -14,32 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::test::Placed` · in [[scene_support.h]] · [tests/scene_support.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:97)
+`fg::process::Placed` · in [[frames.h]] · [include/fieldgeom/process/frames.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:40)
 
 ```cpp
-// A primitive as the graph places it: a point q of its own frame is at to_world(frame, scale * q).
+// A point and the frame its coordinates are in.
 struct Placed {
-  Shape shape;
-  Params k;
-  Frame3 frame;
-  double scale = 1.0;
-  NodeId node;
+  FrameId frame;
+  Vec3 p;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
-- [[collect()]] - `references` [EXTRACTED]
-- [[frame]] - `defines` [EXTRACTED]
-- [[k]] - `defines` [EXTRACTED]
-- [[node_9]] - `defines` [EXTRACTED]
-- [[placed_primitives()]] - `references` [EXTRACTED]
-- [[scale_2]] - `defines` [EXTRACTED]
-- [[scene_support.h]] - `contains` [EXTRACTED]
-- [[shape_9]] - `defines` [EXTRACTED]
+- [[FrameId]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[frame_10]] - `defines` [EXTRACTED]
+- [[frames.h]] - `contains` [EXTRACTED]
+- [[p_10]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_466

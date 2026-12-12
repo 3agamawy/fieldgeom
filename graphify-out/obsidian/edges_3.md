@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/recognise.cpp"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 238"
-location: "L68"
+community: "Community 25"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_25
 ---
 
 # edges
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise.cpp]] · [src/feature/recognise.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/recognise.cpp:68)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:32)
 
 ```cpp
-  double w = 0.0;     // where on the axis
-  double span = 0.0;  // the angle its edges cover together
-  std::vector<std::uint32_t> edges;
+  std::vector<Shape> shapes;               // per step
+  std::vector<prim::formula::Edge> edges;  // once make_edges() was asked for them
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Rim]] - `defines` [EXTRACTED]
+- [[Formula]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_25

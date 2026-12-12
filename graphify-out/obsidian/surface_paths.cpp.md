@@ -1,12 +1,12 @@
 ---
 source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 92"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_185
 ---
 
 # surface_paths.cpp
@@ -774,8 +774,8 @@ Opening comment:
 
 ## Connections
 - [[Bench]] - `contains` [EXTRACTED]
-- [[Clock_14]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Picture]] - `contains` [EXTRACTED]
 - [[Plane]] - `contains` [EXTRACTED]
 - [[Seen_2]] - `contains` [EXTRACTED]
@@ -797,21 +797,21 @@ Opening comment:
 - [[job.h]] - `imports` [EXTRACTED]
 - [[judged()]] - `contains` [EXTRACTED]
 - [[least()_3]] - `contains` [EXTRACTED]
-- [[main()_11]] - `contains` [EXTRACTED]
+- [[main()_13]] - `contains` [EXTRACTED]
 - [[megabytes()_2]] - `contains` [EXTRACTED]
 - [[plane_of()]] - `contains` [EXTRACTED]
 - [[plate()_1]] - `contains` [EXTRACTED]
-- [[print()_1]] - `contains` [EXTRACTED]
+- [[print()_2]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[seen()]] - `contains` [EXTRACTED]
-- [[since()_5]] - `contains` [EXTRACTED]
+- [[since()_7]] - `contains` [EXTRACTED]
 - [[spring()]] - `contains` [EXTRACTED]
 - [[stduint8_t]] - `contains` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[truth_of()]] - `contains` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[witness.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_185

@@ -28,6 +28,6 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:140](vscode://file/C:/Users/3aga
 - [[Design_2]] - `method` [EXTRACTED]
 - [[Shape_4]] - `references` [EXTRACTED]
 - [[The half space of the points p with dot(normal, p) = offset.]] - `rationale_for` [EXTRACTED]
-- [[build()_2]] - `calls` [INFERRED]
+- [[build()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

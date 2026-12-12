@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/spans.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 249"
-location: "L27"
+community: "Community 222"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_222
 ---
 
 # tape
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spans.h]] · [src/view/spans.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/spans.h:27)
+in [[program.h]] · [include/fieldgeom/compile/program.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:124)
 
 ```cpp
-  std::vector<compile::Instr> tape;
+  std::vector<Instr> tape;  // postfix order: the last instruction is the root
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tape]] - `defines` [EXTRACTED]
+- [[Program]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_222

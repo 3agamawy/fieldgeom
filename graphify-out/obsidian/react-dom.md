@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/package.json"
 type: "concept"
-community: "Community 438"
+community: "Community 93"
 location: "L12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_438
+  - community/Community_93
 ---
 
 # react-dom
@@ -37,4 +37,4 @@ From [[package.json|apps/web/package.json]] · [apps/web/package.json:12-23](vsc
 - [[package.json]] - `imports` [EXTRACTED]
 - [[react-dom@19.3.1]] - `declares` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_438
+#graphify/concept #graphify/EXTRACTED #community/Community_93

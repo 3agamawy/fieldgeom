@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 85"
+community: "Community 57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_57
 ---
 
 # uint64_t
@@ -17,11 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[fg_distances()]] - `references` [EXTRACTED]
-- [[fg_load()]] - `references` [EXTRACTED]
-- [[fg_result_about()]] - `references` [EXTRACTED]
-- [[fg_result_patches()]] - `references` [EXTRACTED]
-- [[fg_result_read()]] - `references` [EXTRACTED]
-- [[fg_simulate()]] - `references` [EXTRACTED]
+- [[Stockfield()]] - `references` [EXTRACTED]
+- [[Stockmove_of()]] - `references` [EXTRACTED]
+- [[Stockparts()]] - `references` [EXTRACTED]
+- [[Stockprobe()]] - `references` [EXTRACTED]
+- [[Stockprogram()]] - `references` [EXTRACTED]
+- [[Stockzone_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_57

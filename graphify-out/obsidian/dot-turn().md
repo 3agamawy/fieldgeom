@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "code"
-community: "Community 47"
+community: "Community 377"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # .turn()
@@ -53,4 +53,4 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:178](vscode://file/C:/Users/3aga
 - [[Turns the shape about a line through `about` along x, y or z,…]] - `rationale_for` [EXTRACTED]
 - [[_plain()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_377

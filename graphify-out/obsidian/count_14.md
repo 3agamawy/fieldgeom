@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 323"
-location: "L144"
+community: "Community 62"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/Community_62
 ---
 
 # count
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:144)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:88)
 
 ```cpp
-  u32 split, words, count, side;
+  Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
+  std::string kind;  // what the type is, in a few words: "tessellated geometry". May be empty
+  std::uint64_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fate]] - `defines` [EXTRACTED]
+- [[CensusEntry]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_323
+#graphify/code #graphify/EXTRACTED #community/Community_62

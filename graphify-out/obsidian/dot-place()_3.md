@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "code"
-community: "Community 47"
+community: "Community 377"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # .place()
@@ -35,4 +35,4 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:170](vscode://file/C:/Users/3aga
 - [[Shape_4]] - `references` [EXTRACTED]
 - [[ShapeError]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_377

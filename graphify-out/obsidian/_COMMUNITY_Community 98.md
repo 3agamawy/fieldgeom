@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_22]] - code - apps/web/src/viewport.ts
+- [[dot-add()_24]] - code - apps/web/src/viewport.ts
 - [[dot-bake()]] - code - apps/web/src/viewport.ts
 - [[dot-choose()]] - code - apps/web/src/viewport.ts
 - [[dot-clear()_1]] - code - apps/web/src/viewport.ts
@@ -55,8 +55,8 @@ Where its members come from:
 - [[dot-show()]] - code - apps/web/src/viewport.ts
 - [[dot-trim()_1]] - code - apps/web/src/viewport.ts
 - [[DirectCamera]] - code - apps/web/src/data.ts
-- [[SurfacePath_1]] - code - apps/web/src/doc.ts
 - [[Unpacked_1]] - code - apps/web/src/data.ts
+- [[Vec]] - code - apps/web/src/data.ts
 - [[Viewport]] - code - apps/web/src/viewport.ts
 - [[glsl()]] - code - apps/web/src/look.ts
 
@@ -68,15 +68,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 270]]
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 248]]
+- 18 edges to [[_COMMUNITY_Community 270]]
+- 8 edges to [[_COMMUNITY_Community 74]]
+- 7 edges to [[_COMMUNITY_Community 248]]
 - 4 edges to [[_COMMUNITY_Community 252]]
-- 4 edges to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[Unpacked_1]] - degree 12, connects to 4 communities
-- [[Viewport]] - degree 48, connects to 3 communities
+- [[Vec]] - degree 15, connects to 3 communities
+- [[Unpacked_1]] - degree 12, connects to 3 communities
 - [[DirectCamera]] - degree 6, connects to 3 communities
-- [[SurfacePath_1]] - degree 6, connects to 3 communities
+- [[Viewport]] - degree 48, connects to 2 communities
 - [[dot-setOutline()]] - degree 8, connects to 2 communities

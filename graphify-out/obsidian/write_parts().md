@@ -123,7 +123,7 @@ def write_parts(out):
 - [[extrusion()]] - `indirect_call` [INFERRED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_8]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[no_part()]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `indirect_call` [INFERRED]

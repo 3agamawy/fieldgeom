@@ -23,9 +23,9 @@ Where its members come from:
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
 - [[Op_1]] - code - include/fieldgeom/compile/program.h
-- [[a_4]] - code - include/fieldgeom/compile/program.h
-- [[b_4]] - code - include/fieldgeom/compile/program.h
-- [[c_3]] - code - include/fieldgeom/compile/program.h
+- [[a_3]] - code - include/fieldgeom/compile/program.h
+- [[b_3]] - code - include/fieldgeom/compile/program.h
+- [[c_5]] - code - include/fieldgeom/compile/program.h
 - [[op_6]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
@@ -37,9 +37,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 249]]
 
 ## Top bridge nodes

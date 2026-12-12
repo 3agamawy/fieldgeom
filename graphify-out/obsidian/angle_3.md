@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/export.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 394"
-location: "L112"
+community: "Community 463"
+location: "L752"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_394
+  - community/Community_463
 ---
 
 # angle
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[export.h]] · [include/fieldgeom/mesh/export.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:112)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:752](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:752)
 
 ```cpp
-  double angle = 0.0;  // degrees between the two outward normals: 0 smooth, 90 a square edge
+  double angle = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CreasePoint]] - `defines` [EXTRACTED]
+- [[Turn]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_394
+#graphify/code #graphify/EXTRACTED #community/Community_463

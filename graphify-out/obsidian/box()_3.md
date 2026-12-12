@@ -35,7 +35,7 @@ void box(JsonWriter& j, const brep::Extent& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `references` [EXTRACTED]
+- [[Extent_1]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[vec()_1]] - `calls` [EXTRACTED]

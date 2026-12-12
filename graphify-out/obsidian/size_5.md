@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/cells.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 246"
-location: "L42"
+community: "Community 224"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_224
 ---
 
 # size
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cells.h]] · [include/fieldgeom/view/cells.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:42)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:26)
 
 ```cpp
-  // The side of a cell, mm. 0: the longest side of the shape's box, divided by 256.
-  double size = 0.0;
+  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
+  std::array<double, 3> size{};  // radii and half lengths
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CellOptions]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_224

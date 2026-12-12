@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 308"
-location: "L260"
+community: "Community 251"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/Community_251
 ---
 
 # stretch
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:260](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:260)
+in [[frames.h]] · [include/fieldgeom/process/frames.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:36)
 
 ```cpp
-  float off;      // the distance along n
-  float sense;    // +1: n points out of the solid. -1: into it
-  float stretch;  // how much a small error across an axis grows on the way to the surface
+  IAffine map;            // contains the map the frames state
+  Interval stretch{1.0};  // a length after the map is a length before it times a factor in here
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FootF]] - `defines` [EXTRACTED]
+- [[Link]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_308
+#graphify/code #graphify/EXTRACTED #community/Community_251

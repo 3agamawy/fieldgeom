@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 277"
-location: "L377"
+community: "Community 225"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_225
 ---
 
 # Clock
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:377](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:377)
+in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:28)
 
-```text
+```cpp
 using Clock = std::chrono::steady_clock;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_225

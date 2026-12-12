@@ -28,7 +28,7 @@ std::string face_text(const graph::Graph& g, const graph::FaceOrigin& f) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[node_text()_1]] - `calls` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
 - [[write_text()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

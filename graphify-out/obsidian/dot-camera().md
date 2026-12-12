@@ -35,8 +35,8 @@ in [[surface_paths.cpp]] · [bench/surface_paths.cpp:347](vscode://file/C:/Users
 ## Connections
 - [[Bench]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Camera_6]] - `references` [EXTRACTED]
+- [[Camera_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

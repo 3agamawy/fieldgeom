@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 214"
-location: "L67"
+community: "Community 152"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_152
 ---
 
 # size
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:67)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:114)
 
 ```cpp
-  float rest[3];          // what float32 leaves of `at`
-  float size;             // about how large it is
+  std::vector<std::size_t> first;  // where the samples of each smooth part start, and the end
+  double size = 1.0;               // roughly how far the stretch reaches
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_152

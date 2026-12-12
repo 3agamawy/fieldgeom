@@ -22,7 +22,7 @@ FG_HOT float abs_of(float a) { return a < 0.0F ? -a : a; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[active_in()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
@@ -30,7 +30,7 @@ FG_HOT float abs_of(float a) { return a < 0.0F ? -a : a; }
 - [[foot()_1]] - `calls` [EXTRACTED]
 - [[foot_on()]] - `calls` [INFERRED]
 - [[from_afar()]] - `calls` [INFERRED]
-- [[grown()_2]] - `calls` [EXTRACTED]
+- [[grown()_4]] - `calls` [EXTRACTED]
 - [[in_space()]] - `calls` [EXTRACTED]
 - [[longest()]] - `calls` [EXTRACTED]
 - [[off_at()]] - `calls` [EXTRACTED]

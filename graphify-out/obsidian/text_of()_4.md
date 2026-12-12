@@ -29,7 +29,7 @@ std::string text_of(double v) {
 - [[fgchecks.cpp]] - `contains` [EXTRACTED]
 - [[mesh()]] - `calls` [EXTRACTED]
 - [[point_text()]] - `calls` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
+- [[string_111]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_405

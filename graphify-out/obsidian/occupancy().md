@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 246"
+community: "Community 345"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_345
 ---
 
 # occupancy()
@@ -60,6 +60,6 @@ Occupancy occupancy(const SurfaceCells& cells, std::uint32_t most_a_side) {
 - [[direct.cpp]] - `contains` [EXTRACTED]
 - [[direct_view()]] - `references` [EXTRACTED]
 - [[floor_div()]] - `calls` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_75]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_345

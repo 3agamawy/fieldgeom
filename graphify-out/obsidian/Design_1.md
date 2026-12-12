@@ -33,7 +33,7 @@ struct Design {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[design()_1]] - `references` [EXTRACTED]
-- [[g_6]] - `defines` [EXTRACTED]
+- [[g_7]] - `defines` [EXTRACTED]
 - [[root_10]] - `defines` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 

@@ -43,9 +43,9 @@ in [[compare.cpp]] · [src/scan/compare.cpp:137](vscode://file/C:/Users/3agamawy
 - [[dot-key()_3]] - `calls` [EXTRACTED]
 - [[Grid]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[distance_to_triangle()]] - `calls` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

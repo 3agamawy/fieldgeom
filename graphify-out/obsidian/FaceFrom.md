@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 143"
-location: "L57"
+community: "Community 336"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_336
 ---
 
 # FaceFrom
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::FaceFrom` · in [[program.h]] · [include/fieldgeom/compile/program.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:57)
+`fg::compile::FaceFrom` · in [[program.h]] · [include/fieldgeom/compile/program.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:58)
 
 ```cpp
 // The piece of a design that a face comes from: its node, the node's face and its placement.
@@ -30,11 +30,11 @@ struct FaceFrom {
 - [[dot-origin()]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[face_6]] - `defines` [EXTRACTED]
-- [[instance_2]] - `defines` [EXTRACTED]
+- [[face_22]] - `defines` [EXTRACTED]
+- [[instance_3]] - `defines` [EXTRACTED]
 - [[named()]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[source_2]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[source_10]] - `defines` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_336

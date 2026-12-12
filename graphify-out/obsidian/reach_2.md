@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/own_frame.h"
+source_file: "include/fieldgeom/api/checks.h"
 type: "code"
-community: "Community 154"
-location: "L32"
+community: "Community 138"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_138
 ---
 
 # reach
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[own_frame.h]] · [include/fieldgeom/core/own_frame.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/own_frame.h:32)
+in [[checks.h]] · [include/fieldgeom/api/checks.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/checks.h:41)
 
 ```cpp
-  double reach = 1.0;             // how far the part goes from there, about
+  double spacing = 0.0;  // of the points of the part the coverage is counted on. 0: chosen
+  double reach = 0.0;    // a point is shown when a triangle is no farther than this. 0: spacing
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OwnVectors]] - `defines` [EXTRACTED]
+- [[ScanOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_138

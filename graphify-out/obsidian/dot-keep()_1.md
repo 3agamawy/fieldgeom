@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L150"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:150](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:150)
+in [[compile.cpp]] · [src/compile/compile.cpp:151](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:151)
 
 ```cpp
   // The placements of an earlier compile keep their numbers: new ones are numbered after them.
@@ -28,6 +28,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:150](vscode://file/C:/Users/3agam
 - [[dot-instance_of()]] - `calls` [EXTRACTED]
 - [[InstanceInfo]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[span_27]] - `references` [EXTRACTED]
+- [[span_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

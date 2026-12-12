@@ -42,6 +42,6 @@ std::uint64_t open_sides(const ExportMesh& mesh) {
 ## Connections
 - [[ExportMesh]] - `references` [EXTRACTED]
 - [[export.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_53]] - `references` [EXTRACTED]
+- [[uint64_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_404

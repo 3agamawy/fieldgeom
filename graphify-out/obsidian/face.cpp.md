@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_225
 ---
 
 # face.cpp
@@ -521,8 +521,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Model_16]] - `imports` [EXTRACTED]
-- [[Numbers_2]] - `imports` [EXTRACTED]
+- [[Model_20]] - `imports` [EXTRACTED]
+- [[Numbers_3]] - `imports` [EXTRACTED]
 - [[ToModel]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[axis_json()]] - `contains` [EXTRACTED]
@@ -537,8 +537,8 @@ Opening comment:
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[feature_json()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
-- [[limits_1]] - `imports` [EXTRACTED]
-- [[map_20]] - `imports` [EXTRACTED]
+- [[limits_2]] - `imports` [EXTRACTED]
+- [[map_21]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[put()_4]] - `contains` [EXTRACTED]
@@ -546,14 +546,14 @@ Opening comment:
 - [[side_name()]] - `contains` [EXTRACTED]
 - [[size_names()]] - `contains` [EXTRACTED]
 - [[sizes_json()]] - `contains` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
-- [[string_view_44]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
+- [[string_view_45]] - `imports` [EXTRACTED]
 - [[surface_json()]] - `contains` [EXTRACTED]
 - [[sweep()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_model()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_225

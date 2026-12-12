@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 123"
-location: "L40"
+community: "Community 121"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_121
 ---
 
 # points
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:40)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:59)
 
 ```cpp
-  std::size_t points = 0;
+  // One entry per corner. Where surfaces meet in a crease each has corners of its own there, so
+  // that light falls on both sides of the crease as it should.
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_4]] - `defines` [EXTRACTED]
+- [[Surface_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_121

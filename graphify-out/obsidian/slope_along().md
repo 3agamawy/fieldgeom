@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/recognise.cpp"
 type: "code"
-community: "Community 306"
+community: "Community 28"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_28
 ---
 
 # slope_along()
@@ -29,4 +29,4 @@ double slope_along(const Round& a, const Round& b) { return dot(a.z, b.z) < 0.0 
 - [[recognise.cpp]] - `contains` [EXTRACTED]
 - [[same_round()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_306
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -28,19 +28,19 @@ Where its members come from:
 - [[note]] - code - include/fieldgeom/mesh/surface.h
 - [[open_3]] - code - include/fieldgeom/mesh/surface.h
 - [[patch_3]] - code - include/fieldgeom/mesh/surface.h
-- [[patches_1]] - code - include/fieldgeom/mesh/surface.h
-- [[points_5]] - code - include/fieldgeom/mesh/surface.h
+- [[patches_2]] - code - include/fieldgeom/mesh/surface.h
+- [[points_6]] - code - include/fieldgeom/mesh/surface.h
 - [[probed]] - code - include/fieldgeom/mesh/surface.h
 - [[rounds]] - code - include/fieldgeom/mesh/surface.h
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
-- [[string_7]] - code
+- [[string_9]] - code
 - [[suspect]] - code - include/fieldgeom/mesh/surface.h
 - [[times_1]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_1]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_2]] - code - include/fieldgeom/mesh/surface.h
-- [[uint64_t_5]] - code
-- [[vector_9]] - code
+- [[uint64_t_4]] - code
+- [[vector_14]] - code
 - [[write]] - code - include/fieldgeom/mesh/surface.h
 
 ## Live Query (requires Dataview plugin)

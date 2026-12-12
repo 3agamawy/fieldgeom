@@ -61,7 +61,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1373](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_15]] - `calls` [INFERRED]
+- [[dot-add()_17]] - `calls` [INFERRED]
 - [[dot-answer()]] - `calls` [INFERRED]
 - [[dot-look()]] - `calls` [EXTRACTED]
 - [[dot-run()_18]] - `calls` [INFERRED]

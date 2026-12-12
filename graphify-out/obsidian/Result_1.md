@@ -75,7 +75,7 @@ class Result:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_1]] - `method` [EXTRACTED]
 - [[dot-clear()]] - `method` [EXTRACTED]
 - [[dot-simulate()_2]] - `calls` [EXTRACTED]
 - [[Scores of simulated motions. Every array is (versions, motions). clearance the…]] - `rationale_for` [EXTRACTED]

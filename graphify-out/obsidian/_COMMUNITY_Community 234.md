@@ -19,10 +19,10 @@ Where its members come from:
 - [[json_number()]] - code - tests/cli_test.cpp
 - [[load()]] - code - tests/cli_test.cpp
 - [[parsed()]] - code - tests/cli_test.cpp
-- [[path_7]] - code
-- [[read_file()_4]] - code - tests/cli_test.cpp
+- [[path_8]] - code
+- [[read_file()_5]] - code - tests/cli_test.cpp
 - [[shape()_1]] - code - tests/cli_test.cpp
-- [[string_62]] - code
+- [[string_64]] - code
 - [[without_a_box()]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -46,4 +46,4 @@ SORT file.name ASC
 - [[json_number()]] - degree 4, connects to 3 communities
 - [[parsed()]] - degree 4, connects to 3 communities
 - [[shape()_1]] - degree 4, connects to 3 communities
-- [[string_62]] - degree 11, connects to 2 communities
+- [[string_64]] - degree 11, connects to 2 communities

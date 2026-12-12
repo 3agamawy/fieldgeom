@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 46
 ---
 
 # Community 243
 
-**Members:** 30 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_15]] - code
-- [[Edge_11]] - code
-- [[Face_18]] - code
-- [[Model_22]] - code
+- [[dot-Line()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-done()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-fail()_4]] - code - src/brep/fingerprint_text.cpp
+- [[dot-good()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-index()_1]] - code - src/brep/fingerprint_text.cpp
+- [[dot-list()_2]] - code - src/brep/fingerprint_text.cpp
+- [[dot-need()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-number()_2]] - code - src/brep/fingerprint_text.cpp
+- [[dot-read()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-skip()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-take()_3]] - code - src/brep/fingerprint_text.cpp
+- [[dot-vector()]] - code - src/brep/fingerprint_text.cpp
+- [[Curve_14]] - code
+- [[Edge_12]] - code
+- [[Face_14]] - code
+- [[Line]] - code - src/brep/fingerprint_text.cpp
+- [[Model_23]] - code
 - [[Surface_15]] - code
-- [[any_perpendicular()]] - code - src/core/vec.cpp
 - [[edge_text()]] - code - src/brep/fingerprint_text.cpp
 - [[equation_text()]] - code - src/brep/fingerprint_text.cpp
 - [[fine()]] - code - src/brep/fingerprint_text.cpp
@@ -37,11 +49,15 @@ Where its members come from:
 - [[read_face()]] - code - src/brep/fingerprint_text.cpp
 - [[read_spline()]] - code - src/brep/fingerprint_text.cpp
 - [[read_swept()]] - code - src/brep/fingerprint_text.cpp
+- [[s_]] - code - src/brep/fingerprint_text.cpp
+- [[size_t_33]] - code
 - [[spline_numbers()]] - code - src/brep/fingerprint_text.cpp
-- [[string_65]] - code
+- [[string_66]] - code
+- [[string_view_18]] - code
 - [[surface_text()]] - code - src/brep/fingerprint_text.cpp
 - [[swept_text()]] - code - src/brep/fingerprint_text.cpp
-- [[vector_70]] - code
+- [[uint32_t_46]] - code
+- [[vector_75]] - code
 - [[way()]] - code - src/brep/fingerprint_text.cpp
 - [[weights_ok()]] - code - src/brep/fingerprint_text.cpp
 
@@ -53,24 +69,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 213]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 452]]
 
 ## Top bridge nodes
-- [[any_perpendicular()]] - degree 15, connects to 10 communities
-- [[fingerprint_text.cpp]] - degree 30, connects to 4 communities
+- [[fingerprint_text.cpp]] - degree 30, connects to 3 communities
 - [[surface_text()]] - degree 14, connects to 2 communities
 - [[equation_text()]] - degree 8, connects to 2 communities
-- [[read_equation()]] - degree 7, connects to 2 communities
+- [[Line]] - degree 22, connects to 1 community
+- [[edge_text()]] - degree 11, connects to 1 community

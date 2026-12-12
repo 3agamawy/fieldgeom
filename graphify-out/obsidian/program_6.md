@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "include/fieldgeom/dfm/dfm.h"
 type: "code"
-community: "Community 325"
-location: "L47"
+community: "Community 222"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_222
 ---
 
 # program
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:47)
+in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:31)
 
 ```cpp
-  std::shared_ptr<const compile::Program> program;
+  const compile::Program* program = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[Body]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_325
+#graphify/code #graphify/EXTRACTED #community/Community_222

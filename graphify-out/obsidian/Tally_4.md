@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 123"
+community: "Community 48"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_48
 ---
 
 # Tally
@@ -32,16 +32,16 @@ struct Tally {
 
 ## Connections
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
+- [[compare()_2]] - `references` [EXTRACTED]
 - [[in_gaps]] - `defines` [EXTRACTED]
-- [[points_6]] - `defines` [EXTRACTED]
+- [[points_31]] - `defines` [EXTRACTED]
 - [[redone]] - `defines` [EXTRACTED]
-- [[report()_1]] - `references` [EXTRACTED]
-- [[size_t_57]] - `references` [EXTRACTED]
-- [[unknown_2]] - `defines` [EXTRACTED]
-- [[used]] - `defines` [EXTRACTED]
+- [[report()_2]] - `references` [EXTRACTED]
+- [[size_t_59]] - `references` [EXTRACTED]
+- [[unknown_8]] - `defines` [EXTRACTED]
+- [[used_5]] - `defines` [EXTRACTED]
 - [[worst_bound]] - `defines` [EXTRACTED]
 - [[worst_error]] - `defines` [EXTRACTED]
-- [[wrong_1]] - `defines` [EXTRACTED]
+- [[wrong_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_48

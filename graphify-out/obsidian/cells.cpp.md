@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/cells.cpp"
 type: "code"
-community: "Community 246"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_225
 ---
 
 # cells.cpp
@@ -246,10 +246,10 @@ Opening comment:
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[descend()]] - `contains` [EXTRACTED]
 - [[levels_for()]] - `contains` [EXTRACTED]
-- [[refill()_1]] - `contains` [EXTRACTED]
+- [[refill()]] - `contains` [EXTRACTED]
 - [[sort_together()]] - `contains` [EXTRACTED]
 - [[surface_cells()]] - `contains` [EXTRACTED]
 - [[touches_any()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_225

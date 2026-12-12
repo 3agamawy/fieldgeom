@@ -29,7 +29,7 @@ in [[witness.cpp]] · [src/view/witness.cpp:545](vscode://file/C:/Users/3agamawy
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-root()]] - `calls` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Op_8]] - `references` [EXTRACTED]
+- [[Op_9]] - `references` [EXTRACTED]
 - [[Shapes]] - `method` [EXTRACTED]
 - [[uint32_t_70]] - `references` [EXTRACTED]
 

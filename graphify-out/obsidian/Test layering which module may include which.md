@@ -35,13 +35,13 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:46-70
   recognise_test.cpp
   edit_test.cpp
   oracle_test.cpp
+  sweep_test.cpp
+  stock_test.cpp
+  frames_test.cpp
+  budget_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data ${PROJECT_SOURCE_DIR}/src/brep)
-target_compile_definitions(
-  fg_tests
-  PRIVATE FG_EXPECTED_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
-          FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
 ```
 
 Groups it belongs to:

@@ -33,8 +33,8 @@ Part from_file(const std::string& file) {
 
 ## Connections
 - [[Part_7]] - `references` [EXTRACTED]
-- [[TEST()_35]] - `calls` [EXTRACTED]
-- [[string_105]] - `references` [EXTRACTED]
+- [[TEST()_40]] - `calls` [EXTRACTED]
+- [[string_107]] - `references` [EXTRACTED]
 - [[view_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_397

@@ -60,7 +60,7 @@ struct GpuKeeper {
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[mutex_1]] - `references` [EXTRACTED]
 - [[mutex__2]] - `defines` [EXTRACTED]
-- [[shared_ptr_12]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[shared_ptr_15]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

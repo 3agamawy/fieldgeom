@@ -49,7 +49,6 @@ bool prepare(const Surface& s, SurfaceGeom& out) {
 ## Connections
 - [[Surface_19]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

@@ -33,9 +33,9 @@ Ray ray(const Camera& camera, double column, double row) {
 <!-- context:end -->
 
 ## Connections
-- [[Camera_7]] - `references` [EXTRACTED]
+- [[Camera_6]] - `references` [EXTRACTED]
 - [[axes()]] - `calls` [EXTRACTED]
 - [[camera.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_410

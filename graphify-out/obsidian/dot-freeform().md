@@ -43,6 +43,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:569](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[cut_into_pieces()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

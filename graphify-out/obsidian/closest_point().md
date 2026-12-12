@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 51"
-location: "L15"
+community: "Community 222"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_222
 ---
 
 # closest_point()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.cpp]] · [src/query/query.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/query.cpp:15)
+in [[query.cpp]] · [src/query/query.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/query.cpp:17)
 
 ```cpp
 Closest closest_point(const compile::Program& program, const Vec3& p) {
@@ -42,4 +42,4 @@ Closest closest_point(const compile::Program& program, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_222

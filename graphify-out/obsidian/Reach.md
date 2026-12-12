@@ -39,12 +39,12 @@ struct Reach {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[arcs]] - `defines` [EXTRACTED]
 - [[edges_not_measured_2]] - `defines` [EXTRACTED]
-- [[extent_of()]] - `references` [EXTRACTED]
+- [[extent_of()_1]] - `references` [EXTRACTED]
 - [[faces_beyond_edges_2]] - `defines` [EXTRACTED]
-- [[points_35]] - `defines` [EXTRACTED]
+- [[points_36]] - `defines` [EXTRACTED]
 - [[reach_of()_1]] - `references` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_107]] - `references` [EXTRACTED]
-- [[vector_148]] - `references` [EXTRACTED]
+- [[uint32_t_110]] - `references` [EXTRACTED]
+- [[vector_161]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

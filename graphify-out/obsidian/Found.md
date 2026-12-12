@@ -30,16 +30,16 @@ in [[patch.cpp]] · [src/brep/patch.cpp:668](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_15]] - `references` [EXTRACTED]
+- [[dot-add()_17]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_8]] - `defines` [EXTRACTED]
-- [[hi_4]] - `defines` [EXTRACTED]
-- [[lo_4]] - `defines` [EXTRACTED]
+- [[at_37]] - `defines` [EXTRACTED]
+- [[hi_3]] - `defines` [EXTRACTED]
+- [[lo_3]] - `defines` [EXTRACTED]
 - [[normal_2]] - `defines` [EXTRACTED]
 - [[side_9]] - `defines` [EXTRACTED]
 - [[u_4]] - `defines` [EXTRACTED]
 - [[v_7]] - `defines` [EXTRACTED]
-- [[vector_6]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

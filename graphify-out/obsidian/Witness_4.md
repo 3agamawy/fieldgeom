@@ -1,12 +1,11 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: ""
 type: "code"
-community: "Community 263"
-location: "L63"
+community: "Community 246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/Community_246
 ---
 
 # Witness
@@ -14,17 +13,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:63)
-
-```cpp
-// None: report what min and max give by themselves. Witness: also try the witness check
-// (section 6.2), which turns many bounds into certified distances. Exact is reserved: until the
-// search behind it exists it behaves like Witness.
-enum class Certify : std::uint8_t { None, Witness, Exact };
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Certify]] - `case_of` [EXTRACTED]
+- [[Made]] - `references` [EXTRACTED]
+- [[beyond()_1]] - `references` [EXTRACTED]
+- [[choose()_1]] - `references` [EXTRACTED]
+- [[end_of()]] - `references` [EXTRACTED]
+- [[find_ends()]] - `references` [EXTRACTED]
+- [[near_another_face()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_263
+#graphify/code #graphify/EXTRACTED #community/Community_246

@@ -33,6 +33,7 @@ struct Closest {
 <!-- context:end -->
 
 ## Connections
+- [[PatchId]] - `references` [EXTRACTED]
 - [[Status_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_point()]] - `references` [EXTRACTED]
@@ -40,7 +41,7 @@ struct Closest {
 - [[error_bound_1]] - `defines` [EXTRACTED]
 - [[found_5]] - `defines` [EXTRACTED]
 - [[patch_4]] - `defines` [EXTRACTED]
-- [[point_3]] - `defines` [EXTRACTED]
+- [[point_2]] - `defines` [EXTRACTED]
 - [[point_error]] - `defines` [EXTRACTED]
 - [[query.h]] - `contains` [EXTRACTED]
 - [[sample_json()]] - `references` [EXTRACTED]

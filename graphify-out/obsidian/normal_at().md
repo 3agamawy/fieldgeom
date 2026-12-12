@@ -66,7 +66,7 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [INFERRED]
 - [[face_normal()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[left_of()]] - `calls` [INFERRED]

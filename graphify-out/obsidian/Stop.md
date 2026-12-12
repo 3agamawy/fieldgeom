@@ -28,12 +28,12 @@ struct Stop {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_16]] - `references` [EXTRACTED]
+- [[Sample_20]] - `references` [EXTRACTED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[first_6]] - `defines` [EXTRACTED]
-- [[follow()_1]] - `references` [EXTRACTED]
+- [[first_5]] - `defines` [EXTRACTED]
+- [[follow()_2]] - `references` [EXTRACTED]
 - [[met_1]] - `defines` [EXTRACTED]
-- [[sample_17]] - `defines` [EXTRACTED]
+- [[sample_21]] - `defines` [EXTRACTED]
 - [[t_4]] - `defines` [EXTRACTED]
 - [[unsure_1]] - `defines` [EXTRACTED]
 

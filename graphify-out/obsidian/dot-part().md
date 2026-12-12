@@ -37,12 +37,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `calls` [EXTRACTED]
+- [[dot-add()_16]] - `calls` [EXTRACTED]
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
-- [[Part_12]] - `references` [EXTRACTED]
+- [[Part_10]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

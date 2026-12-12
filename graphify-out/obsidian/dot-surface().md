@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 314"
+community: "Community 212"
 location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Community_212
 ---
 
 # .surface()
@@ -25,7 +25,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[8. Three ways to form the surface, side by side_1]] - `references` [INFERRED]
+- [[8. Three ways to form the surface, side by side]] - `references` [INFERRED]
 - [[Engine_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_314
+#graphify/code #graphify/EXTRACTED #community/Community_212

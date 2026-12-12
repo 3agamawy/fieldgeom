@@ -101,7 +101,7 @@ Nearest nearest_on_ellipse(const Stretch& st, const IVec3& p) {
 - [[intersect()_1]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()_1]] - `calls` [EXTRACTED]
-- [[nearest_on()_1]] - `calls` [EXTRACTED]
+- [[nearest_on()]] - `calls` [EXTRACTED]
 - [[offer_ends()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/eval/budget.h"
 type: "code"
-community: "Community 29"
-location: "L98"
+community: "Community 263"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_263
 ---
 
 # seconds
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:98)
+in [[budget.h]] · [include/fieldgeom/eval/budget.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/budget.h:67)
 
 ```cpp
-  std::size_t open = 0;   // poses with a ball that only the reference can answer
-  std::size_t asked = 0;  // those it was asked about, because they can change a score
-  double seconds = 0.0;   // in all
+  std::vector<std::string> faults;  // each fault that was caught, in words
+  double seconds = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScoreReport]] - `defines` [EXTRACTED]
+- [[Budgeted]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_263

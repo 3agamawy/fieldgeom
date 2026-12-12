@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 422"
+community: "Community 327"
 location: "L444"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_422
+  - community/Community_327
 ---
 
 # Part 2d, weaker than asked and not built: a refused curve can cost the whole solid, one tolerance for a solid, the torus rule is my own argument, a near-degenerate hyperbola is refused, nothing compared with another CAD system
@@ -41,4 +41,4 @@ Open in VS Code: [docs/reports/P2.md:444](vscode://file/C:/Users/3agamawy/fieldg
 - [[E11 the tolerance of a solid stays one number; one fitted edge that misses its surface by 0.05 mm widens the bound of the whole solid to about 0.1 mm; a tolerance for each edge is not built]] - `references` [EXTRACTED]
 - [[E7 a refused curve with sound numbers is boxed by its control points and its faces answer bound-only; one without has no box, and on a plane, cylinder or cone the whole solid is left unanswered]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_422
+#graphify/concept #graphify/EXTRACTED #community/Community_327

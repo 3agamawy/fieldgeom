@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 295"
-location: "L260"
+community: "Community 266"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_295
+  - community/Community_266
 ---
 
 # options
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:260](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:260)
+in [[harness.cpp]] · [bench/harness.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:92)
 
 ```cpp
-  io::TriangleMesh mesh;      // the scan as it is compared. The caller refines it if it wants to
-  eval::EvalOptions options;  // within_mm above 0 lets the GPU answer
+  Options options;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScanRequest]] - `defines` [EXTRACTED]
+- [[ParseOutcome]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_295
+#graphify/code #graphify/EXTRACTED #community/Community_266

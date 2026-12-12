@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/checks.cpp"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 28"
-location: "L35"
+community: "Community 246"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_246
 ---
 
 # unit()
@@ -14,20 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apichecks.cpp]] · [src/api/checks.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/checks.cpp:35)
+in [[witness.cpp]] · [src/view/witness.cpp:237](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:237)
 
 ```cpp
-Vec3 unit(const Vec3& v) {
-  const double length = norm(v);
-  return length > 0.0 && std::isfinite(length) ? v / length : Vec3{0.0, 0.0, 1.0};
-}
+Vec3 unit(const Vec3& v) { return v / norm(v); }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[apichecks.cpp]] - `contains` [EXTRACTED]
-- [[dfm()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[end_of()]] - `calls` [EXTRACTED]
+- [[find_ends()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_246

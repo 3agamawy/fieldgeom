@@ -78,7 +78,7 @@ The file it writes is tests/data/shape/one_of_everything.shape.json, byte for by
 ## Connections
 - [[Every kind of shape that version 1 of the shape file holds, once. python…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `imports_from` [EXTRACTED]
-- [[build()_2]] - `contains` [EXTRACTED]
+- [[build()_3]] - `contains` [EXTRACTED]
 - [[shapes.py]] - `imports_from` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 

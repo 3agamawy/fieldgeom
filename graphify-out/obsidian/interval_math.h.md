@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 78"
+community: "Community 95"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_95
 ---
 
 # interval_math.h
@@ -252,7 +252,7 @@ Opening comment:
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[interval_math_test.cpp]] - `imports` [EXTRACTED]
 - [[interval_probe.h]] - `imports` [EXTRACTED]
-- [[limits_1]] - `imports` [EXTRACTED]
+- [[limits_2]] - `imports` [EXTRACTED]
 - [[mul_down()]] - `contains` [EXTRACTED]
 - [[mul_up()]] - `contains` [EXTRACTED]
 - [[patch_pieces.cpp]] - `imports` [EXTRACTED]
@@ -261,4 +261,4 @@ Opening comment:
 - [[sub_down()]] - `contains` [EXTRACTED]
 - [[sub_up()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_95

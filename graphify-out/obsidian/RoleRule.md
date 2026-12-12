@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 201"
+community: "Fixture Part Writers"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Fixture_Part_Writers
 ---
 
 # RoleRule
@@ -29,11 +29,11 @@ struct RoleRule {
 ## Connections
 - [[Expect]] - `references` [EXTRACTED]
 - [[KindRule]] - `references` [EXTRACTED]
-- [[expect_1]] - `defines` [EXTRACTED]
+- [[expect_2]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[meaning_1]] - `defines` [EXTRACTED]
 - [[required]] - `defines` [EXTRACTED]
-- [[role_5]] - `defines` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[role_9]] - `defines` [EXTRACTED]
+- [[string_view_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

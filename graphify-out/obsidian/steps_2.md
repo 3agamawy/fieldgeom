@@ -23,8 +23,8 @@ in [[linux.yml]] · [.github/workflows/linux.yml:21](vscode://file/C:/Users/3aga
 
 ## Connections
 - [[build-and-test]] - `contains` [EXTRACTED]
-- [[name_18]] - `contains` [EXTRACTED]
+- [[name_21]] - `contains` [EXTRACTED]
 - [[run_1]] - `contains` [EXTRACTED]
-- [[uses_4]] - `contains` [EXTRACTED]
+- [[uses_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

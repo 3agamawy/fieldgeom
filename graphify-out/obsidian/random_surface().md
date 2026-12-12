@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 219"
+community: "Community 30"
 location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_30
 ---
 
 # random_surface()
@@ -39,12 +39,12 @@ Surface random_surface(std::mt19937_64& rng, SurfaceKind kind) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_13]] - `references` [EXTRACTED]
+- [[dot-between()_1]] - `calls` [INFERRED]
+- [[Surface_19]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_3]] - `references` [EXTRACTED]
-- [[random_frame()_1]] - `calls` [EXTRACTED]
+- [[mt19937_64_9]] - `references` [EXTRACTED]
+- [[random_frame()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_30

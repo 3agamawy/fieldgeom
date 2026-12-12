@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/curvature.h"
+source_file: "include/fieldgeom/dfm/dfm.h"
 type: "code"
-community: "Community 299"
-location: "L63"
+community: "Community 415"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_415
 ---
 
 # why
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:63)
+in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:89)
 
 ```cpp
   std::string why;  // not found: why
@@ -22,6 +22,6 @@ in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:63](vscode://fil
 <!-- context:end -->
 
 ## Connections
-- [[Curvature]] - `defines` [EXTRACTED]
+- [[Wall]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_415

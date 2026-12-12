@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 292"
-location: "L1241"
+location: "L1454"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -76,9 +76,9 @@ tags:
 > - **Planned / Roadmap (Modelled, not yet measured):** parametric editing, sketches, blends, shell,
 >   patterns, mass properties, meshing that keeps features, and the naming of faces that an edit
 >
-> *… 20 more lines in the source.*
+> *… 24 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:1241](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:1241)
+Open in VS Code: [docs/ROADMAP.md:1454](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:1454)
 <!-- context:end -->
 
 ## Connections

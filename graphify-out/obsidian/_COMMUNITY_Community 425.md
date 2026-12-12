@@ -19,7 +19,7 @@ Where its members come from:
 - [[note_10]] - code - include/fieldgeom/dfm/dfm.h
 - [[points_27]] - code - include/fieldgeom/dfm/dfm.h
 - [[skipped_1]] - code - include/fieldgeom/dfm/dfm.h
-- [[string_112]] - code
+- [[string_115]] - code
 - [[thin_1]] - code - include/fieldgeom/dfm/dfm.h
 - [[under_1]] - code - include/fieldgeom/dfm/dfm.h
 
@@ -40,4 +40,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Walls]] - degree 11, connects to 3 communities
-- [[string_112]] - degree 4, connects to 3 communities
+- [[string_115]] - degree 4, connects to 3 communities

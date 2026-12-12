@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 211"
+community: "Community 246"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_246
 ---
 
 # onto()
@@ -72,6 +72,6 @@ Vec3 onto(const Vec3& x, std::span<const Plane> planes) {
 - [[dot()_5]] - `calls` [INFERRED]
 - [[export.cpp]] - `contains` [EXTRACTED]
 - [[export_mesh()]] - `calls` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_246

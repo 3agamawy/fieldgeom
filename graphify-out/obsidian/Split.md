@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 20"
+community: "Community 298"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_298
 ---
 
 # Split
@@ -28,7 +28,7 @@ struct Split {
 - [[MemoryImpl]] - `references` [EXTRACTED]
 - [[crossings()]] - `references` [EXTRACTED]
 - [[curves.h]] - `contains` [EXTRACTED]
-- [[slope]] - `defines` [EXTRACTED]
-- [[t_3]] - `defines` [EXTRACTED]
+- [[slope_2]] - `defines` [EXTRACTED]
+- [[t_7]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_298

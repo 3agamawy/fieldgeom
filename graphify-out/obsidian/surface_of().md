@@ -39,10 +39,10 @@ FaceSurface surface_of(const FaceSet& set, std::uint32_t face) {
 
 ## Connections
 - [[dot-data()_1]] - `calls` [INFERRED]
-- [[FaceSet_24]] - `references` [EXTRACTED]
+- [[FaceSet_23]] - `references` [EXTRACTED]
 - [[FaceSurface]] - `references` [EXTRACTED]
 - [[brepcurvature.cpp]] - `contains` [EXTRACTED]
 - [[curvature()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_96]] - `references` [EXTRACTED]
+- [[uint32_t_97]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

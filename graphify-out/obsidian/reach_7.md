@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "include/fieldgeom/scan/compare.h"
 type: "code"
-community: "Community 315"
-location: "L32"
+community: "Community 359"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_359
 ---
 
 # reach
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:32)
+in [[compare.h]] · [include/fieldgeom/scan/compare.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/scan/compare.h:63)
 
 ```cpp
-  double reach;  // a ball of this radius around the centre holds the part
+  double reach = 0.0;            // mm: a point is covered when a triangle is no farther than this
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Known]] - `defines` [EXTRACTED]
+- [[Coverage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_359

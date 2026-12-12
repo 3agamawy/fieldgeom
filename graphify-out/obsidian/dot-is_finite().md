@@ -39,7 +39,7 @@ tags:
 - [[face_box()]] - `calls` [INFERRED]
 - [[possible()]] - `calls` [INFERRED]
 - [[probe_model()]] - `calls` [INFERRED]
-- [[refill()_1]] - `calls` [INFERRED]
+- [[refill()]] - `calls` [INFERRED]
 - [[surface_cells()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_246

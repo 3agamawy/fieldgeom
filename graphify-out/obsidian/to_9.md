@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/dfm/dfm.h"
 type: "code"
-community: "Community 448"
-location: "L481"
+community: "Community 415"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_448
+  - community/Community_415
 ---
 
 # to
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:481](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:481)
+in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:86)
 
 ```cpp
-  V to;    // there
+  double bound = 0.0;      // the true way through is within this of `thickness`
+  Vec3 from;               // the point of the surface asked about
+  Vec3 to;                 // where the line leaves the material
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Near_1]] - `defines` [EXTRACTED]
+- [[Wall]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_448
+#graphify/code #graphify/EXTRACTED #community/Community_415

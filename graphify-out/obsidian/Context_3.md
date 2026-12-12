@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 271"
+community: "Community 22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_22
 ---
 
 # Context
@@ -18,5 +18,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[Readerplacement_frame()]] - `references` [EXTRACTED]
+- [[cusp()]] - `references` [EXTRACTED]
+- [[probe_model()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_22

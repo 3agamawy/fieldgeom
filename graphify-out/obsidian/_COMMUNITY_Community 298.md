@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 298
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Crossing_1]] - code - src/mesh/surface.cpp
-- [[Triangle_1]] - code - src/mesh/surface.cpp
-- [[array_10]] - code
-- [[c_8]] - code - src/mesh/surface.cpp
-- [[cells_4]] - code - src/mesh/surface.cpp
-- [[crossing_4]] - code - src/mesh/surface.cpp
-- [[n_4]] - code - src/mesh/surface.cpp
-- [[p_7]] - code - src/mesh/surface.cpp
-- [[patch_6]] - code - src/mesh/surface.cpp
-- [[suspect_1]] - code - src/mesh/surface.cpp
+- [[dot-find()_8]] - code - src/boundary/table.cpp
+- [[dot-next()]] - code - src/boundary/table.cpp
+- [[Kept]] - code - src/boundary/table.cpp
+- [[MemoryImpl]] - code - src/boundary/table.cpp
+- [[Split]] - code - src/boundary/curves.h
+- [[before_2]] - code - src/boundary/table.cpp
+- [[cuts_1]] - code - src/boundary/table.cpp
+- [[meets]] - code - src/boundary/table.cpp
+- [[mutex_7]] - code
+- [[mutex_14]] - code - src/boundary/table.cpp
+- [[now_1]] - code - src/boundary/table.cpp
+- [[slope_2]] - code - src/boundary/curves.h
+- [[string_82]] - code
+- [[t_7]] - code - src/boundary/curves.h
+- [[unordered_map_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,12 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 362]]
-- 2 edges to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 20]]
 - 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Crossing_1]] - degree 10, connects to 5 communities
-- [[Triangle_1]] - degree 7, connects to 2 communities
+- [[MemoryImpl]] - degree 11, connects to 2 communities
+- [[Split]] - degree 5, connects to 2 communities
+- [[string_82]] - degree 5, connects to 1 community
+- [[dot-find()_8]] - degree 3, connects to 1 community

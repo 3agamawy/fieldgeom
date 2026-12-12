@@ -764,8 +764,8 @@ Opening comment:
 
 ## Connections
 - [[Finder]] - `contains` [EXTRACTED]
-- [[Formula_14]] - `imports` [EXTRACTED]
-- [[Numbers_2]] - `imports` [EXTRACTED]
+- [[Formula_6]] - `imports` [EXTRACTED]
+- [[Numbers_3]] - `imports` [EXTRACTED]
 - [[Surface_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]

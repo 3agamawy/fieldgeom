@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 163"
-location: "L634"
+community: "Community 246"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_246
 ---
 
 # step
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:634](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:634)
+in [[witness.cpp]] · [src/view/witness.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:24)
 
 ```cpp
-  std::uint32_t step;
+  std::size_t cell = 0;  // index into the list of cells that is being filled
+  Step step = Step::Move;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plain]] - `defines` [EXTRACTED]
+- [[Seeker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_246

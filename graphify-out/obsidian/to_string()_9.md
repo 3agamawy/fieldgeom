@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/distance_class.h"
+source_file: "src/io/importer.cpp"
 type: "code"
-community: "Community 79"
-location: "L30"
+community: "Community 50"
+location: "L5"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_79
+  - graphify/INFERRED
+  - community/Community_50
 ---
 
 # to_string()
@@ -14,25 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:30)
+in [[importer.cpp]] · [src/io/importer.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/importer.cpp:5)
 
 ```cpp
-constexpr const char* to_string(DistanceKind k) {
-  switch (k) {
-    case DistanceKind::Exact:
-      return "exact";
-    case DistanceKind::LowerBound:
-      return "lower bound";
-    case DistanceKind::Unknown:
+const char* to_string(Treatment t) noexcept {
+  switch (t) {
+    case Treatment::Read:
+      return "read";
+    case Treatment::Ignored:
+      return "ignored";
+    case Treatment::Deferred:
+      return "deferred";
+    case Treatment::Unsupported:
+      return "unsupported";
+    case Treatment::Unknown:
       return "unknown";
   }
-  return "?";
+  return "unknown";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DistanceKind]] - `references` [EXTRACTED]
-- [[distance_class.h]] - `contains` [EXTRACTED]
+- [[Treatment]] - `references` [EXTRACTED]
+- [[importer.cpp]] - `contains` [EXTRACTED]
+- [[report_text()]] - `calls` [INFERRED]
+- [[write_census()]] - `calls` [INFERRED]
+- [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/INFERRED #community/Community_50

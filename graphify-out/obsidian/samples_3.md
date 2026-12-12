@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 334"
-location: "L65"
+community: "Community 218"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_334
+  - community/Community_218
 ---
 
 # samples
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:65)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:46)
 
 ```cpp
-  std::uint32_t samples = 20000;          // seeded points per leaf of a primitive
+  bool resolved = false;         // the name leads to a face of a leaf of the shape
+  bool checked = false;          // samples were taken and every one had an answer
+  std::uint32_t samples = 0;     // points on the face
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CheckOptions]] - `defines` [EXTRACTED]
+- [[FaceCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_334
+#graphify/code #graphify/EXTRACTED #community/Community_218

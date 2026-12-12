@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/direct.cpp"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 345"
-location: "L126"
+community: "Community 408"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_408
 ---
 
 # from
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[direct.cpp]] · [src/view/direct.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/direct.cpp:126)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:91)
 
 ```cpp
-  double from = 0.0;  // where the ray enters the side of the cut that is kept
+  Vec3 from;  // the ends of the part, and of what stands in for it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Walker]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_408

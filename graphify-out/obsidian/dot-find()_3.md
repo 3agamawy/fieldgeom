@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 239"
-location: "L129"
+community: "Community 78"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_78
 ---
 
 # .find()
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile::find` · in [[part21.h]] · [include/fieldgeom/step/part21.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:129)
+`fg::process::Frames::find` · in [[frames.h]] · [include/fieldgeom/process/frames.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:58)
 
 ```cpp
-  // Index into `instances` of the instance with this id, or -1 when the file defines none.
-  std::int64_t find(std::uint64_t id) const;
+  std::string name(FrameId frame) const;  // "frame #n" for one that does not exist
+  FrameId find(std::string_view name) const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `method` [EXTRACTED]
+- [[Frames]] - `method` [EXTRACTED]
+- [[Framesadd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_78

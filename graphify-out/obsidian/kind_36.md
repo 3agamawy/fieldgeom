@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/export.h"
+source_file: "src/view/spans.h"
 type: "code"
-community: "Community 428"
-location: "L121"
+community: "Community 436"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_428
+  - community/Community_436
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[export.h]] · [include/fieldgeom/mesh/export.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:121)
+in [[spans.h]] · [src/view/spans.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/spans.h:43)
 
 ```cpp
-  CreaseKind kind = CreaseKind::Smooth;
+  Kind kind = Kind::Unsure;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Crease]] - `defines` [EXTRACTED]
+- [[Answer_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_428
+#graphify/code #graphify/EXTRACTED #community/Community_436

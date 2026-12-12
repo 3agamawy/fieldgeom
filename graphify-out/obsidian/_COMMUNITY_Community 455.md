@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Cell_15]] - code
-- [[Witness_5]] - code
+- [[Witness_6]] - code
 - [[by_cell()]] - code - tests/view_test.cpp
-- [[map_14]] - code
+- [[map_13]] - code
 
 ## Live Query (requires Dataview plugin)
 

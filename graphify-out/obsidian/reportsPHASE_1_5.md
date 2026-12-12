@@ -18,6 +18,7 @@ File [docs/reports/PHASE_1_5.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/
 
 Recent commits:
 
+- 2026-12-11 · `936a3bb5d` · Documents: the report of the first milestone of Phase 2, the specs of the next two, and the owner's answers
 - 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
 
 ### Full text
@@ -344,7 +345,7 @@ on the tree as it stands at the end of the phase.
 | The page: `npx tsc --noEmit`, `npm test`, `npm run build` | no type error, 32 of 32 unit tests, built (853 kB) |
 | The page in a browser, `apps/web/test/browser.mjs` | every step worked (mark 134) |
 | The Python tests | pass with both compilers, as part of the two suites |
-| Linux, on GitHub | **not run for this phase**, because nothing of it is pushed. What is pushed, the Linux fix of step #3, passes there: 551 of 551 tests |
+| Linux, on GitHub | **not run for this phase** when this report was written, because nothing of it was pushed. What was pushed then, the Linux fix of step #3, passes there: 551 of 551 tests. **Added after the push of 2026-12-11:** the Linux run for this phase ended in success, on `main` and on the work branch (commit 7df99710b). Its count of tests was not read |
 
 The suite grew from 551 tests to 604 in this phase. The first format check refused ten files:
 nine of this phase and one header of the Linux fix, which was already pushed. All ten were

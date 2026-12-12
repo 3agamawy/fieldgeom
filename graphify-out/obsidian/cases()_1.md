@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 34"
-location: "L150"
+community: "Community 81"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_81
 ---
 
 # cases()
@@ -14,30 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:150](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:150)
+in [[prim_support.h]] · [tests/prim_support.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:35)
 
 ```cpp
-const std::vector<std::unique_ptr<Case>>& cases() {
-  static std::vector<std::unique_ptr<Case>> all;
-  if (all.empty()) {
-    for (const char* file : kWritten) {
-      all.push_back(make_case(file, false));
-    }
-    for (const char* file : kRewritten) {
-      all.push_back(make_case(file, true));
-    }
-  }
-  return all;
+inline std::vector<Case> cases() {
+  return {
+      {Shape::Plane, {0, 0, 1, 0}, 5}, {Shape::Plane, {1, 2, -2, 6}, 5},
+      {Shape::Sphere, {2.5}, 2.5},     {Shape::Box, {2, 3, 0.5}, 3},
+      {Shape::Cylinder, {1.5, 4}, 4},  {Shape::Cylinder, {10, 0.25}, 10},
+      {Shape::Capsule, {1, 3}, 4},     {Shape::Capsule, {2, 0}, 2},
+      {Shape::Cone, {3, 1, 2}, 3},     {Shape::Cone, {2, 0, 3}, 3},
+      {Shape::Cone, {0, 2.5, 1}, 2.5}, {Shape::Cone, {1.5, 1.5, 2}, 2},
+      {Shape::Torus, {5, 1.5}, 6.5},
+  };
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `references` [EXTRACTED]
-- [[TEST()_29]] - `calls` [EXTRACTED]
-- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
-- [[make_case()]] - `calls` [EXTRACTED]
-- [[unique_ptr_12]] - `references` [EXTRACTED]
-- [[vector_103]] - `references` [EXTRACTED]
+- [[Case]] - `references` [EXTRACTED]
+- [[prim_support.h]] - `contains` [EXTRACTED]
+- [[vector_160]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_81

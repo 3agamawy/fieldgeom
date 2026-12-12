@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/document.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 378"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_378
 ---
 
 # document.cpp
@@ -335,7 +335,7 @@ Opening comment:
 - [[edited()_1]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[shape_of()_3]] - `contains` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_378

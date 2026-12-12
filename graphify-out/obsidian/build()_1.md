@@ -1,12 +1,12 @@
 ---
-source_file: "python/examples/block_with_hole.py"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 47"
-location: "L13"
+community: "Community 450"
+location: "L1002"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_47
+  - graphify/EXTRACTED
+  - community/Community_450
 ---
 
 # build()
@@ -14,24 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[block_with_hole.py]] · [python/examples/block_with_hole.py:13](vscode://file/C:/Users/3agamawy/fieldgeom/python/examples/block_with_hole.py:13)
+in [[table.cpp]] · [src/boundary/table.cpp:1002](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:1002)
 
-```python
-def build():
-    d = shapes.Design()
-    hole = d.param("hole_diameter", 10)
-    block = d.box(40, 30, 12, name="block")
-    drill = d.cylinder(hole, 20, name="drill")
-    return d, d.difference(block, drill, name="block with hole")
+```cpp
+Table build(const compile::Program& design, unsigned threads, Memory* memory) {
+  const auto start = std::chrono::steady_clock::now();
+  Memory::Impl* const kept = memory != nullptr ? &memory->impl() : nullptr;
+  std::unique_lock<std::mutex> turn;
+  if (kept != nullptr) {
+    turn = std::unique_lock<std::mutex>(kept->mutex);
+    kept->meets.next();
+    kept->cuts.next();
+  }
+  Table out;
+  try {
+    Builder(design, threads, kept).run(out);
+  } catch (const Refused& r) {
+    out = Table{};
+    out.why = r.why;
+  }
+  out.seconds = std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
+  return out;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-box()_6]] - `calls` [INFERRED]
-- [[dot-cylinder()]] - `calls` [INFERRED]
-- [[dot-difference()]] - `calls` [INFERRED]
-- [[dot-param()_1]] - `calls` [INFERRED]
-- [[Design_2]] - `calls` [EXTRACTED]
-- [[block_with_hole.py]] - `contains` [EXTRACTED]
+- [[dot-Builder()]] - `calls` [EXTRACTED]
+- [[dot-impl()]] - `calls` [INFERRED]
+- [[Memory_7]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[Table]] - `references` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_450

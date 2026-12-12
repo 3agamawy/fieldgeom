@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/formula_evaluator.cpp"
+source_file: "include/fieldgeom/eval/budget.h"
 type: "code"
-community: "Community 225"
-location: "L13"
+community: "Community 185"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_185
 ---
 
 # Clock
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_evaluator.cpp]] · [src/api/formula_evaluator.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:13)
+in [[budget.h]] · [include/fieldgeom/eval/budget.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/budget.h:71)
 
 ```cpp
-using Clock = std::chrono::steady_clock;
+// Seconds since any fixed moment. The default is the steady clock of the computer.
+using Clock = std::function<double()>;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[budget.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_185

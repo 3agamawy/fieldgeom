@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/view/direct.h"
 type: "code"
-community: "Community 44"
-location: "L52"
+community: "Community 386"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_386
 ---
 
 # cells
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:52)
+in [[direct.h]] · [include/fieldgeom/view/direct.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:54)
 
 ```cpp
-  std::vector<brick::Cell> cells;
+  std::vector<std::uint8_t> full;  // nx * ny * nz, x fastest
+  std::uint64_t cells = 0;         // of them full
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `defines` [EXTRACTED]
+- [[Occupancy]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_386

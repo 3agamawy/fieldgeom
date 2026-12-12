@@ -26,13 +26,13 @@ struct Loaded {
 
 ## Connections
 - [[Engine_9]] - `references` [EXTRACTED]
-- [[Scene_19]] - `references` [EXTRACTED]
+- [[Scene_20]] - `references` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[engine_10]] - `defines` [EXTRACTED]
 - [[load()]] - `references` [EXTRACTED]
 - [[load_path()]] - `references` [EXTRACTED]
-- [[scene_20]] - `defines` [EXTRACTED]
-- [[shared_ptr_21]] - `references` [EXTRACTED]
+- [[scene_21]] - `defines` [EXTRACTED]
+- [[shared_ptr_27]] - `references` [EXTRACTED]
 - [[unique_ptr_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_236

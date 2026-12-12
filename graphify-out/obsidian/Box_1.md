@@ -32,9 +32,9 @@ struct Box {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[max]] - `defines` [EXTRACTED]
 - [[min]] - `defines` [EXTRACTED]
-- [[placed_4]] - `defines` [EXTRACTED]
+- [[placed_5]] - `defines` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 264"
-location: "L37"
+community: "Community 179"
+location: "L847"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_179
 ---
 
 # crossing
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:37)
+in [[surface.cpp]] · [src/mesh/surface.cpp:847](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:847)
 
 ```cpp
-  // The surface was found to pass through itself, as that of a coil spring whose turns overlap. The
-  // solid is then read as one body: inside is where the surface goes around a point at least once.
-  bool crossing = false;
+    std::array<std::uint32_t, 3> c;  // corners
+    std::uint32_t crossing;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetInfo]] - `defines` [EXTRACTED]
+- [[Triangle_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_179

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 77"
+community: "Community 363"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_363
 ---
 
 # OverlapCheck
@@ -30,8 +30,8 @@ enum class OverlapCheck : std::uint8_t {
 - [[Config]] - `references` [EXTRACTED]
 - [[EngineConfig]] - `references` [EXTRACTED]
 - [[FaceSetOptions]] - `references` [EXTRACTED]
-- [[Freeform_2]] - `case_of` [EXTRACTED]
+- [[Freeform_1]] - `case_of` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[overlap_check()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_363

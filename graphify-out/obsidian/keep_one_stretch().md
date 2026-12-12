@@ -104,14 +104,14 @@ const char* keep_one_stretch(const Model& m, const Face& face, const Vec3& o, co
 ## Connections
 - [[Face_3]] - `references` [EXTRACTED]
 - [[Model_3]] - `references` [EXTRACTED]
-- [[Profile_1]] - `references` [EXTRACTED]
+- [[Profile_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_points()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[from_revolution()]] - `calls` [EXTRACTED]
 - [[hypot2()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

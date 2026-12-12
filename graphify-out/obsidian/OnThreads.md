@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 24"
+community: "Community 44"
 location: "L635"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_44
 ---
 
 # OnThreads
@@ -117,20 +117,20 @@ class OnThreads {
 - [[busy_]] - `defines` [EXTRACTED]
 - [[condition_variable]] - `references` [EXTRACTED]
 - [[done_]] - `defines` [EXTRACTED]
-- [[function_5]] - `references` [EXTRACTED]
+- [[function_9]] - `references` [EXTRACTED]
 - [[job_]] - `defines` [EXTRACTED]
 - [[kFaces]] - `defines` [EXTRACTED]
-- [[mutex_8]] - `references` [EXTRACTED]
+- [[mutex_9]] - `references` [EXTRACTED]
 - [[mutex__8]] - `defines` [EXTRACTED]
 - [[pool_]] - `defines` [EXTRACTED]
 - [[round__1]] - `defines` [EXTRACTED]
-- [[size_t_55]] - `references` [EXTRACTED]
+- [[size_t_57]] - `references` [EXTRACTED]
 - [[start_]] - `defines` [EXTRACTED]
 - [[stop_]] - `defines` [EXTRACTED]
-- [[string_63]] - `references` [EXTRACTED]
+- [[string_118]] - `references` [EXTRACTED]
 - [[thread_1]] - `references` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[uint64_t_60]] - `references` [EXTRACTED]
+- [[vector_136]] - `references` [EXTRACTED]
 - [[why__2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -19,12 +19,12 @@ Where its members come from:
 - [[dot-point()_1]] - code - apps/service/face.cpp
 - [[dot-way()]] - code - apps/service/face.cpp
 - [[Curve_16]] - code
-- [[Edge_14]] - code
-- [[Face_22]] - code
-- [[Model_23]] - code
+- [[Edge_15]] - code
+- [[Face_19]] - code
+- [[Model_24]] - code
 - [[Surface_18]] - code
 - [[ToModel]] - code - apps/service/face.cpp
-- [[a_7]] - code - apps/service/face.cpp
+- [[a_6]] - code - apps/service/face.cpp
 - [[axis_json()]] - code - apps/service/face.cpp
 - [[cone_ends()]] - code - apps/service/face.cpp
 - [[curve_of()]] - code - apps/service/face.cpp
@@ -34,7 +34,7 @@ Where its members come from:
 - [[scale_4]] - code - apps/service/face.cpp
 - [[surface_json()]] - code - apps/service/face.cpp
 - [[sweep()]] - code - apps/service/face.cpp
-- [[t_7]] - code - apps/service/face.cpp
+- [[t_6]] - code - apps/service/face.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,7 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 185]]
+- 8 edges to [[_COMMUNITY_Community 225]]
 - 5 edges to [[_COMMUNITY_Community 28]]
 - 5 edges to [[_COMMUNITY_Community 57]]
 - 4 edges to [[_COMMUNITY_Community 19]]

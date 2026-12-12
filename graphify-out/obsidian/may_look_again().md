@@ -25,10 +25,10 @@ FG_HD bool may_look_again(const View& view, const Answer& a) {
 <!-- context:end -->
 
 ## Connections
-- [[Answer_6]] - `references` [EXTRACTED]
+- [[Answer_7]] - `references` [EXTRACTED]
 - [[FG_HD_3]] - `references` [EXTRACTED]
-- [[TEST()_40]] - `calls` [INFERRED]
-- [[View_8]] - `references` [EXTRACTED]
+- [[TEST()_44]] - `calls` [INFERRED]
+- [[View_9]] - `references` [EXTRACTED]
 - [[ask()_8]] - `calls` [INFERRED]
 - [[brick_fine.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [INFERRED]

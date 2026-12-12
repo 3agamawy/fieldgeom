@@ -40,17 +40,17 @@ class FileSource final : public ByteSource {
 
 ## Connections
 - [[dot-FileSource()]] - `method` [EXTRACTED]
-- [[dot-name()_2]] - `method` [EXTRACTED]
+- [[dot-name()_3]] - `method` [EXTRACTED]
 - [[dot-ok()_2]] - `method` [EXTRACTED]
 - [[dot-operator=()_6]] - `method` [EXTRACTED]
 - [[dot-read_at()_1]] - `method` [EXTRACTED]
 - [[dot-size()_4]] - `method` [EXTRACTED]
 - [[ByteSource]] - `inherits` [EXTRACTED]
 - [[FileSourceread_at()]] - `method` [EXTRACTED]
-- [[TEST()_47]] - `references` [EXTRACTED]
+- [[TEST()_51]] - `references` [EXTRACTED]
 - [[file_]] - `defines` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
-- [[string_91]] - `references` [EXTRACTED]
-- [[uint64_t_40]] - `references` [EXTRACTED]
+- [[string_90]] - `references` [EXTRACTED]
+- [[uint64_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_320

@@ -107,11 +107,11 @@ int dfm(const std::vector<std::string>& args, std::string& out, std::string& err
 - [[fgchecks.cpp]] - `contains` [EXTRACTED]
 - [[found()]] - `calls` [EXTRACTED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[number()_8]] - `calls` [EXTRACTED]
 - [[run()_4]] - `calls` [INFERRED]
-- [[string_107]] - `references` [EXTRACTED]
-- [[vector_120]] - `references` [EXTRACTED]
+- [[string_111]] - `references` [EXTRACTED]
+- [[vector_131]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_405

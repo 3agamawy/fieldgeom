@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[DirectOptions]] - code - include/fieldgeom/view/direct.h
-- [[cut_4]] - code - include/fieldgeom/view/direct.h
+- [[cut_5]] - code - include/fieldgeom/view/direct.h
 - [[most_steps]] - code - include/fieldgeom/view/direct.h
-- [[optional_2]] - code
+- [[optional_5]] - code
 - [[spans_1]] - code - include/fieldgeom/view/direct.h
 - [[tolerance_10]] - code - include/fieldgeom/view/direct.h
 - [[uint32_t_88]] - code
@@ -33,9 +33,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 386]]
 - 1 edge to [[_COMMUNITY_Community 324]]
-- 1 edge to [[_COMMUNITY_Community 295]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/witness.cpp"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 14"
-location: "L34"
+community: "Community 141"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_141
 ---
 
 # asked
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.cpp]] · [src/view/witness.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:34)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:108)
 
 ```cpp
+  std::uint32_t shown = 0;       // of them, on the part and named as the edit's own face
+  std::uint32_t bound_only = 0;  // of the answers, those that are a bound only
   std::uint64_t asked = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Made]] - `defines` [EXTRACTED]
+- [[RoundStatus]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_141

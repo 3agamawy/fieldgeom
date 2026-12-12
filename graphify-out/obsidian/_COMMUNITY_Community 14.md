@@ -1,11 +1,11 @@
 ---
 type: community
-members: 60
+members: 46
 ---
 
 # Community 14
 
-**Members:** 60 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,66 +14,52 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-operator()()_3]] - code - src/view/witness.cpp
-- [[BlockHash]] - code - src/view/witness.cpp
-- [[Cell_5]] - code
-- [[Done]] - code - src/view/witness.cpp
-- [[End]] - code - include/fieldgeom/view/witness.h
-- [[Finder_1]] - code - src/view/witness.cpp
-- [[Inside_1]] - code - src/view/witness.cpp
-- [[Made]] - code - src/view/witness.cpp
-- [[Move]] - code - src/view/witness.cpp
-- [[Outside]] - code - src/view/witness.cpp
-- [[Sample_8]] - code
-- [[Seeker]] - code - src/view/witness.cpp
-- [[Step_1]] - code - src/view/witness.cpp
-- [[Witness_1]] - code
-- [[WitnessOptions]] - code - include/fieldgeom/view/witness.h
-- [[along]] - code - include/fieldgeom/view/witness.h
-- [[asked_2]] - code - src/view/witness.cpp
-- [[at_4]] - code - include/fieldgeom/view/witness.h
-- [[at_5]] - code - src/view/witness.cpp
-- [[beyond()]] - code - src/view/witness.cpp
-- [[block_of()]] - code - src/view/witness.cpp
-- [[cell_6]] - code - src/view/witness.cpp
-- [[cell_options()]] - code - src/view/witness.cpp
-- [[choose()_1]] - code - src/view/witness.cpp
-- [[dirty_boxes()]] - code - src/view/witness.cpp
-- [[end_of()]] - code - src/view/witness.cpp
-- [[far_from()]] - code - src/view/witness.cpp
-- [[find_ends()]] - code - src/view/witness.cpp
-- [[got]] - code - src/view/witness.cpp
-- [[got_1]] - code - src/view/witness.cpp
-- [[grown()]] - code - src/view/witness.cpp
-- [[hair_of()]] - code - src/view/witness.cpp
-- [[hi_2]] - code - src/view/witness.cpp
-- [[levels]] - code - include/fieldgeom/view/witness.h
-- [[lo_2]] - code - src/view/witness.cpp
-- [[make()]] - code - src/view/witness.cpp
-- [[most]] - code - include/fieldgeom/view/witness.h
-- [[moves]] - code - src/view/witness.cpp
-- [[near_another_face()]] - code - src/view/witness.cpp
-- [[open_5]] - code - src/view/witness.cpp
-- [[pieces_4]] - code - include/fieldgeom/view/witness.h
-- [[point_5]] - code - src/view/witness.cpp
-- [[points_9]] - code - src/view/witness.cpp
-- [[refill()]] - code - src/view/witness.cpp
-- [[size_t_11]] - code
-- [[spacing]] - code - include/fieldgeom/view/witness.h
-- [[span_3]] - code
-- [[step_3]] - code - src/view/witness.cpp
-- [[tolerance_2]] - code - include/fieldgeom/view/witness.h
-- [[tolerance_of()]] - code - src/view/witness.cpp
+- [[dot-Swept()_2]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-asked()_1]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-asking_every_move()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-bounds()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-eval()_12]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-eval_all()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-first()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-id()_2]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-moves()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-over()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-range()_10]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-range_all()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-sample()]] - code - include/fieldgeom/sweep/sweep.h
+- [[dot-tool()]] - code - include/fieldgeom/sweep/sweep.h
+- [[Move]] - code - include/fieldgeom/sweep/sweep.h
+- [[Plain_1]] - code - include/fieldgeom/sweep/sweep.h
+- [[Profile_5]] - code
+- [[Swept]] - code - include/fieldgeom/sweep/sweep.h
+- [[SweptRange]] - code - include/fieldgeom/sweep/sweep.h
+- [[SweptSample]] - code - include/fieldgeom/sweep/sweep.h
+- [[array_4]] - code
+- [[at_3]] - code - include/fieldgeom/sweep/sweep.h
+- [[boxes_]] - code - include/fieldgeom/sweep/sweep.h
+- [[check_identity()]] - code - src/compile/compile.cpp
+- [[closest_1]] - code - include/fieldgeom/sweep/sweep.h
+- [[cull_]] - code - include/fieldgeom/sweep/sweep.h
+- [[from_2]] - code - include/fieldgeom/sweep/sweep.h
+- [[gradient_2]] - code - include/fieldgeom/sweep/sweep.h
+- [[has_closest]] - code - include/fieldgeom/sweep/sweep.h
+- [[lower_ok]] - code - include/fieldgeom/sweep/sweep.h
+- [[lower_ok_1]] - code - include/fieldgeom/sweep/sweep.h
+- [[move_2]] - code - include/fieldgeom/sweep/sweep.h
+- [[move_3]] - code - include/fieldgeom/sweep/sweep.h
+- [[span_7]] - code
+- [[spans_]] - code - include/fieldgeom/sweep/sweep.h
+- [[stage_1]] - code - include/fieldgeom/sweep/sweep.h
+- [[stage_2]] - code - include/fieldgeom/sweep/sweep.h
+- [[to_1]] - code - include/fieldgeom/sweep/sweep.h
 - [[uint32_t_16]] - code
-- [[uint64_t_11]] - code
-- [[unit()]] - code - src/view/witness.cpp
-- [[usable()]] - code - src/view/witness.cpp
-- [[vector_19]] - code
-- [[way_1]] - code - src/view/witness.cpp
-- [[which]] - code - src/view/witness.cpp
-- [[within_mm_1]] - code - include/fieldgeom/view/witness.h
-- [[witness.cpp]] - code - src/view/witness.cpp
-- [[witnesses()]] - code - src/view/witness.cpp
+- [[uint8_t_6]] - code
+- [[upper_ok]] - code - include/fieldgeom/sweep/sweep.h
+- [[upper_ok_1]] - code - include/fieldgeom/sweep/sweep.h
+- [[value_4]] - code - include/fieldgeom/sweep/sweep.h
+- [[value_5]] - code - include/fieldgeom/sweep/sweep.h
+- [[value_6]] - code - include/fieldgeom/sweep/sweep.h
+- [[vector_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,22 +69,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 28]]
-- 11 edges to [[_COMMUNITY_Community 246]]
-- 11 edges to [[_COMMUNITY_Community 211]]
-- 6 edges to [[_COMMUNITY_Community 333]]
-- 5 edges to [[_COMMUNITY_Community 185]]
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 138]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 384]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 185]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[witness.cpp]] - degree 35, connects to 5 communities
-- [[refill()]] - degree 19, connects to 5 communities
-- [[witnesses()]] - degree 12, connects to 4 communities
-- [[WitnessOptions]] - degree 14, connects to 3 communities
-- [[make()]] - degree 14, connects to 3 communities
+- [[Swept]] - degree 34, connects to 7 communities
+- [[SweptSample]] - degree 16, connects to 4 communities
+- [[check_identity()]] - degree 8, connects to 4 communities
+- [[SweptRange]] - degree 8, connects to 2 communities
+- [[Move]] - degree 6, connects to 2 communities

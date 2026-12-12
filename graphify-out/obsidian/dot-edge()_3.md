@@ -57,15 +57,15 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:365](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_9]] - `calls` [EXTRACTED]
+- [[dot-add()_11]] - `calls` [EXTRACTED]
 - [[dot-all()_1]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[chain_of()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[plain()]] - `calls` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

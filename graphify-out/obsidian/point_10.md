@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/query/curvature.h"
 type: "code"
-community: "Community 237"
-location: "L302"
+community: "Community 28"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Community_28
 ---
 
 # point
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:302](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:302)
+in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:88)
 
 ```cpp
   Vec3 point;
@@ -22,6 +22,6 @@ in [[brep_support.h]] · [tests/brep_support.h:302](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
+- [[FaceFoot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_237
+#graphify/code #graphify/EXTRACTED #community/Community_28

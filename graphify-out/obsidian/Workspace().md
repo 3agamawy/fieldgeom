@@ -134,7 +134,7 @@ export function Workspace({ model, addMap, fail }: {
 - [[niceStep()]] - `calls` [EXTRACTED]
 - [[pathOfAddress()]] - `calls` [EXTRACTED]
 - [[plane()]] - `calls` [EXTRACTED]
-- [[point()_2]] - `calls` [EXTRACTED]
+- [[point()_1]] - `calls` [EXTRACTED]
 - [[pointsLine()]] - `calls` [EXTRACTED]
 - [[readOutLines()]] - `calls` [EXTRACTED]
 - [[readPoint()]] - `calls` [EXTRACTED]

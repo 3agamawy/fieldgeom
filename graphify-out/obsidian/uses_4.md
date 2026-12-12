@@ -1,12 +1,12 @@
 ---
-source_file: ".github/workflows/linux.yml"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 189"
-location: "L22"
+community: "Community 235"
+location: "L1060"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_235
 ---
 
 # uses
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[linux.yml]] · [.github/workflows/linux.yml:22](vscode://file/C:/Users/3agamawy/fieldgeom/.github/workflows/linux.yml:22)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1060](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1060)
 
-```yaml
-      - uses: actions/checkout@v4
+```cpp
+  std::vector<UseT<double>> uses;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[steps_2]] - `contains` [EXTRACTED]
+- [[Tables]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/Community_235

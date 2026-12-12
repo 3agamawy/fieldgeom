@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/witness.h"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 14"
-location: "L86"
+community: "Community 246"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # within_mm
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.h]] · [include/fieldgeom/view/witness.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:86)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:45)
 
 ```cpp
-  double spacing = 0.0;            // the side of a cell, mm. 0: as CellOptions::size
-  double tolerance = 0.0;          // how far a witness may be from the surface, mm. 0: spacing / 64
-  double within_mm = 0.0;          // eval::EvalOptions::within_mm
+  // Above 0: the field may be asked with this allowance (eval::EvalOptions::within_mm), which
+  // lets an engine with a GPU answer there. The bound it states is used as it is.
+  double within_mm = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[WitnessOptions]] - `defines` [EXTRACTED]
+- [[CellOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 2"
+community: "Community 9"
 location: "L71"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_9
 ---
 
 # OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)
@@ -14,7 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions
+> **Tooling**
+>
 > | # | Decision | Why | Cost to undo |
 > |---|---|---|---|
 > | T1 | **CMake 3.24 or later, Ninja, CMake presets** | Already installed with the compiler. Presets make the MSVC and clang-cl builds one command each. 3.24 is the first version that lets a dependency be taken from the system or downloaded with one declaration | Cheap |
@@ -30,8 +32,35 @@ tags:
 > | T11 | **Web stack, in use since P4 (2026-12-08): a C++ service with cpp-httplib, and a browser UI in TypeScript with React and three.js, bundled by esbuild** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout (64 npm packages, all MIT or Apache-2.0). Changed from the plan: esbuild instead of Vite and Vitest, because Vite 8 brings lightningcs …
 > | T12 | **Before any npm package is adopted, a licence report of its whole dependency tree is produced. A copyleft or unidentified licence stops the adoption until you decide** | The product ships, and npm packages bring dependencies of their own | Cheap |
 > | T13 | **A quick tier of the tests: `tools/build.ps1 -Quick` leaves out the slow tests listed in `tests/slow_tests.txt`** (2026-12-11, on the owner's word "ok do it"). The list holds the 70 tests that took 5 seconds or more in a full run with either compiler. A full run, with both compilers, stays the rule before a commit | Measured on the two full runs of 2026-12-11: 604 tests took 1,747 s with  …
+>
+> Third-party components in use:
+>
+> | Component | Version | Licence | Used by | Shipped with the library |
+> |---|---|---|---|---|
+> | GoogleTest | 1.18.0 (release archive, SHA-256 `6e3191c1...37d8b5`, full value in `tests/CMakeLists.txt`) | BSD-3-Clause | tests only | No |
+> | pypdf | 7.2.0, in the local `.venv` | BSD-3-Clause | reading the reference PDFs | No |
+>
+> Planned, or in use where the table says so. Licences were read from each project's repository through the GitHub API
+> on 2026-12-03. Versions are pinned when each is adopted.
+>
+> | Component | Licence | Planned for | Reaches customers |
+> |---|---|---|---|
+> | nanobind | BSD-3-Clause | Python bindings, P2 | Yes, compiled into the Python module |
+> | NumPy | BSD-style licence text. GitHub does not classify the file because it also lists bundled components | arrays in the Python API, P2 | As a dependency of the Python module |
+> | pytest | MIT | Python tests, P2 | No |
+> | cpp-httplib 0.67.0 | MIT | in use since P4: the service | Yes |
+> | TypeScript 7.0.2 | Apache-2.0 | in use since P4: the browser UI | No, build tool |
+> | esbuild 0.28.2 | MIT | in use since P4: bundling the UI | No, build tool |
+> | React 19.3.1 (with react-dom and scheduler) | MIT | in use since P4: the browser UI | Yes |
+> | three.js 0.187.0 | MIT | in use since P4: 3D rendering in the browser | Yes |
+> | Node.js 26.14.0 with npm | MIT. Two setup scripts of its ICU part mention the GPL, with an exception for such use | in use since P4: running the UI build tools and tests | No |
+> | OpenVDB with NanoVDB | Apache-2.0 | a candidate only. Compared with a hash grid at gate G1 | Only if chosen |
+>
+> Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
+> commercial licence.
+>
 
-Open in VS Code: [docs/DECISIONS.md:71](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:71)
+Open in VS Code: [docs/DECISIONS.md:72](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:72)
 <!-- context:end -->
 
 ## Connections
@@ -42,4 +71,4 @@ Open in VS Code: [docs/DECISIONS.md:71](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_9

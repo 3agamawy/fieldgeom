@@ -57,9 +57,12 @@ in [[graph.cpp]] · [src/graph/graph.cpp:126](vscode://file/C:/Users/3agamawy/fi
       }
       case Kind::Offset:
         return offset(input(n, 0), g_.value(n.args[0]));
+      case Kind::Sweep:
+        // Outside, the least distance over the moves is the distance. Inside it is the depth in
+        // the tool at one place, which the swept solid may exceed.
+        return {DistanceKind::Exact, DistanceKind::LowerBound, 1.0, true};
       case Kind::Profile2D:
       case Kind::Revolve:
-      case Kind::Sweep:
         break;
     }
     return no_promise();
@@ -75,7 +78,7 @@ in [[graph.cpp]] · [src/graph/graph.cpp:126](vscode://file/C:/Users/3agamawy/fi
 - [[dot-union_of()]] - `calls` [EXTRACTED]
 - [[Classifier]] - `method` [EXTRACTED]
 - [[DistanceClass]] - `references` [EXTRACTED]
-- [[Node_5]] - `references` [EXTRACTED]
+- [[Node_4]] - `references` [EXTRACTED]
 - [[is_boolean()]] - `calls` [EXTRACTED]
 - [[no_promise()]] - `calls` [EXTRACTED]
 

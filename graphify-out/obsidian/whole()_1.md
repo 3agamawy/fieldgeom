@@ -49,8 +49,8 @@ double whole(fg::gpu::BrickEngine& engine, const Case& c, bool table,
 - [[Score]] - `references` [EXTRACTED]
 - [[compare()_4]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
-- [[span_42]] - `references` [EXTRACTED]
-- [[string_129]] - `references` [EXTRACTED]
-- [[vector_144]] - `references` [EXTRACTED]
+- [[span_48]] - `references` [EXTRACTED]
+- [[string_135]] - `references` [EXTRACTED]
+- [[vector_154]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

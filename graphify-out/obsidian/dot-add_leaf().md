@@ -114,6 +114,6 @@ void Elements::add_leaf(const compile::Leaf& leaf, std::uint32_t index, double l
 - [[Leaf_7]] - `references` [EXTRACTED]
 - [[elements.cpp]] - `contains` [EXTRACTED]
 - [[hypot2()]] - `calls` [INFERRED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

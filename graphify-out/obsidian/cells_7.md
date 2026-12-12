@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/direct.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 386"
-location: "L54"
+community: "Community 384"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_386
+  - community/Community_384
 ---
 
 # cells
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[direct.h]] · [include/fieldgeom/view/direct.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:54)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:120)
 
 ```cpp
-  std::vector<std::uint8_t> full;  // nx * ny * nz, x fastest
-  std::uint64_t cells = 0;         // of them full
+  bool done = false;          // false: cancelled or too many cells. The cache is as it was
+  std::uint64_t cells = 0;    // cells that were filled again
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Occupancy]] - `defines` [EXTRACTED]
+- [[Refilled]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_386
+#graphify/code #graphify/EXTRACTED #community/Community_384

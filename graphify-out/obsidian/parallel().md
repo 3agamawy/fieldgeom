@@ -23,10 +23,10 @@ bool parallel(const Vec3& a, const Vec3& b) { return norm(cross(a, b)) < kSame; 
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[meet()_1]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[outline()_1]] - `calls` [EXTRACTED]
 - [[same()_2]] - `calls` [EXTRACTED]
 

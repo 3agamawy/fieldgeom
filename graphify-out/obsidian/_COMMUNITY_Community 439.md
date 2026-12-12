@@ -17,9 +17,9 @@ Where its members come from:
 - [[Plane]] - code - bench/surface_paths.cpp
 - [[across]] - code - bench/surface_paths.cpp
 - [[down]] - code - bench/surface_paths.cpp
-- [[origin_4]] - code - bench/surface_paths.cpp
+- [[origin_6]] - code - bench/surface_paths.cpp
 - [[pixel_1]] - code - bench/surface_paths.cpp
-- [[way_9]] - code - bench/surface_paths.cpp
+- [[way_7]] - code - bench/surface_paths.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 374]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[Plane]] - degree 9, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 364"
+community: "Community 361"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_364
+  - community/Community_361
 ---
 
 # Sample
@@ -30,11 +30,11 @@ struct Sample {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[closest_3]] - `defines` [EXTRACTED]
-- [[face_29]] - `defines` [EXTRACTED]
-- [[gradient_4]] - `defines` [EXTRACTED]
+- [[closest_4]] - `defines` [EXTRACTED]
+- [[face_27]] - `defines` [EXTRACTED]
+- [[gradient_5]] - `defines` [EXTRACTED]
 - [[primitive.h]] - `contains` [EXTRACTED]
 - [[uint32_t_77]] - `references` [EXTRACTED]
-- [[value_12]] - `defines` [EXTRACTED]
+- [[value_14]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_364
+#graphify/code #graphify/EXTRACTED #community/Community_361

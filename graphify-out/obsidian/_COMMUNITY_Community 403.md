@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 403
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-run()_13]] - code - src/api/engine.cpp
-- [[Core_1]] - code
-- [[ImportJobImpl]] - code - src/api/engine.cpp
-- [[SimulateJobImpl]] - code - src/api/engine.cpp
-- [[Simulator_2]] - code
-- [[result_4]] - code - src/api/engine.cpp
-- [[result_5]] - code - src/api/engine.cpp
-- [[simulation_1]] - code - src/api/engine.cpp
-- [[simulator_3]] - code - src/api/engine.cpp
-- [[source_12]] - code - src/api/engine.cpp
-- [[threads_7]] - code - src/api/engine.cpp
+- [[Kind_34]] - code
+- [[Node_20]] - code
+- [[basic()]] - code - apps/service/face.cpp
+- [[side_name()]] - code - apps/service/face.cpp
+- [[size_names()]] - code - apps/service/face.cpp
+- [[span_43]] - code
+- [[string_view_29]] - code
+- [[uint32_t_83]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,18 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 388]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Core_1]] - degree 9, connects to 4 communities
-- [[SimulateJobImpl]] - degree 11, connects to 3 communities
-- [[ImportJobImpl]] - degree 7, connects to 3 communities
-- [[dot-run()_13]] - degree 4, connects to 1 community
+- [[side_name()]] - degree 6, connects to 2 communities
+- [[size_names()]] - degree 5, connects to 2 communities
+- [[basic()]] - degree 4, connects to 2 communities
+- [[Node_20]] - degree 2, connects to 1 community

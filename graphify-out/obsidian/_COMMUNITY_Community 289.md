@@ -15,17 +15,17 @@ Where its members come from:
 
 ## Members
 - [[Ran]] - code - tests/cli_test.cpp
-- [[code_3]] - code - tests/cli_test.cpp
+- [[code_4]] - code - tests/cli_test.cpp
 - [[count()]] - code - tests/cli_test.cpp
 - [[err_4]] - code - tests/cli_test.cpp
 - [[next_text()]] - code - tests/cli_test.cpp
 - [[number_at()]] - code - tests/cli_test.cpp
-- [[out_6]] - code - tests/cli_test.cpp
+- [[out_7]] - code - tests/cli_test.cpp
 - [[run()_5]] - code - tests/cli_test.cpp
-- [[size_t_44]] - code
-- [[string_view_24]] - code
+- [[size_t_42]] - code
+- [[string_view_23]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_92]] - code
+- [[vector_98]] - code
 
 ## Live Query (requires Dataview plugin)
 

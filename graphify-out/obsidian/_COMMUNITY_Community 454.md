@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 454
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_29]] - code
-- [[coverage()_1]] - code - src/scan/compare.cpp
-- [[read_out()]] - code - src/scan/compare.cpp
-- [[span_38]] - code
+- [[SurfaceGolden]] - code
+- [[TEST()_43]] - code - tests/surface_golden_test.cpp
+- [[TheSurfaceOfEveryExampleIsWhatItWasBeforeStepOne]] - code
+- [[string_122]] - code
+- [[surface_hash()]] - code - tests/surface_golden_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 395]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 196]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[coverage()_1]] - degree 5, connects to 4 communities
-- [[read_out()]] - degree 4, connects to 2 communities
+- [[surface_hash()]] - degree 4, connects to 2 communities
+- [[TEST()_43]] - degree 4, connects to 1 community
+- [[string_122]] - degree 2, connects to 1 community

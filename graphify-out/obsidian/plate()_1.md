@@ -105,11 +105,11 @@ void plate(Bench& b) {
 - [[Bench]] - `references` [EXTRACTED]
 - [[bytes_of()_1]] - `calls` [EXTRACTED]
 - [[gpu_line()]] - `calls` [EXTRACTED]
-- [[main()_11]] - `calls` [EXTRACTED]
+- [[main()_13]] - `calls` [EXTRACTED]
 - [[megabytes()_2]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[plane_of()]] - `calls` [EXTRACTED]
-- [[since()_5]] - `calls` [EXTRACTED]
+- [[since()_7]] - `calls` [EXTRACTED]
 - [[surface_paths.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_398

@@ -21,7 +21,7 @@ tags:
 > within `delta`. For a query point `p`, `d_up(p)` is the smallest distance to a kept sample plus
 > `delta`. This is a rigorous upper bound on the true distance, and it is within `h + delta` of it.
 
-Open in VS Code: [docs/specs/C1.md:87](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C1.md:87)
+Open in VS Code: [docs/specs/C1.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C1.md:108)
 <!-- context:end -->
 
 ## Connections

@@ -31,7 +31,7 @@ fg::io::TriangleMesh scan_of(const Part& part, double cell) {
 
 ## Connections
 - [[Part_5]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [EXTRACTED]
+- [[TEST()_38]] - `calls` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
 - [[scan_test.cpp]] - `contains` [EXTRACTED]
 

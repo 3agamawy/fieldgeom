@@ -35,18 +35,18 @@ struct ShortArc {
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[Link]] - `references` [EXTRACTED]
+- [[Link_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[axis_4]] - `defines` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[box_19]] - `defines` [EXTRACTED]
+- [[box_16]] - `defines` [EXTRACTED]
 - [[centre_7]] - `defines` [EXTRACTED]
-- [[from_10]] - `defines` [EXTRACTED]
+- [[from_9]] - `defines` [EXTRACTED]
 - [[off_7]] - `defines` [EXTRACTED]
 - [[on_stand_in()]] - `references` [EXTRACTED]
 - [[radius_11]] - `defines` [EXTRACTED]
 - [[short_arc()]] - `references` [EXTRACTED]
-- [[to_7]] - `defines` [EXTRACTED]
+- [[to_8]] - `defines` [EXTRACTED]
 - [[to_stand_in()]] - `references` [EXTRACTED]
 - [[turn_6]] - `defines` [EXTRACTED]
 

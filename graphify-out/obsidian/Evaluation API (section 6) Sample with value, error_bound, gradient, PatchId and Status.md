@@ -18,7 +18,7 @@ tags:
 > - **Cross-sections.** The engine evaluates the field on a grid in the section plane and sends
 >   value, error bound and patch id per sample. The browser maps them to colours.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1481](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1481)
+Open in VS Code: [docs/ARCHITECTURE.md:1529](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1529)
 <!-- context:end -->
 
 ## Connections

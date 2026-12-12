@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "src/dfm/dfm.cpp"
 type: "code"
-community: "Community 17"
-location: "L42"
+community: "Community 211"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_211
 ---
 
 # first
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:42)
+in [[dfm.cpp]] · [src/dfm/dfm.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/dfm/dfm.cpp:52)
 
 ```cpp
-  // The edges of the face that are within reach: Scratch::uses[first .. first+count), positions
-  // in PFace::trim.
-  std::uint32_t first = 0;
+  bool met = false;     // the surface is within `hit` of the place at t, or was passed there
+  bool unsure = false;  // too many steps, or the field had no answer: counted as met
+  double first = 0.0;   // how far the line's first place is from the surface, on the side asked
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Stop]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_211

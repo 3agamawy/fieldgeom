@@ -23,9 +23,9 @@ bool same(const Interval& a, const Interval& b) { return a.lo() == b.lo() && a.h
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[Leaf_14]] - `references` [EXTRACTED]
-- [[hi_23]] - `calls` [EXTRACTED]
-- [[lo_24]] - `calls` [EXTRACTED]
+- [[Leaf_16]] - `references` [EXTRACTED]
+- [[hi_20]] - `calls` [EXTRACTED]
+- [[lo_21]] - `calls` [EXTRACTED]
 - [[same()_4]] - `calls` [EXTRACTED]
 - [[same_piece()]] - `calls` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]

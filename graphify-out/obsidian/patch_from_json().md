@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 57"
+community: "Community 100"
 location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_100
 ---
 
 # patch_from_json()
@@ -44,9 +44,9 @@ std::optional<eval::PatchId> patch_from_json(const JsonValue& value) {
 ## Connections
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[optional_4]] - `references` [EXTRACTED]
+- [[optional_1]] - `references` [EXTRACTED]
 - [[patch_from_text()]] - `calls` [INFERRED]
 - [[role_name()]] - `calls` [INFERRED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_100

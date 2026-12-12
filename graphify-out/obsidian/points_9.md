@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/witness.cpp"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 14"
-location: "L32"
+community: "Community 138"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_138
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.cpp]] · [src/view/witness.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:32)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:98)
 
 ```cpp
-  std::vector<Witness> points;
+  std::vector<Witness> points;  // in the order of their cells
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Made]] - `defines` [EXTRACTED]
+- [[WitnessCache]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_138

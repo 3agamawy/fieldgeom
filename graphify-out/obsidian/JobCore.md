@@ -101,9 +101,9 @@ struct Job::Core : JobContext {
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[failure]] - `defines` [EXTRACTED]
 - [[mutex_16]] - `defines` [EXTRACTED]
-- [[mutex_7]] - `references` [EXTRACTED]
+- [[mutex_6]] - `references` [EXTRACTED]
 - [[progress_1]] - `defines` [EXTRACTED]
-- [[string_120]] - `references` [EXTRACTED]
+- [[string_128]] - `references` [EXTRACTED]
 - [[thread_4]] - `defines` [EXTRACTED]
 - [[thread_2]] - `references` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/dfm/dfm.h"
 type: "code"
-community: "Community 433"
-location: "L97"
+community: "Community 409"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_433
+  - community/Community_409
 ---
 
 # least
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:97)
+in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:64)
 
 ```cpp
-  PatchId opposite;    // at the thinnest place
-  double least = 0.0;  // the thinnest place found on the face
+  // least <= the true least distance between the two bodies <= most. Apart and Touching only.
+  double least = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ThinWall]] - `defines` [EXTRACTED]
+- [[Clearance]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_433
+#graphify/code #graphify/EXTRACTED #community/Community_409

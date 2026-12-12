@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 88"
+community: "Community 53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_53
 ---
 
 # shared_ptr
@@ -17,29 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Chosen()]] - `references` [EXTRACTED]
-- [[Asked]] - `references` [EXTRACTED]
-- [[Chosen]] - `references` [EXTRACTED]
-- [[DesignEvaluator]] - `references` [EXTRACTED]
-- [[DfmJobImpl]] - `references` [EXTRACTED]
-- [[DirectJobImpl]] - `references` [EXTRACTED]
-- [[DirectJoboccupancy()]] - `references` [EXTRACTED]
-- [[Enginedfm()]] - `references` [EXTRACTED]
-- [[Engineevaluate()]] - `references` [EXTRACTED]
-- [[Engineforget()]] - `references` [EXTRACTED]
-- [[Enginescan()]] - `references` [EXTRACTED]
-- [[Enginesurface()]] - `references` [EXTRACTED]
-- [[Engineview_direct()]] - `references` [EXTRACTED]
-- [[Enginewitnesses()]] - `references` [EXTRACTED]
-- [[EvalJobImpl]] - `references` [EXTRACTED]
-- [[LoadJobImpl]] - `references` [EXTRACTED]
-- [[LoadJobscene()]] - `references` [EXTRACTED]
-- [[ScanJobImpl]] - `references` [EXTRACTED]
-- [[ScanJobpoints()]] - `references` [EXTRACTED]
-- [[SimulateJobImpl]] - `references` [EXTRACTED]
-- [[SurfaceJobImpl]] - `references` [EXTRACTED]
-- [[SurfaceJobpicture()]] - `references` [EXTRACTED]
-- [[WitnessJobImpl]] - `references` [EXTRACTED]
-- [[WitnessJobcache()]] - `references` [EXTRACTED]
+- [[Report]] - `references` [EXTRACTED]
+- [[features_json()]] - `references` [EXTRACTED]
+- [[report_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_53

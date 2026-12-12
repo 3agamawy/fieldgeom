@@ -1,12 +1,12 @@
 ---
-source_file: "tests/recognise_test.cpp"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 275"
-location: "L59"
+community: "Community 278"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_278
 ---
 
 # radius
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise_test.cpp]] · [tests/recognise_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:59)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:62)
 
 ```cpp
-  double radius;     // at `from`
+  double radius = 0.0;                      // now
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Made_1]] - `defines` [EXTRACTED]
+- [[EditedRound]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_275
+#graphify/code #graphify/EXTRACTED #community/Community_278

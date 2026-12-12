@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 292"
-location: "L46"
+location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -51,34 +51,34 @@ tags:
 > | #25 | Viewer and service surface for the engine controls that exist: sizes, features with their state, undo and redo, the provenance record, the fingerprint check, datums and notes | built, 2026-12-11: marks 131 to 134 |
 > | #26 | Warm re-evaluation in place when a parameter changes | built, 2026-12-11: marks 135 to 137. A change of sizes through the service took 0.0011 s against 0.053 s for the same file opened cold |
 > | #27 | A "dirty, re-check needed" mark on earlier results after an edit | built, 2026-12-11: marks 138 to 141 pass. A result stays marked after an undo (U50) |
-> | **Phase 2** | **Cuts, and CAM for the shop floor** | **planned** |
-> | #31 | Stock state during sweeps and cuts, with exact against lower-bound status kept honest | planned (U56). Built today: the status of every answer for parts. How the stock is held is written, not built |
-> | #32 | Frames of several bodies: explicit transforms and precision rules from machine zero to the tool | planned (U56). Built today: the local-frame guard for one part (#2) |
-> | C1 | Cusp test and the tool-sweep tests | planned. The spec is written |
-> | C2 | Guaranteed interval culling for tool sweeps, 500,000 cutter locations | planned |
-> | #33 | GPU memory and time limits: large parts and heavy sweeps are tiled or fall back, and say so | planned (U56). Built today: a part that does not fit is answered on the processor, and the page says so |
-> | C3 | Cut playback, 3-axis and 3+2 | planned |
-> | #13 | Calibrated tool twin with two envelopes | planned. Built today: tools as sets of balls, in simulations |
-> | #14 | G-code certifier before cycle start | planned |
-> | C4 | Simple toolpath generators | planned |
-> | #15 | Cutter offsets by support functions | planned |
-> | #16 | Integrals with bounds, and cutter engagement from 1D rays and arcs | planned. Named again by the owner on 2026-12-11 (U56) |
-> | #17 | Tools that do not spin, and force per flute | planned |
-> | #29 | A trigonometry of the engine's own: the same bits and the same fingerprint on every operating system | planned (U55). Today: 2 of 32 stored results have bits of their own on Linux |
-> | #30 | One panel for both kinds of part: an imported part lists the sizes of its recognised features as a design does | planned (U55). Built today: named sizes on a design, and resize, move and remove on an import, in two panels |
-> | Gate G1 | Thesis check: the GPU against the processor at equal error | planned |
+> | **Phase 2** | **Cuts, and CAM for the shop floor** | **started on 2026-12-11 on the owner's order (U57). Milestone 1 of 4 is built: marks 146 to 167, accepted by the owner on 2026-12-11 (U59). Milestone 2 is started** |
+> | #31 | Stock state during sweeps and cuts, with exact against lower-bound status kept honest | built, 2026-12-11 (milestone 1): marks 153 to 158 pass. The stock is a starting shape minus its sweeps, with a state after every move. In the air an answer is exact only with a witness |
+> | #32 | Frames of several bodies: explicit transforms and precision rules from machine zero to the tool | built, 2026-12-11 (milestone 1): marks 159 to 163 pass. A setup 1,000,000 mm from machine zero, turned and tilted, gives the answers of the one at machine zero within its bounds. Mixed frames are refused by name |
+> | #33 | Limits of memory and time: large parts and heavy sweeps are tiled or fall back, and say so | built as a layer over any evaluator, 2026-12-11 (milestone 1): marks 164 to 167 pass, with a stand-in for the GPU. Not wired into the service, and no sweep runs on the GPU before C2 |
+> | C1 | Cusp test and the tool-sweep tests | built, 2026-12-11 (milestone 1): marks 146 to 152 pass on the float64 reference. The cusp height is enclosed with a half-width of 4.7e-10 mm. The mark for the GPU moves to C2 |
+> | C2 | Guaranteed interval culling for tool sweeps, 500,000 cutter locations | started, 2026-12-11: milestone 2. Marks 168 to 175, accepted by the owner as written (U59), in [[C2\|specs/C2.md]]. Nothing of it is measured yet |
+> | #34 | Requirements as code: a design carries its requirements, and one call of the engine answers each with yes, no or cannot say | planned: first in milestone 3 (U58). Built today: the checks of #11, many versions of a design in one call, and limits answered only where proven |
+> | #21, first part | Derivatives of a check by each named size, carried forward through the tree | planned: milestone 3, after #34 (U58). Moved up from Phase 4. Built today: the gradient in space on every answer. No derivative by a size |
+> | #35 | Fillet, chamfer and shell as exact features of a design | planned: milestone 3 (U58). A slice of M7 moved up. Built today: rounded shapes by `offset`, which are bound-only in most places and slow |
+> | #20, second part | An authoring vocabulary in the style language models write most, over the same shape file | planned: milestone 3, after #35 (U58). Moved up from Phase 3. Built today: `shapes.py` (#20, first part) |
+> | C3 | Cut playback, 3-axis and 3+2 | planned: milestone 3. The spec with draft marks is written ([[C3\|specs/C3.md]]). B10 was answered on 2026-12-11, and the first G-code is that of the Mazatrol 640M control (U59) |
+> | C4 | Simple toolpath generators | planned: milestone 3 |
+> | #15 | Cutter offsets by support functions | planned: milestone 3 |
+> | #16 | Integrals with bounds, and cutter engagement from 1D rays and arcs | planned: milestone 3. Named again by the owner on 2026-12-11 (U56) |
+> | #29 | A trigonometry of the engine's own: the same bits and the same fingerprint on every operating system | planned: milestone 3 (U55). Today: 2 of 32 stored results have bits of their own on Linux |
+> | #30 | One panel for both kinds of part: an imported part lists the sizes of its recognised features as a design does | planned: milestone 3 (U55). Built today: named sizes on a design, and resize, move and remove on an import, in two panels |
+> | Gate G1 | Thesis check: the GPU against the processor at equal error | planned. The work stops and reports before milestone 4, where the owner confirms the gate (U57) |
+> | #13 | Calibrated tool twin with two envelopes | planned: milestone 4, late in the phase by the owner's word (U57). Built today: nominal tools whose numbers are intervals and whose stages name their zone, so that a measured tool is the same thing with wider intervals |
+> | #14 | G-code certifier before cycle start | planned: milestone 4 |
+> | #17 | Tools that do not spin, and force per flute | planned. Not named in the owner's order of milestones: it stands after #14 |
 > | **Phase 3** | **Deeper engine** | **planned** |
 > | M4 | Continuous 5-axis swept volumes | planned |
 > | #18 | Interval gradients | planned. Built today: value ranges over boxes |
 > | #19 | Exact distance through Boolean cuts | planned. Built today: exact for designs without offsets, by a table of faces and edges |
-> | M5 | Curve tracing as field intersection, and 3D constant engagement | planned |
-> | M6 | Accessibility and sequencing | planned |
-> | M7 | CAD modelling layer | planned. Built today: the feature layer of P2 |
-> | #20, the rest | Python authoring layer: sub-assemblies, constraints, bindings to processes | planned. Its first part runs in Phase 1, after #5 |
 >
-> *… 13 more lines in the source.*
+> *… 18 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:46](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:46)
+Open in VS Code: [docs/ROADMAP.md:56](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:56)
 <!-- context:end -->
 
 ## Connections

@@ -30,6 +30,6 @@ std::string number(double v, double per_unit) {
 
 ## Connections
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

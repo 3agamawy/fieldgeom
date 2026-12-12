@@ -19,8 +19,9 @@ in [[compile.cpp]] · [src/compile/compile.cpp:141](vscode://file/C:/Users/3agam
 ```cpp
 class Lowering {
  public:
-  Lowering(const Graph& g, const Resources& resources, Program& out, std::vector<Diagnostic>& d)
-      : g_(g), resources_(resources), out_(out), diagnostics_(d) {
+  Lowering(const Graph& g, const Resources& resources, const Sweeps& sweeps, Program& out,
+           std::vector<Diagnostic>& d)
+      : g_(g), resources_(resources), sweeps_(sweeps), out_(out), diagnostics_(d) {
     out_.instances.push_back({});
     instance_index_.emplace(std::vector<NodeId>{}, 0U);
   }
@@ -94,11 +95,10 @@ class Lowering {
         out_.tape.push_back({Op::Offset, a.at, 0, world});
         return {static_cast<std::uint32_t>(out_.tape.size() - 1), box};
       }
-      case Kind::Profile2D:
-      case Kind::Revolve:
       case Kind::Sweep:
+        return sweep(n, ctx);
 ```
-*… 211 more lines: [src/compile/compile.cpp:141-431](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:141)*
+*… 249 more lines: [src/compile/compile.cpp:141-469](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:141)*
 <!-- context:end -->
 
 ## Connections
@@ -113,6 +113,7 @@ class Lowering {
 - [[dot-primitive()]] - `method` [EXTRACTED]
 - [[dot-push()_2]] - `method` [EXTRACTED]
 - [[dot-sizes()]] - `method` [EXTRACTED]
+- [[dot-sweep()]] - `method` [EXTRACTED]
 - [[dot-transform_of()]] - `method` [EXTRACTED]
 - [[dot-world_box()]] - `method` [EXTRACTED]
 - [[Diagnostic]] - `references` [EXTRACTED]
@@ -120,10 +121,11 @@ class Lowering {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Resources]] - `references` [EXTRACTED]
+- [[Sweeps_1]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[instance_index_]] - `defines` [EXTRACTED]
-- [[map_9]] - `references` [EXTRACTED]
-- [[uint32_t_60]] - `references` [EXTRACTED]
-- [[vector_84]] - `references` [EXTRACTED]
+- [[map_8]] - `references` [EXTRACTED]
+- [[uint32_t_59]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

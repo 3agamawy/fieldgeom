@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "src/mesh/elements.cpp"
 type: "code"
-community: "Community 265"
-location: "L66"
+community: "Community 28"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_28
 ---
 
 # at()
@@ -14,17 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:66)
+in [[elements.cpp]] · [src/mesh/elements.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.cpp:13)
 
 ```cpp
-inline Sample at(const Case& c, Vec3 p) { return fg::prim::eval(c.shape, c.k, IVec3(p)); }
+double& at(Vec3& v, int k) { return k == 0 ? v.x : k == 1 ? v.y : v.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `references` [EXTRACTED]
-- [[Sample_24]] - `references` [EXTRACTED]
+- [[dot-see()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[prim_support.h]] - `contains` [EXTRACTED]
+- [[elements.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_28

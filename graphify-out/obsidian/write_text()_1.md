@@ -85,7 +85,7 @@ void write_text(const api::DfmReport& r, std::string& out) {
 - [[fgchecks.cpp]] - `contains` [EXTRACTED]
 - [[percent()]] - `calls` [EXTRACTED]
 - [[point_text()]] - `calls` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
+- [[string_111]] - `references` [EXTRACTED]
 - [[text_of()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_405

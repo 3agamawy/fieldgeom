@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/view/witness.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 14"
-location: "L87"
+community: "Community 195"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_195
 ---
 
 # most
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.h]] · [include/fieldgeom/view/witness.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:87)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:59)
 
 ```cpp
-  double tolerance = 0.0;          // how far a witness may be from the surface, mm. 0: spacing / 64
-  double within_mm = 0.0;          // eval::EvalOptions::within_mm
-  std::uint64_t most = 4'000'000;  // cells
+  std::size_t other_bits = 0;  // where leaving out the shapes that do not matter changes the value
+  double most = 0.0;           // the largest bound of an exact answer
 ```
 <!-- context:end -->
 
 ## Connections
-- [[WitnessOptions]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_195

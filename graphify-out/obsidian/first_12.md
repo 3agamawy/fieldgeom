@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/view/direct.h"
 type: "code"
-community: "Community 269"
-location: "L119"
+community: "Community 386"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Community_386
 ---
 
 # first
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:119)
+in [[direct.h]] · [include/fieldgeom/view/direct.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:49)
 
 ```cpp
-  std::uint32_t first;  // its boundary, in PartsT::uses
+  double side = 0.0;  // of a coarse cell, mm
+  Cell first;         // the coarse cell at the corner of the grid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceT]] - `defines` [EXTRACTED]
+- [[Occupancy]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_269
+#graphify/code #graphify/EXTRACTED #community/Community_386

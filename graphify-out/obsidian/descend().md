@@ -110,12 +110,12 @@ bool descend(const compile::Program& program, const eval::Evaluator& evaluator, 
 - [[Program]] - `references` [EXTRACTED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
 - [[cells.cpp]] - `contains` [EXTRACTED]
-- [[refill()_1]] - `calls` [EXTRACTED]
-- [[span_23]] - `references` [EXTRACTED]
+- [[refill()]] - `calls` [EXTRACTED]
+- [[span_25]] - `references` [EXTRACTED]
 - [[surface_cells()]] - `calls` [EXTRACTED]
 - [[touch()_1]] - `calls` [INFERRED]
 - [[touches_any()]] - `calls` [EXTRACTED]
 - [[uint32_t_50]] - `references` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[uint64_t_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

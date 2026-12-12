@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 342"
+community: "Community 25"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_25
 ---
 
 # step_of()
@@ -48,8 +48,8 @@ f::Step step_of(const Shape& s, const double* centre) {
 
 ## Connections
 - [[dot-leaf()_2]] - `calls` [EXTRACTED]
-- [[Shape_18]] - `references` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/Community_25

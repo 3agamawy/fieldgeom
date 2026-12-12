@@ -23,8 +23,8 @@ Where its members come from:
 - [[tolerance_9]] - code - include/fieldgeom/dfm/dfm.h
 - [[tool_radius_1]] - code - include/fieldgeom/dfm/dfm.h
 - [[tool_way]] - code - include/fieldgeom/dfm/dfm.h
-- [[uint64_t_51]] - code
-- [[vector_118]] - code
+- [[uint64_t_54]] - code
+- [[vector_128]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,5 +47,5 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Corners]] - degree 11, connects to 4 communities
 - [[ClearanceOptions]] - degree 6, connects to 3 communities
-- [[uint64_t_51]] - degree 5, connects to 3 communities
-- [[vector_118]] - degree 3, connects to 2 communities
+- [[uint64_t_54]] - degree 5, connects to 3 communities
+- [[vector_128]] - degree 3, connects to 2 communities

@@ -34,7 +34,7 @@ in [[shape.cpp]] · [src/graph/shape.cpp:442](vscode://file/C:/Users/3agamawy/fi
 - [[dot-feature()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_2]] - `method` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

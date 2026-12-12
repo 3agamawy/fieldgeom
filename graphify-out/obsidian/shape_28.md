@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 69"
-location: "L288"
+community: "Community 81"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_81
 ---
 
 # shape
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:288](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:288)
+in [[prim_support.h]] · [tests/prim_support.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:30)
 
 ```cpp
-  fg::graph::Shape shape;
+  Shape shape;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_2]] - `defines` [EXTRACTED]
+- [[Case]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_81

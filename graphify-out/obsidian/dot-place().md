@@ -59,14 +59,14 @@ bool Simulator::place(const Scene& scene, const Frame3& at, std::uint32_t what,
 ## Connections
 - [[dot-simulate()_1]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Scene_22]] - `references` [EXTRACTED]
+- [[Scene_23]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
 - [[Stands]] - `references` [EXTRACTED]
 - [[compose()]] - `calls` [INFERRED]
 - [[frame_of()_2]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
 - [[string_86]] - `references` [EXTRACTED]
-- [[uint32_t_67]] - `references` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[uint32_t_66]] - `references` [EXTRACTED]
+- [[vector_103]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_309

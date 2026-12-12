@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 229"
+community: "Community 84"
 location: "L165"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_229
+  - community/Community_84
 ---
 
 # Weaker than asked, and not built
@@ -30,4 +30,4 @@ Open in VS Code: [docs/reports/P2.md:166](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_229
+#graphify/document #graphify/EXTRACTED #community/Community_84

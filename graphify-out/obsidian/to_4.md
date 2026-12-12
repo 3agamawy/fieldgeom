@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/recognise.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 258"
-location: "L81"
+community: "Community 253"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_253
 ---
 
 # to
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[recognise.h]] · [include/fieldgeom/feature/recognise.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/recognise.h:81)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:502](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:502)
 
 ```cpp
-  Vec3 to;
+  V to;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoundFeature]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_253

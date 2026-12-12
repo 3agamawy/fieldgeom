@@ -14,72 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
-> **12. Engine API, jobs, commands and the project model**
->
-> This section is what "product-ready from day one" means in code. It is introduced in P1 and P2 in
-> its smallest useful form, so that the command-line tool and the tests are already clients of it,
-> and grows as each phase needs.
->
-> **12.1 The facade**
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 10. Queries
 > ```cpp
-> namespace fg::api {
+> namespace fg::query {
 >
-> struct ApiVersion { std::uint16_t major, minor, patch; };   // a major change may break clients
+> struct Enclosure { double lo, hi; };
 >
-> class Engine {                       // owns the backend, the job system and the plugin registry
->  public:
->   static std::unique_ptr<Engine> create(const EngineConfig&);   // threads, backend, memory limit, seed
->   ApiVersion version() const;
->   BackendInfo backend() const;
->   std::unique_ptr<Project> new_project();
->   std::unique_ptr<Project> open_project(ByteSource&);
->   ImporterRegistry& importers();
->   ExporterRegistry& exporters();
-> };
+> struct Closest { Vec3 point; double distance, error_bound; eval::PatchId patch;
+>                  ElementRef element;                 // face interior, edge or vertex, with its index
+>                  eval::Status status; };
+> Closest closest_point(const Scene&, const Vec3& p, const ClosestOptions&);
 >
-> class Project {                      // one document: a history of immutable revisions
->  public:
->   RevisionId head() const;
->   const project::State& state(RevisionId) const;     // a snapshot that never changes
->   CommandResult apply(const Command&);                // the only way to change a project
->   bool undo();
->   bool redo();
->   std::span<const HistoryEntry> history() const;
->   std::unique_ptr<Job> start(const JobRequest&);      // import, build cache, slice, mesh, report ...
->   void save(ByteSink&, RevisionId) const;             // deterministic bytes
-> };
+> struct Hit { bool hit; double t, error_bound; Vec3 point, normal; eval::PatchId patch; eval::Status status; };
+> Hit ray_cast(const Scene&, const Ray&, double t_max);                  // also the basis of picking
+> Hit sphere_cast(const Scene&, const Ray&, double radius, double t_max);
 >
-> }  // namespace fg::api
+> struct SliceRequest { Frame3 plane; double width, height; std::uint32_t nx, ny; };
+> void slice(const Scene&, const SliceRequest&, std::span<eval::Sample> out);   // cross-section views
+>
+> void deviation(const Scene& reference, std::span<const Vec3> points,
+>                std::span<eval::Sample> out);         // e.g. STL vertices against the STEP-derived field
+>
+> struct Clearance { Enclosure distance; eval::PatchId nearest; };
+> Clearance clearance(const Scene& moving, const Scene& fixed);    // lo > 0 means certainly no collision
+>
+> struct Engagement { Enclosure volume_mm3; EngagementMap on_tool_surface; };
+> Engagement engagement(const Scene& stock, const sweep::ToolProfile&, const sweep::Motion&);
+>
+> struct MassProperties { Enclosure volume; std::array<Enclosure, 3> centroid; std::array<Enclosure, 6> inertia; };
+> MassProperties mass_properties(const Scene&, double tolerance);
+>
+> }  // namespace fg::query
 > ```
->
-> - **No global state.** Two `Engine` objects in one process do not know about each other. The seed
->   for anything random is in `EngineConfig`.
-> - **One facade, three faces.** The C++ API is this facade. The Python module wraps it. The service
->   exposes it over HTTP. A feature that exists in one exists in all three, because there is one
->   implementation.
-> - **Versioned.** The facade, the service protocol and the file format each carry a version number.
->   A client states the version it was built for and is refused clearly when it is too old or too
->   new.
->
-> **12.2 Jobs**
->
-> Anything that can take longer than a frame runs as a job: importing a file, building a cache,
-> extracting a mesh, a large batch of probes.
->
-> ```cpp
-> enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
->
-> struct JobProgress { JobState state; std::string stage; double fraction; };   // fraction < 0: unknown
->
-> class Job {
->  public:
-> ```
->
-> *… 169 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:1187](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1187)
+Open in VS Code: [docs/ARCHITECTURE.md:1186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1186)
 <!-- context:end -->
 
 ## Connections

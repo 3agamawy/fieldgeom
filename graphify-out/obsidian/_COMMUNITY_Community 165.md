@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 165
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[1. Face ID and tool-role provenance record]] - document - docs/ROADMAP.md
 - [[2. Local-frame float32 precision guard]] - document - docs/ROADMAP.md
 - [[20, first part. Shapes written in Python_1]] - document - docs/ROADMAP.md
+- [[3. Directed rounding behind a trait, and Linux CI]] - document - docs/ROADMAP.md
 - [[4. Seam-free, coordinate-invariant canonical primitives]] - document - docs/ROADMAP.md
 - [[5. `.shape.json` frozen as a flat, versioned wire format]] - document - docs/ROADMAP.md
 - [[6. Field certification apart from process data and trajectory kinematics]] - document - docs/ROADMAP.md
@@ -41,8 +42,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 292]]
 
 ## Top bridge nodes
-- [[Phase 1 STEP in, distance-field engine, see it]] - degree 19, connects to 2 communities
+- [[Phase 1 STEP in, distance-field engine, see it]] - degree 19, connects to 1 community
+- [[3. Directed rounding behind a trait, and Linux CI]] - degree 2, connects to 1 community

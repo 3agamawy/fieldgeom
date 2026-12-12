@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 4"
 location: "L39"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_322
+  - community/Community_4
 ---
 
 # .lo()
@@ -29,7 +29,8 @@ tags:
 - [[dot-on()]] - `calls` [INFERRED]
 - [[dot-one_root()]] - `calls` [INFERRED]
 - [[dot-one_side()]] - `calls` [INFERRED]
-- [[dot-range()_4]] - `calls` [INFERRED]
+- [[dot-range()_5]] - `calls` [INFERRED]
+- [[dot-sampled()]] - `calls` [INFERRED]
 - [[dot-see()]] - `calls` [INFERRED]
 - [[dot-side()_1]] - `calls` [INFERRED]
 - [[dot-solve()]] - `calls` [INFERRED]
@@ -37,8 +38,11 @@ tags:
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[FaceSeton_crossing_surface()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
-- [[TEST()_9]] - `calls` [INFERRED]
-- [[TEST()_49]] - `calls` [INFERRED]
+- [[Sweptover()]] - `calls` [INFERRED]
+- [[Sweptplain()]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_53]] - `calls` [INFERRED]
+- [[TEST()_31]] - `calls` [INFERRED]
 - [[above()]] - `calls` [INFERRED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[arc_between()]] - `calls` [INFERRED]
@@ -46,24 +50,30 @@ tags:
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[cross_pieces()]] - `calls` [INFERRED]
 - [[crossings()_2]] - `calls` [INFERRED]
+- [[cusp()]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[ends()]] - `calls` [INFERRED]
 - [[expect_bricks()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
+- [[extent_of()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
+- [[feed()]] - `calls` [INFERRED]
+- [[finite()_2]] - `calls` [INFERRED]
 - [[follow_ray()]] - `calls` [INFERRED]
-- [[foot()_3]] - `calls` [INFERRED]
+- [[foot()_4]] - `calls` [INFERRED]
+- [[highest_point()]] - `calls` [INFERRED]
 - [[hold()]] - `calls` [INFERRED]
 - [[hull()_1]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()_1]] - `calls` [INFERRED]
-- [[is()]] - `calls` [INFERRED]
+- [[is()_1]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
 - [[least()_3]] - `calls` [INFERRED]
-- [[make_stretch()_1]] - `calls` [INFERRED]
-- [[nearest()_2]] - `calls` [INFERRED]
-- [[nearest_on()_2]] - `calls` [INFERRED]
+- [[level()]] - `calls` [INFERRED]
+- [[make_stretch()]] - `calls` [INFERRED]
+- [[nearest()_1]] - `calls` [INFERRED]
+- [[nearest_on()_1]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
@@ -74,6 +84,7 @@ tags:
 - [[point_at()_2]] - `calls` [INFERRED]
 - [[positive()]] - `calls` [INFERRED]
 - [[possibly_less()]] - `calls` [INFERRED]
+- [[problem_of()]] - `calls` [INFERRED]
 - [[quadratic()_1]] - `calls` [INFERRED]
 - [[ray_cast()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
@@ -82,10 +93,12 @@ tags:
 - [[side_by_nearest()]] - `calls` [INFERRED]
 - [[sign_of()_1]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [INFERRED]
+- [[stage_distance()]] - `calls` [INFERRED]
 - [[stretch_box()]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
+- [[zero()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_322
+#graphify/code #graphify/INFERRED #community/Community_4

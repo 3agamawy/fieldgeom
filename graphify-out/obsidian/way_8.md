@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/dfm/dfm.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 426"
-location: "L165"
+community: "Community 6"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_426
+  - community/Community_6
 ---
 
 # way
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.h]] · [include/fieldgeom/dfm/dfm.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/dfm/dfm.h:165)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:70)
 
 ```cpp
-  Vec3 way;
+  IVec3 way;  // the way the curve runs at the nearest point. Not a unit vector
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Reach_1]] - `defines` [EXTRACTED]
+- [[PieceTangent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_426
+#graphify/code #graphify/EXTRACTED #community/Community_6

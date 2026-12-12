@@ -30,7 +30,7 @@ query::Curvature curvature(const Scene& scene, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[Scene_30]] - `references` [EXTRACTED]
+- [[Scene_31]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[apichecks.cpp]] - `contains` [EXTRACTED]
 - [[curvature()]] - `calls` [EXTRACTED]

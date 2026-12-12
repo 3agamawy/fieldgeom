@@ -17,9 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-at()_6]] - `references` [EXTRACTED]
-- [[dot-label()_3]] - `references` [EXTRACTED]
-- [[dot-size()_3]] - `references` [EXTRACTED]
-- [[History]] - `references` [EXTRACTED]
+- [[Documentat()]] - `references` [EXTRACTED]
+- [[Documentlabel()]] - `references` [EXTRACTED]
+- [[Documentsize()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_267

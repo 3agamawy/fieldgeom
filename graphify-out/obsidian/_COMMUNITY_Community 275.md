@@ -14,9 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ambiguous_1]] - code - include/fieldgeom/feature/recognise.h
+- [[Ambiguous_2]] - code - include/fieldgeom/feature/recognise.h
 - [[Boss]] - code - include/fieldgeom/feature/recognise.h
-- [[Cone_2]] - code - include/fieldgeom/feature/recognise.h
+- [[Cone_3]] - code - include/fieldgeom/feature/recognise.h
 - [[Countersink]] - code - include/fieldgeom/feature/recognise.h
 - [[Hole_1]] - code - include/fieldgeom/feature/recognise.h
 - [[Made_1]] - code - tests/recognise_test.cpp
@@ -27,15 +27,15 @@ Where its members come from:
 - [[Seat]] - code - include/fieldgeom/feature/recognise.h
 - [[Unsupported_2]] - code - include/fieldgeom/feature/recognise.h
 - [[faces_12]] - code - tests/recognise_test.cpp
-- [[kind_26]] - code - tests/recognise_test.cpp
-- [[radius_5]] - code - tests/recognise_test.cpp
+- [[kind_25]] - code - tests/recognise_test.cpp
+- [[radius_4]] - code - tests/recognise_test.cpp
 - [[radius_to_1]] - code - tests/recognise_test.cpp
-- [[size_t_41]] - code
+- [[size_t_40]] - code
 - [[state_10]] - code - tests/recognise_test.cpp
 - [[through_2]] - code - tests/recognise_test.cpp
 - [[what_2]] - code - tests/recognise_test.cpp
-- [[x_12]] - code - tests/recognise_test.cpp
-- [[y_9]] - code - tests/recognise_test.cpp
+- [[x_13]] - code - tests/recognise_test.cpp
+- [[y_10]] - code - tests/recognise_test.cpp
 - [[z_from]] - code - tests/recognise_test.cpp
 - [[z_to]] - code - tests/recognise_test.cpp
 
@@ -47,10 +47,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 258]]
 - 2 edges to [[_COMMUNITY_Community 306]]
+- 2 edges to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 353]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes

@@ -59,7 +59,7 @@ bool prepare(const std::string& file, std::size_t runs, unsigned threads, Case& 
 - [[compare()_4]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[passes()]] - `calls` [EXTRACTED]
-- [[size_t_61]] - `references` [EXTRACTED]
-- [[string_129]] - `references` [EXTRACTED]
+- [[size_t_63]] - `references` [EXTRACTED]
+- [[string_135]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

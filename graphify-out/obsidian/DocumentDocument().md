@@ -25,8 +25,8 @@ Document::Document(std::shared_ptr<const Scene> scene) : history_(shape_of(scene
 <!-- context:end -->
 
 ## Connections
-- [[Scene_27]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
 - [[document.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_35]] - `references` [EXTRACTED]
+- [[shared_ptr_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_378

@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/spans.cpp"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 249"
-location: "L23"
+community: "Community 291"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_291
 ---
 
 # .add()
@@ -14,27 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spans.cpp]] · [src/view/spans.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/spans.cpp:23)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:140](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:140)
 
-```cpp
-  void add(double from, double to) {
-    if (!(from < to)) return;
-    if (n > 0 && from <= b[n - 1]) {
-      b[n - 1] = std::max(b[n - 1], to);
+```text
+  __device__ void add(float l, float h, int s) {
+    if (l > best) {
       return;
     }
-    if (n == kMost) {
-      sure = false;
-      return;
+    if (count == kPlaces) {
+      int kept = 0;
+      for (int i = 0; i < count; ++i) {
+        if (!(lo[i] > best)) {
+          lo[kept] = lo[i];
+          hi[kept] = hi[i];
+          side[kept++] = side[i];
+        }
+      }
+      count = kept;
+      if (count == kPlaces) {  // join the new one to the last
+        lo[count - 1] = fminf(lo[count - 1], l);
+        hi[count - 1] = fminf(hi[count - 1], h);
+        side[count - 1] = side[count - 1] == s ? s : 0;
+        return;
+      }
     }
-    a[n] = from;
-    b[n] = to;
-    ++n;
+    lo[count] = l;
+    hi[count] = h;
+    side[count++] = s;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Set]] - `method` [EXTRACTED]
+- [[State]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_291

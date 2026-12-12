@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 28"
-location: "L304"
+community: "Community 345"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_345
 ---
 
 # from
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:304](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:304)
+in [[direct.cpp]] · [src/view/direct.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/direct.cpp:126)
 
 ```cpp
-    double from, to;
+  double from = 0.0;  // where the ray enters the side of the cut that is kept
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_6]] - `defines` [EXTRACTED]
+- [[Walker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_345

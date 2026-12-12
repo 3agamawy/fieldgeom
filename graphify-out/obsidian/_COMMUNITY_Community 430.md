@@ -18,10 +18,10 @@ Where its members come from:
 - [[Version_1]] - code - src/api/simulator.cpp
 - [[formula_13]] - code - src/api/simulator.cpp
 - [[make_version()]] - code - src/api/simulator.cpp
-- [[program_13]] - code - src/api/simulator.cpp
-- [[shared_ptr_41]] - code
-- [[size_t_54]] - code
-- [[why_9]] - code - src/api/simulator.cpp
+- [[program_15]] - code - src/api/simulator.cpp
+- [[shared_ptr_48]] - code
+- [[size_t_56]] - code
+- [[why_7]] - code - src/api/simulator.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,7 +34,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 309]]
 - 1 edge to [[_COMMUNITY_Community 388]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 183]]
 
 ## Top bridge nodes

@@ -28,20 +28,20 @@ Where its members come from:
 - [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
 - [[DistanceSignAndFaceAgreeWithTheReferences]] - code
 - [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_5]] - code
+- [[FaceSet_6]] - code
 - [[InTrimAgreesWithTheSlowTest]] - code
 - [[Loaded]] - code - tests/face_set_test.cpp
-- [[Model_12]] - code
+- [[Model_13]] - code
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
 - [[SpecialPositionsKeepEveryPromise]] - code
 - [[Star]] - code - tests/face_set_test.cpp
-- [[TEST()_11]] - code - tests/face_set_test.cpp
+- [[TEST()_12]] - code - tests/face_set_test.cpp
 - [[TheBoxOfASolidReachesNoFartherThanTheSolid]] - code
 - [[TheContentIdNamesTheSolidAndNothingElse]] - code
 - [[TheFoldOfTheWedgeFallsBackToRays]] - code
 - [[TheHierarchyChangesNothing]] - code
 - [[at()]] - code - tests/face_set_test.cpp
-- [[box_9]] - code - tests/face_set_test.cpp
+- [[box_6]] - code - tests/face_set_test.cpp
 - [[cloud_1]] - code - tests/face_set_test.cpp
 - [[corner_3]] - code - tests/face_set_test.cpp
 - [[diagnostics_1]] - code - tests/face_set_test.cpp
@@ -52,17 +52,17 @@ Where its members come from:
 - [[kHalf]] - code - tests/face_set_test.cpp
 - [[kSides]] - code - tests/face_set_test.cpp
 - [[magnitude()]] - code - tests/face_set_test.cpp
-- [[model_13]] - code - tests/face_set_test.cpp
+- [[model_14]] - code - tests/face_set_test.cpp
 - [[program_3]] - code - tests/face_set_test.cpp
 - [[refit_edges()]] - code - tests/face_set_test.cpp
 - [[result_2]] - code - tests/face_set_test.cpp
 - [[set_3]] - code - tests/face_set_test.cpp
-- [[shared_ptr_14]] - code
-- [[string_38]] - code
-- [[tolerance_3]] - code - tests/face_set_test.cpp
+- [[shared_ptr_18]] - code
+- [[string_40]] - code
+- [[tolerance_2]] - code - tests/face_set_test.cpp
 - [[twin_1]] - code - tests/face_set_test.cpp
-- [[uint64_t_19]] - code
-- [[vector_40]] - code
+- [[uint64_t_18]] - code
+- [[vector_47]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,25 +74,23 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 237]]
 - 8 edges to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 4]]
 - 2 edges to [[_COMMUNITY_Community 354]]
 - 2 edges to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 242]]
 - 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[TEST()_11]] - degree 44, connects to 11 communities
+- [[TEST()_12]] - degree 44, connects to 9 communities
 - [[Loaded]] - degree 24, connects to 7 communities
 - [[expect_honest()]] - degree 11, connects to 4 communities
 - [[Star]] - degree 10, connects to 2 communities

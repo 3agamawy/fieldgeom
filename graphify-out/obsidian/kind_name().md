@@ -2,7 +2,7 @@
 source_file: "src/graph/graph.cpp"
 type: "code"
 community: "Community 149"
-location: "L215"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:215](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:215)
+in [[graph.cpp]] · [src/graph/graph.cpp:218](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:218)
 
 ```cpp
 std::string_view kind_name(Kind k) { return info(k).name; }
@@ -29,7 +29,7 @@ std::string_view kind_name(Kind k) { return info(k).name; }
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
 - [[known_kinds()]] - `calls` [INFERRED]
-- [[string_view_8]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

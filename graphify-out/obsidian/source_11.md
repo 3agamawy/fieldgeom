@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 21"
-location: "L135"
+community: "Community 336"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_336
 ---
 
 # source
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:135)
+in [[program.h]] · [include/fieldgeom/compile/program.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:69)
 
 ```cpp
-  SourceRef source;
+  prim::Params params{};       // primitives: the sizes, in the leaf's own frame
+  std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets. Sweep: into sweeps
+  graph::NodeId source;        // the node this leaf came from, for identity
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vertex]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_336

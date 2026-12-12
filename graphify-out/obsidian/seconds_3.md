@@ -1,12 +1,12 @@
 ---
-source_file: "bench/surface_paths.cpp"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 313"
-location: "L376"
+community: "Community 29"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_313
+  - community/Community_29
 ---
 
 # seconds
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:376](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:376)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:98)
 
 ```cpp
-    double seconds = 0.0;
+  std::size_t open = 0;   // poses with a ball that only the reference can answer
+  std::size_t asked = 0;  // those it was asked about, because they can change a score
+  double seconds = 0.0;   // in all
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Direct]] - `defines` [EXTRACTED]
+- [[ScoreReport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_313
+#graphify/code #graphify/EXTRACTED #community/Community_29

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "document"
-community: "Community 9"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_36
 ---
 
 # docs/ENVIRONMENT.md
@@ -155,4 +155,4 @@ ctest --preset default
 - [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - `references` [EXTRACTED]
 - [[What an item's report contains]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_36

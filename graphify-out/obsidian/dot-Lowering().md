@@ -17,8 +17,9 @@ tags:
 in [[compile.cpp]] · [src/compile/compile.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:143)
 
 ```cpp
-  Lowering(const Graph& g, const Resources& resources, Program& out, std::vector<Diagnostic>& d)
-      : g_(g), resources_(resources), out_(out), diagnostics_(d) {
+  Lowering(const Graph& g, const Resources& resources, const Sweeps& sweeps, Program& out,
+           std::vector<Diagnostic>& d)
+      : g_(g), resources_(resources), sweeps_(sweeps), out_(out), diagnostics_(d) {
     out_.instances.push_back({});
     instance_index_.emplace(std::vector<NodeId>{}, 0U);
   }
@@ -31,6 +32,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:143](vscode://file/C:/Users/3agam
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Resources]] - `references` [EXTRACTED]
-- [[vector_84]] - `references` [EXTRACTED]
+- [[Sweeps_1]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

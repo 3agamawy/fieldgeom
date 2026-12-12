@@ -1,12 +1,12 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 279"
-location: "L49"
+community: "Community 225"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_225
 ---
 
 # ScenePtr
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:49)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:36)
 
 ```cpp
 using ScenePtr = std::shared_ptr<const fg::api::Scene>;
@@ -22,7 +22,7 @@ using ScenePtr = std::shared_ptr<const fg::api::Scene>;
 <!-- context:end -->
 
 ## Connections
-- [[loaded()_2]] - `references` [EXTRACTED]
-- [[seam_free_test.cpp]] - `contains` [EXTRACTED]
+- [[assembly_test.cpp]] - `contains` [EXTRACTED]
+- [[scene_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_225

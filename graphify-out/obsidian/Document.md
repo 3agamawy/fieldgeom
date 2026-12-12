@@ -73,7 +73,7 @@ class Document {
 <!-- context:end -->
 
 ## Connections
-- [[27. Dirty, re-check needed_1]] - `references` [INFERRED]
+- [[27. Dirty, re-check needed]] - `references` [INFERRED]
 - [[27. A dirty, re-check needed mark on earlier results after an edit]] - `references` [INFERRED]
 - [[dot-at()]] - `method` [EXTRACTED]
 - [[dot-design()]] - `method` [EXTRACTED]
@@ -120,7 +120,7 @@ class Document {
 - [[Now]] - `method` [EXTRACTED]
 - [[Report]] - `references` [EXTRACTED]
 - [[RoundFeatures]] - `references` [EXTRACTED]
-- [[Scene_16]] - `references` [EXTRACTED]
+- [[Scene_17]] - `references` [EXTRACTED]
 - [[books_]] - `defines` [EXTRACTED]
 - [[document.h]] - `contains` [EXTRACTED]
 - [[entry()_1]] - `references` [EXTRACTED]
@@ -132,9 +132,9 @@ class Document {
 - [[recognised_done_]] - `defines` [EXTRACTED]
 - [[report_of()]] - `references` [EXTRACTED]
 - [[scenes_]] - `defines` [EXTRACTED]
-- [[shared_ptr_16]] - `references` [EXTRACTED]
+- [[shared_ptr_21]] - `references` [EXTRACTED]
 - [[uint64_t_22]] - `references` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 - [[write_round()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

@@ -90,8 +90,8 @@ struct Counter {
 - [[dot-gather()]] - `method` [EXTRACTED]
 - [[dot-leaf()]] - `method` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
+- [[frame_4]] - `defines` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[reach_4]] - `defines` [EXTRACTED]
+- [[reach_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_224

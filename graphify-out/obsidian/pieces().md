@@ -59,8 +59,8 @@ Pieces pieces(const EditedRound& e) {
 - [[EditedRound]] - `references` [EXTRACTED]
 - [[Pieces_1]] - `references` [EXTRACTED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[plan_edit()]] - `calls` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

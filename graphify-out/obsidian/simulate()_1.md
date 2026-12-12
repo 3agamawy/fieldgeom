@@ -112,8 +112,8 @@ int simulate(const std::vector<std::string>& args, std::string& out, std::string
 - [[parse_json()]] - `calls` [INFERRED]
 - [[simulate()_1]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]
-- [[string_137]] - `references` [EXTRACTED]
+- [[string_144]] - `references` [EXTRACTED]
 - [[text_of()_6]] - `calls` [EXTRACTED]
-- [[vector_152]] - `references` [EXTRACTED]
+- [[vector_164]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

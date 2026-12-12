@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Community 41"
-location: "L367"
+community: "Community 161"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_161
 ---
 
 # code_of()
@@ -14,30 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:367](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:367)
+in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:60)
 
 ```cpp
-std::string code_of(const Model& m, Counter& counter, const Frame3& frame, bool complete) {
-  std::vector<Numbers> faces(m.faces.size());
-  for (std::size_t i = 0; i < faces.size(); ++i) counter.face(m.faces[i], frame, faces[i]);
-  std::sort(faces.begin(), faces.end());
-  Numbers all;
-  for (const Numbers& f : faces) {
-    all.push_back(static_cast<std::int64_t>(f.size()));
-    all.insert(all.end(), f.begin(), f.end());
-  }
-  return fingerprint_code(complete ? "FG1" : "FG1-PART", all);
-}
+std::string code_of(const std::string& file) { return fingerprint(model_of(file), 0).code; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Counter]] - `references` [EXTRACTED]
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Model_31]] - `references` [EXTRACTED]
-- [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_2]] - `calls` [EXTRACTED]
-- [[fingerprint_code()]] - `calls` [INFERRED]
-- [[string_109]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_41]] - `calls` [INFERRED]
+- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[model_of()]] - `calls` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_161

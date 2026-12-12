@@ -194,7 +194,7 @@ Recent commits:
 ## Connections
 - [[dot-attr()]] - `contains` [EXTRACTED]
 - [[dot-classify()_1]] - `contains` [EXTRACTED]
-- [[dot-find()_4]] - `contains` [EXTRACTED]
+- [[dot-find()_5]] - `contains` [EXTRACTED]
 - [[dot-offset()]] - `contains` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[RawClass]] - `contains` [EXTRACTED]

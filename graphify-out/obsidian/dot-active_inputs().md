@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 35"
-location: "L143"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::active_inputs` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:143](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:143)
+`fg::graph::Graph::active_inputs` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:147)
 
 ```cpp
   // The node's inputs without the suppressed ones.

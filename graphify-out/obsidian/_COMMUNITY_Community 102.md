@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 102
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,8 +18,6 @@ Where its members come from:
 - [[Command]] - code - include/fieldgeom/graph/history.h
 - [[HistoryHistory()]] - code - src/graph/history.cpp
 - [[Historyapply()]] - code - src/graph/history.cpp
-- [[Historyredo()]] - code - src/graph/history.cpp
-- [[Historyundo()]] - code - src/graph/history.cpp
 - [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
 - [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
 - [[Shape_5]] - code
@@ -41,15 +39,15 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 255]]
 - 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 4 communities
+- [[history.cpp]] - degree 15, connects to 5 communities
 - [[apply()]] - degree 9, connects to 3 communities
 - [[Command]] - degree 6, connects to 3 communities
 - [[Historyapply()]] - degree 9, connects to 2 communities

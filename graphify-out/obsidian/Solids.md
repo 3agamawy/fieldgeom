@@ -30,13 +30,13 @@ struct Solids {
 
 ## Connections
 - [[dot-solids()_1]] - `references` [EXTRACTED]
-- [[Formula_3]] - `references` [EXTRACTED]
-- [[Placed_5]] - `references` [EXTRACTED]
+- [[Formula_16]] - `references` [EXTRACTED]
+- [[Placed_8]] - `references` [EXTRACTED]
 - [[View_18]] - `references` [EXTRACTED]
 - [[alone_1]] - `defines` [EXTRACTED]
 - [[ask()_8]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[count_19]] - `defines` [EXTRACTED]
+- [[count_17]] - `defines` [EXTRACTED]
 - [[designs_1]] - `defines` [EXTRACTED]
 - [[list_7]] - `defines` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]

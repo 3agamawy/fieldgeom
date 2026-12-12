@@ -1,12 +1,12 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 279"
-location: "L109"
+community: "Community 27"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_27
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:109)
+in [[compile.cpp]] · [src/compile/compile.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:47)
 
 ```cpp
-  const char* name;
+  std::string_view name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Primitive]] - `defines` [EXTRACTED]
+- [[Size]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_27

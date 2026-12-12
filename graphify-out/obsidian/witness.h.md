@@ -193,7 +193,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_14]] - `imports` [EXTRACTED]
+- [[Array_15]] - `imports` [EXTRACTED]
 - [[End]] - `contains` [EXTRACTED]
 - [[Refilled]] - `contains` [EXTRACTED]
 - [[Witness]] - `contains` [EXTRACTED]
@@ -213,11 +213,11 @@ Opening comment:
 - [[patch_id.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scan_test.cpp]] - `imports` [EXTRACTED]
-- [[span_45]] - `imports` [EXTRACTED]
-- [[string_141]] - `imports` [EXTRACTED]
+- [[span_51]] - `imports` [EXTRACTED]
+- [[string_148]] - `imports` [EXTRACTED]
 - [[surface_paths.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_155]] - `imports` [EXTRACTED]
+- [[vector_167]] - `imports` [EXTRACTED]
 - [[view_test.cpp]] - `imports` [EXTRACTED]
 - [[witness.cpp]] - `imports` [EXTRACTED]
 

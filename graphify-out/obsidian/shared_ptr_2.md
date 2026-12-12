@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_20]] - `references` [EXTRACTED]
+- [[dot-add()_22]] - `references` [EXTRACTED]
 - [[dot-begin()_1]] - `references` [EXTRACTED]
 - [[dot-close()_2]] - `references` [EXTRACTED]
 - [[dot-deviation()]] - `references` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-direct()]] - `references` [EXTRACTED]
 - [[dot-doc()]] - `references` [EXTRACTED]
 - [[dot-drop()_2]] - `references` [EXTRACTED]
-- [[dot-find()_8]] - `references` [EXTRACTED]
+- [[dot-find()_9]] - `references` [EXTRACTED]
 - [[dot-look()_2]] - `references` [EXTRACTED]
 - [[dot-scene()_2]] - `references` [EXTRACTED]
 - [[dot-slice()]] - `references` [EXTRACTED]

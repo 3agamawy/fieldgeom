@@ -29,7 +29,7 @@ struct Range {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_7]] - `method` [EXTRACTED]
+- [[dot-add()_9]] - `method` [EXTRACTED]
 - [[hi]] - `defines` [EXTRACTED]
 - [[lo]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]

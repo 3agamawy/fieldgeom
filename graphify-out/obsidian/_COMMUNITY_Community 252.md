@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 40
 ---
 
 # Community 252
 
-**Members:** 24 nodes
+**Members:** 40 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,45 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-edge()_5]] - code - apps/web/src/look.ts
+- [[7. Tabs keep their view, and finished solids survive a reload]] - document - docs/plans/VIEWER_FIXES.md
+- [[Fold()_1]] - code - apps/web/src/workspace.tsx
+- [[Readout()_1]] - code - apps/web/src/workspace.tsx
 - [[Scale()]] - code - apps/web/src/workspace.tsx
 - [[Swatch()]] - code - apps/web/src/workspace.tsx
 - [[Workspace()]] - code - apps/web/src/workspace.tsx
 - [[act()]] - code - apps/web/src/workspace.tsx
+- [[bound()]] - code - apps/web/src/look.ts
 - [[click()_1]] - code - apps/web/src/workspace.tsx
 - [[css()]] - code - apps/web/src/look.ts
+- [[curvatureLines()]] - code - apps/web/src/doc.ts
 - [[draw()]] - code - apps/web/src/workspace.tsx
+- [[drawingOf()]] - code - apps/web/src/workspace.tsx
+- [[drop()]] - code - apps/web/src/workspace.tsx
 - [[dropMap()]] - code - apps/web/src/workspace.tsx
-- [[groupsOf()]] - code - apps/web/src/look.ts
-- [[hidden()]] - code - apps/web/src/look.ts
+- [[faceLines()]] - code - apps/web/src/look.ts
+- [[job()]] - code - apps/web/src/workspace.tsx
 - [[learn()]] - code - apps/web/src/workspace.tsx
+- [[len()]] - code - apps/web/src/look.ts
+- [[look.test.ts]] - code - apps/web/test/look.test.ts
+- [[mm()_1]] - code - apps/web/src/look.ts
 - [[more()]] - code - apps/web/src/workspace.tsx
 - [[niceStep()]] - code - apps/web/src/look.ts
+- [[one()]] - code - apps/web/src/doc.ts
+- [[picture()_1]] - code - apps/web/src/workspace.tsx
+- [[plane()]] - code - apps/web/src/look.ts
+- [[point()_1]] - code - apps/web/src/look.ts
 - [[put()_3]] - code - apps/web/src/workspace.tsx
+- [[readOutLines()]] - code - apps/web/src/doc.ts
 - [[readPoint()]] - code - apps/web/src/look.ts
 - [[reason()]] - code - apps/web/src/workspace.tsx
 - [[runCheck()]] - code - apps/web/src/workspace.tsx
 - [[say()]] - code - apps/web/src/workspace.tsx
 - [[seconds()]] - code - apps/web/src/workspace.tsx
 - [[show()]] - code - apps/web/src/workspace.tsx
+- [[sizeLines()]] - code - apps/web/src/look.ts
 - [[took()]] - code - apps/web/src/workspace.tsx
 - [[turnCut()]] - code - apps/web/src/workspace.tsx
+- [[unit()_7]] - code - apps/web/src/look.ts
 - [[wrong()]] - code - apps/web/src/workspace.tsx
 
 ## Live Query (requires Dataview plugin)
@@ -47,18 +63,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 107]]
-- 7 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 270]]
+- 32 edges to [[_COMMUNITY_Community 270]]
+- 23 edges to [[_COMMUNITY_Community 74]]
+- 16 edges to [[_COMMUNITY_Community 107]]
+- 9 edges to [[_COMMUNITY_Community 248]]
 - 4 edges to [[_COMMUNITY_Community 98]]
-- 3 edges to [[_COMMUNITY_Community 240]]
-- 2 edges to [[_COMMUNITY_Community 248]]
+- 2 edges to [[_COMMUNITY_Community 240]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Workspace()]] - degree 47, connects to 6 communities
-- [[hidden()]] - degree 7, connects to 3 communities
-- [[groupsOf()]] - degree 4, connects to 2 communities
-- [[niceStep()]] - degree 4, connects to 2 communities
-- [[readPoint()]] - degree 4, connects to 2 communities
+- [[Workspace()]] - degree 47, connects to 5 communities
+- [[look.test.ts]] - degree 25, connects to 4 communities
+- [[mm()_1]] - degree 20, connects to 3 communities
+- [[Readout()_1]] - degree 10, connects to 2 communities
+- [[readOutLines()]] - degree 7, connects to 2 communities

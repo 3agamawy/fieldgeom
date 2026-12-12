@@ -15,12 +15,19 @@ tags:
 ## Context
 
 > [!quote] [[README|README.md]] › fieldgeom › Where fieldgeom sits › What is new: four points
-> **3. STEP goes straight into the field, with no voxels and no triangles in between.** A STEP file
-> is usually tessellated first, which adds chord error, or sampled onto a grid of distances, which
-> loses sharp edges below the grid and fills the GPU's memory. fieldgeom evaluates the faces as the
-> file states them: planes, cylinders, cones, spheres and tori inside their trimmed boundaries, and
-> freeform faces as Bezier patches. The GPU's bricks hold lists of that geometry, not sampled
-> distances.
+> - *Implemented & Measured:* the face named is the nearest one at between 2,480 and 100,000 points
+>   per test model, and 37,391 occurrences are right in each assembly file (step 2, criterion 12,
+>   [[reportsP2|report]]). Features name their faces by role, and a name survives the feature
+>   being rebuilt. The `Face ID` is one provenance record of 64 bits,
+>   `(surface_role, op_id, parent_a, parent_b)`: 100,000 seeded records come back with the same
+>   bits, and the processor and the GPU name the same record at 46,000 points (#1, [[reportsSTEPS_1_TO_7|report]]).
+> - *Implemented & Measured, Phase 2, first milestone:* a surface that a tool cut names the move
+>   that cut it and the zone of the tool, in the same 64 bits. At 400 of 400 points under a cut
+>   surface the record names the nearest pass, and a shank that reaches the material is named as
+>   the shank ([[reportsPHASE_2_M1|report]]).
+> - *Planned / Roadmap (Modelled, not yet measured):* the roles that the record holds back and does
+>   not give out yet: the blends of M7, and of the zones of a tool assembly `NON_CENTER_CORE`,
+>   `NECK_RELIEF` and `HOLDER_TAPER`. Matching faces between two exports of one part is not built.
 
 Open in VS Code: [README.md:110](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:110)
 <!-- context:end -->

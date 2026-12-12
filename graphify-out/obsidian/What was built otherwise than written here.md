@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/PHASE_1_5.md"
 type: "document"
-community: "Community 211"
+community: "Community 350"
 location: "L236"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_350
 ---
 
 # What was built otherwise than written here
@@ -74,4 +74,4 @@ Open in VS Code: [docs/specs/PHASE_1_5.md:236](vscode://file/C:/Users/3agamawy/f
 - [[Phase 1.5 pass marks for steps 8 to 12 and 23 to 27]] - `contains` [EXTRACTED]
 - [[creases()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_211
+#graphify/document #graphify/EXTRACTED #community/Community_350

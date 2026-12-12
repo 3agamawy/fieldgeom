@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/importer.cpp"
+source_file: "src/api/checks.cpp"
 type: "code"
-community: "Community 50"
-location: "L5"
+community: "Community 423"
+location: "L162"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_50
+  - graphify/EXTRACTED
+  - community/Community_423
 ---
 
 # to_string()
@@ -14,32 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.cpp]] · [src/io/importer.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/importer.cpp:5)
+in [[apichecks.cpp]] · [src/api/checks.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/checks.cpp:162)
 
 ```cpp
-const char* to_string(Treatment t) noexcept {
-  switch (t) {
-    case Treatment::Read:
-      return "read";
-    case Treatment::Ignored:
-      return "ignored";
-    case Treatment::Deferred:
-      return "deferred";
-    case Treatment::Unsupported:
-      return "unsupported";
-    case Treatment::Unknown:
-      return "unknown";
+// --------------------------------------------------------------------------------------- dfm
+const char* to_string(DfmCheck c) noexcept {
+  switch (c) {
+    case DfmCheck::Walls:
+      return "walls";
+    case DfmCheck::Corners:
+      return "corners";
+    case DfmCheck::Reach:
+      return "reach";
+    case DfmCheck::Clearance:
+      return "clearance";
   }
-  return "unknown";
+  return "walls";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Treatment]] - `references` [EXTRACTED]
-- [[importer.cpp]] - `contains` [EXTRACTED]
-- [[report_text()]] - `calls` [INFERRED]
-- [[write_census()]] - `calls` [INFERRED]
-- [[write_diagnostics()]] - `calls` [INFERRED]
+- [[DfmCheck]] - `references` [EXTRACTED]
+- [[apichecks.cpp]] - `contains` [EXTRACTED]
+- [[dfm_check()]] - `calls` [EXTRACTED]
+- [[write_json()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_423

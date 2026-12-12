@@ -80,7 +80,7 @@ Open in VS Code: [docs/specs/P4.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/
 ## Connections
 - [[How it is built]] - `contains` [EXTRACTED]
 - [[Not in this step_1]] - `contains` [EXTRACTED]
-- [[Pass marks_1]] - `contains` [EXTRACTED]
+- [[Pass marks_2]] - `contains` [EXTRACTED]
 - [[What you get]] - `contains` [EXTRACTED]
 - [[specsP4]] - `contains` [EXTRACTED]
 

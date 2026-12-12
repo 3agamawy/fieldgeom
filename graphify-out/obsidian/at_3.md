@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_math.h"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 116"
-location: "L39"
+community: "Community 14"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_14
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_math.h]] · [src/brep/patch_math.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:39)
+in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:116)
 
 ```cpp
-  Control at, u, v, uu, uv, vv;
+    double at = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Jet]] - `defines` [EXTRACTED]
+- [[Plain_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_14

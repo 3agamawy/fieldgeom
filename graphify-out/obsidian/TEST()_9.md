@@ -1,12 +1,12 @@
 ---
-source_file: "tests/edit_test.cpp"
+source_file: "tests/stock_test.cpp"
 type: "code"
-community: "Community 173"
-location: "L180"
+community: "Community 170"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_170
 ---
 
 # TEST()
@@ -14,50 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[edit_test.cpp]] · [tests/edit_test.cpp:180](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:180)
+in [[stock_test.cpp]] · [tests/stock_test.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:66)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`RoundEdits.DistancesNearAnEditHoldTheTruthAndCertifiedMeansCertified`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:180): Marks 126 and 127: after a new size, a new place and a removal, every answer near the feature holds the true distance within its stated bound, and no answer is called certified that is not.
-- [`RoundEdits.NewFacesNameTheirEditAndUntouchedFacesKeepTheirRecord`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:235): Mark 128: a face the edit made names the edit, and every other face has the record it had.
-- [`RoundEdits.EveryEditSaysWhatTheFeatureIsNow`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:290): Mark 129: the state of the feature after each edit, the cases that reach a neighbour or the outside of the part included, and the refusals.
-- [`RoundEdits.UndoGivesThePartBackAndTheStateNumberNeverGoesBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:440): Mark 130, and the number behind marks 138 to 141: undo gives the part back bit for bit, redo gives the edit back, and the state number goes up every time and never comes back.
-- [`RoundEdits.ADesignChangedInPlaceAnswersAsTheFileReadColdWithThatValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:525): Mark 135 on the processor: a design changed in place answers bit for bit as the same file read cold with that value. And the state number counts it.
-- [`RoundEdits.AfterAChangeInPlaceTheGpuAnswersWithinItsBound`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:578): Mark 135 on the GPU: after a change in place the GPU's answers lie within their stated bound of what the reference gives for the same file read cold with that value.
-- [`RoundEdits.TheListWithStatesIsOneJsonForEveryClient`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:651): The list every client gets.
-- [`RoundEdits.ThePlacementsOfAnAssemblyKeepTheirNumbersThroughAnEdit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:667): Mark 128 for a part that stands in an assembly twice. An edit adds placements of its own (its plug and its cutter, under each placement of the part). The placements that were there keep their numbers, so every face the edit did not touch keeps its record in both.
-- [`RoundEdits.TheKeptPointsAreFilledAgainOnlyNearTheEdit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:748): Mark 100 for an edit of an imported part: the kept points are made again in the boxes of the edit's own pieces only. What comes out has the cells of a new cache, and every point of it holds against the edited field.
+- [`Stock.InTheMaterialTheAnswerIsTheDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:66): Mark 153: in the stock, the answer is the true distance: how much material is left.
+- [`Stock.InTheAirABoundHoldsAndExactHasAWitness`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:98): Marks 154 and 157: in the air an answer is a lower bound, and no point of the stock is found nearer than it says. Where it is called exact, a point of the surface that near was found.
+- [`Stock.ACuspIsNotCalledExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:152): Mark 155: above a cusp the nearest material is the ridge between two passes. The answer is a lower bound there and is not called exact. Above the middle of a groove it is exact.
+- [`Stock.LeavingMovesOutChangesNoBit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:193): Mark 156: leaving out the moves whose boxes are certainly farther changes no bit of an answer.
+- [`Stock.EveryMoveIsAState`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:239): Mark 158: the stock after move i is a state of its own, the one a stock of the first i moves has, and an answer names its state.
+- [`Stock.TheZoneOfTheToolIsInTheRecord`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stock_test.cpp:287): A shank that reaches the material leaves a surface whose record says so.
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[dot-now()]] - `calls` [INFERRED]
-- [[dot-stepped()]] - `calls` [INFERRED]
-- [[ADesignChangedInPlaceAnswersAsTheFileReadColdWithThatValue]] - `references` [EXTRACTED]
-- [[AfterAChangeInPlaceTheGpuAnswersWithinItsBound]] - `references` [EXTRACTED]
-- [[DistancesNearAnEditHoldTheTruthAndCertifiedMeansCertified]] - `references` [EXTRACTED]
-- [[EveryEditSaysWhatTheFeatureIsNow]] - `references` [EXTRACTED]
-- [[NewFacesNameTheirEditAndUntouchedFacesKeepTheirRecord]] - `references` [EXTRACTED]
-- [[RoundEdits]] - `references` [EXTRACTED]
-- [[SurfaceCells]] - `references` [INFERRED]
-- [[TheKeptPointsAreFilledAgainOnlyNearTheEdit]] - `references` [EXTRACTED]
-- [[TheListWithStatesIsOneJsonForEveryClient]] - `references` [EXTRACTED]
-- [[ThePlacementsOfAnAssemblyKeepTheirNumbersThroughAnEdit]] - `references` [EXTRACTED]
-- [[UndoGivesThePartBackAndTheStateNumberNeverGoesBack]] - `references` [EXTRACTED]
-- [[answers()]] - `calls` [EXTRACTED]
-- [[bits_at()]] - `calls` [EXTRACTED]
-- [[dot()_5]] - `calls` [INFERRED]
-- [[edit_test.cpp]] - `contains` [EXTRACTED]
-- [[entry()_1]] - `calls` [EXTRACTED]
-- [[hold()]] - `calls` [EXTRACTED]
-- [[move()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[read_file()_3]] - `calls` [EXTRACTED]
-- [[removal()]] - `calls` [EXTRACTED]
-- [[report()_2]] - `calls` [EXTRACTED]
-- [[resize()]] - `calls` [EXTRACTED]
-- [[shape_text()]] - `calls` [EXTRACTED]
-- [[u_4]] - `calls` [INFERRED]
+- [[ACuspIsNotCalledExact]] - `references` [EXTRACTED]
+- [[EveryMoveIsAState]] - `references` [EXTRACTED]
+- [[InTheAirABoundHoldsAndExactHasAWitness]] - `references` [EXTRACTED]
+- [[InTheMaterialTheAnswerIsTheDistance]] - `references` [EXTRACTED]
+- [[LeavingMovesOutChangesNoBit]] - `references` [EXTRACTED]
+- [[Stock]] - `references` [EXTRACTED]
+- [[TheZoneOfTheToolIsInTheRecord]] - `references` [EXTRACTED]
+- [[crossing_cuts()]] - `calls` [EXTRACTED]
+- [[in_cube()]] - `calls` [EXTRACTED]
+- [[plain_swept()]] - `calls` [EXTRACTED]
+- [[same_bits()_2]] - `calls` [EXTRACTED]
+- [[stock_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_170

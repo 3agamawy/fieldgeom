@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | R3 | **A saved view (draughting model) places nothing.** A mapped item in it shows a part and is not an assembly placement | Found on two public NIST files, which read with phantom components or false errors before | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:166](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:166)
+Open in VS Code: [docs/DECISIONS.md:169](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:169)
 <!-- context:end -->
 
 ## Connections

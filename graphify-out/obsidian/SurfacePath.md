@@ -28,7 +28,7 @@ enum class SurfacePath : std::uint8_t {
 <!-- context:end -->
 
 ## Connections
-- [[8. Three ways to form the surface, side by side_1]] - `references` [INFERRED]
+- [[8. Three ways to form the surface, side by side]] - `references` [INFERRED]
 - [[Direct_2]] - `case_of` [EXTRACTED]
 - [[Mesh_2]] - `case_of` [EXTRACTED]
 - [[Witnesses_1]] - `case_of` [EXTRACTED]

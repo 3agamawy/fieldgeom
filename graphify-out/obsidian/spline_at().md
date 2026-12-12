@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 219"
+community: "Community 70"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_70
 ---
 
 # spline_at()
@@ -66,4 +66,4 @@ Vec3 spline_at(const BSplineCurve& c, double t) {
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[spline_ref()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_70

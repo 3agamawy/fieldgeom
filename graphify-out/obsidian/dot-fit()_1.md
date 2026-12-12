@@ -63,12 +63,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-cut()_1]] - `calls` [EXTRACTED]
+- [[dot-cut()_2]] - `calls` [EXTRACTED]
 - [[Control]] - `references` [EXTRACTED]
 - [[Cubic_1]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[vector_80]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[vector_87]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

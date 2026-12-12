@@ -1,12 +1,12 @@
 ---
-source_file: "bench/surface_paths.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 439"
-location: "L71"
+community: "Community 88"
+location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_439
+  - community/Community_88
 ---
 
 # way
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:71)
+in [[engine.cpp]] · [src/api/engine.cpp:441](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:441)
 
 ```cpp
-  Vec3 across;  // one pixel to the right, mm
-  Vec3 down;    // one pixel down, mm
-  Vec3 way;
+  Way way = Way::Formula;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plane]] - `defines` [EXTRACTED]
+- [[Asked]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_439
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -1,12 +1,12 @@
 ---
-source_file: "src/dfm/dfm.cpp"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 211"
-location: "L55"
+community: "Community 20"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_20
 ---
 
 # follow()
@@ -14,72 +14,85 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[dfm.cpp]] · [src/dfm/dfm.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/dfm/dfm.cpp:55)
+in [[curves.cpp]] · [src/boundary/curves.cpp:252](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:252)
 
 ```cpp
-void follow(const Body& body, std::span<const Line> lines, double hit, bool inside,
-            std::vector<Stop>& out, std::uint64_t& asked, JobContext& job) {
-  out.assign(lines.size(), Stop{});
-  std::vector<std::uint32_t> active(lines.size());
-  for (std::uint32_t i = 0; i < lines.size(); ++i) active[i] = i;
-  std::vector<Vec3> points;
-  std::vector<eval::Sample> samples;
-  std::vector<std::uint32_t> next;
-  for (int round = 0; round < 20000 && !active.empty(); ++round) {
-    if (job.cancelled()) break;
-    points.resize(active.size());
-    for (std::size_t q = 0; q < active.size(); ++q) {
-      const Line& l = lines[active[q]];
-      points[q] = l.origin + out[active[q]].t * l.way;
+// Follows the curve until it leaves the box, comes back to its start, or reaches a place where
+// the surfaces touch.
+Walk follow(const Carrier& a, const Carrier& b, const Vec3& start, double sense, double share,
+            const Box3& where) {
+  const auto across = [&](const Vec3& p) { return cross(normal(a, p), normal(b, p)); };
+  Walk w;
+  w.points.push_back(start);
+  w.ways.push_back(sense * unit(across(start)));
+  const double most = 0.05 * std::max(norm(size_of(where)), 1e-3);
+  for (int i = 0; i < 40000; ++i) {
+    const Vec3 p = w.points.back();
+    const Vec3 t = w.ways.back();
+    double h = std::min(share * std::min(roundness(a, p), roundness(b, p)), most);
+    if (norm(across(p + h * t)) < 0.3) {  // the surfaces are close to touching somewhere near
+      for (const double ahead : {0.5, 1.0, 2.0}) {
+        Vec3 x = p + (ahead * h) * t;
+        if (!touching_point(a, b, x) || norm(x - p) > 2.0 * h || norm(x - p) < 1e-9 ||
+            dot(x - p, t) < 0.9 * norm(x - p)) {
+          continue;
+        }
+        const Vec3 c = unit(x - p);
+        w.points.push_back(x);
+        w.ways.push_back(2.0 * dot(c, t) * c - t);
+        return w;
+      }
     }
-    ask(*body.evaluator, points, false, samples, asked);
-    next.clear();
-    for (std::size_t q = 0; q < active.size(); ++q) {
-      const std::uint32_t i = active[q];
-      Stop& s = out[i];
-      s.sample = samples[q];
-      if (samples[q].status == eval::Status::Unknown || !std::isfinite(samples[q].value)) {
-        s.met = true;
-        s.unsure = true;
-        continue;
+    Vec3 q;
+    Vec3 u;
+    for (int tries = 0;; ++tries, h *= 0.5) {
+      if (tries == 20) throw Refused{"an edge cannot be followed near " + place(p)};
+      if (!settle(a, b, p + h * t, t, q) || norm(q - p) > 1.5 * h) continue;
+      u = across(q);
+      if (norm(u) < 1e-3) {
+        throw Refused{"two surfaces touch, or almost touch, where they also cross, near " +
+                      place(q)};
       }
-      const double free = (inside ? -samples[q].value : samples[q].value);
-      if (round == 0) s.first = free;
-      if (free <= hit) {
-        s.met = true;
-        continue;
-      }
-      s.t += std::max(free - samples[q].error_bound, 0.5 * hit);
-      if (s.t >= lines[i].t_max) {
-        s.t = lines[i].t_max;
-        continue;  // ran out: nothing met
-      }
-      next.push_back(i);
+      u = sense * unit(u);
+      if (dot(u, t) > std::cos(2.0 * share)) break;
     }
-    active.swap(next);
+    if (i > 2 && dot(start - p, t) > 0.0 && dot(start - q, u) <= 1e-9 * h &&
+        norm(start - p) < 1.5 * h && dot(w.ways.front(), t) > 0.0) {
+      if (norm(start - p) < 0.3 * norm(q - p)) {  // no tiny last piece
+        w.points.pop_back();
+        w.ways.pop_back();
+      }
+      w.points.push_back(start);
+      w.ways.push_back(w.ways.front());
+      w.closed = true;
+      return w;
+    }
+    w.points.push_back(q);
+    w.ways.push_back(u);
+    if (!holds(where, q)) return w;
   }
-  for (const std::uint32_t i : active) {
-    out[i].met = true;
-    out[i].unsure = true;
-  }
+  throw Refused{"an edge does not end near " + place(start)};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()]] - `calls` [INFERRED]
-- [[Body_2]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[Line_1]] - `references` [EXTRACTED]
-- [[Stop]] - `references` [EXTRACTED]
-- [[ask()_1]] - `calls` [EXTRACTED]
-- [[dfm.cpp]] - `contains` [EXTRACTED]
-- [[free_ways()]] - `calls` [EXTRACTED]
-- [[reach()]] - `calls` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
-- [[thin_walls()]] - `calls` [EXTRACTED]
-- [[uint64_t_26]] - `references` [EXTRACTED]
-- [[vector_56]] - `references` [EXTRACTED]
-- [[wall_at()]] - `calls` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[Carrier]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[Walk]] - `references` [EXTRACTED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[followed()]] - `calls` [EXTRACTED]
+- [[holds()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[normal()]] - `calls` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
+- [[roundness()]] - `calls` [EXTRACTED]
+- [[settle()_1]] - `calls` [EXTRACTED]
+- [[size_of()]] - `calls` [EXTRACTED]
+- [[touching_point()]] - `calls` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_20

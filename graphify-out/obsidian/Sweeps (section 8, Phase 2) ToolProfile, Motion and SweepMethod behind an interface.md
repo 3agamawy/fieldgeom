@@ -14,15 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
-> The steps of the plan are named as in [[ROADMAP|ROADMAP.md]], which holds them all in one
-> sequence. The brief's steps are P1 to P6 (Phase 1), C1 to C4 and gate G1 (Phase 2), M4 to M7
-> (Phase 3) and Q1 to Q5 (Phase 4). The 22 steps that the user added on 2026-12-10 are named by
-> number, #1 to #22. They are planned, not built. Where a section below is touched by one, a short
-> paragraph marked "Planned" says so, and section 17 lists the approaches that were ruled out with
-> them.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
+> | Layer | Module | Namespace | Contents | Depends on |
+> |---|---|---|---|---|
+> | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
 
-Open in VS Code: [docs/ARCHITECTURE.md:18](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:18)
+Open in VS Code: [docs/ARCHITECTURE.md:94](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:94)
 <!-- context:end -->
 
 ## Connections

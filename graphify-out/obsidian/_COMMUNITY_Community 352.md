@@ -22,15 +22,15 @@ Where its members come from:
 - [[dot-made()]] - code - src/api/gpu_evaluator.h
 - [[dot-range()_1]] - code - src/api/gpu_evaluator.h
 - [[dot-use()_3]] - code - src/api/gpu_evaluator.h
-- [[Answer_10]] - code
+- [[Answer_11]] - code
 - [[GpuEvaluator]] - code - src/api/gpu_evaluator.h
-- [[Impl]] - code
-- [[Range_10]] - code
-- [[Sample_26]] - code
-- [[Sample_27]] - code
+- [[Impl_1]] - code
+- [[Range_9]] - code
+- [[Sample_31]] - code
+- [[Sample_32]] - code
 - [[count_left()]] - code - src/api/gpu_evaluator.cpp
-- [[span_35]] - code
-- [[unique_ptr_14]] - code
+- [[span_36]] - code
+- [[unique_ptr_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,19 +41,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 207]]
-- 6 edges to [[_COMMUNITY_Community 294]]
+- 5 edges to [[_COMMUNITY_Community 184]]
 - 4 edges to [[_COMMUNITY_Community 200]]
+- 3 edges to [[_COMMUNITY_Community 246]]
 - 3 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Community 20]]
 - 1 edge to [[_COMMUNITY_Community 162]]
 

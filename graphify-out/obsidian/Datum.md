@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 40"
+community: "Community 45"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_45
 ---
 
 # Datum
@@ -36,10 +36,10 @@ struct Datum {
 - [[Scalar]] - `references` [EXTRACTED]
 - [[args_2]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[id_17]] - `defines` [EXTRACTED]
-- [[kind_35]] - `defines` [EXTRACTED]
-- [[name_38]] - `defines` [EXTRACTED]
-- [[string_115]] - `references` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[id_18]] - `defines` [EXTRACTED]
+- [[kind_37]] - `defines` [EXTRACTED]
+- [[name_40]] - `defines` [EXTRACTED]
+- [[string_121]] - `references` [EXTRACTED]
+- [[vector_137]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_45

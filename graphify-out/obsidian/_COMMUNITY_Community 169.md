@@ -20,7 +20,7 @@ Where its members come from:
 - [[Held_1]] - code - src/api/gpu_evaluator.h
 - [[Kept_1]] - code - src/api/gpu_evaluator.h
 - [[Scene_11]] - code
-- [[array_4]] - code
+- [[array_5]] - code
 - [[bricks_3]] - code - src/api/gpu_evaluator.h
 - [[budget__3]] - code - src/api/gpu_evaluator.h
 - [[evaluator_1]] - code - src/api/gpu_evaluator.h
@@ -28,8 +28,8 @@ Where its members come from:
 - [[mutex__4]] - code - src/api/gpu_evaluator.h
 - [[program_1]] - code - src/api/gpu_evaluator.h
 - [[scene__1]] - code - src/api/gpu_evaluator.h
-- [[shared_ptr_12]] - code
-- [[string_34]] - code
+- [[shared_ptr_15]] - code
+- [[string_36]] - code
 - [[threads__1]] - code - src/api/gpu_evaluator.h
 - [[tried]] - code - src/api/gpu_evaluator.h
 - [[tried_]] - code - src/api/gpu_evaluator.h
@@ -48,13 +48,13 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 352]]
 - 2 edges to [[_COMMUNITY_Community 207]]
 - 2 edges to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[DesignBricks]] - degree 22, connects to 6 communities
 - [[Held_1]] - degree 9, connects to 2 communities
 - [[Kept_1]] - degree 8, connects to 2 communities
-- [[shared_ptr_12]] - degree 6, connects to 1 community
+- [[shared_ptr_15]] - degree 6, connects to 1 community
 - [[dot-DesignBricks()]] - degree 4, connects to 1 community

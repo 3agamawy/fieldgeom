@@ -23,7 +23,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[26. Warm re-evaluation in place_1]] - `references` [INFERRED]
+- [[26. Warm re-evaluation in place]] - `references` [INFERRED]
 - [[26. Warm re-evaluation in place when a parameter changes]] - `references` [INFERRED]
 - [[Document]] - `method` [EXTRACTED]
 

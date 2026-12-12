@@ -1,11 +1,11 @@
 ---
 type: community
-members: 69
+members: 144
 ---
 
 # Community 246
 
-**Members:** 69 nodes
+**Members:** 144 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,75 +14,150 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-batch()_4]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-box()_4]] - code - include/fieldgeom/brep/patch.h
 - [[dot-box()_5]] - code - include/fieldgeom/view/cells.h
 - [[dot-camera()]] - code - bench/surface_paths.cpp
 - [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-eval()_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-eval()_8]] - code - tests/mesh_test.cpp
 - [[dot-half_diagonal()]] - code - include/fieldgeom/view/cells.h
 - [[dot-is_finite()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-middle()_2]] - code - include/fieldgeom/view/cells.h
-- [[dot-scattered()]] - code - tests/service_test.cpp
+- [[dot-operator()()_3]] - code - src/view/witness.cpp
+- [[dot-range()]] - code - src/api/formula_evaluator.h
+- [[dot-range()_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-range()_7]] - code - tests/mesh_test.cpp
+- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
+- [[BlockHash]] - code - src/view/witness.cpp
 - [[Box3]] - code - include/fieldgeom/core/ivec.h
 - [[Cell_1]] - code - include/fieldgeom/view/cells.h
-- [[Cell_7]] - code
+- [[Cell_5]] - code
+- [[Cell_6]] - code
 - [[CellOptions]] - code - include/fieldgeom/view/cells.h
+- [[Done]] - code - src/view/witness.cpp
+- [[End]] - code - include/fieldgeom/view/witness.h
+- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
+- [[Finder_1]] - code - src/view/witness.cpp
 - [[Found_1]] - code - src/view/cells.cpp
+- [[Inside_1]] - code - src/view/witness.cpp
+- [[Made]] - code - src/view/witness.cpp
+- [[Move_6]] - code - src/view/witness.cpp
+- [[Outside_1]] - code - src/view/witness.cpp
+- [[Plane_1]] - code - src/mesh/export.cpp
+- [[Range_7]] - code
+- [[Sample_25]] - code
+- [[Sample_26]] - code
+- [[Sample_27]] - code
+- [[Seeker]] - code - src/view/witness.cpp
 - [[Status_8]] - code
+- [[Step_1]] - code - src/view/witness.cpp
 - [[SurfaceCells]] - code - include/fieldgeom/view/cells.h
 - [[SurfaceCellshalf_diagonal()]] - code - src/view/cells.cpp
-- [[asked_5]] - code - include/fieldgeom/view/cells.h
-- [[box_of()]] - code - src/brep/patch_trim.cpp
+- [[Witness_4]] - code
+- [[WitnessOptions]] - code - include/fieldgeom/view/witness.h
+- [[along_1]] - code - include/fieldgeom/view/witness.h
+- [[ask()_2]] - code - src/mesh/export.cpp
+- [[asked_4]] - code - include/fieldgeom/view/cells.h
+- [[asked_5]] - code - src/view/witness.cpp
+- [[at_17]] - code - include/fieldgeom/view/witness.h
+- [[at_18]] - code - src/view/witness.cpp
+- [[beyond()_1]] - code - src/view/witness.cpp
+- [[block_of()]] - code - src/view/witness.cpp
 - [[box_of()_1]] - code - src/view/cells.cpp
+- [[cell_7]] - code - src/view/witness.cpp
+- [[cell_options()]] - code - src/view/witness.cpp
 - [[cell_size()]] - code - src/view/cells.cpp
-- [[cells_2]] - code - include/fieldgeom/view/cells.h
-- [[cells_3]] - code - src/view/cells.cpp
-- [[cells.cpp]] - code - src/view/cells.cpp
+- [[cells_4]] - code - include/fieldgeom/view/cells.h
+- [[cells_5]] - code - src/view/cells.cpp
+- [[choose()_1]] - code - src/view/witness.cpp
+- [[creases()]] - code - src/mesh/export.cpp
 - [[descend()]] - code - src/view/cells.cpp
 - [[digest_of()]] - code - tests/determinism_test.cpp
-- [[edge_box()]] - code - src/brep/face_set_build.cpp
-- [[floor_div()]] - code - src/view/direct.cpp
-- [[hi_14]] - code - include/fieldgeom/core/ivec.h
+- [[dirty_boxes()]] - code - src/view/witness.cpp
+- [[end_of()]] - code - src/view/witness.cpp
+- [[export_mesh()]] - code - src/mesh/export.cpp
+- [[far_from()]] - code - src/view/witness.cpp
+- [[find_ends()]] - code - src/view/witness.cpp
+- [[got]] - code - src/view/witness.cpp
+- [[got_1]] - code - src/view/witness.cpp
+- [[grown()_3]] - code - src/view/witness.cpp
+- [[hair_of()]] - code - src/view/witness.cpp
+- [[hi_9]] - code - include/fieldgeom/core/ivec.h
+- [[hi_10]] - code - src/view/witness.cpp
 - [[i]] - code - include/fieldgeom/view/cells.h
 - [[in_box()_1]] - code - tests/seam_free_test.cpp
-- [[int32_t_1]] - code
 - [[int32_t_2]] - code
 - [[j]] - code - include/fieldgeom/view/cells.h
 - [[k_3]] - code - include/fieldgeom/view/cells.h
+- [[levels]] - code - include/fieldgeom/view/cells.h
 - [[levels_1]] - code - include/fieldgeom/view/cells.h
-- [[levels_2]] - code - include/fieldgeom/view/cells.h
+- [[levels_2]] - code - include/fieldgeom/view/witness.h
 - [[levels_for()]] - code - src/view/cells.cpp
 - [[limited_1]] - code - include/fieldgeom/view/cells.h
-- [[lo_14]] - code - include/fieldgeom/core/ivec.h
-- [[most_2]] - code - include/fieldgeom/view/cells.h
+- [[lo_9]] - code - include/fieldgeom/core/ivec.h
+- [[lo_10]] - code - src/view/witness.cpp
+- [[make()]] - code - src/view/witness.cpp
+- [[most_1]] - code - include/fieldgeom/view/cells.h
+- [[most_2]] - code - include/fieldgeom/view/witness.h
+- [[moves]] - code - src/view/witness.cpp
+- [[n_3]] - code - src/mesh/export.cpp
+- [[near_another_face()]] - code - src/view/witness.cpp
 - [[note_3]] - code - include/fieldgeom/view/cells.h
-- [[occupancy()]] - code - src/view/direct.cpp
-- [[open_7]] - code - include/fieldgeom/view/cells.h
-- [[open_8]] - code - src/view/cells.cpp
+- [[onto()]] - code - src/mesh/export.cpp
+- [[open_6]] - code - include/fieldgeom/view/cells.h
+- [[open_7]] - code - src/view/cells.cpp
+- [[open_8]] - code - src/view/witness.cpp
+- [[p_7]] - code - src/mesh/export.cpp
+- [[pieces_7]] - code - include/fieldgeom/view/witness.h
+- [[point_9]] - code - src/view/witness.cpp
+- [[points_16]] - code - src/view/witness.cpp
 - [[points_around()_1]] - code - tests/determinism_test.cpp
 - [[put()_2]] - code - tests/determinism_test.cpp
-- [[refill()_1]] - code - src/view/cells.cpp
-- [[size_5]] - code - include/fieldgeom/view/cells.h
+- [[refill()]] - code - src/view/cells.cpp
+- [[refill()_1]] - code - src/view/witness.cpp
 - [[size_6]] - code - include/fieldgeom/view/cells.h
+- [[size_7]] - code - include/fieldgeom/view/cells.h
+- [[size_t_34]] - code
+- [[size_t_35]] - code
 - [[sort_together()]] - code - src/view/cells.cpp
+- [[spacing_1]] - code - include/fieldgeom/view/witness.h
 - [[span_23]] - code
-- [[string_66]] - code
+- [[span_24]] - code
+- [[span_25]] - code
+- [[span_26]] - code
+- [[span_27]] - code
+- [[step_5]] - code - src/view/witness.cpp
 - [[string_67]] - code
+- [[string_68]] - code
 - [[surface_cells()]] - code - src/view/cells.cpp
+- [[tolerance_3]] - code - include/fieldgeom/view/witness.h
+- [[tolerance_of()]] - code - src/view/witness.cpp
 - [[touch()]] - code - include/fieldgeom/view/cells.h
 - [[touch()_1]] - code - src/feature/edit.cpp
 - [[touches_any()]] - code - src/view/cells.cpp
+- [[uint32_t_48]] - code
 - [[uint32_t_49]] - code
 - [[uint32_t_50]] - code
-- [[uint32_t_51]] - code
+- [[uint64_t_30]] - code
+- [[uint64_t_31]] - code
 - [[uint64_t_32]] - code
 - [[uint64_t_33]] - code
-- [[uint64_t_34]] - code
-- [[uint8_t_7]] - code
-- [[uint8_t_8]] - code
-- [[vector_72]] - code
-- [[vector_73]] - code
-- [[vector_74]] - code
-- [[within_mm_2]] - code - include/fieldgeom/view/cells.h
+- [[uint8_t_10]] - code
+- [[uint8_t_11]] - code
+- [[unit()_6]] - code - src/view/witness.cpp
+- [[usable()]] - code - src/view/witness.cpp
+- [[vector_77]] - code
+- [[vector_78]] - code
+- [[vector_79]] - code
+- [[vector_80]] - code
+- [[way_3]] - code - src/view/witness.cpp
+- [[which]] - code - src/view/witness.cpp
+- [[within_mm_1]] - code - include/fieldgeom/view/cells.h
+- [[within_mm_2]] - code - include/fieldgeom/view/witness.h
+- [[witness.cpp]] - code - src/view/witness.cpp
+- [[witnesses()]] - code - src/view/witness.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -92,69 +167,98 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 28 edges to [[_COMMUNITY_Community 28]]
+- 22 edges to [[_COMMUNITY_Community 225]]
+- 18 edges to [[_COMMUNITY_Community 20]]
 - 17 edges to [[_COMMUNITY_Community 211]]
-- 15 edges to [[_COMMUNITY_Community 20]]
-- 11 edges to [[_COMMUNITY_Community 14]]
-- 10 edges to [[_COMMUNITY_Community 28]]
-- 8 edges to [[_COMMUNITY_Community 155]]
-- 8 edges to [[_COMMUNITY_Community 151]]
-- 7 edges to [[_COMMUNITY_Community 185]]
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 322]]
-- 4 edges to [[_COMMUNITY_Community 43]]
+- 14 edges to [[_COMMUNITY_Community 222]]
+- 11 edges to [[_COMMUNITY_Community 185]]
+- 9 edges to [[_COMMUNITY_Community 151]]
+- 8 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 118]]
+- 6 edges to [[_COMMUNITY_Community 333]]
+- 5 edges to [[_COMMUNITY_Community 138]]
+- 5 edges to [[_COMMUNITY_Community 345]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 228]]
+- 5 edges to [[_COMMUNITY_Community 179]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 438]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 221]]
+- 3 edges to [[_COMMUNITY_Community 352]]
+- 3 edges to [[_COMMUNITY_Community 330]]
+- 3 edges to [[_COMMUNITY_Community 145]]
 - 3 edges to [[_COMMUNITY_Community 172]]
-- 3 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 404]]
 - 2 edges to [[_COMMUNITY_Community 260]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 328]]
+- 2 edges to [[_COMMUNITY_Community 384]]
 - 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 14]]
 - 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 96]]
 - 2 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 221]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 4]]
 - 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 279]]
+- 2 edges to [[_COMMUNITY_Community 201]]
+- 2 edges to [[_COMMUNITY_Community 309]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 350]]
 - 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 371]]
+- 1 edge to [[_COMMUNITY_Community 391]]
 - 1 edge to [[_COMMUNITY_Community 408]]
 - 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 336]]
 - 1 edge to [[_COMMUNITY_Community 283]]
 - 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 402]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 352]]
-- 1 edge to [[_COMMUNITY_Community 228]]
+- 1 edge to [[_COMMUNITY_Community 155]]
 - 1 edge to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 153]]
 - 1 edge to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 - 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 237]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 332]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 366]]
+- 1 edge to [[_COMMUNITY_Community 397]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 313]]
-- 1 edge to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 374]]
 - 1 edge to [[_COMMUNITY_Community 304]]
 - 1 edge to [[_COMMUNITY_Community 390]]
-- 1 edge to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 251]]
 - 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 452]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 279]]
 - 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Box3]] - degree 102, connects to 39 communities
+- [[Box3]] - degree 108, connects to 48 communities
+- [[Evaluator]] - degree 42, connects to 19 communities
+- [[export_mesh()]] - degree 16, connects to 12 communities
 - [[dot-is_finite()]] - degree 16, connects to 8 communities
-- [[edge_box()]] - degree 10, connects to 5 communities
-- [[put()_2]] - degree 10, connects to 5 communities
-- [[SurfaceCells]] - degree 24, connects to 4 communities
+- [[creases()]] - degree 9, connects to 7 communities

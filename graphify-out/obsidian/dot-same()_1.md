@@ -27,10 +27,10 @@ in [[service_test.cpp]] · [tests/service_test.cpp:817](vscode://file/C:/Users/3
 
 ## Connections
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[Sample_28]] - `references` [EXTRACTED]
+- [[Sample_37]] - `references` [EXTRACTED]
 - [[ServiceDocumentTest]] - `method` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
-- [[bits()]] - `calls` [EXTRACTED]
+- [[bits()_1]] - `calls` [EXTRACTED]
 - [[number()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

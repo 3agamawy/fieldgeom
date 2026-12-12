@@ -67,7 +67,7 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD_1]] - `references` [EXTRACTED]
 - [[Later]] - `references` [EXTRACTED]
-- [[Placed_3]] - `references` [EXTRACTED]
+- [[Placed_4]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[View_4]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]

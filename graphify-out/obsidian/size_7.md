@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 265"
-location: "L32"
+community: "Community 246"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_246
 ---
 
 # size
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:32)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:54)
 
 ```cpp
-  double size;  // roughly how far the surface reaches from the origin
+  double size = 0.0;               // the side of a cell, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `defines` [EXTRACTED]
+- [[SurfaceCells]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_246

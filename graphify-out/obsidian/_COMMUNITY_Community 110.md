@@ -43,9 +43,9 @@ Where its members come from:
 - [[max_depth]] - code - include/fieldgeom/core/json_value.h
 - [[message]] - code - include/fieldgeom/core/json_value.h
 - [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_2]] - code
 - [[size_t_3]] - code
-- [[string_3]] - code
+- [[size_t_4]] - code
+- [[string_5]] - code
 - [[string_view_5]] - code
 - [[text_]] - code - src/core/json_value.cpp
 - [[uint32_t_3]] - code
@@ -60,7 +60,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 327]]
+- 3 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 122]]

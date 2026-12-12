@@ -97,15 +97,15 @@ Corners corners(const Body& body, const mesh::Creases& creases,
 
 ## Connections
 - [[dot-from_bits()]] - `calls` [EXTRACTED]
-- [[Body_2]] - `references` [EXTRACTED]
+- [[Body_3]] - `references` [EXTRACTED]
 - [[Creases]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[Witness_3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[dfm.cpp]] - `contains` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[span_16]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[span_18]] - `references` [EXTRACTED]
 - [[unit()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

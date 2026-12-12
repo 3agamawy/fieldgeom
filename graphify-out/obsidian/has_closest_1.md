@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 336"
-location: "L130"
+community: "Community 264"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/Community_264
 ---
 
 # has_closest
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:130)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:66)
 
 ```cpp
-  bool has_closest = true;
+  // A box that contains a point of the surface, a nearest one up to the width of `value`.
+  bool has_closest = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafSample]] - `defines` [EXTRACTED]
+- [[FaceSetSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/Community_264

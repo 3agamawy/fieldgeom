@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 69"
-location: "L571"
+community: "Community 398"
+location: "L690"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_398
 ---
 
 # main()
@@ -14,45 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:571](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:571)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:690](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:690)
 
 ```cpp
 int main(int argc, char** argv) {
-  std::size_t runs = 2000;
-  double seconds = 0.0;
-  std::vector<std::string> files;
+  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
+  api::EngineConfig config;
+  config.threads = std::min(4U, all > 4 ? all - 4 : 1U);
+  config.gpu = true;
+  Bench b;
+  std::string spring_file;
   for (int i = 1; i < argc; ++i) {
-    if (std::strcmp(argv[i], "--runs") == 0 && i + 1 < argc) {
-      runs = std::max<std::size_t>(1, std::strtoul(argv[++i], nullptr, 10));
-    } else if (std::strcmp(argv[i], "--gpu") == 0 && i + 1 < argc) {
-      seconds = std::strtod(argv[++i], nullptr);
+    const std::string arg = argv[i];
+    if (arg == "--threads" && i + 1 < argc) {
+      config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[++i])));
+    } else if (arg == "--no-gpu") {
+      config.gpu = false;
+    } else if (arg == "--rows" && i + 1 < argc) {
+      b.rows = static_cast<std::uint32_t>(std::clamp(std::atoi(argv[++i]), 12, 720));
+    } else if (arg == "--spring" && i + 1 < argc) {
+      spring_file = argv[++i];
+    } else if (arg == "--no-plate") {
+      b.with_plate = false;
     } else {
-      files.emplace_back(argv[i]);
+      std::fputs(
+          "fg_surface_paths [--threads n] [--no-gpu] [--rows n] [--no-plate] [--spring <file>]\n",
+          stderr);
+      return 1;
     }
   }
-  std::string why;
-  const auto engine = fg::gpu::BrickEngine::empty(why);
-  if (engine == nullptr || files.empty()) {
-    std::printf("%s\n", engine == nullptr ? why.c_str() : "which designs?");
-    return 2;
-  }
-  const unsigned threads = std::min(8U, std::max(1U, std::thread::hardware_concurrency()));
-  if (seconds > 0.0) {
-    return compare(files, runs, seconds, *engine, threads);
-  }
-  std::printf("%s\n", engine->device().c_str());
-  bool good = true;
-  for (const std::string& f : files) {
-    good = check(f, runs, *engine, threads) && good;
-  }
-  return good ? 0 : 1;
+  b.threads = config.threads;
+  b.engine = api::Engine::create(config);
+  std::printf("fg_surface_paths: %u threads, GPU %s, pictures of %u x %u\n", config.threads,
+              config.gpu ? "asked for" : "not asked for", b.rows * 4 / 3, b.rows);
+  if (b.with_plate) plate(b);
+  if (!spring_file.empty()) spring(b, spring_file);
+  return b.failed ? 1 : 0;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[check()_4]] - `calls` [EXTRACTED]
-- [[compare()_4]] - `calls` [EXTRACTED]
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
+- [[plate()_1]] - `calls` [EXTRACTED]
+- [[spring()]] - `calls` [EXTRACTED]
+- [[surface_paths.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_398

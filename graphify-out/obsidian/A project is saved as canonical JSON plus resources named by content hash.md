@@ -14,12 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.4 Project model
-> - A project is saved as a small text file (the model, in canonical JSON) plus its resources, each
->   in a file named by its hash. The text file can be read, compared and versioned. The original CAD
->   file is kept as a resource, so a part can be re-imported by a newer reader.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 9. Identity and provenance
+> *As built in step 2c* (`DECISIONS.md`, L1 to L15). The records are in `fg::graph`
+> (`graph/feature.h`): `Feature`, `FaceName` (role, number, and the node and face it comes from now),
+> `FaceRef`, `Datum`, and a catalogue of 27 kinds with a rule per role. They are stored in the shape
+> file. `owner_of` turns a `PatchId` into the feature and face name, and `resolve` turns a reference
+> into faces, by name only. What state a feature is in is worked out in a module of its own,
+> `fg::feature` (`feature/check.h`), which needs the compiled field: it samples the field on each
+> named face. Not built: recognising features in an import, datums taken from faces, names for the
+> pieces of a face that is cut in two, and the tree of features in the view page.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1342](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1342)
+Open in VS Code: [docs/ARCHITECTURE.md:1130](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1130)
 <!-- context:end -->
 
 ## Connections

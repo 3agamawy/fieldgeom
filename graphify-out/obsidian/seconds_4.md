@@ -2,7 +2,7 @@
 source_file: "bench/surface_paths.cpp"
 type: "code"
 community: "Community 313"
-location: "L362"
+location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:362](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:362)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:376](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:376)
 
 ```cpp
     double seconds = 0.0;
@@ -22,6 +22,6 @@ in [[surface_paths.cpp]] · [bench/surface_paths.cpp:362](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Mesh]] - `defines` [EXTRACTED]
+- [[Direct]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_313

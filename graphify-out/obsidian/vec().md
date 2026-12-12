@@ -33,7 +33,7 @@ Vec3 vec(const JsonValue* v, const char* what) {
 - [[dot-direct()]] - `calls` [EXTRACTED]
 - [[dot-edit()_2]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
-- [[dot-probe()_4]] - `calls` [EXTRACTED]
+- [[dot-probe()_5]] - `calls` [EXTRACTED]
 - [[dot-slice()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

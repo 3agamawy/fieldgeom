@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # near_another_face()
@@ -55,12 +55,12 @@ std::vector<std::uint8_t> near_another_face(const std::vector<Witness>& points) 
 <!-- context:end -->
 
 ## Connections
-- [[Witness_1]] - `references` [EXTRACTED]
+- [[Witness_4]] - `references` [EXTRACTED]
 - [[block_of()]] - `calls` [EXTRACTED]
 - [[find_ends()]] - `calls` [EXTRACTED]
-- [[refill()]] - `calls` [EXTRACTED]
+- [[refill()_1]] - `calls` [EXTRACTED]
 - [[uint8_t_14]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_79]] - `references` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

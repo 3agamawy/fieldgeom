@@ -18,17 +18,17 @@ Where its members come from:
 - [[Cell_11]] - code
 - [[Occupancy]] - code - include/fieldgeom/view/direct.h
 - [[any_open]] - code - include/fieldgeom/view/direct.h
-- [[cells_7]] - code - include/fieldgeom/view/direct.h
-- [[first_14]] - code - include/fieldgeom/view/direct.h
+- [[cells_8]] - code - include/fieldgeom/view/direct.h
+- [[first_12]] - code - include/fieldgeom/view/direct.h
 - [[full_1]] - code - include/fieldgeom/view/direct.h
-- [[int32_t_3]] - code
+- [[int32_t_4]] - code
 - [[nx_1]] - code - include/fieldgeom/view/direct.h
 - [[ny_1]] - code - include/fieldgeom/view/direct.h
 - [[nz]] - code - include/fieldgeom/view/direct.h
 - [[side_19]] - code - include/fieldgeom/view/direct.h
-- [[uint64_t_47]] - code
-- [[uint8_t_18]] - code
-- [[vector_113]] - code
+- [[uint64_t_50]] - code
+- [[uint8_t_19]] - code
+- [[vector_122]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 429]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 313]]
-- 1 edge to [[_COMMUNITY_Community 295]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 345]]
@@ -50,5 +50,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Occupancy]] - degree 21, connects to 8 communities
-- [[uint64_t_47]] - degree 2, connects to 1 community
-- [[vector_113]] - degree 2, connects to 1 community
+- [[uint64_t_50]] - degree 2, connects to 1 community
+- [[vector_122]] - degree 2, connects to 1 community

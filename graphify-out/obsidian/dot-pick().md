@@ -70,7 +70,7 @@ tags:
 
 ## Connections
 - [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-field()_1]] - `calls` [INFERRED]
+- [[dot-field()_2]] - `calls` [INFERRED]
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
@@ -79,8 +79,8 @@ tags:
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[dot()_5]] - `calls` [INFERRED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[string_10]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

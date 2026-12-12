@@ -36,10 +36,10 @@ Axes axes(const Camera& c) {
 
 ## Connections
 - [[Axes]] - `references` [EXTRACTED]
-- [[Camera_7]] - `references` [EXTRACTED]
+- [[Camera_6]] - `references` [EXTRACTED]
 - [[camera.cpp]] - `contains` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[ray()]] - `calls` [EXTRACTED]
 - [[valid()_1]] - `calls` [EXTRACTED]
 

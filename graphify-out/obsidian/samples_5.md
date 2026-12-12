@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/scan/compare.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 395"
-location: "L31"
+community: "Community 334"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_395
+  - community/Community_334
 ---
 
 # samples
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compare.h]] · [include/fieldgeom/scan/compare.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/scan/compare.h:31)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:65)
 
 ```cpp
-  std::uint64_t samples = 0;
+  std::uint32_t samples = 20000;          // seeded points per leaf of a primitive
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ReadOut]] - `defines` [EXTRACTED]
+- [[CheckOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_395
+#graphify/code #graphify/EXTRACTED #community/Community_334

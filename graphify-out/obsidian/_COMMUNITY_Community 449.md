@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 449
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Plates()]] - code - src/compile/formula.cpp
-- [[Group_1]] - code - src/compile/formula.cpp
-- [[leaf_19]] - code - src/compile/formula.cpp
-- [[shape_25]] - code - src/compile/formula.cpp
-- [[used_5]] - code - src/compile/formula.cpp
+- [[MemoryUse]] - code - include/fieldgeom/api/engine.h
+- [[allowed]] - code - include/fieldgeom/api/engine.h
+- [[from_12]] - code - include/fieldgeom/api/engine.h
+- [[string_120]] - code
+- [[uint64_t_61]] - code
+- [[used_4]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 293]]
-- 3 edges to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 316]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 363]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 
 ## Top bridge nodes
-- [[Group_1]] - degree 8, connects to 2 communities
-- [[dot-Plates()]] - degree 4, connects to 2 communities
+- [[uint64_t_61]] - degree 4, connects to 3 communities
+- [[string_120]] - degree 3, connects to 2 communities
+- [[MemoryUse]] - degree 6, connects to 1 community

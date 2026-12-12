@@ -23,7 +23,7 @@ enum class As { Swept, Splines };
 
 ## Connections
 - [[Splines_1]] - `case_of` [EXTRACTED]
-- [[Swept]] - `case_of` [EXTRACTED]
+- [[Swept_4]] - `case_of` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[rewrite()]] - `references` [EXTRACTED]
 

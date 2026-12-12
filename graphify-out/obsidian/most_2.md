@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/view/cells.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
 community: "Community 246"
-location: "L46"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cells.h]] · [include/fieldgeom/view/cells.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:46)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:87)
 
 ```cpp
-  std::uint64_t most = 4'000'000;  // cells. A grid that would hold more is not made
+  double tolerance = 0.0;          // how far a witness may be from the surface, mm. 0: spacing / 64
+  double within_mm = 0.0;          // eval::EvalOptions::within_mm
+  std::uint64_t most = 4'000'000;  // cells
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CellOptions]] - `defines` [EXTRACTED]
+- [[WitnessOptions]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/curvature.h"
 type: "code"
-community: "Community 56"
+community: "Community 28"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_28
 ---
 
 # FaceFoot
@@ -29,10 +29,10 @@ struct FaceFoot {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[foot()_4]] - `references` [EXTRACTED]
-- [[found_14]] - `defines` [EXTRACTED]
-- [[normal_13]] - `defines` [EXTRACTED]
-- [[point_20]] - `defines` [EXTRACTED]
+- [[foot()_3]] - `references` [EXTRACTED]
+- [[found_7]] - `defines` [EXTRACTED]
+- [[normal_6]] - `defines` [EXTRACTED]
+- [[point_10]] - `defines` [EXTRACTED]
 - [[querycurvature.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_28

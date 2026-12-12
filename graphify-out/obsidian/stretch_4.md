@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/query/curvature.cpp"
 type: "code"
-community: "Community 318"
-location: "L190"
+community: "Community 28"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_28
 ---
 
 # stretch
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:190](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:190)
+in [[querycurvature.cpp]] · [src/query/curvature.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/curvature.cpp:35)
 
 ```cpp
-  R rho;      // from the axis, or from the centre of a sphere
-  R stretch;  // how much an error across the axis grows on the way to the surface
+  double stretch = 1.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FootT]] - `defines` [EXTRACTED]
+- [[Own]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_318
+#graphify/code #graphify/EXTRACTED #community/Community_28

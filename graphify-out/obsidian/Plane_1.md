@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 211"
+community: "Community 246"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_246
 ---
 
 # Plane
@@ -27,8 +27,8 @@ struct Plane {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[export.cpp]] - `contains` [EXTRACTED]
-- [[n_1]] - `defines` [EXTRACTED]
+- [[n_3]] - `defines` [EXTRACTED]
 - [[onto()]] - `references` [EXTRACTED]
-- [[p_6]] - `defines` [EXTRACTED]
+- [[p_7]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_246

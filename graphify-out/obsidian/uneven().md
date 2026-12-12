@@ -46,7 +46,7 @@ double uneven(const Control* c, int du, int dv, int& by) {
 ## Connections
 - [[Control]] - `references` [EXTRACTED]
 - [[PatchFacecut_into_leaves()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

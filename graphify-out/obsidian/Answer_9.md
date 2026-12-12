@@ -1,12 +1,11 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 301"
-location: "L42"
+community: "Community 249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_249
 ---
 
 # Answer
@@ -14,15 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:42)
-
-```cpp
-using Answer = fg::eval::Sample;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[compare()_1]] - `references` [EXTRACTED]
-- [[seam_free_test.cpp]] - `contains` [EXTRACTED]
+- [[follow()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_249

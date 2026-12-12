@@ -29,7 +29,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `references` [EXTRACTED]
+- [[dot-add()_20]] - `references` [EXTRACTED]
 - [[dot-close()_1]] - `references` [EXTRACTED]
 - [[dot-open()_1]] - `references` [EXTRACTED]
 - [[dot-stretch()_2]] - `references` [EXTRACTED]
@@ -38,11 +38,11 @@ tags:
 - [[CUmemGenericAllocationHandle]] - `references` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
 - [[addresses]] - `defines` [EXTRACTED]
-- [[at_36]] - `defines` [EXTRACTED]
+- [[at_39]] - `defines` [EXTRACTED]
 - [[bytes_2]] - `defines` [EXTRACTED]
 - [[pair_9]] - `references` [EXTRACTED]
-- [[pieces_16]] - `defines` [EXTRACTED]
-- [[size_t_65]] - `references` [EXTRACTED]
-- [[vector_143]] - `references` [EXTRACTED]
+- [[pieces_15]] - `defines` [EXTRACTED]
+- [[size_t_68]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

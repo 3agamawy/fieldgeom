@@ -42,9 +42,9 @@ void write_round(const api::Document& document, std::string& out) {
 ## Connections
 - [[Document]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[label()_1]] - `calls` [EXTRACTED]
+- [[label()]] - `calls` [EXTRACTED]
 - [[point_text()_1]] - `calls` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
 - [[text_of()_5]] - `calls` [EXTRACTED]
 - [[write_text()_2]] - `calls` [EXTRACTED]
 

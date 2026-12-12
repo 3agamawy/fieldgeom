@@ -33,7 +33,7 @@ tags:
 > | T12 | **Before any npm package is adopted, a licence report of its whole dependency tree is produced. A copyleft or unidentified licence stops the adoption until you decide** | The product ships, and npm packages bring dependencies of their own | Cheap |
 > | T13 | **A quick tier of the tests: `tools/build.ps1 -Quick` leaves out the slow tests listed in `tests/slow_tests.txt`** (2026-12-11, on the owner's word "ok do it"). The list holds the 70 tests that took 5 seconds or more in a full run with either compiler. A full run, with both compilers, stays the rule before a commit | Measured on the two full runs of 2026-12-11: 604 tests took 1,747 s with  …
 
-Open in VS Code: [docs/DECISIONS.md:72](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:72)
+Open in VS Code: [docs/DECISIONS.md:75](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:75)
 <!-- context:end -->
 
 ## Connections

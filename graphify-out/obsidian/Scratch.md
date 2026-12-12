@@ -35,8 +35,8 @@ struct Scratch {
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[over_box]] - `defines` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[samples_6]] - `defines` [EXTRACTED]
-- [[vector_131]] - `references` [EXTRACTED]
+- [[samples_8]] - `defines` [EXTRACTED]
+- [[vector_142]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

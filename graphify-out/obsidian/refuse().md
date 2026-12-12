@@ -29,6 +29,6 @@ EditPlan refuse(std::string why) {
 - [[EditPlan]] - `references` [EXTRACTED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
 - [[plan_edit()]] - `calls` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

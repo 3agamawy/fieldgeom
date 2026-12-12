@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 157"
 location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_157
 ---
 
 # .end_point()
@@ -36,4 +36,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:356](vscode://file/C:/User
 - [[end_of()_2]] - `calls` [INFERRED]
 - [[start_of()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_157

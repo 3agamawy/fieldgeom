@@ -17,14 +17,14 @@ Where its members come from:
 - [[dot-version()]] - code - include/fieldgeom/api/engine.h
 - [[Answer_2]] - code - bench/freeform_trial.h
 - [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[hi_22]] - code - bench/freeform_trial.h
+- [[hi_19]] - code - bench/freeform_trial.h
 - [[int8_t]] - code
-- [[lo_23]] - code - bench/freeform_trial.h
+- [[lo_20]] - code - bench/freeform_trial.h
 - [[looks_1]] - code - bench/freeform_trial.h
 - [[major_1]] - code - include/fieldgeom/api/engine.h
 - [[minor_1]] - code - include/fieldgeom/api/engine.h
 - [[open_11]] - code - bench/freeform_trial.h
-- [[patch_9]] - code - include/fieldgeom/api/engine.h
+- [[patch_10]] - code - include/fieldgeom/api/engine.h
 - [[side_17]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
 - [[uint8_t_13]] - code
@@ -38,7 +38,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 212]]
 

@@ -30,8 +30,8 @@ std::string placed_shape(const std::string& text) {
 
 ## Connections
 - [[Graph]] - `references` [INFERRED]
-- [[TEST()_45]] - `calls` [EXTRACTED]
+- [[TEST()_49]] - `calls` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
-- [[string_128]] - `references` [EXTRACTED]
+- [[string_134]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

@@ -22,13 +22,13 @@ Where its members come from:
 - [[dot-r0()]] - code - tests/face_set_test.cpp
 - [[dot-r1()]] - code - tests/face_set_test.cpp
 - [[Frustum]] - code - tests/face_set_test.cpp
-- [[angle_2]] - code - tests/face_set_test.cpp
+- [[angle_1]] - code - tests/face_set_test.cpp
 - [[apex_1]] - code - tests/face_set_test.cpp
 - [[axis_3]] - code - tests/face_set_test.cpp
 - [[base]] - code - tests/face_set_test.cpp
 - [[halves_1]] - code - tests/face_set_test.cpp
 - [[height_1]] - code - tests/face_set_test.cpp
-- [[name_24]] - code - tests/face_set_test.cpp
+- [[name_27]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

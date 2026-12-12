@@ -24,6 +24,6 @@ in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:47](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `defines` [EXTRACTED]
+- [[Extent_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

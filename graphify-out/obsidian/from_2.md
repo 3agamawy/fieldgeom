@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/sweep/sweep.h"
 type: "code"
-community: "Community 143"
-location: "L72"
+community: "Community 14"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_14
 ---
 
 # from
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:72)
+in [[sweep.h]] · [include/fieldgeom/sweep/sweep.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/sweep/sweep.h:31)
 
 ```cpp
-  // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
-  std::shared_ptr<const std::vector<FaceFrom>> from;
+  Vec3 from;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[Move]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_14

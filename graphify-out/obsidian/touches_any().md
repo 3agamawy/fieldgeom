@@ -30,8 +30,8 @@ bool touches_any(const Box3& box, std::span<const Box3> boxes) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[cells.cpp]] - `contains` [EXTRACTED]
 - [[descend()]] - `calls` [EXTRACTED]
-- [[refill()_1]] - `calls` [EXTRACTED]
-- [[span_23]] - `references` [EXTRACTED]
+- [[refill()]] - `calls` [EXTRACTED]
+- [[span_25]] - `references` [EXTRACTED]
 - [[touch()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

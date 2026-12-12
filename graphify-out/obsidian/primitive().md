@@ -34,11 +34,11 @@ Node primitive(const Piece& p, std::string name) {
 <!-- context:end -->
 
 ## Connections
-- [[Node_7]] - `references` [EXTRACTED]
+- [[Node_6]] - `references` [EXTRACTED]
 - [[Piece_5]] - `references` [EXTRACTED]
 - [[edit.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[plan_edit()]] - `calls` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

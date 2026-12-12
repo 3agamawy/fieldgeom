@@ -1,12 +1,12 @@
 ---
-source_file: "bench/surface_paths.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 374"
-location: "L61"
+community: "Community 8"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/Community_8
 ---
 
 # stated
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_paths.cpp]] · [bench/surface_paths.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:61)
+in [[reader_impl.h]] · [src/step/reader_impl.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:74)
 
 ```cpp
-  std::vector<double> t;       // how far along the pixel's ray
-  std::vector<double> stated;  // the surface is said to be no farther from the shown point
+    double stated = -1.0;  // the stated uncertainty in millimetres. Negative: none
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Picture]] - `defines` [EXTRACTED]
+- [[Context_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_374
+#graphify/code #graphify/EXTRACTED #community/Community_8

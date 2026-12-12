@@ -58,8 +58,8 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:181](vscode://file/C:
 - [[Active]] - `references` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
-- [[vector_88]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[uint32_t_61]] - `references` [EXTRACTED]
+- [[vector_95]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

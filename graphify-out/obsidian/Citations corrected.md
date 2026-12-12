@@ -2,7 +2,7 @@
 source_file: "docs/REFERENCES.md"
 type: "document"
 community: "Community 282"
-location: "L128"
+location: "L138"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/REFERENCES.md` › References: prior art, what fieldgeom takes from it, and where it differs
+> [!quote] [[REFERENCES_1|docs/REFERENCES.md]] › References: prior art, what fieldgeom takes from it, and where it differs
 > **Citations corrected**
 >
 > Against the citations as the owner first gave them on 2026-12-10:
@@ -30,7 +30,7 @@ tags:
 > - The count of public files: 1,588 is the set of step 2. The comparison with Open CASCADE ran on
 >   1,490 of them, the 745 before and after pairs of the BenchCAD edit set, at 26,956,671 points.
 
-Open in VS Code: [docs/REFERENCES.md:128](vscode://file/C:/Users/3agamawy/fieldgeom/docs/REFERENCES.md:128)
+Open in VS Code: [docs/REFERENCES.md:138](vscode://file/C:/Users/3agamawy/fieldgeom/docs/REFERENCES.md:138)
 <!-- context:end -->
 
 ## Connections

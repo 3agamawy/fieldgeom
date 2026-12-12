@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 316
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Cell_2]] - code - src/mesh/surface.cpp
-- [[child_6]] - code - src/mesh/surface.cpp
-- [[live]] - code - src/mesh/surface.cpp
-- [[near_6]] - code - src/mesh/surface.cpp
-- [[near_count]] - code - src/mesh/surface.cpp
-- [[x_19]] - code - src/mesh/surface.cpp
-- [[y_16]] - code - src/mesh/surface.cpp
-- [[z_19]] - code - src/mesh/surface.cpp
+- [[GpuUse]] - code - include/fieldgeom/api/engine.h
+- [[asking]] - code - include/fieldgeom/api/engine.h
+- [[device_1]] - code - include/fieldgeom/api/engine.h
+- [[groups]] - code - include/fieldgeom/api/engine.h
+- [[left_3]] - code - include/fieldgeom/api/engine.h
+- [[left_by]] - code - include/fieldgeom/api/engine.h
+- [[memory_6]] - code - include/fieldgeom/api/engine.h
+- [[needed_1]] - code - include/fieldgeom/api/engine.h
+- [[points_19]] - code - include/fieldgeom/api/engine.h
+- [[preparing_1]] - code - include/fieldgeom/api/engine.h
+- [[uint32_t_68]] - code
+- [[used_2]] - code - include/fieldgeom/api/engine.h
+- [[why_5]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 362]]
-- 1 edge to [[_COMMUNITY_Community 179]]
+- 2 edges to [[_COMMUNITY_Community 449]]
 - 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Cell_2]] - degree 11, connects to 3 communities
+- [[GpuUse]] - degree 17, connects to 4 communities

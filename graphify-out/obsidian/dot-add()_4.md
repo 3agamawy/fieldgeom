@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "include/fieldgeom/process/frames.h"
 type: "code"
-community: "Community 291"
-location: "L140"
+community: "Community 78"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/Community_78
 ---
 
 # .add()
@@ -14,38 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:140](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:140)
+`fg::process::Frames::add` · in [[frames.h]] · [include/fieldgeom/process/frames.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/process/frames.h:54)
 
-```text
-  __device__ void add(float l, float h, int s) {
-    if (l > best) {
-      return;
-    }
-    if (count == kPlaces) {
-      int kept = 0;
-      for (int i = 0; i < count; ++i) {
-        if (!(lo[i] > best)) {
-          lo[kept] = lo[i];
-          hi[kept] = hi[i];
-          side[kept++] = side[i];
-        }
-      }
-      count = kept;
-      if (count == kPlaces) {  // join the new one to the last
-        lo[count - 1] = fminf(lo[count - 1], l);
-        hi[count - 1] = fminf(hi[count - 1], h);
-        side[count - 1] = side[count - 1] == s ? s : 0;
-        return;
-      }
-    }
-    lo[count] = l;
-    hi[count] = h;
-    side[count++] = s;
-  }
+```cpp
+  // A new frame, placed in `parent`: `placed` gives its origin and its three axes in the
+  // parent's coordinates. No frame (v == 0), with `why` filled in, when the parent does not
+  // exist, the name is empty or taken, or the axes are not of unit length, perpendicular and
+  // right-handed within 1e-9.
+  FrameId add(std::string name, FrameId parent, const Frame3& placed, std::string* why = nullptr);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[State]] - `method` [EXTRACTED]
+- [[Frames]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_291
+#graphify/code #graphify/EXTRACTED #community/Community_78

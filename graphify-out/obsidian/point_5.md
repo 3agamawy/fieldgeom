@@ -1,12 +1,12 @@
 ---
-source_file: "src/view/witness.cpp"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 14"
-location: "L26"
+community: "Community 180"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_180
 ---
 
 # point
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[witness.cpp]] · [src/view/witness.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:26)
+in [[query.h]] · [include/fieldgeom/query/query.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:47)
 
 ```cpp
-  Vec3 at;           // where the field is asked next
-  Vec3 point;        // the candidate
+  bool started_inside = false;  // the ray starts in the material: the hit is its start
+  double t = 0.0;               // how far along the ray, mm
+  Vec3 point;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seeker]] - `defines` [EXTRACTED]
+- [[RayHit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_180

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 35"
-location: "L107"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:107)
+`fg::graph::Graph` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:109)
 
 ```cpp
 class Graph {
@@ -27,6 +27,8 @@ class Graph {
   // An imported solid. `exact` records what the importer found: every face is of a kind the kernel
   // evaluates exactly and the shell is closed and consistent.
   NodeId add_face_set(const ResourceId& solid, bool exact, std::string_view name = {});
+  // The solid that a tool sweeps along its moves (fieldgeom/sweep/sweep.h), named by its hash.
+  NodeId add_sweep(const ResourceId& swept, std::string_view name = {});
   ParamId add_param(std::string_view name, double value);
 
   // Edits. Each returns the edited graph; this one is unchanged. An id that does not exist gives
@@ -84,6 +86,7 @@ class Graph {
 - [[dot-add()_3]] - `method` [EXTRACTED]
 - [[dot-add_face_set()]] - `method` [EXTRACTED]
 - [[dot-add_param()]] - `method` [EXTRACTED]
+- [[dot-add_sweep()]] - `method` [EXTRACTED]
 - [[dot-check_nodes()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
 - [[dot-find()_2]] - `method` [EXTRACTED]
@@ -108,6 +111,7 @@ class Graph {
 - [[Graphadd()]] - `method` [EXTRACTED]
 - [[Graphadd_face_set()]] - `method` [EXTRACTED]
 - [[Graphadd_param()]] - `method` [EXTRACTED]
+- [[Graphadd_sweep()]] - `method` [EXTRACTED]
 - [[Graphcheck_nodes()]] - `method` [EXTRACTED]
 - [[Graphclassify()]] - `method` [EXTRACTED]
 - [[Graphfind()]] - `method` [EXTRACTED]
@@ -125,33 +129,38 @@ class Graph {
 - [[Scene]] - `references` [EXTRACTED]
 - [[Scene_1]] - `references` [EXTRACTED]
 - [[Shape]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `references` [INFERRED]
+- [[Stock]] - `references` [EXTRACTED]
+- [[StockStock()]] - `references` [EXTRACTED]
+- [[Stockprogram()]] - `references` [INFERRED]
+- [[TEST()_35]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `references` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [INFERRED]
 - [[as_design()]] - `references` [INFERRED]
 - [[block_with_hole()]] - `references` [INFERRED]
 - [[block_with_hole()_2]] - `references` [INFERRED]
-- [[box()]] - `references` [EXTRACTED]
+- [[box()_1]] - `references` [EXTRACTED]
 - [[box()_2]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
 - [[changes_sign_near()]] - `references` [EXTRACTED]
 - [[check_identity()]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
-- [[codes()]] - `references` [EXTRACTED]
+- [[codes()_1]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
 - [[combine()]] - `references` [EXTRACTED]
 - [[compile()]] - `references` [EXTRACTED]
 - [[cone()]] - `references` [EXTRACTED]
 - [[count_references()]] - `references` [EXTRACTED]
+- [[cube()]] - `references` [EXTRACTED]
+- [[cusp()]] - `references` [INFERRED]
 - [[cylinder()]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
 - [[design_face_json()]] - `references` [INFERRED]
 - [[face_text()_1]] - `references` [EXTRACTED]
-- [[fingerprint()]] - `references` [EXTRACTED]
-- [[frame_of()]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `references` [EXTRACTED]
 - [[frame_of()_1]] - `references` [EXTRACTED]
+- [[frame_of()]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[has_kind()]] - `references` [EXTRACTED]
@@ -175,8 +184,9 @@ class Graph {
 - [[part_twin()]] - `references` [EXTRACTED]
 - [[patch_json()]] - `references` [INFERRED]
 - [[place()_1]] - `references` [EXTRACTED]
+- [[placed()]] - `references` [EXTRACTED]
+- [[placed()_4]] - `references` [EXTRACTED]
 - [[placed()_3]] - `references` [EXTRACTED]
-- [[placed()_2]] - `references` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
 - [[placed_shape()]] - `references` [INFERRED]
 - [[plain_field()]] - `references` [EXTRACTED]
@@ -191,9 +201,9 @@ class Graph {
 - [[sizes_json()]] - `references` [INFERRED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_38]] - `references` [EXTRACTED]
+- [[uint64_t_46]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 - [[write_json()_3]] - `references` [INFERRED]
 - [[write_text()_2]] - `references` [INFERRED]
 

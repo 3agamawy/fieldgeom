@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[Near_1]] - code - include/fieldgeom/prim/formula.h
 - [[e_3]] - code - include/fieldgeom/prim/formula.h
-- [[face_36]] - code - include/fieldgeom/prim/formula.h
+- [[face_33]] - code - include/fieldgeom/prim/formula.h
 - [[hair]] - code - include/fieldgeom/prim/formula.h
-- [[to_9]] - code - include/fieldgeom/prim/formula.h
+- [[to_10]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 288]]
 - 1 edge to [[_COMMUNITY_Community 163]]
 
 ## Top bridge nodes
-- [[Near_1]] - degree 7, connects to 2 communities
+- [[Near_1]] - degree 7, connects to 3 communities

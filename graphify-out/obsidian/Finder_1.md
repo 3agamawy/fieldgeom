@@ -1,12 +1,12 @@
 ---
 source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 246"
 location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_246
 ---
 
 # Finder
@@ -28,15 +28,15 @@ struct Finder {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_8]] - `references` [EXTRACTED]
+- [[Sample_26]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
 - [[got]] - `defines` [EXTRACTED]
-- [[hi_2]] - `defines` [EXTRACTED]
-- [[lo_2]] - `defines` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
-- [[way_1]] - `defines` [EXTRACTED]
+- [[hi_10]] - `defines` [EXTRACTED]
+- [[lo_10]] - `defines` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
+- [[way_3]] - `defines` [EXTRACTED]
 - [[which]] - `defines` [EXTRACTED]
 - [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_246

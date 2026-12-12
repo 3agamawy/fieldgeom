@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/browser.mjs"
 type: "code"
-community: "Community 444"
+community: "Community 112"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_444
+  - community/Community_112
 ---
 
 # picture()
@@ -26,8 +26,8 @@ const picture = async (name) => {
 
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
-- [[pause()_1]] - `calls` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
 - [[send()]] - `calls` [EXTRACTED]
 - [[until()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_444
+#graphify/code #graphify/EXTRACTED #community/Community_112

@@ -32,11 +32,11 @@ struct Plane {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[across]] - `defines` [EXTRACTED]
 - [[down]] - `defines` [EXTRACTED]
-- [[origin_4]] - `defines` [EXTRACTED]
+- [[origin_6]] - `defines` [EXTRACTED]
 - [[pixel_1]] - `defines` [EXTRACTED]
 - [[plane_of()]] - `references` [EXTRACTED]
 - [[seen()]] - `references` [EXTRACTED]
 - [[surface_paths.cpp]] - `contains` [EXTRACTED]
-- [[way_9]] - `defines` [EXTRACTED]
+- [[way_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_439

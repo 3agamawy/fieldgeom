@@ -33,11 +33,11 @@ Part made(std::string name, const Graph& g, NodeId root) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Part_7]] - `references` [EXTRACTED]
-- [[TEST()_35]] - `calls` [EXTRACTED]
+- [[TEST()_40]] - `calls` [EXTRACTED]
 - [[block()]] - `calls` [EXTRACTED]
 - [[plate()]] - `calls` [EXTRACTED]
 - [[ring()_1]] - `calls` [EXTRACTED]
-- [[string_105]] - `references` [EXTRACTED]
+- [[string_107]] - `references` [EXTRACTED]
 - [[view_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_397

@@ -34,11 +34,11 @@ struct RefPart {
 - [[box_of()_3]] - `references` [EXTRACTED]
 - [[part_22]] - `defines` [EXTRACTED]
 - [[path_11]] - `defines` [EXTRACTED]
-- [[program_17]] - `defines` [EXTRACTED]
+- [[program_18]] - `defines` [EXTRACTED]
 - [[reference()]] - `references` [EXTRACTED]
-- [[shared_ptr_51]] - `references` [EXTRACTED]
+- [[shared_ptr_56]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
-- [[uint32_t_105]] - `references` [EXTRACTED]
-- [[vector_146]] - `references` [EXTRACTED]
+- [[uint32_t_107]] - `references` [EXTRACTED]
+- [[vector_156]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

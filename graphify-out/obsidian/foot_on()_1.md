@@ -48,6 +48,6 @@ SurfaceFoot foot_on(const FaceSurface& s, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcurvature.cpp]] - `contains` [EXTRACTED]
 - [[is_finite()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

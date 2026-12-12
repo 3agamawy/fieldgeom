@@ -42,7 +42,7 @@ struct Diagnostic {
 - [[Severity]] - `references` [EXTRACTED]
 - [[check_identity()]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
-- [[code]] - `defines` [EXTRACTED]
+- [[code_1]] - `defines` [EXTRACTED]
 - [[compile_text()]] - `references` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[effect]] - `defines` [EXTRACTED]
@@ -54,10 +54,11 @@ struct Diagnostic {
 - [[has()_1]] - `references` [EXTRACTED]
 - [[line_3]] - `defines` [EXTRACTED]
 - [[message_1]] - `defines` [EXTRACTED]
+- [[probe()_3]] - `references` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 - [[uint32_t_12]] - `references` [EXTRACTED]
-- [[uint64_t_9]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_129

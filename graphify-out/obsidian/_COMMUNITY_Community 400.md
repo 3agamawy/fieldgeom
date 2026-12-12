@@ -15,16 +15,16 @@ Where its members come from:
 
 ## Members
 - [[DfmRequest]] - code - include/fieldgeom/api/checks.h
-- [[Scene_31]] - code
+- [[Scene_32]] - code
 - [[check_5]] - code - include/fieldgeom/api/checks.h
 - [[clearance_4]] - code - include/fieldgeom/api/checks.h
 - [[other_4]] - code - include/fieldgeom/api/checks.h
 - [[reach_11]] - code - include/fieldgeom/api/checks.h
-- [[shared_ptr_38]] - code
+- [[shared_ptr_46]] - code
 - [[spacing_4]] - code - include/fieldgeom/api/checks.h
 - [[tool_radius]] - code - include/fieldgeom/api/checks.h
 - [[under]] - code - include/fieldgeom/api/checks.h
-- [[way_7]] - code - include/fieldgeom/api/checks.h
+- [[way_5]] - code - include/fieldgeom/api/checks.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 399]]
 - 1 edge to [[_COMMUNITY_Community 401]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[DfmRequest]] - degree 15, connects to 5 communities

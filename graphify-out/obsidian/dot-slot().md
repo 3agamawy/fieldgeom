@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 25"
 location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_25
 ---
 
 # .slot()
@@ -45,11 +45,11 @@ in [[formula.cpp]] · [src/compile/formula.cpp:229](vscode://file/C:/Users/3agam
 ## Connections
 - [[dot-corners()_2]] - `calls` [EXTRACTED]
 - [[dot-face()_1]] - `calls` [EXTRACTED]
-- [[dot-find()_6]] - `calls` [EXTRACTED]
+- [[dot-find()_7]] - `calls` [EXTRACTED]
 - [[dot-turned()]] - `calls` [EXTRACTED]
 - [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_47]] - `references` [EXTRACTED]
+- [[size_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_25
