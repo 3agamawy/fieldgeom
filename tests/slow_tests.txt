@@ -1,9 +1,9 @@
 # The slow tests: the ones the quick tier leaves out (tools/build.ps1 -Quick).
 #
 # One name per line, as ctest lists it. A test stands here when it took 5 seconds or more in a
-# full run with MSVC or with clang-cl on the development computer (both runs of 2026-12-11:
-# 604 tests, 1,747 s and 1,725 s). These 70 tests took 1516 s of the MSVC run. The other 534 took
-# 231 s.
+# full run with MSVC or with clang-cl on the development computer (the last runs, of 2026-12-11:
+# 626 tests, 1,631 s and 1,487 s). These 73 tests took 1,406 s of the MSVC run. The other 553 took
+# 223 s.
 #
 # Nothing here is skipped for good: a full run (no -Quick) runs every test, and both compilers
 # pass in full before a commit. To refresh the list, take the times from the log of a full run.
@@ -19,6 +19,8 @@ Bricks.ScoresAreThoseOfTheReference
 Bricks.SeveralSolidsAreAnsweredAsOne
 Bricks.TheGraphicsCardGivesTheSameBits
 Bricks.TheSecondLookIsRight
+Budget.APlantedFaultIsReportedAndNoWrongAnswerLeaves
+Budget.TilesGiveTheBitsOfTheWholeRun
 Cli.DfmAsksTheFourQuestionsAboutMakingAPart
 Cli.MeshWritesAnStlWithTheRecordOfEveryTriangle
 CurveEdges.AJointOnAPathsPlaneIsCountedOnce
@@ -73,6 +75,7 @@ ServiceDocumentTest.UndoThroughTheServiceGivesThePartBack
 ServiceTest.ACutAndTheSolidComeAsPacks
 ServiceTest.TheMapFindsAStepOfATenthOfAMillimetre
 ShapeFingerprint.TheFormulaHasTheSurfaceOfTheEngine
+Stock.LeavingMovesOutChangesNoBit
 SurfaceGolden.TheSurfaceOfEveryExampleIsWhatItWasBeforeStepOne
 Witnesses.APieceEndsWhereItsFaceEnds
 Witnesses.ARefillAfterADragEqualsACacheMadeFromNothing

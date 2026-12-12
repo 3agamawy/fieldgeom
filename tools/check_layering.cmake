@@ -9,17 +9,20 @@ cmake_minimum_required(VERSION 3.24)
 # the rule is in force before the first file of either is written.
 # `view`, `scan` and `dfm` are the modules of Phase 1.5 (docs/specs/PHASE_1_5.md): the two new
 # ways to form the surface, a scan against a part, and the questions a milled part is judged by.
-set(FG_GEOMETRY core graph prim brep gpu compile eval query feature view mesh boundary io step
-                scan dfm)
+# `sweep` is the first module of Phase 2 (docs/specs/PHASE_2_M1.md): the shape of a tool and the
+# solid it sweeps along its moves. That is geometry, so the module is one of these.
+set(FG_GEOMETRY core graph prim brep sweep gpu compile eval query feature view mesh boundary io
+                step scan dfm)
 set(FG_MODULES ${FG_GEOMETRY} process motion api)
 set(FG_DEPS_core "")
 set(FG_DEPS_graph core)
 set(FG_DEPS_prim core)
 set(FG_DEPS_brep core prim)
+set(FG_DEPS_sweep core)
 set(FG_DEPS_gpu core prim brep)
-set(FG_DEPS_compile core graph prim brep)
-set(FG_DEPS_eval core graph prim brep compile)
-set(FG_DEPS_query core graph prim brep compile eval)
+set(FG_DEPS_compile core graph prim brep sweep)
+set(FG_DEPS_eval core graph prim brep sweep compile)
+set(FG_DEPS_query core graph prim brep sweep compile eval)
 set(FG_DEPS_feature core graph prim brep compile eval)
 set(FG_DEPS_view core graph prim brep compile eval query)
 set(FG_DEPS_mesh core graph prim brep compile eval query view)
@@ -28,8 +31,8 @@ set(FG_DEPS_io core brep)
 set(FG_DEPS_step core brep io)
 set(FG_DEPS_scan core graph prim brep compile eval io)
 set(FG_DEPS_dfm core graph prim brep compile eval query view mesh)
-set(FG_DEPS_process core graph prim brep compile eval query)
-set(FG_DEPS_motion core graph prim brep compile eval query process)
+set(FG_DEPS_process core graph prim brep sweep compile eval query)
+set(FG_DEPS_motion core graph prim brep sweep compile eval query process)
 set(FG_DEPS_api ${FG_GEOMETRY} process motion)
 
 set(bad 0)

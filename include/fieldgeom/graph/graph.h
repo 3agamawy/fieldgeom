@@ -26,7 +26,9 @@
 //   Complement    1       none. Inside and outside swapped
 //   Offset        1       distance. Above 0 grows the shape, below 0 shrinks it
 //
-// Profile2D, Revolve and Sweep are reserved and not accepted yet.
+//   Sweep         0       none, and one resource: the solid a tool sweeps along its moves
+// Profile2D and Revolve are reserved and not accepted yet. A Sweep is accepted in a graph, and in
+// no shape file yet (graph/shape.h).
 #pragma once
 
 #include <array>
@@ -114,6 +116,8 @@ class Graph {
   // An imported solid. `exact` records what the importer found: every face is of a kind the kernel
   // evaluates exactly and the shell is closed and consistent.
   NodeId add_face_set(const ResourceId& solid, bool exact, std::string_view name = {});
+  // The solid that a tool sweeps along its moves (fieldgeom/sweep/sweep.h), named by its hash.
+  NodeId add_sweep(const ResourceId& swept, std::string_view name = {});
   ParamId add_param(std::string_view name, double value);
 
   // Edits. Each returns the edited graph; this one is unchanged. An id that does not exist gives

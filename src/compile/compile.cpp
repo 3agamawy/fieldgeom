@@ -140,8 +140,9 @@ struct Slot {
 
 class Lowering {
  public:
-  Lowering(const Graph& g, const Resources& resources, Program& out, std::vector<Diagnostic>& d)
-      : g_(g), resources_(resources), out_(out), diagnostics_(d) {
+  Lowering(const Graph& g, const Resources& resources, const Sweeps& sweeps, Program& out,
+           std::vector<Diagnostic>& d)
+      : g_(g), resources_(resources), sweeps_(sweeps), out_(out), diagnostics_(d) {
     out_.instances.push_back({});
     instance_index_.emplace(std::vector<NodeId>{}, 0U);
   }
@@ -215,9 +216,10 @@ class Lowering {
         out_.tape.push_back({Op::Offset, a.at, 0, world});
         return {static_cast<std::uint32_t>(out_.tape.size() - 1), box};
       }
+      case Kind::Sweep:
+        return sweep(n, ctx);
       case Kind::Profile2D:
       case Kind::Revolve:
-      case Kind::Sweep:
         break;  // validate has rejected these
     }
     return {};
@@ -402,6 +404,41 @@ class Lowering {
     return push(leaf);
   }
 
+  // The solid a tool sweeps along its moves: the node names it by its hash, and `sweeps_`
+  // supplies it.
+  Slot sweep(const Node& n, const Context& ctx) {
+    Leaf leaf;
+    leaf.kind = LeafKind::Sweep;
+    leaf.source = n.id;
+    leaf.instance = instance_of(ctx.path);
+    leaf.place.identity = ctx.identity;
+    leaf.place.to_local = ctx.to_local;
+    if (!finish_placement(leaf.place)) {
+      error(n, "compile.placement",
+            describe(n) +
+                ": the transforms above it do not add up to a rotation, a move and a "
+                "uniform scale",
+            "The shape cannot be built.");
+      return {};
+    }
+    const graph::ResourceId& id = n.resources[0];
+    std::shared_ptr<const sweep::Swept> swept = sweeps_ ? sweeps_(id) : nullptr;
+    if (swept == nullptr || swept->id() != id.hash) {
+      error(n, "compile.resource",
+            describe(n) + ": the swept solid it names (" + to_hex(id.hash).substr(0, 12) +
+                "...) was not supplied",
+            "The shape cannot be built.");
+      return {};
+    }
+    const auto known = std::find(out_.sweeps.begin(), out_.sweeps.end(), swept);
+    leaf.resource = static_cast<std::uint32_t>(known - out_.sweeps.begin());
+    leaf.bounds = world_box(leaf.place, swept->bounds());
+    if (known == out_.sweeps.end()) {
+      out_.sweeps.push_back(std::move(swept));
+    }
+    return push(leaf);
+  }
+
   // A world box around a box of the leaf's own frame.
   static Box3 world_box(const Placement& place, const Box3& own) {
     Box3 out = Box3::everything();
@@ -425,6 +462,7 @@ class Lowering {
 
   const Graph& g_;
   const Resources& resources_;
+  const Sweeps& sweeps_;
   Program& out_;
   std::vector<Diagnostic>& diagnostics_;
   std::map<std::vector<NodeId>, std::uint32_t> instance_index_;  // of out_.instances
@@ -466,6 +504,22 @@ void check_identity(const Graph& g, const Program& program, std::vector<Diagnost
         program.face_sets[leaf.resource] != nullptr) {
       faces = program.face_sets[leaf.resource]->info().model_faces;
     }
+    if (leaf.kind == LeafKind::Sweep && leaf.resource < program.sweeps.size()) {
+      // The record of a swept surface holds the move, the stage of the tool and the sweep.
+      const sweep::Swept& swept = *program.sweeps[leaf.resource];
+      if (swept.moves().size() > PatchId::kMaxOp + 1) {
+        refuse(0, leaf.source, "the number of moves of one sweep", swept.moves().size(),
+               PatchId::kMaxOp + 1);
+      }
+      if (swept.tool().stages.size() > kSweepStages) {
+        refuse(1, leaf.source, "the number of stages of one tool", swept.tool().stages.size(),
+               kSweepStages);
+      }
+      if (leaf.resource > PatchId::kMaxParent) {
+        refuse(2, leaf.source, "the number of sweeps", leaf.resource, PatchId::kMaxParent);
+      }
+      continue;
+    }
     check(leaf.source, leaf.source.v, faces, leaf.instance);
     if (leaf.from != nullptr) {
       for (const FaceFrom& from : *leaf.from) {
@@ -483,14 +537,14 @@ IVec3 to_own(const Placement& place, const IVec3& world) {
 }  // namespace
 
 Compiled compile(const Graph& graph, NodeId root, const Resources& resources,
-                 std::span<const InstanceInfo> placements) {
+                 std::span<const InstanceInfo> placements, const Sweeps& sweeps) {
   Compiled result;
   result.diagnostics = graph.validate(root);
   if (!result.diagnostics.empty()) {
     return result;
   }
   auto program = std::make_shared<Program>();
-  Lowering lowering(graph, resources, *program, result.diagnostics);
+  Lowering lowering(graph, resources, sweeps, *program, result.diagnostics);
   lowering.keep(placements);
   const Slot top = lowering.lower(root, Context{});
   if (!result.diagnostics.empty()) {
@@ -517,6 +571,29 @@ LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p)
     const IVec3 own = to_own(place, IVec3(p));
     const brep::FaceSetSample s = program.face_sets[leaf.resource]->eval(own.mid());
     out.face = s.face;
+    out.lower_ok = s.lower_ok;
+    out.upper_ok = s.upper_ok;
+    out.has_closest = s.has_closest;
+    if (place.identity) {
+      out.value = s.value;
+      out.closest = s.closest;
+      out.gradient = s.gradient;
+      return out;
+    }
+    const double spread = rad(own);
+    out.value = (s.value + Interval(-spread, spread)) * place.stretch;
+    out.closest = to_world(place, s.closest);
+    const IVec3 turned = place.to_local.transposed(IVec3(s.gradient));
+    IVec3 unit;
+    out.gradient = direction(turned, unit) ? unit.mid() : s.gradient;
+    return out;
+  }
+  if (leaf.kind == LeafKind::Sweep) {
+    // Asked at one point of its own frame, as an imported solid is: the middle of the box the
+    // world point maps into, and the rest of that box widens the value by its radius.
+    const IVec3 own = to_own(place, IVec3(p));
+    const sweep::SweptSample s = program.sweeps[leaf.resource]->eval(own.mid());
+    out.face = s.stage * kSweepMoves + s.move;
     out.lower_ok = s.lower_ok;
     out.upper_ok = s.upper_ok;
     out.has_closest = s.has_closest;
@@ -580,6 +657,15 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
       out.lower_ok = s.lower_ok;
       out.upper_ok = s.upper_ok;
     }
+    return out;
+  }
+  if (leaf.kind == LeafKind::Sweep) {
+    // The value encloses the field over the box on both ends. Which end also bounds the true
+    // distance is what the two marks say.
+    const sweep::SweptRange r = program.sweeps[leaf.resource]->range(to_own(place, box));
+    out.value = place.identity ? r.value : r.value * place.stretch;
+    out.lower_ok = r.lower_ok;
+    out.upper_ok = r.upper_ok;
     return out;
   }
   if (!is_primitive(leaf.kind)) {

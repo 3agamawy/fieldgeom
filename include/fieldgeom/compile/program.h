@@ -20,6 +20,7 @@
 #include "fieldgeom/core/vec.h"
 #include "fieldgeom/graph/graph.h"
 #include "fieldgeom/prim/primitive.h"
+#include "fieldgeom/sweep/sweep.h"
 
 namespace fg::brep {
 class FaceSet;
@@ -64,13 +65,19 @@ struct Leaf {
   LeafKind kind = LeafKind::Sphere;
   Placement place;
   prim::Params params{};       // primitives: the sizes, in the leaf's own frame
-  std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets
+  std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets. Sweep: into sweeps
   graph::NodeId source;        // the node this leaf came from, for identity
   std::uint32_t instance = 0;  // index into Program::instances
   Box3 bounds;                 // a world box that contains the leaf's surface
   // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
   std::shared_ptr<const std::vector<FaceFrom>> from;
 };
+// A Sweep leaf numbers its faces by the move and by the stage of the tool that the answer comes
+// from: face = stage * kSweepMoves + move. A face number has 32 bits, so a tool may have
+// kSweepStages stages at most. compile() refuses a sweep with more moves or more stages.
+inline constexpr std::uint32_t kSweepMoves = std::uint32_t{1} << PatchId::kOpBits;
+inline constexpr std::uint32_t kSweepStages = std::uint32_t{1} << (32 - PatchId::kOpBits);
+
 // What face number `face` of the leaf is called in a result.
 inline FaceFrom named(const Leaf& leaf, std::uint32_t face) {
   if (leaf.from != nullptr && face < leaf.from->size()) return (*leaf.from)[face];
@@ -82,6 +89,11 @@ inline FaceFrom named(const Leaf& leaf, std::uint32_t face) {
 // first (`from`). compile() has refused whatever does not fit the record, so nothing is cut off
 // here. A leaf that names no face (far from every face of an imported solid) gives kNoFace.
 inline PatchId patch_of(const Leaf& leaf, std::uint32_t face) {
+  // A surface that a move of a tool made: the move, the stage of the tool, and which sweep of the
+  // program it is. The zone of the tool is the role of that stage (sweep::Stage::role).
+  if (leaf.kind == LeafKind::Sweep) {
+    return PatchId(SurfaceRole::SweptCut, face % kSweepMoves, face / kSweepMoves, leaf.resource);
+  }
   const bool designed =
       leaf.kind != LeafKind::FaceSet || (leaf.from != nullptr && face < leaf.from->size());
   const FaceFrom from = named(leaf, face);
@@ -111,6 +123,7 @@ struct Program {
   std::vector<Leaf> leaves;
   std::vector<Instr> tape;  // postfix order: the last instruction is the root
   std::vector<std::shared_ptr<const brep::FaceSet>> face_sets;
+  std::vector<std::shared_ptr<const sweep::Swept>> sweeps;  // by Leaf::resource of a Sweep leaf
   std::vector<InstanceInfo> instances;
   DistanceClass root_class;
   Box3 bounds;  // a world box that contains the whole shape, infinite when it has no end
@@ -142,6 +155,8 @@ LeafRange leaf_range(const Program& program, std::uint32_t leaf, const IVec3& bo
 
 // Where the imported solids come from: the blob a FaceSet node names by its content hash.
 using Resources = std::function<std::shared_ptr<const brep::FaceSet>(const graph::ResourceId&)>;
+// The same for the swept solids that Sweep nodes name.
+using Sweeps = std::function<std::shared_ptr<const sweep::Swept>(const graph::ResourceId&)>;
 
 struct Compiled {
   std::shared_ptr<const Program> program;  // null when there are errors
@@ -155,6 +170,6 @@ struct Compiled {
 // a face that an edit did not touch stays the same bit for bit, in every placement of an
 // assembly. Empty: numbered from nothing, in the order the graph is walked.
 Compiled compile(const graph::Graph& graph, graph::NodeId root, const Resources& resources = {},
-                 std::span<const InstanceInfo> placements = {});
+                 std::span<const InstanceInfo> placements = {}, const Sweeps& sweeps = {});
 
 }  // namespace fg::compile

@@ -22,7 +22,7 @@ constexpr KindInfo kInfo[kKindCount] = {
     {"torus", 0, 0, 2, true},      {"profile2d", 0, 0, 0, false},    {"revolve", 1, 1, 0, false},
     {"face_set", 0, 0, 1, true},   {"transform", 1, 1, -1, true},    {"scale", 1, 1, 1, true},
     {"union", 1, -1, 0, true},     {"intersection", 1, -1, 0, true}, {"difference", 2, -1, 0, true},
-    {"complement", 1, 1, 0, true}, {"offset", 1, 1, 1, true},        {"sweep", 0, 0, 0, false},
+    {"complement", 1, 1, 0, true}, {"offset", 1, 1, 1, true},        {"sweep", 0, 0, 0, true},
 };
 const KindInfo& info(Kind k) { return kInfo[static_cast<int>(k)]; }
 
@@ -93,7 +93,7 @@ std::vector<Diagnostic> check_node(const Graph& g, const Node& n) {
                           "The shape cannot be built."));
     }
   }
-  const std::size_t resources = n.kind == Kind::FaceSet ? 1 : 0;
+  const std::size_t resources = (n.kind == Kind::FaceSet || n.kind == Kind::Sweep) ? 1 : 0;
   if (n.resources.size() != resources) {
     out.push_back(error(n, "graph.resources",
                         who + ": takes " + std::to_string(resources) + " resource(s), but has " +
@@ -163,9 +163,12 @@ class Classifier {
       }
       case Kind::Offset:
         return offset(input(n, 0), g_.value(n.args[0]));
+      case Kind::Sweep:
+        // Outside, the least distance over the moves is the distance. Inside it is the depth in
+        // the tool at one place, which the swept solid may exceed.
+        return {DistanceKind::Exact, DistanceKind::LowerBound, 1.0, true};
       case Kind::Profile2D:
       case Kind::Revolve:
-      case Kind::Sweep:
         break;
     }
     return no_promise();
@@ -230,6 +233,12 @@ NodeId Graph::add(Kind kind, std::initializer_list<NodeId> inputs,
                   std::initializer_list<Scalar> args, std::string_view name) {
   return add(kind, std::span<const NodeId>(inputs.begin(), inputs.size()),
              std::span<const Scalar>(args.begin(), args.size()), name);
+}
+
+NodeId Graph::add_sweep(const ResourceId& swept, std::string_view name) {
+  const NodeId id = add(Kind::Sweep, {}, {}, name);
+  nodes_.back().resources.push_back(swept);
+  return id;
 }
 
 NodeId Graph::add_face_set(const ResourceId& solid, bool exact, std::string_view name) {

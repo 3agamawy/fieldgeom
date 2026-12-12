@@ -47,10 +47,13 @@ add_library(
   src/brep/face_set.cpp
   src/brep/bricks_build.cpp
   src/brep/bricks_score.cpp
+  src/sweep/profile.cpp
+  src/sweep/sweep.cpp
   src/compile/compile.cpp
   src/compile/formula.cpp
   src/compile/formula_edges.cpp
   src/eval/reference.cpp
+  src/eval/budget.cpp
   src/query/query.cpp
   src/query/curvature.cpp
   src/view/camera.cpp
@@ -80,6 +83,8 @@ add_library(
   src/step/reader_geometry.cpp
   src/step/reader_topology.cpp
   src/step/reader_assembly.cpp
+  src/process/frames.cpp
+  src/process/stock.cpp
   src/api/formula_evaluator.cpp
   src/api/gpu_evaluator.cpp
   src/api/scene.cpp

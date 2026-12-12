@@ -73,4 +73,24 @@ std::vector<Vec3> slice_points(const SliceRequest& request);
 void slice(const compile::Program& program, const SliceRequest& request,
            std::span<eval::Sample> out);
 
+// The highest point of a shape over a window: the largest z at which a point (x, y, z) of the
+// window is in the shape (docs/specs/PHASE_2_M1.md, C1). The search splits boxes and keeps only
+// what the field's range says: a box that is certainly outside is dropped, and a box, or a
+// point on the floor of a box, that is certainly inside raises the height known so far. So `z`
+// encloses the height whatever the field looks like: nothing is decided by a value that has no
+// bound.
+struct Highest {
+  bool found = false;       // false: no box of the window was certainly in the shape
+  bool complete = true;     // false: the boxes ran out before `z` was as narrow as asked
+  Interval z;               // encloses the height when found. Its radius is the error bound
+  Vec3 at;                  // a point of the shape at the height z.lo()
+  std::uint64_t boxes = 0;  // boxes looked at
+  std::uint64_t cuts[3] = {0, 0, 0};  // how often a box was halved along x, y and z
+  Box3 last;                          // the last box looked at
+};
+// `window` gives the ranges of x and y, and the range of z that is searched. `width` is how wide
+// `z` may be at most, in mm. `most_boxes` ends a search that does not get there.
+Highest highest_point(const compile::Program& program, const Box3& window, double width,
+                      std::uint64_t most_boxes = 4'000'000);
+
 }  // namespace fg::query
