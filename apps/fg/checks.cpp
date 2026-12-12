@@ -9,6 +9,7 @@
 
 #include "fieldgeom/api/checks.h"
 #include "fieldgeom/api/engine.h"
+#include "fieldgeom/api/requirements.h"
 #include "fieldgeom/api/scene.h"
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/core/json.h"
@@ -30,6 +31,14 @@ const char* const kDfmUsage =
     "  fg dfm <file> clearance --against <file>  the least distance between the two bodies\n"
     "                [--tolerance <mm>]          how narrow its interval is to be (default: 0.01)\n"
     "  all: [--spacing <mm>] [--json] [--set <name>=<value>]...\n";
+
+const char* const kRequireUsage =
+    "usage:\n"
+    "  fg require <file> <requirements>      every requirement of the requirements file,\n"
+    "                                        answered for the model: yes, no or cannot say\n"
+    "             [--body <name>=<file>]...  a body the requirements name: a fixture, a part\n"
+    "             [--json]                   the engine's own answer\n"
+    "             [--set <name>=<value>]...\n";
 
 const char* const kMeshUsage =
     "usage:\n"
@@ -229,6 +238,111 @@ int dfm(const std::vector<std::string>& args, std::string& out, std::string& err
   }
   if (!report.note.empty()) return 1;
   return found(report) ? 2 : 0;
+}
+
+int require(const std::vector<std::string>& args, std::string& out, std::string& err) {
+  const auto usage = [&](const std::string& why) {
+    err += "fg require: " + why + "\n" + kRequireUsage;
+    return 1;
+  };
+  std::string file;
+  std::string asked;
+  std::vector<std::pair<std::string, std::string>> bodies;
+  std::vector<std::string> sets;
+  bool json = false;
+  for (std::size_t i = 1; i < args.size(); ++i) {
+    if (args[i] == "--json") {
+      json = true;
+    } else if (args[i] == "--set") {
+      if (i + 1 == args.size()) return usage("--set takes name=value");
+      sets.push_back(args[++i]);
+    } else if (args[i] == "--body") {
+      const std::size_t cut = i + 1 == args.size() ? std::string::npos : args[i + 1].find('=');
+      if (cut == std::string::npos || cut == 0 || cut + 1 == args[i + 1].size()) {
+        return usage("--body takes name=file");
+      }
+      bodies.emplace_back(args[i + 1].substr(0, cut), args[i + 1].substr(cut + 1));
+      ++i;
+    } else if (args[i].starts_with("--")) {
+      return usage("unexpected \"" + args[i] + "\"");
+    } else if (file.empty()) {
+      file = args[i];
+    } else if (asked.empty()) {
+      asked = args[i];
+    } else {
+      return usage("unexpected \"" + args[i] + "\"");
+    }
+  }
+  if (file.empty()) return usage("no file given");
+  if (asked.empty()) return usage("no requirements file given");
+
+  api::RequireRequest request;
+  {
+    std::ifstream in(asked, std::ios::binary);
+    if (!in) {
+      err += "fg require: \"" + asked + "\" cannot be read\n";
+      return 1;
+    }
+    const std::string text((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+    Diagnostics found;
+    if (!api::from_json(text, request.requirements, found)) {
+      for (const Diagnostic& d : found.items()) {
+        err += "fg require: \"" + asked + "\"" +
+               (d.line != 0 ? ", line " + std::to_string(d.line) : std::string()) + ": " +
+               d.message + "\n";
+      }
+      return 1;
+    }
+  }
+  const auto engine = api::Engine::create();
+  const std::shared_ptr<const api::Scene> scene =
+      load_model(*engine, file, sets, "fg require", err).scene;
+  if (scene == nullptr) return 1;
+  if (scene->program == nullptr) {
+    err += "fg require: \"" + file + "\" has no field: there is nothing to ask\n";
+    return 1;
+  }
+  for (const auto& [name, path] : bodies) {
+    std::shared_ptr<const api::Scene> body = load_model(*engine, path, {}, "fg require", err).scene;
+    if (body == nullptr) return 1;
+    request.others.push_back({name, std::move(body)});
+  }
+  const auto job = engine->require(scene, std::move(request));
+  if (job->wait() != api::JobState::Succeeded || job->reports().empty()) {
+    err += "fg require: " + job->failure() + "\n";
+    return 1;
+  }
+  const api::RequirementReport& report = job->reports().front();
+  if (json) {
+    out += api::to_json(report);
+  } else {
+    for (const api::Outcome& o : report.outcomes) {
+      const Verdict& v = o.verdict;
+      out += o.name + ": " + (o.target ? to_string(v.answer) : "no target");
+      if (v.has_value) {
+        out += ", " + text_of(v.value) + " within " + text_of(v.bound);
+        if (o.has_limit) out += " against " + text_of(o.limit);
+      }
+      if (v.has_place) out += ", at " + point_text(v.at);
+      if (!v.record.none()) out += ", face " + to_text(v.record);
+      if (v.proof == Proof::AtPoints) {
+        out += ", at " + std::to_string(v.points) + " points";
+        if (v.spacing > 0.0) out += " " + text_of(v.spacing) + " mm apart";
+      } else if (v.proof == Proof::Everywhere) {
+        out += ", everywhere";
+      }
+      out += v.why.empty() ? "\n" : ". " + v.why + "\n";
+    }
+    char took[32];
+    std::snprintf(took, sizeof took, "%.2f", report.seconds);
+    out += std::to_string(report.outcomes.size()) + " requirements: " + std::to_string(report.yes) +
+           " yes, " + std::to_string(report.no) + " no, " + std::to_string(report.cannot_say) +
+           " cannot say, " + std::to_string(report.no_target) + " without a target, in " + took +
+           " s\n";
+    if (!report.note.empty()) out += report.note + "\n";
+  }
+  if (!report.note.empty()) return 1;
+  return report.yes == report.outcomes.size() ? 0 : 2;
 }
 
 int mesh(const std::vector<std::string>& args, std::string& out, std::string& err) {

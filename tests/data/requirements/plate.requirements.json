@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "spacing": 1.25,
+  "requirements": [
+    {"name": "walls", "kind": "wall_thickness", "at_least": 2},
+    {"name": "jaw gap", "kind": "clearance", "other": "jaw", "at_least": 1},
+    {"name": "corners", "kind": "corner_radius", "tool_radius": 1.5, "tool_axis": [0, 0, 1]},
+    {"name": "pocket from above", "kind": "reach", "feature": "P1", "from": [0, 0, 1], "at_least": 0.95},
+    {"name": "H1 stays a through hole", "kind": "feature_state", "feature": "H1", "state": "ok"},
+    {"name": "P1 depth", "kind": "pocket_depth", "feature": "P1", "at_most": 1},
+    {"name": "holes", "kind": "hole_depth", "at_most": 4}
+  ]
+}

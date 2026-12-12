@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/3agamawy/fieldgeom/blob/main/docs/specs/verdicts_v1.schema.json",
+  "title": "fieldgeom verdicts, version 1",
+  "description": "The answer to a requirements file for one design: a verdict for every requirement, in the order of the file. The same bytes from the API, Python, the command line and the service. It holds no time: the same design and requirements give the same bytes on every run.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "units",
+    "note",
+    "spacing",
+    "points",
+    "yes",
+    "no",
+    "cannot_say",
+    "no_target",
+    "verdicts"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "units": {
+      "const": "mm"
+    },
+    "note": {
+      "description": "Not empty: there is no answer at all, and this says why. Every verdict is then cannot say.",
+      "type": "string"
+    },
+    "spacing": {
+      "description": "How far apart the points are at which the part was looked at. 0: no requirement needed them.",
+      "type": "number",
+      "minimum": 0
+    },
+    "points": {
+      "$ref": "#/$defs/count",
+      "description": "How many such points."
+    },
+    "yes": {
+      "$ref": "#/$defs/count"
+    },
+    "no": {
+      "$ref": "#/$defs/count"
+    },
+    "cannot_say": {
+      "$ref": "#/$defs/count",
+      "description": "Without those that have no target."
+    },
+    "no_target": {
+      "$ref": "#/$defs/count",
+      "description": "Requirements whose target is not in the design."
+    },
+    "verdicts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/verdict"
+      }
+    }
+  },
+  "$defs": {
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "verdict": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "kind",
+        "target",
+        "limit",
+        "answer",
+        "proof",
+        "value",
+        "bound",
+        "at",
+        "face",
+        "points",
+        "spacing",
+        "why"
+      ],
+      "properties": {
+        "name": {
+          "description": "The name of the requirement.",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "wall_thickness",
+            "clearance",
+            "corner_radius",
+            "reach",
+            "feature_state",
+            "pocket_depth",
+            "hole_depth"
+          ]
+        },
+        "target": {
+          "description": "false: what the requirement applies to is not in the design. The answer is then cannot say, never yes.",
+          "type": "boolean"
+        },
+        "limit": {
+          "description": "What the value was held against.",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "answer": {
+          "description": "yes or no only where the proof holds, and cannot say otherwise.",
+          "enum": [
+            "yes",
+            "no",
+            "cannot_say"
+          ]
+        },
+        "proof": {
+          "description": "What a yes or a no rests on. everywhere: a bound that holds for the whole of what was asked about. at_points: a bound at every place that was looked at, `points` of them, `spacing` apart; between them nothing is proven, and a no needs one place only. none: the answer is cannot say.",
+          "enum": [
+            "none",
+            "everywhere",
+            "at_points"
+          ]
+        },
+        "value": {
+          "description": "What was measured, at the worst place.",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "bound": {
+          "description": "The true value is within this of the value.",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number",
+              "minimum": 0
+            }
+          ]
+        },
+        "at": {
+          "description": "The worst place.",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "number"
+              }
+            }
+          ]
+        },
+        "face": {
+          "description": "The record of the face there.",
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{16}$"
+            }
+          ]
+        },
+        "points": {
+          "$ref": "#/$defs/count"
+        },
+        "spacing": {
+          "type": "number",
+          "minimum": 0
+        },
+        "why": {
+          "description": "For cannot say: why. Otherwise what the answer rests on, in words.",
+          "type": "string"
+        }
+      }
+    }
+  }
+}

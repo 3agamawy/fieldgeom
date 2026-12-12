@@ -29,7 +29,7 @@ from pathlib import Path
 
 import numpy as np
 
-_ABI = 3
+_ABI = 4
 _ROOM = 4096
 FAR = 1e30  # a clearance this large: none is known
 
@@ -51,6 +51,10 @@ def _find() -> c.CDLL:
         ("fg_scene_about", i, (p, p, p, i)),
         ("fg_round_features", i, (p, p, i)),
         ("fg_changed", p, (p, s, p, p, i)),
+        ("fg_require", p, (p, p, s, s, p, s, p, i)),
+        ("fg_reports_free", None, (p,)),
+        ("fg_reports_about", None, (p, p)),
+        ("fg_reports_read", None, (p, p, p)),
         ("fg_distances", i, (p, p, p, u64, d, p, p, p, p, p, i)),
         ("fg_tool", i, (p, p, i, p)),
         ("fg_motions", p, (p, u32, p, p, u32, u32, p, i)),
@@ -166,6 +170,42 @@ class Scene:
         if not handle:
             raise Error(_said(why))
         return Scene(handle)
+
+
+class Verdicts:
+    """The answers to the requirements of one design: for every requirement yes, no or cannot
+    say, with the value, its bound, the worst place and the record of the face there.
+
+    `text` is the engine's own answer, byte for byte what `fg require --json` prints. A yes or a
+    no is given only where a bound proves it. A yes that rests on points ("proof": "at_points")
+    holds at the points looked at, `spacing` apart, and not between them."""
+
+    def __init__(self, text: str, seconds: float):
+        self.text = text
+        self.seconds = seconds  # how long the call took: not part of `text`
+        self.report = json.loads(text)
+        self.verdicts = self.report["verdicts"]
+
+    def __getitem__(self, name: str) -> dict:
+        for verdict in self.verdicts:
+            if verdict["name"] == name:
+                return verdict
+        raise KeyError(name)
+
+    def __iter__(self):
+        return iter(self.verdicts)
+
+    def __len__(self) -> int:
+        return len(self.verdicts)
+
+    @property
+    def ok(self) -> bool:
+        """Every requirement is answered yes."""
+        return bool(self.verdicts) and all(v["answer"] == "yes" and v["target"] for v in self.verdicts)
+
+    def failed(self) -> list:
+        """The verdicts that are not a yes: a no, a cannot say, or no target."""
+        return [v for v in self.verdicts if v["answer"] != "yes" or not v["target"]]
 
 
 class Tool:
@@ -333,6 +373,44 @@ class Engine:
         if not handle:
             raise Error(f"{name}: {_said(why)}")
         return Scene(handle)
+
+    def require(self, scene: Scene, requirements, bodies: dict | None = None, versions=None):
+        """What is asked of a design, answered: one `Verdicts`.
+
+        `requirements` is a requirements file: its text, its path, or the dict it holds.
+        `bodies` are the other bodies it names, such as {"fixture": other_scene}.
+        `versions` is a list of dicts, each other values for some of the design's named sizes:
+        the answer is then a list, one `Verdicts` a version, each what that version gives alone."""
+        if isinstance(requirements, os.PathLike):
+            requirements = Path(requirements).read_text("utf-8")
+        elif not isinstance(requirements, str):
+            requirements = json.dumps(requirements)
+        bodies = bodies or {}
+        others = (c.c_void_p * max(1, len(bodies)))(*[b._handle for b in bodies.values()])
+        why = c.create_string_buffer(_ROOM)
+        handle = _lib.fg_require(
+            self._handle,
+            scene._handle,
+            requirements.encode(),
+            "\n".join(bodies).encode(),
+            others,
+            None if versions is None else json.dumps([dict(v) for v in versions]).encode(),
+            why,
+            _ROOM,
+        )
+        if not handle:
+            raise Error(_said(why))
+        try:
+            numbers = np.zeros(2, dtype=np.uint64)
+            _lib.fg_reports_about(handle, numbers.ctypes.data)
+            text = c.create_string_buffer(int(numbers[1]) + 1)
+            seconds = np.zeros(int(numbers[0]), dtype=np.float64)
+            _lib.fg_reports_read(handle, text, seconds.ctypes.data)
+        finally:
+            _lib.fg_reports_free(handle)
+        texts = text.raw[: int(numbers[1])].decode("utf-8").split("\x1e")
+        answers = [Verdicts(t, float(s)) for t, s in zip(texts, seconds)]
+        return answers[0] if versions is None else answers
 
     def distances(self, scene: Scene, points, within: float = 0.001, faces: bool = False):
         """The distances at points (n, 3), how far off each can be, and which are exact.

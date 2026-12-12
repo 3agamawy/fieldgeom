@@ -19,6 +19,7 @@
 #include <vector>
 
 #include "fieldgeom/compile/program.h"
+#include "fieldgeom/core/vec.h"
 #include "fieldgeom/graph/feature.h"
 #include "fieldgeom/graph/shape.h"
 
@@ -50,6 +51,13 @@ struct FaceCheck {
   std::uint32_t bound_only = 0;  // of shown and covered: answered with a bound only
   std::uint32_t sectors = 0;     // Ring: sectors around the axis that hold a sample
   std::uint32_t sectors_shown = 0;
+  // One place of each sort, the first sample found. `on`: where the face shows on the part.
+  // `open`: on the surface of its leaf, in a sector that holds samples and shows none (for a
+  // face that is not round: the whole face shows nowhere). That is where a wall is cut away.
+  bool has_on = false;
+  Vec3 on;
+  bool has_open = false;
+  Vec3 open;
 };
 
 struct Status {
@@ -72,6 +80,11 @@ struct CheckOptions {
 // null when it cannot be compiled: then only what the graph alone shows is reported.
 std::vector<Status> check(const graph::Shape& shape, const compile::Program* program,
                           const CheckOptions& options = {});
+
+// The state of one feature: what `check` gives for it, and the others are not looked at. The
+// points of a leaf are seeded by the leaf, so the answer is the same either way.
+Status check_one(const graph::Shape& shape, const compile::Program* program,
+                 const graph::Feature& feature, const CheckOptions& options = {});
 
 // Every surface of the shape, once: each face of each leaf that is part of it. A face is either
 // in a feature (named by it, or under one of its makers) or unrecognised. There is no third list.

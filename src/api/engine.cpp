@@ -674,6 +674,34 @@ struct DfmJob::Impl final : Job::Core {
 DfmJob::DfmJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
 const DfmReport& DfmJob::report() const { return static_cast<const Impl&>(*core_).result; }
 
+struct RequireJob::Impl final : Job::Core {
+  std::shared_ptr<const Scene> scene;
+  RequireRequest request;
+  unsigned threads = 1;
+  std::vector<RequirementReport> result;
+
+  JobState run() {
+    if (scene == nullptr) {
+      failure = "there is no scene to ask";
+      return JobState::Failed;
+    }
+    if (request.versions.empty()) {
+      result.push_back(judge(*scene, request.requirements, request.others, threads, *this));
+    } else {
+      result = judge_versions(*scene, request.requirements, request.others, request.versions,
+                              threads, *this);
+    }
+    if (!cancelled()) return JobState::Succeeded;
+    result.clear();
+    return JobState::Cancelled;
+  }
+};
+
+RequireJob::RequireJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+const std::vector<RequirementReport>& RequireJob::reports() const {
+  return static_cast<const Impl&>(*core_).result;
+}
+
 // ----------------------------------------------------------------------------- simulate
 struct SimulateJob::Impl final : Job::Core {
   Simulation simulation;
@@ -871,6 +899,17 @@ std::unique_ptr<DfmJob> Engine::dfm(std::shared_ptr<const Scene> scene, DfmReque
   job->threads = config_.threads;
   job->start("check", [job] { return job->run(); });
   return std::unique_ptr<DfmJob>(new DfmJob(std::move(impl)));
+}
+
+std::unique_ptr<RequireJob> Engine::require(std::shared_ptr<const Scene> scene,
+                                            RequireRequest request) {
+  auto impl = std::make_unique<RequireJob::Impl>();
+  RequireJob::Impl* job = impl.get();
+  job->scene = std::move(scene);
+  job->request = std::move(request);
+  job->threads = config_.threads;
+  job->start("requirements", [job] { return job->run(); });
+  return std::unique_ptr<RequireJob>(new RequireJob(std::move(impl)));
 }
 
 MemoryUse Engine::memory() const {

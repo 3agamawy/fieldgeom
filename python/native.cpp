@@ -16,7 +16,9 @@
 
 #include "fieldgeom/api/document.h"
 #include "fieldgeom/api/engine.h"
+#include "fieldgeom/core/diagnostic.h"
 #include "fieldgeom/core/json.h"
+#include "fieldgeom/core/json_value.h"
 #include "fieldgeom/io/source.h"
 
 #ifdef _WIN32
@@ -79,7 +81,7 @@ bool ended_well(api::Job& job, const Text& why) {
 }  // namespace
 
 // Changes with every change of these functions.
-FG_OUT int fg_abi() { return 3; }
+FG_OUT int fg_abi() { return 4; }
 
 FG_OUT void* fg_engine(unsigned threads, int gpu, char* why, int room) {
   return guarded<void*>({why, room}, nullptr, [&]() -> void* {
@@ -158,6 +160,81 @@ FG_OUT void* fg_changed(void* scene, const char* names, const double* values, ch
     }
     return new Scene(out);
   });
+}
+
+// The requirements of a design, answered (step #34, fieldgeom/api/requirements.h).
+//   requirements  the text of a requirements file
+//   names, others the bodies the requirements name: one name a line, and as many scenes
+//   versions      null, or JSON: a list of objects, each other values for some of the design's
+//                 named sizes. One report a version then, in their order
+// Returns the reports, or null with `why`. Each report is the engine's own JSON.
+struct Reports {
+  std::string text;  // one after the other, with the byte 30 between two
+  std::vector<double> seconds;
+};
+FG_OUT void* fg_require(void* engine, void* scene, const char* requirements, const char* names,
+                        void* const* others, const char* versions, char* why, int room) {
+  const Text said{why, room};
+  return guarded<void*>(said, nullptr, [&]() -> void* {
+    api::RequireRequest request;
+    fg::Diagnostics found;
+    if (!api::from_json(requirements != nullptr ? requirements : "", request.requirements, found)) {
+      const fg::Diagnostic& d = found.items().front();
+      said.say((d.line != 0 ? "line " + std::to_string(d.line) + ": " : std::string()) + d.message);
+      return nullptr;
+    }
+    for (std::string& name : lines(names)) {
+      const std::size_t i = request.others.size();
+      request.others.push_back({std::move(name), *static_cast<Scene*>(others[i])});
+    }
+    if (versions != nullptr) {
+      fg::JsonValue list;
+      fg::JsonError error;
+      if (!fg::parse_json(versions, list, error) || list.type != fg::JsonValue::Type::Array ||
+          list.items.empty()) {
+        said.say("the versions are not a list of objects of sizes");
+        return nullptr;
+      }
+      for (const fg::JsonValue& version : list.items) {
+        std::vector<api::NewSize> sizes;
+        for (const fg::JsonMember& m : version.members) {
+          if (m.second.type != fg::JsonValue::Type::Number) {
+            said.say("the size \"" + m.first + "\" of a version is not a number");
+            return nullptr;
+          }
+          sizes.push_back({m.first, m.second.number});
+        }
+        if (version.type != fg::JsonValue::Type::Object) {
+          said.say("the versions are not a list of objects of sizes");
+          return nullptr;
+        }
+        request.versions.push_back(std::move(sizes));
+      }
+    }
+    const auto job =
+        static_cast<api::Engine*>(engine)->require(*static_cast<Scene*>(scene), std::move(request));
+    if (!ended_well(*job, said)) return nullptr;
+    auto out = std::make_unique<Reports>();
+    for (const api::RequirementReport& report : job->reports()) {
+      if (!out->seconds.empty()) out->text += '\x1e';
+      out->text += api::to_json(report);
+      out->seconds.push_back(report.seconds);
+    }
+    return out.release();
+  });
+}
+FG_OUT void fg_reports_free(void* reports) { delete static_cast<Reports*>(reports); }
+// How many reports, and how many bytes their text has.
+FG_OUT void fg_reports_about(void* reports, std::uint64_t* numbers) {
+  const Reports& r = *static_cast<Reports*>(reports);
+  numbers[0] = r.seconds.size();
+  numbers[1] = r.text.size();
+}
+// The text, without an end mark, and the seconds each report took.
+FG_OUT void fg_reports_read(void* reports, char* text, double* seconds) {
+  const Reports& r = *static_cast<Reports*>(reports);
+  std::memcpy(text, r.text.data(), r.text.size());
+  std::copy(r.seconds.begin(), r.seconds.end(), seconds);
 }
 
 // Distances, with a stated error for each. `within`: how far off they may be, so that the GPU can

@@ -18,6 +18,7 @@
 #include "fieldgeom/api/checks.h"
 #include "fieldgeom/api/document.h"
 #include "fieldgeom/api/engine.h"
+#include "fieldgeom/api/requirements.h"
 #include "fieldgeom/brep/fingerprint.h"
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/core/json.h"
@@ -1193,6 +1194,73 @@ TEST(Cli, FeaturesListsTheRoundFeaturesOfAnImportedPart) {
   // A design has no imported solid: no such list.
   r = run({"features", shape("block_with_hole_feature.shape.json"), "--json"});
   EXPECT_EQ(parsed(r.out).get("round"), nullptr);
+}
+
+// Mark 184: `fg require` prints the API's own answer, and its exit code says whether every
+// requirement is answered yes.
+TEST(Cli, RequireGivesTheApisOwnAnswer) {
+  const std::string folder = std::string(FG_TEST_DATA_DIR) + "/requirements/";
+  const auto engine = fg::api::Engine::create();
+  const auto plate = engine->load_file(folder + "plate.shape.json");
+  const auto jaw = engine->load_file(folder + "jaw.shape.json");
+  ASSERT_EQ(plate->wait(), fg::api::JobState::Succeeded);
+  ASSERT_EQ(jaw->wait(), fg::api::JobState::Succeeded);
+  fg::api::Requirements asked;
+  fg::Diagnostics found;
+  ASSERT_TRUE(fg::api::from_json(read_file(folder + "plate.requirements.json"), asked, found));
+  const std::vector<fg::api::NamedBody> others{{"jaw", jaw->scene()}};
+  const std::string own =
+      fg::api::to_json(fg::api::judge(*plate->scene(), asked, others, 1, fg::null_job_context()));
+
+  const std::vector<std::string> args = {"require", folder + "plate.shape.json",
+                                         folder + "plate.requirements.json", "--body",
+                                         "jaw=" + folder + "jaw.shape.json"};
+  std::vector<std::string> as_json = args;
+  as_json.push_back("--json");
+  const Ran r = run(as_json);
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_EQ(r.out, own);
+  const Ran words = run(args);
+  EXPECT_EQ(words.code, 0) << words.err;
+  EXPECT_NE(words.out.find("7 requirements: 7 yes, 0 no"), std::string::npos) << words.out;
+  EXPECT_EQ(count(words.out, "\n"), 8U) << words.out;
+
+  // A hole of 4 across is 5 deep for its diameter, and the file allows 4: answered no.
+  std::vector<std::string> thinner = as_json;
+  thinner.insert(thinner.end(), {"--set", "hole_d=4"});
+  const Ran no = run(thinner);
+  EXPECT_EQ(no.code, 2) << no.err;
+  EXPECT_NE(no.out.find("\"no\": 1"), std::string::npos) << no.out;
+  // Without the jaw its requirement has no target: not a yes.
+  const Ran alone =
+      run({"require", folder + "plate.shape.json", folder + "plate.requirements.json", "--json"});
+  EXPECT_EQ(alone.code, 2) << alone.err;
+  EXPECT_NE(alone.out.find("\"no_target\": 1"), std::string::npos) << alone.out;
+  std::cout << "[ measured ] fg require plate.shape.json: " << own.size()
+            << " bytes, the API's own; exit 0, and 2 with a hole of 4 or without the jaw\n";
+
+  // What cannot be asked. A file that is refused names the requirement and the reason.
+  const fs::path out = fresh_folder("cli_require");
+  fs::create_directories(out);
+  const std::string bad = (out / "bad.requirements.json").string();
+  std::ofstream(bad, std::ios::binary)
+      << R"({"schema_version": 1, "units": "mm", "requirements": [)"
+      << R"({"name": "flat", "kind": "flatness", "at_most": 1}]})";
+  const Ran refused = run({"require", folder + "plate.shape.json", bad});
+  EXPECT_EQ(refused.code, 1);
+  EXPECT_NE(refused.err.find("\"flat\""), std::string::npos) << refused.err;
+  EXPECT_NE(refused.err.find("flatness"), std::string::npos) << refused.err;
+  for (const std::vector<std::string>& wrong :
+       {std::vector<std::string>{"require"},
+        {"require", folder + "plate.shape.json"},
+        {"require", folder + "plate.shape.json", folder + "no_such_file.json"},
+        {"require", folder + "no_such_file.shape.json", folder + "plate.requirements.json"},
+        {"require", folder + "plate.shape.json", folder + "plate.requirements.json", "--body",
+         "jaw"}}) {
+    const Ran w = run(wrong);
+    EXPECT_EQ(w.code, 1);
+    EXPECT_FALSE(w.err.empty());
+  }
 }
 
 }  // namespace

@@ -159,6 +159,7 @@ struct Work {
   std::unique_ptr<api::DirectJob> direct;    // a picture straight from the field (plan A)
   std::unique_ptr<api::WitnessJob> witness;  // the points on the surface (plan B)
   std::unique_ptr<api::DfmJob> dfm;          // a question about making the part
+  std::unique_ptr<api::RequireJob> require;  // the requirements of the design, answered
   std::string name;                          // of the file of a map
   // The state of the model's document the job was started on, and that scene. A result whose
   // number is not the document's is stale: "dirty, re-check needed" (docs/DECISIONS.md, U50).
@@ -172,6 +173,7 @@ struct Work {
     if (direct != nullptr) return *direct;
     if (witness != nullptr) return *witness;
     if (dfm != nullptr) return *dfm;
+    if (require != nullptr) return *require;
     return *eval;
   }
 };
@@ -488,6 +490,24 @@ std::string dfm_pack(const Work& work) {
   api::write_json(report, answer);
   return pack.take("{\"made_on\":" + std::to_string(work.made_on) + ",\"dfm\":" + answer.take() +
                    "}");
+}
+
+// The verdicts on the requirements of a design: the engine's own JSON, the state it was made
+// on, and for every verdict the face it names as the page numbers it (the largest number: none).
+std::string require_pack(const Work& work) {
+  const api::RequirementReport& report = work.require->reports().front();
+  std::vector<std::uint32_t> patch;
+  {
+    const std::lock_guard<std::mutex> lock(work.model->mutex);
+    for (const api::Outcome& o : report.outcomes) {
+      patch.push_back(o.verdict.record.none() ? 0xffffffffU
+                                              : work.model->table.index(o.verdict.record));
+    }
+  }
+  Pack pack;
+  pack.add<std::uint32_t>("patch", "u32", patch);
+  return pack.take("{\"made_on\":" + std::to_string(work.made_on) +
+                   ",\"requirements\":" + api::to_json(report) + "}");
 }
 
 std::string view_json(const api::Scene& scene) {
@@ -1156,6 +1176,43 @@ struct Service::Impl {
     return add(std::move(work));
   }
 
+  // What is asked of the design, answered (fieldgeom/api/requirements.h). "requirements" is the
+  // object a requirements file holds. "bodies" names the other bodies it speaks of, each an open
+  // model: {"fixture": 2}.
+  std::string require(const std::shared_ptr<Model>& m, const Request& q) {
+    const JsonValue in = body_of(q);
+    api::RequireRequest asked;
+    const JsonValue* file = in.get("requirements");
+    if (file == nullptr) {
+      throw Refused(400, "requirements is missing: the object a requirements file holds");
+    }
+    Diagnostics found;
+    if (!api::from_value(*file, asked.requirements, found)) {
+      throw Refused(400, found.items().front().message);
+    }
+    if (const JsonValue* bodies = in.get("bodies"); bodies != nullptr) {
+      if (bodies->type != JsonValue::Type::Object) {
+        throw Refused(400, "bodies is not an object of names, each with the id of an open model");
+      }
+      for (const JsonMember& body : bodies->members) {
+        const double id = number(&body.second, "bodies");
+        std::shared_ptr<Model> other;
+        {
+          const std::lock_guard<std::mutex> lock(mutex);
+          const auto it = models.find(static_cast<std::uint64_t>(std::max(0.0, id)));
+          if (it == models.end()) {
+            throw Refused(404, "there is no model for the body \"" + body.first + "\"");
+          }
+          other = it->second;
+        }
+        asked.others.push_back({body.first, other->solid()});
+      }
+    }
+    std::shared_ptr<Work> work = begin(m, "require");
+    work->require = engine->require(work->scene, std::move(asked));
+    return add(std::move(work));
+  }
+
   std::shared_ptr<Work> look(const std::shared_ptr<Model>& m, const char* kind,
                              std::vector<Vec3> points) {
     std::shared_ptr<Work> work = begin(m, kind);
@@ -1245,6 +1302,7 @@ struct Service::Impl {
       return witness_pack(work);
     }
     if (work.dfm != nullptr) return dfm_pack(work);
+    if (work.require != nullptr) return require_pack(work);
     return slice_pack(work.eval->samples(), work.eval->gpu(), *work.model);
   }
 
@@ -1358,6 +1416,8 @@ struct Service::Impl {
     post(model + "/deviation",
          json([this](const Request& q) { return deviation(find(models, q), q); }));
     post(model + "/dfm", json([this](const Request& q) { return dfm(find(models, q), q); }));
+    post(model + "/require",
+         json([this](const Request& q) { return require(find(models, q), q); }));
     get(job + "/result", [this](const Request& q, Response& r) {
       r.set_content(result(*find(works, q)), "application/octet-stream");
     });

@@ -46,6 +46,8 @@ const char* const kUsage =
     "  fg dfm <file> walls|corners|reach|clearance ...\n"
     "                                    thin walls, inside corners against a tool radius, what\n"
     "                                    a tool reaches from one side, the distance to a fixture\n"
+    "  fg require <file> <requirements>  what is asked of a design, answered: yes, no or\n"
+    "                                    cannot say for every requirement of the second file\n"
     "  fg mesh <file> --out <file.stl>   the surface as triangles with corners on the edges of\n"
     "                                    the part, each triangle with the record of its face\n"
     "  fg fingerprint <file>...          a code for a part that stays the same when it is moved\n"
@@ -56,7 +58,8 @@ const char* const kUsage =
     "  fg version\n"
     "All but simulate take a STEP file or a shape file (the engine's own JSON), but inspect takes "
     "only STEP.\n"
-    "probe, features, fingerprint, dfm and mesh also take --set <name>=<value>: a parameter of a "
+    "probe, features, fingerprint, dfm, require and mesh also take --set <name>=<value>: a "
+    "parameter of a "
     "shape file\n"
     "gets a new value before the field is built (the file is not written).\n";
 
@@ -378,6 +381,7 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   if (args[0] == "features") return features(args, out, err);
   if (args[0] == "fingerprint") return fingerprint(args, out, err);
   if (args[0] == "dfm") return dfm(args, out, err);
+  if (args[0] == "require") return require(args, out, err);
   if (args[0] == "mesh") return mesh(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
   return 1;

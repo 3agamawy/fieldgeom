@@ -123,6 +123,8 @@ struct Corner {
   Vec3 at;
   bool fits = false;  // the tool gets into it
   std::uint32_t points = 0;
+  // Sharp ones: whether the two faces meet in an edge there could not be told. It stays listed.
+  bool unsure = false;
 };
 struct Corners {
   double tool_radius = 0.0;
@@ -135,6 +137,10 @@ struct Corners {
 // tool's axis, or a wall that is hollow in the section square to the axis. A flat endmill leaves
 // its own radius there, so a corner fits when its radius is at least the tool's. A concave edge
 // square to the tool (the edge of a floor) is cut sharp by the end of the tool and is not listed.
+// A concave edge is listed only where it is a real one. Where a round corner runs into a flat
+// wall the two faces meet smoothly, but the place found for the line between them lies a little
+// off it, and the crease finder lists an edge there. So every such place is looked at again: a
+// real edge keeps its angle however near its two sides are taken, a smooth join loses it.
 Corners corners(const Body& body, const mesh::Creases& creases,
                 std::span<const view::Witness> points, double tool_radius, const Vec3& tool_way,
                 double tilt = 5.0);
@@ -157,6 +163,14 @@ struct FaceReach {
   PatchId face;
   std::uint32_t points = 0;
   std::uint32_t reached = 0;
+  // Points no line could be started for: the start lies in the material, or the straight way
+  // from it back to the point is not free (the foot of a wall, a gap thinner than the lift).
+  // Nothing was learnt of them. They count as not reached in the share.
+  std::uint32_t undecided = 0;
+  bool has_unreached = false;  // reached < points
+  Vec3 first_unreached;        // the first point of the face, in the order given, that is not
+  bool has_stopped = false;    // a point whose lines started and were all stopped on their way
+  Vec3 first_stopped;
   double share() const {
     return points == 0 ? 0.0 : static_cast<double>(reached) / static_cast<double>(points);
   }

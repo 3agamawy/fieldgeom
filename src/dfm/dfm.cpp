@@ -424,6 +424,76 @@ Walls thin_walls(const Body& body, std::span<const view::Witness> points, double
 }
 
 // ---------------------------------------------------------------------- corners and the tool
+namespace {
+
+double degrees_between(const Vec3& a, const Vec3& b) {
+  return std::atan2(norm(cross(a, b)), dot(a, b)) * 180.0 / std::numbers::pi;
+}
+
+bool no_normal(const eval::Sample& s) {
+  return s.status == eval::Status::Unknown || !(norm(s.gradient) > 0.5);
+}
+
+// Two normals nearer than this, in degrees, show no edge between their places.
+constexpr double kEdgeDegrees = 1.0;
+
+enum class Edge { Real, Smooth, Unsure };
+
+// Is the edge at a crease point a real one? Two places are taken, one on each side of it, and
+// the stretch between them is halved, keeping the half the normal turns more in. Across a real
+// edge the normal turns at one place, so the angle stays whole. Across a smooth join it turns
+// evenly, so the angle halves each time. The stretch lies a quarter of its half length above
+// the surface: there the field of two faces that meet in a hollow edge changes from one to the
+// other on a plane, also where the field is a true distance. It is tried at ten lengths, from
+// `reach` down, because the place may lie off the edge by any part of the spacing, and because
+// something thin beside the edge hides it from a long stretch.
+Edge edge_at(const Body& body, const mesh::CreasePoint& c, double reach, std::uint64_t& asked) {
+  if (body.evaluator == nullptr) return Edge::Unsure;
+  std::vector<eval::Sample> s;
+  const Vec3 here[1] = {c.point};
+  ask(*body.evaluator, here, true, s, asked);
+  if (no_normal(s[0])) return Edge::Unsure;
+  const Vec3 up = unit(s[0].gradient);
+  Vec3 across = cross(c.along, up);
+  if (!(norm(across) > 0.5)) return Edge::Unsure;
+  across = unit(across);
+  bool unsure = false;
+  double h = reach;
+  for (int length = 0; length < 10; ++length, h *= 0.25) {
+    const Vec3 middle = c.point + (0.25 * h) * up;
+    Vec3 ends[2] = {middle - h * across, middle + h * across};
+    ask(*body.evaluator, ends, true, s, asked);
+    if (no_normal(s[0]) || no_normal(s[1])) {
+      unsure = true;
+      continue;
+    }
+    Vec3 normals[2] = {unit(s[0].gradient), unit(s[1].gradient)};
+    const double whole = degrees_between(normals[0], normals[1]);
+    if (!(whole > kEdgeDegrees)) continue;
+    double left = whole;
+    for (int halving = 0; halving < 14; ++halving) {
+      const Vec3 mid[1] = {0.5 * (ends[0] + ends[1])};
+      ask(*body.evaluator, mid, true, s, asked);
+      if (no_normal(s[0])) {
+        left = -1.0;
+        break;
+      }
+      const Vec3 n = unit(s[0].gradient);
+      const double first = degrees_between(normals[0], n);
+      const double second = degrees_between(n, normals[1]);
+      const int moved = first >= second ? 1 : 0;  // the end of the half that is dropped
+      ends[moved] = mid[0];
+      normals[moved] = n;
+      left = std::max(first, second);
+    }
+    if (left >= 0.5 * whole) return Edge::Real;
+    if (left < 0.0 || left >= 0.01 * whole) unsure = true;
+  }
+  return unsure ? Edge::Unsure : Edge::Smooth;
+}
+
+}  // namespace
+
 Corners corners(const Body& body, const mesh::Creases& creases,
                 std::span<const view::Witness> points, double tool_radius, const Vec3& tool_way,
                 double tilt) {
@@ -435,23 +505,46 @@ Corners corners(const Body& body, const mesh::Creases& creases,
   const double along_tool = std::cos(tilt * std::numbers::pi / 180.0);
   const double square_to_tool = std::sin(tilt * std::numbers::pi / 180.0);
 
-  // Sharp ones: concave edges that run along the tool.
-  std::map<std::pair<std::uint64_t, std::uint64_t>, Corner> sharp;
+  // Sharp ones: concave edges that run along the tool, where they are real edges. A pair of
+  // faces is looked at place by place until one of its places shows a real edge.
+  double reach = 0.0;
+  for (const view::Witness& w : points) reach = std::max(reach, w.footprint);
+  if (!(reach > 0.0)) reach = size_of(*body.program) / 100.0;
+  struct Pair {
+    Corner corner;
+    bool real = false;
+    bool unsure = false;
+  };
+  std::map<std::pair<std::uint64_t, std::uint64_t>, Pair> sharp;
   for (const mesh::CreasePoint& c : creases.points) {
     if (c.kind != mesh::CreaseKind::Concave) continue;
     if (std::abs(dot(c.along, axis)) < along_tool) continue;
-    Corner& k = sharp[{c.a.bits, c.b.bits}];
+    Pair& pair = sharp[{c.a.bits, c.b.bits}];
+    Corner& k = pair.corner;
     if (k.points == 0) {
       k.sharp = true;
       k.radius = 0.0;
       k.a = c.a;
       k.b = c.b;
-      k.at = c.point;
       k.fits = false;
     }
     ++k.points;
+    if (pair.real) continue;
+    const Edge edge = edge_at(body, c, reach, out.asked);
+    if (edge == Edge::Real) {
+      pair.real = true;
+      k.at = c.point;
+    } else if (edge == Edge::Unsure && !pair.unsure) {
+      pair.unsure = true;
+      k.at = c.point;
+    }
   }
-  for (const auto& [pair, k] : sharp) out.corners.push_back(k);
+  for (const auto& [bits, pair] : sharp) {
+    if (!pair.real && !pair.unsure) continue;  // every place of it is a smooth join
+    Corner k = pair.corner;
+    k.unsure = !pair.real;
+    out.corners.push_back(k);
+  }
 
   // Round ones: walls that stand along the tool and are hollow in the section square to it.
   // A few points of every face are enough to know its radius.
@@ -578,7 +671,9 @@ Reach reach(const Body& part, const Body& fixture, std::span<const view::Witness
     std::vector<std::size_t> which;
     for (std::size_t i = 0; i < points.size(); ++i) {
       const eval::Sample& f = there[i];
-      if (f.status == eval::Status::Unknown || !(f.value >= 0.0)) {
+      // A start on another face (a point at the very foot of a wall) is not in the material:
+      // the field there is 0, give or take its rounding.
+      if (f.status == eval::Status::Unknown || !(f.value >= -1e-9 * lift)) {
         blocked[i] = 1;
         continue;
       }
@@ -644,6 +739,15 @@ Reach reach(const Body& part, const Body& fixture, std::span<const view::Witness
       free = !by_part[i * ways.size() + d].met;
     }
     f.reached += free ? 1 : 0;
+    f.undecided += blocked[i] != 0 ? 1 : 0;
+    if (!free && !f.has_unreached) {
+      f.has_unreached = true;
+      f.first_unreached = points[i].point;
+    }
+    if (!free && blocked[i] == 0 && !f.has_stopped) {
+      f.has_stopped = true;
+      f.first_stopped = points[i].point;
+    }
   }
   for (const auto& [bits, f] : by_face) {
     out.faces.push_back(f);

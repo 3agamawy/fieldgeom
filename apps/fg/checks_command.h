@@ -19,6 +19,15 @@ namespace fg::cli {
 int dfm(const std::vector<std::string>& args, std::string& out, std::string& err);
 
 // Usage:
+//   fg require <file> <requirements> [--body <name>=<file>]... [--json]
+// Every requirement of a requirements file answered for the model: yes, no or cannot say
+// (docs/specs/STEP_34.md). The answer with --json is the engine's own
+// (fieldgeom/api/requirements.h), the same bytes Python and the service give.
+// Exit code 0: every requirement is answered yes. 1: it could not be asked. 2: one of them is
+// not answered yes.
+int require(const std::vector<std::string>& args, std::string& out, std::string& err);
+
+// Usage:
 //   fg mesh <file> --out <file.stl> [--cell <mm>]
 // Writes the surface as a binary STL whose corners lie on the edges and corners of the part, and
 // beside it <file.stl>.records with the 64-bit record of the face of every triangle, one a line.

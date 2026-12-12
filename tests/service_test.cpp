@@ -26,6 +26,7 @@
 #include "fieldgeom/api/checks.h"
 #include "fieldgeom/api/document.h"
 #include "fieldgeom/api/engine.h"
+#include "fieldgeom/api/requirements.h"
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/core/json.h"
 #include "fieldgeom/core/json_value.h"
@@ -1515,6 +1516,58 @@ TEST_F(ServiceDocumentTest, TheThreeWaysToAPictureComeFromOneService) {
             << " cells filled again in " << again.meta("seconds").number << " s\n";
 }
 
+// Mark 184: the requirements of a design, answered through the service, are the engine's own
+// bytes. Mark 182: after an edit the answer is listed as stale.
+TEST_F(ServiceDocumentTest, RequirementsAreAnsweredWithTheEnginesOwnBytes) {
+  const std::string folder = std::string(FG_TEST_DATA_DIR) + "/requirements/";
+  const std::string id = load_text("plate.shape.json", slurp(folder + "plate.shape.json"));
+  const std::string jaw = load_text("jaw.shape.json", slurp(folder + "jaw.shape.json"));
+  const std::string file = slurp(folder + "plate.requirements.json");
+  const auto engine = fg::api::Engine::create();
+  const auto plate_job = engine->load_file(folder + "plate.shape.json");
+  const auto jaw_job = engine->load_file(folder + "jaw.shape.json");
+  ASSERT_EQ(plate_job->wait(), fg::api::JobState::Succeeded);
+  ASSERT_EQ(jaw_job->wait(), fg::api::JobState::Succeeded);
+  fg::api::Requirements asked;
+  fg::Diagnostics found;
+  ASSERT_TRUE(fg::api::from_json(file, asked, found));
+  const std::vector<fg::api::NamedBody> others{{"jaw", jaw_job->scene()}};
+  const std::string own = fg::api::to_json(
+      fg::api::judge(*plate_job->scene(), asked, others, 2, fg::null_job_context()));
+
+  const std::string body = "{\"requirements\":" + file + ",\"bodies\":{\"jaw\":" + jaw + "}}";
+  const std::string job_id = id_of(post("/models/" + id + "/require", body));
+  ASSERT_EQ(ended("jobs", job_id), "succeeded");
+  const std::string bytes = get("/jobs/" + job_id + "/result");
+  EXPECT_NE(bytes.find("\"requirements\":" + own), std::string::npos) << own.substr(0, 600);
+  const Unpacked answer = unpack(bytes);
+  const JsonValue& report = answer.meta("requirements");
+  EXPECT_EQ(report.get("yes")->count, 7U);
+  EXPECT_EQ(listed("jobs", job_id).get("kind")->text, "require");
+  EXPECT_FALSE(listed("jobs", job_id).get("stale")->flag);
+  // One number a verdict: the face it names as the page numbers it.
+  EXPECT_EQ(answer.array<std::uint32_t>("patch").size(), 7U);
+
+  // An edit: the verdicts made before it are stale, and the call made again is not.
+  post("/models/" + id + "/set", R"({"sizes":{"hole_d":4}})");
+  EXPECT_TRUE(listed("jobs", job_id).get("stale")->flag);
+  const std::string again = id_of(post("/models/" + id + "/require", body));
+  ASSERT_EQ(ended("jobs", again), "succeeded");
+  EXPECT_FALSE(listed("jobs", again).get("stale")->flag);
+  const Unpacked after = unpack(get("/jobs/" + again + "/result"));
+  EXPECT_EQ(after.meta("requirements").get("no")->count, 1U);
+  std::cout << "[ measured ] POST /require: " << own.size()
+            << " bytes, the engine's own; stale after an edit, and 1 no with a hole of 4\n";
+
+  post("/models/" + id + "/require", "{}", 400);
+  post(
+      "/models/" + id + "/require",
+      R"({"requirements":{"schema_version":1,"units":"mm","requirements":[{"name":"f","kind":"flatness"}]}})",
+      400);
+  post("/models/" + id + "/require", "{\"requirements\":" + file + ",\"bodies\":{\"jaw\":999}}",
+       404);
+}
+
 // Mark 133: what the service can be asked. Sweeps over many versions, tool sweeps of a fixture
 // and bulk batches of points stay with the command line, Python and background jobs.
 TEST_F(ServiceDocumentTest, TheRequestsAreListedAndNoneIsASweepOrABatch) {
@@ -1542,6 +1595,7 @@ TEST_F(ServiceDocumentTest, TheRequestsAreListedAndNoneIsASweepOrABatch) {
       "POST /api/v1/models/ID/slice",
       "POST /api/v1/models/ID/deviation",
       "POST /api/v1/models/ID/dfm",
+      "POST /api/v1/models/ID/require",
       "GET /api/v1/jobs/ID/result",
       "GET /api/v1/jobs/ID/picture",
       "DELETE /api/v1/jobs/ID",

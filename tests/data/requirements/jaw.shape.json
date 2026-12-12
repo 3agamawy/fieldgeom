@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "units": "mm",
+  "root": 2,
+  "params": [],
+  "nodes": [
+    {"id": 1, "kind": "box", "name": "jaw", "args": [10, 40, 20]},
+    {"id": 2, "kind": "transform", "inputs": [1], "args": [-37, 0, 0]}
+  ]
+}

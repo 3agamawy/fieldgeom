@@ -66,6 +66,9 @@ struct Tally {
   std::uint32_t bound_only = 0;
   std::vector<std::uint8_t> has;    // per sector: a sample fell there
   std::vector<std::uint8_t> shows;  // per sector: one of them shows
+  std::vector<Vec3> first;          // per sector: the first sample that fell there
+  bool has_on = false;              // the first sample that shows
+  Vec3 on;
 };
 struct LeafTally {
   bool sampled = false;  // false: the leaf has no box to take points from
@@ -83,6 +86,7 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
   for (Tally& t : out.faces) {
     t.has.assign(options.sectors, 0);
     t.shows.assign(options.sectors, 0);
+    t.first.assign(options.sectors, Vec3{});
   }
   Box3 box = leaf.bounds;
   if (!finite(box)) {  // a plane has no end: the part of it that lies in the box of the shape
@@ -120,6 +124,7 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
     }
     Tally& t = out.faces[on_leaf.face];
     ++t.samples;
+    if (t.has[sector] == 0) t.first[sector] = q;
     t.has[sector] = 1;
     const eval::Detail at = eval::evaluate(program, q);
     if (at.sample.status == eval::Status::Unknown) {
@@ -134,6 +139,10 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
     if (at.sample.patch == compile::patch_of(leaf, on_leaf.face)) {
       ++t.shown;
       t.shows[sector] = 1;
+      if (!t.has_on) {
+        t.has_on = true;
+        t.on = q;
+      }
     } else {
       ++t.covered;
     }
@@ -330,9 +339,17 @@ class Checker {
       c.covered += t.covered;
       c.unknown += t.unknown;
       c.bound_only += t.bound_only;
+      if (!c.has_on && t.has_on) {
+        c.has_on = true;
+        c.on = t.on;
+      }
       for (std::uint32_t k = 0; k < t.has.size(); ++k) {
         c.sectors += t.has[k];
         c.sectors_shown += t.shows[k];
+        if (!c.has_open && t.has[k] != 0 && t.shows[k] == 0) {
+          c.has_open = true;
+          c.open = t.first[k];
+        }
       }
     }
     c.resolved = true;
@@ -437,6 +454,12 @@ std::vector<Status> check(const graph::Shape& shape, const compile::Program* pro
     out.push_back(checker.of(f));
   }
   return out;
+}
+
+Status check_one(const graph::Shape& shape, const compile::Program* program,
+                 const graph::Feature& feature, const CheckOptions& options) {
+  Checker checker(shape, program, options);
+  return checker.of(feature);
 }
 
 Coverage coverage(const graph::Shape& shape, const compile::Program& program) {

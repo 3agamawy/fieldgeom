@@ -36,8 +36,10 @@ if(FG_BUILD_TESTS AND FG_PYTHON)
                                "FIELDGEOM_NATIVE=$<TARGET_FILE:fieldgeom_native>;PYTHONDONTWRITEBYTECODE=1")
   # Step #20, first part: shapes written in Python give the bytes the engine writes, and the
   # engine reads them. Step #7: the example of the README runs as it stands.
+  # Step #34: the requirements of a design, answered from Python with the bytes of `fg require`.
   foreach(case "shapes:test_shapes.py:${PROJECT_SOURCE_DIR}/tests/data"
-               "readme:test_readme.py:${PROJECT_SOURCE_DIR}")
+               "readme:test_readme.py:${PROJECT_SOURCE_DIR}"
+               "requirements:test_requirements.py:${PROJECT_SOURCE_DIR}/tests/data")
     string(REPLACE ":" ";" case "${case}")
     list(GET case 0 name)
     list(GET case 1 script)
@@ -46,7 +48,7 @@ if(FG_BUILD_TESTS AND FG_PYTHON)
     add_test(NAME python.${name} COMMAND ${FG_PYTHON} ${CMAKE_CURRENT_SOURCE_DIR}/${script} ${where})
     set_tests_properties(
       python.${name} PROPERTIES LABELS unit ENVIRONMENT
-                                "FIELDGEOM_NATIVE=$<TARGET_FILE:fieldgeom_native>;PYTHONDONTWRITEBYTECODE=1")
+                                "FIELDGEOM_NATIVE=$<TARGET_FILE:fieldgeom_native>;PYTHONDONTWRITEBYTECODE=1;FG_CLI=$<TARGET_FILE:fg>")
   endforeach()
   # Step #5: every shape file of the repository against the published schema of version 1, and
   # the shared cases, good and bad. The checker is plain Python: it needs no package.

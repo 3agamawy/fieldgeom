@@ -58,6 +58,7 @@ add_executable(
   export_test.cpp
   scan_test.cpp
   dfm_test.cpp
+  requirements_test.cpp
   recognise_test.cpp
   edit_test.cpp
   oracle_test.cpp

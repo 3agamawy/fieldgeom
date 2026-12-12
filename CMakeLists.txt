@@ -93,6 +93,7 @@ add_library(
   src/api/scene.cpp
   src/api/document.cpp
   src/api/checks.cpp
+  src/api/requirements.cpp
   src/api/simulator.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)

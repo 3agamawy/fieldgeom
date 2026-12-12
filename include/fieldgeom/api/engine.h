@@ -18,6 +18,7 @@
 #include <vector>
 
 #include "fieldgeom/api/checks.h"
+#include "fieldgeom/api/requirements.h"
 #include "fieldgeom/api/scene.h"
 #include "fieldgeom/api/simulate.h"
 #include "fieldgeom/core/vec.h"
@@ -287,6 +288,25 @@ class DfmJob final : public Job {
   explicit DfmJob(std::unique_ptr<Impl> impl);
 };
 
+// The requirements of a design, answered (#34): fieldgeom/api/requirements.h.
+struct RequireRequest {
+  Requirements requirements;
+  std::vector<NamedBody> others;  // the bodies the requirements name: a fixture, a second part
+  // Versions of the design, each other values for some of its named sizes. Empty: the scene as
+  // it is.
+  std::vector<std::vector<NewSize>> versions;
+};
+class RequireJob final : public Job {
+ public:
+  // After wait(). One report for the scene as it is, or one a version, in their order.
+  const std::vector<RequirementReport>& reports() const;
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit RequireJob(std::unique_ptr<Impl> impl);
+};
+
 // Simulated motions around a part and its fixture.
 class SimulateJob final : public Job {
  public:
@@ -350,6 +370,7 @@ class Engine {
   // The checks of fieldgeom/api/checks.h as jobs. Each starts and returns at once.
   std::unique_ptr<ScanJob> scan(std::shared_ptr<const Scene> scene, ScanRequest request);
   std::unique_ptr<DfmJob> dfm(std::shared_ptr<const Scene> scene, DfmRequest request);
+  std::unique_ptr<RequireJob> require(std::shared_ptr<const Scene> scene, RequireRequest request);
 
   // Starts scoring simulated motions and returns at once. Jobs of one engine take turns, and what
   // stands around the part stays ready from one to the next. Processor and graphics card give the
