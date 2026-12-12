@@ -47,6 +47,8 @@ add_library(
   src/brep/face_set.cpp
   src/brep/bricks_build.cpp
   src/brep/bricks_score.cpp
+  src/sweep/move_index.cpp
+  src/sweep/packed.cpp
   src/sweep/profile.cpp
   src/sweep/sweep.cpp
   src/compile/compile.cpp
@@ -83,6 +85,7 @@ add_library(
   src/step/reader_geometry.cpp
   src/step/reader_topology.cpp
   src/step/reader_assembly.cpp
+  src/process/float32.cpp
   src/process/frames.cpp
   src/process/stock.cpp
   src/api/formula_evaluator.cpp

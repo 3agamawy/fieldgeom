@@ -12,7 +12,7 @@ function(fg_add_gpu target)
   find_program(FG_NVCC nvcc HINTS "${FG_CUDA_ROOT}/bin" NO_DEFAULT_PATH)
   if(NOT FG_CUDA_ROOT OR NOT FG_NVCC OR NOT MSVC)
     message(STATUS "fieldgeom: no CUDA toolkit, the graphics card part is left out")
-    target_sources(${target} PRIVATE src/gpu/brick_engine_none.cpp)
+    target_sources(${target} PRIVATE src/gpu/brick_engine_none.cpp src/gpu/sweep_engine_none.cpp)
     return()
   endif()
   message(STATUS "fieldgeom: graphics card part with ${FG_NVCC}")
@@ -47,7 +47,26 @@ function(fg_add_gpu target)
             include/fieldgeom/prim/formula_edges.h
     COMMENT "Building the graphics card part"
     VERBATIM)
-  target_sources(${target} PRIVATE "${object}")
-  set_source_files_properties("${object}" PROPERTIES EXTERNAL_OBJECT TRUE GENERATED TRUE)
+  # The swept solid of a tool (fieldgeom/gpu/sweep_engine.h), by itself: a change of its kernel
+  # does not build the bricks again.
+  set(sweep_object "${CMAKE_CURRENT_BINARY_DIR}/sweep_engine.cu.obj")
+  add_custom_command(
+    OUTPUT "${sweep_object}"
+    COMMAND
+      "${FG_NVCC}" -c -std=c++20 -arch=${FG_CUDA_ARCH} -O3 -fmad=false -ftz=false -prec-div=true
+      -prec-sqrt=true --extended-lambda -Xcompiler "${runtime},/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
+      "${PROJECT_SOURCE_DIR}/include" -o "${sweep_object}" "${PROJECT_SOURCE_DIR}/src/gpu/sweep_engine.cu"
+    DEPENDS src/gpu/sweep_engine.cu
+            include/fieldgeom/gpu/sweep_engine.h include/fieldgeom/gpu/brick_engine.h
+            include/fieldgeom/sweep/kernel32.h include/fieldgeom/sweep/packed.h
+            include/fieldgeom/sweep/sweep.h include/fieldgeom/sweep/move_index.h
+            include/fieldgeom/sweep/profile.h include/fieldgeom/core/interval_math.h
+            include/fieldgeom/core/interval.h include/fieldgeom/core/ivec.h
+            include/fieldgeom/core/vec.h
+    COMMENT "Building the graphics card part for swept solids"
+    VERBATIM)
+  target_sources(${target} PRIVATE "${object}" "${sweep_object}")
+  set_source_files_properties("${object}" "${sweep_object}"
+                              PROPERTIES EXTERNAL_OBJECT TRUE GENERATED TRUE)
   target_link_libraries(${target} PUBLIC "${FG_CUDA_ROOT}/lib/x64/cudart_static.lib")
 endfunction()

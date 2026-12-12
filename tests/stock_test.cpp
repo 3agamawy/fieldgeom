@@ -220,7 +220,7 @@ TEST(Stock, LeavingMovesOutChangesNoBit) {
     const eval::Sample a = eval::evaluate(*fast.program, p).sample;
     const eval::Sample b = eval::evaluate(*all.program, p).sample;
     differ += same_bits(a, b) ? 0 : 1;
-    asked += swept.asked(p);
+    asked += swept.asked(p).entries;
     const Vec3 h = rng.in({0.01, 0.01, 0.01}, {4, 4, 4});
     const Interval ra = eval::field_range(*fast.program, IVec3(Box3{p - h, p + h}));
     const Interval rb = eval::field_range(*all.program, IVec3(Box3{p - h, p + h}));

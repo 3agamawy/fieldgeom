@@ -64,6 +64,17 @@ struct Slope {
 };
 Slope stage_slope(const Stage& stage, double r, double z);
 
+// How far the stage reaches in a direction: the greatest of nr * r + nz * z over the points
+// (r, z) of the stage. `nr` is the part of the direction across the axis, at or above 0, and `nz`
+// the part along it. The direction need not be a unit vector. The whole stage lies on one side of
+// the plane with that normal, so at every point x and for every direction n
+//
+//   distance to the stage >= (n . x - support(n)) / |n|
+//
+// also inside the stage, because a stage is convex. The upper end of the result belongs to the
+// largest tool the numbers of the stage allow.
+Interval stage_support(const Stage& stage, const Interval& nr, const Interval& nz);
+
 // The box of the tool in its own frame: the largest radius and the range of z.
 struct Extent {
   double radius = 0.0;

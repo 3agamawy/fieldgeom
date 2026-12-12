@@ -39,6 +39,12 @@ add_executable(fg_design_speed design_speed.cpp)
 target_link_libraries(fg_design_speed PRIVATE fieldgeom::fieldgeom)
 fg_set_compiler_flags(fg_design_speed)
 
+# The large workload of docs/specs/C2.md on the reference: the index of the moves, its time and
+# size, and the check that no move left out would have changed an answer. Run by hand.
+add_executable(fg_c2_raster c2_raster.cpp)
+target_link_libraries(fg_c2_raster PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_c2_raster)
+
 # Where the formula of a design is not exact.
 add_executable(fg_formula_gaps formula_gaps.cpp)
 target_link_libraries(fg_formula_gaps PRIVATE fieldgeom::fieldgeom)

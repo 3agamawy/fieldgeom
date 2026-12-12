@@ -9,10 +9,13 @@
 #pragma once
 
 #include <cstdint>
+#include <functional>
 #include <span>
 #include <vector>
 
 #include "fieldgeom/compile/program.h"
+#include "fieldgeom/core/interval.h"
+#include "fieldgeom/core/ivec.h"
 #include "fieldgeom/core/vec.h"
 #include "fieldgeom/eval/evaluator.h"
 
@@ -91,6 +94,11 @@ struct Highest {
 // `window` gives the ranges of x and y, and the range of z that is searched. `width` is how wide
 // `z` may be at most, in mm. `most_boxes` ends a search that does not get there.
 Highest highest_point(const compile::Program& program, const Box3& window, double width,
+                      std::uint64_t most_boxes = 4'000'000);
+// The same search over any field that can say a range for a box: `range` contains the field at
+// every point of the box it is given. The float32 path of a cut is asked this way.
+using RangeOver = std::function<Interval(const IVec3& box)>;
+Highest highest_point(const RangeOver& range, const Box3& window, double width,
                       std::uint64_t most_boxes = 4'000'000);
 
 }  // namespace fg::query

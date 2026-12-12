@@ -5,6 +5,7 @@
 #include <cfenv>
 #include <cmath>
 #include <cstdint>
+#include <cstring>
 #include <limits>
 #include <random>
 
@@ -255,6 +256,47 @@ TEST(Interval, ComparisonsAreThreeValued) {
   EXPECT_TRUE(possibly_less(c, a));
   EXPECT_FALSE(possibly_less(b, a));
   EXPECT_FALSE(certainly_less(a, a));
+}
+
+// The step outward is the number std::nextafter gives, for every input: numbers of every size,
+// the zeros, the smallest and the largest numbers, the infinities.
+template <class R, class U>
+std::uint64_t steps_that_differ(std::uint64_t tries) {
+  using Math = fg::IntervalMath<R>;
+  const R inf = std::numeric_limits<R>::infinity();
+  const auto same = [](R a, R b) {
+    if (a != a || b != b) return (a != a) && (b != b);
+    U x = 0;
+    U y = 0;
+    std::memcpy(&x, &a, sizeof(R));
+    std::memcpy(&y, &b, sizeof(R));
+    return x == y;
+  };
+  std::uint64_t differ = 0;
+  const auto check = [&](R x) {
+    differ += same(Math::down(x), std::nextafter(x, -inf)) ? 0 : 1;
+    differ += same(Math::up(x), std::nextafter(x, inf)) ? 0 : 1;
+  };
+  const R least = std::numeric_limits<R>::denorm_min();
+  const R small = std::numeric_limits<R>::min();
+  const R most = std::numeric_limits<R>::max();
+  for (const R x : {R(0), -R(0), least, -least, small, -small, std::nextafter(small, R(0)),
+                    -std::nextafter(small, R(0)), most, -most, inf, -inf, R(1), R(-1), R(2), R(-2),
+                    std::nextafter(R(2), R(0)), std::numeric_limits<R>::quiet_NaN()}) {
+    check(x);
+  }
+  std::mt19937_64 rng(kSeed + sizeof(R));
+  for (std::uint64_t i = 0; i < tries; ++i) {
+    const U bits = static_cast<U>(rng());  // any number there is, of any size
+    R x = 0;
+    std::memcpy(&x, &bits, sizeof(R));
+    check(x);
+  }
+  return differ;
+}
+TEST(Interval, AStepOutwardIsTheNumberNextafterGives) {
+  EXPECT_EQ((steps_that_differ<double, std::uint64_t>(2'000'000)), 0U);
+  EXPECT_EQ((steps_that_differ<float, std::uint32_t>(2'000'000)), 0U);
 }
 
 }  // namespace

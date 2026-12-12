@@ -116,6 +116,22 @@ Slope stage_slope(const Stage& s, double r, double z) {
   return qx > qy ? Slope{1.0, 0.0} : Slope{0.0, -1.0};
 }
 
+Interval stage_support(const Stage& s, const Interval& nr, const Interval& nz) {
+  // Upward the farthest point is on the rim of the top. Downward it is on the round corner,
+  // whose centre is at (radius - corner, bottom + corner): the centre, and the corner radius on
+  // in the direction. With a corner of 0 that is the sharp edge of a flat end.
+  const Interval up = nr * s.radius + nz * s.top;
+  const Interval down =
+      nr * (s.radius - s.corner) + nz * (s.bottom + s.corner) + s.corner * sqrt(sqr(nr) + sqr(nz));
+  if (nz.lo() >= 0.0) {
+    return up;
+  }
+  if (nz.hi() <= 0.0) {
+    return down;
+  }
+  return hull(up, down);
+}
+
 Extent extent_of(const Profile& tool) {
   Extent e;
   for (std::size_t i = 0; i < tool.stages.size(); ++i) {

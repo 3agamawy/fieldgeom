@@ -62,6 +62,8 @@ add_executable(
   edit_test.cpp
   oracle_test.cpp
   sweep_test.cpp
+  cull_test.cpp
+  float32_test.cpp
   stock_test.cpp
   frames_test.cpp
   budget_test.cpp

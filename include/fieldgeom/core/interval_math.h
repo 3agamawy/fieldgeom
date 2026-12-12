@@ -9,9 +9,9 @@
 //   on the GPU   CUDA's directed-rounding functions (__fadd_rd, __dmul_ru, ...). Each end is the
 //                correctly rounded one: no float lies between it and the exact result
 //   elsewhere    the operation rounds to nearest, and each end is then stepped one unit in the
-//                last place outward (nextafter). IEEE 754 rounds these five operations
-//                correctly, so one step is enough. An end is at most one unit farther out than
-//                the GPU's
+//                last place outward, to the number nextafter gives. IEEE 754 rounds these five
+//                operations correctly, so one step is enough. An end is at most one unit
+//                farther out than the GPU's
 //
 // The rounding mode is never changed, so there is no hidden global state, and a result does not
 // depend on what ran before. This needs a build without fast-math and without fused multiply-add
@@ -26,6 +26,8 @@
 #pragma once
 
 #include <cmath>
+#include <cstdint>
+#include <cstring>
 #include <limits>
 
 #ifdef __CUDACC__
@@ -58,13 +60,17 @@ struct IntervalMath {
   static FG_IM constexpr B invalid() { return {kNoNumber, kNoNumber}; }
   static FG_IM constexpr bool is_valid(const B& a) { return a.lo <= a.hi; }
 
-  // The next number toward minus infinity, and toward plus infinity.
+  // The next number toward minus infinity, and toward plus infinity: the number that
+  // std::nextafter gives, for every input, without the call (tests/interval_test.cpp holds the
+  // two against each other). The numbers of one sign are in the order of their bits, so a step
+  // is one more or one less.
   // On the processor only: GPU code asks for the direction of each operation instead.
-  static inline R down(R x) { return std::nextafter(x, -kInfinity); }
-  static inline R up(R x) { return std::nextafter(x, kInfinity); }
+  static inline R down(R x) { return step(x, false); }
+  static inline R up(R x) { return step(x, true); }
 
   static FG_IM B add(const B& a, const B& b) { return {add_down(a.lo, b.lo), add_up(a.hi, b.hi)}; }
   static FG_IM B sub(const B& a, const B& b) { return {sub_down(a.lo, b.hi), sub_up(a.hi, b.lo)}; }
+#ifdef __CUDA_ARCH__
   static FG_IM B mul(const B& a, const B& b) {
     return {least(mul_down(a.lo, b.lo), mul_down(a.lo, b.hi), mul_down(a.hi, b.lo),
                   mul_down(a.hi, b.hi)),
@@ -78,6 +84,27 @@ struct IntervalMath {
                   div_down(a.hi, b.hi)),
             most(div_up(a.lo, b.lo), div_up(a.lo, b.hi), div_up(a.hi, b.lo), div_up(a.hi, b.hi))};
   }
+#else
+  // The same ends as the least and the most of the eight stepped results: a step keeps the
+  // order of two numbers, so the least may be taken first and stepped once.
+  static FG_IM B mul(const B& a, const B& b) {
+    const R p1 = product(a.lo, b.lo);
+    const R p2 = product(a.lo, b.hi);
+    const R p3 = product(a.hi, b.lo);
+    const R p4 = product(a.hi, b.hi);
+    return {down(least(p1, p2, p3, p4)), up(most(p1, p2, p3, p4))};
+  }
+  static FG_IM B div(const B& a, const B& b) {
+    if (!(b.lo > R(0) || b.hi < R(0))) {
+      return is_valid(a) && is_valid(b) ? entire() : invalid();
+    }
+    const R q1 = a.lo / b.lo;
+    const R q2 = a.lo / b.hi;
+    const R q3 = a.hi / b.lo;
+    const R q4 = a.hi / b.hi;
+    return {down(least(q1, q2, q3, q4)), up(most(q1, q2, q3, q4))};
+  }
+#endif
   // The square root of the part of the range that is not negative. Invalid if there is none.
   static FG_IM B sqrt(const B& a) {
     if (!(a.hi >= R(0))) {
@@ -175,6 +202,31 @@ struct IntervalMath {
 #endif
 
  private:
+  static inline R step(R x, bool upward) {
+    if (x != x) {
+      return x;  // not a number stays what it is
+    }
+    if (x == R(0)) {
+      const R least_number = std::numeric_limits<R>::denorm_min();
+      return upward ? least_number : -least_number;
+    }
+    const bool away_from_zero = (x > R(0)) == upward;
+    if (away_from_zero && (x == kInfinity || x == -kInfinity)) {
+      return x;
+    }
+    if constexpr (sizeof(R) == 4) {
+      std::uint32_t bits = 0;
+      std::memcpy(&bits, &x, 4);
+      bits = away_from_zero ? bits + 1U : bits - 1U;
+      std::memcpy(&x, &bits, 4);
+    } else {
+      std::uint64_t bits = 0;
+      std::memcpy(&bits, &x, 8);
+      bits = away_from_zero ? bits + 1U : bits - 1U;
+      std::memcpy(&x, &bits, 8);
+    }
+    return x;
+  }
   static FG_IM R product(R x, R y) { return (x == R(0) || y == R(0)) ? R(0) : x * y; }
   static FG_IM R smaller(R x, R y) { return y < x ? y : x; }
   static FG_IM R larger(R x, R y) { return x < y ? y : x; }

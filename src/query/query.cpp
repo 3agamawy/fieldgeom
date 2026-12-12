@@ -126,6 +126,12 @@ void slice(const compile::Program& program, const SliceRequest& request,
 
 Highest highest_point(const compile::Program& program, const Box3& window, double width,
                       std::uint64_t most_boxes) {
+  return highest_point([&](const IVec3& box) { return eval::field_range(program, box); }, window,
+                       width, most_boxes);
+}
+
+Highest highest_point(const RangeOver& range, const Box3& window, double width,
+                      std::uint64_t most_boxes) {
   struct Entry {
     Box3 box;
     std::uint64_t seq = 0;
@@ -155,7 +161,7 @@ Highest highest_point(const compile::Program& program, const Box3& window, doubl
     open.pop();
     ++out.boxes;
     out.last = e.box;
-    const Interval r = eval::field_range(program, IVec3(e.box));
+    const Interval r = range(IVec3(e.box));
     if (r.lo() > 0.0) {
       continue;  // certainly outside
     }
@@ -172,7 +178,7 @@ Highest highest_point(const compile::Program& program, const Box3& window, doubl
     // so, and nothing else is taken from it.
     if (e.box.lo.z > best) {
       const Vec3 floor{mid.x, mid.y, e.box.lo.z};
-      if (eval::field_range(program, IVec3(floor)).hi() <= 0.0) {
+      if (range(IVec3(floor)).hi() <= 0.0) {
         best = e.box.lo.z;
         out.at = floor;
       }
@@ -194,7 +200,7 @@ Highest highest_point(const compile::Program& program, const Box3& window, doubl
           Box3 flat = e.box;
           (d == 0 ? flat.lo.x : d == 1 ? flat.lo.y : flat.lo.z) = half;
           (d == 0 ? flat.hi.x : d == 1 ? flat.hi.y : flat.hi.z) = half;
-          const Interval thin = eval::field_range(program, IVec3(flat));
+          const Interval thin = range(IVec3(flat));
           gain = full - (thin.hi() - thin.lo());
         }
         if (std::isfinite(gain) && gain > most) {
