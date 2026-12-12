@@ -16,7 +16,13 @@ are in `docs/TASKS.md`.
 - First deliverable (Phase 1, items P1 to P6): upload a STEP model in the browser UI, the engine
   converts it to its signed-distance representation on the GPU, and the user can see it, probe it
   and check that it is correct.
-- Phase 2 (cuts, items C1 to C4) starts only after the user approves Phase 1.
+- Phase 2 (cuts, items C1 to C4) starts only after the user approves Phase 1. The user ordered
+  Phase 2 on 2026-12-11, in four milestones with a stop and a report after each
+  (`docs/DECISIONS.md`, U57): (1) #31, #32, #33 and C1; (2) C2; (3) #34, #21 first part, #35, #20 second part (the four steps for design with AI, U58), then C3,
+  C4, #15, #16, #29, #30;
+  (4) Gate G1, then #13 and #14. Tools are nominal until milestone 4. Milestone 1 is built
+  (`docs/reports/PHASE_2_M1.md`) and its marks accepted (U59). Milestone 2, C2, is started, with
+  marks 168 to 175 (`docs/specs/C2.md`).
 - Out of scope until their phase: cutting, toolpaths and machining simulation (Phase 2), everything
   in Phase 4. Not planned at all: B-rep modeling operations, a B-rep kernel, wear physics, error
   compensation, controller firmware. STEP export and force physics were on that list until the
@@ -29,11 +35,14 @@ are in `docs/TASKS.md`.
   (a code for each feature) added to Phase 3 the same day as a step for later (U53), and #29 (a
   trigonometry of the engine's own) and #30 (one panel for designs and imported parts) added to
   the end of Phase 2 (U55), and #31 (stock state), #32 (frames) and #33 (GPU limits) added to
-  Phase 2 as engineering and safety steps (U56). The added
+  Phase 2 as engineering and safety steps (U56), and #34 (requirements as code) and #35 (fillet,
+  chamfer and shell as exact features) added to the start of milestone 3 of Phase 2, with a
+  first part of #21 and a second part of #20 moved up beside them (U58). The added
   steps are part of the one plan, never a track beside it:
   an addition goes into the list, table or section that already exists, at its place (U38). Built
   of them: #1 to #7, the first part of #20, and all of Phase 1.5, #8 to #12 and #23 to #27, on the
-  user's order of 2026-12-11 (U51, `docs/reports/PHASE_1_5.md`). The others are planned only: no
+  user's order of 2026-12-11 (U51, `docs/reports/PHASE_1_5.md`), and the first milestone of
+  Phase 2, #31 to #33 and C1 (U57, `docs/reports/PHASE_2_M1.md`). The others are planned only: no
   step starts without its pass criteria confirmed. The approaches ruled out with them are in
   `docs/DECISIONS.md`, X1 to X8.
 
@@ -97,8 +106,9 @@ are in `docs/TASKS.md`.
   word of 2026-12-10, steps #1 to #7 of the plan (`docs/ROADMAP.md`) also run before GATE 1
   (`docs/DECISIONS.md`, U36), each with its pass criteria confirmed first. So does the first part
   of #20, shapes written in Python, right after #5 (U40). On 2026-12-11 the user ordered all of
-  Phase 1.5 built, which was read as GATE 1 passed (U51). Phase 2 does not start before the user
-  says so.
+  Phase 1.5 built, which was read as GATE 1 passed (U51). Phase 2 did not start before the user
+  said so: the order came on 2026-12-11 (U57). It runs in four milestones. Stop and report at the
+  end of each, and before Gate G1, #13 and #14.
 - Each stop ends with a summary of at most 15 lines: what exists, what the reading changed, and the
   questions.
 
@@ -128,7 +138,7 @@ are in `docs/TASKS.md`.
 ./tools/build.ps1                    # configure + build + run tests (loads the MSVC environment itself)
 ./tools/build.ps1 -Preset clang-cl   # second compiler; run both before committing
 ./tools/build.ps1 -Bench -Format     # also run the benchmark harness and the format check
-./tools/build.ps1 -Quick             # while working: every test but the 70 slow ones (tests/slow_tests.txt)
+./tools/build.ps1 -Quick             # while working: every test but the 73 slow ones (tests/slow_tests.txt)
 ```
 
 The development computer cannot take a full load: heavy runs have made it restart. Run every build,
